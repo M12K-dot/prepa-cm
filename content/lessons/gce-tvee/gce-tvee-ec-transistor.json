@@ -1,0 +1,366 @@
+{
+  "slug": "gce-tvee-ec-transistor",
+  "locale": "en",
+  "topicCode": "TV.EC.TRANSISTOR",
+  "title": "The transistor as a switch and amplifier",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electronics: the transistor",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Name the three terminals of a bipolar transistor",
+    "Explain the transistor as a switch and as an amplifier",
+    "Use the current gain β = I_C / I_B"
+  ],
+  "competences": [
+    "Compute collector current from base current and gain",
+    "Explain how a small signal controls a larger one"
+  ],
+  "prerequisites": [
+    "TV.ES.CURRENT"
+  ],
+  "syllabusRefs": [
+    "TVEE.EC.TRANSISTOR"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A small sensor current can switch on a large lamp or motor, and a faint radio signal can be made loud. The device that makes this possible is the **transistor**: a small current controls a much larger one."
+    },
+    {
+      "type": "explain",
+      "title": "The three terminals",
+      "md": "A bipolar transistor has three terminals: **base (B)**, **collector (C)** and **emitter (E)**. A small **base current** I_B controls a much larger **collector current** I_C. The emitter carries the sum of the two.\n\nThe key idea: a tiny current at the base lets a big current flow from collector to emitter.",
+      "simpler": "Think of a tap: a light turn of the handle (base) controls a strong flow of water (collector)."
+    },
+    {
+      "type": "explain",
+      "title": "Switch and amplifier; current gain",
+      "md": "- As a **switch**: with no base current the transistor is OFF (no collector current); with enough base current it is fully ON. Used to switch lamps, motors and relays from a small signal.\n- As an **amplifier**: small changes in base current cause large changes in collector current, so a weak signal becomes strong.\n\nThe **current gain** is:\n\nβ (or h_FE) = I_C / I_B.",
+      "more": "A gain of 100 means the collector current is 100 times the base current."
+    },
+    {
+      "type": "formula",
+      "label": "Current gain",
+      "expr": "β = I_C / I_B  (so I_C = β × I_B)"
+    },
+    {
+      "type": "example",
+      "title": "Collector current",
+      "statement": "A transistor has a base current of 0.02 A and a current gain of 100. Find the collector current.",
+      "steps": [
+        "I_C = β × I_B.",
+        "I_C = 100 × 0.02 = 2 A."
+      ],
+      "result": "I_C = 2 A."
+    },
+    {
+      "type": "example",
+      "title": "Finding the gain",
+      "statement": "A transistor has I_C = 1.5 A when I_B = 0.01 A. Find the current gain.",
+      "steps": [
+        "β = I_C / I_B.",
+        "β = 1.5 / 0.01 = 150."
+      ],
+      "result": "β = 150.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The three terminals of a bipolar transistor are:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Anode, cathode, gate",
+            "whyWrong": "Those mix diode and FET terms."
+          },
+          {
+            "id": "b",
+            "label": "Base, collector, emitter"
+          },
+          {
+            "id": "c",
+            "label": "Live, neutral, earth",
+            "whyWrong": "Those are mains wiring terms."
+          }
+        ],
+        "hint": "B, C, E.",
+        "steps": [
+          "Base, collector and emitter."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a small base current can control a much larger collector current.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Tap analogy.",
+        "steps": [
+          "This is the basic action of a transistor."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A transistor has I_B = 0.01 A and β = 150. Find I_C, in A.",
+        "answer": "1.5",
+        "hint": "I_C = β I_B.",
+        "steps": [
+          "I_C = β I_B = 150 × 0.01 = 1.5 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A transistor has I_C = 2 A and I_B = 0.02 A. Find the current gain β.",
+        "answer": "100",
+        "hint": "β = I_C/I_B.",
+        "steps": [
+          "β = I_C/I_B = 2/0.02 = 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A transistor has β = 200 and I_B = 0.005 A. Find I_C, in A.",
+        "answer": "1",
+        "hint": "I_C = β I_B.",
+        "steps": [
+          "I_C = 200 × 0.005 = 1 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Used as a switch, a transistor is OFF when:",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "There is no base current"
+          },
+          {
+            "id": "b",
+            "label": "The base current is large",
+            "whyWrong": "A large base current turns it ON."
+          },
+          {
+            "id": "c",
+            "label": "The collector is grounded",
+            "whyWrong": "Grounding alone does not define OFF."
+          }
+        ],
+        "hint": "What controls it?",
+        "steps": [
+          "With no base current, no collector current flows."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dividing the base current by the collector current to find the gain.",
+      "why": "The current gain is collector over base, β = I_C / I_B, because the collector current is the larger one.",
+      "right": "β = I_C / I_B (a number greater than 1)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A bipolar transistor has base, collector and emitter terminals.",
+        "A small base current controls a much larger collector current.",
+        "As a switch: no base current = OFF; enough base current = ON.",
+        "As an amplifier: small base-current changes give large collector-current changes.",
+        "Current gain β = I_C / I_B, so I_C = β I_B."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Transistor terminals",
+          "back": "Base, collector, emitter"
+        },
+        {
+          "front": "Current gain",
+          "back": "β = I_C / I_B"
+        },
+        {
+          "front": "Collector current",
+          "back": "I_C = β × I_B"
+        },
+        {
+          "front": "Transistor as a switch",
+          "back": "No base current OFF; enough base current ON"
+        },
+        {
+          "front": "Transistor as an amplifier",
+          "back": "Small base changes → large collector changes"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "β = 100, I_B = 0.03 A. Find I_C, in A.",
+          "answer": "3",
+          "hint": "I_C = β I_B.",
+          "steps": [
+            "I_C = 100 × 0.03 = 3 A."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The current gain of a transistor is defined as:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "I_B / I_C",
+              "whyWrong": "That is the reciprocal, less than 1."
+            },
+            {
+              "id": "b",
+              "label": "I_C / I_B"
+            },
+            {
+              "id": "c",
+              "label": "I_C × I_B",
+              "whyWrong": "Gain is a ratio, not a product."
+            }
+          ],
+          "hint": "Collector over base.",
+          "steps": [
+            "β = I_C / I_B."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "I_C = 0.6 A and I_B = 0.004 A. Find β.",
+          "answer": "150",
+          "hint": "β = I_C/I_B.",
+          "steps": [
+            "β = 0.6/0.004 = 150."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a transistor can be used to switch a lamp on and off with a small control current.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Switch application.",
+          "steps": [
+            "This is the transistor-as-a-switch use."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A transistor with β = 250 must give I_C = 0.5 A. Find the needed base current I_B, in A.",
+          "answer": "0.002",
+          "hint": "Rearrange I_C = β I_B.",
+          "steps": [
+            "I_B = I_C/β = 0.5/250 = 0.002 A."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A transistor used to make a weak radio signal louder is acting as:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A rectifier",
+              "whyWrong": "That changes AC to DC."
+            },
+            {
+              "id": "b",
+              "label": "An amplifier"
+            },
+            {
+              "id": "c",
+              "label": "A diode",
+              "whyWrong": "A diode does not amplify."
+            }
+          ],
+          "hint": "Weak → strong.",
+          "steps": [
+            "Enlarging a signal is amplification."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "slug": "gce-tvee-em-alternating-current",
+  "locale": "en",
+  "topicCode": "TV.EM.AC",
+  "title": "Alternating current: period, frequency and r.m.s. value",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical machines: alternating current",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Describe a sinusoidal alternating quantity",
+    "Relate period and frequency (T = 1/f)",
+    "Use the r.m.s. value of a sinusoidal voltage or current"
+  ],
+  "competences": [
+    "Read period and frequency from an AC waveform",
+    "Convert between peak and r.m.s. values"
+  ],
+  "prerequisites": [
+    "TV.ES.CURRENT"
+  ],
+  "syllabusRefs": [
+    "TVEE.EM.AC"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "The mains supply in Cameroon is **alternating current (AC)** at about **230 V, 50 Hz**. Unlike a battery, AC reverses direction many times a second. This lesson describes AC and its key numbers: period, frequency and the r.m.s. value."
+    },
+    {
+      "type": "explain",
+      "title": "Period and frequency",
+      "md": "An AC voltage rises and falls as a **sine wave**. One complete cycle takes the **period** *T* (seconds). The **frequency** *f* is the number of cycles per second (hertz, Hz):\n\nf = 1 / T  and  T = 1 / f.\n\nThe mains frequency in Cameroon is 50 Hz, so T = 1/50 = 0.02 s.",
+      "simpler": "Period = time for one wave. Frequency = how many waves per second. They are reciprocals."
+    },
+    {
+      "type": "explain",
+      "title": "Peak and r.m.s. values",
+      "md": "The **peak value** V₀ is the maximum of the sine wave. But for power, we use the **root-mean-square (r.m.s.)** value, the steady DC value that would give the same heating:\n\nV_rms = V₀ / √2 ≈ 0.707 V₀,  and  V₀ = V_rms × √2.\n\nThe quoted '230 V mains' is an r.m.s. value; its peak is about 325 V.",
+      "more": "The same relation holds for current: I_rms = I₀ / √2. Meters read r.m.s. values."
+    },
+    {
+      "type": "formula",
+      "label": "AC relationships",
+      "expr": "f = 1/T ;  V_rms = V₀ / √2 ;  V₀ = V_rms × √2"
+    },
+    {
+      "type": "example",
+      "title": "Period of the mains",
+      "statement": "The mains frequency is 50 Hz. Find the period of one cycle.",
+      "steps": [
+        "T = 1 / f.",
+        "T = 1 / 50 = 0.02 s."
+      ],
+      "result": "T = 0.02 s."
+    },
+    {
+      "type": "example",
+      "title": "Peak from r.m.s.",
+      "statement": "An AC supply has r.m.s. voltage 220 V. Find its peak voltage.",
+      "steps": [
+        "V₀ = V_rms × √2.",
+        "V₀ = 220 × 1.414 ≈ 311 V."
+      ],
+      "result": "V₀ ≈ 311 V.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The unit of frequency is the:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Volt",
+            "whyWrong": "The volt is for voltage."
+          },
+          {
+            "id": "b",
+            "label": "Hertz"
+          },
+          {
+            "id": "c",
+            "label": "Second",
+            "whyWrong": "The second is the unit of period."
+          }
+        ],
+        "hint": "Cycles per second.",
+        "steps": [
+          "Frequency is in hertz (cycles per second)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: the 230 V quoted for the mains is a root-mean-square (r.m.s.) value.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Peak or r.m.s.?",
+        "steps": [
+          "Mains voltages are quoted as r.m.s. values; the peak is higher."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "An AC supply has a period of 0.01 s. Find its frequency, in Hz.",
+        "answer": "100",
+        "hint": "f = 1/T.",
+        "steps": [
+          "f = 1/T = 1/0.01 = 100 Hz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An AC voltage has a peak value of 10 V. Find its r.m.s. value, in V (2 d.p.).",
+        "answer": "7.07",
+        "tolerance": 0.01,
+        "hint": "Divide the peak by √2.",
+        "steps": [
+          "V_rms = V₀/√2 = 10/1.414 ≈ 7.07 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An AC supply has frequency 25 Hz. Find its period, in s.",
+        "answer": "0.04",
+        "hint": "T = 1/f.",
+        "steps": [
+          "T = 1/f = 1/25 = 0.04 s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "An AC current has r.m.s. value 5 A. Find its peak value, in A (2 d.p.).",
+        "answer": "7.07",
+        "tolerance": 0.01,
+        "hint": "Multiply the r.m.s. by √2.",
+        "steps": [
+          "I₀ = I_rms × √2 = 5 × 1.414 ≈ 7.07 A."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating the peak voltage as the value that appears on the meter.",
+      "why": "AC meters read r.m.s. values, not peak. The peak is √2 ≈ 1.41 times larger than the r.m.s.",
+      "right": "V_rms = V₀/√2; a 230 V (r.m.s.) supply peaks near 325 V."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "AC reverses direction periodically, following a sine wave.",
+        "Period T and frequency f: f = 1/T; mains in Cameroon is 50 Hz (T = 0.02 s).",
+        "Peak value V₀ is the maximum; r.m.s. is the effective (heating) value.",
+        "V_rms = V₀/√2 ≈ 0.707 V₀; V₀ = V_rms × √2.",
+        "Quoted mains voltages and meter readings are r.m.s. values."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Frequency and period",
+          "back": "f = 1/T (Hz and s)"
+        },
+        {
+          "front": "Mains frequency (Cameroon)",
+          "back": "50 Hz, so T = 0.02 s"
+        },
+        {
+          "front": "r.m.s. from peak",
+          "back": "V_rms = V₀/√2 ≈ 0.707 V₀"
+        },
+        {
+          "front": "Peak from r.m.s.",
+          "back": "V₀ = V_rms × √2"
+        },
+        {
+          "front": "What meters read",
+          "back": "The r.m.s. value"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "The mains frequency is 50 Hz. Find the period, in s.",
+          "answer": "0.02",
+          "hint": "T = 1/f.",
+          "steps": [
+            "T = 1/50 = 0.02 s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Alternating current:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Always flows one way",
+              "whyWrong": "That is direct current."
+            },
+            {
+              "id": "b",
+              "label": "Reverses direction periodically"
+            },
+            {
+              "id": "c",
+              "label": "Does not vary",
+              "whyWrong": "AC varies with time."
+            }
+          ],
+          "hint": "Battery vs mains.",
+          "steps": [
+            "AC periodically reverses direction."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An AC supply has period 0.005 s. Find its frequency, in Hz.",
+          "answer": "200",
+          "hint": "f = 1/T.",
+          "steps": [
+            "f = 1/0.005 = 200 Hz."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A peak voltage is 100 V. Find the r.m.s. value, in V (2 d.p.).",
+          "answer": "70.71",
+          "tolerance": 0.01,
+          "hint": "Divide by √2.",
+          "steps": [
+            "V_rms = 100/√2 ≈ 70.71 V."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: period and frequency are reciprocals of each other.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "f × T = 1.",
+          "steps": [
+            "f = 1/T."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "An AC voltage has r.m.s. value 240 V. Find the peak value, in V (nearest volt).",
+          "answer": "339",
+          "tolerance": 0.01,
+          "hint": "Multiply by √2.",
+          "steps": [
+            "V₀ = 240 × 1.414 ≈ 339 V."
+          ]
+        }
+      ]
+    }
+  ]
+}

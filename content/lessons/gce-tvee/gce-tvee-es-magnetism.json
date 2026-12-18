@@ -1,0 +1,465 @@
+{
+  "slug": "gce-tvee-es-magnetism",
+  "locale": "en",
+  "topicCode": "TV.ES.MAGNETISM",
+  "title": "Magnetism and the magnetic effect of a current",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical science: magnetism",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "State the basic laws of magnetic poles and describe a magnetic field",
+    "Describe the magnetic effect of an electric current and the field of a solenoid",
+    "List the factors that control the strength of an electromagnet"
+  ],
+  "competences": [
+    "Build and strengthen a simple electromagnet",
+    "Predict attraction or repulsion between magnetic poles"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.ES.MAGNETISM"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "The electric bell at a school gate, the relay in a car and the loudspeaker in a radio all use **magnetism produced by a current**. This lesson covers natural magnets, magnetic fields, and the magnetic effect of an electric current used in electromagnets."
+    },
+    {
+      "type": "explain",
+      "title": "Magnets, poles and fields",
+      "md": "A magnet has two **poles**, north (N) and south (S). The basic law:\n- **like poles repel** (N–N, S–S);\n- **unlike poles attract** (N–S).\n\nThe space around a magnet where it acts is its **magnetic field**. We draw it with **field lines** that leave the N pole and enter the S pole outside the magnet. Where lines are close together the field is strong.",
+      "simpler": "Same poles push apart; opposite poles pull together. Field lines show the push-and-pull, strongest where they crowd."
+    },
+    {
+      "type": "explain",
+      "title": "The magnetic effect of a current",
+      "md": "A wire carrying a current produces a **magnetic field** around it. Winding the wire into a coil (**solenoid**) and placing a **soft-iron core** inside makes a strong **electromagnet**.\n\nThe strength of an electromagnet increases when you:\n1. increase the **current**;\n2. increase the **number of turns**;\n3. use a **soft-iron core**.\n\nSoft iron is used because it loses its magnetism when the current is switched off — useful for bells and relays.",
+      "more": "A permanent magnet is made of a hard magnetic material (steel) that keeps its magnetism; soft iron is a temporary magnet."
+    },
+    {
+      "type": "method",
+      "title": "Make an electromagnet stronger",
+      "steps": [
+        "Increase the current through the coil.",
+        "Add more turns of wire to the coil.",
+        "Insert a soft-iron core inside the coil.",
+        "Keep the core soft iron so magnetism stops when the current stops."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Attraction or repulsion",
+      "statement": "The N pole of one magnet is brought near the N pole of another. What happens, and why?",
+      "steps": [
+        "Both poles are the same kind (N and N).",
+        "Like poles repel."
+      ],
+      "result": "They repel each other."
+    },
+    {
+      "type": "example",
+      "title": "Choosing the core",
+      "statement": "An electric bell must release its magnetism the instant the current is cut. Which core material should be used, soft iron or steel?",
+      "steps": [
+        "Steel keeps its magnetism (permanent).",
+        "Soft iron loses its magnetism when the current stops.",
+        "The bell needs the magnetism to stop, so use soft iron."
+      ],
+      "result": "Soft iron.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Two north poles are brought close together. They:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Attract",
+            "whyWrong": "Attraction is between unlike poles."
+          },
+          {
+            "id": "b",
+            "label": "Repel"
+          },
+          {
+            "id": "c",
+            "label": "Do nothing",
+            "whyWrong": "Magnetic poles always exert a force on each other."
+          }
+        ],
+        "hint": "Like or unlike poles?",
+        "steps": [
+          "Like poles repel."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: outside a bar magnet, magnetic field lines point from the north pole to the south pole.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Which way do field lines run outside the magnet?",
+        "steps": [
+          "By convention field lines leave N and enter S outside the magnet."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each pair of poles brought together with the force between them.",
+        "answer": "{\"a\":\"y\",\"b\":\"x\"}",
+        "data": {
+          "left": [
+            {
+              "id": "a",
+              "label": "North pole near a north pole"
+            },
+            {
+              "id": "b",
+              "label": "North pole near a south pole"
+            }
+          ],
+          "right": [
+            {
+              "id": "x",
+              "label": "Attract"
+            },
+            {
+              "id": "y",
+              "label": "Repel"
+            }
+          ]
+        },
+        "hint": "Like repel, unlike attract.",
+        "steps": [
+          "N near N: like poles → repel.",
+          "N near S: unlike poles → attract."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which change does NOT increase the strength of an electromagnet?",
+        "answer": "c",
+        "choices": [
+          {
+            "id": "a",
+            "label": "More current",
+            "whyWrong": "More current does increase the strength."
+          },
+          {
+            "id": "b",
+            "label": "More turns",
+            "whyWrong": "More turns does increase the strength."
+          },
+          {
+            "id": "c",
+            "label": "Removing the soft-iron core"
+          }
+        ],
+        "hint": "What does the core do?",
+        "steps": [
+          "Using a steel core keeps residual magnetism and is not used for a strong, switchable electromagnet; a soft-iron core is preferred."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Order the steps to make a nail into an electromagnet.",
+        "answer": "w,c,s,o",
+        "data": {
+          "items": [
+            {
+              "id": "w",
+              "label": "Wind insulated wire around a soft-iron nail"
+            },
+            {
+              "id": "c",
+              "label": "Connect the ends to a cell"
+            },
+            {
+              "id": "s",
+              "label": "The nail becomes a magnet and picks up pins"
+            },
+            {
+              "id": "o",
+              "label": "Open the switch; the nail loses its magnetism"
+            }
+          ]
+        },
+        "hint": "Build it, power it, use it, switch it off.",
+        "steps": [
+          "Wind wire around the nail, connect to a cell, the nail becomes magnetic, it stops when the circuit opens."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "True or false: soft iron is used in an electric bell because it keeps its magnetism permanently.",
+        "answer": "f",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What must happen to the magnetism when the current stops?",
+        "steps": [
+          "Soft iron is used because it LOSES its magnetism when the current stops; steel keeps it."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thinking unlike poles repel and like poles attract.",
+      "why": "It is the opposite: unlike poles attract, like poles repel — the same pattern as electric charges.",
+      "right": "Like poles repel; unlike poles attract."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Like poles repel; unlike poles attract.",
+        "Field lines run from N to S outside a magnet; crowded lines = strong field.",
+        "A current produces a magnetic field; a coil with a soft-iron core is an electromagnet.",
+        "Strength rises with current, number of turns and a soft-iron core.",
+        "Soft iron loses magnetism when switched off; steel keeps it."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Law of magnetic poles",
+          "back": "Like poles repel, unlike poles attract"
+        },
+        {
+          "front": "Direction of field lines",
+          "back": "From N to S outside the magnet"
+        },
+        {
+          "front": "Electromagnet",
+          "back": "Coil + soft-iron core carrying a current"
+        },
+        {
+          "front": "Three ways to strengthen an electromagnet",
+          "back": "More current, more turns, soft-iron core"
+        },
+        {
+          "front": "Why soft iron (not steel) in a bell",
+          "back": "It loses its magnetism when the current stops"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Unlike magnetic poles:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Attract"
+            },
+            {
+              "id": "b",
+              "label": "Repel",
+              "whyWrong": "Like poles repel."
+            },
+            {
+              "id": "c",
+              "label": "Have no force",
+              "whyWrong": "They do exert a force."
+            }
+          ],
+          "hint": "N and S together.",
+          "steps": [
+            "Unlike poles attract."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a wire carrying a current has a magnetic field around it.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Think of the electromagnet.",
+          "steps": [
+            "This is the magnetic effect of a current."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The core of a strong, switchable electromagnet should be:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Steel",
+              "whyWrong": "Steel keeps residual magnetism."
+            },
+            {
+              "id": "b",
+              "label": "Soft iron"
+            },
+            {
+              "id": "c",
+              "label": "Copper",
+              "whyWrong": "Copper is not magnetic."
+            }
+          ],
+          "hint": "Temporary magnet.",
+          "steps": [
+            "Soft iron gives a strong field that disappears when switched off."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "To increase an electromagnet's strength you can:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Only add turns",
+              "whyWrong": "Increasing current also works."
+            },
+            {
+              "id": "b",
+              "label": "Only increase current",
+              "whyWrong": "Adding turns also works."
+            },
+            {
+              "id": "c",
+              "label": "Add turns or increase current"
+            }
+          ],
+          "hint": "There is more than one way.",
+          "steps": [
+            "More turns and more current both increase the strength."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: like magnetic poles attract each other.",
+          "answer": "f",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Recall the pole law.",
+          "steps": [
+            "Like poles repel; unlike poles attract."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Order the field-line rule and pole law from a single magnet to two magnets.",
+          "answer": "l,o,p",
+          "data": {
+            "items": [
+              {
+                "id": "l",
+                "label": "A magnet has an N and an S pole"
+              },
+              {
+                "id": "o",
+                "label": "Field lines leave N and enter S outside it"
+              },
+              {
+                "id": "p",
+                "label": "Two magnets then attract or repel by the pole law"
+              }
+            ]
+          },
+          "hint": "One magnet first, then two.",
+          "steps": [
+            "Each magnet has poles, field lines leave N, then two magnets interact by the pole law."
+          ]
+        }
+      ]
+    }
+  ]
+}

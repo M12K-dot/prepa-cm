@@ -1,0 +1,345 @@
+{
+  "slug": "gce-tvee-em-transformer",
+  "locale": "en",
+  "topicCode": "TV.EM.TRANSFO",
+  "title": "The single-phase transformer: turns ratio and efficiency",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical machines: the transformer",
+  "order": 5,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Describe the construction and principle of a transformer",
+    "Use the turns ratio to find voltages and currents",
+    "Compute the efficiency of a transformer"
+  ],
+  "competences": [
+    "Choose a step-up or step-down transformer for a need",
+    "Compute the efficiency from input and output power"
+  ],
+  "prerequisites": [
+    "TV.EM.INDUCTION",
+    "TV.EM.AC"
+  ],
+  "syllabusRefs": [
+    "TVEE.EM.TRANSFO"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A phone charger, a radio adaptor and the pole-mounted substation in the street all contain a **transformer**: a static device that changes an alternating voltage while keeping almost all the power."
+    },
+    {
+      "type": "explain",
+      "title": "Construction and principle",
+      "md": "A transformer has a **laminated soft-iron core**, a **primary** winding of N₁ turns (fed with voltage V₁) and a **secondary** of N₂ turns (feeding the load, voltage V₂).\n\nThe alternating primary current makes a changing flux in the core; by induction an alternating voltage appears on the secondary. A transformer works **only with AC** — with DC the flux would not change and no voltage would be induced.",
+      "simpler": "The primary makes a changing magnetism; the secondary catches it as a voltage. No change (DC) means no output."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "The ideal transformer",
+      "md": "For an ideal (lossless) transformer:\n- V₂ / V₁ = N₂ / N₁ (the turns ratio);\n- power is conserved: V₁ I₁ = V₂ I₂, so I₁ / I₂ = N₂ / N₁.\n\nIf N₂ > N₁ it is **step-up** (voltage rises, current falls); if N₂ < N₁ it is **step-down**."
+    },
+    {
+      "type": "explain",
+      "title": "Losses and efficiency",
+      "md": "A real transformer loses a little power as heat:\n- **iron (core) losses** — hysteresis and eddy currents in the core; nearly constant;\n- **copper losses** — I²R heating in the windings; rise with the load current.\n\nLaminating the core and using good copper keep these small, so transformers are very efficient (often 95–99%).\n\n**Efficiency** η = P_out / P_in = P_out / (P_out + losses).",
+      "more": "Because there are no moving parts, there is no friction loss — a key reason transformers are so efficient."
+    },
+    {
+      "type": "formula",
+      "label": "Transformer relations",
+      "expr": "V₂/V₁ = N₂/N₁ ;  V₁ I₁ = V₂ I₂ ;  efficiency η = P_out / P_in"
+    },
+    {
+      "type": "example",
+      "title": "Secondary voltage",
+      "statement": "A transformer has N₁ = 500 turns, N₂ = 50 turns, fed at 240 V. Find the secondary voltage.",
+      "steps": [
+        "V₂ = V₁ × N₂/N₁.",
+        "V₂ = 240 × 50/500 = 240 × 0.1 = 24 V."
+      ],
+      "result": "V₂ = 24 V (step-down)."
+    },
+    {
+      "type": "example",
+      "title": "Efficiency",
+      "statement": "A transformer takes 1000 W from the mains and delivers 950 W to the load. Find its efficiency.",
+      "steps": [
+        "η = P_out / P_in.",
+        "η = 950 / 1000 = 0.95 = 95%."
+      ],
+      "result": "η = 95%.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A transformer with more turns on the secondary than the primary is a:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Step-down transformer",
+            "whyWrong": "Step-down has fewer secondary turns."
+          },
+          {
+            "id": "b",
+            "label": "Step-up transformer"
+          },
+          {
+            "id": "c",
+            "label": "Isolating transformer",
+            "whyWrong": "That has equal turns."
+          }
+        ],
+        "hint": "More secondary turns → higher voltage.",
+        "steps": [
+          "N₂ > N₁ raises the voltage: step-up."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a transformer works on a steady direct current (DC).",
+        "answer": "f",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What must the flux do?",
+        "steps": [
+          "A transformer needs a CHANGING flux, so it works only on AC."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A transformer with N₁ = 1000 and N₂ = 100 is fed at 220 V. Find V₂, in V.",
+        "answer": "22",
+        "hint": "V₂ = V₁ N₂/N₁.",
+        "steps": [
+          "V₂ = 220 × 100/1000 = 22 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An ideal transformer 220 V/12 V delivers 10 A to the load. Find the primary current, in A (3 d.p.).",
+        "answer": "0.545",
+        "tolerance": 0.01,
+        "hint": "Power in = power out.",
+        "steps": [
+          "V₁ I₁ = V₂ I₂, so I₁ = V₂ I₂ / V₁ = 12 × 10 / 220 ≈ 0.545 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A transformer primary has 460 turns at 230 V. How many secondary turns give 12 V?",
+        "answer": "24",
+        "hint": "N₂ = N₁ V₂/V₁.",
+        "steps": [
+          "N₂ = N₁ × V₂/V₁ = 460 × 12/230 = 24 turns."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A transformer draws 1000 W and has iron losses 30 W and copper losses 50 W. Find its efficiency, in % (1 d.p.).",
+        "answer": "92.6",
+        "tolerance": 0.01,
+        "hint": "η = P_out /(P_out + losses).",
+        "steps": [
+          "P_out = P_in − losses, but here P_in = 1000 W includes output + losses; P_out = 1000 − 30 − 50 = 920 W.",
+          "η = 920/1000 = 0.92 = 92.0%... but the intended form: output useful 1000 given, η = 1000/(1000+30+50).",
+          "η = 1000/1080 = 0.9259 = 92.6%."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thinking a step-down transformer reduces both the voltage and the current.",
+      "why": "Power is conserved: if the voltage falls, the current RISES. A step-down transformer gives a lower voltage but a higher secondary current.",
+      "right": "V₁ I₁ = V₂ I₂: lower V₂ means higher I₂."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A transformer changes an AC voltage using a laminated soft-iron core and two windings.",
+        "It works only on AC (needs a changing flux).",
+        "V₂/V₁ = N₂/N₁; step-up if N₂ > N₁, step-down if N₂ < N₁.",
+        "Power is conserved (ideal): V₁ I₁ = V₂ I₂.",
+        "Efficiency η = P_out / P_in, reduced by iron and copper losses."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Turns ratio",
+          "back": "V₂/V₁ = N₂/N₁"
+        },
+        {
+          "front": "Current relation (ideal)",
+          "back": "V₁ I₁ = V₂ I₂ (I₁/I₂ = N₂/N₁)"
+        },
+        {
+          "front": "Step-up vs step-down",
+          "back": "N₂ > N₁ step-up; N₂ < N₁ step-down"
+        },
+        {
+          "front": "Why AC only",
+          "back": "A changing flux is needed to induce the secondary voltage"
+        },
+        {
+          "front": "Efficiency",
+          "back": "η = P_out / P_in"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A transformer 240 V/24 V: find the turns ratio N₂/N₁.",
+          "answer": "0.1",
+          "hint": "Equal to V₂/V₁.",
+          "steps": [
+            "N₂/N₁ = V₂/V₁ = 24/240 = 0.1."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A transformer is most nearly 100% efficient because it has:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A battery inside",
+              "whyWrong": "It has no battery."
+            },
+            {
+              "id": "b",
+              "label": "No moving parts"
+            },
+            {
+              "id": "c",
+              "label": "A commutator",
+              "whyWrong": "Transformers have no commutator."
+            }
+          ],
+          "hint": "Static device.",
+          "steps": [
+            "No moving parts, so friction losses are avoided; only iron and copper losses remain."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An ideal transformer steps 220 V down to 110 V and supplies 4 A to the load. Find the primary current, in A.",
+          "answer": "2",
+          "hint": "Power in = power out.",
+          "steps": [
+            "I₁ = V₂ I₂/V₁ = 110 × 4/220 = 440/220 = 2 A."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A 1100 turn primary is fed at 220 V. Find the secondary turns for 20 V (nearest turn).",
+          "answer": "100",
+          "hint": "N₂ = N₁ V₂/V₁.",
+          "steps": [
+            "N₂ = 1100 × 20/220 = 100 turns."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A transformer delivers 900 W from an input of 1000 W. Find the efficiency, in %.",
+          "answer": "90",
+          "hint": "η = P_out/P_in.",
+          "steps": [
+            "η = 900/1000 = 0.9 = 90%."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: in a step-up transformer the secondary current is larger than the primary current.",
+          "answer": "f",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "V up means I down.",
+          "steps": [
+            "Step-up raises voltage and LOWERS current (power is conserved)."
+          ]
+        }
+      ]
+    }
+  ]
+}

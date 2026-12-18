@@ -1,0 +1,420 @@
+{
+  "slug": "gce-tvee-ec-diode-rectification",
+  "locale": "en",
+  "topicCode": "TV.EC.DIODES",
+  "title": "The semiconductor diode and rectification",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electronics: the diode",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Describe the action of a semiconductor diode (forward and reverse bias)",
+    "Explain half-wave and full-wave rectification",
+    "Use the idea of a forward voltage drop"
+  ],
+  "competences": [
+    "Decide whether a diode conducts in a given circuit",
+    "Explain how AC is changed to DC in a power supply"
+  ],
+  "prerequisites": [
+    "TV.ES.MATERIALS"
+  ],
+  "syllabusRefs": [
+    "TVEE.EC.DIODES"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A phone charger takes 230 V AC from the wall and gives smooth DC to the phone. The first job inside it — turning AC into DC — is done by **diodes**. A diode is a one-way valve for current."
+    },
+    {
+      "type": "explain",
+      "title": "The diode as a one-way valve",
+      "md": "A **semiconductor diode** lets current pass in **one direction only**.\n- **Forward bias** (anode positive): the diode **conducts**, with a small forward voltage drop of about **0.7 V** for silicon.\n- **Reverse bias** (anode negative): the diode **blocks** the current (almost none flows).\n\nThe arrow on the diode symbol points the way the (conventional) current can flow.",
+      "simpler": "Push current the way the arrow points and it flows; push it the other way and it is blocked."
+    },
+    {
+      "type": "explain",
+      "title": "Rectification",
+      "md": "**Rectification** changes AC into DC using diodes.\n- **Half-wave**: a single diode passes only the half-cycles of one polarity; the other half is blocked. The output is bumpy DC, present only half the time.\n- **Full-wave**: four diodes in a **bridge** (or a centre-tapped circuit) flip the negative half-cycles up, so DC is produced for the whole cycle — smoother and more efficient.",
+      "more": "A smoothing capacitor after the rectifier fills the gaps to give nearly steady DC."
+    },
+    {
+      "type": "formula",
+      "label": "Silicon diode (conducting)",
+      "expr": "V_out ≈ V_in − 0.7 V  (forward drop of a silicon diode)"
+    },
+    {
+      "type": "example",
+      "title": "Does it conduct?",
+      "statement": "A silicon diode has its anode at +5 V and cathode at 0 V. Does it conduct, and what is the forward drop?",
+      "steps": [
+        "Anode is positive relative to the cathode → forward bias.",
+        "A forward-biased silicon diode conducts with about 0.7 V across it."
+      ],
+      "result": "Yes, it conducts; drop ≈ 0.7 V."
+    },
+    {
+      "type": "example",
+      "title": "Voltage across a resistor",
+      "statement": "A silicon diode in series with a resistor is forward biased from a 5 V supply. Estimate the voltage across the resistor.",
+      "steps": [
+        "The diode drops about 0.7 V when conducting.",
+        "V_resistor ≈ 5 − 0.7 = 4.3 V."
+      ],
+      "result": "≈ 4.3 V.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A diode allows current to flow:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "In both directions",
+            "whyWrong": "That would make it a plain conductor."
+          },
+          {
+            "id": "b",
+            "label": "In one direction only"
+          },
+          {
+            "id": "c",
+            "label": "In no direction",
+            "whyWrong": "It conducts when forward biased."
+          }
+        ],
+        "hint": "One-way valve.",
+        "steps": [
+          "A diode conducts in one direction only."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a reverse-biased diode blocks the current.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Which bias blocks?",
+        "steps": [
+          "In reverse bias almost no current flows."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A silicon diode conducts in series with a resistor on a 12 V supply. Estimate the resistor voltage, in V.",
+        "answer": "11.3",
+        "tolerance": 0.01,
+        "hint": "Subtract the 0.7 V forward drop.",
+        "steps": [
+          "V_R ≈ 12 − 0.7 = 11.3 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Half-wave rectification uses:",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "One diode"
+          },
+          {
+            "id": "b",
+            "label": "Four diodes",
+            "whyWrong": "That is a full-wave bridge."
+          },
+          {
+            "id": "c",
+            "label": "No diode",
+            "whyWrong": "Rectification needs at least one diode."
+          }
+        ],
+        "hint": "The simplest rectifier.",
+        "steps": [
+          "A single diode passes one half of each cycle."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Compared with half-wave, full-wave rectification gives:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Less smooth DC",
+            "whyWrong": "Full-wave is smoother."
+          },
+          {
+            "id": "b",
+            "label": "Smoother and more efficient DC"
+          },
+          {
+            "id": "c",
+            "label": "AC output",
+            "whyWrong": "The output is DC."
+          }
+        ],
+        "hint": "Uses both halves of the cycle.",
+        "steps": [
+          "Full-wave uses both halves of the cycle, giving smoother, more efficient DC."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "True or false: a smoothing capacitor is added after a rectifier to make the DC steadier.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What fills the ripple gaps?",
+        "steps": [
+          "The capacitor stores charge and fills the gaps between pulses."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Assuming a conducting silicon diode has no voltage across it.",
+      "why": "A conducting silicon diode keeps a forward drop of about 0.7 V; it is not a perfect short circuit.",
+      "right": "V across a conducting silicon diode ≈ 0.7 V."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A diode conducts in one direction only (forward bias), blocks the other (reverse bias).",
+        "A conducting silicon diode drops about 0.7 V.",
+        "Rectification turns AC into DC.",
+        "Half-wave: one diode, one half-cycle used; full-wave: four-diode bridge, both halves used.",
+        "A smoothing capacitor makes the DC steadier."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Diode (basic action)",
+          "back": "Conducts one way (forward), blocks the other (reverse)"
+        },
+        {
+          "front": "Silicon forward drop",
+          "back": "About 0.7 V when conducting"
+        },
+        {
+          "front": "Rectification",
+          "back": "Changing AC into DC with diodes"
+        },
+        {
+          "front": "Half-wave vs full-wave",
+          "back": "1 diode / one half-cycle vs 4-diode bridge / both halves"
+        },
+        {
+          "front": "Smoothing capacitor",
+          "back": "Fills the ripple gaps to steady the DC"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "When a silicon diode is forward biased it:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Conducts"
+            },
+            {
+              "id": "b",
+              "label": "Blocks current",
+              "whyWrong": "That is reverse bias."
+            },
+            {
+              "id": "c",
+              "label": "Stores charge",
+              "whyWrong": "That is a capacitor."
+            }
+          ],
+          "hint": "Anode positive.",
+          "steps": [
+            "Forward bias makes the diode conduct."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A silicon diode conducts from a 9 V supply in series with a resistor. Estimate the resistor voltage, in V.",
+          "answer": "8.3",
+          "tolerance": 0.01,
+          "hint": "Subtract 0.7 V.",
+          "steps": [
+            "V_R ≈ 9 − 0.7 = 8.3 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Changing AC to DC is called:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Amplification",
+              "whyWrong": "That increases a signal."
+            },
+            {
+              "id": "b",
+              "label": "Induction",
+              "whyWrong": "That is EMF from changing flux."
+            },
+            {
+              "id": "c",
+              "label": "Rectification"
+            }
+          ],
+          "hint": "Done by diodes.",
+          "steps": [
+            "This process is rectification."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a full-wave bridge rectifier uses four diodes.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Count the diodes in a bridge.",
+          "steps": [
+            "The bridge has four diodes."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "In reverse bias, the current through an ideal diode is:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Almost zero"
+            },
+            {
+              "id": "b",
+              "label": "Maximum",
+              "whyWrong": "Maximum current is forward bias."
+            },
+            {
+              "id": "c",
+              "label": "Equal to forward",
+              "whyWrong": "Reverse current is far smaller."
+            }
+          ],
+          "hint": "Blocked direction.",
+          "steps": [
+            "An ideal reverse-biased diode blocks current (≈ 0)."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: half-wave rectification wastes one half of each AC cycle.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "How many halves are used?",
+          "steps": [
+            "The blocked half-cycle delivers no output."
+          ]
+        }
+      ]
+    }
+  ]
+}

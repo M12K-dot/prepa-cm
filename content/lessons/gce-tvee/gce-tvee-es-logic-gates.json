@@ -1,0 +1,367 @@
+{
+  "slug": "gce-tvee-es-logic-gates",
+  "locale": "en",
+  "topicCode": "TV.ES.LOGIC",
+  "title": "Digital logic gates: AND, OR and NOT",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical science: digital logic",
+  "order": 5,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "State the function of the AND, OR and NOT gates",
+    "Complete the truth table of each basic gate",
+    "Find the output of a simple combination of gates"
+  ],
+  "competences": [
+    "Read and build a truth table",
+    "Predict the output of a simple logic circuit"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.ES.LOGIC"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Inside every calculator, phone and computer, decisions are made by tiny switches called **logic gates**. Each gate takes inputs that are either **1** (on/high) or **0** (off/low) and gives one output. This lesson covers the three basic gates: **AND**, **OR** and **NOT**."
+    },
+    {
+      "type": "explain",
+      "title": "The three basic gates",
+      "md": "- **AND gate**: output is **1 only when all inputs are 1**. (Like two switches in series.)\n- **OR gate**: output is **1 when at least one input is 1**; it is 0 only when all inputs are 0. (Like two switches in parallel.)\n- **NOT gate** (inverter): one input, one output; it **inverts** — input 1 gives output 0, input 0 gives output 1.",
+      "simpler": "AND = 'both'. OR = 'at least one'. NOT = 'the opposite'."
+    },
+    {
+      "type": "explain",
+      "title": "Truth tables",
+      "md": "A **truth table** lists the output for every possible set of inputs. For two inputs A and B:\n\nAND: 0,0→0 | 0,1→0 | 1,0→0 | 1,1→1.\n\nOR: 0,0→0 | 0,1→1 | 1,0→1 | 1,1→1.\n\nNOT (one input A): 0→1 | 1→0.",
+      "more": "Gates can be combined. For example, A AND (NOT B): first invert B, then AND with A. This output is 1 only when A = 1 and B = 0."
+    },
+    {
+      "type": "definition",
+      "term": "Logic gate",
+      "md": "An electronic circuit that takes one or more binary inputs (0 or 1) and produces a single binary output according to a fixed rule (AND, OR, NOT, …)."
+    },
+    {
+      "type": "example",
+      "title": "AND truth table",
+      "statement": "Give the output of an AND gate for the inputs (1,0) and (1,1).",
+      "steps": [
+        "AND is 1 only when all inputs are 1.",
+        "(1,0): not all 1 → output 0.",
+        "(1,1): all 1 → output 1."
+      ],
+      "result": "0 and 1."
+    },
+    {
+      "type": "example",
+      "title": "A combination gate",
+      "statement": "Find the output of A AND (NOT B) when A = 1 and B = 0.",
+      "steps": [
+        "NOT B = NOT 0 = 1.",
+        "A AND (NOT B) = 1 AND 1 = 1."
+      ],
+      "result": "Output = 1.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "An AND gate gives output 1 when:",
+        "answer": "c",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Any input is 1",
+            "whyWrong": "That describes the OR gate."
+          },
+          {
+            "id": "b",
+            "label": "All inputs are 0",
+            "whyWrong": "Then the output is 0."
+          },
+          {
+            "id": "c",
+            "label": "All inputs are 1"
+          }
+        ],
+        "hint": "AND means 'both'.",
+        "steps": [
+          "AND needs all inputs to be 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: an OR gate gives output 0 only when all its inputs are 0.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "When is OR off?",
+        "steps": [
+          "OR is 1 if any input is 1, so it is 0 only when every input is 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "An AND gate has both inputs equal to 1. What is the output (0 or 1)?",
+        "answer": "1",
+        "hint": "AND of 1 and 1.",
+        "steps": [
+          "All inputs 1 → AND output is 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An OR gate has both inputs equal to 0. What is the output (0 or 1)?",
+        "answer": "0",
+        "hint": "OR is 0 only when all inputs are 0.",
+        "steps": [
+          "All inputs 0 → OR output is 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complete: an AND gate outputs 1 only when [1] inputs are 1; a NOT gate [2] its input.",
+        "answer": "[\"both\",\"inverts\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "both",
+                "all"
+              ]
+            },
+            {
+              "accept": [
+                "inverts",
+                "reverses",
+                "negates"
+              ]
+            }
+          ]
+        },
+        "hint": "AND = both; NOT = opposite.",
+        "steps": [
+          "AND: both (all) inputs 1.",
+          "NOT: inverts (reverses) the input."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A NOT gate has input 1. What is its output (0 or 1)?",
+        "answer": "0",
+        "hint": "NOT reverses the input.",
+        "steps": [
+          "NOT inverts: input 1 → output 0."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Giving an OR gate output 1 only when both inputs are 1.",
+      "why": "That is the AND gate. The OR gate outputs 1 when at least one input is 1.",
+      "right": "OR: output is 1 if any input is 1; 0 only when all inputs are 0."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Inputs and outputs are binary: 0 or 1.",
+        "AND: output 1 only when all inputs are 1.",
+        "OR: output 1 when at least one input is 1.",
+        "NOT: inverts its single input (1↔0).",
+        "A truth table lists the output for every input combination."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "AND gate",
+          "back": "Output 1 only when all inputs are 1"
+        },
+        {
+          "front": "OR gate",
+          "back": "Output 1 when at least one input is 1"
+        },
+        {
+          "front": "NOT gate",
+          "back": "Inverts the input: 1→0, 0→1"
+        },
+        {
+          "front": "Truth table",
+          "back": "Lists the output for every input combination"
+        },
+        {
+          "front": "OR output 0 when…",
+          "back": "…all inputs are 0"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which gate has only one input?",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "AND",
+              "whyWrong": "AND has two or more inputs."
+            },
+            {
+              "id": "b",
+              "label": "OR",
+              "whyWrong": "OR has two or more inputs."
+            },
+            {
+              "id": "c",
+              "label": "NOT"
+            }
+          ],
+          "hint": "The inverter.",
+          "steps": [
+            "The NOT gate (inverter) has a single input."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "AND gate, inputs 0 and 1. Output (0 or 1)?",
+          "answer": "0",
+          "hint": "AND needs both 1.",
+          "steps": [
+            "Not all inputs are 1, so AND gives 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "OR gate, inputs 0 and 1. Output (0 or 1)?",
+          "answer": "1",
+          "hint": "OR needs at least one 1.",
+          "steps": [
+            "At least one input is 1, so OR gives 1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a NOT gate changes an input of 0 into an output of 1.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "NOT reverses.",
+          "steps": [
+            "NOT inverts: 0 → 1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Output of A AND (NOT B) when A = 1 and B = 1 (give 0 or 1).",
+          "answer": "0",
+          "hint": "Invert B first.",
+          "steps": [
+            "NOT B = 0; 1 AND 0 = 0."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A circuit must switch on only when both switch A and switch B are closed. Which gate models it?",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "AND"
+            },
+            {
+              "id": "b",
+              "label": "OR",
+              "whyWrong": "OR would switch on with only one closed."
+            },
+            {
+              "id": "c",
+              "label": "NOT",
+              "whyWrong": "NOT has one input and inverts."
+            }
+          ],
+          "hint": "'Both … and …'.",
+          "steps": [
+            "Both conditions needed → AND."
+          ]
+        }
+      ]
+    }
+  ]
+}

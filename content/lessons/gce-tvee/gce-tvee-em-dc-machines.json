@@ -1,0 +1,458 @@
+{
+  "slug": "gce-tvee-em-dc-machines",
+  "locale": "en",
+  "topicCode": "TV.EM.DC",
+  "title": "DC machines: the motor and the generator",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical machines: DC machines",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Describe the parts and action of a simple DC motor",
+    "Describe how a DC generator (dynamo) produces current",
+    "Compare the energy conversions in a motor and a generator"
+  ],
+  "competences": [
+    "Explain the role of the commutator and brushes",
+    "Relate a DC machine to the motor effect or to induction"
+  ],
+  "prerequisites": [
+    "TV.EM.MAGNET",
+    "TV.EM.INDUCTION"
+  ],
+  "syllabusRefs": [
+    "TVEE.EM.DC"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "The starter of a car and the dynamo on a bicycle are **DC machines**. A **motor** turns electrical energy into movement; a **generator** does the opposite. Both use a coil, a magnetic field and a commutator."
+    },
+    {
+      "type": "explain",
+      "title": "The DC motor",
+      "md": "A DC motor has a **coil (armature)** between the poles of a magnet, fed with current through a **commutator** (a split ring) and **brushes**.\n\nBy the motor effect, the two sides of the coil feel opposite forces, forming a turning **couple**. The commutator **reverses the current every half-turn**, so the couple always turns the coil the same way.\n\n**Energy change: electrical → mechanical (+ heat).**",
+      "simpler": "Current + magnet = push on the coil. The split ring flips the current twice a turn so the push never reverses."
+    },
+    {
+      "type": "explain",
+      "title": "The DC generator (dynamo)",
+      "md": "A **generator** is built like a motor but driven mechanically. When the coil is rotated in the field, the flux through it changes, so by Faraday's law an **EMF is induced** and a current flows in the external circuit.\n\nWith a commutator the output is **direct current (DC)**; with slip rings it is alternating current (AC).\n\n**Energy change: mechanical → electrical.**",
+      "more": "The same machine can often run as a motor or a generator — only the energy direction changes."
+    },
+    {
+      "type": "example",
+      "title": "Motor or generator?",
+      "statement": "A bicycle dynamo lights a lamp while you pedal. Is it a motor or a generator, and what is the energy change?",
+      "steps": [
+        "You supply movement (pedalling) and get electricity out.",
+        "Mechanical → electrical means it is a generator."
+      ],
+      "result": "A generator; mechanical energy → electrical energy."
+    },
+    {
+      "type": "example",
+      "title": "Role of the commutator",
+      "statement": "Why does a simple DC motor need a commutator?",
+      "steps": [
+        "After a half-turn the coil's sides swap places in the field.",
+        "Without reversing the current, the couple would reverse and the coil would just oscillate.",
+        "The commutator reverses the current each half-turn so the turning effect stays in one direction."
+      ],
+      "result": "To keep the coil turning the same way.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A DC motor converts:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Mechanical to electrical",
+            "whyWrong": "That is a generator."
+          },
+          {
+            "id": "b",
+            "label": "Electrical to mechanical"
+          },
+          {
+            "id": "c",
+            "label": "Heat to light",
+            "whyWrong": "That is not the main motor action."
+          }
+        ],
+        "hint": "What does a motor produce?",
+        "steps": [
+          "Motor: electrical energy → mechanical (movement)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a DC generator uses electromagnetic induction.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What produces its EMF?",
+        "steps": [
+          "Rotating the coil changes the flux, inducing an EMF (Faraday's law)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The part that reverses the current each half-turn in a DC motor is the:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Armature",
+            "whyWrong": "The armature is the rotating coil."
+          },
+          {
+            "id": "b",
+            "label": "Commutator"
+          },
+          {
+            "id": "c",
+            "label": "Magnet",
+            "whyWrong": "The magnet supplies the field."
+          }
+        ],
+        "hint": "Split ring.",
+        "steps": [
+          "The split-ring commutator reverses the current direction twice per revolution."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each machine to its energy conversion.",
+        "answer": "{\"a\":\"y\",\"b\":\"x\"}",
+        "data": {
+          "left": [
+            {
+              "id": "a",
+              "label": "DC motor"
+            },
+            {
+              "id": "b",
+              "label": "DC generator"
+            }
+          ],
+          "right": [
+            {
+              "id": "x",
+              "label": "Mechanical → electrical"
+            },
+            {
+              "id": "y",
+              "label": "Electrical → mechanical"
+            }
+          ]
+        },
+        "hint": "Motor moves; generator powers.",
+        "steps": [
+          "Motor: electrical → mechanical.",
+          "Generator: mechanical → electrical."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Order the action of a DC motor from supply to motion.",
+        "answer": "s,f,c,t",
+        "data": {
+          "items": [
+            {
+              "id": "s",
+              "label": "Current enters the coil through brushes and commutator"
+            },
+            {
+              "id": "f",
+              "label": "The two sides of the coil feel opposite forces"
+            },
+            {
+              "id": "c",
+              "label": "The commutator reverses the current every half-turn"
+            },
+            {
+              "id": "t",
+              "label": "The coil keeps turning the same way"
+            }
+          ]
+        },
+        "hint": "Supply, force, reversal, rotation.",
+        "steps": [
+          "Current enters via brushes/commutator, the coil feels forces, the commutator reverses current each half-turn, the coil keeps turning."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "True or false: replacing the commutator of a simple generator with slip rings gives an AC output instead of DC.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Commutator → DC; slip rings → ?",
+        "steps": [
+          "Slip rings do not reverse the connection, so the output alternates (AC)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying a generator converts electrical energy into movement.",
+      "why": "That is a motor. A generator is driven mechanically and converts movement INTO electricity.",
+      "right": "Generator: mechanical → electrical; motor: electrical → mechanical."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A DC motor converts electrical energy to mechanical energy (motor effect).",
+        "A DC generator converts mechanical energy to electrical energy (induction).",
+        "Commutator + brushes feed/collect current and reverse it each half-turn.",
+        "Commutator → DC output; slip rings → AC output.",
+        "The same machine can act as motor or generator."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "DC motor energy change",
+          "back": "Electrical → mechanical"
+        },
+        {
+          "front": "DC generator energy change",
+          "back": "Mechanical → electrical"
+        },
+        {
+          "front": "Job of the commutator",
+          "back": "Reverses current each half-turn (gives DC / keeps motor turning)"
+        },
+        {
+          "front": "Principle behind the motor",
+          "back": "The motor effect, F = BIL"
+        },
+        {
+          "front": "Principle behind the generator",
+          "back": "Electromagnetic induction (Faraday's law)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A DC generator converts:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Mechanical to electrical"
+            },
+            {
+              "id": "b",
+              "label": "Electrical to mechanical",
+              "whyWrong": "That is a motor."
+            },
+            {
+              "id": "c",
+              "label": "Chemical to electrical",
+              "whyWrong": "That is a cell/battery."
+            }
+          ],
+          "hint": "Driven by movement.",
+          "steps": [
+            "Generator: mechanical → electrical."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Brushes in a DC machine:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Create the magnetic field",
+              "whyWrong": "The magnet does that."
+            },
+            {
+              "id": "b",
+              "label": "Store charge",
+              "whyWrong": "They do not store charge."
+            },
+            {
+              "id": "c",
+              "label": "Carry current to/from the rotating coil"
+            }
+          ],
+          "hint": "They touch the commutator.",
+          "steps": [
+            "Brushes press on the commutator to carry current to/from the rotating coil."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: a DC motor works because a current in a magnetic field feels a force.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "F = BIL.",
+          "steps": [
+            "That is the motor effect."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "To keep a simple DC motor turning one way, the current in the coil must be:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Kept constant in direction",
+              "whyWrong": "Then the couple would reverse."
+            },
+            {
+              "id": "b",
+              "label": "Reversed every half-turn"
+            },
+            {
+              "id": "c",
+              "label": "Switched off each turn",
+              "whyWrong": "That would stop the drive."
+            }
+          ],
+          "hint": "Role of the commutator.",
+          "steps": [
+            "The commutator reverses it each half-turn."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: a generator needs the flux through its coil to change.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Induction requirement.",
+          "steps": [
+            "Rotation changes the flux and induces the EMF."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Which output does a DC generator give if its commutator is kept (not replaced by slip rings)?",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Direct current (DC)"
+            },
+            {
+              "id": "b",
+              "label": "Alternating current (AC)",
+              "whyWrong": "Slip rings would give AC."
+            },
+            {
+              "id": "c",
+              "label": "No current",
+              "whyWrong": "It does produce current."
+            }
+          ],
+          "hint": "Commutator → ?",
+          "steps": [
+            "The commutator rectifies the output to DC."
+          ]
+        }
+      ]
+    }
+  ]
+}

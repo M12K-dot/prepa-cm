@@ -1,0 +1,364 @@
+{
+  "slug": "gce-tvee-bc-concrete",
+  "locale": "en",
+  "topicCode": "TV.BC.CONCRETE",
+  "title": "Concrete and reinforced concrete",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Building construction: concrete",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Name the constituents of concrete and the role of each",
+    "Use nominal mix ratios (e.g. 1:2:4) to find quantities",
+    "Explain why concrete is reinforced with steel"
+  ],
+  "competences": [
+    "Batch a nominal concrete mix by volume",
+    "Decide where reinforcement is needed in a member"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.BC.CONCRETE"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "From the foundations of a house in Bafoussam to a bridge over the Wouri, **concrete** is everywhere on a building site. This lesson covers what concrete is made of, how to batch a mix, and why steel is added to make **reinforced concrete**."
+    },
+    {
+      "type": "explain",
+      "title": "What concrete is made of",
+      "md": "Concrete is a mix of:\n- **cement** (the binder),\n- **fine aggregate** (sand),\n- **coarse aggregate** (gravel/crushed stone),\n- **water** (reacts with the cement to harden it).\n\nThe water lets the cement **hydrate** (set). Too much water weakens the concrete; the **water–cement ratio** controls strength.",
+      "simpler": "Cement is the glue, sand and gravel are the filler, and water makes the glue set."
+    },
+    {
+      "type": "explain",
+      "title": "Mix ratios and reinforcement",
+      "md": "Concrete is **batched by volume** using nominal ratios of cement : sand : aggregate, such as:\n- **1 : 2 : 4** — general reinforced work;\n- **1 : 3 : 6** — mass concrete / blinding.\n\nConcrete is **strong in compression but weak in tension**. **Steel bars (reinforcement)** are placed where the member is stretched (the tension zone), because steel is strong in tension. The result is **reinforced concrete**.",
+      "more": "In a simply-supported beam the bottom is in tension, so the main steel goes near the bottom."
+    },
+    {
+      "type": "formula",
+      "label": "Share of one part in a mix",
+      "expr": "fraction of a part = part / (sum of all parts)"
+    },
+    {
+      "type": "example",
+      "title": "Parts in a 1:2:4 mix",
+      "statement": "A concrete mix is 1 : 2 : 4 (cement : sand : aggregate). What fraction of the dry mix is cement?",
+      "steps": [
+        "Total parts = 1 + 2 + 4 = 7.",
+        "Cement fraction = 1/7."
+      ],
+      "result": "1/7 of the dry volume is cement."
+    },
+    {
+      "type": "example",
+      "title": "Water–cement ratio",
+      "statement": "A mix uses 50 kg of cement with a water–cement ratio of 0.5. How much water is needed?",
+      "steps": [
+        "Water = w/c ratio × mass of cement.",
+        "Water = 0.5 × 50 = 25 kg (≈ 25 litres)."
+      ],
+      "result": "25 kg (about 25 litres) of water.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In concrete, the binder is:",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Cement"
+          },
+          {
+            "id": "b",
+            "label": "Sand",
+            "whyWrong": "Sand is the fine aggregate (filler)."
+          },
+          {
+            "id": "c",
+            "label": "Gravel",
+            "whyWrong": "Gravel is the coarse aggregate (filler)."
+          }
+        ],
+        "hint": "The 'glue'.",
+        "steps": [
+          "Cement binds the aggregates together when it hydrates."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: concrete is strong in compression but weak in tension.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Why add steel?",
+        "steps": [
+          "This is why steel reinforcement is added in tension zones."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 1 : 2 : 4 mix uses 2 buckets of cement. How many buckets of coarse aggregate are needed?",
+        "answer": "8",
+        "hint": "Aggregate is 4 parts to 1 of cement.",
+        "steps": [
+          "Aggregate : cement = 4 : 1, so 2 × 4 = 8 buckets."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 1 : 3 : 6 mix has how many total parts?",
+        "answer": "10",
+        "hint": "Add the three numbers.",
+        "steps": [
+          "Total = 1 + 3 + 6 = 10 parts."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For 1 : 2 : 4 concrete using 3 bags of cement, how many parts of sand (in bags-equivalent) are needed?",
+        "answer": "6",
+        "hint": "Sand is 2 parts to 1 of cement.",
+        "steps": [
+          "Sand : cement = 2 : 1, so 3 × 2 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "In a simply-supported beam carrying a load, the main steel reinforcement is placed near the:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Top (compression zone)",
+            "whyWrong": "The top is in compression, where concrete is already strong."
+          },
+          {
+            "id": "b",
+            "label": "Bottom (tension zone)"
+          },
+          {
+            "id": "c",
+            "label": "Centre only",
+            "whyWrong": "Main steel follows the tension zone, not the neutral centre."
+          }
+        ],
+        "hint": "Where is the beam stretched?",
+        "steps": [
+          "The bottom of such a beam is in tension, so steel goes there."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding extra water to make concrete easier to place, assuming it stays as strong.",
+      "why": "Too much water raises the water–cement ratio and weakens the hardened concrete.",
+      "right": "Keep the water–cement ratio low; improve workability by other means, not by flooding the mix."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Concrete = cement + sand + coarse aggregate + water.",
+        "Water hydrates the cement; too much water weakens the concrete.",
+        "Nominal mixes are by volume, e.g. 1:2:4 (general RC) or 1:3:6 (mass concrete).",
+        "Concrete is strong in compression, weak in tension.",
+        "Steel reinforcement is placed in the tension zone to make reinforced concrete."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Constituents of concrete",
+          "back": "Cement, sand, coarse aggregate, water"
+        },
+        {
+          "front": "Role of water",
+          "back": "Hydrates the cement so it sets"
+        },
+        {
+          "front": "Example mix ratios",
+          "back": "1:2:4 (RC work), 1:3:6 (mass concrete)"
+        },
+        {
+          "front": "Concrete strength",
+          "back": "Strong in compression, weak in tension"
+        },
+        {
+          "front": "Why reinforce with steel",
+          "back": "Steel is strong in tension, placed in the tension zone"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is the coarse aggregate in concrete?",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Cement",
+              "whyWrong": "Cement is the binder."
+            },
+            {
+              "id": "b",
+              "label": "Sand",
+              "whyWrong": "Sand is the fine aggregate."
+            },
+            {
+              "id": "c",
+              "label": "Gravel"
+            }
+          ],
+          "hint": "The large stones.",
+          "steps": [
+            "Gravel/crushed stone is the coarse aggregate."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A 1 : 2 : 4 mix has how many total parts?",
+          "answer": "7",
+          "hint": "Add them.",
+          "steps": [
+            "1 + 2 + 4 = 7."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Using the 1 : 2 : 4 mix with 4 buckets of cement, how many buckets of sand?",
+          "answer": "8",
+          "hint": "Sand is 2 parts per 1 of cement.",
+          "steps": [
+            "Sand = 2 × cement = 2 × 4 = 8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: increasing the water–cement ratio generally weakens hardened concrete.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Too much water?",
+          "steps": [
+            "More water reduces strength."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A mix needs 40 kg of cement at a water–cement ratio of 0.5. Find the water, in kg.",
+          "answer": "20",
+          "hint": "w = (w/c) × cement.",
+          "steps": [
+            "Water = 0.5 × 40 = 20 kg."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Steel is added to concrete mainly to carry:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Compression",
+              "whyWrong": "Concrete already resists compression well."
+            },
+            {
+              "id": "b",
+              "label": "Tension"
+            },
+            {
+              "id": "c",
+              "label": "Heat",
+              "whyWrong": "Reinforcement is for tension, not heat."
+            }
+          ],
+          "hint": "Concrete's weakness.",
+          "steps": [
+            "Steel resists tension, which concrete cannot."
+          ]
+        }
+      ]
+    }
+  ]
+}

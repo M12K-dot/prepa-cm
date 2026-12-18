@@ -1,0 +1,373 @@
+{
+  "slug": "gce-tvee-em-force-on-conductor",
+  "locale": "en",
+  "topicCode": "TV.EM.MAGNET",
+  "title": "The motor effect: force on a current-carrying conductor",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical machines: electromagnetism",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "State the motor effect and use F = B I L",
+    "Apply Fleming's left-hand rule to find the direction of the force",
+    "Explain how this force turns an electric motor"
+  ],
+  "competences": [
+    "Compute the force on a conductor in a magnetic field",
+    "Predict the direction of motion in a motor"
+  ],
+  "prerequisites": [
+    "TV.ES.MAGNETISM"
+  ],
+  "syllabusRefs": [
+    "TVEE.EM.MAGNET"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A fan, a water pump and an electric drill all turn because a **current in a magnetic field feels a force**. This is the **motor effect**, the basis of every electric motor. Here we measure that force and find its direction."
+    },
+    {
+      "type": "explain",
+      "title": "The motor effect",
+      "md": "When a conductor carrying a current *I* lies in a magnetic field *B* (at right angles), it experiences a **force** *F*:\n\nF = B I L\n\nwhere B is the magnetic flux density (tesla, T), I the current (A) and L the length of conductor in the field (m). The force is largest when the conductor is perpendicular to the field and zero when it is parallel.",
+      "simpler": "A current sitting across a magnetic field gets pushed sideways. More field, more current or more wire in the field = bigger push."
+    },
+    {
+      "type": "explain",
+      "title": "Size of the force and its direction",
+      "md": "The size of the force follows F = B I L, so it grows with a stronger field, a larger current or a greater length of conductor in the field. **Reversing the current (or the field) reverses the direction** of the force.\n\nTo find the direction we use **Fleming's left-hand rule**.",
+      "simpler": "Bigger field, current or wire-length → bigger push. Flip the current and the push flips too."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Fleming's left-hand rule",
+      "md": "Hold the thumb, first finger and second finger of the **left hand** at right angles:\n- **F**irst finger → **F**ield (N to S),\n- se**C**ond finger → **C**urrent,\n- **Th**umb → **Th**rust (force/motion).\n\nIt gives the direction of the force on the conductor."
+    },
+    {
+      "type": "formula",
+      "label": "Force on a conductor",
+      "expr": "F = B I L"
+    },
+    {
+      "type": "example",
+      "title": "Force on a wire",
+      "statement": "A wire of length 0.2 m carries 4 A at right angles to a field of 0.5 T. Find the force.",
+      "steps": [
+        "F = B I L.",
+        "F = 0.5 × 4 × 0.2 = 0.4 N."
+      ],
+      "result": "F = 0.4 N."
+    },
+    {
+      "type": "example",
+      "title": "Why a motor turns",
+      "statement": "A coil carries current in a magnetic field. Why does it rotate?",
+      "steps": [
+        "One side of the coil feels an upward force, the other a downward force (currents are opposite).",
+        "This pair of opposite forces forms a couple (turning effect).",
+        "The couple makes the coil spin; the commutator reverses the current each half-turn to keep it turning."
+      ],
+      "result": "Opposite forces on the two sides create a turning couple.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The force on a current-carrying conductor is greatest when the conductor is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Parallel to the field",
+            "whyWrong": "Then the force is zero."
+          },
+          {
+            "id": "b",
+            "label": "At right angles to the field"
+          },
+          {
+            "id": "c",
+            "label": "Outside the field",
+            "whyWrong": "No field means no force."
+          }
+        ],
+        "hint": "When is F = BIL largest?",
+        "steps": [
+          "F = BIL holds when the conductor is at right angles to the field; parallel gives zero force."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: Fleming's left-hand rule gives the direction of the force on the conductor.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Left hand = motor.",
+        "steps": [
+          "The left-hand rule is for the motor effect (force); the right-hand rule is for induction."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A 0.5 m conductor carries 5 A across a 0.2 T field. Find the force, in N.",
+        "answer": "0.5",
+        "hint": "F = BIL.",
+        "steps": [
+          "F = B I L = 0.2 × 5 × 0.5 = 0.5 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A wire feels a force of 0.6 N when 3 A flows in a 0.4 T field. Find the length in the field, in m.",
+        "answer": "0.5",
+        "hint": "Rearrange F = BIL for L.",
+        "steps": [
+          "L = F /(B I) = 0.6 /(0.4 × 3) = 0.6/1.2 = 0.5 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 0.1 m conductor carries 2 A across a 1.5 T field. Find the force, in N.",
+        "answer": "0.3",
+        "hint": "F = BIL.",
+        "steps": [
+          "F = 1.5 × 2 × 0.1 = 0.3 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "In Fleming's left-hand rule, the second finger represents:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The field",
+            "whyWrong": "That is the first finger."
+          },
+          {
+            "id": "b",
+            "label": "The current"
+          },
+          {
+            "id": "c",
+            "label": "The force",
+            "whyWrong": "That is the thumb."
+          }
+        ],
+        "hint": "seCond = Current.",
+        "steps": [
+          "Thumb = thrust, First finger = field, seCond finger = current."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the right hand for the force on a motor conductor.",
+      "why": "The right-hand rules are for induced current/EMF (generators). The force on a current (motor effect) uses the LEFT hand.",
+      "right": "Motor effect → Fleming's left-hand rule."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A current in a magnetic field feels a force (motor effect).",
+        "F = B I L, with B in tesla, I in amps, L in metres.",
+        "Force is maximum at right angles, zero when parallel to the field.",
+        "Fleming's left-hand rule: First=Field, seCond=Current, Thumb=Thrust.",
+        "Opposite forces on a coil's two sides make a motor turn."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Force on a conductor",
+          "back": "F = B I L"
+        },
+        {
+          "front": "Unit of B",
+          "back": "The tesla (T)"
+        },
+        {
+          "front": "Fleming's left-hand rule",
+          "back": "First=Field, seCond=Current, Thumb=Thrust"
+        },
+        {
+          "front": "When is the force zero?",
+          "back": "When the conductor is parallel to the field"
+        },
+        {
+          "front": "Which hand for the motor effect?",
+          "back": "The left hand"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "B = 0.4 T, I = 10 A, L = 0.25 m, all at right angles. Find F, in N.",
+          "answer": "1",
+          "hint": "F = BIL.",
+          "steps": [
+            "F = 0.4 × 10 × 0.25 = 1 N."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The motor effect is the force on:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A stationary charge in a field",
+              "whyWrong": "That needs a moving charge/current."
+            },
+            {
+              "id": "b",
+              "label": "A magnet alone",
+              "whyWrong": "The effect involves a current."
+            },
+            {
+              "id": "c",
+              "label": "A current-carrying conductor in a field"
+            }
+          ],
+          "hint": "Needs current and field.",
+          "steps": [
+            "A current-carrying conductor in a magnetic field."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "F = 0.8 N, B = 0.5 T, L = 0.2 m. Find the current I, in A.",
+          "answer": "8",
+          "hint": "Rearrange F = BIL.",
+          "steps": [
+            "I = F/(B L) = 0.8/(0.5 × 0.2) = 0.8/0.1 = 8 A."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a commutator reverses the current in the coil every half-turn to keep a DC motor spinning.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Why does a DC motor keep turning?",
+          "steps": [
+            "Without it the couple would reverse and the coil would stop."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A 0.3 m wire in a 0.2 T field carries 6 A at right angles. Find F, in N.",
+          "answer": "0.36",
+          "hint": "F = BIL.",
+          "steps": [
+            "F = 0.2 × 6 × 0.3 = 0.36 N."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "If the current direction is reversed, the force on the conductor:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Stays the same",
+              "whyWrong": "Direction depends on current direction."
+            },
+            {
+              "id": "b",
+              "label": "Reverses direction"
+            },
+            {
+              "id": "c",
+              "label": "Becomes zero",
+              "whyWrong": "Its size is unchanged, only direction flips."
+            }
+          ],
+          "hint": "Use the left-hand rule twice.",
+          "steps": [
+            "Reversing the current reverses the thrust direction."
+          ]
+        }
+      ]
+    }
+  ]
+}

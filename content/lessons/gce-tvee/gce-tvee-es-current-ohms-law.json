@@ -1,0 +1,340 @@
+{
+  "slug": "gce-tvee-es-current-ohms-law",
+  "locale": "en",
+  "topicCode": "TV.ES.CURRENT",
+  "title": "Electric current, potential difference and Ohm's law",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical science: current electricity",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Define electric current, potential difference and resistance with their units",
+    "Apply Ohm's law V = IR to a resistor",
+    "Find the total resistance of resistors in series and in parallel"
+  ],
+  "competences": [
+    "Measure and compute current, voltage and resistance in a simple circuit",
+    "Choose a series or parallel connection for a given need"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.ES.CURRENT"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In a workshop in Douala, a technician connects lamps, heaters and motors to the 230 V mains. To work safely and size the wires correctly, they must understand three quantities: **current**, **potential difference (voltage)** and **resistance**.\n\nThis lesson defines these quantities and uses **Ohm's law** to link them, then shows how resistors combine in **series** and in **parallel**."
+    },
+    {
+      "type": "explain",
+      "title": "Current, voltage and resistance",
+      "md": "- **Electric current** *I* is the rate of flow of charge: I = Q / t. Unit: the **ampere (A)**. One ampere is one coulomb per second.\n- **Potential difference** *V* (voltage) between two points is the energy transferred per unit charge. Unit: the **volt (V)**.\n- **Resistance** *R* opposes the flow of current. Unit: the **ohm (Ω)**. A good conductor has low resistance.",
+      "simpler": "Current = how much charge flows each second. Voltage = the 'push'. Resistance = how hard the wire fights the current."
+    },
+    {
+      "type": "formula",
+      "label": "Current from charge",
+      "expr": "I = Q / t"
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Ohm's law",
+      "md": "For a metal conductor at constant temperature, the current is proportional to the voltage across it:\n\n**V = I × R**\n\nso I = V / R and R = V / I."
+    },
+    {
+      "type": "explain",
+      "title": "Resistors in series and in parallel",
+      "md": "**Series** (one path): the same current flows through each resistor and the voltages add.\n\nR_series = R₁ + R₂ + R₃ …\n\n**Parallel** (several paths): the same voltage is across each resistor and the currents add.\n\n1 / R_parallel = 1/R₁ + 1/R₂ + …\n\nThe parallel total is always **smaller** than the smallest resistor.",
+      "more": "Lamps in a house are wired in parallel so each gets the full 230 V and can be switched on its own."
+    },
+    {
+      "type": "example",
+      "title": "Current from charge",
+      "statement": "A charge of 60 C flows through a lamp in 20 s. What is the current?",
+      "steps": [
+        "I = Q / t.",
+        "I = 60 / 20 = 3 A."
+      ],
+      "result": "I = 3 A."
+    },
+    {
+      "type": "example",
+      "title": "Series then parallel",
+      "statement": "Two resistors R₁ = 3 Ω and R₂ = 6 Ω. Find the total resistance (a) in series, (b) in parallel.",
+      "steps": [
+        "Series: R = 3 + 6 = 9 Ω.",
+        "Parallel: 1/R = 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2.",
+        "So R = 2 Ω."
+      ],
+      "result": "Series 9 Ω; parallel 2 Ω.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the SI unit of electric current?",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Volt",
+            "whyWrong": "The volt is the unit of voltage."
+          },
+          {
+            "id": "b",
+            "label": "Ampere"
+          },
+          {
+            "id": "c",
+            "label": "Ohm",
+            "whyWrong": "The ohm is the unit of resistance."
+          }
+        ],
+        "hint": "Charge per second.",
+        "steps": [
+          "Current is charge per second, measured in amperes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: in a series circuit, the current is the same through every component.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "How many paths are there in series?",
+        "steps": [
+          "Series means a single path, so the same charge passes through each component each second."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A charge of 40 C passes a point in 8 s. Find the current, in A.",
+        "answer": "5",
+        "hint": "I = Q / t.",
+        "steps": [
+          "I = Q / t = 40 / 8 = 5 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 9 V battery drives a current through an 18 Ω resistor. Find the current, in A.",
+        "answer": "0.5",
+        "hint": "Ohm's law: I = V / R.",
+        "steps": [
+          "I = V / R = 9 / 18 = 0.5 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Resistors of 4 Ω and 8 Ω are connected in series. Find the total resistance, in Ω.",
+        "answer": "12",
+        "hint": "Series resistances add.",
+        "steps": [
+          "Series: R = 4 + 8 = 12 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Two 4 Ω resistors are connected in parallel. Find the total resistance, in Ω.",
+        "answer": "2",
+        "hint": "1/R = 1/R₁ + 1/R₂.",
+        "steps": [
+          "1/R = 1/4 + 1/4 = 2/4 = 1/2.",
+          "R = 2 Ω."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding resistances in parallel like in series: 4 Ω and 4 Ω in parallel give 8 Ω.",
+      "why": "In parallel the current has more paths, so the total resistance falls below the smallest resistor, not above it.",
+      "right": "1/R = 1/4 + 1/4 = 1/2, so R = 2 Ω."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Current I = Q / t, in amperes (A).",
+        "Voltage V in volts (V); resistance R in ohms (Ω).",
+        "Ohm's law: V = I R.",
+        "Series: R = R₁ + R₂ (same current).",
+        "Parallel: 1/R = 1/R₁ + 1/R₂ (same voltage), total below the smallest."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Current (definition and unit)",
+          "back": "Rate of flow of charge, I = Q/t, in amperes (A)"
+        },
+        {
+          "front": "Ohm's law",
+          "back": "V = I R"
+        },
+        {
+          "front": "Series resistance",
+          "back": "R = R₁ + R₂ + …"
+        },
+        {
+          "front": "Parallel resistance",
+          "back": "1/R = 1/R₁ + 1/R₂ + …"
+        },
+        {
+          "front": "Unit of resistance",
+          "back": "The ohm (Ω)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A 24 V supply is connected across a 6 Ω resistor. Find the current, in A.",
+          "answer": "4",
+          "hint": "I = V/R.",
+          "steps": [
+            "I = V/R = 24/6 = 4 A."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Ohm's law states that:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "V = I / R",
+              "whyWrong": "That gives the wrong units."
+            },
+            {
+              "id": "b",
+              "label": "V = I R"
+            },
+            {
+              "id": "c",
+              "label": "V = R / I",
+              "whyWrong": "That is not Ohm's law."
+            }
+          ],
+          "hint": "Voltage = current × resistance.",
+          "steps": [
+            "V = I R links voltage, current and resistance."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Resistors of 2 Ω, 3 Ω and 5 Ω are in series. Total resistance, in Ω?",
+          "answer": "10",
+          "hint": "Add them.",
+          "steps": [
+            "R = 2 + 3 + 5 = 10 Ω."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Two 10 Ω resistors are in parallel. Total resistance, in Ω?",
+          "answer": "5",
+          "hint": "Equal resistors in parallel: half of one.",
+          "steps": [
+            "1/R = 1/10 + 1/10 = 2/10, R = 5 Ω."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in a parallel circuit, each branch has the same voltage across it.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Think of house lamps.",
+          "steps": [
+            "Parallel branches share the same two nodes, so the same voltage."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A charge of 30 C flows in 5 s. Find the current, in A.",
+          "answer": "6",
+          "hint": "I = Q/t.",
+          "steps": [
+            "I = 30/5 = 6 A."
+          ]
+        }
+      ]
+    }
+  ]
+}

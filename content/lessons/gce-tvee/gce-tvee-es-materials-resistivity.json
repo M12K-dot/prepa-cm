@@ -1,0 +1,394 @@
+{
+  "slug": "gce-tvee-es-materials-resistivity",
+  "locale": "en",
+  "topicCode": "TV.ES.MATERIALS",
+  "title": "Conductors, insulators, semiconductors and resistivity",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical science: materials",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Classify materials as conductors, insulators or semiconductors",
+    "Use R = ρL/A to relate resistance to length, area and resistivity",
+    "Explain how temperature affects metals and semiconductors differently"
+  ],
+  "competences": [
+    "Choose a suitable material for a conductor or an insulator",
+    "Predict how the resistance of a wire changes with its dimensions"
+  ],
+  "prerequisites": [
+    "TV.ES.CURRENT"
+  ],
+  "syllabusRefs": [
+    "TVEE.ES.MATERIALS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Why are cables made of copper but covered in plastic? Why is silicon at the heart of every phone chip? The answer is how different materials carry electric current. This lesson classifies materials and uses **resistivity** to compute the resistance of a wire."
+    },
+    {
+      "type": "explain",
+      "title": "Three classes of material",
+      "md": "- **Conductors** (copper, aluminium, silver) have many free electrons and let current flow easily — low resistance. Used for cables.\n- **Insulators** (rubber, plastic, dry wood, glass) have almost no free electrons — very high resistance. Used for covering and for safety.\n- **Semiconductors** (silicon, germanium) are in between. Their conductivity can be controlled, which makes diodes and transistors possible.",
+      "simpler": "Conductor = easy road for current. Insulator = wall. Semiconductor = a gate you can control."
+    },
+    {
+      "type": "explain",
+      "title": "Resistivity and the resistance of a wire",
+      "md": "The resistance of a uniform wire depends on its material and its shape:\n\nR = ρ L / A\n\nwhere ρ (rho) is the **resistivity** of the material (Ω·m), L the length (m) and A the cross-sectional area (m²).\n\nSo resistance **increases** with length and **decreases** with a larger area (thicker wire). A low resistivity means a good conductor.",
+      "more": "In metals, resistance rises a little with temperature. In semiconductors, resistance usually falls as temperature rises, because heat frees more charge carriers."
+    },
+    {
+      "type": "formula",
+      "label": "Resistance of a wire",
+      "expr": "R = ρ L / A"
+    },
+    {
+      "type": "example",
+      "title": "Classifying materials",
+      "statement": "Classify copper, rubber and silicon.",
+      "steps": [
+        "Copper: many free electrons → conductor.",
+        "Rubber: almost no free electrons → insulator.",
+        "Silicon: in between, controllable → semiconductor."
+      ],
+      "result": "Conductor, insulator, semiconductor."
+    },
+    {
+      "type": "example",
+      "title": "Resistance from resistivity",
+      "statement": "A wire has resistivity ρ = 2 × 10⁻⁸ Ω·m, length L = 4 m and area A = 2 × 10⁻⁶ m². Find its resistance.",
+      "steps": [
+        "R = ρ L / A.",
+        "R = (2 × 10⁻⁸ × 4) / (2 × 10⁻⁶).",
+        "R = (8 × 10⁻⁸) / (2 × 10⁻⁶) = 0.04 Ω."
+      ],
+      "result": "R = 0.04 Ω.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which material is the best electrical conductor?",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Copper"
+          },
+          {
+            "id": "b",
+            "label": "Rubber",
+            "whyWrong": "Rubber is an insulator."
+          },
+          {
+            "id": "c",
+            "label": "Glass",
+            "whyWrong": "Glass is an insulator."
+          }
+        ],
+        "hint": "What are cables made of?",
+        "steps": [
+          "Copper is an excellent conductor; rubber and glass are insulators."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "True or false: the resistance of a semiconductor usually decreases when its temperature rises.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Metals and semiconductors behave oppositely with heat.",
+        "steps": [
+          "Heating a semiconductor frees more charge carriers, lowering its resistance — the opposite of a metal."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A wire has ρ = 2 × 10⁻⁸ Ω·m, L = 10 m and A = 1 × 10⁻⁶ m². Find R, in Ω.",
+        "answer": "0.2",
+        "hint": "R = ρL/A.",
+        "steps": [
+          "R = ρL/A = (2e-8 × 10) / 1e-6 = 2e-7 / 1e-6 = 0.2 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "If the length of a wire is doubled (same material and area), its resistance:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Halves",
+            "whyWrong": "Longer wire has more resistance, not less."
+          },
+          {
+            "id": "b",
+            "label": "Doubles"
+          },
+          {
+            "id": "c",
+            "label": "Stays the same",
+            "whyWrong": "R depends on length."
+          }
+        ],
+        "hint": "R = ρL/A.",
+        "steps": [
+          "R ∝ L, so doubling L doubles R."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A conductor has ρ = 1 × 10⁻⁶ Ω·m, L = 2 m and A = 1 × 10⁻⁶ m². Find R, in Ω.",
+        "answer": "2",
+        "hint": "R = ρL/A.",
+        "steps": [
+          "R = (1e-6 × 2) / 1e-6 = 2 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a thicker wire (larger cross-sectional area) has a lower resistance.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "A is in the denominator of R = ρL/A.",
+        "steps": [
+          "R = ρL/A, so a larger area A gives a smaller R."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thinking a thicker wire has more resistance because there is 'more metal'.",
+      "why": "A larger cross-sectional area gives the current more room, so resistance falls: R = ρL/A, with A in the denominator.",
+      "right": "Bigger area A → smaller resistance R."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Conductors (copper) carry current easily; insulators (rubber) block it; semiconductors (silicon) are controllable.",
+        "R = ρ L / A: resistance rises with length, falls with area.",
+        "Low resistivity ρ = good conductor.",
+        "Metals: resistance rises with temperature; semiconductors: it falls.",
+        "Cables use copper (conductor) with plastic (insulator) covering."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Conductor / insulator / semiconductor",
+          "back": "Copper / rubber / silicon"
+        },
+        {
+          "front": "Resistance of a wire",
+          "back": "R = ρ L / A"
+        },
+        {
+          "front": "Effect of length on R",
+          "back": "Longer wire → larger R (R ∝ L)"
+        },
+        {
+          "front": "Effect of area on R",
+          "back": "Thicker wire → smaller R (R ∝ 1/A)"
+        },
+        {
+          "front": "Semiconductor and temperature",
+          "back": "Resistance falls as temperature rises"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Rubber is used to cover cables because it is a good:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Conductor",
+              "whyWrong": "Rubber does not conduct."
+            },
+            {
+              "id": "b",
+              "label": "Insulator"
+            },
+            {
+              "id": "c",
+              "label": "Semiconductor",
+              "whyWrong": "Rubber is not a semiconductor."
+            }
+          ],
+          "hint": "Why cover a wire?",
+          "steps": [
+            "Rubber is an insulator, for safety."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A wire: ρ = 3 × 10⁻⁸ Ω·m, L = 2 m, A = 2 × 10⁻⁶ m². Find R, in Ω.",
+          "answer": "0.03",
+          "hint": "R = ρL/A.",
+          "steps": [
+            "R = (3e-8 × 2)/2e-6 = 6e-8/2e-6 = 0.03 Ω."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Silicon is an example of a:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Conductor",
+              "whyWrong": "Silicon is not a good conductor."
+            },
+            {
+              "id": "b",
+              "label": "Insulator",
+              "whyWrong": "Silicon conducts more than an insulator."
+            },
+            {
+              "id": "c",
+              "label": "Semiconductor"
+            }
+          ],
+          "hint": "Used in chips.",
+          "steps": [
+            "Silicon is the key semiconductor."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: in a metal, resistance increases as temperature rises.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Opposite of a semiconductor.",
+          "steps": [
+            "Metal atoms vibrate more when hot, impeding electrons."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Doubling only the area A of a wire changes its 4 Ω resistance to what value, in Ω?",
+          "answer": "2",
+          "hint": "A is in the denominator.",
+          "steps": [
+            "R ∝ 1/A, so doubling A halves R: 4/2 = 2 Ω."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A low resistivity means the material is a:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Good conductor"
+            },
+            {
+              "id": "b",
+              "label": "Good insulator",
+              "whyWrong": "Insulators have high resistivity."
+            },
+            {
+              "id": "c",
+              "label": "Magnet",
+              "whyWrong": "Resistivity is about conduction, not magnetism."
+            }
+          ],
+          "hint": "Low ρ = easy flow.",
+          "steps": [
+            "Low resistivity = good conductor."
+          ]
+        }
+      ]
+    }
+  ]
+}

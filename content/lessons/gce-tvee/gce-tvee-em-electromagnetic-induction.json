@@ -1,0 +1,377 @@
+{
+  "slug": "gce-tvee-em-electromagnetic-induction",
+  "locale": "en",
+  "topicCode": "TV.EM.INDUCTION",
+  "title": "Electromagnetic induction: Faraday's and Lenz's laws",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical machines: induction",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "State Faraday's law and compute an induced EMF",
+    "State Lenz's law and give the direction of the induced effect",
+    "List the factors that increase the induced EMF"
+  ],
+  "competences": [
+    "Compute an induced EMF from the rate of change of flux linkage",
+    "Explain how a generator produces electricity"
+  ],
+  "prerequisites": [
+    "TV.ES.MAGNETISM"
+  ],
+  "syllabusRefs": [
+    "TVEE.EM.INDUCTION"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "When a magnet is pushed into a coil, a voltage appears even though no battery is connected. This is **electromagnetic induction**, how every generator and the secondary of a transformer produce electricity."
+    },
+    {
+      "type": "explain",
+      "title": "Faraday's law",
+      "md": "An **EMF is induced** in a coil whenever the **magnetic flux linking it changes**. The size of the EMF is:\n\nE = N × (ΔΦ / Δt)\n\nwhere N is the number of turns, ΔΦ the change of flux (weber, Wb) and Δt the time (s). The faster the flux changes, the larger the EMF.",
+      "simpler": "Change the magnetism through a coil and you get a voltage. Change it faster, or use more turns, for a bigger voltage."
+    },
+    {
+      "type": "explain",
+      "title": "Lenz's law and the factors",
+      "md": "**Lenz's law**: the induced current always flows in the direction that **opposes the change** producing it (conservation of energy).\n\nThe induced EMF increases when you:\n1. move the magnet **faster** (ΔΦ/Δt larger);\n2. use **more turns** N;\n3. use a **stronger magnet** (larger flux).",
+      "more": "A generator rotates a coil in a magnetic field, continuously changing the flux through it and producing an alternating EMF."
+    },
+    {
+      "type": "formula",
+      "label": "Induced EMF (Faraday's law)",
+      "expr": "E = N × ΔΦ / Δt"
+    },
+    {
+      "type": "example",
+      "title": "Induced EMF",
+      "statement": "A coil of 200 turns has the flux through it change by 0.01 Wb in 0.5 s. Find the induced EMF.",
+      "steps": [
+        "E = N ΔΦ/Δt.",
+        "E = 200 × 0.01 / 0.5 = 2 / 0.5 = 4 V."
+      ],
+      "result": "E = 4 V."
+    },
+    {
+      "type": "example",
+      "title": "Lenz's law in action",
+      "statement": "The N pole of a magnet is pushed into a coil. Which pole does the near face of the coil become, and why?",
+      "steps": [
+        "By Lenz's law the coil opposes the approaching N pole.",
+        "To oppose it, the near face must also be an N pole (to repel).",
+        "This requires work to push the magnet in — that work becomes electrical energy."
+      ],
+      "result": "The near face becomes an N pole (it repels the incoming magnet).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "An EMF is induced in a coil when:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A steady current flows",
+            "whyWrong": "A steady current gives a steady flux, no change."
+          },
+          {
+            "id": "b",
+            "label": "The flux through it changes"
+          },
+          {
+            "id": "c",
+            "label": "The coil is left still near a steady magnet",
+            "whyWrong": "No change of flux, so no EMF."
+          }
+        ],
+        "hint": "What must change?",
+        "steps": [
+          "Induction needs a CHANGING flux through the coil."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: Lenz's law says the induced current opposes the change that causes it.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Oppose or help the change?",
+        "steps": [
+          "This follows from conservation of energy."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 100-turn coil has its flux change by 0.02 Wb in 0.1 s. Find the EMF, in V.",
+        "answer": "20",
+        "hint": "E = N ΔΦ/Δt.",
+        "steps": [
+          "E = 100 × 0.02 / 0.1 = 2 / 0.1 = 20 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which change does NOT increase the induced EMF in a coil?",
+        "answer": "c",
+        "choices": [
+          {
+            "id": "a",
+            "label": "More turns",
+            "whyWrong": "More turns increases the EMF."
+          },
+          {
+            "id": "b",
+            "label": "A stronger magnet",
+            "whyWrong": "More flux increases the EMF."
+          },
+          {
+            "id": "c",
+            "label": "Moving the magnet more slowly"
+          }
+        ],
+        "hint": "What does 'faster' do to ΔΦ/Δt?",
+        "steps": [
+          "Moving the magnet more slowly reduces ΔΦ/Δt and so reduces the EMF."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 50-turn coil has its flux change by 0.006 Wb in 0.3 s. Find the EMF, in V.",
+        "answer": "1",
+        "hint": "E = N ΔΦ/Δt.",
+        "steps": [
+          "E = 50 × 0.006 / 0.3 = 0.3 / 0.3 = 1 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "True or false: a generator produces electricity by keeping the flux through its coil constant.",
+        "answer": "f",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Induction needs change.",
+        "steps": [
+          "A generator ROTATES its coil so the flux keeps changing; constant flux gives no EMF."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thinking a strong but stationary magnet next to a coil induces an EMF.",
+      "why": "Induction needs a CHANGE of flux. A stationary magnet gives a steady flux, so ΔΦ/Δt = 0 and no EMF.",
+      "right": "Move the magnet (or coil) so the flux changes."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "An EMF is induced when the flux linking a coil changes.",
+        "Faraday's law: E = N ΔΦ/Δt.",
+        "Lenz's law: the induced current opposes the change (energy conservation).",
+        "EMF increases with faster change, more turns, stronger magnet.",
+        "A generator rotates a coil to keep the flux changing."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Faraday's law",
+          "back": "E = N ΔΦ/Δt"
+        },
+        {
+          "front": "Lenz's law",
+          "back": "Induced current opposes the change causing it"
+        },
+        {
+          "front": "Three ways to raise the induced EMF",
+          "back": "Faster change, more turns, stronger magnet"
+        },
+        {
+          "front": "Unit of magnetic flux",
+          "back": "The weber (Wb)"
+        },
+        {
+          "front": "Why a stationary magnet gives no EMF",
+          "back": "No change of flux (ΔΦ/Δt = 0)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A 500-turn coil has its flux change by 0.004 Wb in 0.02 s. Find the EMF, in V.",
+          "answer": "100",
+          "hint": "E = N ΔΦ/Δt.",
+          "steps": [
+            "E = 500 × 0.004 / 0.02 = 2 / 0.02 = 100 V."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The law that gives the SIZE of the induced EMF is:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Faraday's law"
+            },
+            {
+              "id": "b",
+              "label": "Ohm's law",
+              "whyWrong": "Ohm's law is V = IR."
+            },
+            {
+              "id": "c",
+              "label": "Lenz's law",
+              "whyWrong": "Lenz's law gives the direction, not the size."
+            }
+          ],
+          "hint": "Size vs direction.",
+          "steps": [
+            "Faraday's law relates EMF to the rate of change of flux."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A 20-turn coil has its flux change by 0.05 Wb in 0.1 s. Find the EMF, in V.",
+          "answer": "10",
+          "hint": "E = N ΔΦ/Δt.",
+          "steps": [
+            "E = 20 × 0.05 / 0.1 = 1 / 0.1 = 10 V."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: doubling the speed of the magnet doubles the induced EMF.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Faster = ?",
+          "steps": [
+            "EMF ∝ ΔΦ/Δt, so a faster change gives a bigger EMF."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Lenz's law is a consequence of:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Ohm's law",
+              "whyWrong": "Unrelated."
+            },
+            {
+              "id": "b",
+              "label": "Conservation of energy"
+            },
+            {
+              "id": "c",
+              "label": "The motor effect",
+              "whyWrong": "That is the force on a current."
+            }
+          ],
+          "hint": "Why must it oppose?",
+          "steps": [
+            "Opposing the change ensures energy is conserved."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "An EMF of 6 V is induced in a 300-turn coil over 0.1 s. Find the flux change ΔΦ, in Wb.",
+          "answer": "0.002",
+          "hint": "Rearrange E = N ΔΦ/Δt.",
+          "steps": [
+            "ΔΦ = E Δt / N = 6 × 0.1 / 300 = 0.6/300 = 0.002 Wb."
+          ]
+        }
+      ]
+    }
+  ]
+}

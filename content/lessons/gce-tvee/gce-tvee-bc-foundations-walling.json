@@ -1,0 +1,402 @@
+{
+  "slug": "gce-tvee-bc-foundations-walling",
+  "locale": "en",
+  "topicCode": "TV.BC.WALLS",
+  "title": "Foundations and walling",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Building construction: foundations and walls",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Explain the purpose of a foundation and describe a strip foundation",
+    "Describe blockwork walling and the role of mortar",
+    "Trace the load path from roof to soil"
+  ],
+  "competences": [
+    "Choose a suitable foundation for simple loading",
+    "Estimate blocks for a course of walling"
+  ],
+  "prerequisites": [
+    "TV.BC.CONCRETE"
+  ],
+  "syllabusRefs": [
+    "TVEE.BC.WALLS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Every wall must stand on something solid. A **foundation** spreads the building's weight onto the ground so it does not sink or crack. This lesson covers strip foundations, blockwork walling and the path a load takes down to the soil."
+    },
+    {
+      "type": "explain",
+      "title": "Foundations",
+      "md": "A **foundation** transfers the load of the building safely to the ground. It **spreads** the load over a wider area so the pressure on the soil stays below what the soil can bear.\n\nA **strip foundation** is a continuous strip of concrete under a load-bearing wall. It is wider than the wall so the load is spread. On weak soil a wider strip (or a raft/pile foundation) is used.",
+      "simpler": "A foundation is a wide concrete 'shoe' that stops the wall from pushing into the ground."
+    },
+    {
+      "type": "explain",
+      "title": "Walling, mortar and the load path",
+      "md": "Walls are built of **blocks** (sandcrete blocks are common in Cameroon) laid in **courses** and bonded with **mortar** (cement : sand, about 1 : 4 to 1 : 6). Mortar beds the blocks, spreads the load and seals the joints. Blocks are laid in a **bond** (joints staggered) so no vertical joint runs straight up — this gives strength.\n\nThe **load path**: roof → walls → foundation → soil. Each stage must carry the loads above it.",
+      "more": "Load-bearing walls carry floor and roof loads; non-load-bearing (partition) walls only divide space."
+    },
+    {
+      "type": "method",
+      "title": "Set out a strip foundation",
+      "steps": [
+        "Clear and level the site and set out the wall lines with profiles and string.",
+        "Dig the trench to firm ground, wider than the wall.",
+        "Place and compact the concrete strip, kept level.",
+        "Build the wall centrally on the strip once the concrete has gained strength."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Why the strip is wider than the wall",
+      "statement": "Why is a strip foundation made wider than the wall it carries?",
+      "steps": [
+        "The same load is spread over a larger area of soil.",
+        "Pressure = load / area, so a larger area gives a smaller pressure.",
+        "This keeps the soil pressure within safe limits and stops the wall sinking."
+      ],
+      "result": "To spread the load and lower the pressure on the soil."
+    },
+    {
+      "type": "example",
+      "title": "Blocks in one course",
+      "statement": "A straight wall is 10 m long and uses blocks 0.4 m long. How many blocks are in one course (ignore mortar joints)?",
+      "steps": [
+        "Blocks per course = wall length / block length.",
+        "= 10 / 0.4 = 25 blocks."
+      ],
+      "result": "25 blocks per course.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The main purpose of a foundation is to:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Decorate the base of the wall",
+            "whyWrong": "Its purpose is structural, not decorative."
+          },
+          {
+            "id": "b",
+            "label": "Spread the load onto the soil"
+          },
+          {
+            "id": "c",
+            "label": "Keep out rainwater",
+            "whyWrong": "That is the job of a damp-proof course, not the foundation's main role."
+          }
+        ],
+        "hint": "Load and soil.",
+        "steps": [
+          "A foundation spreads the load so the soil is not overstressed."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: mortar bonds the blocks and spreads the load between them.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What is between the blocks?",
+        "steps": [
+          "Mortar beds and bonds the blocks and spreads load across the joints."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A wall 8 m long is built with 0.4 m blocks. How many blocks per course (ignore joints)?",
+        "answer": "20",
+        "hint": "Length ÷ block length.",
+        "steps": [
+          "8 / 0.4 = 20 blocks."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Order the load path from the roof down to the ground.",
+        "answer": "r,w,f,s",
+        "data": {
+          "items": [
+            {
+              "id": "r",
+              "label": "Roof"
+            },
+            {
+              "id": "w",
+              "label": "Walls"
+            },
+            {
+              "id": "f",
+              "label": "Foundation"
+            },
+            {
+              "id": "s",
+              "label": "Soil"
+            }
+          ]
+        },
+        "hint": "Top to bottom.",
+        "steps": [
+          "Roof load goes to walls, then to the foundation, then to the soil."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A wall is 12 m long. Using 0.5 m blocks, how many blocks per course (ignore joints)?",
+        "answer": "24",
+        "hint": "Length ÷ block length.",
+        "steps": [
+          "12 / 0.5 = 24 blocks."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "On weak soil, a strip foundation should be:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Narrower than usual",
+            "whyWrong": "That raises the soil pressure."
+          },
+          {
+            "id": "b",
+            "label": "Wider than usual"
+          },
+          {
+            "id": "c",
+            "label": "Removed",
+            "whyWrong": "Weak soil needs more support, not less."
+          }
+        ],
+        "hint": "Pressure = load / area.",
+        "steps": [
+          "A wider strip spreads the load over more soil, lowering the pressure."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Laying blocks with the vertical joints lined up directly above each other.",
+      "why": "A continuous vertical joint is a line of weakness and can crack. Blocks must be laid in a bond with staggered joints.",
+      "right": "Stagger the vertical joints (use a proper bond) so loads spread across blocks."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A foundation spreads the building load onto the soil, keeping pressure safe.",
+        "A strip foundation is a continuous concrete strip, wider than the wall.",
+        "Walls are blocks laid in courses, bonded with mortar (cement:sand ≈ 1:4–1:6).",
+        "Stagger the vertical joints (bond) for strength.",
+        "Load path: roof → walls → foundation → soil."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Purpose of a foundation",
+          "back": "Spread the load onto the soil at safe pressure"
+        },
+        {
+          "front": "Strip foundation",
+          "back": "Continuous concrete strip under a load-bearing wall, wider than the wall"
+        },
+        {
+          "front": "Role of mortar",
+          "back": "Bonds blocks, spreads load, seals joints (cement:sand ≈ 1:4–1:6)"
+        },
+        {
+          "front": "Why stagger joints",
+          "back": "A straight vertical joint is a line of weakness"
+        },
+        {
+          "front": "Load path",
+          "back": "Roof → walls → foundation → soil"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A strip foundation is made wider than the wall to:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Spread the load over more soil"
+            },
+            {
+              "id": "b",
+              "label": "Save concrete",
+              "whyWrong": "A wider strip uses more concrete, not less."
+            },
+            {
+              "id": "c",
+              "label": "Look attractive",
+              "whyWrong": "The reason is structural."
+            }
+          ],
+          "hint": "Pressure = load / area.",
+          "steps": [
+            "A wider strip spreads the load and lowers soil pressure."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A wall 6 m long uses 0.4 m blocks. Blocks per course (ignore joints)?",
+          "answer": "15",
+          "hint": "Length ÷ block length.",
+          "steps": [
+            "6 / 0.4 = 15."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The correct load path in a building is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Soil → foundation → walls → roof",
+              "whyWrong": "That is the reverse order."
+            },
+            {
+              "id": "b",
+              "label": "Roof → walls → foundation → soil"
+            },
+            {
+              "id": "c",
+              "label": "Walls → roof → soil",
+              "whyWrong": "It omits the foundation and is out of order."
+            }
+          ],
+          "hint": "Loads travel downward.",
+          "steps": [
+            "Roof → walls → foundation → soil."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: mortar for blockwork is typically a cement–sand mix.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "What binds the blocks?",
+          "steps": [
+            "Mortar is cement and sand (about 1:4 to 1:6) with water."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A wall is 15 m long using 0.5 m blocks. Blocks per course (ignore joints)?",
+          "answer": "30",
+          "hint": "Length ÷ block length.",
+          "steps": [
+            "15 / 0.5 = 30."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: a continuous straight vertical joint in blockwork is a source of weakness.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Why stagger blocks?",
+          "steps": [
+            "Joints must be staggered (bonded) to avoid a weak line."
+          ]
+        }
+      ]
+    }
+  ]
+}

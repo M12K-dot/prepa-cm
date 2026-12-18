@@ -1,0 +1,338 @@
+{
+  "slug": "gce-tvee-es-power-energy-cost",
+  "locale": "en",
+  "topicCode": "TV.ES.CHANGES",
+  "title": "Electrical power, energy and the cost of electricity",
+  "subject": "TECH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Electrical science: energy changes",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Compute electrical power with P = VI, P = I²R and P = V²/R",
+    "Compute electrical energy in joules and in kilowatt-hours",
+    "Work out the cost of electricity from energy used and a tariff"
+  ],
+  "competences": [
+    "Read the power rating of an appliance and estimate its running cost",
+    "Explain the heating effect of a current"
+  ],
+  "prerequisites": [
+    "TV.ES.CURRENT"
+  ],
+  "syllabusRefs": [
+    "TVEE.ES.CHANGES"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Every month, a household in Bamenda receives an ENEO electricity bill. The bill charges for the **energy** used, measured in **kilowatt-hours (kWh)**. To control the bill, you must understand electrical **power** and **energy**.\n\nThis lesson links power, energy and cost, and explains the heating effect of a current."
+    },
+    {
+      "type": "explain",
+      "title": "Electrical power",
+      "md": "**Power** is the rate at which electrical energy is converted. For a component carrying current I at voltage V:\n\nP = V × I\n\nUsing Ohm's law (V = IR) this also gives:\n\nP = I² R  and  P = V² / R.\n\nPower is measured in **watts (W)**; 1 W = 1 J/s. A kilowatt (kW) is 1000 W.",
+      "simpler": "Power tells you how fast an appliance uses energy. A 2000 W heater uses energy twice as fast as a 1000 W one."
+    },
+    {
+      "type": "explain",
+      "title": "Energy and its cost",
+      "md": "**Energy** = power × time: E = P × t.\n- In SI, with P in watts and t in seconds, E is in **joules (J)**.\n- For bills, with P in **kilowatts** and t in **hours**, E is in **kilowatt-hours (kWh)**: 1 kWh = energy of a 1 kW appliance in 1 hour.\n\n**Cost** = energy (kWh) × price per kWh.",
+      "more": "The heating effect: in a resistor the electrical energy becomes heat, Q = I² R t. This is how an electric iron, a kettle and a bulb filament work."
+    },
+    {
+      "type": "formula",
+      "label": "Power, energy and cost",
+      "expr": "P = V I = I²R = V²/R ;  E = P t ;  cost = E(kWh) × price"
+    },
+    {
+      "type": "example",
+      "title": "Power of a lamp",
+      "statement": "A lamp carries 0.5 A at 220 V. Find its power.",
+      "steps": [
+        "P = V I.",
+        "P = 220 × 0.5 = 110 W."
+      ],
+      "result": "P = 110 W."
+    },
+    {
+      "type": "example",
+      "title": "Cost of running a heater",
+      "statement": "A 2000 W heater runs for 3 hours. Electricity costs 50 FCFA per kWh (indicative tariff). Find the energy used and the cost.",
+      "steps": [
+        "P = 2000 W = 2 kW.",
+        "E = P t = 2 × 3 = 6 kWh.",
+        "Cost = 6 × 50 = 300 FCFA."
+      ],
+      "result": "6 kWh; 300 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the unit of electrical power?",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Joule",
+            "whyWrong": "The joule is a unit of energy."
+          },
+          {
+            "id": "b",
+            "label": "Watt"
+          },
+          {
+            "id": "c",
+            "label": "Ampere",
+            "whyWrong": "The ampere is the unit of current."
+          }
+        ],
+        "hint": "Energy per second.",
+        "steps": [
+          "Power is energy per second, the watt."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: one kilowatt-hour is the energy used by a 1 kW appliance running for one hour.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Read the name: kilowatt × hour.",
+        "steps": [
+          "That is exactly the definition of the kWh."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "An appliance takes 3 A at 12 V. Find its power, in W.",
+        "answer": "36",
+        "hint": "P = V I.",
+        "steps": [
+          "P = V I = 12 × 3 = 36 W."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 100 W lamp runs for 5 hours. Find the energy used, in kWh.",
+        "answer": "0.5",
+        "hint": "Convert watts to kilowatts first.",
+        "steps": [
+          "100 W = 0.1 kW.",
+          "E = 0.1 × 5 = 0.5 kWh."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A current of 2 A flows in a 10 Ω heating element. Find the power dissipated, in W.",
+        "answer": "40",
+        "hint": "P = I² R.",
+        "steps": [
+          "P = I² R = 2² × 10 = 4 × 10 = 40 W."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "An iron rated 1500 W is used for 2 hours. At 50 FCFA per kWh, find the cost, in FCFA.",
+        "answer": "150",
+        "hint": "Energy in kWh, then multiply by price.",
+        "steps": [
+          "1500 W = 1.5 kW.",
+          "E = 1.5 × 2 = 3 kWh.",
+          "Cost = 3 × 50 = 150 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Leaving power in watts when finding energy in kWh: 1500 W × 2 h = 3000 kWh.",
+      "why": "A kilowatt-hour uses kilowatts, not watts. You must convert 1500 W to 1.5 kW first.",
+      "right": "E = 1.5 kW × 2 h = 3 kWh."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Power P = V I = I² R = V²/R, in watts (W).",
+        "Energy E = P t; in joules (P in W, t in s) or kWh (P in kW, t in h).",
+        "1 kWh = energy of a 1 kW appliance for 1 hour.",
+        "Cost = energy in kWh × price per kWh.",
+        "Heating effect: electrical energy becomes heat, Q = I² R t."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Electrical power formulas",
+          "back": "P = V I = I² R = V²/R"
+        },
+        {
+          "front": "Unit of power",
+          "back": "The watt (W), 1 W = 1 J/s"
+        },
+        {
+          "front": "Energy for a bill",
+          "back": "E = P(kW) × t(h), in kWh"
+        },
+        {
+          "front": "Cost of electricity",
+          "back": "Cost = E(kWh) × price per kWh"
+        },
+        {
+          "front": "Heating effect",
+          "back": "Q = I² R t (electrical energy → heat)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "An appliance takes 2 A at 230 V. Find its power, in W.",
+          "answer": "460",
+          "hint": "P = V I.",
+          "steps": [
+            "P = V I = 230 × 2 = 460 W."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Electrical energy on a bill is measured in:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Watts",
+              "whyWrong": "Watts measure power, not energy."
+            },
+            {
+              "id": "b",
+              "label": "Amperes",
+              "whyWrong": "Amperes measure current."
+            },
+            {
+              "id": "c",
+              "label": "Kilowatt-hours"
+            }
+          ],
+          "hint": "What does ENEO charge for?",
+          "steps": [
+            "Bills use kilowatt-hours."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A 2 kW appliance runs for 4 hours. Find the energy used, in kWh.",
+          "answer": "8",
+          "hint": "E = P t.",
+          "steps": [
+            "E = 2 × 4 = 8 kWh."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A current of 3 A flows in a 4 Ω element for 10 s. Find the heat produced, in J.",
+          "answer": "360",
+          "hint": "Q = I² R t.",
+          "steps": [
+            "Q = I² R t = 3² × 4 × 10 = 9 × 4 × 10 = 360 J."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: doubling the current in a fixed resistor multiplies the power by four.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Look at the power of I in P = I²R.",
+          "steps": [
+            "P = I² R, so power rises with the square of the current."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A 100 W bulb runs for 10 hours. At 50 FCFA per kWh, find the cost, in FCFA.",
+          "answer": "50",
+          "hint": "Find kWh, then cost.",
+          "steps": [
+            "100 W = 0.1 kW; E = 0.1 × 10 = 1 kWh; cost = 1 × 50 = 50 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}
