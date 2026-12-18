@@ -1,0 +1,370 @@
+{
+  "slug": "gce-tvee-op-business-documents",
+  "locale": "en",
+  "topicCode": "TV.OP.DOCUMENTS",
+  "title": "Business documents",
+  "subject": "BUREAU",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Office practice: business documents",
+  "order": 5,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Identify the main business documents of a trade cycle",
+    "State the purpose of each document",
+    "Compute an invoice total including VAT"
+  ],
+  "competences": [
+    "Match a document to its purpose",
+    "Compute the total of an invoice with VAT"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.OP.DOCUMENTS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Every sale creates a trail of **business documents** — an enquiry, a quotation, an order, a delivery note, an invoice and a receipt. Each has a clear purpose, and the office must prepare and check them accurately."
+    },
+    {
+      "type": "explain",
+      "title": "Documents of the trade cycle",
+      "md": "In order:\n- **enquiry**: a buyer asks about goods and prices;\n- **quotation**: the seller states prices and terms;\n- **purchase order**: the buyer orders the goods;\n- **delivery note**: lists goods delivered (no prices), signed on receipt;\n- **invoice**: the seller's demand for payment, with prices and VAT;\n- **receipt**: proof that payment was made.\n\nA **credit note** reduces an invoice when goods are returned or overcharged.",
+      "simpler": "Ask (enquiry), quote, order, deliver (delivery note), bill (invoice), pay (receipt)."
+    },
+    {
+      "type": "explain",
+      "title": "The invoice",
+      "md": "The **invoice** is the key document demanding payment. It shows the goods, their net value, the **VAT** (19.25% in Cameroon) and the total due:\n\ntotal = net value + VAT, where VAT = net × 0.1925.\n\nA buyer checks the invoice against the order and delivery note before paying.",
+      "more": "A pro-forma invoice is a preview sent before the sale is final; a credit note is like a negative invoice."
+    },
+    {
+      "type": "formula",
+      "label": "Invoice total",
+      "expr": "VAT = net × 0.1925 ;  invoice total = net value + VAT"
+    },
+    {
+      "type": "example",
+      "title": "Invoice total with VAT",
+      "statement": "An invoice is for goods with a net value of 80 000 FCFA, plus VAT at 19.25%. Find the VAT and the total due.",
+      "steps": [
+        "VAT = 80 000 × 0.1925 = 15 400 FCFA.",
+        "total = 80 000 + 15 400 = 95 400 FCFA."
+      ],
+      "result": "VAT 15 400 FCFA; total 95 400 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Which document?",
+      "statement": "A buyer wants proof that they have paid for goods received. Which document do they need?",
+      "steps": [
+        "A receipt is issued when payment is made.",
+        "It is the buyer's proof of payment."
+      ],
+      "result": "A receipt.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The document that demands payment for goods is the:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Delivery note",
+            "whyWrong": "The delivery note lists goods, without prices."
+          },
+          {
+            "id": "b",
+            "label": "Invoice"
+          },
+          {
+            "id": "c",
+            "label": "Enquiry",
+            "whyWrong": "An enquiry only asks about goods and prices."
+          }
+        ],
+        "hint": "Bill for the goods.",
+        "steps": [
+          "The invoice demands payment."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "A credit note is issued when:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "An order is placed",
+            "whyWrong": "That is a purchase order."
+          },
+          {
+            "id": "b",
+            "label": "Goods are returned or overcharged"
+          },
+          {
+            "id": "c",
+            "label": "Payment is received",
+            "whyWrong": "That is a receipt."
+          }
+        ],
+        "hint": "Reduces an invoice.",
+        "steps": [
+          "Goods are returned or the buyer was overcharged."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the VAT at 19.25% on a net invoice value of 40 000 FCFA, in FCFA.",
+        "answer": "7700",
+        "hint": "net × 0.1925.",
+        "steps": [
+          "40 000 × 0.1925 = 7 700 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Goods net 80 000 FCFA plus VAT at 19.25%. Find the invoice total, in FCFA.",
+        "answer": "95400",
+        "hint": "net + VAT.",
+        "steps": [
+          "VAT = 15 400; total = 80 000 + 15 400 = 95 400 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the VAT at 19.25% on 100 000 FCFA, in FCFA.",
+        "answer": "19250",
+        "hint": "net × 0.1925.",
+        "steps": [
+          "100 000 × 0.1925 = 19 250 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The document that lists goods delivered, without prices, is the:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Invoice",
+            "whyWrong": "The invoice shows prices and demands payment."
+          },
+          {
+            "id": "b",
+            "label": "Delivery note"
+          },
+          {
+            "id": "c",
+            "label": "Receipt",
+            "whyWrong": "A receipt proves payment."
+          }
+        ],
+        "hint": "Signed on receipt of goods.",
+        "steps": [
+          "The delivery note lists goods, no prices."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating a delivery note as a demand for payment.",
+      "why": "A delivery note only lists the goods delivered (no prices); the invoice is the demand for payment.",
+      "right": "Delivery note = goods delivered; invoice = demand for payment."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Trade cycle: enquiry, quotation, order, delivery note, invoice, receipt.",
+        "The invoice demands payment and shows net value, VAT and total.",
+        "VAT = net × 0.1925 (19.25%); total = net + VAT.",
+        "A delivery note lists goods without prices; a receipt proves payment.",
+        "A credit note reduces an invoice for returns or overcharges."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Invoice",
+          "back": "Demand for payment, with prices and VAT"
+        },
+        {
+          "front": "Delivery note",
+          "back": "Lists goods delivered, no prices"
+        },
+        {
+          "front": "Receipt",
+          "back": "Proof that payment was made"
+        },
+        {
+          "front": "Credit note",
+          "back": "Reduces an invoice (returns/overcharge)"
+        },
+        {
+          "front": "Invoice total",
+          "back": "net value + VAT (VAT = net × 0.1925)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "VAT at 19.25% on 200 000 FCFA, in FCFA?",
+          "answer": "38500",
+          "hint": "net × 0.1925.",
+          "steps": [
+            "200 000 × 0.1925 = 38 500 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Goods net 40 000 FCFA plus VAT at 19.25%. Invoice total, in FCFA?",
+          "answer": "47700",
+          "hint": "net + VAT.",
+          "steps": [
+            "VAT 7 700; total 47 700 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Proof that a buyer has paid is the:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Quotation",
+              "whyWrong": "A quotation states prices before the sale."
+            },
+            {
+              "id": "b",
+              "label": "Receipt"
+            },
+            {
+              "id": "c",
+              "label": "Order",
+              "whyWrong": "An order requests goods."
+            }
+          ],
+          "hint": "Proof of payment.",
+          "steps": [
+            "The receipt."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The seller states prices and terms in a:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Receipt",
+              "whyWrong": "A receipt follows payment."
+            },
+            {
+              "id": "b",
+              "label": "Quotation"
+            },
+            {
+              "id": "c",
+              "label": "Delivery note",
+              "whyWrong": "A delivery note has no prices."
+            }
+          ],
+          "hint": "Response to an enquiry.",
+          "steps": [
+            "A quotation."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Goods net 120 000 FCFA plus VAT at 19.25%. Invoice total, in FCFA?",
+          "answer": "143100",
+          "hint": "net × 1.1925.",
+          "steps": [
+            "VAT 23 100; total 143 100 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a buyer checks the invoice against the order and delivery note before paying.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Verify before paying.",
+          "steps": [
+            "Checking avoids paying for the wrong goods or amount."
+          ]
+        }
+      ]
+    }
+  ]
+}

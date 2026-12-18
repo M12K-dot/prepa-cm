@@ -1,0 +1,365 @@
+{
+  "slug": "gce-tvee-ip-electronic-payments",
+  "locale": "en",
+  "topicCode": "TV.IP.EPAYMENT",
+  "title": "Electronic money, mobile money and smart cards",
+  "subject": "BUREAU",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Office practice: electronic payments",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Describe electronic money, mobile money and smart cards",
+    "Compute a transaction fee",
+    "Weigh the advantages and risks of electronic payment"
+  ],
+  "competences": [
+    "Calculate the amount debited including a fee",
+    "Choose a suitable electronic payment method"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.IP.EPAYMENT"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In Cameroon, many payments now go through **mobile money** (MTN MoMo, Orange Money) and **bank cards** instead of cash. This lesson covers **electronic money**, how a **transaction fee** is worked out, and the benefits and risks of paying electronically."
+    },
+    {
+      "type": "explain",
+      "title": "Forms of electronic money",
+      "md": "**Electronic money** is value held and moved electronically, not as notes and coins.\n- **Mobile money**: a balance held on a phone account, topped up and withdrawn through an agent; used to send money or pay bills.\n- **Smart card / bank card**: a card with a chip that authorises payments at a terminal or online (debit or prepaid).\n- **Online transfers**: moving funds between bank accounts electronically.",
+      "simpler": "Money kept on a phone or a card instead of in your pocket, moved with a PIN or a code."
+    },
+    {
+      "type": "explain",
+      "title": "Fees, benefits and risks",
+      "md": "Providers usually charge a **transaction fee**, often a percentage of the amount:\n\nfee = rate × amount; amount debited = amount sent + fee.\n\n**Benefits**: fast, convenient, safer than carrying cash, a record of each payment.\n\n**Risks**: fraud and scams, a lost PIN or phone, network failures, and fees that add up.",
+      "more": "Keep the PIN secret and check the recipient's number before confirming — electronic transfers are hard to reverse."
+    },
+    {
+      "type": "formula",
+      "label": "Transaction fee",
+      "expr": "fee = rate × amount ;  amount debited = amount sent + fee"
+    },
+    {
+      "type": "example",
+      "title": "A mobile-money fee",
+      "statement": "A trader sends 50 000 FCFA by mobile money with a 1% fee. Find the fee and the total debited.",
+      "steps": [
+        "fee = 1% × 50 000 = 500 FCFA.",
+        "amount debited = 50 000 + 500 = 50 500 FCFA."
+      ],
+      "result": "Fee 500 FCFA; total debited 50 500 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Choosing a method",
+      "statement": "A customer wants to pay a supplier 200 km away quickly and keep a record. Which electronic method suits, and why?",
+      "steps": [
+        "Cash is unsafe to carry 200 km.",
+        "Mobile money or a bank transfer sends the value instantly.",
+        "Both leave an electronic record of the payment."
+      ],
+      "result": "Mobile money or bank transfer — fast, safe, recorded.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Mobile money is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Paper notes and coins",
+            "whyWrong": "That is cash, not electronic money."
+          },
+          {
+            "id": "b",
+            "label": "A money balance held on a phone account"
+          },
+          {
+            "id": "c",
+            "label": "A type of cheque",
+            "whyWrong": "A cheque is a paper instrument, not mobile money."
+          }
+        ],
+        "hint": "Held on a phone.",
+        "steps": [
+          "A balance held on a phone account."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a PIN should be kept secret when using electronic payment.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Secret or shared?",
+        "steps": [
+          "A secret PIN protects the account from fraud."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A 2% fee is charged on a transfer of 100 000 FCFA. Find the fee, in FCFA.",
+        "answer": "2000",
+        "hint": "rate × amount.",
+        "steps": [
+          "2% × 100 000 = 2 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For a transfer of 50 000 FCFA with a fee of 500 FCFA, find the total debited, in FCFA.",
+        "answer": "50500",
+        "hint": "amount + fee.",
+        "steps": [
+          "50 000 + 500 = 50 500 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 1% fee is charged on 80 000 FCFA. Find the fee, in FCFA.",
+        "answer": "800",
+        "hint": "rate × amount.",
+        "steps": [
+          "1% × 80 000 = 800 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "A key risk of electronic payment is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "It is slower than cash",
+            "whyWrong": "It is usually faster than cash."
+          },
+          {
+            "id": "b",
+            "label": "Fraud, scams or a lost PIN"
+          },
+          {
+            "id": "c",
+            "label": "It leaves no record",
+            "whyWrong": "It leaves an electronic record."
+          }
+        ],
+        "hint": "What can go wrong?",
+        "steps": [
+          "Fraud or a lost PIN can cause loss."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Telling the amount debited equals only the amount sent, ignoring the fee.",
+      "why": "The provider adds a transaction fee, so the account is debited the amount sent PLUS the fee.",
+      "right": "amount debited = amount sent + fee."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Electronic money is value held and moved electronically, not as cash.",
+        "Mobile money is a balance on a phone; smart/bank cards pay via a chip and PIN.",
+        "fee = rate × amount; amount debited = amount sent + fee.",
+        "Benefits: fast, convenient, safer than cash, a record of payments.",
+        "Risks: fraud, lost PIN, network failure, accumulating fees."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Electronic money",
+          "back": "Value held and moved electronically, not as cash"
+        },
+        {
+          "front": "Mobile money",
+          "back": "A money balance held on a phone account"
+        },
+        {
+          "front": "Transaction fee",
+          "back": "rate × amount"
+        },
+        {
+          "front": "Amount debited",
+          "back": "amount sent + fee"
+        },
+        {
+          "front": "Main risk",
+          "back": "Fraud, scams or a lost PIN"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A 1% fee on a transfer of 200 000 FCFA. Fee, in FCFA?",
+          "answer": "2000",
+          "hint": "rate × amount.",
+          "steps": [
+            "1% × 200 000 = 2 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Send 30 000 FCFA with a fee of 450 FCFA. Total debited, in FCFA?",
+          "answer": "30450",
+          "hint": "amount + fee.",
+          "steps": [
+            "30 000 + 450 = 30 450 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A smart card authorises a payment using:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A signature only",
+              "whyWrong": "Smart cards use a chip and PIN."
+            },
+            {
+              "id": "b",
+              "label": "A chip and a PIN"
+            },
+            {
+              "id": "c",
+              "label": "Cash",
+              "whyWrong": "A card payment is not cash."
+            }
+          ],
+          "hint": "Chip and PIN.",
+          "steps": [
+            "A chip and a PIN."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: electronic payments leave a record of each transaction.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Record or not?",
+          "steps": [
+            "A record is kept of each payment."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A 2.5% fee on 40 000 FCFA. Fee, in FCFA?",
+          "answer": "1000",
+          "hint": "0.025 × amount.",
+          "steps": [
+            "2.5% × 40 000 = 1 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "An advantage of mobile money over cash is that it is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Always free",
+              "whyWrong": "Providers charge fees."
+            },
+            {
+              "id": "b",
+              "label": "Safer to send than carrying cash"
+            },
+            {
+              "id": "c",
+              "label": "Impossible to trace",
+              "whyWrong": "It is traceable, which aids security."
+            }
+          ],
+          "hint": "Carrying cash vs sending value.",
+          "steps": [
+            "Safer to move than carrying cash."
+          ]
+        }
+      ]
+    }
+  ]
+}

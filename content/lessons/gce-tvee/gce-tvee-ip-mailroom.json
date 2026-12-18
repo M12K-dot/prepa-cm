@@ -1,0 +1,392 @@
+{
+  "slug": "gce-tvee-ip-mailroom",
+  "locale": "en",
+  "topicCode": "TV.IP.MAIL",
+  "title": "The mailroom: incoming and outgoing mail",
+  "subject": "BUREAU",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Office practice: mail",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Describe the handling of incoming mail",
+    "Describe the handling of outgoing mail",
+    "Explain the registers used in the mailroom"
+  ],
+  "competences": [
+    "Order the steps of mail handling",
+    "Compute the postage for a batch of mail"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.IP.MAIL"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A large office receives and sends a great deal of post. The **mailroom** handles it in an orderly way so nothing is lost or delayed, keeping **registers** that record what came in and what went out."
+    },
+    {
+      "type": "explain",
+      "title": "Incoming mail",
+      "md": "Handling **incoming mail** in order:\n1. **receive** and sort by department;\n2. **open** (except items marked private/confidential);\n3. **date-stamp** each item;\n4. **record** money or valuables in the **remittance book**;\n5. **distribute** to the right person, often via an inward-mail register.\n\nThis makes sure every item is tracked and reaches the right desk.",
+      "simpler": "Receive, sort, open, stamp, record any money, then deliver to the right person."
+    },
+    {
+      "type": "explain",
+      "title": "Outgoing mail and registers",
+      "md": "Handling **outgoing mail**:\n1. collect letters from departments;\n2. check each is signed and enclosures are attached;\n3. fold, insert and seal;\n4. weigh and **frank** or stamp with the right postage;\n5. record in the **outward-mail register** and dispatch.\n\n**Registers**: the inward and outward mail registers log items in and out; the **remittance book** records cash, cheques or money orders received.",
+      "more": "A franking machine prints prepaid postage and keeps a running total, saving the cost of buying stamps one by one."
+    },
+    {
+      "type": "formula",
+      "label": "Postage of a batch",
+      "expr": "total postage = number of items × postage per item"
+    },
+    {
+      "type": "example",
+      "title": "Handling a cheque in the post",
+      "statement": "A letter arrives containing a cheque. What must the mailroom do?",
+      "steps": [
+        "Open and date-stamp the letter (it is not marked private).",
+        "Record the cheque in the remittance book (payer, amount, date).",
+        "Pass the cheque to the accounts department.",
+        "File or forward the covering letter."
+      ],
+      "result": "Record it in the remittance book, then pass it to accounts."
+    },
+    {
+      "type": "example",
+      "title": "Postage for a batch",
+      "statement": "An office posts 10 letters, each needing 500 FCFA postage. Find the total postage.",
+      "steps": [
+        "total = number × postage per item.",
+        "= 10 × 500 = 5 000 FCFA."
+      ],
+      "result": "Total postage 5 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which incoming item is NOT opened in the mailroom?",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "An ordinary invoice",
+            "whyWrong": "Ordinary mail is opened."
+          },
+          {
+            "id": "b",
+            "label": "A letter marked 'Private & Confidential'"
+          },
+          {
+            "id": "c",
+            "label": "A circular",
+            "whyWrong": "A circular is ordinary mail."
+          }
+        ],
+        "hint": "Private mail.",
+        "steps": [
+          "Items marked private or confidential are left unopened."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: money received in the post is recorded in the remittance book.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Where is money recorded?",
+        "steps": [
+          "The remittance book logs cash, cheques and money orders received."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "An office posts 20 letters at 300 FCFA each. Find the total postage, in FCFA.",
+        "answer": "6000",
+        "hint": "number × postage each.",
+        "steps": [
+          "20 × 300 = 6 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The first step for incoming mail is to:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Distribute it to staff",
+            "whyWrong": "Distribution is the last step."
+          },
+          {
+            "id": "b",
+            "label": "Receive and sort it"
+          },
+          {
+            "id": "c",
+            "label": "Frank it",
+            "whyWrong": "Franking applies to outgoing mail."
+          }
+        ],
+        "hint": "Before opening.",
+        "steps": [
+          "Receive and sort it."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An office posts 50 letters at 200 FCFA each. Find the total postage, in FCFA.",
+        "answer": "10000",
+        "hint": "number × postage each.",
+        "steps": [
+          "50 × 200 = 10 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "A franking machine is used to:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Open incoming letters",
+            "whyWrong": "That is not its purpose."
+          },
+          {
+            "id": "b",
+            "label": "Print prepaid postage on outgoing mail"
+          },
+          {
+            "id": "c",
+            "label": "Record incoming cheques",
+            "whyWrong": "That is the remittance book."
+          }
+        ],
+        "hint": "Postage on outgoing mail.",
+        "steps": [
+          "Print prepaid postage on outgoing mail."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Opening every incoming letter, including those marked private or confidential.",
+      "why": "Private and confidential items must reach the addressee unopened, to protect confidentiality.",
+      "right": "Open ordinary mail; leave private/confidential items sealed."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Incoming mail: receive, sort, open (not private), date-stamp, record money, distribute.",
+        "Outgoing mail: collect, check, seal, weigh, frank/stamp, record, dispatch.",
+        "The remittance book records money received in the post.",
+        "Inward and outward registers log items in and out.",
+        "total postage = number of items × postage per item."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "First step for incoming mail",
+          "back": "Receive and sort"
+        },
+        {
+          "front": "Private/confidential mail",
+          "back": "Delivered unopened to the addressee"
+        },
+        {
+          "front": "Remittance book",
+          "back": "Records money received in the post"
+        },
+        {
+          "front": "Franking machine",
+          "back": "Prints prepaid postage on outgoing mail"
+        },
+        {
+          "front": "Total postage",
+          "back": "number of items × postage per item"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Post 15 letters at 400 FCFA each. Total postage, in FCFA?",
+          "answer": "6000",
+          "hint": "number × each.",
+          "steps": [
+            "15 × 400 = 6 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Date-stamping incoming mail shows:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "The postage paid",
+              "whyWrong": "That is franking."
+            },
+            {
+              "id": "b",
+              "label": "The date it was received"
+            },
+            {
+              "id": "c",
+              "label": "The sender's balance",
+              "whyWrong": "Not recorded by a date stamp."
+            }
+          ],
+          "hint": "When it arrived.",
+          "steps": [
+            "The date it was received."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: outgoing letters should be checked for signatures and enclosures before sealing.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Before sealing.",
+          "steps": [
+            "Check each is complete before it is sealed and sent."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Post 80 letters at 250 FCFA each. Total postage, in FCFA?",
+          "answer": "20000",
+          "hint": "number × each.",
+          "steps": [
+            "80 × 250 = 20 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The outward-mail register records:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Items received",
+              "whyWrong": "That is the inward register."
+            },
+            {
+              "id": "b",
+              "label": "Items sent out"
+            },
+            {
+              "id": "c",
+              "label": "Staff salaries",
+              "whyWrong": "Payroll is unrelated to the mail register."
+            }
+          ],
+          "hint": "Out of the office.",
+          "steps": [
+            "Items sent out of the office."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: sorting incoming mail by department speeds up distribution.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Does sorting help?",
+          "steps": [
+            "Sorting first lets each item reach the right desk quickly."
+          ]
+        }
+      ]
+    }
+  ]
+}
