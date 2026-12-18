@@ -1,0 +1,495 @@
+{
+  "slug": "tle-ti-physique-dipole-rc",
+  "locale": "fr",
+  "topicCode": "FX.PHY.TI_RC",
+  "title": "Le condensateur et le dipôle RC : charge et décharge",
+  "subject": "PHY",
+  "exams": [
+    "CL_TLE",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "TI"
+  ],
+  "chapter": "Électricité : dipôles RC et LC",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Relier charge, capacité et tension d'un condensateur, et intensité et dérivée de la tension",
+    "Établir l'équation différentielle de la charge d'un condensateur à travers un résistor",
+    "Utiliser la constante de temps τ = RC pour exploiter une courbe de charge ou de décharge"
+  ],
+  "competences": [
+    "Calculer la tension aux bornes du condensateur à une date donnée",
+    "Calculer l'énergie emmagasinée dans un condensateur"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TLE-TI.PHY.RC"
+  ],
+  "sources": [
+    "ti-minesec-fiche-progression-physique-tle"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand on coupe une vieille radio au marché Mokolo, son voyant reste encore allumé une fraction de seconde. Le flash d'un appareil photo se recharge en quelques secondes avant de libérer d'un coup son énergie. Derrière ces deux phénomènes se cache le même composant : le **condensateur**.\n\nAssocié à un résistor, il forme un **dipôle RC**, dont la charge et la décharge ne sont pas instantanées : elles suivent des lois exponentielles caractérisées par une durée typique, la constante de temps."
+    },
+    {
+      "type": "explain",
+      "title": "Le condensateur : charge et capacité",
+      "md": "Un condensateur est formé de deux conducteurs (les armatures) séparés par un isolant. Lorsqu'il est chargé, l'armature A porte la charge q et l'armature B la charge −q.\n\nLa charge est proportionnelle à la tension : **q = C u**, où C est la **capacité** en farads (F). En pratique on utilise des sous-multiples : 1 µF = 10⁻⁶ F, 1 nF = 10⁻⁹ F.\n\nAvec la convention récepteur, l'intensité du courant qui arrive sur l'armature A est i = dq/dt, donc **i = C du/dt**.",
+      "simpler": "Le condensateur est un petit réservoir de charges : plus la tension est grande, plus il en contient, et le courant mesure à quelle vitesse il se remplit."
+    },
+    {
+      "type": "lab",
+      "title": "Charge d'un condensateur : u_C(t) = E(1 − e^(−t/τ))",
+      "caption": "Constante de temps τ = RC. À t = τ, le condensateur est chargé à 63 % ; à 5τ, il est pratiquement chargé.",
+      "params": [
+        {
+          "name": "E",
+          "label": "E",
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "value": 6,
+          "unit": "V"
+        },
+        {
+          "name": "R",
+          "label": "R",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "value": 2,
+          "unit": "kΩ"
+        },
+        {
+          "name": "C",
+          "label": "C",
+          "min": 100,
+          "max": 1000,
+          "step": 100,
+          "value": 500,
+          "unit": "µF"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 13,
+        "curves": [
+          {
+            "expr": "E*(1-exp(-x/(R*C*0.001)))"
+          }
+        ],
+        "xLabel": "t (s)",
+        "yLabel": "u_C (V)"
+      },
+      "outputs": [
+        {
+          "label": "τ = RC",
+          "expr": "R*C*0.001",
+          "digits": 2,
+          "unit": "s"
+        },
+        {
+          "label": "u_C(τ)",
+          "expr": "E*(1-exp(-1))",
+          "digits": 2,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Constante de temps",
+      "md": "La **constante de temps** d'un dipôle RC est τ = R C. Elle s'exprime en secondes et mesure la rapidité de la charge ou de la décharge."
+    },
+    {
+      "type": "proof",
+      "title": "Équation différentielle de la charge",
+      "md": "Le dipôle RC est relié à un générateur de tension constante E. Loi des mailles : E = u_R + u = R i + u. Comme i = C du/dt :\n\n**RC du/dt + u = E**.\n\nOn vérifie que u(t) = E (1 − e^(−t/τ)) avec τ = RC est solution : du/dt = (E/τ) e^(−t/τ), donc RC du/dt + u = E e^(−t/τ) + E − E e^(−t/τ) = E. De plus u(0) = 0 : le condensateur est initialement déchargé."
+    },
+    {
+      "type": "formula",
+      "label": "Charge sous la tension E (condensateur initialement déchargé)",
+      "expr": "u(t) = E (1 − e^(−t/τ))   et   i(t) = (E/R) e^(−t/τ)"
+    },
+    {
+      "type": "formula",
+      "label": "Décharge dans un résistor (u(0) = E)",
+      "expr": "u(t) = E e^(−t/τ)"
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Ce qu'il faut retenir sur τ",
+      "md": "- À t = τ, pendant la charge, u = E (1 − e⁻¹) ≈ 0,63 E : le condensateur est chargé à 63 %.\n- À t = τ, pendant la décharge, u = E e⁻¹ ≈ 0,37 E.\n- Au bout de 5τ, on considère la charge (ou la décharge) terminée (plus de 99 %).\n- La tangente à l'origine de la courbe de charge coupe l'asymptote u = E à la date t = τ."
+    },
+    {
+      "type": "explain",
+      "title": "Énergie emmagasinée",
+      "md": "Un condensateur chargé stocke de l'énergie électrique : **E_C = ½ C u²** (en joules). Cette énergie est restituée lors de la décharge, par exemple dans la lampe d'un flash.\n\nLa tension aux bornes d'un condensateur est **continue** (elle ne peut pas sauter brusquement), car cela demanderait une puissance infinie. Le courant, lui, peut changer brusquement.",
+      "more": "En régime permanent (fin de charge), u = E et du/dt = 0, donc i = 0 : un condensateur chargé se comporte comme un interrupteur ouvert en courant continu."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 150'><line x1='30' y1='130' x2='250' y2='130' stroke='#475569'/><line x1='30' y1='140' x2='30' y2='10' stroke='#475569'/><line x1='30' y1='30' x2='245' y2='30' stroke='#64748b' stroke-dasharray='4 3'/><text x='10' y='34' font-size='12'>E</text><path d='M30 130 C 60 70, 90 45, 130 36 S 200 31, 245 30' fill='none' stroke='#047857' stroke-width='2.5'/><line x1='30' y1='130' x2='78' y2='30' stroke='#d97706' stroke-width='1.5'/><line x1='78' y1='30' x2='78' y2='130' stroke='#d97706' stroke-dasharray='3 3'/><text x='74' y='144' font-size='12' fill='#d97706'>τ</text><text x='240' y='144' font-size='12'>t</text><text x='34' y='16' font-size='12'>u</text></svg>",
+      "alt": "Courbe verte de charge u(t) qui part de zéro et tend vers l'asymptote horizontale E ; la tangente à l'origine, en orange, coupe l'asymptote à la date t = τ.",
+      "caption": "Charge d'un condensateur : détermination graphique de τ par la tangente à l'origine."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter un circuit RC",
+      "steps": [
+        "Convertir R en ohms et C en farads.",
+        "Calculer τ = RC en secondes.",
+        "Identifier la phase : charge (u croît vers E) ou décharge (u décroît vers 0).",
+        "Appliquer la bonne expression de u(t) et calculer le rapport t/τ avant l'exponentielle.",
+        "Pour trouver une date, isoler l'exponentielle puis prendre le logarithme népérien."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Charge d'un condensateur",
+      "statement": "Un condensateur de capacité C = 100 µF, initialement déchargé, est chargé sous E = 12 V à travers un résistor R = 10 kΩ. Calcule τ, la tension à t = τ et l'énergie stockée en fin de charge.",
+      "steps": [
+        "τ = R C = 10 × 10³ × 100 × 10⁻⁶ = 1,0 s.",
+        "u(τ) = 12 × (1 − e⁻¹) = 12 × 0,632 ≈ 7,6 V.",
+        "En fin de charge, u = E = 12 V : E_C = ½ × 100 × 10⁻⁶ × 12² = 7,2 × 10⁻³ J."
+      ],
+      "result": "τ = 1,0 s ; u(τ) ≈ 7,6 V ; E_C = 7,2 × 10⁻³ J."
+    },
+    {
+      "type": "example",
+      "title": "Décharge dans un résistor",
+      "statement": "Un condensateur de 470 µF chargé sous 9,0 V se décharge dans un résistor de 2,2 kΩ. Quelle est la tension à ses bornes 2,0 s après le début de la décharge ?",
+      "steps": [
+        "τ = 2,2 × 10³ × 470 × 10⁻⁶ ≈ 1,03 s.",
+        "t/τ = 2,0 / 1,034 ≈ 1,93.",
+        "u = 9,0 × e^(−1,93) ≈ 9,0 × 0,145 ≈ 1,3 V."
+      ],
+      "result": "u ≈ 1,3 V."
+    },
+    {
+      "type": "example",
+      "title": "Date de demi-charge",
+      "statement": "Un dipôle RC de constante de temps τ = 1,0 s est chargé sous E. À quelle date u = E/2 ?",
+      "steps": [
+        "E (1 − e^(−t/τ)) = E/2 donne e^(−t/τ) = 1/2.",
+        "−t/τ = ln(1/2) = −ln 2, donc t = τ ln 2.",
+        "t = 1,0 × 0,693 ≈ 0,69 s."
+      ],
+      "result": "t = τ ln 2 ≈ 0,69 s.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité du produit R × C ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le farad",
+            "whyWrong": "Le farad est l'unité de C seul."
+          },
+          {
+            "id": "b",
+            "label": "La seconde"
+          },
+          {
+            "id": "c",
+            "label": "L'ohm",
+            "whyWrong": "L'ohm est l'unité de R seul."
+          }
+        ],
+        "answer": "b",
+        "hint": "RC est la constante de temps.",
+        "steps": [
+          "R en Ω = V/A ; C en F = C/V = A·s/V.",
+          "R × C : (V/A) × (A·s/V) = s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : à la date t = τ, un condensateur initialement déchargé est chargé à environ 63 % de la tension E.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Calcule 1 − e⁻¹.",
+        "steps": [
+          "u(τ) = E (1 − e⁻¹) ≈ 0,632 E."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un condensateur de capacité 2,2 µF est soumis à une tension de 10 V. Quelle charge q porte-t-il, en microcoulombs (µC) ?",
+        "answer": "22",
+        "hint": "q = C u.",
+        "steps": [
+          "q = 2,2 × 10⁻⁶ × 10 = 2,2 × 10⁻⁵ C = 22 µC."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule la constante de temps, en s, d'un dipôle formé d'un résistor de 4,7 kΩ et d'un condensateur de 220 µF.",
+        "answer": "1.034",
+        "tolerance": 0.01,
+        "hint": "Convertis kΩ en Ω et µF en F.",
+        "steps": [
+          "τ = 4,7 × 10³ × 220 × 10⁻⁶ = 1,034 s ≈ 1,0 s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un condensateur initialement déchargé est chargé sous E = 10 V. Quelle est la tension à ses bornes, en V, à la date t = 2τ ?",
+        "answer": "8.65",
+        "tolerance": 0.01,
+        "hint": "u = E (1 − e^(−2)).",
+        "steps": [
+          "e⁻² ≈ 0,135.",
+          "u = 10 × (1 − 0,135) ≈ 8,6 V (8,65 V)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Quelle énergie, en J, est stockée dans un condensateur de 1 000 µF chargé sous 12 V ?",
+        "answer": "0.072",
+        "hint": "E_C = ½ C u², avec C en farads.",
+        "steps": [
+          "C = 1,000 × 10⁻³ F.",
+          "E_C = ½ × 1,0 × 10⁻³ × 144 = 7,2 × 10⁻² J."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir : τ = 10 × 100 = 1 000 s pour R = 10 kΩ et C = 100 µF.",
+      "why": "Les préfixes k (10³) et µ (10⁻⁶) changent complètement le résultat : ici on se trompe d'un facteur 1 000.",
+      "right": "τ = 10 × 10³ × 100 × 10⁻⁶ = 1,0 s."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que la tension aux bornes du condensateur saute à E dès la fermeture de l'interrupteur.",
+      "why": "La tension aux bornes d'un condensateur est continue : elle part de sa valeur initiale et évolue progressivement.",
+      "right": "C'est l'intensité qui saute à E/R à t = 0, puis décroît."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "q = C u et i = C du/dt (convention récepteur).",
+        "Charge : RC du/dt + u = E, solution u = E(1 − e^(−t/τ)).",
+        "Décharge : u = E e^(−t/τ).",
+        "τ = RC (en s) : 63 % de la charge à t = τ, charge terminée vers 5τ.",
+        "Énergie stockée : ½ C u²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation charge–tension",
+          "back": "q = C u (C en farads)"
+        },
+        {
+          "front": "Intensité dans un condensateur",
+          "back": "i = C du/dt"
+        },
+        {
+          "front": "Constante de temps d'un dipôle RC",
+          "back": "τ = RC, en secondes"
+        },
+        {
+          "front": "Tension de charge",
+          "back": "u(t) = E (1 − e^(−t/τ))"
+        },
+        {
+          "front": "Tension de décharge",
+          "back": "u(t) = E e^(−t/τ)"
+        },
+        {
+          "front": "Énergie d'un condensateur",
+          "back": "½ C u²"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule τ, en s, pour R = 2,0 kΩ et C = 500 µF.",
+          "answer": "1",
+          "hint": "τ = RC.",
+          "steps": [
+            "τ = 2,0 × 10³ × 500 × 10⁻⁶ = 1,0 s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "En fin de charge (régime permanent), l'intensité du courant dans le circuit RC est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "maximale et égale à E/R",
+              "whyWrong": "C'est sa valeur à t = 0."
+            },
+            {
+              "id": "b",
+              "label": "nulle"
+            },
+            {
+              "id": "c",
+              "label": "égale à E/(RC)",
+              "whyWrong": "Cette expression n'a pas la dimension d'une intensité."
+            }
+          ],
+          "answer": "b",
+          "hint": "En régime permanent, u ne varie plus.",
+          "steps": [
+            "u = E constante, donc du/dt = 0 et i = C du/dt = 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un condensateur chargé sous 12 V se décharge dans un résistor. Quelle est la tension à ses bornes, en V, à t = τ ?",
+          "answer": "4.41",
+          "tolerance": 0.01,
+          "hint": "u = E e⁻¹.",
+          "steps": [
+            "u = 12 × e⁻¹ = 12 × 0,368 ≈ 4,4 V."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un condensateur initialement déchargé est chargé sous 12 V avec τ = 0,50 s. Au bout de combien de secondes la tension atteint-elle 6,0 V ? (3 chiffres significatifs)",
+          "answer": "0.347",
+          "tolerance": 0.01,
+          "hint": "6,0 V = E/2 : utilise t = τ ln 2.",
+          "steps": [
+            "12 (1 − e^(−t/τ)) = 6 ⇒ e^(−t/τ) = 0,5.",
+            "t = τ ln 2 = 0,50 × 0,693 ≈ 0,347 s."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque situation à son expression.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Tension pendant la charge"
+              },
+              {
+                "id": "2",
+                "label": "Tension pendant la décharge"
+              },
+              {
+                "id": "3",
+                "label": "Énergie stockée"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "½ C u²"
+              },
+              {
+                "id": "b",
+                "label": "E (1 − e^(−t/τ))"
+              },
+              {
+                "id": "c",
+                "label": "E e^(−t/τ)"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Pendant la charge, u part de 0 et tend vers E.",
+          "steps": [
+            "Charge : E(1 − e^(−t/τ)).",
+            "Décharge : E e^(−t/τ).",
+            "Énergie : ½ C u²."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : si l'on double la résistance R, la charge du condensateur est deux fois plus lente.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "τ = RC.",
+          "steps": [
+            "τ est proportionnelle à R : doubler R double τ, donc toutes les durées caractéristiques de la charge."
+          ]
+        }
+      ]
+    }
+  ]
+}

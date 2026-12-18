@@ -1,0 +1,458 @@
+{
+  "slug": "tle-ti-chimie-acides-bases",
+  "locale": "fr",
+  "topicCode": "FX.CHI.TI_ACIDE_BASE",
+  "title": "pH, acides et bases forts et faibles, constante d'acidité",
+  "subject": "CHI",
+  "exams": [
+    "CL_TLE",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "TI"
+  ],
+  "chapter": "Acides et bases en solution aqueuse",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Définir et calculer le pH d'une solution aqueuse à partir de [H₃O⁺], et inversement",
+    "Distinguer un acide (ou une base) fort d'un acide (ou d'une base) faible",
+    "Utiliser Ka, pKa et la relation pH = pKa + log([A⁻]/[AH]) pour trouver l'espèce prédominante"
+  ],
+  "competences": [
+    "Calculer le pH d'une solution d'acide fort ou de base forte",
+    "Tracer et exploiter un diagramme de prédominance"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TLE-TI.CHI.ACIDE_BASE"
+  ],
+  "sources": [
+    "ti-minesec-chemistry-national-harmonised"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le jus de citron vert du marché de Mvog-Ada pique la langue, l'eau savonneuse glisse entre les doigts : l'un est acide, l'autre basique. Les agriculteurs de l'Ouest mesurent l'acidité de leurs sols avant de planter, et les laboratoires surveillent celle de l'eau de la CAMWATER.\n\nUn seul nombre résume cette propriété : le **pH**. Dans cette leçon, tu apprends à le calculer et à comprendre pourquoi deux acides de même concentration n'ont pas forcément le même pH."
+    },
+    {
+      "type": "explain",
+      "title": "Ions oxonium, ions hydroxyde et pH",
+      "md": "Dans l'eau, un **acide** au sens de Brønsted est une espèce capable de **céder un proton H⁺** ; une **base** est une espèce capable de **capter un proton**. En solution, le proton est porté par l'ion **oxonium H₃O⁺**.\n\nL'eau elle-même réagit très faiblement sur elle-même (autoprotolyse) : 2 H₂O ⇌ H₃O⁺ + OH⁻. À 25 °C, le **produit ionique** de l'eau vaut Ke = [H₃O⁺][OH⁻] = 1,0 × 10⁻¹⁴.\n\nPour éviter les puissances de 10, on définit le **pH** : pH = −log[H₃O⁺], où [H₃O⁺] est exprimée en mol/L.",
+      "simpler": "Le pH compte les zéros après la virgule de la concentration en H₃O⁺ : 0,001 mol/L donne pH = 3.",
+      "more": "Une solution est acide si [H₃O⁺] > [OH⁻], soit pH < 7 à 25 °C ; neutre si pH = 7 ; basique si pH > 7. Ce seuil de 7 n'est valable qu'à 25 °C, car Ke dépend de la température."
+    },
+    {
+      "type": "lab",
+      "title": "pH d'un mélange acide / base conjuguée",
+      "caption": "pH = pKa + log([A⁻]/[AH]). Quand [A⁻] = [AH], pH = pKa : c'est la demi-équivalence.",
+      "params": [
+        {
+          "name": "K",
+          "label": "pKa",
+          "min": 2,
+          "max": 12,
+          "step": 0.1,
+          "value": 4.8
+        },
+        {
+          "name": "r",
+          "label": "log([A⁻]/[AH])",
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "value": 0
+        }
+      ],
+      "plot": {
+        "xMin": -2,
+        "xMax": 2,
+        "yMin": 0,
+        "yMax": 14,
+        "curves": [
+          {
+            "expr": "K+x"
+          }
+        ],
+        "xLabel": "log([A⁻]/[AH])",
+        "yLabel": "pH"
+      },
+      "outputs": [
+        {
+          "label": "pH",
+          "expr": "K+r",
+          "digits": 2
+        },
+        {
+          "label": "[A⁻]/[AH]",
+          "expr": "10^r",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "pH et concentrations (25 °C)",
+      "expr": "pH = −log[H₃O⁺]   ⇔   [H₃O⁺] = 10^(−pH)   ;   [H₃O⁺][OH⁻] = 1,0 × 10⁻¹⁴"
+    },
+    {
+      "type": "definition",
+      "term": "Acide fort, acide faible",
+      "md": "Un **acide fort** réagit **totalement** avec l'eau : AH + H₂O → A⁻ + H₃O⁺ (exemple : l'acide chlorhydrique). Un **acide faible** réagit **partiellement** : AH + H₂O ⇌ A⁻ + H₃O⁺ (exemple : l'acide éthanoïque du vinaigre). Même définition pour les bases fortes (soude) et faibles (ammoniac)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "pH des solutions fortes de concentration C",
+      "md": "- Acide fort : [H₃O⁺] = C, donc **pH = −log C**.\n- Base forte : [OH⁻] = C, donc [H₃O⁺] = 10⁻¹⁴ / C et **pH = 14 + log C**.\n\nCes formules sont valables pour 10⁻⁶ mol/L < C < 10⁻¹ mol/L environ. Pour un acide faible de concentration C, pH > −log C."
+    },
+    {
+      "type": "explain",
+      "title": "Couples acide/base, Ka et pKa",
+      "md": "Un acide AH et sa base conjuguée A⁻ forment un **couple acide/base** noté AH/A⁻. Exemples : CH₃COOH/CH₃COO⁻, NH₄⁺/NH₃, H₃O⁺/H₂O, H₂O/OH⁻.\n\nPour un acide faible, à l'équilibre, la **constante d'acidité** est Ka = [A⁻][H₃O⁺] / [AH], et pKa = −log Ka. Plus le pKa est petit, plus l'acide est fort (il cède plus facilement son proton).\n\nEn prenant le logarithme de Ka, on obtient la relation de Henderson : **pH = pKa + log([A⁻]/[AH])**.",
+      "simpler": "Quand pH = pKa, il y a autant d'acide que de base. Si le pH est plus grand que le pKa, c'est la base qui domine ; s'il est plus petit, c'est l'acide."
+    },
+    {
+      "type": "formula",
+      "label": "Relation entre pH et pKa",
+      "expr": "pH = pKa + log([A⁻] / [AH])"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 80'><line x1='15' y1='40' x2='250' y2='40' stroke='#475569' stroke-width='2'/><polygon points='250,40 242,35 242,45' fill='#475569'/><text x='240' y='62' font-size='12'>pH</text><line x1='130' y1='30' x2='130' y2='50' stroke='#d97706' stroke-width='2'/><text x='116' y='22' font-size='12' fill='#d97706'>pKa</text><text x='35' y='62' font-size='12' fill='#b91c1c'>AH prédomine</text><text x='145' y='62' font-size='12' fill='#1d4ed8'>A⁻ prédomine</text></svg>",
+      "alt": "Axe des pH gradué avec la valeur pKa au milieu ; à gauche de pKa, l'acide AH prédomine ; à droite, la base A⁻ prédomine.",
+      "caption": "Diagramme de prédominance d'un couple AH/A⁻."
+    },
+    {
+      "type": "method",
+      "title": "Reconnaître un acide fort ou faible à partir d'une mesure",
+      "steps": [
+        "Calculer −log C, où C est la concentration apportée en acide.",
+        "Comparer avec le pH mesuré.",
+        "Si pH = −log C, l'acide est fort ; si pH > −log C, l'acide est faible.",
+        "Pour un acide faible, calculer le taux d'avancement τ = [H₃O⁺] / C pour mesurer la proportion d'acide dissocié."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "pH d'un acide fort et d'une base forte",
+      "statement": "Calcule le pH à 25 °C : (a) d'une solution d'acide chlorhydrique de concentration 2,0 × 10⁻³ mol/L ; (b) d'une solution d'hydroxyde de sodium de concentration 5,0 × 10⁻² mol/L.",
+      "steps": [
+        "(a) Acide fort : pH = −log(2,0 × 10⁻³) = 3 − log 2,0 = 3 − 0,30 = 2,70.",
+        "(b) Base forte : pH = 14 + log(5,0 × 10⁻²) = 14 + (−1,30) = 12,70."
+      ],
+      "result": "(a) pH = 2,70 ; (b) pH = 12,70."
+    },
+    {
+      "type": "example",
+      "title": "Le vinaigre : un acide faible",
+      "statement": "Une solution d'acide éthanoïque de concentration C = 1,0 × 10⁻² mol/L a un pH mesuré de 3,4 à 25 °C. L'acide est-il fort ou faible ? Calcule la proportion d'acide dissocié.",
+      "steps": [
+        "−log C = −log(1,0 × 10⁻²) = 2,0.",
+        "Le pH mesuré (3,4) est supérieur à 2,0 : l'acide est faible.",
+        "[H₃O⁺] = 10^(−3,4) ≈ 4,0 × 10⁻⁴ mol/L.",
+        "τ = 4,0 × 10⁻⁴ / 1,0 × 10⁻² = 0,040, soit 4,0 %."
+      ],
+      "result": "L'acide éthanoïque est faible : seulement 4 % des molécules ont cédé leur proton."
+    },
+    {
+      "type": "example",
+      "title": "Espèce prédominante",
+      "statement": "Le couple CH₃COOH/CH₃COO⁻ a un pKa de 4,8. Quelle forme prédomine dans une solution de pH 6,8 ? Calcule le rapport [CH₃COO⁻]/[CH₃COOH].",
+      "steps": [
+        "pH > pKa : la base CH₃COO⁻ prédomine.",
+        "log([A⁻]/[AH]) = pH − pKa = 6,8 − 4,8 = 2,0.",
+        "[A⁻]/[AH] = 10² = 100."
+      ],
+      "result": "L'ion éthanoate prédomine : il est 100 fois plus abondant que l'acide.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Selon Brønsted, un acide est une espèce chimique capable de :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "céder un proton H⁺"
+          },
+          {
+            "id": "b",
+            "label": "capter un proton H⁺",
+            "whyWrong": "C'est la définition d'une base."
+          },
+          {
+            "id": "c",
+            "label": "céder un électron",
+            "whyWrong": "Céder des électrons, c'est le propre d'un réducteur (oxydoréduction)."
+          }
+        ],
+        "answer": "a",
+        "hint": "Acide : donneur ; base : accepteur.",
+        "steps": [
+          "Un acide cède un proton H⁺, une base en capte un."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si l'on dilue 10 fois une solution d'acide chlorhydrique de pH 2,0, son pH devient 3,0.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pour un acide fort, pH = −log C.",
+        "steps": [
+          "C est divisée par 10, donc −log C augmente de 1.",
+          "pH = 2,0 + 1 = 3,0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Une solution a une concentration [H₃O⁺] = 1,0 × 10⁻⁴ mol/L. Quel est son pH ?",
+        "answer": "4",
+        "hint": "pH = −log[H₃O⁺].",
+        "steps": [
+          "pH = −log(10⁻⁴) = 4,0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une solution a un pH de 11,0 à 25 °C. Quelle est sa concentration en ions hydroxyde OH⁻, en mol/L ?",
+        "answer": "0.001",
+        "hint": "Calcule [H₃O⁺], puis utilise Ke.",
+        "steps": [
+          "[H₃O⁺] = 10⁻¹¹ mol/L.",
+          "[OH⁻] = 10⁻¹⁴ / 10⁻¹¹ = 10⁻³ mol/L = 0,001 mol/L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule le pH d'une solution d'acide nitrique (acide fort) de concentration 3,0 × 10⁻³ mol/L. Donne 2 décimales.",
+        "answer": "2.52",
+        "tolerance": 0.005,
+        "hint": "log 3,0 ≈ 0,477.",
+        "steps": [
+          "pH = −log(3,0 × 10⁻³) = 3 − 0,477 ≈ 2,52."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Le couple NH₄⁺/NH₃ a un pKa de 9,2. Dans une solution de pH 7,0, quelle espèce prédomine ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "NH₃",
+            "whyWrong": "NH₃ prédomine seulement si pH > 9,2."
+          },
+          {
+            "id": "b",
+            "label": "NH₄⁺"
+          },
+          {
+            "id": "c",
+            "label": "Les deux sont en quantités égales",
+            "whyWrong": "Ce serait le cas si pH = pKa = 9,2."
+          }
+        ],
+        "answer": "b",
+        "hint": "Compare le pH au pKa.",
+        "steps": [
+          "pH = 7,0 < pKa = 9,2 : la forme acide NH₄⁺ prédomine."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire pH = −log C pour une solution d'acide éthanoïque.",
+      "why": "Cette formule suppose que l'acide réagit totalement avec l'eau. Un acide faible ne libère qu'une partie de ses protons, donc [H₃O⁺] < C.",
+      "right": "Pour un acide faible, pH > −log C ; on utilise Ka ou une mesure du pH."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire qu'une solution de pH 2 est « deux fois plus acide » qu'une solution de pH 4.",
+      "why": "L'échelle de pH est logarithmique : 2 unités de pH correspondent à un facteur 10² sur [H₃O⁺].",
+      "right": "[H₃O⁺] est 100 fois plus grande à pH 2 qu'à pH 4."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "pH = −log[H₃O⁺] ; à 25 °C, Ke = [H₃O⁺][OH⁻] = 10⁻¹⁴.",
+        "Acide fort : pH = −log C ; base forte : pH = 14 + log C.",
+        "Un acide faible réagit partiellement avec l'eau : pH > −log C.",
+        "Ka = [A⁻][H₃O⁺]/[AH] ; pKa = −log Ka ; pH = pKa + log([A⁻]/[AH]).",
+        "pH < pKa : l'acide prédomine ; pH > pKa : la base prédomine."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Définition du pH",
+          "back": "pH = −log[H₃O⁺], [H₃O⁺] en mol/L."
+        },
+        {
+          "front": "Produit ionique de l'eau à 25 °C",
+          "back": "Ke = [H₃O⁺][OH⁻] = 1,0 × 10⁻¹⁴"
+        },
+        {
+          "front": "pH d'une base forte de concentration C",
+          "back": "pH = 14 + log C"
+        },
+        {
+          "front": "Constante d'acidité Ka",
+          "back": "Ka = [A⁻][H₃O⁺] / [AH]"
+        },
+        {
+          "front": "Relation de Henderson",
+          "back": "pH = pKa + log([A⁻]/[AH])"
+        },
+        {
+          "front": "Acide fort ou faible ?",
+          "back": "Fort si pH = −log C ; faible si pH > −log C."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Une solution a un pH de 3,0. Quelle est sa concentration en ions H₃O⁺, en mol/L ?",
+          "answer": "0.001",
+          "hint": "[H₃O⁺] = 10^(−pH).",
+          "steps": [
+            "[H₃O⁺] = 10⁻³ mol/L = 0,001 mol/L."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Quel est le pH à 25 °C d'une solution d'hydroxyde de sodium de concentration 1,0 × 10⁻² mol/L ?",
+          "answer": "12",
+          "hint": "Base forte : pH = 14 + log C.",
+          "steps": [
+            "pH = 14 + log(10⁻²) = 14 − 2 = 12."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la base conjuguée de l'ion ammonium NH₄⁺ ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "NH₃"
+            },
+            {
+              "id": "b",
+              "label": "NH₂⁻",
+              "whyWrong": "NH₂⁻ est la base conjuguée de NH₃, pas de NH₄⁺."
+            },
+            {
+              "id": "c",
+              "label": "NH₅²⁺",
+              "whyWrong": "Une base conjuguée a un proton de moins, pas de plus."
+            }
+          ],
+          "answer": "a",
+          "hint": "Retire un proton H⁺.",
+          "steps": [
+            "NH₄⁺ → NH₃ + H⁺ : le couple est NH₄⁺/NH₃."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Pour le couple NH₄⁺/NH₃ (pKa = 9,2), une solution contient 10 fois plus de NH₃ que de NH₄⁺. Quel est son pH ?",
+          "answer": "10.2",
+          "tolerance": 0.005,
+          "hint": "pH = pKa + log([NH₃]/[NH₄⁺]).",
+          "steps": [
+            "pH = 9,2 + log 10 = 9,2 + 1 = 10,2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "L'acide benzoïque a une constante d'acidité Ka = 6,3 × 10⁻⁵. Calcule son pKa (une décimale).",
+          "answer": "4.2",
+          "tolerance": 0.01,
+          "hint": "pKa = −log Ka.",
+          "steps": [
+            "pKa = −log(6,3 × 10⁻⁵) = 5 − log 6,3 = 5 − 0,80 = 4,2."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : plus le pKa d'un acide est petit, plus cet acide est fort.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Petit pKa ⇔ grand Ka.",
+          "steps": [
+            "Un petit pKa correspond à un grand Ka : l'acide cède plus facilement son proton."
+          ]
+        }
+      ]
+    }
+  ]
+}
