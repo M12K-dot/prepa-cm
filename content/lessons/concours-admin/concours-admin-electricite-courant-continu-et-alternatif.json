@@ -1,0 +1,308 @@
+{
+  "slug": "concours-admin-electricite-courant-continu-et-alternatif",
+  "locale": "fr",
+  "topicCode": "CG.PHY.ELECTRICITE",
+  "title": "Électricité : lois des circuits",
+  "subject": "PHY",
+  "exams": [
+    "EAMAC",
+    "EMIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Physique : électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Appliquer la loi d'Ohm",
+    "Associer des résistances",
+    "Calculer puissance et énergie"
+  ],
+  "competences": [
+    "Maîtriser : Électricité : lois des circuits"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.PHY.ELECTRICITE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'électricité alimente maison, atelier et téléphone. Trois grandeurs : **tension**, **intensité**, **résistance**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Ohm et associations",
+      "md": "**Loi d'Ohm : U = R I** (V, Ω, A). **Résistances en série** : **R = R₁ + R₂**, intensité commune. **En parallèle** : **1/R = 1/R₁ + 1/R₂**, tension commune ; pour deux résistances R = R₁R₂/(R₁ + R₂). Exemple : 30 Ω et 60 Ω en parallèle donnent 20 Ω. **Loi des nœuds** : somme des courants entrants = somme des sortants. **Loi des mailles** : somme des tensions d'une boucle = 0. L'ampèremètre se monte en série, le voltmètre en dérivation."
+    },
+    {
+      "type": "explain",
+      "title": "Puissance, énergie, alternatif",
+      "md": "**P = U I = R I² = U²/R** (watts). **Énergie E = P t** ; en domestique, **E (kWh) = P (kW) × t (h)**. Un appareil de 2 000 W qui fonctionne 3 h consomme 6 kWh. Le courant **alternatif** change de sens périodiquement : **fréquence f = 1/T** (50 Hz au Cameroun, période 20 ms). Tension **efficace** U_eff = U_max/√2 : 220 V efficaces correspondent à environ 311 V maximum. Le **transformateur** modifie la tension alternative : U₂/U₁ = N₂/N₁."
+    },
+    {
+      "type": "example",
+      "title": "Parallèle",
+      "statement": "30 Ω et 60 Ω en parallèle.",
+      "steps": [
+        "30 × 60/(30 + 60)."
+      ],
+      "result": "R = 20 Ω."
+    },
+    {
+      "type": "example",
+      "title": "Énergie",
+      "statement": "2 000 W pendant 3 h.",
+      "steps": [
+        "2 kW × 3 h."
+      ],
+      "result": "6 kWh."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Intensité (A) : U = 12 V, R = 4 Ω.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "U/R.",
+        "steps": [
+          "U/R. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Résistance équivalente (Ω) en série : 10 et 20.",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résistance équivalente (Ω) en parallèle : 30 et 60.",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "1 800/90.",
+        "steps": [
+          "1 800/90. Résultat : 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Puissance (W) : U = 220 V, I = 5 A.",
+        "answer": "1100",
+        "tolerance": 0,
+        "hint": "U I.",
+        "steps": [
+          "U I. Résultat : 1100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie (kWh) : 2 000 W pendant 3 h.",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "2 × 3.",
+        "steps": [
+          "2 × 3. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Brancher le voltmètre en série.",
+      "why": "Le voltmètre se monte en dérivation ; l'ampèremètre en série.",
+      "right": "Ampèremètre série, voltmètre parallèle."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un circuit domestique",
+      "situation": "Un fer à repasser de 1 100 W fonctionne 2 h sous 220 V ; le kWh coûte 100 F.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'intensité.",
+          "points": 2,
+          "hint": "P/U.",
+          "answer": "5 A."
+        },
+        {
+          "prompt": "Calcule l'énergie consommée.",
+          "points": 2,
+          "hint": "1,1 × 2.",
+          "answer": "2,2 kWh."
+        },
+        {
+          "prompt": "Calcule le coût.",
+          "points": 2,
+          "hint": "2,2 × 100.",
+          "answer": "220 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Ohm, série, parallèle.",
+        "Kirchhoff : nœuds et mailles.",
+        "P = U I.",
+        "E = P t.",
+        "Alternatif : 50 Hz."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Loi d'Ohm",
+          "back": "U = R I."
+        },
+        {
+          "front": "Série",
+          "back": "R = R₁ + R₂."
+        },
+        {
+          "front": "Parallèle",
+          "back": "1/R = 1/R₁ + 1/R₂."
+        },
+        {
+          "front": "Puissance",
+          "back": "P = U I."
+        },
+        {
+          "front": "Fréquence",
+          "back": "f = 1/T ; 50 Hz."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Coût (F) : 6 kWh à 100 F le kWh.",
+          "answer": "600",
+          "tolerance": 0,
+          "hint": "6 × 100.",
+          "steps": [
+            "6 × 100. Résultat : 600."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Période (ms) d'un courant de 50 Hz :",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "1/50 s.",
+          "steps": [
+            "1/50 s. Résultat : 20."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Tension secondaire (V) : U₁ = 220 V, N₂/N₁ = 1/10.",
+          "answer": "22",
+          "tolerance": 0,
+          "hint": "220/10.",
+          "steps": [
+            "220/10. Résultat : 22."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'ampèremètre se monte :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "en dérivation",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "aux bornes du secteur uniquement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "en série"
+            }
+          ],
+          "answer": "c",
+          "hint": "Courant.",
+          "steps": [
+            "La bonne réponse est : en série."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La loi des nœuds exprime :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la conservation du courant"
+            },
+            {
+              "id": "b",
+              "label": "la conservation de la masse",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la loi d'Archimède",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Kirchhoff.",
+          "steps": [
+            "La bonne réponse est : la conservation du courant."
+          ]
+        }
+      ]
+    }
+  ]
+}

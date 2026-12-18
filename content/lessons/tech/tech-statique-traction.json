@@ -1,0 +1,452 @@
+{
+  "slug": "tech-statique-traction",
+  "locale": "fr",
+  "topicCode": "CX.TECH.STATIQUE_RDM",
+  "title": "Statique du solide et résistance des matériaux : l'essai de traction",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F1, F4",
+  "series": [
+    "F1",
+    "F4"
+  ],
+  "chapter": "Mécanique : statique et résistance des matériaux",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le moment d'une force et appliquer le principe fondamental de la statique",
+    "Calculer la contrainte normale et l'allongement d'une pièce tendue",
+    "Vérifier ou dimensionner une pièce avec la condition de résistance"
+  ],
+  "competences": [
+    "Déterminer les réactions d'appui d'une poutre chargée",
+    "Choisir le diamètre minimal d'un tirant en acier"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F1.STATIQUE",
+    "TECH.F1.RDM"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un chantier de Yaoundé, un palan suspendu à une poutre soulève des parpaings ; dans un garage de Douala, un mécanicien serre un écrou avec une clé. Dans les deux cas, il faut savoir si la structure reste **en équilibre** et si les pièces **résistent** sans se rompre ni trop se déformer.\n\nLa statique calcule les efforts ; la résistance des matériaux (RDM) vérifie que les pièces les supportent. On se limite ici au cas le plus simple et le plus fréquent à l'examen : la **traction**."
+    },
+    {
+      "type": "explain",
+      "title": "Forces et moments",
+      "md": "Une action mécanique est modélisée par une **force** : point d'application, direction, sens, intensité en newtons (N).\n\nLe **moment** d'une force F par rapport à un point O mesure son effet de rotation : **M = F × d**, où d est la distance (le « bras de levier ») entre O et la droite d'action de F, mesurée perpendiculairement. Unité : le newton-mètre (N·m). On compte le moment positif dans le sens trigonométrique (inverse des aiguilles d'une montre) et négatif dans l'autre sens.",
+      "simpler": "Plus on pousse fort, et plus on pousse loin de l'axe, plus on fait tourner : c'est pour cela qu'une longue clé desserre mieux un écrou."
+    },
+    {
+      "type": "lab",
+      "title": "Contrainte de traction σ = F / S",
+      "md": "La contrainte est la force divisée par la section. Une section plus fine subit une contrainte plus forte pour la même force.",
+      "params": [
+        {
+          "name": "F",
+          "label": "force F (N)",
+          "min": 0,
+          "max": 50000,
+          "step": 500,
+          "value": 10000
+        },
+        {
+          "name": "S",
+          "label": "section S (mm²)",
+          "min": 1,
+          "max": 500,
+          "step": 1,
+          "value": 100
+        }
+      ],
+      "plot": {
+        "xMin": 1,
+        "xMax": 500,
+        "yMin": 0,
+        "yMax": 500,
+        "xLabel": "S (mm²)",
+        "yLabel": "σ (MPa)",
+        "curves": [
+          {
+            "expr": "10000/x",
+            "label": "σ = F / S (F = 10 kN)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "σ = F / S",
+          "expr": "F/S",
+          "unit": "MPa",
+          "digits": 2
+        }
+      ],
+      "caption": "σ en N/mm² vaut directement des MPa."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principe fondamental de la statique (PFS)",
+      "md": "Un solide est en équilibre si :\n1. la **somme vectorielle des forces** extérieures est nulle : ΣF = 0 ;\n2. la **somme des moments** de ces forces par rapport à n'importe quel point est nulle : ΣM = 0.\n\nCas particulier : un solide soumis à **deux forces** est en équilibre si elles sont directement opposées (même droite d'action, même intensité, sens contraires)."
+    },
+    {
+      "type": "explain",
+      "title": "Traction : contrainte, déformation et loi de Hooke",
+      "md": "Une barre de section S tirée à ses extrémités par deux forces opposées N subit une **traction**.\n- La **contrainte normale** est σ = N / S. Avec N en newtons et S en mm², σ s'exprime en N/mm², c'est-à-dire en **mégapascals** (1 MPa = 1 N/mm²).\n- L'**allongement relatif** est ε = ΔL / L₀ (sans unité).\n- Dans le domaine élastique, la **loi de Hooke** donne σ = E ε, où E est le module d'Young (environ 200 000 MPa pour l'acier, 70 000 MPa pour l'aluminium).\n\nOn en déduit l'allongement : ΔL = N L₀ / (E S).",
+      "more": "L'essai de traction sur éprouvette donne la limite élastique Re (au-delà, la déformation devient permanente) et la résistance à la rupture Rr. Pour un acier courant de construction, Re est de l'ordre de 235 à 360 MPa selon la nuance.",
+      "simpler": "La contrainte, c'est la force partagée sur chaque millimètre carré de matière. Tant qu'on reste raisonnable, la barre s'allonge proportionnellement et revient à sa longueur quand on relâche."
+    },
+    {
+      "type": "formula",
+      "label": "Condition de résistance en traction",
+      "expr": "σ = N / S ≤ Rpe   avec   Rpe = Re / s",
+      "md": "Rpe est la résistance pratique à l'extension et s le coefficient de sécurité (souvent entre 2 et 5)."
+    },
+    {
+      "type": "method",
+      "title": "Vérifier ou dimensionner une pièce tendue",
+      "steps": [
+        "Isoler le solide et faire le bilan des actions extérieures.",
+        "Appliquer le PFS (somme des forces, somme des moments) pour trouver l'effort normal N dans la pièce.",
+        "Calculer la section S (pour une tige ronde : S = π d² / 4) en mm².",
+        "Calculer σ = N / S et comparer à Rpe = Re / s.",
+        "Pour dimensionner : S ≥ N / Rpe, puis d ≥ √(4 S / π), arrondi à la valeur supérieure."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Réactions d'appui d'une poutre de chantier",
+      "statement": "Une poutre AB de 4 m, de poids négligeable, repose sur deux appuis simples en A et B. Un palan chargé exerce une force verticale de 6 000 N à 1 m de A. Calcule les réactions verticales R_A et R_B.",
+      "steps": [
+        "Somme des moments en A : R_B × 4 − 6 000 × 1 = 0.",
+        "R_B = 6 000 / 4 = 1 500 N.",
+        "Somme des forces verticales : R_A + R_B − 6 000 = 0.",
+        "R_A = 6 000 − 1 500 = 4 500 N."
+      ],
+      "result": "R_A = 4 500 N ; R_B = 1 500 N (l'appui le plus proche de la charge est le plus sollicité)."
+    },
+    {
+      "type": "example",
+      "title": "Vérifier puis dimensionner un tirant",
+      "statement": "Un tirant en acier de diamètre 10 mm supporte un effort de traction N = 15 700 N. L'acier a une limite élastique Re = 360 MPa et on impose un coefficient de sécurité s = 2. Le tirant résiste-t-il ? Sinon, quel diamètre minimal faut-il ?",
+      "steps": [
+        "S = π × 10² / 4 ≈ 78,5 mm².",
+        "σ = 15 700 / 78,5 ≈ 200 MPa.",
+        "Rpe = 360 / 2 = 180 MPa : σ > Rpe, le tirant ne vérifie pas la condition de résistance.",
+        "Section minimale : S ≥ 15 700 / 180 ≈ 87,2 mm².",
+        "d ≥ √(4 × 87,2 / π) ≈ √111,0 ≈ 10,5 mm : on choisit d = 11 mm (ou le diamètre normalisé immédiatement supérieur)."
+      ],
+      "result": "Le tirant de 10 mm ne convient pas ; il faut au moins 10,5 mm, soit 11 mm en pratique."
+    },
+    {
+      "type": "example",
+      "title": "Allongement d'une tige",
+      "statement": "Une tige d'acier de 2 m (E = 200 000 MPa) travaille sous une contrainte de 200 MPa. Calcule son allongement.",
+      "steps": [
+        "ε = σ / E = 200 / 200 000 = 0,001.",
+        "ΔL = ε × L₀ = 0,001 × 2 000 mm = 2 mm."
+      ],
+      "result": "ΔL = 2 mm.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "À quoi est égal 1 MPa ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1 N/m²",
+            "whyWrong": "1 N/m², c'est 1 Pa, un million de fois moins."
+          },
+          {
+            "id": "b",
+            "label": "1 N/mm²"
+          },
+          {
+            "id": "c",
+            "label": "1 kN/mm²",
+            "whyWrong": "1 kN/mm² vaut 1 000 MPa."
+          }
+        ],
+        "answer": "b",
+        "hint": "1 m² = 10⁶ mm².",
+        "steps": [
+          "1 MPa = 10⁶ N/m² = 10⁶ N / 10⁶ mm² = 1 N/mm²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un solide soumis à deux forces seulement est en équilibre si ces forces sont directement opposées.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Il faut ΣF = 0 et ΣM = 0.",
+        "steps": [
+          "ΣF = 0 impose même intensité et sens contraires.",
+          "ΣM = 0 impose la même droite d'action."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un mécanicien exerce une force de 200 N perpendiculairement à une clé, à 25 cm de l'axe de l'écrou. Calcule le moment de serrage, en N·m.",
+        "answer": "50",
+        "hint": "M = F × d, avec d en mètres.",
+        "steps": [
+          "d = 0,25 m.",
+          "M = 200 × 0,25 = 50 N·m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une barre de section 100 mm² est tendue par un effort de 12 000 N. Calcule la contrainte, en MPa.",
+        "answer": "120",
+        "hint": "σ = N / S.",
+        "steps": [
+          "σ = 12 000 / 100 = 120 N/mm² = 120 MPa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une poutre AB de 6 m sur deux appuis simples porte une charge verticale de 9 000 N à 2 m de A. Calcule la réaction R_A, en N.",
+        "answer": "6000",
+        "hint": "Écris d'abord la somme des moments en A pour trouver R_B.",
+        "steps": [
+          "Moments en A : R_B × 6 = 9 000 × 2, donc R_B = 3 000 N.",
+          "R_A = 9 000 − 3 000 = 6 000 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une tige d'acier (E = 200 000 MPa) de longueur 1 500 mm et de section 100 mm² est tendue par 20 000 N. Calcule son allongement, en mm.",
+        "answer": "1.5",
+        "hint": "ΔL = N L₀ / (E S).",
+        "steps": [
+          "σ = 20 000 / 100 = 200 MPa.",
+          "ε = 200 / 200 000 = 0,001.",
+          "ΔL = 0,001 × 1 500 = 1,5 mm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer un moment avec la distance mesurée le long de la clé alors que la force est inclinée.",
+      "why": "Le bras de levier est la distance perpendiculaire entre le point et la droite d'action de la force. Si la force est inclinée, cette distance est plus petite que la longueur de la clé.",
+      "right": "M = F × d avec d mesurée perpendiculairement à la force (ou M = F × L × sin α, α angle entre la clé et la force)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mélanger les unités : σ = 15 700 N / 0,785 cm² et comparer le résultat à 180 MPa.",
+      "why": "Le résultat serait en N/cm², 100 fois plus petit qu'en N/mm² : la comparaison avec Rpe en MPa n'aurait aucun sens.",
+      "right": "Toujours exprimer la section en mm² pour obtenir σ directement en MPa."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Moment d'une force : M = F × d (d perpendiculaire à la droite d'action), en N·m.",
+        "PFS : ΣF = 0 et ΣM = 0 ; deux forces en équilibre sont directement opposées.",
+        "Traction : σ = N / S, en MPa si S est en mm².",
+        "Loi de Hooke : σ = E ε ; allongement ΔL = N L₀ / (E S).",
+        "Condition de résistance : σ ≤ Rpe = Re / s ; dimensionnement : S ≥ N / Rpe."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Moment d'une force par rapport à un point",
+          "back": "M = F × d, en N·m"
+        },
+        {
+          "front": "Les deux équations du PFS",
+          "back": "ΣF = 0 et ΣM = 0"
+        },
+        {
+          "front": "Contrainte normale de traction",
+          "back": "σ = N / S (MPa = N/mm²)"
+        },
+        {
+          "front": "Loi de Hooke",
+          "back": "σ = E ε"
+        },
+        {
+          "front": "Résistance pratique à l'extension",
+          "back": "Rpe = Re / s"
+        },
+        {
+          "front": "Module d'Young de l'acier",
+          "back": "Environ 200 000 MPa"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un acier a une limite élastique Re = 240 MPa. Avec un coefficient de sécurité s = 2, quelle est sa résistance pratique Rpe, en MPa ?",
+          "answer": "120",
+          "hint": "Rpe = Re / s.",
+          "steps": [
+            "Rpe = 240 / 2 = 120 MPa."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une pièce tendue vérifie la condition de résistance lorsque :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "σ ≥ Rpe",
+              "whyWrong": "C'est le contraire : la contrainte doit rester sous la limite admissible."
+            },
+            {
+              "id": "b",
+              "label": "σ ≤ Rpe"
+            },
+            {
+              "id": "c",
+              "label": "σ ≤ Rr × s",
+              "whyWrong": "Le coefficient de sécurité divise la limite, il ne la multiplie pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "La contrainte réelle ne doit pas dépasser la contrainte admissible.",
+          "steps": [
+            "Condition : σ = N / S ≤ Rpe = Re / s."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une force de 50 N agit perpendiculairement à un levier, à 0,4 m de l'articulation. Calcule son moment, en N·m.",
+          "answer": "20",
+          "hint": "M = F × d.",
+          "steps": [
+            "M = 50 × 0,4 = 20 N·m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un câble doit supporter 24 000 N avec Rpe = 120 MPa. Quelle section minimale, en mm², faut-il ?",
+          "answer": "200",
+          "hint": "S ≥ N / Rpe.",
+          "steps": [
+            "S ≥ 24 000 / 120 = 200 mm²."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les étapes de la vérification d'un tirant.",
+          "data": {
+            "items": [
+              {
+                "id": "i",
+                "label": "Isoler le solide et faire le bilan des actions"
+              },
+              {
+                "id": "n",
+                "label": "Trouver l'effort normal N par le PFS"
+              },
+              {
+                "id": "s",
+                "label": "Calculer la section S en mm²"
+              },
+              {
+                "id": "c",
+                "label": "Calculer σ = N / S et comparer à Rpe"
+              }
+            ]
+          },
+          "answer": "i,n,s,c",
+          "hint": "On ne peut comparer qu'à la fin.",
+          "steps": [
+            "Bilan des actions, PFS, section, puis condition de résistance."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : si l'on double le diamètre d'une tige tendue par le même effort, la contrainte est divisée par 4.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "S = π d² / 4.",
+          "steps": [
+            "La section varie comme d² : doubler d multiplie S par 4.",
+            "σ = N / S est donc divisée par 4."
+          ]
+        }
+      ]
+    }
+  ]
+}

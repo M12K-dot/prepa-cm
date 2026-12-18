@@ -1,0 +1,408 @@
+{
+  "slug": "concours-sci-genetique-probabilites",
+  "locale": "fr",
+  "topicCode": "CS.SVT.GENETIQUE",
+  "title": "Génétique en QCM : calcul rapide des probabilités et code génétique",
+  "subject": "SVT",
+  "exams": ["FMSB", "ENS_SCIENCES"],
+  "level": "Post-BAC (concours)",
+  "series": ["C", "D"],
+  "chapter": "Génétique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer une probabilité génétique par la règle du produit, sans échiquier de croisement",
+    "Résoudre les questions de conseil génétique (deux enfants, enfant sain porteur, hérédité liée à l'X)",
+    "Utiliser le code génétique pour relier longueur d'ARNm et nombre d'acides aminés"
+  ],
+  "competences": [
+    "Décomposer un croisement polyhybride en croisements monohybrides indépendants",
+    "Distinguer une probabilité a priori d'une probabilité conditionnelle (enfant déjà sain)"
+  ],
+  "prerequisites": ["SVT.GENETIQUE", "MATH.PROBA"],
+  "syllabusRefs": ["CONC-SCI.SVT.GENETIQUE_PROBA", "CONC-SCI.SVT.CODE"],
+  "sources": ["concours-sci-minesup-fmsb-2021", "concours-sci-minesup-ens-yde-2022"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un centre de santé de Bertoua, un couple dont les deux membres ont le génotype AS (porteurs du trait drépanocytaire) demande : « Quel risque pour nos enfants ? ». Le conseil génétique repose sur des probabilités simples, mais les questions de concours les combinent : deux enfants, trois gènes, un enfant déjà né sain.\n\nTu connais déjà les lois de Mendel depuis la Terminale. Ici, on apprend à **calculer sans dessiner d'échiquier**, ce qui fait gagner de précieuses minutes au concours de la FMSB."
+    },
+    {
+      "type": "explain",
+      "title": "La règle du produit remplace l'échiquier",
+      "md": "Quand des gènes sont **indépendants** (sur des chromosomes différents), chaque gène se traite seul, puis on **multiplie** les probabilités.\n\nPour un gène, retiens trois croisements :\n\n- Aa × Aa : 1/4 AA, 1/2 Aa, 1/4 aa, donc 3/4 de phénotype dominant ;\n- Aa × aa (test-cross) : 1/2 Aa, 1/2 aa ;\n- AA × aa : 100 % Aa.\n\nExemple : pour AaBbCc × AaBbCc, la probabilité d'un descendant aabbcc est (1/4)³ = 1/64, et celle d'un phénotype dominant pour les trois caractères est (3/4)³ = 27/64.\n\nUn individu hétérozygote pour n gènes indépendants produit **2ⁿ types de gamètes**, en proportions égales.",
+      "simpler": "Au lieu de remplir un tableau de 64 cases, on fait trois petits calculs d'une case et on les multiplie.",
+      "more": "La règle du produit ne s'applique pas à des gènes liés (sur le même chromosome) : les recombinaisons par crossing-over modifient les proportions."
+    },
+    {
+      "type": "hotspots",
+      "title": "Arbre de probabilités d'un croisement AS × AS",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#f8fafc'/><circle cx='40' cy='150' r='20' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><path d='M60 140L150 80M142.0 80.7L150 80L146.3 87.1' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><path d='M60 160L150 220M146.3 212.9L150 220L142.0 219.3' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><circle cx='170' cy='75' r='18' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='170' cy='225' r='18' fill='#fecaca' stroke='#334155' stroke-width='2'/><path d='M188 68L300 38M292.2 36.1L300 38L294.2 43.5' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><path d='M188 82L300 112M294.2 106.5L300 112L292.2 113.9' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><path d='M188 218L300 188M292.2 186.1L300 188L294.2 193.5' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><path d='M188 232L300 262M294.2 256.5L300 262L292.2 263.9' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><circle cx='318' cy='38' r='14' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='346' cy='38' r='14' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='318' cy='112' r='14' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='346' cy='112' r='14' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='318' cy='188' r='14' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='346' cy='188' r='14' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='318' cy='262' r='14' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='346' cy='262' r='14' fill='#fecaca' stroke='#334155' stroke-width='2'/></svg>",
+      "alt": "Arbre à deux niveaux : deux branches pour l'allèle reçu du père, puis deux pour celui de la mère, soit quatre issues.",
+      "points": [
+        {
+          "x": 26.3,
+          "y": 36.7,
+          "label": "Branche : allèle A du père (1/2)",
+          "md": "Premier tirage : chaque allèle du parent hétérozygote a la probabilité 1/2."
+        },
+        {
+          "x": 61.3,
+          "y": 32.3,
+          "label": "Branche : allèle S de la mère (1/2)",
+          "md": "Second tirage, indépendant du premier."
+        },
+        {
+          "x": 83,
+          "y": 12.7,
+          "label": "Issue AA",
+          "md": "1/2 × 1/2 = **1/4** (règle du produit)."
+        },
+        {
+          "x": 83,
+          "y": 50,
+          "label": "Issues AS (les deux cases du milieu)",
+          "md": "Deux chemins différents : 1/4 + 1/4 = **1/2** (règle de la somme)."
+        },
+        {
+          "x": 83,
+          "y": 87.3,
+          "label": "Issue SS",
+          "md": "1/4. Parmi les enfants **non malades**, la probabilité d'être AS vaut 2/3."
+        }
+      ]
+    },
+    {
+      "type": "lab",
+      "title": "Au moins un enfant atteint",
+      "md": "p = probabilité qu'un enfant soit atteint ; n = nombre d'enfants. Les naissances sont indépendantes.",
+      "params": [
+        {
+          "name": "p",
+          "label": "Probabilité par enfant",
+          "min": 0.05,
+          "max": 0.75,
+          "step": 0.05,
+          "value": 0.25
+        },
+        {
+          "name": "n",
+          "label": "Nombre d'enfants",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 8,
+        "yMin": 0,
+        "yMax": 1,
+        "xLabel": "nombre d'enfants",
+        "yLabel": "probabilité",
+        "curves": [
+          {
+            "expr": "1-(1-p)^x",
+            "label": "au moins un atteint"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "P(aucun atteint)",
+          "expr": "(1-p)^n",
+          "digits": 3
+        },
+        {
+          "label": "P(au moins un atteint)",
+          "expr": "1-(1-p)^n",
+          "digits": 3
+        },
+        {
+          "label": "P(tous atteints)",
+          "expr": "p^n",
+          "digits": 4
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Règles du produit et de la somme",
+      "md": "- **Et** (événements indépendants) : on multiplie. Deux enfants tous deux atteints : p × p.\n- **Ou** (événements incompatibles) : on additionne. Un enfant AA ou Aa : 1/4 + 1/2 = 3/4.\n- **Exactement un sur deux** : 2 × p × (1 − p), car l'enfant atteint peut être le premier ou le second."
+    },
+    {
+      "type": "explain",
+      "title": "Probabilité conditionnelle et hérédité liée à l'X",
+      "md": "**Enfant déjà né sain.** Chez un couple Aa × Aa, si l'on sait que l'enfant est **sain**, on exclut le génotype aa. Parmi les 3/4 restants, les hétérozygotes représentent 1/2. Donc P(porteur | sain) = (1/2) / (3/4) = **2/3**, et non 1/2.\n\n**Gène lié à l'X (allèle récessif, hémophilie par exemple).** Une mère conductrice XᴴXʰ et un père sain XᴴY :\n\n- un **fils** reçoit le Y du père et l'un des deux X de la mère : il est atteint avec la probabilité 1/2 ;\n- une **fille** reçoit le Xᴴ du père : elle n'est jamais atteinte, et elle est conductrice avec la probabilité 1/2 ;\n- un enfant quelconque (sexe inconnu) : 1/2 × 1/2 = 1/4 d'être un garçon atteint.",
+      "simpler": "Lis bien la question : « probabilité qu'un fils soit atteint » (1/2) n'est pas « probabilité d'avoir un fils atteint » (1/4)."
+    },
+    {
+      "type": "definition",
+      "term": "Codon",
+      "md": "Triplet de nucléotides de l'ARN messager qui code un acide aminé ou un signal d'arrêt. Il existe 4³ = 64 codons : 61 codent des acides aminés et 3 sont des codons stop (UAA, UAG, UGA). Le code est redondant : plusieurs codons peuvent coder le même acide aminé."
+    },
+    {
+      "type": "formula",
+      "label": "Longueur codante d'un ARNm",
+      "expr": "nombre de nucléotides = 3 × (nombre d'acides aminés) + 3",
+      "md": "Le « + 3 » correspond au codon stop, qui ne code aucun acide aminé. Le codon initiateur AUG code la méthionine et est compté parmi les acides aminés."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une question de génétique en QCM",
+      "steps": [
+        "Écris les génotypes des parents (déduis-les du pedigree si besoin).",
+        "Sépare les gènes indépendants et traite chacun comme un monohybridisme.",
+        "Multiplie (« et ») ou additionne (« ou ») les probabilités.",
+        "Si une information est déjà connue (enfant sain, sexe), restreins l'univers : probabilité conditionnelle.",
+        "Contrôle : une probabilité est comprise entre 0 et 1."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Deux enfants d'un couple AS × AS",
+      "statement": "Un couple AS × AS veut deux enfants. Calcule la probabilité que les deux soient SS, puis celle qu'exactement un des deux soit SS.",
+      "steps": [
+        "Pour un enfant : P(SS) = 1/4.",
+        "Les deux : 1/4 × 1/4 = 1/16.",
+        "Exactement un : 2 × 1/4 × 3/4 = 6/16 = 3/8."
+      ],
+      "result": "P(deux SS) = 1/16 ≈ 0,063 et P(exactement un SS) = 3/8 = 0,375."
+    },
+    {
+      "type": "example",
+      "title": "Un trihybridisme en une ligne",
+      "statement": "On croise deux plants de maïs AaBbCc (gènes indépendants, dominance complète). Quelle est la proportion de descendants de phénotype [ABC] ?",
+      "steps": [
+        "Pour chaque gène : P(phénotype dominant) = 3/4.",
+        "Les trois gènes sont indépendants : (3/4)³."
+      ],
+      "result": "27/64 ≈ 0,42."
+    },
+    {
+      "type": "example",
+      "title": "Du gène à la protéine",
+      "statement": "Une protéine compte 150 acides aminés. Combien de nucléotides comporte la partie codante de son ARNm, codon stop compris ?",
+      "steps": [
+        "150 acides aminés nécessitent 150 codons, soit 450 nucléotides.",
+        "On ajoute le codon stop : 3 nucléotides."
+      ],
+      "result": "453 nucléotides.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Combien de types de gamètes un individu AaBbCc (gènes indépendants) peut-il produire ?",
+        "choices": [
+          { "id": "a", "label": "3", "whyWrong": "Il y a 3 gènes, mais chacun offre 2 choix d'allèles." },
+          { "id": "b", "label": "6", "whyWrong": "On ne fait pas 3 × 2 : les choix se multiplient entre eux, 2 × 2 × 2." },
+          { "id": "c", "label": "8" },
+          { "id": "d", "label": "64", "whyWrong": "64 est le nombre de combinaisons de gamètes lors d'un croisement de deux trihybrides." }
+        ],
+        "answer": "c",
+        "hint": "2ⁿ pour n gènes hétérozygotes indépendants.",
+        "steps": ["2³ = 8 types de gamètes : ABC, ABc, AbC, Abc, aBC, aBc, abC, abc."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un couple AS × AS a déjà un enfant SS ; la probabilité que le prochain enfant soit SS est donc inférieure à 1/4.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Les fécondations successives dépendent-elles les unes des autres ?",
+        "steps": ["Chaque fécondation est indépendante des précédentes.", "La probabilité reste 1/4 à chaque naissance."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pour un couple AS × AS, donne la probabilité (en décimal) qu'un enfant soit SS.",
+        "answer": "0.25",
+        "hint": "Chaque parent transmet S avec la probabilité 1/2.",
+        "steps": ["P(SS) = 1/2 × 1/2 = 1/4 = 0,25."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Croisement AaBb × AaBb (gènes indépendants). Donne la probabilité (en décimal) d'obtenir un descendant aabb.",
+        "answer": "0.0625",
+        "tolerance": 0.01,
+        "hint": "Traite chaque gène séparément.",
+        "steps": ["P(aa) = 1/4 et P(bb) = 1/4.", "P(aabb) = 1/16 = 0,0625."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un couple AS × AS a un enfant phénotypiquement sain. Quelle est la probabilité (en décimal, à 0,01 près) que cet enfant soit porteur AS ?",
+        "answer": "0.6667",
+        "tolerance": 0.015,
+        "hint": "On sait que l'enfant n'est pas SS : restreins l'univers.",
+        "steps": ["Enfants sains : AA (1/4) et AS (1/2), soit 3/4.", "P(AS | sain) = (1/2)/(3/4) = 2/3 ≈ 0,67."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Croisement AaBbCc × AaBbCc (gènes indépendants, dominance complète). Donne la proportion (en décimal, à 0,01 près) de descendants de phénotype dominant pour les trois caractères.",
+        "answer": "0.4219",
+        "tolerance": 0.02,
+        "hint": "(3/4) pour chaque gène.",
+        "steps": ["(3/4)³ = 27/64 ≈ 0,42."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Une femme conductrice de l'hémophilie (XᴴXʰ) a un enfant avec un homme sain. Sachant que l'enfant est un garçon, quelle est la probabilité qu'il soit hémophile ?",
+        "choices": [
+          { "id": "a", "label": "1/4", "whyWrong": "1/4 est la probabilité d'avoir un garçon hémophile quand le sexe n'est pas connu." },
+          { "id": "b", "label": "1/2" },
+          { "id": "c", "label": "0", "whyWrong": "Le père ne transmet pas d'X à son fils, mais la mère peut transmettre Xʰ." },
+          { "id": "d", "label": "1", "whyWrong": "La mère possède aussi un Xᴴ qu'elle transmet une fois sur deux." }
+        ],
+        "answer": "b",
+        "hint": "Le fils reçoit Y du père ; d'où vient son X ?",
+        "steps": ["Le X du fils vient de la mère : Xᴴ ou Xʰ avec 1/2 chacun.", "P(fils XʰY) = 1/2."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un enfant sain d'un couple Aa × Aa a une chance sur deux d'être porteur.",
+      "why": "Le 1/2 est la probabilité a priori ; savoir que l'enfant est sain élimine le cas aa et change l'univers.",
+      "right": "P(Aa | sain) = (1/2)/(3/4) = 2/3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Exactement un enfant atteint sur deux » : 1/4 × 3/4 = 3/16.",
+      "why": "On oublie que l'enfant atteint peut être le premier ou le second : deux cas incompatibles.",
+      "right": "2 × 1/4 × 3/4 = 3/8."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Gènes indépendants : traiter chaque gène seul, puis multiplier.",
+        "Aa × Aa : 1/4 aa, 3/4 phénotype dominant ; Aa × aa : 1/2 - 1/2.",
+        "n gènes hétérozygotes indépendants : 2ⁿ types de gamètes.",
+        "Exactement un atteint sur deux enfants : 2p(1 − p).",
+        "Enfant sain de Aa × Aa : porteur avec probabilité 2/3.",
+        "Mère conductrice d'une maladie récessive liée à l'X : un fils est atteint avec 1/2.",
+        "64 codons dont 3 stop ; ARNm codant = 3 × (acides aminés) + 3 nucléotides."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "P(aa) pour Aa × Aa", "back": "1/4" },
+        { "front": "P(porteur | enfant sain) pour Aa × Aa", "back": "2/3" },
+        { "front": "Nombre de types de gamètes d'un AaBbCc", "back": "2³ = 8" },
+        { "front": "P(aabbcc) pour AaBbCc × AaBbCc", "back": "(1/4)³ = 1/64" },
+        { "front": "Proportions du test-cross Aa × aa", "back": "1/2 Aa et 1/2 aa" },
+        { "front": "Nombre de codons et de codons stop", "back": "64 codons, dont 3 stop (UAA, UAG, UGA)" },
+        { "front": "Fils d'une mère conductrice (récessif lié à l'X)", "back": "Atteint avec la probabilité 1/2" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Combien de codons différents le code génétique compte-t-il ?",
+          "answer": "64",
+          "hint": "4 nucléotides possibles à chacune des 3 positions.",
+          "steps": ["4³ = 64 codons."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Couple AS × AS : probabilité (en décimal) que leurs deux enfants soient tous deux SS ?",
+          "answer": "0.0625",
+          "tolerance": 0.01,
+          "hint": "« Et » : on multiplie.",
+          "steps": ["1/4 × 1/4 = 1/16 = 0,0625."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Couple AS × AS : probabilité (en décimal) qu'exactement un de leurs deux enfants soit SS ?",
+          "answer": "0.375",
+          "tolerance": 0.01,
+          "hint": "Deux ordres possibles.",
+          "steps": ["2 × 1/4 × 3/4 = 3/8 = 0,375."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un test-cross Aa × aa donne en descendance :",
+          "choices": [
+            { "id": "a", "label": "3/4 [A] et 1/4 [a]", "whyWrong": "C'est le résultat de Aa × Aa." },
+            { "id": "b", "label": "1/2 [A] et 1/2 [a]" },
+            { "id": "c", "label": "100 % [A]", "whyWrong": "Ce serait le cas avec un parent AA." },
+            { "id": "d", "label": "1/4 [A] et 3/4 [a]", "whyWrong": "Le parent aa ne donne que des gamètes a ; le parent Aa donne A ou a à parts égales." }
+          ],
+          "answer": "b",
+          "hint": "Le parent aa ne fournit que des gamètes a.",
+          "steps": ["Gamètes de Aa : 1/2 A, 1/2 a ; gamètes de aa : a.", "Descendance : 1/2 Aa [A], 1/2 aa [a]."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "La partie codante d'un ARNm, codon stop compris, compte 603 nucléotides. Combien d'acides aminés la protéine compte-t-elle ?",
+          "answer": "200",
+          "hint": "Retire le codon stop, puis divise par 3.",
+          "steps": ["603 − 3 = 600 nucléotides codants.", "600 / 3 = 200 acides aminés."]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : le croisement AaBb × aabb, avec des gènes indépendants, donne 4 phénotypes en proportions égales.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Combien de types de gamètes produit AaBb, et en quelles proportions ?",
+          "steps": ["AaBb donne 4 gamètes AB, Ab, aB, ab à 1/4 chacun.", "aabb ne donne que ab : 4 phénotypes à 1/4 chacun."]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "slug": "concours-admin-raisonnement-logique",
+  "locale": "fr",
+  "topicCode": "CG.LOGIC.RAISONNEMENT",
+  "title": "Tests psychotechniques : raisonnement logique et suites",
+  "subject": "LOGIC",
+  "exams": ["POLICE", "GENDARMERIE", "DOUANES", "EMIA"],
+  "level": "Concours post-BAC",
+  "series": [],
+  "chapter": "Tests psychotechniques et raisonnement logique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Nier correctement une proposition comportant « tous », « aucun » ou « certains »",
+    "Reconnaître un syllogisme valide et les faux raisonnements classiques",
+    "Résoudre une énigme de vérité et une suite numérique ou alphabétique en temps limité"
+  ],
+  "competences": [
+    "Raisonner vite et sans erreur sous la pression du chronomètre",
+    "Vérifier une réponse en testant chaque hypothèse"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["CONC-ADM.LOGIC.RAISONNEMENT", "CONC-ADM.LOGIC.SUITES"],
+  "sources": ["concours-admin-prc-arrete-dgsn"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans les concours des corps en tenue et de certaines régies, les **tests psychotechniques** départagent des milliers de candidats : des dizaines de questions, quelques secondes par question. Pas besoin de formules savantes : il faut des **réflexes logiques** sûrs.\n\nCette leçon t'en donne quatre : nier une proposition, utiliser la contraposée, vérifier un syllogisme, tester les hypothèses d'une énigme ; puis une méthode pour les suites."
+    },
+    {
+      "type": "explain",
+      "title": "Nier « tous », « aucun », « certains »",
+      "md": "La négation d'une proposition est vraie exactement quand la proposition est fausse.\n\n- Contraire de « **Tous** les candidats ont réussi » : « **Au moins un** candidat n'a pas réussi » (et non « aucun n'a réussi »).\n- Contraire de « **Aucun** agent n'est absent » : « **Au moins un** agent est absent ».\n- Contraire de « **Certains** dossiers sont incomplets » : « **Aucun** dossier n'est incomplet » (tous sont complets).\n\nRègle : « tous » devient « au moins un… ne… pas » ; « au moins un » devient « aucun ».",
+      "simpler": "Pour prouver que « tous ont réussi » est faux, il suffit d'un seul échec, pas de l'échec de tout le monde.",
+      "more": "Piège : « Tous les candidats n'ont pas réussi » est ambigu en français courant (il signifie souvent « certains n'ont pas réussi »). Au concours, privilégie la formulation sans ambiguïté « au moins un… n'a pas… »."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Implication et contraposée",
+      "md": "L'implication « Si A, alors B » a **la même valeur** que sa **contraposée** « Si non B, alors non A ».\n\nExemple : « S'il pleut, la route de Kribi est glissante » équivaut à « Si la route n'est pas glissante, alors il ne pleut pas ».\n\nEn revanche, la **réciproque** « Si B, alors A » n'est pas forcément vraie : la route peut être glissante pour une autre raison (huile, boue)."
+    },
+    {
+      "type": "definition",
+      "term": "Syllogisme",
+      "md": "Raisonnement à deux prémisses et une conclusion. Il est **valide** si la conclusion découle nécessairement des prémisses, que celles-ci soient vraies ou non. Exemple valide : « Tous les douaniers sont fonctionnaires ; Paul est douanier ; donc Paul est fonctionnaire. »"
+    },
+    {
+      "type": "explain",
+      "title": "Les deux faux raisonnements les plus piégeux",
+      "md": "**Affirmer le conséquent** : « Tous les douaniers sont fonctionnaires ; Paul est fonctionnaire ; donc Paul est douanier. » Invalide : Paul peut être enseignant, fonctionnaire lui aussi.\n\n**Nier l'antécédent** : « S'il pleut, la route est glissante ; il ne pleut pas ; donc la route n'est pas glissante. » Invalide : la route peut être glissante pour une autre raison.\n\nRéflexe : dessine deux cercles (diagramme de Venn). Si un élément peut se placer à deux endroits compatibles avec les prémisses, la conclusion n'est pas certaine.",
+      "simpler": "Être fonctionnaire ne fait pas de toi un douanier : le cercle des fonctionnaires est plus grand que celui des douaniers."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une énigme de vérité",
+      "steps": [
+        "Liste les hypothèses possibles (par exemple : A, B ou C est le coupable).",
+        "Pour chaque hypothèse, évalue chaque déclaration : vraie ou fausse.",
+        "Compte les déclarations vraies et compare avec la contrainte de l'énoncé (« un seul dit la vérité »).",
+        "Garde l'unique hypothèse compatible ; si plusieurs le sont, relis l'énoncé."
+      ]
+    },
+    {
+      "type": "method",
+      "title": "Trouver le terme suivant d'une suite",
+      "steps": [
+        "Calcule les écarts entre termes consécutifs : sont-ils constants, croissants de façon régulière ?",
+        "Sinon, calcule les rapports : la suite est-elle multipliée par un même nombre ?",
+        "Sinon, teste une alternance (termes de rang pair et impair séparés) ou une règle mixte (× 2 + 1).",
+        "Pour les lettres, remplace chaque lettre par son rang (A = 1, B = 2… Z = 26).",
+        "Vérifie la règle sur tous les termes donnés avant de répondre."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une énigme de vérité",
+      "statement": "Un seul des trois candidats A, B et C a réussi. A dit : « B a réussi. » B dit : « Je n'ai pas réussi. » C dit : « Je n'ai pas réussi. » On sait qu'un seul des trois dit la vérité. Qui a réussi ?",
+      "steps": [
+        "Hypothèse A a réussi : A ment, B dit vrai, C dit vrai : deux vérités, impossible.",
+        "Hypothèse B a réussi : A dit vrai, B ment, C dit vrai : deux vérités, impossible.",
+        "Hypothèse C a réussi : A ment, B dit vrai, C ment : une seule vérité, compatible."
+      ],
+      "result": "C a réussi."
+    },
+    {
+      "type": "example",
+      "title": "Suites numérique et alphabétique",
+      "statement": "Trouve le terme suivant : (1) 3, 7, 15, 31, … ; (2) A, C, F, J, …",
+      "steps": [
+        "(1) Écarts : 4, 8, 16 : ils doublent. Règle équivalente : chaque terme = précédent × 2 + 1.",
+        "31 × 2 + 1 = 63.",
+        "(2) Rangs : A = 1, C = 3, F = 6, J = 10 ; écarts : 2, 3, 4.",
+        "Écart suivant : 5, donc 10 + 5 = 15, soit la lettre O."
+      ],
+      "result": "63 et O."
+    },
+    {
+      "type": "example",
+      "title": "Rangement à partir d'indices",
+      "statement": "Ali est plus grand que Béa ; Béa est plus grande que Carine ; Dan est plus petit que Carine. Qui est le plus petit ?",
+      "steps": [
+        "Ali > Béa > Carine.",
+        "Dan < Carine.",
+        "Ordre : Ali > Béa > Carine > Dan."
+      ],
+      "result": "Dan est le plus petit.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la négation de « Tous les dossiers sont complets » ?",
+        "choices": [
+          { "id": "a", "label": "Aucun dossier n'est complet", "whyWrong": "C'est trop fort : un seul dossier incomplet suffit à rendre l'affirmation fausse." },
+          { "id": "b", "label": "Au moins un dossier n'est pas complet" },
+          { "id": "c", "label": "Certains dossiers sont complets", "whyWrong": "Cette phrase est compatible avec l'affirmation de départ." }
+        ],
+        "answer": "b",
+        "hint": "Combien de contre-exemples faut-il pour contredire « tous » ?",
+        "steps": ["« Tous » se nie par « au moins un… ne… pas »."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : « Tous les gendarmes portent un uniforme ; Marie porte un uniforme ; donc Marie est gendarme » est un raisonnement valide.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "D'autres personnes que les gendarmes portent-elles un uniforme ?",
+        "steps": ["C'est une affirmation du conséquent : Marie peut être infirmière ou élève, et porter un uniforme."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Trouve le terme suivant : 2, 6, 12, 20, 30, …",
+        "answer": "42",
+        "hint": "Regarde les écarts.",
+        "steps": ["Écarts : 4, 6, 8, 10 : ils augmentent de 2.", "Écart suivant : 12.", "30 + 12 = 42."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Quelle phrase est la contraposée de « Si un candidat est en retard, il n'est pas admis en salle » ?",
+        "choices": [
+          { "id": "a", "label": "Si un candidat n'est pas en retard, il est admis en salle", "whyWrong": "C'est la négation de chaque membre sans inversion : ce n'est pas équivalent." },
+          { "id": "b", "label": "Si un candidat est admis en salle, il n'est pas en retard" },
+          { "id": "c", "label": "Si un candidat n'est pas admis en salle, il est en retard", "whyWrong": "C'est la réciproque, qui n'est pas forcément vraie." }
+        ],
+        "answer": "b",
+        "hint": "Si non B, alors non A.",
+        "steps": ["A : « en retard » ; B : « pas admis ».", "Non B : « admis » ; non A : « pas en retard »."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Trouve le terme suivant : 1, 10, 3, 9, 5, 8, …",
+        "answer": "7",
+        "hint": "Sépare les termes de rang impair et ceux de rang pair.",
+        "steps": ["Rangs impairs : 1, 3, 5 (+2).", "Rangs pairs : 10, 9, 8 (−1).", "Le 7e terme est de rang impair : 5 + 2 = 7."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Trois agents, X, Y et Z ; un seul a oublié son badge. X dit : « C'est Y. » Y dit : « C'est Z. » Z dit : « Ce n'est pas moi. » Un seul des trois ment. Qui a oublié son badge ?",
+        "choices": [
+          { "id": "a", "label": "X", "whyWrong": "Si c'est X, X ment et Y ment : deux menteurs." },
+          { "id": "b", "label": "Y" },
+          { "id": "c", "label": "Z", "whyWrong": "Si c'est Z, X ment et Z ment : deux menteurs." }
+        ],
+        "answer": "b",
+        "hint": "Teste les trois hypothèses et compte les menteurs.",
+        "steps": ["Si X : X ment, Y ment, Z dit vrai : deux menteurs, impossible.", "Si Y : X dit vrai, Y ment, Z dit vrai : un seul menteur, compatible.", "Si Z : X ment, Y dit vrai, Z ment : deux menteurs, impossible.", "Seule l'hypothèse Y convient."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Négation de « Tous les élèves sont présents » : « Tous les élèves sont absents ».",
+      "why": "Il suffit d'un absent pour que « tous sont présents » soit faux. « Tous sont absents » est une affirmation bien plus forte.",
+      "right": "« Au moins un élève est absent. »"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Répondre à une suite après avoir vérifié la règle sur deux termes seulement.",
+      "why": "Plusieurs règles peuvent coller aux deux premiers termes. Seule une règle vérifiée sur tous les termes donnés est fiable.",
+      "right": "Toujours tester la règle sur l'ensemble de la suite avant de répondre."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "« Tous » se nie par « au moins un… ne… pas » ; « au moins un » se nie par « aucun ».",
+        "« Si A alors B » équivaut à sa contraposée « si non B alors non A », pas à sa réciproque.",
+        "Faux raisonnements classiques : affirmer le conséquent, nier l'antécédent.",
+        "Énigme de vérité : tester chaque hypothèse et compter les déclarations vraies.",
+        "Suites : écarts, puis rapports, puis alternance ou règle mixte ; lettres converties en rangs.",
+        "Vérifier toute règle sur tous les termes donnés."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Négation de « tous sont… »", "back": "« Au moins un n'est pas… »" },
+        { "front": "Négation de « certains sont… »", "back": "« Aucun n'est… »" },
+        { "front": "Contraposée de « si A alors B »", "back": "« Si non B alors non A »." },
+        { "front": "Affirmer le conséquent", "back": "Conclure A à partir de « si A alors B » et B : raisonnement invalide." },
+        { "front": "Rang de la lettre O", "back": "15." },
+        { "front": "Suite 3, 7, 15, 31", "back": "Règle × 2 + 1 ; terme suivant : 63." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Trouve le terme suivant : 81, 27, 9, 3, …",
+          "answer": "1",
+          "hint": "Rapport entre deux termes.",
+          "steps": ["Chaque terme est divisé par 3.", "3 / 3 = 1."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la négation de « Aucun candidat n'a triché » ?",
+          "choices": [
+            { "id": "a", "label": "Tous les candidats ont triché", "whyWrong": "Trop fort : un seul tricheur suffit." },
+            { "id": "b", "label": "Au moins un candidat a triché" },
+            { "id": "c", "label": "Aucun candidat n'a été honnête", "whyWrong": "Équivaut à « tous ont triché » : trop fort." }
+          ],
+          "answer": "b",
+          "hint": "« Aucun » se nie par « au moins un ».",
+          "steps": ["Un seul tricheur rend « aucun n'a triché » faux."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : « Tous les commissaires sont policiers ; Ewane est commissaire ; donc Ewane est policier » est valide.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Le cercle des commissaires est inclus dans celui des policiers.",
+          "steps": ["Ewane est dans le petit cercle, donc dans le grand : la conclusion est nécessaire."]
+        },
+        {
+          "id": "q4",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète la suite de lettres : B, E, H, K, [1].",
+          "answer": "[\"N\"]",
+          "data": { "blanks": [{ "accept": ["N"] }] },
+          "hint": "Convertis en rangs : B = 2, E = 5…",
+          "steps": ["Rangs : 2, 5, 8, 11 : +3 à chaque fois.", "11 + 3 = 14, soit N."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Trouve le terme suivant : 2, 3, 5, 9, 17, …",
+          "answer": "33",
+          "hint": "Écarts : 1, 2, 4, 8…",
+          "steps": ["Les écarts doublent : 1, 2, 4, 8, puis 16.", "17 + 16 = 33 (règle équivalente : × 2 − 1)."]
+        }
+      ]
+    }
+  ]
+}

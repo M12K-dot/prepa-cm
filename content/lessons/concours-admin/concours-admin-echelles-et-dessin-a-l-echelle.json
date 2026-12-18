@@ -1,0 +1,322 @@
+{
+  "slug": "concours-admin-echelles-et-dessin-a-l-echelle",
+  "locale": "fr",
+  "topicCode": "CG.ART.ECHELLES",
+  "title": "Échelles et lecture de plans",
+  "subject": "ART",
+  "exams": [
+    "EAMAU"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Échelles et dessin à l'échelle",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Lire une échelle",
+    "Convertir longueur de plan et longueur réelle",
+    "Calculer des surfaces sur un plan"
+  ],
+  "competences": [
+    "Maîtriser : Échelles et lecture de plans"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.ART.ECHELLES"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un plan de maison ne se dessine pas en taille réelle : on le **réduit**. L'**échelle** dit de combien. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Lire l'échelle",
+      "md": "**Échelle = longueur sur le plan / longueur réelle** (mêmes unités). Une échelle 1/50 signifie que **1 cm sur le plan représente 50 cm dans la réalité**. Pour passer du plan à la réalité : **réel = plan × dénominateur**. Pour passer de la réalité au plan : **plan = réel / dénominateur**. Une échelle de **réduction** a la forme 1/n (n > 1) ; une échelle d'**agrandissement** a la forme n/1 (une pièce de montre dessinée 10 fois plus grande : 10/1). Échelles courantes : 1/50 et 1/100 pour un plan de maison, 1/500 à 1/2 000 pour un plan de masse."
+    },
+    {
+      "type": "explain",
+      "title": "Surfaces et pièges",
+      "md": "Les **surfaces** ne suivent pas l'échelle linéaire : si les longueurs sont divisées par 50, les surfaces sont divisées par **50² = 2 500**. Une pièce de 4 cm sur 3 cm au 1/50 mesure 200 cm × 150 cm, soit 2 m × 1,5 m = 3 m². Pour éviter les erreurs : **convertir d'abord en cm**, puis en m. Une **échelle graphique** (une barre graduée) reste juste si l'on agrandit ou réduit le plan à la photocopieuse."
+    },
+    {
+      "type": "example",
+      "title": "Plan vers réel",
+      "statement": "Sur un plan au 1/50, un mur mesure 8 cm.",
+      "steps": [
+        "8 × 50 = 400 cm."
+      ],
+      "result": "Longueur réelle : 4 m."
+    },
+    {
+      "type": "example",
+      "title": "Réel vers plan",
+      "statement": "Un terrain de 30 m au 1/500.",
+      "steps": [
+        "3 000 cm / 500."
+      ],
+      "result": "6 cm sur le plan."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Longueur réelle (cm) d'un mur de 8 cm au 1/50 :",
+        "answer": "400",
+        "tolerance": 0,
+        "hint": "8 × 50.",
+        "steps": [
+          "8 × 50. Résultat : 400."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Longueur sur le plan (cm) de 30 m au 1/500 :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "3 000/500.",
+        "steps": [
+          "3 000/500. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Longueur réelle (m) de 12 cm au 1/100 :",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "1 200 cm.",
+        "steps": [
+          "1 200 cm. Résultat : 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Longueur sur le plan (cm) de 5 m au 1/50 :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "500/50.",
+        "steps": [
+          "500/50. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Surface réelle (m²) d'une pièce de 4 cm × 3 cm au 1/50 :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "2 m × 1,5 m.",
+        "steps": [
+          "2 m × 1,5 m. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer l'échelle aux surfaces comme aux longueurs.",
+      "why": "Les surfaces varient comme le carré de l'échelle.",
+      "right": "Surface réelle = surface plan × n²."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Plan d'une maison",
+      "situation": "Un plan au 1/100 montre un salon de 6 cm sur 4,5 cm.",
+      "tasks": [
+        {
+          "prompt": "Quelles dimensions réelles (en m) ?",
+          "points": 2,
+          "hint": "× 100 puis en m.",
+          "answer": "6 m sur 4,5 m."
+        },
+        {
+          "prompt": "Quelle surface réelle ?",
+          "points": 2,
+          "hint": "6 × 4,5.",
+          "answer": "27 m²."
+        },
+        {
+          "prompt": "Quelle surface sur le plan (cm²) ?",
+          "points": 2,
+          "hint": "6 × 4,5.",
+          "answer": "27 cm²."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Échelle = plan/réel.",
+        "Plan → réel : × n.",
+        "Réel → plan : ÷ n.",
+        "Même unité.",
+        "Surfaces : n²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Échelle",
+          "back": "Plan/réel."
+        },
+        {
+          "front": "1/50",
+          "back": "1 cm pour 50 cm."
+        },
+        {
+          "front": "Réduction",
+          "back": "1/n."
+        },
+        {
+          "front": "Agrandissement",
+          "back": "n/1."
+        },
+        {
+          "front": "Surfaces",
+          "back": "Divisées par n²."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Échelle : 2 cm sur le plan pour 10 m réels. Le dénominateur de 1/n :",
+          "answer": "500",
+          "tolerance": 0,
+          "hint": "1 000/2.",
+          "steps": [
+            "1 000/2. Résultat : 500."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Longueur sur le plan (cm) d'une porte de 90 cm au 1/10 :",
+          "answer": "9",
+          "tolerance": 0,
+          "hint": "90/10.",
+          "steps": [
+            "90/10. Résultat : 9."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'échelle 1/50 signifie :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "50 cm sur le plan pour 1 cm réel",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "1 cm sur le plan pour 50 cm réels"
+            },
+            {
+              "id": "c",
+              "label": "1 m sur le plan pour 50 m",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Définition.",
+          "steps": [
+            "La bonne réponse est : 1 cm sur le plan pour 50 cm réels."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une échelle 10/1 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une réduction",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "une échelle de 1 pour 10",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "un agrandissement"
+            }
+          ],
+          "answer": "c",
+          "hint": "n/1.",
+          "steps": [
+            "La bonne réponse est : un agrandissement."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Si l'échelle linéaire est 1/10, les surfaces sont divisées par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "100"
+            },
+            {
+              "id": "b",
+              "label": "10",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "20",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "n².",
+          "steps": [
+            "La bonne réponse est : 100."
+          ]
+        }
+      ]
+    }
+  ]
+}

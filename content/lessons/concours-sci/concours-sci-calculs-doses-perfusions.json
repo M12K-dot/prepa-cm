@@ -1,0 +1,294 @@
+{
+  "slug": "concours-sci-calculs-doses-perfusions",
+  "locale": "fr",
+  "topicCode": "CX.MATH.CALCUL_SANTE",
+  "title": "Calculs de doses, dilutions et débits de perfusion",
+  "subject": "MATH",
+  "exams": [
+    "IDE"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "Mathématiques : calculs en soins infirmiers",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une dose selon le poids",
+    "Calculer un volume à prélever",
+    "Calculer un débit de perfusion"
+  ],
+  "competences": [
+    "Maîtriser : Calculs de doses, dilutions et débits de perfusion"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.MATH.CALCUL_SANTE"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "En soins infirmiers, une erreur de calcul peut être dangereuse. Les concours testent donc quelques calculs sûrs : **dose par kg**, **volume à prélever**, **débit de perfusion**. Cette leçon est un entraînement : en pratique, on applique toujours la prescription médicale."
+    },
+    {
+      "type": "explain",
+      "title": "Doses et volumes",
+      "md": "**Dose = dose par kg × poids**. Exemple : 15 mg/kg pour 20 kg = 300 mg. **Volume à prélever = dose prescrite / concentration**. Une ampoule de 500 mg dans 2 mL a une concentration de 250 mg/mL : pour 750 mg, on prélève 3 mL. Pour une dilution, on utilise **C₁V₁ = C₂V₂**."
+    },
+    {
+      "type": "explain",
+      "title": "Débit de perfusion",
+      "md": "**Débit en mL/h = volume / durée en heures**. Pour le goutte-à-goutte avec un perfuseur standard (20 gouttes par mL) : **gouttes/min = volume (mL) × 20 / durée (min)**. Exemple : 500 mL en 4 h = 240 min : 500 × 20 / 240 ≈ 42 gouttes/min ; en mL/h : 125."
+    },
+    {
+      "type": "example",
+      "title": "Dose par poids",
+      "statement": "Un enfant de 20 kg reçoit 15 mg/kg/jour en 3 prises.",
+      "steps": [
+        "Dose par jour = 15 × 20 = 300 mg.",
+        "Dose par prise = 300/3."
+      ],
+      "result": "100 mg par prise."
+    },
+    {
+      "type": "example",
+      "title": "Débit",
+      "statement": "500 mL de sérum sur 4 heures avec un perfuseur de 20 gouttes/mL.",
+      "steps": [
+        "Durée = 240 min.",
+        "500 × 20/240 = 41,7."
+      ],
+      "result": "≈ 42 gouttes par minute (125 mL/h)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Dose (mg) : 10 mg/kg pour 30 kg.",
+        "answer": "300",
+        "tolerance": 0,
+        "hint": "10 × 30.",
+        "steps": [
+          "10 × 30. Résultat : 300."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Volume (mL) : 600 mg à 200 mg/mL.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "600/200.",
+        "steps": [
+          "600/200. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dose (mg) par prise : 300 mg par jour en 3 prises.",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "300/3.",
+        "steps": [
+          "300/3. Résultat : 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Débit (mL/h) : 1 000 mL en 8 h.",
+        "answer": "125",
+        "tolerance": 0,
+        "hint": "1 000/8.",
+        "steps": [
+          "1 000/8. Résultat : 125."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Gouttes/min : 500 mL en 4 h (20 gouttes/mL). Arrondi à l'entier :",
+        "answer": "42",
+        "tolerance": 0.02,
+        "hint": "500 × 20/240.",
+        "steps": [
+          "500 × 20/240. Résultat : 42."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre mg et mL.",
+      "why": "Le milligramme mesure une masse de médicament, le millilitre un volume de liquide. Il faut passer par la concentration.",
+      "right": "Volume = dose (mg) / concentration (mg/mL)."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une prescription",
+      "situation": "Un patient de 60 kg doit recevoir 10 mg/kg d'un antibiotique. L'ampoule contient 500 mg dans 5 mL.",
+      "tasks": [
+        {
+          "prompt": "Quelle dose ?",
+          "points": 2,
+          "hint": "10 × 60.",
+          "answer": "600 mg."
+        },
+        {
+          "prompt": "Quelle concentration ?",
+          "points": 2,
+          "hint": "500/5.",
+          "answer": "100 mg/mL."
+        },
+        {
+          "prompt": "Quel volume prélever ?",
+          "points": 3,
+          "hint": "600/100.",
+          "answer": "6 mL."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Dose = dose/kg × poids.",
+        "Volume = dose / concentration.",
+        "Débit = volume / durée.",
+        "Perfuseur : 20 gouttes/mL.",
+        "Toujours suivre la prescription."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Dose",
+          "back": "Dose par kg × poids."
+        },
+        {
+          "front": "Volume à prélever",
+          "back": "Dose / concentration."
+        },
+        {
+          "front": "Débit mL/h",
+          "back": "Volume / durée en heures."
+        },
+        {
+          "front": "Gouttes/min",
+          "back": "Volume × 20 / durée en min."
+        },
+        {
+          "front": "Dilution",
+          "back": "C₁V₁ = C₂V₂."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Volume (mL) à prélever : prescription 750 mg, ampoule de 500 mg dans 2 mL.",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "750/250.",
+          "steps": [
+            "750/250. Résultat : 3."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Concentration (mg/mL) : 500 mg dans 2 mL.",
+          "answer": "250",
+          "tolerance": 0,
+          "hint": "500/2.",
+          "steps": [
+            "500/2. Résultat : 250."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Dose (mg) : 5 mg/kg pour 12 kg.",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "5 × 12.",
+          "steps": [
+            "5 × 12. Résultat : 60."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Durée (h) pour perfuser 250 mL à 125 mL/h :",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "250/125.",
+          "steps": [
+            "250/125. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Le volume à prélever se calcule par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "dose × concentration",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "concentration / dose",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "dose / concentration"
+            }
+          ],
+          "answer": "c",
+          "hint": "Unités : mg ÷ mg/mL = mL.",
+          "steps": [
+            "La bonne réponse est : dose / concentration."
+          ]
+        }
+      ]
+    }
+  ]
+}

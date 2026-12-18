@@ -1,0 +1,372 @@
+{
+  "slug": "tech-topographie-metre",
+  "locale": "fr",
+  "topicCode": "CX.TECH.GC_TOPO_METRE",
+  "title": "Topographie et métré : pentes, nivellement et quantités",
+  "subject": "TECH",
+  "exams": [
+    "BT",
+    "BAC_TECH"
+  ],
+  "level": "Terminale F4",
+  "series": [
+    "F4"
+  ],
+  "chapter": "Génie civil : topographie et métré",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer une pente et une dénivelée",
+    "Faire un nivellement par lectures de mire",
+    "Calculer surfaces et volumes de terrassement",
+    "Établir un métré simple"
+  ],
+  "competences": [
+    "Préparer un levé et un métré de chantier"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F4.GC"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation",
+    "tech-cameroon-tribune-bac-tech-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Avant de construire, on mesure le terrain : où est la pente ? Combien de terre faut-il déplacer ? Combien de carreaux commander ? La **topographie** mesure le terrain, le **métré** calcule les quantités. Ce sont des calculs simples mais essentiels."
+    },
+    {
+      "type": "formula",
+      "label": "Pente et dénivelée",
+      "expr": "p (%) = dénivelée / distance horizontale × 100",
+      "md": "Dénivelée = différence d'altitude entre deux points."
+    },
+    {
+      "type": "explain",
+      "title": "Le nivellement",
+      "md": "Le **niveau** et la **mire** servent à mesurer des altitudes. On lit la mire en arrière (point connu) et en avant (point à déterminer). **Dénivelée = lecture arrière − lecture avant**. Si elle est positive, le second point est plus **bas** que le premier. L'altitude du point suivant est celle du point précédent moins la dénivelée.",
+      "simpler": "Lecture arrière − lecture avant = de combien le terrain descend."
+    },
+    {
+      "type": "explain",
+      "title": "Le métré",
+      "md": "Le **métré** consiste à calculer les quantités de travaux : surfaces (rectangle : L × l), volumes (L × l × h), longueurs. Pour les terres, un sol excavé **foisonne** : son volume augmente (par exemple de 25 %), ce qui change le nombre de camions à prévoir. Pour des revêtements (carrelage, peinture), on ajoute une marge pour les **chutes** (souvent 5 à 10 %).",
+      "more": "L'équerrage d'un angle droit peut se vérifier avec le triangle 3-4-5."
+    },
+    {
+      "type": "method",
+      "title": "Établir un métré",
+      "steps": [
+        "Relever les dimensions sur le plan.",
+        "Calculer surfaces ou volumes pour chaque poste.",
+        "Appliquer foisonnement ou marge de chute.",
+        "Totaliser et arrondir à l'unité commerciale."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Pente",
+      "statement": "Une route monte de 2 m sur 40 m horizontaux.",
+      "steps": [
+        "p = 2/40 × 100."
+      ],
+      "result": "Pente de 5 %."
+    },
+    {
+      "type": "example",
+      "title": "Nivellement",
+      "statement": "Lecture arrière 1,85 m ; lecture avant 1,20 m.",
+      "steps": [
+        "Dénivelée = 1,85 − 1,20 = 0,65."
+      ],
+      "result": "Le point avant est 0,65 m plus bas que le point de départ."
+    },
+    {
+      "type": "example",
+      "title": "Terrassement",
+      "statement": "Fouille de 10 m × 8 m, profondeur 0,5 m, foisonnement 25 %.",
+      "steps": [
+        "V = 10 × 8 × 0,5 = 40 m³.",
+        "Volume foisonné = 40 × 1,25 = 50."
+      ],
+      "result": "50 m³ de terre à évacuer."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La dénivelée par nivellement vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "lecture arrière − lecture avant"
+          },
+          {
+            "id": "b",
+            "label": "lecture avant − lecture arrière",
+            "whyWrong": "Le signe serait inversé."
+          }
+        ],
+        "answer": "a",
+        "hint": "AR − AV.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pente (%) : 3 m de dénivelée sur 60 m :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "3/60 × 100.",
+        "steps": [
+          "5 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dénivelée (m) : lecture arrière 1,85 m, lecture avant 1,20 m.",
+        "answer": "0.65",
+        "tolerance": 0.01,
+        "hint": "1,85 − 1,20.",
+        "steps": [
+          "0,65 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Volume (m³) d'une fouille de 10 × 8 × 0,5 m :",
+        "answer": "40",
+        "tolerance": 0,
+        "hint": "L × l × h.",
+        "steps": [
+          "40 m³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Volume foisonné (m³) pour 40 m³ avec 25 % de foisonnement :",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "40 × 1,25.",
+        "steps": [
+          "50 m³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Carrelage (m²) pour une pièce de 5 × 4 m avec 10 % de chutes :",
+        "answer": "22",
+        "tolerance": 0,
+        "hint": "20 × 1,1.",
+        "steps": [
+          "22 m²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Diagonale (m) d'un rectangle de 3 m × 4 m :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Pythagore.",
+        "steps": [
+          "5 m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le foisonnement dans un calcul de terrassement.",
+      "why": "Une terre excavée occupe plus de place qu'en place : il faut prévoir plus de camions et un volume de dépôt plus grand.",
+      "right": "Multiplier le volume en place par (1 + taux de foisonnement)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment calculer une dénivelée avec une mire.",
+      "model": "On fait deux lectures sur la mire : une en arrière sur le point connu, une en avant sur le point à déterminer. La dénivelée est la lecture arrière moins la lecture avant. Si elle est positive, le terrain descend entre les deux points.",
+      "checklist": [
+        "Cite lecture arrière et avant",
+        "Donne la formule",
+        "Interprète le signe"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Terrain d'une maison",
+      "situation": "Une dalle de 8 m × 6 m doit être posée. Le terrain monte de 1,2 m sur 24 m. Une fouille de 8 m × 6 m × 0,4 m est creusée (foisonnement 20 %).",
+      "tasks": [
+        {
+          "prompt": "Calcule la pente du terrain.",
+          "points": 2,
+          "hint": "1,2/24 × 100.",
+          "answer": "5 %."
+        },
+        {
+          "prompt": "Calcule le volume foisonné de terre à évacuer.",
+          "points": 3,
+          "hint": "8 × 6 × 0,4 × 1,2.",
+          "answer": "19,2 × 1,2 = 23,04 m³."
+        },
+        {
+          "prompt": "Combien de camions de 6 m³ ?",
+          "points": 2,
+          "hint": "23,04/6.",
+          "answer": "4 camions (3,84 arrondi vers le haut)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pente (%) = dénivelée / distance × 100.",
+        "Dénivelée = lecture arrière − lecture avant.",
+        "Surface : L × l ; volume : L × l × h.",
+        "Foisonnement : multiplier par (1 + taux).",
+        "Marge de chute pour les revêtements."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pente en %",
+          "back": "Dénivelée/distance × 100."
+        },
+        {
+          "front": "Dénivelée",
+          "back": "Lecture AR − lecture AV."
+        },
+        {
+          "front": "Foisonnement",
+          "back": "Augmentation de volume des terres excavées."
+        },
+        {
+          "front": "Triangle 3-4-5",
+          "back": "Contrôle d'un angle droit."
+        },
+        {
+          "front": "Marge de chute",
+          "back": "5 à 10 % de revêtement en plus."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Pente (%) : 1 m sur 20 m :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "1/20.",
+          "steps": [
+            "5 %."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le foisonnement correspond à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une augmentation de volume"
+            },
+            {
+              "id": "b",
+              "label": "une réduction de volume",
+              "whyWrong": "La terre excavée gonfle."
+            }
+          ],
+          "answer": "a",
+          "hint": "Terre meuble.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Volume (m³) d'une tranchée 20 × 0,6 × 1 m :",
+          "answer": "12",
+          "tolerance": 0,
+          "hint": "20 × 0,6 × 1.",
+          "steps": [
+            "12 m³."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Surface (m²) d'un mur de 5 m × 2,5 m :",
+          "answer": "12.5",
+          "tolerance": 0.01,
+          "hint": "5 × 2,5.",
+          "steps": [
+            "12,5 m²."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Peinture : 30 m² avec 5 % de pertes. Surface à commander (m²) :",
+          "answer": "31.5",
+          "tolerance": 0.01,
+          "hint": "30 × 1,05.",
+          "steps": [
+            "31,5 m²."
+          ]
+        }
+      ]
+    }
+  ]
+}

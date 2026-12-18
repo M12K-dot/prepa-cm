@@ -1,0 +1,482 @@
+{
+  "slug": "bepc-sci-loi-ohm",
+  "locale": "fr",
+  "topicCode": "PHY.ELEC_BASE",
+  "title": "Résistance électrique et loi d'Ohm",
+  "subject": "PHY",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Mesurer une tension et une intensité avec un voltmètre et un ampèremètre correctement branchés",
+    "Énoncer et appliquer la loi d'Ohm U = R × I",
+    "Exploiter la caractéristique intensité-tension d'un conducteur ohmique"
+  ],
+  "competences": [
+    "Calculer une tension, une intensité ou une résistance en convertissant les unités",
+    "Lire un graphique U = f(I) et en déduire la résistance"
+  ],
+  "prerequisites": [
+    "FX.PHY.CIRCUITS_4E",
+    "MATH.FONCTIONS_AFF"
+  ],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.ELE.2",
+    "BEPC-SCI.PCT.ELE.1"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un atelier de réparation de téléphones à Douala, Akwa, le technicien remplace un petit composant brûlé sur une carte : un **résistor** (on dit souvent « une résistance »). S'il se trompe de valeur, le courant sera trop fort et la carte grillera de nouveau.\n\nComment choisir la bonne valeur ? Grâce à une loi très simple qui relie tension, intensité et résistance : la **loi d'Ohm**."
+    },
+    {
+      "type": "explain",
+      "title": "Rappels : intensité et tension",
+      "md": "- L'**intensité** I du courant se mesure avec un **ampèremètre** branché **en série** ; son unité est l'**ampère (A)**. 1 mA = 0,001 A.\n- La **tension** U entre deux points se mesure avec un **voltmètre** branché **en dérivation** (en parallèle) aux bornes du dipôle ; son unité est le **volt (V)**.\n\nDans un circuit en série, l'intensité est la même partout. Dans un circuit en dérivation, la tension est la même aux bornes des branches.",
+      "simpler": "L'ampèremètre compte le « débit » du courant : il se place dans le chemin du courant. Le voltmètre compare deux points : il se branche de part et d'autre du dipôle."
+    },
+    {
+      "type": "hotspots",
+      "title": "Montage pour vérifier la loi d'Ohm",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><rect x=\"60\" y=\"60\" width=\"280\" height=\"170\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3\"/><rect x=\"40\" y=\"125\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M50 145 L70 145 M60 135 L60 155\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"60\" r=\"20\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M190 68 L200 48 L210 68 M194 61 L206 61\" stroke=\"#334155\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"320\" y=\"120\" width=\"40\" height=\"55\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M340 120 L340 95 L390 95 L390 200 L340 200 L340 175\" stroke=\"#334155\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"390\" cy=\"147\" r=\"18\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M382 140 L390 156 L398 140\" stroke=\"#334155\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"140\" y=\"222\" width=\"50\" height=\"16\" fill=\"#f8fafc\"/><path d=\"M140 230 L155 230 L185 215\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"140\" cy=\"230\" r=\"3\" fill=\"#334155\"/></svg>",
+      "alt": "Circuit en série : générateur, interrupteur, ampèremètre et résistor, avec un voltmètre branché en dérivation aux bornes du résistor.",
+      "points": [
+        {
+          "x": 15.0,
+          "y": 48.3,
+          "label": "Générateur",
+          "md": "Fournit la tension qui fait circuler le courant. On peut la régler pour faire plusieurs mesures."
+        },
+        {
+          "x": 50.0,
+          "y": 20.0,
+          "label": "Ampèremètre",
+          "md": "Mesure l'intensité I. Il se branche **en série** (dans la boucle)."
+        },
+        {
+          "x": 85.0,
+          "y": 49.0,
+          "label": "Résistor (conducteur ohmique)",
+          "md": "Dipôle étudié : U = R × I, la tension est proportionnelle à l'intensité."
+        },
+        {
+          "x": 97.5,
+          "y": 49.0,
+          "label": "Voltmètre",
+          "md": "Mesure la tension U aux bornes du résistor. Il se branche **en dérivation** (en parallèle)."
+        },
+        {
+          "x": 41.2,
+          "y": 75.0,
+          "label": "Interrupteur",
+          "md": "Ouvre ou ferme le circuit. Ouvert : I = 0, aucune mesure."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Ce que fait un résistor",
+      "md": "Un **résistor** (conducteur ohmique) s'oppose plus ou moins au passage du courant. Cette opposition est mesurée par sa **résistance** R, en **ohm (Ω)**. On utilise aussi le kilohm : 1 kΩ = 1 000 Ω.\n\nPour une même tension, plus la résistance est grande, plus l'intensité est faible. On mesure R directement avec un **ohmmètre**, le dipôle étant retiré du circuit.\n\nLorsqu'on fait varier la tension U aux bornes d'un résistor et qu'on mesure I à chaque fois, on constate que **U / I garde toujours la même valeur** : cette valeur est R.",
+      "simpler": "La résistance, c'est comme un passage étroit sur une route : plus il est étroit, moins de voitures passent pour une même poussée.",
+      "more": "Une lampe à filament n'est pas un conducteur ohmique : sa résistance augmente quand le filament chauffe, donc U / I n'est pas constant."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi d'Ohm",
+      "md": "La tension U aux bornes d'un conducteur ohmique est **proportionnelle** à l'intensité I du courant qui le traverse. Le coefficient de proportionnalité est sa résistance R."
+    },
+    {
+      "type": "formula",
+      "label": "Loi d'Ohm",
+      "expr": "U = R × I    donc    I = U / R    et    R = U / I",
+      "md": "U en volts (V), R en ohms (Ω), I en ampères (A). Convertis toujours les mA en A et les kΩ en Ω avant de calculer."
+    },
+    {
+      "type": "definition",
+      "term": "Caractéristique d'un dipôle",
+      "md": "La **caractéristique** d'un dipôle est la courbe qui représente la tension U à ses bornes en fonction de l'intensité I qui le traverse. Pour un conducteur ohmique, c'est une **droite passant par l'origine** ; son coefficient directeur est R."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 190'><line x1='40' y1='160' x2='245' y2='160' stroke='#475569'/><line x1='40' y1='170' x2='40' y2='15' stroke='#475569'/><text x='228' y='178' font-size='12' fill='#0f172a'>I (A)</text><text x='8' y='22' font-size='12' fill='#0f172a'>U (V)</text><line x1='40' y1='160' x2='220' y2='40' stroke='#047857' stroke-width='2.5'/><circle cx='100' cy='120' r='3.5' fill='#0f172a'/><circle cx='160' cy='80' r='3.5' fill='#0f172a'/><line x1='160' y1='80' x2='160' y2='160' stroke='#d97706' stroke-dasharray='4 3'/><line x1='40' y1='80' x2='160' y2='80' stroke='#d97706' stroke-dasharray='4 3'/><text x='145' y='175' font-size='11' fill='#d97706'>0,04</text><text x='14' y='84' font-size='11' fill='#d97706'>4</text></svg>",
+      "alt": "Graphique U en fonction de I : une droite verte part de l'origine. Le point d'abscisse 0,04 A a pour ordonnée 4 V, ce qui donne R = 4 / 0,04 = 100 Ω.",
+      "caption": "Caractéristique d'un conducteur ohmique de 100 Ω : une droite qui passe par l'origine."
+    },
+    {
+      "type": "lab",
+      "title": "Simulation : U = R × I",
+      "md": "Choisis la résistance R et l'intensité I : la tension U aux bornes du conducteur ohmique se calcule toute seule.",
+      "params": [
+        {
+          "name": "R",
+          "label": "résistance R",
+          "unit": "Ω",
+          "min": 10,
+          "max": 500,
+          "step": 10,
+          "value": 100
+        },
+        {
+          "name": "I",
+          "label": "intensité I",
+          "unit": "A",
+          "min": 0,
+          "max": 0.1,
+          "step": 0.005,
+          "value": 0.05
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 0.1,
+        "yMin": 0,
+        "yMax": 50,
+        "xLabel": "I (A)",
+        "yLabel": "U (V)",
+        "curves": [
+          {
+            "expr": "R*x",
+            "label": "U = R × I"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Tension U",
+          "expr": "R*I",
+          "unit": "V",
+          "digits": 2
+        },
+        {
+          "label": "Puissance P = U × I",
+          "expr": "R*I^2",
+          "unit": "W",
+          "digits": 3
+        }
+      ],
+      "caption": "Plus R est grande, plus la droite est raide : pour la même intensité, la tension est plus grande."
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La lampe torche de Mbarga",
+      "situation": "Mbarga, élève à Bafoussam, répare la lampe torche de sa grand-mère. La pile délivre une tension de **4,5 V**. Il veut ajouter un conducteur ohmique en série avec une petite LED, qui supporte au plus **20 mA**. La LED garde à ses bornes une tension de **2,5 V**.",
+      "tasks": [
+        {
+          "prompt": "Quelle tension doit supporter le conducteur ohmique ?",
+          "points": 1,
+          "hint": "Dans un circuit en série, les tensions s'additionnent : U pile = U LED + U R.",
+          "answer": "U R = 4,5 V − 2,5 V = **2 V**."
+        },
+        {
+          "prompt": "Calcule la résistance minimale à utiliser pour ne pas dépasser 20 mA.",
+          "points": 2,
+          "hint": "Convertis 20 mA en ampères, puis utilise R = U / I.",
+          "answer": "I = 20 mA = 0,020 A. R = U / I = 2 / 0,020 = **100 Ω**. Il faut au moins 100 Ω."
+        },
+        {
+          "prompt": "Mbarga n'a que des résistances de 47 Ω, 120 Ω et 330 Ω. Laquelle choisir pour que la LED éclaire le plus possible sans risque ? Justifie.",
+          "points": 2,
+          "answer": "47 Ω est trop faible (I = 2 / 47 ≈ 0,043 A, plus de 20 mA : la LED grille). Entre 120 Ω (I ≈ 0,017 A) et 330 Ω (I ≈ 0,006 A), **120 Ω** donne le plus de courant tout en restant sous 20 mA."
+        }
+      ]
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice avec la loi d'Ohm",
+      "steps": [
+        "Relever les données et repérer la grandeur cherchée (U, I ou R).",
+        "Convertir dans les unités de base : V, A, Ω (mA → A en divisant par 1 000 ; kΩ → Ω en multipliant par 1 000).",
+        "Choisir la bonne écriture : U = R × I, I = U / R ou R = U / I.",
+        "Calculer et écrire le résultat avec son unité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Calculer une tension",
+      "statement": "Un résistor de 100 Ω est traversé par un courant de 120 mA. Calcule la tension à ses bornes.",
+      "steps": [
+        "I = 120 mA = 0,12 A.",
+        "U = R × I = 100 × 0,12 = 12 V."
+      ],
+      "result": "U = 12 V."
+    },
+    {
+      "type": "example",
+      "title": "Calculer une résistance avec une pile",
+      "statement": "Akono branche un résistor aux bornes d'une pile de 4,5 V. L'ampèremètre indique 30 mA. Quelle est la résistance ?",
+      "steps": [
+        "I = 30 mA = 0,030 A.",
+        "R = U / I = 4,5 / 0,030 = 150 Ω."
+      ],
+      "result": "R = 150 Ω."
+    },
+    {
+      "type": "example",
+      "title": "Lire la caractéristique",
+      "statement": "Sur la figure, le point de la droite d'abscisse I = 0,04 A a pour ordonnée U = 4 V. Déduis-en R, puis la tension pour I = 0,06 A.",
+      "steps": [
+        "R = U / I = 4 / 0,04 = 100 Ω.",
+        "Pour I = 0,06 A : U = 100 × 0,06 = 6 V."
+      ],
+      "result": "R = 100 Ω et U = 6 V pour 0,06 A.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Comment branche-t-on un ampèremètre pour mesurer l'intensité qui traverse une lampe ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "En série avec la lampe"
+          },
+          {
+            "id": "b",
+            "label": "En dérivation aux bornes de la lampe",
+            "whyWrong": "C'est le branchement du voltmètre."
+          },
+          {
+            "id": "c",
+            "label": "Directement aux bornes de la pile, sans la lampe",
+            "whyWrong": "On court-circuiterait la pile : danger pour l'appareil."
+          }
+        ],
+        "answer": "a",
+        "hint": "Le courant doit traverser l'appareil.",
+        "steps": [
+          "L'ampèremètre mesure le courant qui le traverse : il se place en série dans le circuit."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un résistor de 50 Ω est traversé par un courant de 0,2 A. Calcule la tension U à ses bornes, en volts.",
+        "answer": "10",
+        "hint": "U = R × I.",
+        "steps": [
+          "U = 50 × 0,2 = 10 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On applique une tension de 9 V aux bornes d'un résistor de 300 Ω. Calcule l'intensité en ampères.",
+        "answer": "0.03",
+        "tolerance": 0.01,
+        "hint": "I = U / R.",
+        "steps": [
+          "I = 9 / 300 = 0,03 A, soit 30 mA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un résistor soumis à 5 V est traversé par 25 mA. Calcule sa résistance en ohms.",
+        "answer": "200",
+        "hint": "Convertis d'abord 25 mA en ampères.",
+        "steps": [
+          "I = 25 mA = 0,025 A.",
+          "R = 5 / 0,025 = 200 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la caractéristique U = f(I) d'un conducteur ohmique est une droite qui passe par l'origine.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "U et I sont proportionnelles.",
+        "steps": [
+          "U = R × I est une situation de proportionnalité : sa représentation est une droite passant par l'origine."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "R = 5 / 25 = 0,2 Ω pour 5 V et 25 mA.",
+      "why": "L'intensité doit être en ampères dans la loi d'Ohm. 25 mA ne vaut pas 25 A.",
+      "right": "I = 0,025 A, donc R = 5 / 0,025 = 200 Ω."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Brancher le voltmètre en série avec le résistor.",
+      "why": "Le voltmètre mesure une différence entre deux points : il doit être branché en dérivation, aux bornes du dipôle.",
+      "right": "Voltmètre en dérivation, ampèremètre en série."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Ampèremètre en série (A), voltmètre en dérivation (V), ohmmètre sur le dipôle hors circuit (Ω).",
+        "Loi d'Ohm : U = R × I pour un conducteur ohmique.",
+        "I = U / R et R = U / I.",
+        "Toujours convertir : 1 mA = 0,001 A ; 1 kΩ = 1 000 Ω.",
+        "La caractéristique d'un conducteur ohmique est une droite passant par l'origine, de pente R."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Loi d'Ohm",
+          "back": "U = R × I"
+        },
+        {
+          "front": "Unité de résistance",
+          "back": "L'ohm (Ω)"
+        },
+        {
+          "front": "Branchement du voltmètre",
+          "back": "En dérivation, aux bornes du dipôle"
+        },
+        {
+          "front": "Branchement de l'ampèremètre",
+          "back": "En série"
+        },
+        {
+          "front": "120 mA en ampères",
+          "back": "0,12 A"
+        },
+        {
+          "front": "Allure de la caractéristique d'un conducteur ohmique",
+          "back": "Droite passant par l'origine"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel appareil mesure une tension électrique ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L'ampèremètre",
+              "whyWrong": "Il mesure l'intensité."
+            },
+            {
+              "id": "b",
+              "label": "Le voltmètre"
+            },
+            {
+              "id": "c",
+              "label": "L'ohmmètre",
+              "whyWrong": "Il mesure une résistance."
+            }
+          ],
+          "answer": "b",
+          "hint": "La tension s'exprime en volts.",
+          "steps": [
+            "La tension se mesure avec un voltmètre, branché en dérivation."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Mesures sur un résistor : U = 2 V pour I = 0,04 A. Calcule sa résistance en ohms.",
+          "answer": "50",
+          "hint": "R = U / I.",
+          "steps": [
+            "R = 2 / 0,04 = 50 Ω."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : si on double la tension aux bornes d'un conducteur ohmique, l'intensité qui le traverse double aussi.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "I = U / R avec R constant.",
+          "steps": [
+            "R ne change pas ; I = U / R est proportionnelle à U.",
+            "Si U double, I double."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un résistor de 1,5 kΩ est soumis à une tension de 6 V. Calcule l'intensité en milliampères (mA).",
+          "answer": "4",
+          "hint": "Convertis 1,5 kΩ en ohms, calcule I en A puis en mA.",
+          "steps": [
+            "R = 1,5 kΩ = 1 500 Ω.",
+            "I = 6 / 1 500 = 0,004 A.",
+            "0,004 A = 4 mA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un résistor de 47 Ω supporte au plus une intensité de 0,5 A sans être détruit. Quelle tension maximale, en volts, peut-on appliquer à ses bornes ?",
+          "answer": "23.5",
+          "tolerance": 0.01,
+          "hint": "La tension maximale correspond à l'intensité maximale.",
+          "steps": [
+            "U max = R × I max = 47 × 0,5 = 23,5 V."
+          ]
+        }
+      ]
+    }
+  ]
+}

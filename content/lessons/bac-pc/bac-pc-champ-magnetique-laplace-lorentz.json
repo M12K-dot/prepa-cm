@@ -1,0 +1,394 @@
+{
+  "slug": "bac-pc-champ-magnetique-laplace-lorentz",
+  "locale": "fr",
+  "topicCode": "FS.PHY.CHAMP_MAG",
+  "title": "Champ magnétique, forces de Laplace et de Lorentz",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Électromagnétisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le champ d'un solénoïde",
+    "Déterminer la force de Laplace et la force de Lorentz (direction, sens, intensité)",
+    "Étudier le mouvement d'une particule chargée dans un champ magnétique uniforme"
+  ],
+  "competences": [
+    "Expliquer le principe d'un moteur électrique et d'un spectrographe de masse"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.1.CHAMP_MAG",
+    "BAC-PC.PHY.T.PARTICULES"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le moteur d'un ventilateur ou d'une moto électrique tourne grâce à une seule idée : **un fil parcouru par un courant, placé dans un champ magnétique, subit une force**."
+    },
+    {
+      "type": "explain",
+      "title": "Le champ magnétique",
+      "md": "Créé par un aimant ou un courant, il est représenté en chaque point par un vecteur **B** dont la norme s'exprime en **teslas (T)**. Les lignes de champ sortent du pôle nord et rentrent par le pôle sud, à l'extérieur de l'aimant.\n\nDans une région où B a même direction, même sens et même norme partout, le champ est **uniforme**.",
+      "simpler": "B est une flèche qui dit dans quel sens s'orienterait l'aiguille d'une boussole, et avec quelle force."
+    },
+    {
+      "type": "formula",
+      "label": "Champ à l'intérieur d'un long solénoïde",
+      "expr": "B = μ₀ n I = μ₀ (N/L) I",
+      "md": "μ₀ = 4π × 10⁻⁷ T·m/A ; n : spires par mètre ; I en ampères. Direction : l'axe ; sens : règle de la main droite."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Force de Laplace",
+      "md": "Un conducteur rectiligne de longueur ℓ parcouru par un courant I dans un champ uniforme B subit **F = I ℓ ∧ B**, où ℓ est orienté dans le sens du courant.\n\n- Intensité : F = I ℓ B |sin α|.\n- Direction : perpendiculaire au fil et à B.\n- Sens : le trièdre (Iℓ, B, F) est direct."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Force de Lorentz",
+      "md": "Une particule de charge q et de vitesse v dans un champ B subit **F = q v ∧ B**, d'intensité F = |q| v B |sin α|. Pour q < 0, le sens est inversé."
+    },
+    {
+      "type": "explain",
+      "title": "Mouvement dans un champ uniforme (v ⊥ B)",
+      "md": "La force magnétique est toujours perpendiculaire à v : elle **ne travaille pas**, la vitesse garde une norme constante.\n\nL'accélération est normale et constante en norme : |q|vB = mv²/R. La trajectoire est un **cercle** dans le plan perpendiculaire à B, décrit d'un mouvement uniforme.",
+      "simpler": "La force tire toujours sur le côté : la particule tourne en rond sans accélérer ni freiner."
+    },
+    {
+      "type": "formula",
+      "label": "Rayon et période",
+      "expr": "R = mv / (|q|B) ; T = 2πm / (|q|B)",
+      "md": "La période ne dépend pas de la vitesse (cas non relativiste). Le poids est négligeable devant la force magnétique pour une particule élémentaire."
+    },
+    {
+      "type": "method",
+      "title": "Établir la nature de la trajectoire",
+      "steps": [
+        "Préciser le référentiel galiléen et le système : la particule.",
+        "Bilan des forces : force de Lorentz, poids négligé.",
+        "Deuxième loi de Newton : m a = q v ∧ B.",
+        "a ⊥ v : accélération tangentielle nulle, v = constante.",
+        "a reste dans le plan ⊥ B ; accélération normale v²/R = |q|vB/m, donc R constant : cercle."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Rail de Laplace",
+      "statement": "Une tige de ℓ = 10 cm, parcourue par I = 5,0 A, est perpendiculaire à un champ B = 0,20 T. Calcule la force.",
+      "steps": [
+        "α = 90° : F = IℓB.",
+        "F = 5,0 × 0,10 × 0,20."
+      ],
+      "result": "F = 0,10 N, perpendiculaire à la tige et au champ."
+    },
+    {
+      "type": "example",
+      "title": "Proton dans un champ",
+      "statement": "Un proton (m = 1,67 × 10⁻²⁷ kg, q = 1,6 × 10⁻¹⁹ C) entre à v = 2,0 × 10⁶ m/s perpendiculairement à B = 0,50 T. Calcule R.",
+      "steps": [
+        "R = mv/(qB).",
+        "R = (1,67 × 10⁻²⁷ × 2,0 × 10⁶) / (1,6 × 10⁻¹⁹ × 0,50).",
+        "R = 3,34 × 10⁻²¹ / 8,0 × 10⁻²⁰."
+      ],
+      "result": "R ≈ 4,2 × 10⁻² m, soit 4,2 cm."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'unité du champ magnétique est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le tesla"
+          },
+          {
+            "id": "b",
+            "label": "le weber",
+            "whyWrong": "Le weber mesure un flux."
+          },
+          {
+            "id": "c",
+            "label": "le henry",
+            "whyWrong": "Le henry mesure une inductance."
+          }
+        ],
+        "answer": "a",
+        "hint": "Symbole T.",
+        "steps": [
+          "B s'exprime en teslas."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Force sur un fil de 0,50 m parcouru par 2,0 A, perpendiculaire à B = 0,10 T (en N) ?",
+        "answer": "0.1",
+        "hint": "F = IℓB.",
+        "steps": [
+          "2 × 0,5 × 0,1 = 0,10 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Solénoïde : 1000 spires par mètre, I = 2,0 A. B en mT ?",
+        "tolerance": 0.02,
+        "answer": "2.51",
+        "hint": "B = μ₀nI.",
+        "steps": [
+          "4π × 10⁻⁷ × 1000 × 2 = 2,51 × 10⁻³ T."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un fil de 20 cm parcouru par 3,0 A fait 30° avec B = 0,40 T. Force en N ?",
+        "answer": "0.12",
+        "hint": "sin 30° = 0,5.",
+        "steps": [
+          "3 × 0,2 × 0,4 × 0,5 = 0,12 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "On double la vitesse d'une particule dans le même champ. Par combien la période est-elle multipliée ?",
+        "answer": "1",
+        "hint": "Regarde la formule de T.",
+        "steps": [
+          "T = 2πm/(|q|B) ne dépend pas de v."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : la force magnétique augmente l'énergie cinétique d'une particule.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Quel angle entre F et v ?",
+        "steps": [
+          "F ⊥ v : travail nul, énergie cinétique constante."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier d'inverser le sens pour un électron",
+      "why": "La charge négative change le sens de q v ∧ B.",
+      "right": "Déterminer v ∧ B puis inverser si q < 0."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre pour n le nombre total de spires",
+      "why": "n est le nombre de spires par mètre.",
+      "right": "n = N/L, avec L en mètres."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi la trajectoire est un cercle et non une parabole.",
+      "model": "Dans un champ électrique uniforme la force garde la même direction, d'où une parabole. La force magnétique, elle, reste perpendiculaire à la vitesse et tourne avec elle ; la vitesse garde sa norme et la courbure reste constante : c'est un cercle.",
+      "checklist": [
+        "F ⊥ v",
+        "Vitesse de norme constante",
+        "Rayon constant",
+        "Différence avec le champ électrique"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Spectrographe de masse",
+      "situation": "Des ions de même charge q = 1,6 × 10⁻¹⁹ C et de même vitesse v = 1,0 × 10⁵ m/s entrent perpendiculairement dans B = 0,10 T. Masses : m₁ = 3,32 × 10⁻²⁶ kg et m₂ = 3,65 × 10⁻²⁶ kg.",
+      "tasks": [
+        {
+          "prompt": "Calculer R₁ et R₂.",
+          "points": 3,
+          "hint": "R = mv/(qB).",
+          "answer": "R₁ = 3,32 × 10⁻²¹/1,6 × 10⁻²⁰ ≈ 0,208 m ; R₂ ≈ 0,228 m."
+        },
+        {
+          "prompt": "Quelle distance sépare les points d'impact après un demi-tour ?",
+          "points": 2,
+          "hint": "Compare les diamètres.",
+          "answer": "d = 2(R₂ − R₁) ≈ 4,1 cm."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "B en teslas ; solénoïde : B = μ₀nI.",
+        "Laplace : F = Iℓ ∧ B.",
+        "Lorentz : F = q v ∧ B.",
+        "La force magnétique ne travaille pas.",
+        "v ⊥ B : cercle uniforme, R = mv/(|q|B).",
+        "T = 2πm/(|q|B), indépendante de v."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Force de Laplace",
+          "back": "F = I ℓ ∧ B ; F = IℓB|sin α|"
+        },
+        {
+          "front": "Force de Lorentz",
+          "back": "F = q v ∧ B"
+        },
+        {
+          "front": "Champ d'un long solénoïde",
+          "back": "B = μ₀ n I"
+        },
+        {
+          "front": "Rayon de la trajectoire",
+          "back": "R = mv/(|q|B)"
+        },
+        {
+          "front": "Travail de la force magnétique",
+          "back": "nul"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "F = IℓB avec I = 4 A, ℓ = 0,25 m, B = 0,2 T (en N) ?",
+          "answer": "0.2",
+          "hint": "Produit.",
+          "steps": [
+            "4 × 0,25 × 0,2 = 0,2 N."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : un fil parallèle au champ magnétique ne subit aucune force de Laplace.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "sin 0°.",
+          "steps": [
+            "α = 0 donne F = 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "|q| = 1,6 × 10⁻¹⁹ C, v = 10⁶ m/s, B = 0,5 T, v ⊥ B. F = ? × 10⁻¹⁴ N",
+          "answer": "8",
+          "hint": "F = |q|vB.",
+          "steps": [
+            "1,6 × 10⁻¹⁹ × 10⁶ × 0,5 = 8 × 10⁻¹⁴ N."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On double B. Le rayon de la trajectoire est multiplié par ?",
+          "answer": "0.5",
+          "hint": "R inversement proportionnel à B.",
+          "steps": [
+            "R = mv/(|q|B)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Dans un champ uniforme avec v ⊥ B, le mouvement est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "circulaire uniforme"
+            },
+            {
+              "id": "b",
+              "label": "parabolique",
+              "whyWrong": "Cas du champ électrique."
+            },
+            {
+              "id": "c",
+              "label": "rectiligne uniforme",
+              "whyWrong": "La force n'est pas nulle."
+            }
+          ],
+          "answer": "a",
+          "hint": "F ⊥ v.",
+          "steps": [
+            "Cercle parcouru à vitesse constante."
+          ]
+        }
+      ]
+    }
+  ]
+}

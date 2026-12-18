@@ -1,0 +1,291 @@
+{
+  "slug": "concours-admin-proportionnalite-echelles",
+  "locale": "fr",
+  "topicCode": "CX.MATH.PROPORTION",
+  "title": "Proportionnalité, pourcentages, vitesses et échelles",
+  "subject": "MATH",
+  "exams": [
+    "ENIEG",
+    "TRESOR",
+    "DOUANES",
+    "GENDARMERIE",
+    "EAUX_FORETS",
+    "IDE"
+  ],
+  "level": "Concours d'entrée (niveau BEPC et plus)",
+  "series": [],
+  "chapter": "Calcul pratique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une quatrième proportionnelle",
+    "Appliquer des hausses et des baisses en pourcentage",
+    "Utiliser vitesse moyenne et échelle"
+  ],
+  "competences": [
+    "Résoudre sans calculatrice un problème concret de proportionnalité"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONCOURS-ADMIN.ENIEG.PROPORTION"
+  ],
+  "sources": [
+    "concours-admin-kamerpower-enieg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Prix du kilo au marché, remise à la boutique, durée d'un trajet Yaoundé-Douala, distance lue sur une carte : tous ces problèmes de concours reposent sur la **proportionnalité**."
+    },
+    {
+      "type": "definition",
+      "term": "Proportionnalité",
+      "md": "Deux grandeurs sont proportionnelles si on passe de l'une à l'autre en multipliant toujours par le même nombre, le **coefficient de proportionnalité**."
+    },
+    {
+      "type": "explain",
+      "title": "La quatrième proportionnelle",
+      "md": "Si 3 kg coûtent 1 500 F, 7 kg coûtent : 1 500 × 7 ÷ 3 = 3 500 F. Le **produit en croix** : si a/b = c/x alors x = b × c ÷ a.",
+      "simpler": "Trouve le prix d'un kilo, puis multiplie."
+    },
+    {
+      "type": "explain",
+      "title": "Les pourcentages",
+      "md": "Augmenter de t % revient à multiplier par **1 + t/100** ; diminuer de t % revient à multiplier par **1 − t/100**. Deux évolutions successives se **multiplient**, elles ne s'additionnent pas.",
+      "simpler": "+10 % : multiplie par 1,10. −10 % : multiplie par 0,90."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse moyenne",
+      "expr": "v = d / t",
+      "md": "d en km et t en heures donnent v en km/h. Pour passer de m/s à km/h, multiplier par 3,6."
+    },
+    {
+      "type": "formula",
+      "label": "Échelle",
+      "expr": "échelle = distance sur le plan / distance réelle",
+      "md": "Les deux distances sont dans la même unité. Échelle 1/50 000 : 1 cm sur la carte représente 50 000 cm = 500 m."
+    },
+    {
+      "type": "example",
+      "title": "Hausse puis baisse",
+      "statement": "Un sac de riz à 20 000 F augmente de 10 %, puis baisse de 10 %. Quel est le prix final ?",
+      "steps": [
+        "Après la hausse : 20 000 × 1,10 = 22 000 F.",
+        "Après la baisse : 22 000 × 0,90 = 19 800 F."
+      ],
+      "result": "19 800 F, et non 20 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Vitesse moyenne d'un aller-retour",
+      "statement": "Un car fait 120 km à 60 km/h puis revient (120 km) à 40 km/h. Vitesse moyenne sur le tout ?",
+      "steps": [
+        "Aller : 120 ÷ 60 = 2 h.",
+        "Retour : 120 ÷ 40 = 3 h.",
+        "Total : 240 km en 5 h, soit 48 km/h."
+      ],
+      "result": "48 km/h (et non 50 km/h)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "5 cahiers coûtent 1 250 F. Combien coûtent 8 cahiers (en F) ?",
+        "answer": "2000",
+        "tolerance": 0,
+        "hint": "Prix d'un cahier d'abord.",
+        "steps": [
+          "1 250 ÷ 5 = 250 F.",
+          "250 × 8 = 2 000 F."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Diminuer un prix de 20 % revient à le multiplier par :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "0,80"
+          },
+          {
+            "id": "b",
+            "label": "0,20",
+            "whyWrong": "0,20 donne le montant de la remise, pas le prix final."
+          },
+          {
+            "id": "c",
+            "label": "1,20",
+            "whyWrong": "1,20 correspond à une hausse de 20 %."
+          }
+        ],
+        "answer": "a",
+        "hint": "1 − t/100.",
+        "steps": [
+          "1 − 20/100 = 0,80."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un article à 12 000 F est soldé avec 15 % de remise. Prix payé (F) ?",
+        "answer": "10200",
+        "tolerance": 0,
+        "hint": "Multiplie par 0,85.",
+        "steps": [
+          "12 000 × 0,85 = 10 200 F."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Sur une carte au 1/200 000, deux villages sont séparés de 7 cm. Distance réelle en km ?",
+        "answer": "14",
+        "tolerance": 0,
+        "hint": "Convertis les cm en km.",
+        "steps": [
+          "7 × 200 000 = 1 400 000 cm.",
+          "1 400 000 cm = 14 km."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un véhicule roule à 72 km/h. Combien de mètres parcourt-il en une seconde ?",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "Divise par 3,6.",
+        "steps": [
+          "72 ÷ 3,6 = 20 m/s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un prix qui augmente de 20 % puis baisse de 20 % revient à son niveau de départ.",
+      "why": "La baisse porte sur le prix déjà augmenté, donc sur une base plus grande.",
+      "right": "1,20 × 0,80 = 0,96 : le prix final est inférieur de 4 % au prix initial."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Produit en croix : x = b × c ÷ a.",
+        "Hausse : × (1 + t/100) ; baisse : × (1 − t/100).",
+        "v = d / t ; vitesse moyenne = distance totale ÷ durée totale.",
+        "Échelle : mêmes unités en haut et en bas."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Coefficient d'une hausse de 5 %",
+          "back": "1,05."
+        },
+        {
+          "front": "m/s vers km/h",
+          "back": "Multiplier par 3,6."
+        },
+        {
+          "front": "Échelle 1/100",
+          "back": "1 cm représente 100 cm, soit 1 m."
+        },
+        {
+          "front": "Vitesse moyenne",
+          "back": "Distance totale divisée par le temps total."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "30 % de 4 000 F = ? (F)",
+          "answer": "1200",
+          "tolerance": 0,
+          "hint": "4 000 × 30 ÷ 100.",
+          "steps": [
+            "4 000 × 0,30 = 1 200."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un bus parcourt 150 km en 2 h 30. Vitesse moyenne en km/h ?",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "2 h 30 = 2,5 h.",
+          "steps": [
+            "150 ÷ 2,5 = 60."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "6 ouvriers font un travail en 10 jours. Au même rythme, combien de jours pour 4 ouvriers ?",
+          "answer": "15",
+          "tolerance": 0,
+          "hint": "Moins d'ouvriers, plus de jours : proportionnalité inverse.",
+          "steps": [
+            "Travail total : 6 × 10 = 60 journées-ouvrier.",
+            "60 ÷ 4 = 15 jours."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un salaire passe de 80 000 F à 92 000 F. Pourcentage de hausse ?",
+          "answer": "15",
+          "tolerance": 0,
+          "hint": "Variation divisée par la valeur de départ.",
+          "steps": [
+            "(92 000 − 80 000) ÷ 80 000 = 0,15, soit 15 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un terrain de 300 m de long est dessiné à l'échelle 1/5 000. Longueur sur le plan en cm ?",
+          "answer": "6",
+          "tolerance": 0,
+          "hint": "300 m = 30 000 cm.",
+          "steps": [
+            "30 000 ÷ 5 000 = 6 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

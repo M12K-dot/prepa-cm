@@ -1,0 +1,393 @@
+{
+  "slug": "gce-a-math-probability",
+  "locale": "en",
+  "topicCode": "GA.MATH.PROBABILITY",
+  "title": "Probability: combined events and conditional probability",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Statistics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use the addition and multiplication rules",
+    "Calculate conditional probabilities and test independence",
+    "Use a tree diagram, total probability and Bayes' theorem"
+  ],
+  "competences": [
+    "Translate a word problem into events",
+    "Interpret a screening or quality-control result"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.STA.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A health centre in Garoua uses a rapid test. If the test is positive, how likely is it that the patient is really ill? The answer is often much smaller than people think. **Conditional probability** gives the correct reasoning."
+    },
+    {
+      "type": "explain",
+      "title": "Combining events",
+      "md": "A ∪ B means *A or B (or both)*. A ∩ B means *A and B*. The complement A′ means *not A*, with P(A′) = 1 − P(A). When adding P(A) and P(B), the overlap is counted twice, so subtract it once.",
+      "simpler": "Add the two groups, then remove the people counted twice."
+    },
+    {
+      "type": "explain",
+      "title": "Conditioning",
+      "md": "P(A|B) is the probability of A **given that** B has happened. The sample space shrinks to B. On a tree diagram, second branches are conditional probabilities: multiply along a path, add between paths.",
+      "simpler": "Look only inside B and ask what fraction is also in A."
+    },
+    {
+      "type": "definition",
+      "term": "Mutually exclusive events",
+      "md": "Events that cannot occur together: P(A ∩ B) = 0."
+    },
+    {
+      "type": "definition",
+      "term": "Independent events",
+      "md": "The occurrence of one does not change the probability of the other: P(A ∩ B) = P(A)·P(B)."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Total probability and Bayes",
+      "md": "P(B) = P(B|A)P(A) + P(B|A′)P(A′), and P(A|B) = P(B|A)P(A) / P(B)."
+    },
+    {
+      "type": "formula",
+      "label": "Addition rule",
+      "expr": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)"
+    },
+    {
+      "type": "formula",
+      "label": "Conditional probability",
+      "expr": "P(A|B) = P(A ∩ B) / P(B), P(B) ≠ 0"
+    },
+    {
+      "type": "method",
+      "title": "Solving a probability problem",
+      "steps": [
+        "Name the events with letters.",
+        "Write down every probability given, noting which ones are conditional.",
+        "Draw a tree or a Venn diagram.",
+        "Multiply along branches and add the paths that satisfy the question.",
+        "For a reverse question (cause given effect), divide by the total probability of the effect."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Venn diagram",
+      "statement": "In a class of 40, 25 study Mathematics (M), 18 study Physics (F) and 10 study both. A student is chosen at random. Find P(M ∪ F), P(neither) and P(F|M).",
+      "steps": [
+        "P(M ∪ F) = (25 + 18 − 10)/40 = 33/40.",
+        "P(neither) = 1 − 33/40 = 7/40.",
+        "P(F|M) = 10/25 = 0.4."
+      ],
+      "result": "33/40, 7/40 and 0.4"
+    },
+    {
+      "type": "example",
+      "title": "Bayes in a factory",
+      "statement": "Machine A makes 60 % of items with 2 % defective; machine B makes 40 % with 5 % defective. An item is defective. Find the probability that B made it.",
+      "steps": [
+        "P(D) = 0.6×0.02 + 0.4×0.05 = 0.012 + 0.020 = 0.032.",
+        "P(B|D) = 0.020 / 0.032 = 0.625."
+      ],
+      "result": "P(B|D) = 0.625"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "If A and B are mutually exclusive, P(A ∪ B) equals:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "P(A) + P(B)"
+          },
+          {
+            "id": "b",
+            "label": "P(A)·P(B)",
+            "whyWrong": "That is the intersection of independent events."
+          },
+          {
+            "id": "c",
+            "label": "P(A) + P(B) − P(A)P(B)",
+            "whyWrong": "That is the union of independent events."
+          }
+        ],
+        "answer": "a",
+        "hint": "The overlap is empty.",
+        "steps": [
+          "P(A ∩ B) = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: for independent events A and B with P(B) > 0, P(A|B) = P(A).",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Use the definition.",
+        "steps": [
+          "P(A ∩ B)/P(B) = P(A)P(B)/P(B) = P(A)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. Find P(A ∪ B).",
+        "answer": "0.7",
+        "hint": "Addition rule.",
+        "steps": [
+          "0.5 + 0.4 − 0.2 = 0.7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A bag holds 5 red and 3 blue balls. Two are drawn without replacement. Find P(both red) to 3 decimal places.",
+        "tolerance": 0.005,
+        "answer": "0.357",
+        "hint": "The second probability changes.",
+        "steps": [
+          "5/8 × 4/7 = 20/56 = 0.357."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A and B are independent with P(A) = 0.3 and P(B) = 0.6. Find P(at least one occurs).",
+        "answer": "0.72",
+        "hint": "Use the complement.",
+        "steps": [
+          "1 − 0.7 × 0.4 = 0.72."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "It rains with probability 0.3. A pupil is late with probability 0.4 if it rains and 0.1 otherwise. Find P(late).",
+        "answer": "0.19",
+        "hint": "Two paths lead to late.",
+        "steps": [
+          "0.3×0.4 + 0.7×0.1 = 0.19."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confusing P(A|B) with P(B|A).",
+      "why": "The probability of a positive test given illness is not the probability of illness given a positive test: the reference group is different.",
+      "right": "Use Bayes: P(A|B) = P(B|A)P(A)/P(B)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating mutually exclusive events as independent.",
+      "why": "If A happens, mutually exclusive B cannot: they are strongly dependent.",
+      "right": "Exclusive: P(A∩B) = 0. Independent: P(A∩B) = P(A)P(B)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a positive test for a rare disease can still be wrong most of the time.",
+      "model": "Healthy people are far more numerous than ill people, so even a small false-positive rate produces many false positives. Among all positive results, the truly ill can be a minority.",
+      "checklist": [
+        "I compared the sizes of the two groups",
+        "I spoke of false positives",
+        "I said which group we condition on"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Screening test",
+      "situation": "A disease affects 4 % of a population. A test is positive for 95 % of ill people and for 10 % of healthy people.",
+      "tasks": [
+        {
+          "prompt": "Draw the tree and find P(positive).",
+          "points": 3,
+          "hint": "Two paths give a positive result.",
+          "answer": "0.04×0.95 + 0.96×0.10 = 0.038 + 0.096 = 0.134."
+        },
+        {
+          "prompt": "Find the probability that a person with a positive result is ill.",
+          "points": 2,
+          "hint": "Bayes' theorem.",
+          "answer": "0.038/0.134 ≈ 0.284."
+        },
+        {
+          "prompt": "Comment on the result.",
+          "points": 1,
+          "hint": "Compare with 95 %.",
+          "answer": "Only about 28 % of positives are ill, so a second confirmation test is needed."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "P(A ∪ B)",
+          "back": "P(A) + P(B) − P(A ∩ B)"
+        },
+        {
+          "front": "P(A|B)",
+          "back": "P(A ∩ B)/P(B)"
+        },
+        {
+          "front": "Independence test",
+          "back": "P(A ∩ B) = P(A)P(B)"
+        },
+        {
+          "front": "Total probability",
+          "back": "P(B) = P(B|A)P(A) + P(B|A′)P(A′)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Subtract the overlap in the addition rule.",
+        "Conditional probability restricts the sample space.",
+        "Independent and mutually exclusive are different ideas.",
+        "Trees: multiply along, add across.",
+        "Bayes reverses a conditional probability."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Mutually exclusive events satisfy:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "P(A ∩ B) = P(A)P(B)",
+              "whyWrong": "That is independence."
+            },
+            {
+              "id": "b",
+              "label": "P(A ∩ B) = 0"
+            },
+            {
+              "id": "c",
+              "label": "P(A ∪ B) = 1",
+              "whyWrong": "That would mean the events are exhaustive."
+            }
+          ],
+          "answer": "b",
+          "hint": "Can they happen together?",
+          "steps": [
+            "No, so the intersection has probability 0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: two mutually exclusive events with non-zero probabilities are independent.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Compare P(A∩B) with P(A)P(B).",
+          "steps": [
+            "P(A∩B) = 0 but P(A)P(B) > 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "P(A ∩ B) = 0.12 and P(B) = 0.3. Find P(A|B).",
+          "answer": "0.4",
+          "hint": "Divide.",
+          "steps": [
+            "0.12/0.3 = 0.4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Two fair dice are thrown. Find P(total = 7) to 3 decimal places.",
+          "tolerance": 0.005,
+          "answer": "0.167",
+          "hint": "Count the favourable pairs.",
+          "steps": [
+            "6/36 = 0.167."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "It rains with probability 0.3; a pupil is late with probability 0.4 if it rains and 0.1 otherwise. The pupil is late. Find P(it rained) to 3 decimal places.",
+          "tolerance": 0.005,
+          "answer": "0.632",
+          "hint": "Bayes.",
+          "steps": [
+            "0.12/0.19 = 0.632."
+          ]
+        }
+      ]
+    }
+  ]
+}

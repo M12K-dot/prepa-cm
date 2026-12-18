@@ -1,0 +1,460 @@
+{
+  "slug": "tech-transformateur-monophase",
+  "locale": "fr",
+  "topicCode": "TE.TECH.TRANSFO",
+  "title": "Le transformateur monophasé : rapport de transformation, essais et rendement",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F3",
+  "series": [
+    "F3",
+    "F2"
+  ],
+  "chapter": "Électrotechnique : transformateur monophasé",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Décrire la constitution et le principe de fonctionnement d'un transformateur monophasé",
+    "Utiliser le rapport de transformation pour calculer tensions, courants et nombres de spires",
+    "Exploiter les essais à vide et en court-circuit pour calculer le rendement"
+  ],
+  "competences": [
+    "Choisir un transformateur adapté à une charge (tension et puissance apparente)",
+    "Calculer le rendement d'un transformateur à différentes charges"
+  ],
+  "prerequisites": [
+    "TE.TECH.ALT_MONO"
+  ],
+  "syllabusRefs": [
+    "TECH.F3.TRANSFO"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le chargeur de téléphone vendu au marché Central de Yaoundé, l'adaptateur d'un poste radio ou le gros poste de transformation au coin de la rue ont un point commun : ils contiennent un **transformateur**. Cet appareil statique, sans pièce en mouvement, change la valeur d'une tension alternative tout en conservant presque toute la puissance.\n\nOn étudie ici le transformateur monophasé : son rapport de transformation, le modèle du transformateur parfait, puis les pertes et le rendement."
+    },
+    {
+      "type": "explain",
+      "title": "Constitution et principe",
+      "md": "Un transformateur comprend :\n- un **circuit magnétique** fermé en tôles d'acier feuilletées (pour limiter les courants de Foucault) ;\n- un **enroulement primaire** de N₁ spires, relié au réseau (tension U₁) ;\n- un **enroulement secondaire** de N₂ spires, relié à la charge (tension U₂).\n\nLe courant alternatif du primaire crée un flux magnétique variable qui traverse le secondaire. Par **induction électromagnétique**, une tension alternative de même fréquence apparaît au secondaire.\n\nEn courant continu, le flux ne varie pas : aucune tension n'est induite et le primaire, de faible résistance, serait parcouru par un courant dangereux.",
+      "simpler": "Le primaire « fabrique » un champ magnétique qui bouge ; le secondaire « récupère » ce mouvement sous forme de tension. Sans courant alternatif, rien ne bouge et rien ne passe."
+    },
+    {
+      "type": "lab",
+      "title": "Rapport de transformation U₂ = U₁·N₂/N₁",
+      "md": "La tension au secondaire dépend du rapport des nombres de spires. Plus de spires au secondaire = tension plus élevée.",
+      "params": [
+        {
+          "name": "U1",
+          "label": "tension primaire U₁ (V)",
+          "min": 0,
+          "max": 400,
+          "step": 10,
+          "value": 230
+        },
+        {
+          "name": "N1",
+          "label": "spires primaire N₁",
+          "min": 10,
+          "max": 2000,
+          "step": 10,
+          "value": 1000
+        },
+        {
+          "name": "N2",
+          "label": "spires secondaire N₂",
+          "min": 10,
+          "max": 2000,
+          "step": 10,
+          "value": 100
+        }
+      ],
+      "outputs": [
+        {
+          "label": "U₂ = U₁·N₂/N₁",
+          "expr": "U1*N2/N1",
+          "unit": "V",
+          "digits": 1
+        },
+        {
+          "label": "rapport m = N₂/N₁",
+          "expr": "N2/N1",
+          "digits": 3
+        }
+      ],
+      "caption": "m < 1 : abaisseur ; m > 1 : élévateur."
+    },
+    {
+      "type": "definition",
+      "term": "Rapport de transformation",
+      "md": "Le **rapport de transformation** est m = N₂ / N₁ = U₂₀ / U₁, où U₂₀ est la tension secondaire **à vide**.\n- m > 1 : transformateur **élévateur** ;\n- m < 1 : transformateur **abaisseur** ;\n- m = 1 : transformateur d'**isolement**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Transformateur parfait",
+      "md": "Un transformateur parfait n'a aucune perte. Alors :\n- U₂ / U₁ = N₂ / N₁ = m ;\n- I₁ / I₂ = m (le courant varie en sens inverse de la tension) ;\n- les puissances se conservent : S₁ = S₂, P₁ = P₂, Q₁ = Q₂, soit U₁ I₁ = U₂ I₂."
+    },
+    {
+      "type": "formula",
+      "label": "Relations du transformateur parfait",
+      "expr": "m = N₂/N₁ = U₂/U₁ = I₁/I₂   ;   U₁ I₁ = U₂ I₂"
+    },
+    {
+      "type": "explain",
+      "title": "Pertes, essais et rendement",
+      "md": "Un transformateur réel a deux sortes de pertes :\n- les **pertes fer** P_fer (hystérésis et courants de Foucault dans les tôles) : elles dépendent de U₁ et de f, presque pas de la charge. On les mesure par l'**essai à vide** sous tension nominale : P₁₀ ≈ P_fer.\n- les **pertes Joule** P_J = R₁ I₁² + R₂ I₂² (cuivre des enroulements) : elles varient comme le **carré du courant**. On les mesure par l'**essai en court-circuit** sous tension réduite, au courant nominal : P₁cc ≈ P_J nominales.\n\nLe **rendement** est η = P₂ / P₁ = P₂ / (P₂ + P_fer + P_J).",
+      "more": "Les plaques signalétiques donnent la puissance apparente nominale S_n en VA ou kVA (et non en W), car l'échauffement dépend du courant, quel que soit le facteur de puissance de la charge.",
+      "simpler": "Une partie de l'énergie chauffe le fer, une autre chauffe le cuivre. Le rendement compare ce qui sort à ce qui entre."
+    },
+    {
+      "type": "formula",
+      "label": "Rendement et pertes Joule à une charge quelconque",
+      "expr": "η = P₂ / (P₂ + P_fer + P_J)   ;   P_J = P_Jn × (I₂ / I₂n)²"
+    },
+    {
+      "type": "method",
+      "title": "Calculer le rendement à partir des essais",
+      "steps": [
+        "Relever P_fer (essai à vide) et P_Jn (essai en court-circuit au courant nominal).",
+        "Calculer la puissance utile P₂ = U₂ I₂ cos φ₂.",
+        "Si la charge n'est pas nominale, corriger les pertes Joule : P_J = P_Jn × (I₂ / I₂n)².",
+        "Appliquer η = P₂ / (P₂ + P_fer + P_J) et donner le résultat en pourcentage."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Bobiner un transformateur abaisseur",
+      "statement": "Un technicien de Garoua doit réaliser un transformateur 220 V / 12 V. Le primaire comporte 1 100 spires. Combien de spires faut-il au secondaire ? Quel est le rapport de transformation ?",
+      "steps": [
+        "N₂ / N₁ = U₂ / U₁, donc N₂ = N₁ × U₂ / U₁.",
+        "N₂ = 1 100 × 12 / 220 = 60 spires.",
+        "m = 12 / 220 ≈ 0,0545 (transformateur abaisseur)."
+      ],
+      "result": "N₂ = 60 spires ; m ≈ 0,055."
+    },
+    {
+      "type": "example",
+      "title": "Courants dans un transformateur parfait",
+      "statement": "Un transformateur supposé parfait 220 V / 24 V alimente un ensemble de lampes de 24 V qui absorbe 5 A. Calcule la puissance apparente et le courant primaire.",
+      "steps": [
+        "S₂ = U₂ I₂ = 24 × 5 = 120 VA.",
+        "Transformateur parfait : S₁ = S₂ = 120 VA.",
+        "I₁ = S₁ / U₁ = 120 / 220 ≈ 0,545 A."
+      ],
+      "result": "S = 120 VA ; I₁ ≈ 0,55 A."
+    },
+    {
+      "type": "example",
+      "title": "Rendement à pleine charge et à demi-charge",
+      "statement": "Un transformateur 2 200 VA, 220 V / 110 V a des pertes fer de 40 W et des pertes Joule nominales de 60 W. Il alimente une charge de facteur de puissance 0,8. Calcule le rendement à la charge nominale, puis à demi-charge.",
+      "steps": [
+        "Charge nominale : P₂ = 2 200 × 0,8 = 1 760 W.",
+        "η = 1 760 / (1 760 + 40 + 60) = 1 760 / 1 860 ≈ 0,946, soit 94,6 %.",
+        "Demi-charge : I₂ = I₂n / 2, donc P_J = 60 × (1/2)² = 15 W ; P₂ = 880 W.",
+        "η = 880 / (880 + 40 + 15) = 880 / 935 ≈ 0,941, soit 94,1 %."
+      ],
+      "result": "η ≈ 94,6 % à pleine charge et ≈ 94,1 % à demi-charge.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un transformateur a un rapport de transformation m = 20. C'est un transformateur :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "abaisseur",
+            "whyWrong": "Un abaisseur a m < 1."
+          },
+          {
+            "id": "b",
+            "label": "élévateur"
+          },
+          {
+            "id": "c",
+            "label": "d'isolement",
+            "whyWrong": "Un transformateur d'isolement a m = 1."
+          }
+        ],
+        "answer": "b",
+        "hint": "m = U₂ / U₁.",
+        "steps": [
+          "m = 20 > 1 : U₂ = 20 U₁, la tension est élevée."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un transformateur branché sur une batterie de 12 V continue fournit une tension au secondaire.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "L'induction exige un flux variable.",
+        "steps": [
+          "En continu, le flux est constant : aucune tension n'est induite au secondaire.",
+          "De plus, le primaire serait parcouru par un fort courant limité seulement par sa résistance."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un transformateur a 500 spires au primaire et 50 au secondaire. Le primaire est alimenté sous 220 V. Quelle est la tension secondaire à vide, en V ?",
+        "answer": "22",
+        "hint": "U₂ = U₁ × N₂ / N₁.",
+        "steps": [
+          "m = 50 / 500 = 0,1.",
+          "U₂ = 220 × 0,1 = 22 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un transformateur parfait 220 V / 12 V débite 10 A au secondaire. Calcule le courant primaire, en A (3 décimales).",
+        "answer": "0.545",
+        "tolerance": 0.01,
+        "hint": "U₁ I₁ = U₂ I₂.",
+        "steps": [
+          "I₁ = U₂ I₂ / U₁ = 12 × 10 / 220 = 120 / 220 ≈ 0,545 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un transformateur fournit P₂ = 1 000 W. Ses pertes fer valent 30 W et ses pertes Joule 50 W. Calcule son rendement, en % (une décimale).",
+        "answer": "92.6",
+        "tolerance": 0.01,
+        "hint": "η = P₂ / (P₂ + P_fer + P_J).",
+        "steps": [
+          "P₁ = 1 000 + 30 + 50 = 1 080 W.",
+          "η = 1 000 / 1 080 ≈ 0,926, soit 92,6 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "L'essai en court-circuit d'un transformateur au courant nominal donne P₁cc = 80 W. Quelles sont les pertes Joule, en W, lorsque le transformateur débite les trois quarts de son courant nominal ?",
+        "answer": "45",
+        "hint": "Les pertes Joule varient comme le carré du courant.",
+        "steps": [
+          "P_J = 80 × (3/4)² = 80 × 0,5625 = 45 W."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire I₂ / I₁ = N₂ / N₁ : si la tension baisse, le courant baisse aussi.",
+      "why": "Dans un transformateur parfait, la puissance se conserve : U₁ I₁ = U₂ I₂. Quand la tension diminue, le courant augmente.",
+      "right": "I₁ / I₂ = N₂ / N₁ = m : un abaisseur fournit au secondaire un courant plus fort qu'au primaire."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Considérer que les pertes Joule sont les mêmes à toutes les charges.",
+      "why": "Les pertes Joule viennent de la résistance des enroulements, R I² : elles dépendent du carré du courant débité. Ce sont les pertes fer qui sont presque constantes.",
+      "right": "P_J = P_Jn × (I₂ / I₂n)² ; P_fer constante sous tension et fréquence constantes."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un transformateur ne fonctionne qu'en alternatif ; il conserve la fréquence.",
+        "m = N₂ / N₁ = U₂₀ / U₁ ; élévateur si m > 1, abaisseur si m < 1.",
+        "Transformateur parfait : I₁ / I₂ = m et U₁ I₁ = U₂ I₂.",
+        "Essai à vide : pertes fer ; essai en court-circuit : pertes Joule nominales.",
+        "η = P₂ / (P₂ + P_fer + P_J), avec P_J proportionnelles à I₂²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rapport de transformation",
+          "back": "m = N₂ / N₁ = U₂₀ / U₁"
+        },
+        {
+          "front": "Relation des courants (transformateur parfait)",
+          "back": "I₁ / I₂ = m"
+        },
+        {
+          "front": "Ce que mesure l'essai à vide",
+          "back": "Les pertes fer (P₁₀ ≈ P_fer)"
+        },
+        {
+          "front": "Ce que mesure l'essai en court-circuit",
+          "back": "Les pertes Joule au courant nominal"
+        },
+        {
+          "front": "Rendement d'un transformateur",
+          "back": "η = P₂ / (P₂ + P_fer + P_J)"
+        },
+        {
+          "front": "Unité de la puissance nominale sur la plaque",
+          "back": "Le VA (ou kVA) : puissance apparente"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un transformateur 240 V / 24 V : quel est son rapport de transformation ?",
+          "answer": "0.1",
+          "hint": "m = U₂ / U₁.",
+          "steps": [
+            "m = 24 / 240 = 0,1."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'essai à vide d'un transformateur sous tension nominale permet de mesurer :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les pertes fer"
+            },
+            {
+              "id": "b",
+              "label": "les pertes Joule nominales",
+              "whyWrong": "Elles se mesurent par l'essai en court-circuit."
+            },
+            {
+              "id": "c",
+              "label": "le rendement nominal",
+              "whyWrong": "Il faut connaître les deux types de pertes et la charge."
+            }
+          ],
+          "answer": "a",
+          "hint": "À vide, le courant primaire est très faible.",
+          "steps": [
+            "À vide, I₁ est faible : les pertes Joule sont négligeables.",
+            "La puissance absorbée correspond aux pertes fer."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un primaire de 460 spires est alimenté sous 230 V. Combien de spires faut-il au secondaire pour obtenir 12 V ?",
+          "answer": "24",
+          "hint": "N₂ = N₁ × U₂ / U₁.",
+          "steps": [
+            "N₂ = 460 × 12 / 230 = 24 spires."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un transformateur 1 100 VA, 220 V / 110 V : quel est son courant secondaire nominal, en A ?",
+          "answer": "10",
+          "hint": "I₂n = S_n / U₂n.",
+          "steps": [
+            "I₂n = 1 100 / 110 = 10 A."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les étapes du calcul du rendement d'un transformateur à une charge donnée.",
+          "data": {
+            "items": [
+              {
+                "id": "e",
+                "label": "Relever les pertes fer et les pertes Joule nominales"
+              },
+              {
+                "id": "u",
+                "label": "Calculer la puissance utile P₂ = U₂ I₂ cos φ₂"
+              },
+              {
+                "id": "j",
+                "label": "Corriger les pertes Joule selon (I₂ / I₂n)²"
+              },
+              {
+                "id": "r",
+                "label": "Calculer η = P₂ / (P₂ + P_fer + P_J)"
+              }
+            ]
+          },
+          "answer": "e,u,j,r",
+          "hint": "On ne peut calculer η qu'en dernier.",
+          "steps": [
+            "Données des essais, puis puissance utile, puis pertes Joule à cette charge, puis rendement."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : sous tension et fréquence constantes, les pertes fer d'un transformateur doublent quand le courant débité double.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "De quoi dépendent les pertes fer ?",
+          "steps": [
+            "Les pertes fer dépendent de U₁ et de f, pratiquement pas de la charge.",
+            "Ce sont les pertes Joule qui varient avec le courant (et elles quadrupleraient)."
+          ]
+        }
+      ]
+    }
+  ]
+}

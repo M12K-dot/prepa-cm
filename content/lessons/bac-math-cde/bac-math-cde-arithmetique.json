@@ -1,0 +1,403 @@
+{
+  "slug": "bac-math-cde-arithmetique",
+  "locale": "fr",
+  "topicCode": "MATH.ARITH",
+  "title": "Arithmétique : divisibilité, congruences, PGCD",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Arithmétique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Utiliser la division euclidienne et les congruences",
+    "Calculer un PGCD par l'algorithme d'Euclide",
+    "Appliquer les théorèmes de Bézout et de Gauss"
+  ],
+  "competences": [
+    "Résoudre une équation diophantienne ax + by = c"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.ARI.1"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Deux cars quittent la gare routière de Yaoundé ensemble à 6 h. L'un repart toutes les 45 minutes, l'autre toutes les 60 minutes. **Quand repartiront-ils ensemble ?**\n\nDivisibilité, PGCD, PPCM et congruences : l'arithmétique travaille avec les **entiers** et répond à ce genre de question."
+    },
+    {
+      "type": "explain",
+      "title": "Divisibilité et division euclidienne",
+      "md": "b **divise** a (b | a) s'il existe un entier k tel que a = kb.\n\n**Division euclidienne** : pour a entier relatif et b entier naturel non nul, il existe un unique couple (q ; r) tel que a = bq + r avec **0 ≤ r < b**.\n\nSi d divise a et b, il divise toute combinaison au + bv.",
+      "simpler": "On partage a en paquets de b ; r est ce qui reste, toujours plus petit que b.",
+      "more": "Avec a négatif, le reste reste positif : −17 = 5 × (−4) + 3."
+    },
+    {
+      "type": "definition",
+      "term": "Congruence modulo n",
+      "md": "Pour n ≥ 2, **a ≡ b [n]** signifie que n divise a − b, c'est-à-dire que a et b ont le même reste dans la division par n."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Opérations sur les congruences",
+      "md": "Si a ≡ b [n] et c ≡ d [n], alors :\n\n- a + c ≡ b + d [n] ;\n- a × c ≡ b × d [n] ;\n- aᵏ ≡ bᵏ [n] pour tout entier k ≥ 1.\n\nOn ne peut **pas** diviser librement : ac ≡ bc [n] donne a ≡ b [n] seulement si PGCD(c, n) = 1."
+    },
+    {
+      "type": "explain",
+      "title": "PGCD et algorithme d'Euclide",
+      "md": "Le **PGCD** de a et b est leur plus grand diviseur commun. Pour a = bq + r : **PGCD(a, b) = PGCD(b, r)**. On recommence jusqu'à un reste nul : le PGCD est le **dernier reste non nul**.\n\nPour a, b non nuls : PGCD(a, b) × PPCM(a, b) = |ab|.\n\na et b sont **premiers entre eux** si PGCD(a, b) = 1.",
+      "simpler": "On remplace le grand nombre par le reste, encore et encore, jusqu'à tomber sur 0."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Bézout",
+      "md": "a et b sont premiers entre eux **si et seulement si** il existe des entiers u et v tels que au + bv = 1.\n\nPlus généralement, il existe u, v tels que au + bv = PGCD(a, b), et ax + by = c a des solutions entières si et seulement si PGCD(a, b) divise c."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Gauss",
+      "md": "Si a divise bc et si a est **premier avec b**, alors a divise c."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre ax + by = c dans ℤ",
+      "steps": [
+        "Calculer d = PGCD(a, b). Si d ne divise pas c : aucune solution.",
+        "Diviser l'équation par d pour avoir des coefficients premiers entre eux.",
+        "Trouver une solution particulière (x₀ ; y₀), au besoin en remontant l'algorithme d'Euclide.",
+        "Soustraire : a(x − x₀) = −b(y − y₀).",
+        "Appliquer Gauss : b divise x − x₀, donc x = x₀ + bk puis y = y₀ − ak, k ∈ ℤ."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Les deux cars",
+      "statement": "Calcule PGCD(45, 60) puis le PPCM, et donne l'heure du prochain départ commun après 6 h.",
+      "steps": [
+        "60 = 45 × 1 + 15 ; 45 = 15 × 3 + 0 : PGCD = 15.",
+        "PPCM = 45 × 60 / 15 = 180.",
+        "180 minutes = 3 heures."
+      ],
+      "result": "Prochain départ commun à 9 h."
+    },
+    {
+      "type": "example",
+      "title": "Une équation diophantienne",
+      "statement": "Résous 7x + 5y = 1 dans ℤ × ℤ.",
+      "steps": [
+        "PGCD(7, 5) = 1 : il y a des solutions.",
+        "7 × (−2) + 5 × 3 = 1 : solution particulière (−2 ; 3).",
+        "7(x + 2) = −5(y − 3).",
+        "5 divise 7(x + 2) et PGCD(5, 7) = 1 : Gauss donne x + 2 = 5k.",
+        "Alors y − 3 = −7k."
+      ],
+      "result": "S = {(−2 + 5k ; 3 − 7k), k ∈ ℤ}."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans la division euclidienne de −23 par 4, le reste est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "−3",
+            "whyWrong": "Le reste est toujours positif ou nul."
+          },
+          {
+            "id": "b",
+            "label": "1"
+          },
+          {
+            "id": "c",
+            "label": "3",
+            "whyWrong": "3 est le reste pour +23."
+          }
+        ],
+        "answer": "b",
+        "hint": "−23 = 4q + r avec 0 ≤ r < 4.",
+        "steps": [
+          "−23 = 4 × (−6) + 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule PGCD(252, 105).",
+        "answer": "21",
+        "hint": "Algorithme d'Euclide.",
+        "steps": [
+          "252 = 105 × 2 + 42 ; 105 = 42 × 2 + 21 ; 42 = 21 × 2.",
+          "PGCD = 21."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Quel est le reste de la division de 47 × 38 par 5 ?",
+        "answer": "1",
+        "hint": "Remplace chaque facteur par son reste modulo 5.",
+        "steps": [
+          "47 ≡ 2 et 38 ≡ 3 [5].",
+          "2 × 3 = 6 ≡ 1 [5]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Quel est le reste de la division de 2¹⁰⁰ par 7 ?",
+        "answer": "2",
+        "hint": "2³ ≡ 1 [7].",
+        "steps": [
+          "100 = 3 × 33 + 1.",
+          "2¹⁰⁰ = (2³)³³ × 2 ≡ 2 [7]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Quel est le plus petit entier naturel x tel que 3x ≡ 4 [11] ?",
+        "answer": "5",
+        "hint": "Cherche l'inverse de 3 modulo 11.",
+        "steps": [
+          "3 × 4 = 12 ≡ 1 [11] : l'inverse de 3 est 4.",
+          "x ≡ 4 × 4 = 16 ≡ 5 [11]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : si 6 divise 4 × 9, alors 6 divise 4 ou 6 divise 9.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Vérifie les hypothèses de Gauss.",
+        "steps": [
+          "6 divise 36, mais ni 4 ni 9. Gauss exige un facteur premier avec 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Simplifier 2x ≡ 4 [6] en x ≡ 2 [6]",
+      "why": "2 n'est pas premier avec 6 : x = 5 vérifie aussi 2x = 10 ≡ 4 [6].",
+      "right": "2x ≡ 4 [6] équivaut à x ≡ 2 [3]."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer Gauss sans vérifier que les nombres sont premiers entre eux",
+      "why": "Sans PGCD(a, b) = 1, la conclusion est fausse.",
+      "right": "Écrire explicitement PGCD(a, b) = 1 avant de conclure que a divise c."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi l'algorithme d'Euclide donne bien le PGCD.",
+      "model": "Si a = bq + r, tout diviseur de a et de b divise r = a − bq, et tout diviseur de b et r divise a. Les couples (a, b) et (b, r) ont donc les mêmes diviseurs communs. Les restes diminuent strictement, ils finissent à 0 ; le PGCD d'un nombre et de 0 est ce nombre, donc le dernier reste non nul.",
+      "checklist": [
+        "r = a − bq",
+        "Mêmes diviseurs communs",
+        "Restes strictement décroissants",
+        "Dernier reste non nul"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Mangues et paniers",
+      "situation": "Une commerçante de Garoua a moins de 200 mangues. En les rangeant par 7, il en reste 3 ; par 5, il en reste 1.",
+      "tasks": [
+        {
+          "prompt": "Traduire par une équation de la forme 7a − 5b = c, avec n = 7a + 3 = 5b + 1.",
+          "points": 1,
+          "hint": "Égalise les deux écritures.",
+          "answer": "7a + 3 = 5b + 1, donc 7a − 5b = −2."
+        },
+        {
+          "prompt": "Résoudre cette équation dans ℤ.",
+          "points": 3,
+          "hint": "(a ; b) = (4 ; 6) convient.",
+          "answer": "7(a − 4) = 5(b − 6). Gauss : a = 4 + 5k, b = 6 + 7k, k ∈ ℤ."
+        },
+        {
+          "prompt": "Donner tous les nombres de mangues possibles.",
+          "points": 2,
+          "hint": "n = 7a + 3 avec 0 ≤ n < 200.",
+          "answer": "n = 31 + 35k : n ∈ {31, 66, 101, 136, 171}."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "a = bq + r avec 0 ≤ r < b.",
+        "a ≡ b [n] : n divise a − b ; on additionne, multiplie, élève à une puissance.",
+        "PGCD = dernier reste non nul d'Euclide.",
+        "PGCD × PPCM = |ab|.",
+        "Bézout : premiers entre eux si et seulement si au + bv = 1.",
+        "Gauss : a | bc et PGCD(a, b) = 1 donnent a | c."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Division euclidienne",
+          "back": "a = bq + r, 0 ≤ r < b, couple unique"
+        },
+        {
+          "front": "a ≡ b [n]",
+          "back": "n divise a − b"
+        },
+        {
+          "front": "Théorème de Bézout",
+          "back": "PGCD(a, b) = 1 ⇔ ∃ u, v : au + bv = 1"
+        },
+        {
+          "front": "Théorème de Gauss",
+          "back": "a | bc et PGCD(a, b) = 1 ⇒ a | c"
+        },
+        {
+          "front": "Quand ax + by = c a-t-elle des solutions ?",
+          "back": "Quand PGCD(a, b) divise c"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Quel est le reste de la division de 125 par 9 ?",
+          "answer": "8",
+          "hint": "125 = 9 × 13 + r.",
+          "steps": [
+            "125 − 117 = 8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule PPCM(24, 36).",
+          "answer": "72",
+          "hint": "PGCD × PPCM = produit.",
+          "steps": [
+            "PGCD = 12, PPCM = 24 × 36 / 12 = 72."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Quel est le chiffre des unités de 3⁴⁵ ?",
+          "answer": "3",
+          "hint": "Travaille modulo 10 : 3⁴ ≡ 1.",
+          "steps": [
+            "45 = 4 × 11 + 1, donc 3⁴⁵ ≡ 3 [10]."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "L'équation 6x + 9y = 20 dans ℤ × ℤ :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "n'a aucune solution"
+            },
+            {
+              "id": "b",
+              "label": "a une unique solution",
+              "whyWrong": "Une équation diophantienne soluble en a une infinité."
+            },
+            {
+              "id": "c",
+              "label": "a une infinité de solutions",
+              "whyWrong": "Il faudrait que 3 divise 20."
+            }
+          ],
+          "answer": "a",
+          "hint": "Calcule PGCD(6, 9).",
+          "steps": [
+            "PGCD = 3 ne divise pas 20."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : deux entiers consécutifs sont toujours premiers entre eux.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Utilise Bézout.",
+          "steps": [
+            "(n + 1) × 1 + n × (−1) = 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "slug": "bac-pc-hydrocarbures",
+  "locale": "fr",
+  "topicCode": "CHI.ORGANIQUE",
+  "title": "Hydrocarbures : alcanes, alcènes, alcynes, benzène",
+  "subject": "CHI",
+  "exams": [
+    "BAC_C",
+    "BAC_D"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Chimie organique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Nommer et écrire les formules des hydrocarbures",
+    "Écrire les réactions de substitution, d'addition, de combustion et de polymérisation",
+    "Équilibrer une combustion et calculer des volumes de gaz"
+  ],
+  "competences": [
+    "Prévoir le produit d'une réaction d'un hydrocarbure"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.CHI.1.HYDROCARBURES"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le gaz de cuisine, l'essence des motos-taxis, le plastique des sachets : tous viennent des **hydrocarbures**, des molécules faites uniquement de carbone et d'hydrogène. Au Cameroun, le gaz de Kribi et le pétrole de Limbé en sont des exemples."
+    },
+    {
+      "type": "definition",
+      "term": "Hydrocarbure",
+      "md": "Composé organique contenant **seulement du carbone et de l'hydrogène**."
+    },
+    {
+      "type": "explain",
+      "title": "Les familles",
+      "md": "- **Alcanes** CₙH₂ₙ₊₂ : liaisons simples (saturés). Ex. méthane CH₄.\n- **Alcènes** CₙH₂ₙ : une double liaison C=C. Ex. éthène C₂H₄.\n- **Alcynes** CₙH₂ₙ₋₂ : une triple liaison C≡C. Ex. éthyne C₂H₂.\n- **Benzène** C₆H₆ : cycle aromatique stable.",
+      "simpler": "Alcane : que des liens simples. Alcène : un lien double. Alcyne : un lien triple.",
+      "more": "Nom : préfixe (méth, éth, prop, but, pent, hex) + terminaison ane, ène ou yne ; on numérote la chaîne pour donner le plus petit indice à la double liaison."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Nomenclature",
+      "md": "1. Chaîne principale la plus longue (contenant la liaison multiple).\n2. Numéroter pour que la liaison multiple, puis les ramifications, aient les plus petits indices.\n3. Nommer les ramifications (méthyl, éthyl…) par ordre alphabétique avec leurs indices.\n\nEx. : CH₃–CH=CH–CH₃ est le but-2-ène."
+    },
+    {
+      "type": "explain",
+      "title": "Réactions",
+      "md": "- **Substitution** (alcanes) : CH₄ + Cl₂ → CH₃Cl + HCl, à la lumière.\n- **Addition** (alcènes, alcynes) : CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br (décoloration de l'eau de brome : test des insaturations) ; avec H₂ (catalyseur Ni), H₂O, HCl.\n- **Polymérisation** : n CH₂=CH₂ → (–CH₂–CH₂–)ₙ, polyéthylène.\n- **Combustion complète** : CₙH_m + (n + m/4) O₂ → n CO₂ + (m/2) H₂O.",
+      "simpler": "Les alcanes remplacent un H par un autre atome ; les alcènes ouvrent leur double liaison pour accrocher de nouveaux atomes."
+    },
+    {
+      "type": "formula",
+      "label": "Combustion d'un alcane",
+      "expr": "CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O",
+      "md": "Exemple n = 3 : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O."
+    },
+    {
+      "type": "method",
+      "title": "Équilibrer une combustion",
+      "steps": [
+        "Écrire CₙH_m + O₂ → CO₂ + H₂O.",
+        "Équilibrer C : n CO₂.",
+        "Équilibrer H : m/2 H₂O.",
+        "Compter les O et en déduire le coefficient du dioxygène.",
+        "Si besoin, multiplier tout par 2 pour éviter les fractions."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Butane domestique",
+      "statement": "Écris la combustion complète du butane C₄H₁₀ et calcule le volume d'O₂ (Vm = 24 L/mol) pour brûler 58 g de butane. (M = 58 g/mol)",
+      "steps": [
+        "C₄H₁₀ + 13/2 O₂ → 4 CO₂ + 5 H₂O, soit 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.",
+        "n(C₄H₁₀) = 58/58 = 1,0 mol.",
+        "n(O₂) = 6,5 mol ; V = 6,5 × 24."
+      ],
+      "result": "V(O₂) = 156 L."
+    },
+    {
+      "type": "example",
+      "title": "Addition sur un alcène",
+      "statement": "Écris l'addition de H₂O sur le propène en précisant le produit majoritaire.",
+      "steps": [
+        "CH₃–CH=CH₂ + H₂O → CH₃–CHOH–CH₃ (règle de Markovnikov : H sur le carbone le plus hydrogéné)."
+      ],
+      "result": "Produit majoritaire : propan-2-ol."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la formule générale des alcènes ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "CₙH₂ₙ"
+          },
+          {
+            "id": "b",
+            "label": "CₙH₂ₙ₊₂",
+            "whyWrong": "Alcanes."
+          },
+          {
+            "id": "c",
+            "label": "CₙH₂ₙ₋₂",
+            "whyWrong": "Alcynes."
+          }
+        ],
+        "answer": "a",
+        "hint": "Une insaturation.",
+        "steps": [
+          "CₙH₂ₙ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre d'atomes d'hydrogène d'un alcane à 7 carbones ?",
+        "answer": "16",
+        "hint": "2n + 2.",
+        "steps": [
+          "16."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Formule brute d'un alcène à 5 carbones : nombre de H ?",
+        "answer": "10",
+        "hint": "2n.",
+        "steps": [
+          "10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combustion de l'éthène C₂H₄. Coefficient du dioxygène O₂ (équation entière minimale) ?",
+        "answer": "3",
+        "hint": "C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O.",
+        "steps": [
+          "n + m/4 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Masse de CO₂ (g) par combustion complète de 16 g de méthane (M = 16 ; M(CO₂) = 44) ?",
+        "answer": "44",
+        "hint": "1 mol de CH₄ donne 1 mol de CO₂.",
+        "steps": [
+          "n = 1 mol ; m = 44 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : l'eau de brome est décolorée par un alcane.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Seules les liaisons multiples s'additionnent.",
+        "steps": [
+          "Les alcanes ne réagissent pas à froid."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer la substitution à un alcène",
+      "why": "Un alcène réagit surtout par addition sur la double liaison.",
+      "right": "Alcane : substitution ; alcène/alcyne : addition."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Numéroter la chaîne dans le mauvais sens",
+      "why": "La double liaison doit avoir le plus petit indice.",
+      "right": "CH₃–CH=CH–CH₂–CH₃ est le pent-2-ène, pas le pent-3-ène."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi un alcène est plus réactif qu'un alcane.",
+      "model": "Dans un alcane, toutes les liaisons sont simples et solides. Dans un alcène, l'une des deux liaisons de C=C est plus fragile : elle s'ouvre pour fixer deux atomes. C'est l'addition. L'alcane, saturé, ne peut que remplacer un hydrogène.",
+      "checklist": [
+        "Liaison double plus fragile",
+        "Addition",
+        "Alcane saturé",
+        "Substitution"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Gaz de cuisine",
+      "situation": "Une bouteille contient du propane C₃H₈ (M = 44 g/mol). On brûle 4,4 kg de propane. Vm = 24 L/mol.",
+      "tasks": [
+        {
+          "prompt": "Écrire la combustion complète.",
+          "points": 1,
+          "hint": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.",
+          "answer": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O."
+        },
+        {
+          "prompt": "Calculer la quantité de propane.",
+          "points": 1,
+          "hint": "n = m/M.",
+          "answer": "n = 4400/44 = 100 mol."
+        },
+        {
+          "prompt": "Calculer le volume de CO₂ produit.",
+          "points": 2,
+          "hint": "3 mol de CO₂ pour 1 mol de propane.",
+          "answer": "n(CO₂) = 300 mol ; V = 7200 L."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Alcanes CₙH₂ₙ₊₂, alcènes CₙH₂ₙ, alcynes CₙH₂ₙ₋₂.",
+        "Alcanes : substitution ; alcènes/alcynes : addition.",
+        "Eau de brome : test des insaturations.",
+        "Polymérisation de l'éthène : polyéthylène.",
+        "Combustion complète : CO₂ + H₂O.",
+        "Nomenclature : chaîne la plus longue, plus petit indice."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule des alcanes",
+          "back": "CₙH₂ₙ₊₂"
+        },
+        {
+          "front": "Réaction typique d'un alcane",
+          "back": "substitution"
+        },
+        {
+          "front": "Réaction typique d'un alcène",
+          "back": "addition"
+        },
+        {
+          "front": "Test d'une double liaison",
+          "back": "décoloration de l'eau de brome"
+        },
+        {
+          "front": "Combustion d'un alcane CₙH₂ₙ₊₂",
+          "back": "(3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Formule de l'hexane : nombre de H ?",
+          "answer": "14",
+          "hint": "2n + 2.",
+          "steps": [
+            "14."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "CH₂=CH–CH₃ s'appelle :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "propène"
+            },
+            {
+              "id": "b",
+              "label": "propane",
+              "whyWrong": "Il y a une double liaison."
+            },
+            {
+              "id": "c",
+              "label": "propyne",
+              "whyWrong": "Il n'y a pas de triple liaison."
+            }
+          ],
+          "answer": "a",
+          "hint": "Terminaison ène.",
+          "steps": [
+            "Propène."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Volume d'O₂ (L, Vm = 24) pour 1 mol de CH₄ ?",
+          "answer": "48",
+          "hint": "CH₄ + 2 O₂.",
+          "steps": [
+            "2 × 24 = 48."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Masse molaire du polyéthylène (CH₂–CH₂)ₙ pour n = 100 (g/mol) ?",
+          "answer": "2800",
+          "hint": "28 par motif.",
+          "steps": [
+            "100 × 28 = 2800."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : le benzène C₆H₆ réagit comme un alcène par addition facile du dibrome.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Cycle stable.",
+          "steps": [
+            "Il réagit surtout par substitution."
+          ]
+        }
+      ]
+    }
+  ]
+}

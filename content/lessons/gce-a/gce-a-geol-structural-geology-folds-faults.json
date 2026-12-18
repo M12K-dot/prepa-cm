@@ -1,0 +1,452 @@
+{
+  "slug": "gce-a-geol-structural-geology-folds-faults",
+  "locale": "en",
+  "topicCode": "GA.GEOL.STRUCTURES",
+  "title": "Structural geology: folds, faults and dip",
+  "subject": "GEOL",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Geology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe the parts and types of folds and faults",
+    "Define dip and strike and measure them",
+    "Explain the stresses that produce structures and their landforms"
+  ],
+  "competences": [
+    "Calculate true thickness from outcrop width and dip",
+    "Identify a structure from a block diagram"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.GEL.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Rocks are bent and broken by the forces that move the plates. Folds, faults and tilted beds record these forces, and geologists read them to find water, oil and minerals and to assess earthquake risk."
+    },
+    {
+      "type": "explain",
+      "title": "Dip, strike and folds",
+      "md": "The **dip** of a bed is its maximum angle of slope below the horizontal, measured in the direction of steepest descent; the **strike** is the compass direction of a horizontal line on the bed, at right angles to the dip direction. **Folds** are bends in rock formed by compression. In an **anticline** the beds arch upward and the oldest rocks are in the core; in a **syncline** the beds sag downward and the youngest rocks are in the core. Parts: **limbs** (the sides), **hinge** (line of maximum curvature) and **axial plane** (surface dividing the fold in half). Folds can be symmetrical, asymmetrical, overturned, or recumbent.",
+      "simpler": "Anticlines arch up with older rocks in the core; synclines sag down."
+    },
+    {
+      "type": "explain",
+      "title": "Faults and unconformities",
+      "md": "A **fault** is a fracture along which rocks have moved. The **hanging wall** is the block above the fault plane and the **footwall** the block below. In a **normal fault**, caused by tension, the hanging wall moves down; in a **reverse (thrust) fault**, caused by compression, the hanging wall moves up; in a **strike-slip fault** the blocks move sideways, and the **tear fault** is a type of it. Two parallel normal faults can drop a block between them to form a **graben** (rift valley, as in the East African Rift) or leave a raised **horst**. The **throw** is the vertical displacement. An **unconformity** is a surface of erosion or non-deposition separating older and younger rocks. In Cameroon the Benue Trough and the Cameroon Volcanic Line are major structural features.",
+      "simpler": "Tension gives normal faults; compression gives reverse faults and folds."
+    },
+    {
+      "type": "definition",
+      "term": "Dip",
+      "md": "The angle at which a bed slopes below the horizontal, measured at right angles to the strike."
+    },
+    {
+      "type": "definition",
+      "term": "Graben",
+      "md": "A block of crust that has dropped between two normal faults, forming a rift valley."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "True thickness",
+      "md": "For a bed dipping at θ on level ground, true thickness = outcrop width × sin θ."
+    },
+    {
+      "type": "formula",
+      "label": "True thickness of a dipping bed",
+      "expr": "t = w × sin θ",
+      "md": "w is the outcrop width across the strike on horizontal ground."
+    },
+    {
+      "type": "method",
+      "title": "Interpreting a geological structure",
+      "steps": [
+        "Measure the dip and strike of the beds.",
+        "Decide the age order of beds (oldest at the bottom unless overturned).",
+        "Find where beds repeat to identify folds.",
+        "Look for offsets that show faults.",
+        "Decide the stress: tension or compression."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "True thickness",
+      "statement": "A bed dips at 30° and its outcrop width on level ground is 200 m. Find the true thickness.",
+      "steps": [
+        "t = 200 × sin 30° = 200 × 0.5."
+      ],
+      "result": "100 m"
+    },
+    {
+      "type": "example",
+      "title": "Anticline",
+      "statement": "Where is the oldest rock in an anticline?",
+      "steps": [
+        "Beds arch upward.",
+        "Erosion exposes the oldest at the core."
+      ],
+      "result": "In the core of the fold"
+    },
+    {
+      "type": "example",
+      "title": "Normal fault",
+      "statement": "What stress forms a normal fault?",
+      "steps": [
+        "The crust is pulled apart.",
+        "The hanging wall slides down."
+      ],
+      "result": "Tension"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which fault has the hanging wall moving down?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Normal fault"
+          },
+          {
+            "id": "b",
+            "label": "Reverse fault",
+            "whyWrong": "The hanging wall moves up."
+          },
+          {
+            "id": "c",
+            "label": "Strike-slip fault",
+            "whyWrong": "Movement is sideways."
+          }
+        ],
+        "answer": "a",
+        "hint": "Tension.",
+        "steps": [
+          "Normal fault."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: in a syncline the youngest rocks are in the core.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Beds sag downward.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A bed dips at 30° and its outcrop width is 80 m. Find the true thickness in metres.",
+        "answer": "40",
+        "hint": "80 × sin 30°.",
+        "steps": [
+          "80 × 0.5 = 40."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "A block dropped between two normal faults is a:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "graben"
+          },
+          {
+            "id": "b",
+            "label": "horst",
+            "whyWrong": "A horst is raised."
+          },
+          {
+            "id": "c",
+            "label": "syncline",
+            "whyWrong": "A fold."
+          }
+        ],
+        "answer": "a",
+        "hint": "Rift valley.",
+        "steps": [
+          "Graben."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A bed dips at 45° with an outcrop width of 100 m. Find its true thickness to the nearest metre.",
+        "tolerance": 0.02,
+        "answer": "71",
+        "hint": "100 × sin 45° = 70.7.",
+        "steps": [
+          "70.7 ≈ 71."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Compressive stress produces:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "folds and reverse faults"
+          },
+          {
+            "id": "b",
+            "label": "rift valleys",
+            "whyWrong": "Tension does that."
+          },
+          {
+            "id": "c",
+            "label": "no structures",
+            "whyWrong": "It does."
+          }
+        ],
+        "answer": "a",
+        "hint": "Squeezing.",
+        "steps": [
+          "Folds and reverse faults."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confusing dip with strike.",
+      "why": "Strike is a horizontal direction; dip is the steepest slope at 90° to it.",
+      "right": "Remember that they are perpendicular."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between an anticline and a syncline.",
+      "model": "In an anticline the beds arch upward and the oldest rocks are in the core; in a syncline the beds sag downward and the youngest rocks are in the core.",
+      "checklist": [
+        "I described the shape of each",
+        "I said where the oldest/youngest rocks lie",
+        "I contrasted them"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Reading a section",
+      "situation": "A section shows beds repeated symmetrically with the oldest rock in the centre.",
+      "tasks": [
+        {
+          "prompt": "Which structure is it?",
+          "points": 1,
+          "hint": "Oldest in the core.",
+          "answer": "An anticline."
+        },
+        {
+          "prompt": "What stress formed it?",
+          "points": 1,
+          "hint": "Beds bent upward.",
+          "answer": "Compression."
+        },
+        {
+          "prompt": "A fault cuts the section with the hanging wall moved down. Name it.",
+          "points": 2,
+          "hint": "Hanging wall down.",
+          "answer": "A normal fault, formed by tension."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Anticline",
+          "back": "Arch; oldest in the core"
+        },
+        {
+          "front": "Syncline",
+          "back": "Trough; youngest in the core"
+        },
+        {
+          "front": "Normal fault",
+          "back": "Hanging wall down; tension"
+        },
+        {
+          "front": "True thickness",
+          "back": "w × sin θ"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Dip and strike describe the orientation of beds.",
+        "Compression makes folds and reverse faults.",
+        "Tension makes normal faults, grabens and horsts.",
+        "True thickness uses the sine of the dip."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A raised block between two normal faults is a:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "horst"
+            },
+            {
+              "id": "b",
+              "label": "graben",
+              "whyWrong": "Dropped block."
+            },
+            {
+              "id": "c",
+              "label": "syncline",
+              "whyWrong": "A fold."
+            }
+          ],
+          "answer": "a",
+          "hint": "Upstanding.",
+          "steps": [
+            "Horst."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Outcrop width 60 m and dip 30°. True thickness?",
+          "answer": "30",
+          "hint": "60 × 0.5.",
+          "steps": [
+            "30."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: strike and dip are at right angles to each other.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Perpendicular.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Reverse faults result from:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "compression"
+            },
+            {
+              "id": "b",
+              "label": "tension",
+              "whyWrong": "Normal faults."
+            },
+            {
+              "id": "c",
+              "label": "erosion",
+              "whyWrong": "Not a stress."
+            }
+          ],
+          "answer": "a",
+          "hint": "Squeezing.",
+          "steps": [
+            "Compression."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "An unconformity is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a gap in the rock record"
+            },
+            {
+              "id": "b",
+              "label": "a type of fold",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "a mineral",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Erosion surface.",
+          "steps": [
+            "A gap in the record."
+          ]
+        }
+      ]
+    }
+  ]
+}

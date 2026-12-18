@@ -1,0 +1,390 @@
+{
+  "slug": "bac-math-cde-coniques",
+  "locale": "fr",
+  "topicCode": "FM.CONIQUES",
+  "title": "Coniques : parabole, ellipse, hyperbole",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Géométrie plane",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir une conique par foyer, directrice et excentricité",
+    "Écrire et reconnaître les équations réduites",
+    "Déterminer foyers, sommets et asymptotes"
+  ],
+  "competences": [
+    "Étudier une conique donnée par son équation réduite"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.GEO.2"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une antenne parabolique concentre les ondes en un seul point, le **foyer**. Les orbites des planètes sont des **ellipses** ; certaines comètes suivent des **hyperboles**. Ces trois courbes sont les **coniques**, et une même définition les réunit."
+    },
+    {
+      "type": "definition",
+      "term": "Conique de foyer F, directrice D, excentricité e",
+      "md": "Ensemble des points M du plan tels que **MF = e × d(M, D)**, où F est un point, D une droite ne contenant pas F et e un réel strictement positif.\n\n- e = 1 : **parabole** ;\n- 0 < e < 1 : **ellipse** ;\n- e > 1 : **hyperbole**."
+    },
+    {
+      "type": "explain",
+      "title": "Parabole",
+      "md": "Foyer F(p/2 ; 0) et directrice x = −p/2 (p > 0) : **y² = 2px**.\n\nSommet O, axe focal Ox. Un point M(x ; y) vérifie MF = distance à la directrice.",
+      "simpler": "Chaque point est aussi loin du foyer que de la directrice.",
+      "more": "Pour x² = 2py, l'axe est vertical, le foyer est F(0 ; p/2) et la directrice y = −p/2."
+    },
+    {
+      "type": "explain",
+      "title": "Ellipse",
+      "md": "**x²/a² + y²/b² = 1** avec a > b > 0 : demi-grand axe a, demi-petit axe b.\n\n- c = √(a² − b²) ; foyers F(c ; 0) et F'(−c ; 0) ;\n- e = c/a < 1 ; directrices x = ±a²/c ;\n- **MF + MF' = 2a** pour tout point M.",
+      "simpler": "On tend un fil de longueur 2a entre deux punaises et on le tend avec un crayon : l'ellipse apparaît."
+    },
+    {
+      "type": "explain",
+      "title": "Hyperbole",
+      "md": "**x²/a² − y²/b² = 1**.\n\n- c = √(a² + b²) ; foyers F(c ; 0) et F'(−c ; 0) ;\n- e = c/a > 1 ; directrices x = ±a²/c ;\n- **|MF − MF'| = 2a** ;\n- asymptotes : **y = ±(b/a)x**.",
+      "simpler": "Deux branches qui s'écartent en se rapprochant de deux droites sans jamais les toucher."
+    },
+    {
+      "type": "formula",
+      "label": "Récapitulatif des relations",
+      "expr": "Ellipse : c² = a² − b², e = c/a. Hyperbole : c² = a² + b², e = c/a. Parabole y² = 2px : foyer (p/2 ; 0)."
+    },
+    {
+      "type": "method",
+      "title": "Reconnaître et étudier une conique",
+      "steps": [
+        "Mettre l'équation sous forme réduite (compléter les carrés si besoin).",
+        "Identifier le type : y² = 2px, somme ou différence de carrés.",
+        "Lire a, b ou p.",
+        "Calculer c, e, les foyers, les sommets, les directrices.",
+        "Pour l'hyperbole, écrire les asymptotes."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une ellipse",
+      "statement": "Étudie 9x² + 25y² = 225.",
+      "steps": [
+        "Diviser par 225 : x²/25 + y²/9 = 1, donc a = 5, b = 3.",
+        "c = √(25 − 9) = 4.",
+        "e = 4/5 ; foyers (±4 ; 0) ; sommets (±5 ; 0) et (0 ; ±3)."
+      ],
+      "result": "Ellipse d'excentricité 0,8 et de foyers F(4 ; 0), F'(−4 ; 0)."
+    },
+    {
+      "type": "example",
+      "title": "Une hyperbole",
+      "statement": "Étudie x²/16 − y²/9 = 1.",
+      "steps": [
+        "a = 4, b = 3 ; c = √(16 + 9) = 5.",
+        "e = 5/4 ; foyers (±5 ; 0).",
+        "Asymptotes : y = ±(3/4)x."
+      ],
+      "result": "Hyperbole de foyers (±5 ; 0) et d'asymptotes y = ±3x/4."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une conique d'excentricité e = 1 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "une parabole"
+          },
+          {
+            "id": "b",
+            "label": "une ellipse",
+            "whyWrong": "Il faudrait e < 1."
+          },
+          {
+            "id": "c",
+            "label": "une hyperbole",
+            "whyWrong": "Il faudrait e > 1."
+          }
+        ],
+        "answer": "a",
+        "hint": "Rappelle les trois cas.",
+        "steps": [
+          "e = 1 : parabole."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Parabole y² = 8x. Abscisse du foyer ?",
+        "answer": "2",
+        "hint": "2p = 8.",
+        "steps": [
+          "p = 4, foyer (p/2 ; 0) = (2 ; 0)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Ellipse x²/25 + y²/9 = 1. Valeur de c ?",
+        "answer": "4",
+        "hint": "c² = a² − b².",
+        "steps": [
+          "c = √16 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Hyperbole x²/9 − y²/16 = 1. Excentricité ?",
+        "tolerance": 0.01,
+        "answer": "1.6667",
+        "hint": "c = √(a² + b²).",
+        "steps": [
+          "c = 5, e = 5/3 ≈ 1,667."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Ellipse de foyers (±3 ; 0) et d'excentricité 0,6. Valeur de b ?",
+        "answer": "4",
+        "hint": "a = c/e.",
+        "steps": [
+          "a = 5 ; b² = 25 − 9 = 16 ; b = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : pour une ellipse, la somme MF + MF' vaut 2a pour tout point M.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Propriété bifocale.",
+        "steps": [
+          "C'est la propriété bifocale de l'ellipse."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser c² = a² − b² pour une hyperbole",
+      "why": "Pour l'hyperbole, les foyers sont plus éloignés que les sommets.",
+      "right": "Hyperbole : c² = a² + b²."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lire a² au lieu de a",
+      "why": "Dans x²/25 + y²/9 = 1, 25 est a², donc a = 5.",
+      "right": "Toujours prendre la racine."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce que change l'excentricité e dans la forme de la conique.",
+      "model": "e compare la distance au foyer à la distance à la directrice. Si e est petit, la courbe est presque un cercle (ellipse). Quand e vaut 1, elle s'ouvre : c'est la parabole. Si e dépasse 1, elle a deux branches : l'hyperbole.",
+      "checklist": [
+        "Définition MF = e·d(M, D)",
+        "e < 1 : ellipse",
+        "e = 1 : parabole",
+        "e > 1 : hyperbole"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Antenne parabolique",
+      "situation": "Une antenne a pour section la parabole y² = 2px dans un repère en mètres. Elle a un diamètre de 1,2 m et une profondeur de 0,18 m.",
+      "tasks": [
+        {
+          "prompt": "Déterminer p.",
+          "points": 2,
+          "hint": "Le point (0,18 ; 0,6) est sur la parabole.",
+          "answer": "0,36 = 2p × 0,18, donc p = 1."
+        },
+        {
+          "prompt": "Où placer le récepteur ?",
+          "points": 1,
+          "hint": "Au foyer.",
+          "answer": "F(p/2 ; 0) = (0,5 ; 0), à 0,5 m du sommet."
+        },
+        {
+          "prompt": "Équation de la directrice ?",
+          "points": 1,
+          "hint": "x = −p/2.",
+          "answer": "x = −0,5."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "MF = e·d(M, D) : e = 1 parabole, e < 1 ellipse, e > 1 hyperbole.",
+        "Parabole y² = 2px : foyer (p/2 ; 0), directrice x = −p/2.",
+        "Ellipse : c² = a² − b², MF + MF' = 2a.",
+        "Hyperbole : c² = a² + b², |MF − MF'| = 2a, asymptotes y = ±(b/a)x.",
+        "Excentricité e = c/a."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Parabole y² = 2px",
+          "back": "foyer (p/2 ; 0), directrice x = −p/2"
+        },
+        {
+          "front": "Ellipse : c et e",
+          "back": "c² = a² − b² ; e = c/a < 1"
+        },
+        {
+          "front": "Hyperbole : c",
+          "back": "c² = a² + b²"
+        },
+        {
+          "front": "Asymptotes",
+          "back": "y = ±(b/a)x"
+        },
+        {
+          "front": "Propriété bifocale de l'ellipse",
+          "back": "MF + MF' = 2a"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Parabole y² = 12x. Valeur de p ?",
+          "answer": "6",
+          "hint": "2p = 12.",
+          "steps": [
+            "p = 6."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Ellipse x²/16 + y²/7 = 1. Excentricité ?",
+          "answer": "0.75",
+          "hint": "c = √9 = 3.",
+          "steps": [
+            "e = 3/4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "x²/4 − y²/9 = 1 a pour asymptotes :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "y = ±(3/2)x"
+            },
+            {
+              "id": "b",
+              "label": "y = ±(2/3)x",
+              "whyWrong": "Rapport b/a, pas a/b."
+            },
+            {
+              "id": "c",
+              "label": "y = ±x",
+              "whyWrong": "a ≠ b."
+            }
+          ],
+          "answer": "a",
+          "hint": "b/a.",
+          "steps": [
+            "b/a = 3/2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "MF + MF' pour un point d'une ellipse de demi-grand axe 6 ?",
+          "answer": "12",
+          "hint": "2a.",
+          "steps": [
+            "12."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : x²/9 + y²/9 = 1 est une ellipse d'excentricité 0.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "a = b.",
+          "steps": [
+            "C'est un cercle : c = 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "slug": "bac-pc-mesures-incertitudes-dimensions",
+  "locale": "fr",
+  "topicCode": "PF.PHY.MESURES",
+  "title": "Mesures, incertitudes et analyse dimensionnelle",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Mesures et grandeurs",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Exprimer un résultat avec ses chiffres significatifs et son incertitude",
+    "Calculer une incertitude relative et propager une incertitude",
+    "Vérifier une formule par analyse dimensionnelle"
+  ],
+  "competences": [
+    "Présenter correctement un résultat expérimental"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.MESURES"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un tailleur mesure un pagne avec un mètre au centimètre près ; un horloger mesure un ressort au centième de millimètre. Aucune mesure n'est parfaite : il faut dire **avec quelle précision** on connaît le résultat, et vérifier qu'une formule est **homogène**."
+    },
+    {
+      "type": "definition",
+      "term": "Mesure et incertitude",
+      "md": "Mesurer, c'est comparer une grandeur à un étalon (unité). Le résultat s'écrit **G = G_mesuré ± ΔG**, où ΔG est l'**incertitude absolue** (même unité). L'**incertitude relative** est ΔG/G (sans unité, souvent en %)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Système international",
+      "md": "Sept unités de base : mètre (m), kilogramme (kg), seconde (s), ampère (A), kelvin (K), mole (mol), candela (cd). Les autres unités s'en déduisent : newton N = kg·m·s⁻², joule J = N·m, watt W = J/s."
+    },
+    {
+      "type": "explain",
+      "title": "Chiffres significatifs",
+      "md": "Les chiffres significatifs d'un nombre sont tous les chiffres sauf les zéros placés à gauche. 0,00450 a **3** chiffres significatifs ; 4,50 × 10⁻³ aussi ; 1200 en a 2 à 4 selon l'écriture.\n\nDans un **produit ou quotient**, le résultat porte autant de chiffres significatifs que la donnée la moins précise. Dans une **somme**, on garde autant de décimales que le terme qui en a le moins.",
+      "simpler": "Ne donne jamais plus de précision que celle de ta mesure.",
+      "more": "On arrondit seulement à la fin des calculs."
+    },
+    {
+      "type": "formula",
+      "label": "Propagation des incertitudes (majoration)",
+      "expr": "Somme ou différence : Δ(a ± b) = Δa + Δb. Produit ou quotient : Δ(ab)/(ab) = Δ(a/b)/(a/b) = Δa/a + Δb/b.",
+      "md": "Pour une puissance : Δ(aⁿ)/aⁿ = n Δa/a."
+    },
+    {
+      "type": "explain",
+      "title": "Analyse dimensionnelle",
+      "md": "La dimension d'une grandeur s'exprime avec M (masse), L (longueur), T (temps), I (intensité)… Une formule est **homogène** si ses deux membres ont la même dimension, et on ne peut additionner que des grandeurs de même dimension.\n\nExemples : [vitesse] = L·T⁻¹ ; [force] = M·L·T⁻² ; [énergie] = M·L²·T⁻².",
+      "simpler": "On compare les « briques » (masse, longueur, temps) de chaque côté de l'égalité."
+    },
+    {
+      "type": "method",
+      "title": "Présenter un résultat",
+      "steps": [
+        "Relever la valeur et estimer l'incertitude (graduation, répétition).",
+        "Calculer l'incertitude relative ΔG/G.",
+        "Propager l'incertitude dans les calculs avec les règles ci-dessus.",
+        "Arrondir l'incertitude à 1 ou 2 chiffres significatifs.",
+        "Arrondir la valeur à la même décimale que l'incertitude."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Aire d'une salle",
+      "statement": "Une salle mesure L = 2,50 ± 0,01 m sur l = 1,20 ± 0,01 m. Calcule l'aire avec son incertitude.",
+      "steps": [
+        "S = 2,50 × 1,20 = 3,00 m².",
+        "ΔS/S = 0,01/2,50 + 0,01/1,20 = 0,0040 + 0,0083 = 0,0123.",
+        "ΔS = 3,00 × 0,0123 ≈ 0,037 m²."
+      ],
+      "result": "S = 3,00 ± 0,04 m² (incertitude relative ≈ 1,2 %)."
+    },
+    {
+      "type": "example",
+      "title": "Vérifier une formule",
+      "statement": "Vérifie que T = 2π√(ℓ/g) (période d'un pendule) est homogène.",
+      "steps": [
+        "[ℓ] = L et [g] = L·T⁻² : ℓ/g a pour dimension T².",
+        "√(ℓ/g) a pour dimension T, et 2π est sans dimension."
+      ],
+      "result": "La formule est homogène : T est bien un temps."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Combien de chiffres significatifs dans 0,0305 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3"
+          },
+          {
+            "id": "b",
+            "label": "5",
+            "whyWrong": "Les zéros à gauche ne comptent pas."
+          },
+          {
+            "id": "c",
+            "label": "2",
+            "whyWrong": "Le zéro entre 3 et 5 compte."
+          }
+        ],
+        "answer": "a",
+        "hint": "3, 0, 5.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Incertitude relative de 4,0 ± 0,2 cm (en %) ?",
+        "answer": "5",
+        "hint": "ΔG/G.",
+        "steps": [
+          "0,2/4 = 5 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Volume d'un cube de côté 5,0 ± 0,1 cm. Incertitude relative sur V en % ?",
+        "answer": "6",
+        "hint": "3 Δa/a.",
+        "steps": [
+          "3 × 2 % = 6 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "L = 3,00 ± 0,02 m, l = 2,00 ± 0,02 m. Incertitude relative sur S = L × l en % ?",
+        "tolerance": 0.02,
+        "answer": "1.67",
+        "hint": "Somme des relatives.",
+        "steps": [
+          "0,667 + 1,0 = 1,67 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "La dimension de l'énergie cinétique ½mv² est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "M·L²·T⁻²"
+          },
+          {
+            "id": "b",
+            "label": "M·L·T⁻²",
+            "whyWrong": "Dimension d'une force."
+          },
+          {
+            "id": "c",
+            "label": "M·L²·T⁻¹",
+            "whyWrong": "Dimension d'un moment cinétique."
+          }
+        ],
+        "answer": "a",
+        "hint": "m × v².",
+        "steps": [
+          "M · (L T⁻¹)²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : on peut additionner une longueur et une durée.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Homogénéité.",
+        "steps": [
+          "Dimensions différentes."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Donner un résultat avec plus de chiffres que la précision de la mesure",
+      "why": "Les chiffres supplémentaires n'ont aucun sens.",
+      "right": "Arrondir selon l'incertitude."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les incertitudes relatives pour une somme",
+      "why": "Pour une somme, on additionne les incertitudes absolues.",
+      "right": "Δ(a + b) = Δa + Δb."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à quoi sert l'analyse dimensionnelle.",
+      "model": "Elle permet de vérifier rapidement une formule : les deux membres doivent avoir la même dimension. Elle repère aussi les erreurs d'unités et aide à retrouver la forme d'une loi. Elle ne donne pas les constantes numériques.",
+      "checklist": [
+        "Même dimension des deux membres",
+        "Détecte erreurs",
+        "Ne donne pas les coefficients",
+        "Unités SI"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Mesure de g",
+      "situation": "On mesure la période d'un pendule de longueur ℓ = 1,000 ± 0,002 m : T = 2,01 ± 0,02 s. On calcule g = 4π²ℓ/T².",
+      "tasks": [
+        {
+          "prompt": "Calculer g.",
+          "points": 1,
+          "hint": "4π² ≈ 39,48.",
+          "answer": "g = 39,48 × 1,000 / 4,040 = 9,77 m/s²."
+        },
+        {
+          "prompt": "Calculer l'incertitude relative sur g.",
+          "points": 2,
+          "hint": "Δℓ/ℓ + 2ΔT/T.",
+          "answer": "0,002 + 2 × 0,00995 = 0,0219, soit 2,2 %."
+        },
+        {
+          "prompt": "Écrire g avec son incertitude.",
+          "points": 1,
+          "hint": "Δg = g × 0,0219.",
+          "answer": "g = 9,8 ± 0,2 m/s²."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "G = G_mes ± ΔG ; incertitude relative ΔG/G.",
+        "Chiffres significatifs : zéros à gauche exclus.",
+        "Somme : on additionne les incertitudes absolues.",
+        "Produit ou quotient : on additionne les incertitudes relatives.",
+        "Formule homogène : mêmes dimensions des deux côtés.",
+        "[F] = M·L·T⁻² ; [E] = M·L²·T⁻²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Incertitude relative",
+          "back": "ΔG/G"
+        },
+        {
+          "front": "Incertitude d'un produit",
+          "back": "Δa/a + Δb/b"
+        },
+        {
+          "front": "Dimension d'une force",
+          "back": "M·L·T⁻²"
+        },
+        {
+          "front": "Chiffres significatifs de 0,00450",
+          "back": "3"
+        },
+        {
+          "front": "Unité de base de la masse",
+          "back": "le kilogramme"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Chiffres significatifs de 2,050 ?",
+          "answer": "4",
+          "hint": "Tous comptent.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Incertitude relative de 20,0 ± 0,5 (en %) ?",
+          "answer": "2.5",
+          "hint": "0,5/20.",
+          "steps": [
+            "2,5 %."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La dimension de la vitesse est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L·T⁻¹"
+            },
+            {
+              "id": "b",
+              "label": "L·T",
+              "whyWrong": "Mauvais exposant."
+            },
+            {
+              "id": "c",
+              "label": "L·T⁻²",
+              "whyWrong": "Accélération."
+            }
+          ],
+          "answer": "a",
+          "hint": "Distance/temps.",
+          "steps": [
+            "L/T."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "a = 10,0 ± 0,1 ; b = 5,0 ± 0,1. Incertitude relative de a/b en % ?",
+          "answer": "3",
+          "hint": "1 % + 2 %.",
+          "steps": [
+            "3 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une formule homogène est forcément exacte.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Constantes.",
+          "steps": [
+            "Elle peut être fausse par un facteur sans dimension."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "slug": "gce-o-phy-thin-lenses",
+  "locale": "en",
+  "topicCode": "PG.PHY.LENSES",
+  "title": "Thin lenses: images and the lens formula",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Waves, light and sound",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguish converging and diverging lenses and define principal focus and focal length",
+    "Locate images with ray diagrams and describe them",
+    "Use 1/f = 1/u + 1/v and magnification"
+  ],
+  "competences": [
+    "Draw the standard construction rays",
+    "Apply the real-is-positive sign convention"
+  ],
+  "prerequisites": [
+    "GO.PHY.WAVES"
+  ],
+  "syllabusRefs": [
+    "GCE-O.PHY.WAV.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A tailor in Bafoussam who can no longer thread a needle puts on reading glasses; a phone camera focuses a face onto a tiny sensor. Both use lenses."
+    },
+    {
+      "type": "definition",
+      "term": "Converging lens, principal focus, focal length",
+      "md": "- A **converging (convex)** lens is thicker in the middle; rays parallel to the principal axis meet at the **principal focus** F.\n- A **diverging (concave)** lens is thinner in the middle; parallel rays spread as if coming from F on the incoming side.\n- **Focal length** f: distance from the optical centre to F."
+    },
+    {
+      "type": "explain",
+      "title": "The construction rays",
+      "md": "1. A ray parallel to the principal axis passes through F after the lens (converging).\n2. A ray through the optical centre goes straight on.\n3. A ray through the focus on the object side emerges parallel to the axis.\n\nTwo of these rays are enough: their meeting point is the top of the image.",
+      "simpler": "Parallel goes to focus, centre goes straight."
+    },
+    {
+      "type": "explain",
+      "title": "Images formed by a converging lens",
+      "md": "- Object beyond 2F: image real, inverted, diminished, between F and 2F (camera).\n- Object at 2F: real, inverted, same size, at 2F.\n- Object between F and 2F: real, inverted, magnified, beyond 2F (projector).\n- Object at F: image at infinity.\n- Object inside F: **virtual, upright, magnified**, on the same side (magnifying glass).\n\nA diverging lens always gives a virtual, upright, diminished image."
+    },
+    {
+      "type": "hotspots",
+      "title": "Converging lens: a virtual image (object inside F)",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 361.995 258\"><image href=\"/dc-assets/physique-chimie/lentille-convergente-image-virtuelle.svg\" width=\"361.995\" height=\"258\"/></svg>",
+      "alt": "Diagram of a converging lens. The object (green arrow) lies between the focal point F and the lens. The two emerging rays spread out; their dotted extensions meet on the object side, where a virtual, upright, magnified image forms. The labels in the picture are in English.",
+      "points": [
+        {
+          "x": 31.9,
+          "y": 39.2,
+          "label": "Object",
+          "md": "Placed **between the principal focus F and the lens** (object distance smaller than f). This is how a magnifying glass is used."
+        },
+        {
+          "x": 11.7,
+          "y": 16.7,
+          "label": "Virtual image",
+          "md": "Formed on the **same side as the object**: **upright and magnified**. It cannot be caught on a screen. In the lens formula, v is negative."
+        },
+        {
+          "x": 18.3,
+          "y": 48.2,
+          "label": "Principal focus F (object side)",
+          "md": "At a distance f from the lens, **on the object side**. The object is between F and the lens."
+        },
+        {
+          "x": 48.1,
+          "y": 48.2,
+          "label": "Converging lens",
+          "md": "Thicker in the middle than at the edges. The optical centre is where the principal axis crosses the lens."
+        },
+        {
+          "x": 78.1,
+          "y": 48.2,
+          "label": "Principal focus on the far side",
+          "md": "At a distance f from the lens, **on the other side**. A ray parallel to the axis passes through it after the lens."
+        },
+        {
+          "x": 65.2,
+          "y": 38.3,
+          "label": "Ray parallel to the axis",
+          "md": "It is bent so that it **passes through the principal focus** on the far side of the lens."
+        },
+        {
+          "x": 67.3,
+          "y": 71.6,
+          "label": "Ray through the optical centre",
+          "md": "A ray through the centre of the lens **goes straight on**."
+        },
+        {
+          "x": 30.8,
+          "y": 18.1,
+          "label": "Dotted extensions",
+          "md": "The emerging rays **spread out** and never meet. Traced backwards, their dotted extensions cross and give the image: it is **virtual**."
+        },
+        {
+          "x": 40.2,
+          "y": 84.5,
+          "label": "Object distance (S₁)",
+          "md": "Distance from object to lens. It is **smaller than** the focal length f here (u in the lens formula)."
+        },
+        {
+          "x": 22.5,
+          "y": 90.3,
+          "label": "Image distance (S₂)",
+          "md": "Distance from the virtual image to the lens. It is larger than S₁, hence the magnification. With the sign convention, v is negative."
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "Lens formula (real is positive)",
+      "expr": "1/f = 1/u + 1/v",
+      "md": "u object distance, v image distance. Converging f positive, diverging f negative; virtual image v negative."
+    },
+    {
+      "type": "formula",
+      "label": "Linear magnification",
+      "expr": "m = v/u = image height / object height",
+      "md": "Use the size of v (ignore its sign) for the size of the image."
+    },
+    {
+      "type": "explain",
+      "title": "Eye defects",
+      "md": "- **Short sight** (myopia): distant objects blur because the image forms in front of the retina; corrected with a **diverging** lens.\n- **Long sight** (hypermetropia): near objects blur because the image would form behind the retina; corrected with a **converging** lens."
+    },
+    {
+      "type": "method",
+      "title": "Using the lens formula",
+      "steps": [
+        "Write f and u with signs and the same unit.",
+        "Rearrange: 1/v = 1/f − 1/u.",
+        "Compute 1/v as a single fraction, then invert it.",
+        "Positive v: real image; negative v: virtual image.",
+        "Find m = |v|/u and describe the image."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Real image",
+      "statement": "An object is 30 cm from a converging lens of focal length 10 cm. Find the image distance and magnification.",
+      "steps": [
+        "1/v = 1/10 − 1/30 = 2/30.",
+        "v = 15 cm (positive: real).",
+        "m = 15/30 = 0.5."
+      ],
+      "result": "Real, inverted image 15 cm from the lens, half the size."
+    },
+    {
+      "type": "example",
+      "title": "Magnifying glass",
+      "statement": "An object is 6 cm from a converging lens of focal length 10 cm. Locate and describe the image.",
+      "steps": [
+        "1/v = 1/10 − 1/6 = 3/30 − 5/30 = −2/30.",
+        "v = −15 cm (virtual).",
+        "m = 15/6 = 2.5."
+      ],
+      "result": "Virtual, upright image 15 cm on the object side, 2.5 times larger."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a diverging lens can form a real image of a real object.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "What do the rays do after the lens?",
+        "steps": [
+          "They spread apart and only appear to meet.",
+          "The image is virtual: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Where must an object be for a converging lens to act as a magnifying glass?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "At 2F",
+            "whyWrong": "This gives a real image of the same size."
+          },
+          {
+            "id": "b",
+            "label": "Between the lens and F"
+          },
+          {
+            "id": "c",
+            "label": "Beyond 2F",
+            "whyWrong": "This gives a small real image."
+          }
+        ],
+        "answer": "b",
+        "hint": "The image must be upright.",
+        "steps": [
+          "Only inside F is the image virtual, upright and magnified."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An object is 20 cm from a converging lens of focal length 10 cm. Find the image distance in cm.",
+        "answer": "20",
+        "hint": "This is the 2F position.",
+        "steps": [
+          "1/v = 1/10 − 1/20 = 1/20, so v = 20 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An image is 12 cm high and the object is 3 cm high. Find the magnification.",
+        "answer": "4",
+        "hint": "Image height ÷ object height.",
+        "steps": [
+          "12/3 = 4."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing v = 1/f − 1/u.",
+      "why": "The formula gives the reciprocal of v.",
+      "right": "1/v = 1/f − 1/u, then invert the result."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using a positive focal length for a diverging lens.",
+      "why": "In the real-is-positive convention a diverging lens has a virtual focus.",
+      "right": "f is negative for a diverging lens."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A converging lens forms a real image 60 cm away from an object placed 30 cm from the lens. Find the focal length in cm.",
+        "answer": "20",
+        "hint": "1/f = 1/u + 1/v.",
+        "steps": [
+          "1/f = 1/30 + 1/60 = 3/60.",
+          "f = 20 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A converging lens of focal length 15 cm gives a real image three times the size of the object. Find the object distance in cm.",
+        "answer": "20",
+        "hint": "v = 3u.",
+        "steps": [
+          "1/15 = 1/u + 1/(3u) = 4/(3u).",
+          "u = 20 cm."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how you would find the focal length of a converging lens quickly in the school yard.",
+      "model": "Use a distant object such as a tree or the far building. Its rays are almost parallel when they reach the lens, so they focus at the principal focus. Hold a white screen behind the lens, move it until the image is sharp, and measure from lens to screen: that distance is about f.",
+      "checklist": [
+        "Uses a distant object",
+        "Says rays are nearly parallel",
+        "Measures lens to screen for a sharp image",
+        "Warns never to look at the Sun through the lens"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A slide projector",
+      "situation": "A slide is placed 12 cm from a converging lens of focal length 10 cm.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the distance of the screen from the lens.",
+          "answer": "1/v = 1/10 − 1/12 = 1/60, so v = **60 cm**."
+        },
+        {
+          "prompt": "(b) Find the magnification.",
+          "answer": "m = 60/12 = **5**."
+        },
+        {
+          "prompt": "(c) The slide is 3 cm high. Find the height of the picture and state how the slide must be loaded.",
+          "answer": "Height = 5 × 3 = **15 cm**; the slide is put in **upside down** because the real image is inverted."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Converging lenses focus parallel rays; diverging lenses spread them.",
+        "A ray through the optical centre is undeviated.",
+        "Object beyond F: real inverted image; inside F: virtual upright magnified.",
+        "1/f = 1/u + 1/v with real is positive.",
+        "m = v/u = image height/object height.",
+        "Short sight: diverging lens; long sight: converging lens."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Focal length",
+          "back": "Distance from optical centre to principal focus"
+        },
+        {
+          "front": "Lens formula",
+          "back": "1/f = 1/u + 1/v"
+        },
+        {
+          "front": "Magnification",
+          "back": "v/u"
+        },
+        {
+          "front": "Object inside F, converging lens",
+          "back": "Virtual, upright, magnified image"
+        },
+        {
+          "front": "Correction of short sight",
+          "back": "Diverging lens"
+        },
+        {
+          "front": "Image by a diverging lens",
+          "back": "Virtual, upright, diminished"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which lens is thicker at the centre than at the edges?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Converging"
+            },
+            {
+              "id": "b",
+              "label": "Diverging",
+              "whyWrong": "A diverging lens is thinner in the middle."
+            },
+            {
+              "id": "c",
+              "label": "Neither",
+              "whyWrong": "Lens type is defined by this shape (glass in air)."
+            }
+          ],
+          "answer": "a",
+          "hint": "Think of a magnifying glass.",
+          "steps": [
+            "A convex, converging lens bulges in the middle."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A camera photographs a distant person. The image on the sensor is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "virtual, upright and magnified",
+              "whyWrong": "That is a magnifying glass."
+            },
+            {
+              "id": "b",
+              "label": "real, upright and diminished",
+              "whyWrong": "Real images from one lens are inverted."
+            },
+            {
+              "id": "c",
+              "label": "real, inverted and diminished"
+            }
+          ],
+          "answer": "c",
+          "hint": "Object far beyond 2F.",
+          "steps": [
+            "Beyond 2F: real, inverted, diminished."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Parallel rays from a distant tree focus 25 cm behind a lens. What is its focal length in cm?",
+          "answer": "25",
+          "hint": "Distant object.",
+          "steps": [
+            "Parallel rays meet at F, so f = 25 cm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "u = 24 cm and f = 8 cm for a converging lens. Find v in cm.",
+          "answer": "12",
+          "hint": "1/v = 1/f − 1/u.",
+          "steps": [
+            "1/8 − 1/24 = 2/24.",
+            "v = 12 cm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "u = 15 cm for a diverging lens of focal length 10 cm. Find the distance of the virtual image from the lens in cm.",
+          "answer": "6",
+          "hint": "f = −10.",
+          "steps": [
+            "1/v = −1/10 − 1/15 = −5/30.",
+            "v = −6 cm, so 6 cm from the lens."
+          ]
+        }
+      ]
+    }
+  ]
+}

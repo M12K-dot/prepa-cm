@@ -1,0 +1,338 @@
+{
+  "slug": "concours-sci-chimie-agricole-engrais-sols",
+  "locale": "fr",
+  "topicCode": "CS.CHI.AGRI",
+  "title": "Chimie agricole : engrais et sols",
+  "subject": "CHI",
+  "exams": [
+    "FASA",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Chimie agricole",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Interpréter le pH d'un sol",
+    "Calculer une dose d'engrais",
+    "Choisir un engrais selon la carence"
+  ],
+  "competences": [
+    "Maîtriser : Chimie agricole : engrais et sols"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.CHI.AGRI"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un sol pauvre donne de mauvaises récoltes. La chimie agricole mesure l'**acidité** du sol et calcule les **doses d'engrais**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "pH et éléments nutritifs",
+      "md": "La plupart des cultures préfèrent un sol de **pH compris entre 6 et 7**. Un sol trop acide (pH < 6) se corrige par le **chaulage** (apport de chaux). Les trois éléments majeurs sont l'**azote N** (croissance des feuilles), le **phosphore P** (racines, floraison) et le **potassium K** (résistance, qualité des fruits). Un engrais **NPK 20-10-10** contient 20 % de N, 10 % de P₂O₅ et 10 % de K₂O."
+    },
+    {
+      "type": "explain",
+      "title": "Calcul de doses",
+      "md": "**Masse d'engrais = dose de l'élément / teneur de l'engrais**. L'urée contient **46 % de N** : pour apporter 92 kg de N à l'hectare il faut 92/0,46 = **200 kg d'urée**. Pour une parcelle : **masse = dose par hectare × surface (ha)**. Exemple : 200 kg/ha sur 0,5 ha donnent 100 kg."
+    },
+    {
+      "type": "example",
+      "title": "Dose d'urée",
+      "statement": "On veut apporter 92 kg de N à l'hectare avec de l'urée à 46 %.",
+      "steps": [
+        "92/0,46."
+      ],
+      "result": "200 kg d'urée par hectare."
+    },
+    {
+      "type": "example",
+      "title": "Surface",
+      "statement": "Dose de 200 kg/ha sur une parcelle de 0,5 ha.",
+      "steps": [
+        "200 × 0,5."
+      ],
+      "result": "100 kg d'urée."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Azote (kg) dans 50 kg d'urée à 46 % :",
+        "answer": "23",
+        "tolerance": 0,
+        "hint": "50 × 0,46.",
+        "steps": [
+          "50 × 0,46. Résultat : 23."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Urée (kg) pour 92 kg de N (46 %) :",
+        "answer": "200",
+        "tolerance": 0,
+        "hint": "92/0,46.",
+        "steps": [
+          "92/0,46. Résultat : 200."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Engrais (kg) pour 0,5 ha à 200 kg/ha :",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "200 × 0,5.",
+        "steps": [
+          "200 × 0,5. Résultat : 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Azote (kg) dans 100 kg de NPK 20-10-10 :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "20 %.",
+        "steps": [
+          "20 %. Résultat : 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Surface (m²) de 2 ha :",
+        "answer": "20000",
+        "tolerance": 0,
+        "hint": "2 × 10 000.",
+        "steps": [
+          "2 × 10 000. Résultat : 20000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre pourcentage d'engrais et dose de l'élément.",
+      "why": "Un sac de 50 kg d'urée ne contient pas 50 kg d'azote, mais 46 % de 50 kg.",
+      "right": "Azote = 50 × 0,46 = 23 kg."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fertiliser une parcelle",
+      "situation": "Une parcelle de 2 ha reçoit 120 kg d'azote par hectare sous forme d'urée à 46 %.",
+      "tasks": [
+        {
+          "prompt": "Quelle masse d'azote au total ?",
+          "points": 2,
+          "hint": "2 × 120.",
+          "answer": "240 kg."
+        },
+        {
+          "prompt": "Quelle masse d'urée ?",
+          "points": 3,
+          "hint": "240/0,46.",
+          "answer": "≈ 522 kg."
+        },
+        {
+          "prompt": "Combien de sacs de 50 kg ?",
+          "points": 2,
+          "hint": "522/50.",
+          "answer": "≈ 11 sacs."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "pH optimal 6 à 7.",
+        "Chaulage contre l'acidité.",
+        "N, P, K.",
+        "Masse = dose/teneur.",
+        "Dose × surface."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "pH favorable",
+          "back": "Entre 6 et 7."
+        },
+        {
+          "front": "Chaulage",
+          "back": "Corrige l'acidité."
+        },
+        {
+          "front": "N",
+          "back": "Croissance foliaire."
+        },
+        {
+          "front": "Urée",
+          "back": "46 % d'azote."
+        },
+        {
+          "front": "NPK",
+          "back": "Azote, phosphore, potassium."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un sol de pH 4,5 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "neutre",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "très acide"
+            },
+            {
+              "id": "c",
+              "label": "basique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "pH < 6.",
+          "steps": [
+            "La bonne réponse est : très acide."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "On corrige l'acidité par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'irrigation seule",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le désherbage",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le chaulage"
+            }
+          ],
+          "answer": "c",
+          "hint": "Apport de chaux.",
+          "steps": [
+            "La bonne réponse est : le chaulage."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le phosphore favorise surtout :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les racines et la floraison"
+            },
+            {
+              "id": "b",
+              "label": "la couleur des feuilles seulement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la photosynthèse",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Élément P.",
+          "steps": [
+            "La bonne réponse est : les racines et la floraison."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Phosphore (kg) dans 200 kg de NPK 20-10-10 (P₂O₅ à 10 %) :",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "200 × 0,10.",
+          "steps": [
+            "200 × 0,10. Résultat : 20."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'élément qui favorise la croissance des feuilles est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le phosphore",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le potassium",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'azote"
+            }
+          ],
+          "answer": "c",
+          "hint": "N.",
+          "steps": [
+            "La bonne réponse est : l'azote."
+          ]
+        }
+      ]
+    }
+  ]
+}

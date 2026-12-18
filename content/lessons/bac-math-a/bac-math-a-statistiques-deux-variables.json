@@ -1,0 +1,332 @@
+{
+  "slug": "bac-math-a-statistiques-deux-variables",
+  "locale": "fr",
+  "topicCode": "FM.STATS2",
+  "title": "Statistique à deux variables : nuage de points et ajustement de Mayer",
+  "subject": "MATH",
+  "exams": ["BAC_A"],
+  "level": "Terminale",
+  "series": ["A1", "A2", "A3", "A4", "A5", "ABI"],
+  "chapter": "Statistiques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Représenter une série à deux variables par un nuage de points",
+    "Calculer les coordonnées du point moyen",
+    "Déterminer une droite d'ajustement par la méthode de Mayer",
+    "Utiliser l'ajustement pour faire une prévision"
+  ],
+  "competences": [
+    "Décider si un ajustement affine est raisonnable en observant le nuage",
+    "Prévoir une valeur future (ventes, population) et en discuter la fiabilité"
+  ],
+  "prerequisites": ["MATH.STATS", "FM.REPERE_DROITES"],
+  "syllabusRefs": ["BAC-MATH-A.STA.2"],
+  "sources": ["bac-math-a-digischool-bac-a-abi-2024"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une boutique de téléphones du quartier Akwa à Douala note son chiffre d'affaires chaque année. Le gérant veut savoir combien il peut espérer vendre dans deux ans pour commander du stock.\n\nQuand on étudie **deux grandeurs en même temps** (l'année et le chiffre d'affaires), on parle de **série statistique à deux variables**. Si les points sont presque alignés, une droite permet de **prévoir**."
+    },
+    {
+      "type": "hotspots",
+      "title": "Lire le nuage de points de la boutique d'Akwa",
+      "svg": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"40\" y1=\"270\" x2=\"390\" y2=\"270\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"40\" y1=\"270\" x2=\"40\" y2=\"20\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"40\" y1=\"234\" x2=\"384\" y2=\"42\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"83\" cy=\"210\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"126\" cy=\"186\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"169\" cy=\"162\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"212\" cy=\"138\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"255\" cy=\"108\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"298\" cy=\"96\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"126\" cy=\"186\" r=\"7\" fill=\"#7c3aed\"/><circle cx=\"255\" cy=\"114\" r=\"7\" fill=\"#7c3aed\"/><circle cx=\"190.5\" cy=\"150\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"384\" cy=\"42\" r=\"6\" fill=\"#d97706\"/></svg>",
+      "alt": "Nuage de six points presque alignés, deux points moyens partiels, le point moyen, une droite d'ajustement prolongée.",
+      "points": [
+        {
+          "x": 20.8,
+          "y": 70,
+          "label": "Premier point du nuage",
+          "md": "Année de rang 1 : chiffre d'affaires de 20 millions de FCFA. Chaque point est un couple (xᵢ ; yᵢ)."
+        },
+        {
+          "x": 31.5,
+          "y": 62,
+          "label": "Point moyen G₁",
+          "md": "Moyenne de la première moitié : **G₁(2 ; 24)**."
+        },
+        {
+          "x": 47.6,
+          "y": 50,
+          "label": "Point moyen G",
+          "md": "**G(3,5 ; 30)** : moyenne de tous les x et de tous les y. La droite de Mayer passe par G."
+        },
+        {
+          "x": 63.8,
+          "y": 38,
+          "label": "Point moyen G₂",
+          "md": "Moyenne de la deuxième moitié : **G₂(5 ; 36)**."
+        },
+        {
+          "x": 96,
+          "y": 14,
+          "label": "Prévision",
+          "md": "En prolongeant la droite y = 4x + 16 jusqu'à x = 8 : **48 millions**. C'est une extrapolation, pas une certitude."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Le nuage de points",
+      "md": "Une série à deux variables est un ensemble de couples (xᵢ ; yᵢ). Dans un repère, chaque couple donne un point Mᵢ : l'ensemble de ces points est le **nuage de points**.\n\n- Si les points sont presque alignés, on peut remplacer le nuage par une droite : c'est un **ajustement affine**.\n- Si le nuage a une forme courbe ou dispersée, un ajustement affine n'a pas de sens.",
+      "simpler": "On place les données comme des étoiles dans le ciel. Si elles dessinent presque une ligne droite, on trace cette ligne et on la prolonge pour deviner la suite.",
+      "more": "Le choix des unités sur les axes ne change pas la forme du nuage, mais un repère mal gradué peut faire croire à un alignement qui n'existe pas. Commence toujours les graduations de façon régulière."
+    },
+    {
+      "type": "definition",
+      "term": "Point moyen",
+      "md": "Le **point moyen** G du nuage a pour coordonnées les moyennes des deux variables : **G(x̄ ; ȳ)**, avec x̄ = (x₁ + … + xₙ) / n et ȳ = (y₁ + … + yₙ) / n."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Méthode de Mayer",
+      "md": "1. On range les points selon les xᵢ croissants et on partage le nuage en **deux groupes de même effectif** (ou presque).\n2. On calcule le point moyen G₁ du premier groupe et le point moyen G₂ du second groupe.\n3. La **droite de Mayer** est la droite (G₁G₂).\n\nCette droite passe aussi par le point moyen G du nuage entier."
+    },
+    {
+      "type": "formula",
+      "label": "Droite passant par G₁(x₁ ; y₁) et G₂(x₂ ; y₂)",
+      "expr": "y = ax + b, avec a = (y₂ − y₁) / (x₂ − x₁) et b = y₁ − a x₁"
+    },
+    {
+      "type": "example",
+      "title": "Le chiffre d'affaires de la boutique d'Akwa",
+      "statement": "Rang de l'année x : 1, 2, 3, 4, 5, 6. Chiffre d'affaires y (en millions de FCFA) : 20, 24, 28, 32, 37, 39. Détermine le point moyen et la droite de Mayer.",
+      "steps": [
+        "x̄ = (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6 = 3,5 ; ȳ = (20 + 24 + 28 + 32 + 37 + 39) / 6 = 180 / 6 = 30. G(3,5 ; 30).",
+        "Groupe 1 (x = 1, 2, 3) : G₁(2 ; (20 + 24 + 28) / 3) = G₁(2 ; 24).",
+        "Groupe 2 (x = 4, 5, 6) : G₂(5 ; (32 + 37 + 39) / 3) = G₂(5 ; 36).",
+        "a = (36 − 24) / (5 − 2) = 12 / 3 = 4.",
+        "b = 24 − 4 × 2 = 16.",
+        "Contrôle : 4 × 3,5 + 16 = 30, la droite passe bien par G."
+      ],
+      "result": "Droite de Mayer : y = 4x + 16."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 190'><line x1='30' y1='170' x2='250' y2='170' stroke='#475569'/><line x1='30' y1='175' x2='30' y2='10' stroke='#475569'/><circle cx='60' cy='130' r='3.5' fill='#0f172a'/><circle cx='90' cy='114' r='3.5' fill='#0f172a'/><circle cx='120' cy='98' r='3.5' fill='#0f172a'/><circle cx='150' cy='82' r='3.5' fill='#0f172a'/><circle cx='180' cy='62' r='3.5' fill='#0f172a'/><circle cx='210' cy='54' r='3.5' fill='#0f172a'/><line x1='40' y1='141' x2='240' y2='34' stroke='#047857' stroke-width='2'/><circle cx='90' cy='114' r='5' fill='none' stroke='#d97706' stroke-width='2'/><circle cx='180' cy='66' r='5' fill='none' stroke='#d97706' stroke-width='2'/><text x='70' y='104' font-size='12' fill='#d97706'>G₁</text><text x='186' y='84' font-size='12' fill='#d97706'>G₂</text><text x='232' y='184' font-size='12' fill='#0f172a'>x</text><text x='36' y='20' font-size='12' fill='#0f172a'>y</text></svg>",
+      "alt": "Six points noirs presque alignés montent de gauche à droite ; une droite verte passe par deux points moyens G₁ et G₂ entourés en orange.",
+      "caption": "La droite de Mayer passe par les points moyens G₁ et G₂ des deux moitiés du nuage."
+    },
+    {
+      "type": "explain",
+      "title": "Faire une prévision",
+      "md": "Avec la droite y = 4x + 16, on estime le chiffre d'affaires de l'année de rang 8 : y = 4 × 8 + 16 = 48, soit environ **48 millions de FCFA**.\n\nOn peut aussi chercher **quand** une valeur sera atteinte : 4x + 16 = 60 donne x = 11, soit l'année de rang 11.",
+      "simpler": "Pour prévoir, on remplace x par l'année voulue dans l'équation de la droite. Pour trouver une année, on résout une équation du premier degré.",
+      "more": "Une prévision n'est qu'une estimation : elle suppose que la tendance continue. Plus on s'éloigne des données (rang 20, rang 30…), moins elle est fiable."
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi la droite de Mayer passe par G",
+      "md": "Si les deux groupes ont le même effectif, G est le milieu de [G₁G₂] : x̄ = (x_G₁ + x_G₂) / 2 et ȳ = (y_G₁ + y_G₂) / 2. Le milieu d'un segment appartient à la droite qui porte ce segment, donc G est sur (G₁G₂). Dans l'exemple : (2 + 5) / 2 = 3,5 et (24 + 36) / 2 = 30."
+    },
+    {
+      "type": "method",
+      "title": "Rédiger un exercice de Mayer",
+      "steps": [
+        "Range les données selon x croissant et vérifie que le nuage est presque rectiligne.",
+        "Calcule le point moyen G du nuage entier.",
+        "Partage en deux groupes de même effectif et calcule G₁ et G₂.",
+        "Calcule la pente a puis l'ordonnée à l'origine b.",
+        "Contrôle que G vérifie y = ax + b.",
+        "Utilise la droite pour la prévision demandée et conclus avec l'unité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une série à 4 points",
+      "statement": "x : 1, 2, 3, 4 ; y : 3, 5, 8, 10. Détermine la droite de Mayer.",
+      "steps": [
+        "G₁ : moyenne de (1 ; 3) et (2 ; 5), soit G₁(1,5 ; 4).",
+        "G₂ : moyenne de (3 ; 8) et (4 ; 10), soit G₂(3,5 ; 9).",
+        "a = (9 − 4) / (3,5 − 1,5) = 5 / 2 = 2,5.",
+        "b = 4 − 2,5 × 1,5 = 4 − 3,75 = 0,25."
+      ],
+      "result": "Droite de Mayer : y = 2,5x + 0,25.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelles sont les coordonnées du point moyen G d'un nuage ?",
+        "choices": [
+          { "id": "a", "label": "(x̄ ; ȳ), les moyennes des deux variables" },
+          { "id": "b", "label": "Le premier et le dernier point du nuage", "whyWrong": "Ces points sont des extrémités, pas une moyenne." },
+          { "id": "c", "label": "(médiane des x ; médiane des y)", "whyWrong": "Le point moyen utilise les moyennes, pas les médianes." }
+        ],
+        "answer": "a",
+        "hint": "Le nom « point moyen » vient de « moyenne ».",
+        "steps": ["G(x̄ ; ȳ) : abscisse = moyenne des xᵢ, ordonnée = moyenne des yᵢ."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Les valeurs de y sont 10, 14, 18 et 22. Calcule ȳ, l'ordonnée du point moyen.",
+        "answer": "16",
+        "hint": "Additionne et divise par 4.",
+        "steps": ["10 + 14 + 18 + 22 = 64.", "ȳ = 64 / 4 = 16."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "G₁(1 ; 5) et G₂(4 ; 14). Quelle est la pente a de la droite (G₁G₂) ?",
+        "answer": "3",
+        "hint": "a = (y₂ − y₁) / (x₂ − x₁).",
+        "steps": ["a = (14 − 5) / (4 − 1) = 9 / 3 = 3."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Partager le nuage en deux groupes sans ranger les points selon les x croissants.",
+      "why": "La méthode de Mayer sépare les « petits x » des « grands x ». Si on mélange les points, G₁ et G₂ sont mal placés et la droite est fausse.",
+      "right": "Range d'abord selon x croissant, puis coupe en deux groupes de même effectif."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer a = (x₂ − x₁) / (y₂ − y₁).",
+      "why": "La pente est la variation de y divisée par la variation de x, pas l'inverse.",
+      "right": "a = (y₂ − y₁) / (x₂ − x₁)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Pour la série x : 1, 2, 3, 4 et y : 3, 5, 8, 10, la droite de Mayer est y = [1] x + [2].",
+        "answer": "[\"2.5\",\"0.25\"]",
+        "data": { "blanks": [{ "accept": ["2.5"], "numeric": true }, { "accept": ["0.25"], "numeric": true }] },
+        "hint": "G₁ est le point moyen des deux premiers points, G₂ celui des deux derniers.",
+        "steps": ["G₁(1,5 ; 4) et G₂(3,5 ; 9).", "a = 5 / 2 = 2,5.", "b = 4 − 2,5 × 1,5 = 0,25."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le chiffre d'affaires de la boutique d'Akwa est ajusté par y = 4x + 16 (en millions de FCFA, x = rang de l'année). À quel rang d'année peut-on prévoir un chiffre d'affaires de 60 millions ?",
+        "answer": "11",
+        "hint": "Résous 4x + 16 = 60.",
+        "steps": ["4x + 16 = 60 ⇔ 4x = 44 ⇔ x = 11.", "On prévoit 60 millions de FCFA pour l'année de rang 11."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : quand les deux groupes ont le même effectif, la droite de Mayer passe par le point moyen G du nuage.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "G est le milieu de [G₁G₂].",
+        "steps": ["G est le milieu de [G₁G₂], donc il appartient à la droite (G₁G₂)."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Une série à deux variables se représente par un nuage de points.",
+        "Point moyen : G(x̄ ; ȳ).",
+        "Mayer : deux groupes de même effectif, points moyens G₁ et G₂, droite (G₁G₂).",
+        "Pente a = (y₂ − y₁) / (x₂ − x₁), puis b = y₁ − a x₁.",
+        "La droite de Mayer passe par G : c'est un bon contrôle.",
+        "Prévision : on remplace x dans y = ax + b ; elle reste une estimation."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Point moyen d'un nuage", "back": "G(x̄ ; ȳ)" },
+        { "front": "Principe de la méthode de Mayer", "back": "Couper le nuage rangé en deux groupes, prendre leurs points moyens G₁ et G₂, tracer (G₁G₂)" },
+        { "front": "Pente de (G₁G₂)", "back": "a = (y₂ − y₁) / (x₂ − x₁)" },
+        { "front": "Ordonnée à l'origine b", "back": "b = y₁ − a x₁" },
+        { "front": "Contrôle de la droite de Mayer", "back": "Le point moyen G doit vérifier y = ax + b" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Les valeurs de x sont 2, 4, 6 et 8. Calcule x̄.",
+          "answer": "5",
+          "hint": "Additionne et divise par 4.",
+          "steps": ["2 + 4 + 6 + 8 = 20.", "x̄ = 20 / 4 = 5."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Dans quel cas un ajustement affine est-il justifié ?",
+          "choices": [
+            { "id": "a", "label": "Quand les points du nuage sont presque alignés" },
+            { "id": "b", "label": "Quand le nuage a la forme d'un arc de cercle", "whyWrong": "Une droite représente mal une forme courbe." },
+            { "id": "c", "label": "Dans tous les cas", "whyWrong": "Si le nuage est dispersé ou courbe, la droite n'apporte rien." }
+          ],
+          "answer": "a",
+          "hint": "On remplace le nuage par une droite.",
+          "steps": ["Un ajustement affine n'a de sens que si le nuage a une forme allongée, presque rectiligne."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Le nombre d'abonnés d'une radio communautaire (en milliers) est ajusté par y = 1,5x + 12, où x est le rang de l'année. Quelle prévision obtient-on pour x = 10 ?",
+          "answer": "27",
+          "hint": "Remplace x par 10.",
+          "steps": ["y = 1,5 × 10 + 12 = 15 + 12 = 27.", "On prévoit environ 27 000 abonnés."]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Range dans l'ordre les étapes de la méthode de Mayer.",
+          "data": {
+            "items": [
+              { "id": "d", "label": "Calculer la pente et l'ordonnée à l'origine de (G₁G₂)" },
+              { "id": "r", "label": "Ranger les points selon x croissant" },
+              { "id": "g", "label": "Calculer G₁ et G₂" },
+              { "id": "p", "label": "Partager en deux groupes de même effectif" }
+            ]
+          },
+          "answer": "r,p,g,d",
+          "hint": "On ne peut pas calculer G₁ avant d'avoir fait les groupes.",
+          "steps": ["Ranger.", "Partager en deux groupes.", "Calculer G₁ et G₂.", "Déterminer l'équation de (G₁G₂)."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "x : 1, 2, 3, 4, 5, 6 et y : 5, 7, 9, 14, 16, 18. Détermine la droite de Mayer, puis donne la prévision de y pour x = 10.",
+          "answer": "31",
+          "hint": "G₁ et G₂ sont les points moyens des trois premiers et des trois derniers points.",
+          "steps": ["G₁(2 ; (5 + 7 + 9) / 3) = G₁(2 ; 7).", "G₂(5 ; (14 + 16 + 18) / 3) = G₂(5 ; 16).", "a = (16 − 7) / 3 = 3 ; b = 7 − 3 × 2 = 1 : y = 3x + 1.", "Pour x = 10 : y = 31."]
+        }
+      ]
+    }
+  ]
+}

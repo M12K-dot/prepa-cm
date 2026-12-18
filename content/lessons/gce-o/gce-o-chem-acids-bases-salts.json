@@ -1,0 +1,505 @@
+{
+  "slug": "gce-o-chem-acids-bases-salts",
+  "locale": "en",
+  "topicCode": "GO.CHEM.ACIDS",
+  "title": "Acids, bases and salts: properties, neutralisation and preparation",
+  "subject": "CHI",
+  "exams": [
+    "GCE_O"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Acids, bases, salts and analysis",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe the properties of acids and bases and use the pH scale and indicators",
+    "Write equations for the typical reactions of acids, including neutralisation",
+    "Choose and describe a suitable method to prepare a given salt, and identify common gases"
+  ],
+  "competences": [
+    "Calculate an unknown concentration from titration results",
+    "Apply neutralisation to everyday situations: insect stings, indigestion, acidic farm soils"
+  ],
+  "prerequisites": [
+    "GO.CHEM.MOLE",
+    "GO.CHEM.BONDING"
+  ],
+  "syllabusRefs": [
+    "GCE-O.CHEM.ACI.1",
+    "GCE-O.CHEM.ACI.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-subject-report-2023"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A cocoa farmer near Kumba notices that his trees grow poorly: the soil is too acidic. An agricultural officer advises spreading lime. In town, a pharmacist sells antacid tablets to a customer with heartburn, and a mother rubs a paste of baking soda on her child's bee sting. All three are using the same reaction: **neutralisation** of an acid by a base.\n\nThis lesson reviews what acids and bases are, how they react, and how chemists prepare salts in the laboratory."
+    },
+    {
+      "type": "explain",
+      "title": "Acids, bases and alkalis",
+      "md": "An **acid** is a substance that produces **hydrogen ions, H⁺**, when dissolved in water. Examples: hydrochloric acid HCl, sulfuric acid H₂SO₄, nitric acid HNO₃, and weak acids such as ethanoic acid (vinegar) and citric acid (lemons).\n\nA **base** is a substance that neutralises an acid to form a salt and water: metal oxides and hydroxides (CuO, Ca(OH)₂…). An **alkali** is a base that dissolves in water, producing **hydroxide ions, OH⁻**: NaOH, KOH, aqueous ammonia.\n\nThe **pH scale** (0 to 14) measures acidity: pH < 7 acidic, pH = 7 neutral, pH > 7 alkaline. Universal indicator is red for strong acids, green at 7 and purple for strong alkalis. Litmus is red in acid and blue in alkali.",
+      "simpler": "Acids give H⁺ ions, alkalis give OH⁻ ions. When they meet, H⁺ and OH⁻ join to make water, and the acid is \"cancelled\".",
+      "more": "A **strong** acid is completely ionised in water (HCl), a **weak** acid only partly (ethanoic acid). At the same concentration, the strong acid has more H⁺ ions and a lower pH."
+    },
+    {
+      "type": "lab",
+      "title": "pH of a strong acid: pH = -log[H+]",
+      "md": "The pH measures how acidic a solution is. For a strong acid, pH = -log of the hydrogen-ion concentration c (mol/L).",
+      "params": [
+        {
+          "name": "c",
+          "label": "concentration c (mol/L)",
+          "min": 0.0001,
+          "max": 1,
+          "step": 0.0001,
+          "value": 0.01
+        }
+      ],
+      "plot": {
+        "xMin": 0.0001,
+        "xMax": 1,
+        "yMin": 0,
+        "yMax": 4,
+        "xLabel": "c (mol/L)",
+        "yLabel": "pH",
+        "curves": [
+          {
+            "expr": "-log(x)",
+            "label": "pH = -log c"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "pH = -log c",
+          "expr": "-log(c)",
+          "digits": 2
+        }
+      ],
+      "caption": "A tenfold more concentrated acid lowers the pH by exactly 1."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Typical reactions of acids",
+      "md": "- acid + metal → salt + hydrogen (for metals above hydrogen in the reactivity series): Zn + H₂SO₄ → ZnSO₄ + H₂\n- acid + base → salt + water: CuO + H₂SO₄ → CuSO₄ + H₂O\n- acid + alkali → salt + water: HCl + NaOH → NaCl + H₂O\n- acid + carbonate → salt + water + carbon dioxide: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂"
+    },
+    {
+      "type": "definition",
+      "term": "Neutralisation",
+      "md": "Neutralisation is the reaction between an acid and a base to form a salt and water. Its ionic equation is **H⁺(aq) + OH⁻(aq) → H₂O(l)**. A **salt** is the compound formed when the hydrogen of an acid is replaced by a metal (or ammonium) ion."
+    },
+    {
+      "type": "formula",
+      "label": "Titration calculation",
+      "expr": "n = c × V ; then c(unknown) = n / V",
+      "md": "Volumes in dm³ (cm³ ÷ 1 000). Use the mole ratio of the balanced equation between the two steps."
+    },
+    {
+      "type": "explain",
+      "title": "Choosing a method to prepare a salt",
+      "md": "First, check the **solubility** of the salt. All sodium, potassium, ammonium salts and all nitrates are soluble; chlorides are soluble except silver and lead chlorides; sulfates are soluble except barium, lead and calcium sulfates; most carbonates are insoluble except those of sodium, potassium and ammonium.\n\n- **Soluble salt from an insoluble base, metal or carbonate**: add the solid **in excess** to the acid, filter off the excess, evaporate and crystallise. Example: copper(II) sulfate from copper(II) oxide.\n- **Soluble salt from an alkali (Na, K, NH₄ salts)**: **titration**, because both reactants are solutions and excess cannot be filtered off.\n- **Insoluble salt**: **precipitation**, mixing two solutions, then filtering, washing and drying the precipitate. Example: BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl.",
+      "simpler": "Insoluble salt: mix two solutions and catch the solid. Soluble salt: react the acid with an excess of solid and filter, or titrate if everything is in solution."
+    },
+    {
+      "type": "method",
+      "title": "Preparing copper(II) sulfate crystals",
+      "steps": [
+        "Warm some dilute sulfuric acid in a beaker.",
+        "Add copper(II) oxide a little at a time, stirring, until some black solid remains (excess): all the acid has reacted.",
+        "Filter to remove the excess copper(II) oxide; the filtrate is blue.",
+        "Heat the filtrate to evaporate water until the crystallisation point.",
+        "Leave to cool; blue crystals form. Filter and dry them between filter papers."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Titration",
+      "statement": "25.0 cm³ of sodium hydroxide of concentration 0.100 mol/dm³ is exactly neutralised by 20.0 cm³ of hydrochloric acid. HCl + NaOH → NaCl + H₂O. Calculate the concentration of the acid.",
+      "steps": [
+        "n(NaOH) = 0.100 × 25.0/1 000 = 0.00250 mol.",
+        "Ratio 1 : 1, so n(HCl) = 0.00250 mol.",
+        "c(HCl) = 0.00250 / (20.0/1 000) = 0.00250 / 0.0200 = 0.125 mol/dm³."
+      ],
+      "result": "The concentration of the hydrochloric acid is 0.125 mol/dm³."
+    },
+    {
+      "type": "example",
+      "title": "Liming an acidic soil",
+      "statement": "Explain why farmers add lime (calcium hydroxide) or powdered limestone (calcium carbonate) to acidic soils, and write an equation with nitric acid.",
+      "steps": [
+        "Most crops grow best near pH 6 to 7; very acidic soils reduce growth and the availability of nutrients.",
+        "Calcium hydroxide is a base: it neutralises the acids in the soil, raising the pH.",
+        "Ca(OH)₂ + 2HNO₃ → Ca(NO₃)₂ + 2H₂O.",
+        "Excess lime must be avoided: the soil would become too alkaline."
+      ],
+      "result": "Lime neutralises soil acidity and raises the pH to a value suitable for crops.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which pH value corresponds to a strong acid?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1"
+          },
+          {
+            "id": "b",
+            "label": "7",
+            "whyWrong": "pH 7 is neutral."
+          },
+          {
+            "id": "c",
+            "label": "13",
+            "whyWrong": "pH 13 is a strong alkali."
+          }
+        ],
+        "answer": "a",
+        "hint": "The lower the pH, the more acidic.",
+        "steps": [
+          "Strong acids have pH values of about 0 to 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: all salts are soluble in water.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Think of barium sulfate or silver chloride.",
+        "steps": [
+          "BaSO₄, AgCl, PbCl₂ and most carbonates are insoluble.",
+          "This is why insoluble salts are prepared by precipitation."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 1,
+        "prompt": "Complete: acid + base → [1] + water ; acid + carbonate → salt + water + [2].",
+        "answer": "[\"salt\",\"carbon dioxide\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "salt",
+                "a salt"
+              ]
+            },
+            {
+              "accept": [
+                "carbon dioxide",
+                "CO2",
+                "CO₂"
+              ]
+            }
+          ]
+        },
+        "hint": "Carbonates fizz with acids.",
+        "steps": [
+          "Neutralisation gives a salt and water.",
+          "Carbonates also release carbon dioxide gas."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which salt is formed when dilute sulfuric acid reacts with zinc oxide?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Zinc chloride",
+            "whyWrong": "Chlorides come from hydrochloric acid."
+          },
+          {
+            "id": "b",
+            "label": "Zinc sulfate"
+          },
+          {
+            "id": "c",
+            "label": "Zinc sulfide",
+            "whyWrong": "Sulfides contain S²⁻ ions; sulfuric acid gives sulfates (SO₄²⁻)."
+          }
+        ],
+        "answer": "b",
+        "hint": "The acid gives the second part of the salt's name.",
+        "steps": [
+          "ZnO + H₂SO₄ → ZnSO₄ + H₂O: zinc sulfate."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Preparing sodium chloride by adding excess sodium hydroxide to hydrochloric acid and filtering off the excess.",
+      "why": "Sodium hydroxide is soluble: the excess dissolves and cannot be removed by filtration. The salt would be contaminated.",
+      "right": "Use titration: find the exact volumes that neutralise each other with an indicator, then mix them again without indicator and evaporate."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "20.0 cm³ of potassium hydroxide solution is neutralised by 25.0 cm³ of 0.200 mol/dm³ nitric acid. KOH + HNO₃ → KNO₃ + H₂O. Calculate the concentration of the KOH solution in mol/dm³.",
+        "answer": "0.25",
+        "tolerance": 0.01,
+        "hint": "Start with the solution whose concentration is known.",
+        "steps": [
+          "n(HNO₃) = 0.200 × 0.0250 = 0.00500 mol.",
+          "Ratio 1 : 1, so n(KOH) = 0.00500 mol.",
+          "c(KOH) = 0.00500 / 0.0200 = 0.250 mol/dm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each gas with its laboratory test.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "Hydrogen"
+            },
+            {
+              "id": "2",
+              "label": "Carbon dioxide"
+            },
+            {
+              "id": "3",
+              "label": "Oxygen"
+            },
+            {
+              "id": "4",
+              "label": "Ammonia"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "Turns limewater milky"
+            },
+            {
+              "id": "b",
+              "label": "Relights a glowing splint"
+            },
+            {
+              "id": "c",
+              "label": "Burns with a squeaky pop with a lighted splint"
+            },
+            {
+              "id": "d",
+              "label": "Turns damp red litmus paper blue"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\",\"4\":\"d\"}",
+        "hint": "Ammonia is the only common alkaline gas.",
+        "steps": [
+          "H₂: squeaky pop.",
+          "CO₂: limewater milky.",
+          "O₂: relights a glowing splint.",
+          "NH₃: damp red litmus turns blue."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"A weak acid is a dilute acid.\"",
+      "why": "Strength and concentration are different ideas. Strength describes how completely the acid ionises; concentration describes how much acid is dissolved per dm³.",
+      "right": "Ethanoic acid is weak even when concentrated; hydrochloric acid is strong even when dilute."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Acids produce H⁺ ions in water; alkalis are soluble bases producing OH⁻ ions.",
+        "pH < 7 acidic, 7 neutral, > 7 alkaline.",
+        "Acid + metal → salt + H₂; acid + base → salt + water; acid + carbonate → salt + water + CO₂.",
+        "Neutralisation: H⁺ + OH⁻ → H₂O.",
+        "Insoluble salts: precipitation; soluble salts: excess solid then filter, or titration for Na, K and NH₄ salts."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ionic equation of neutralisation",
+          "back": "H⁺(aq) + OH⁻(aq) → H₂O(l)"
+        },
+        {
+          "front": "Definition of an alkali",
+          "back": "A base that dissolves in water and produces OH⁻ ions."
+        },
+        {
+          "front": "Method to prepare barium sulfate",
+          "back": "Precipitation: mix solutions of a barium salt and a sulfate, filter, wash and dry."
+        },
+        {
+          "front": "Test for carbon dioxide",
+          "back": "It turns limewater milky."
+        },
+        {
+          "front": "Why is excess copper(II) oxide added to the acid?",
+          "back": "To make sure all the acid is used up; the excess solid is then filtered off."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which ion is present in all acidic solutions?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "OH⁻",
+              "whyWrong": "Hydroxide ions characterise alkalis."
+            },
+            {
+              "id": "b",
+              "label": "H⁺"
+            },
+            {
+              "id": "c",
+              "label": "Cl⁻",
+              "whyWrong": "Chloride ions are present only in hydrochloric acid and chlorides."
+            }
+          ],
+          "answer": "b",
+          "hint": "Recall the definition of an acid.",
+          "steps": [
+            "Acids produce hydrogen ions, H⁺, in water."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "What volume, in cm³, of 0.2 mol/dm³ hydrochloric acid exactly neutralises 0.01 mol of sodium hydroxide?",
+          "answer": "50",
+          "hint": "V = n / c, then convert dm³ into cm³.",
+          "steps": [
+            "n(HCl) = 0.01 mol (ratio 1 : 1).",
+            "V = 0.01 / 0.2 = 0.05 dm³ = 50 cm³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Which method is best for preparing silver chloride?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Titration of silver hydroxide with hydrochloric acid",
+              "whyWrong": "Titration is for soluble salts from alkalis; silver chloride is insoluble."
+            },
+            {
+              "id": "b",
+              "label": "Adding excess silver to hydrochloric acid",
+              "whyWrong": "Silver is below hydrogen in the reactivity series and does not react with dilute HCl."
+            },
+            {
+              "id": "c",
+              "label": "Precipitation, mixing silver nitrate solution with sodium chloride solution"
+            }
+          ],
+          "answer": "c",
+          "hint": "Is silver chloride soluble?",
+          "steps": [
+            "AgCl is insoluble.",
+            "AgNO₃ + NaCl → AgCl + NaNO₃: the white precipitate is filtered, washed and dried."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Put in order the steps to prepare magnesium sulfate crystals from magnesium carbonate and sulfuric acid.",
+          "data": {
+            "items": [
+              {
+                "id": "f",
+                "label": "Filter off the unreacted magnesium carbonate"
+              },
+              {
+                "id": "a",
+                "label": "Add magnesium carbonate to the acid until fizzing stops and solid remains"
+              },
+              {
+                "id": "c",
+                "label": "Leave to cool and crystallise"
+              },
+              {
+                "id": "e",
+                "label": "Evaporate the filtrate to the crystallisation point"
+              }
+            ]
+          },
+          "answer": "a,f,e,c",
+          "hint": "The excess solid must be removed before evaporating.",
+          "steps": [
+            "React with excess carbonate.",
+            "Filter.",
+            "Evaporate to the crystallisation point.",
+            "Cool to obtain crystals."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "What mass, in g, of calcium carbonate is needed to neutralise 2.0 dm³ of hydrochloric acid of concentration 0.25 mol/dm³? CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (Ca = 40, C = 12, O = 16)",
+          "answer": "25",
+          "hint": "Moles of HCl, then divide by 2.",
+          "steps": [
+            "n(HCl) = 0.25 × 2.0 = 0.50 mol.",
+            "n(CaCO₃) = 0.50 / 2 = 0.25 mol.",
+            "m = 0.25 × 100 = 25 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

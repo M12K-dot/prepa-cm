@@ -1,0 +1,310 @@
+{
+  "slug": "concours-admin-cinematique-mouvements-rectilignes",
+  "locale": "fr",
+  "topicCode": "CG.PHY.CINEMATIQUE",
+  "title": "Cinématique : mouvements rectilignes",
+  "subject": "PHY",
+  "exams": [
+    "EAMAC",
+    "EAMAU",
+    "EMIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Physique : cinématique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer vitesse moyenne et accélération",
+    "Appliquer MRU et MRUA",
+    "Lire un graphe vitesse temps"
+  ],
+  "competences": [
+    "Maîtriser : Cinématique : mouvements rectilignes"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.PHY.CINEMATIQUE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La **cinématique** décrit le mouvement sans chercher ses causes. Trois grandeurs : **position**, **vitesse**, **accélération**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse et MRU",
+      "md": "**Vitesse moyenne v = d / t** (m/s ; 1 m/s = 3,6 km/h). **Mouvement rectiligne uniforme (MRU)** : vitesse constante, **x = x₀ + v t**. Exemple : 20 m/s pendant 5 s donnent 100 m. **Accélération a = Δv / Δt** (m/s²). Une voiture qui passe de 0 à 20 m/s en 10 s a une accélération de 2 m/s²."
+    },
+    {
+      "type": "explain",
+      "title": "MRUA et chute libre",
+      "md": "**Mouvement rectiligne uniformément accéléré (MRUA)** : accélération constante. **v = v₀ + a t** ; **x = x₀ + v₀ t + ½ a t²** ; **v² − v₀² = 2 a d**. Exemple : départ arrêté, a = 2 m/s², t = 5 s : v = 10 m/s, d = ½ × 2 × 25 = 25 m. **Chute libre** (sans frottement) : a = g ≈ **10 m/s²** (9,8 à plus de précision). Un objet lâché tombe de ½ g t² : en 2 s, 20 m, vitesse 20 m/s. Sur un graphe **v(t)**, l'**aire** sous la courbe donne la distance et la **pente** donne l'accélération."
+    },
+    {
+      "type": "example",
+      "title": "MRU",
+      "statement": "Un cycliste roule à 5 m/s pendant 60 s.",
+      "steps": [
+        "d = 5 × 60."
+      ],
+      "result": "Distance : 300 m."
+    },
+    {
+      "type": "example",
+      "title": "MRUA",
+      "statement": "Départ arrêté, a = 2 m/s², t = 5 s.",
+      "steps": [
+        "v = 2 × 5.",
+        "d = ½ × 2 × 25."
+      ],
+      "result": "v = 10 m/s ; d = 25 m."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Distance (m) : 20 m/s pendant 5 s.",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "v × t.",
+        "steps": [
+          "v × t. Résultat : 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Vitesse (m/s) de 72 km/h :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "72/3,6.",
+        "steps": [
+          "72/3,6. Résultat : 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Accélération (m/s²) : de 0 à 20 m/s en 10 s.",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "Δv/Δt.",
+        "steps": [
+          "Δv/Δt. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Vitesse (m/s) : a = 2 m/s², t = 5 s, départ arrêté.",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "a × t.",
+        "steps": [
+          "a × t. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Distance (m) : a = 2 m/s², t = 5 s, départ arrêté.",
+        "answer": "25",
+        "tolerance": 0,
+        "hint": "½ a t².",
+        "steps": [
+          "½ a t². Résultat : 25."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir km/h en m/s.",
+      "why": "36 km/h = 10 m/s.",
+      "right": "Diviser par 3,6."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Freinage",
+      "situation": "Une voiture roule à 20 m/s et freine avec une décélération de 4 m/s² jusqu'à l'arrêt.",
+      "tasks": [
+        {
+          "prompt": "Combien de temps pour s'arrêter ?",
+          "points": 2,
+          "hint": "20/4.",
+          "answer": "5 s."
+        },
+        {
+          "prompt": "Quelle distance de freinage ?",
+          "points": 3,
+          "hint": "v²/(2a) = 400/8.",
+          "answer": "50 m."
+        },
+        {
+          "prompt": "Quelle vitesse après 2 s ?",
+          "points": 2,
+          "hint": "20 − 4 × 2.",
+          "answer": "12 m/s."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "v = d/t.",
+        "a = Δv/Δt.",
+        "MRUA : formules.",
+        "Chute libre g = 10.",
+        "Convertir en m/s."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "MRU",
+          "back": "x = x₀ + v t."
+        },
+        {
+          "front": "Accélération",
+          "back": "Δv/Δt."
+        },
+        {
+          "front": "MRUA",
+          "back": "v = v₀ + a t."
+        },
+        {
+          "front": "Chute libre",
+          "back": "a = g ≈ 10 m/s²."
+        },
+        {
+          "front": "km/h → m/s",
+          "back": "÷ 3,6."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Vitesse (m/s) après 2 s de chute libre (g = 10) :",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "g × t.",
+          "steps": [
+            "g × t. Résultat : 20."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Distance (m) parcourue en 2 s de chute libre :",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "½ × 10 × 4.",
+          "steps": [
+            "½ × 10 × 4. Résultat : 20."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Durée (s) : 150 m à 15 m/s.",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "d/v.",
+          "steps": [
+            "d/v. Résultat : 10."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'unité de l'accélération est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le m/s",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le N",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le m/s²"
+            }
+          ],
+          "answer": "c",
+          "hint": "Variation de vitesse par seconde.",
+          "steps": [
+            "La bonne réponse est : le m/s²."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Sur un graphe v(t), l'aire donne :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la distance parcourue"
+            },
+            {
+              "id": "b",
+              "label": "l'accélération",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la masse",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Intégrale de la vitesse.",
+          "steps": [
+            "La bonne réponse est : la distance parcourue."
+          ]
+        }
+      ]
+    }
+  ]
+}

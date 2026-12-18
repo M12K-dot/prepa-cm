@@ -1,0 +1,398 @@
+{
+  "slug": "premiere-chimie-piles-electrolyse",
+  "locale": "fr",
+  "topicCode": "FS.CHI.PILES",
+  "title": "Piles électrochimiques et électrolyse",
+  "subject": "CHI",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Chimie organique et oxydoréduction",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Décrire le fonctionnement d'une pile (pôles, électrodes, sens du courant)",
+    "Écrire les demi-équations et l'équation de la réaction",
+    "Calculer une quantité d'électricité et une masse déposée en électrolyse"
+  ],
+  "competences": [
+    "Prévoir la polarité et la fem d'une pile à partir des potentiels standard"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.CHI.REDOX"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La pile de ta lampe torche à Garoua transforme de l'énergie chimique en énergie électrique. À l'inverse, pour couvrir une pièce de fer d'une fine couche de cuivre, on **impose** un courant : c'est l'électrolyse. Les deux phénomènes reposent sur le transfert d'électrons."
+    },
+    {
+      "type": "definition",
+      "term": "Couple oxydant-réducteur",
+      "md": "Un **couple Ox/Red** est formé d'un oxydant, qui capte des électrons, et de son réducteur conjugué : **Ox + n e⁻ ⇌ Red**. Une **oxydation** est une perte d'électrons ; une **réduction** en est un gain."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Électrodes, quelle que soit la cellule",
+      "md": "- L'**anode** est l'électrode où a lieu l'**oxydation**.\n- La **cathode** est l'électrode où a lieu la **réduction**."
+    },
+    {
+      "type": "explain",
+      "title": "La pile Daniell",
+      "md": "Elle associe deux demi-piles reliées par un **pont salin** (qui ferme le circuit et maintient la neutralité des solutions) :\n\n- Zn plongeant dans Zn²⁺ ;\n- Cu plongeant dans Cu²⁺.\n\nSymbole : **Zn | Zn²⁺ // Cu²⁺ | Cu**.\n\n- **Anode (pôle −)** : Zn → Zn²⁺ + 2 e⁻ (oxydation).\n- **Cathode (pôle +)** : Cu²⁺ + 2 e⁻ → Cu (réduction).\n- **Bilan** : Zn + Cu²⁺ → Zn²⁺ + Cu.\n\nHors de la pile, les **électrons** circulent du pôle − vers le pôle +, et le **courant conventionnel** circule du pôle + vers le pôle −.",
+      "simpler": "Le zinc s'use et donne ses électrons ; le cuivre les reçoit et se dépose."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Potentiels standard et fem",
+      "md": "Plus le potentiel standard E° d'un couple est élevé, plus son oxydant est fort. Dans une pile, la **cathode** appartient au couple de plus grand E°. La force électromotrice standard est **E = E°(+) − E°(−)**.\n\nE°(Cu²⁺/Cu) = +0,34 V ; E°(Zn²⁺/Zn) = −0,76 V ; donc E = 0,34 − (−0,76) = **1,10 V**."
+    },
+    {
+      "type": "formula",
+      "label": "Quantité d'électricité",
+      "expr": "Q = I × t = n(e⁻) × F",
+      "md": "Q en coulombs, I en ampères, t en secondes ; F = 96 500 C/mol (constante de Faraday) : charge d'une mole d'électrons."
+    },
+    {
+      "type": "explain",
+      "title": "L'électrolyse",
+      "md": "Une **électrolyse** est une réaction **forcée** : un générateur impose le courant et provoque une réaction qui n'a pas lieu spontanément. L'anode est reliée au pôle **+** du générateur, la cathode au pôle **−**. L'oxydation reste à l'anode, la réduction à la cathode.\n\nExemple : dépôt de cuivre à la cathode, Cu²⁺ + 2 e⁻ → Cu."
+    },
+    {
+      "type": "example",
+      "title": "La pile Daniell",
+      "statement": "Une pile Daniell débite 0,10 A pendant 2,0 h. (M(Zn) = 65 g/mol, F = 96 500 C/mol.) Quelle masse de zinc est consommée ?",
+      "steps": [
+        "Q = I t = 0,10 × 7 200 = 720 C.",
+        "n(e⁻) = 720/96 500 = 7,46 × 10⁻³ mol.",
+        "Zn → Zn²⁺ + 2 e⁻ : n(Zn) = n(e⁻)/2 = 3,73 × 10⁻³ mol.",
+        "m = 3,73 × 10⁻³ × 65 ≈ 0,24 g."
+      ],
+      "result": "Environ 0,24 g de zinc."
+    },
+    {
+      "type": "example",
+      "title": "Dépôt de cuivre",
+      "statement": "On électrolyse du sulfate de cuivre avec I = 2,0 A pendant 30 min. Masse de cuivre déposée ? (M(Cu) = 63,5 g/mol)",
+      "steps": [
+        "t = 1 800 s ; Q = 2,0 × 1 800 = 3 600 C.",
+        "n(e⁻) = 3 600/96 500 = 0,0373 mol.",
+        "Cu²⁺ + 2 e⁻ → Cu : n(Cu) = 0,0373/2 = 0,01865 mol.",
+        "m = 0,01865 × 63,5 ≈ 1,18 g."
+      ],
+      "result": "Environ 1,2 g de cuivre."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une pile ou une électrolyse",
+      "steps": [
+        "Écrire les demi-équations des couples présents.",
+        "Identifier l'oxydation (anode) et la réduction (cathode).",
+        "Déterminer les pôles : pile, anode − ; électrolyse, anode +.",
+        "Écrire le bilan en égalant les électrons échangés.",
+        "Pour une masse : Q = It, puis n(e⁻), puis n de l'espèce avec la demi-équation."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans la pile Daniell, le pôle négatif est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L'électrode de zinc"
+          },
+          {
+            "id": "b",
+            "label": "L'électrode de cuivre",
+            "whyWrong": "Le cuivre est le pôle +, où a lieu la réduction."
+          },
+          {
+            "id": "c",
+            "label": "Le pont salin",
+            "whyWrong": "Le pont salin n'est pas une électrode."
+          }
+        ],
+        "answer": "a",
+        "hint": "Là où a lieu l'oxydation.",
+        "steps": [
+          "Zn s'oxyde : c'est l'anode, pôle −."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans une électrolyse, la cathode est reliée au pôle négatif du générateur.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Réduction à la cathode.",
+        "steps": [
+          "Les électrons arrivent par le pôle − du générateur."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "I = 0,5 A pendant 200 s. Quantité d'électricité en C ?",
+        "answer": "100",
+        "hint": "Q = I t.",
+        "steps": [
+          "0,5 × 200 = 100 C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Fem standard d'une pile dont les couples valent +0,80 V et +0,34 V, en V ?",
+        "answer": "0.46",
+        "hint": "E = E°(+) − E°(−).",
+        "steps": [
+          "0,80 − 0,34 = 0,46 V."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que l'anode est toujours le pôle positif.",
+      "why": "Dans une pile, l'anode est le pôle négatif ; dans l'électrolyse, c'est le pôle positif.",
+      "right": "L'anode est définie par l'oxydation."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le facteur 2 pour les ions Cu²⁺ : n(Cu) = n(e⁻).",
+      "why": "Il faut 2 électrons pour un atome de cuivre.",
+      "right": "n(Cu) = n(e⁻)/2."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien de moles d'électrons sont échangées pour Q = 9 650 C ?",
+        "answer": "0.1",
+        "hint": "n = Q/F.",
+        "steps": [
+          "9 650/96 500 = 0,1 mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Argenture : Ag⁺ + e⁻ → Ag, I = 1,0 A pendant 965 s, M(Ag) = 108 g/mol. Masse déposée en g ?",
+        "answer": "1.08",
+        "hint": "n(Ag) = n(e⁻).",
+        "steps": [
+          "Q = 965 C, n(e⁻) = 0,010 mol.",
+          "m = 0,010 × 108 = 1,08 g."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une pile s'arrête de débiter au bout d'un certain temps.",
+      "model": "La réaction consomme le réducteur (le zinc) et l'oxydant (les ions cuivre II). Quand un des deux réactifs est épuisé ou quand l'équilibre est atteint, il n'y a plus de transfert d'électrons : la fem tombe à zéro et la pile est « usée ».",
+      "checklist": [
+        "J'ai parlé des réactifs consommés",
+        "J'ai relié le courant au transfert d'électrons",
+        "J'ai conclu que la pile est usée quand la fem est nulle"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La pile zinc – cuivre",
+      "situation": "Une pile Zn | Zn²⁺ // Cu²⁺ | Cu débite 0,10 A pendant 2,0 h. E°(Cu²⁺/Cu) = 0,34 V, E°(Zn²⁺/Zn) = −0,76 V ; M(Zn) = 65 g/mol ; F = 96 500 C/mol.",
+      "tasks": [
+        {
+          "prompt": "Détermine les pôles, les demi-équations et le bilan.",
+          "points": 3,
+          "answer": "Pôle − (anode) : Zn → Zn²⁺ + 2 e⁻. Pôle + (cathode) : Cu²⁺ + 2 e⁻ → Cu. Bilan : **Zn + Cu²⁺ → Zn²⁺ + Cu**."
+        },
+        {
+          "prompt": "Calcule la fem de la pile.",
+          "points": 1,
+          "answer": "E = 0,34 − (−0,76) = **1,10 V**."
+        },
+        {
+          "prompt": "Calcule la quantité d'électricité débitée.",
+          "points": 1,
+          "answer": "Q = 0,10 × 7 200 = **720 C**."
+        },
+        {
+          "prompt": "Calcule la masse de zinc consommée.",
+          "points": 2,
+          "answer": "n(Zn) = 720/(2 × 96 500) = 3,73 × 10⁻³ mol ; m ≈ **0,24 g**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Oxydation à l'anode, réduction à la cathode.",
+        "Pile : anode pôle −, cathode pôle + ; E = E°(+) − E°(−).",
+        "Électrons : de − vers + à l'extérieur ; courant : de + vers −.",
+        "Électrolyse : réaction forcée ; anode reliée au pôle +.",
+        "Q = I t = n(e⁻) F, avec F = 96 500 C/mol."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Anode",
+          "back": "Électrode où a lieu l'oxydation."
+        },
+        {
+          "front": "Fem d'une pile",
+          "back": "E = E°(cathode) − E°(anode)."
+        },
+        {
+          "front": "Constante de Faraday",
+          "back": "F = 96 500 C/mol."
+        },
+        {
+          "front": "Rôle du pont salin",
+          "back": "Fermer le circuit ionique et maintenir la neutralité."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Q = 3 600 C avec I = 2 A. Durée en s ?",
+          "answer": "1800",
+          "hint": "t = Q/I.",
+          "steps": [
+            "1 800 s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Dans la pile Daniell, le courant conventionnel circule dans le circuit extérieur :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Du cuivre vers le zinc"
+            },
+            {
+              "id": "b",
+              "label": "Du zinc vers le cuivre",
+              "whyWrong": "C'est le sens de déplacement des électrons, pas celui du courant conventionnel."
+            },
+            {
+              "id": "c",
+              "label": "Il ne circule pas",
+              "whyWrong": "La pile débite."
+            }
+          ],
+          "answer": "a",
+          "hint": "Courant : de + vers −.",
+          "steps": [
+            "Du pôle + (Cu) vers le pôle − (Zn)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Cu²⁺ + 2 e⁻ → Cu. n(e⁻) = 0,20 mol, M(Cu) = 63,5 g/mol. Masse déposée en g ?",
+          "answer": "6.35",
+          "hint": "n(Cu) = 0,10 mol.",
+          "steps": [
+            "0,10 × 63,5 = 6,35 g."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : plus E° est grand, plus l'oxydant du couple est fort.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Définition.",
+          "steps": [
+            "C'est la définition du classement des potentiels."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une électrolyse de 20 min avec 0,50 A dépose combien de mol de Cu ? (F = 96 500 ; réponse en millimoles)",
+          "answer": "3.1",
+          "tolerance": 0.02,
+          "hint": "Q puis n(e⁻), puis divise par 2.",
+          "steps": [
+            "Q = 600 C ; n(e⁻) = 6,22 mmol ; n(Cu) ≈ 3,1 mmol."
+          ]
+        }
+      ]
+    }
+  ]
+}

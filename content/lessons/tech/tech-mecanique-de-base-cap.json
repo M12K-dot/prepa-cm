@@ -1,0 +1,310 @@
+{
+  "slug": "tech-mecanique-de-base-cap",
+  "locale": "fr",
+  "topicCode": "TE.PHY.MECA",
+  "title": "Masse, poids, masse volumique, pression (CAP)",
+  "subject": "PHY",
+  "exams": [
+    "CAP"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP"
+  ],
+  "chapter": "Physique : mécanique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer vitesse, poids et pression",
+    "Appliquer le moment d'une force",
+    "Résoudre un équilibre de levier"
+  ],
+  "competences": [
+    "Maîtriser : Masse, poids, masse volumique, pression (CAP)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.PHY.MECA"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Rouler, soulever, appuyer : la **mécanique** explique ces gestes avec des forces. Quatre formules suffisent au CAP. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Mouvement et forces",
+      "md": "**Vitesse v = d / t** (m/s ; 1 m/s = 3,6 km/h). **Poids P = m × g** avec g ≈ 10 N/kg (la masse en kg, le poids en newtons). **Pression p = F / S** (en pascals : 1 Pa = 1 N/m²). Une grande force sur une petite surface donne une grande pression : un clou s'enfonce par sa pointe. Une force peut **déformer** ou **mettre en mouvement** un objet."
+    },
+    {
+      "type": "explain",
+      "title": "Moment et levier",
+      "md": "Le **moment d'une force** par rapport à un axe est **M = F × d** (en N·m), où d est la distance perpendiculaire à l'axe. Un levier est en **équilibre** quand les moments se compensent : **F₁ × d₁ = F₂ × d₂**. Exemple : une charge de 300 N à 0,5 m du pivot est équilibrée à 1,5 m par une force de 100 N. Le levier démultiplie l'effort, mais on parcourt une distance plus grande."
+    },
+    {
+      "type": "example",
+      "title": "Poids",
+      "statement": "Un sac de ciment de 50 kg, g = 10 N/kg.",
+      "steps": [
+        "P = 50 × 10."
+      ],
+      "result": "Poids = 500 N."
+    },
+    {
+      "type": "example",
+      "title": "Levier",
+      "statement": "Charge de 300 N à 0,5 m du pivot ; force F à 1,5 m.",
+      "steps": [
+        "300 × 0,5 = F × 1,5.",
+        "F = 150/1,5."
+      ],
+      "result": "F = 100 N."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Poids (N) d'un sac de 50 kg (g = 10 N/kg) :",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "50 × 10.",
+        "steps": [
+          "50 × 10. Résultat : 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Vitesse (m/s) : 100 m en 20 s.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "100/20.",
+        "steps": [
+          "100/20. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Vitesse (km/h) de 10 m/s :",
+        "answer": "36",
+        "tolerance": 0,
+        "hint": "× 3,6.",
+        "steps": [
+          "× 3,6. Résultat : 36."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Pression (Pa) : force 500 N sur 0,25 m².",
+        "answer": "2000",
+        "tolerance": 0,
+        "hint": "500/0,25.",
+        "steps": [
+          "500/0,25. Résultat : 2000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Moment (N·m) : force 200 N à 0,5 m.",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "200 × 0,5.",
+        "steps": [
+          "200 × 0,5. Résultat : 100."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre masse et poids.",
+      "why": "La masse se mesure en kg ; le poids est une force en newtons.",
+      "right": "P = m × g."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Soulever une charge",
+      "situation": "Un ouvrier utilise un levier pour soulever une pierre de 600 N située à 0,4 m du pivot. Il appuie à 1,2 m du pivot.",
+      "tasks": [
+        {
+          "prompt": "Calcule le moment de la pierre.",
+          "points": 2,
+          "hint": "600 × 0,4.",
+          "answer": "240 N·m."
+        },
+        {
+          "prompt": "Quelle force minimale doit-il appliquer ?",
+          "points": 3,
+          "hint": "240/1,2.",
+          "answer": "200 N."
+        },
+        {
+          "prompt": "Quelle masse correspond à cette force (g = 10) ?",
+          "points": 2,
+          "hint": "200/10.",
+          "answer": "20 kg."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "v = d/t.",
+        "P = m g.",
+        "p = F/S.",
+        "M = F d.",
+        "Levier : moments égaux."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vitesse",
+          "back": "d/t."
+        },
+        {
+          "front": "Poids",
+          "back": "m × g."
+        },
+        {
+          "front": "Pression",
+          "back": "F/S."
+        },
+        {
+          "front": "Moment",
+          "back": "F × d."
+        },
+        {
+          "front": "Équilibre",
+          "back": "F₁d₁ = F₂d₂."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Force (N) pour équilibrer 300 N à 0,5 m avec un bras de 1,5 m :",
+          "answer": "100",
+          "tolerance": 0,
+          "hint": "150/1,5.",
+          "steps": [
+            "150/1,5. Résultat : 100."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Distance (m) : 15 m/s pendant 8 s.",
+          "answer": "120",
+          "tolerance": 0,
+          "hint": "v × t.",
+          "steps": [
+            "v × t. Résultat : 120."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Masse (kg) d'un objet de poids 800 N (g = 10) :",
+          "answer": "80",
+          "tolerance": 0,
+          "hint": "P/g.",
+          "steps": [
+            "P/g. Résultat : 80."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'unité de la force est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le joule",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le newton"
+            },
+            {
+              "id": "c",
+              "label": "le watt",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "N.",
+          "steps": [
+            "La bonne réponse est : le newton."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pour réduire la pression d'un objet, on :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "diminue la surface",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "augmente la force seule",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "augmente la surface d'appui"
+            }
+          ],
+          "answer": "c",
+          "hint": "p = F/S.",
+          "steps": [
+            "La bonne réponse est : augmente la surface d'appui."
+          ]
+        }
+      ]
+    }
+  ]
+}

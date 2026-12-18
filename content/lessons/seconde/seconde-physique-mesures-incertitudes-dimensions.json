@@ -1,0 +1,406 @@
+{
+  "slug": "seconde-physique-mesures-incertitudes-dimensions",
+  "locale": "fr",
+  "topicCode": "PF.PHY.MESURES",
+  "title": "Mesures, incertitudes et analyse dimensionnelle",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Mesures et incertitudes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Exprimer un résultat avec les chiffres significatifs corrects",
+    "Calculer une incertitude absolue et relative",
+    "Vérifier l'homogénéité d'une formule par les dimensions"
+  ],
+  "competences": [
+    "Écrire un résultat de mesure avec son incertitude et juger de la compatibilité de deux mesures"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.MESURES"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un élève de Ngaoundéré mesure la durée de dix oscillations d'un pendule : 15,8 s. Une autre élève trouve 15,7 s. Qui a raison ? Aucune mesure n'est parfaitement exacte : il faut savoir **écrire le résultat avec sa précision**."
+    },
+    {
+      "type": "definition",
+      "term": "Grandeur, unité, SI",
+      "md": "Une **grandeur** physique se mesure avec une **unité**. Le Système international (SI) a sept unités de base, dont le mètre (m), le kilogramme (kg), la seconde (s), l'ampère (A), le kelvin (K) et la mole (mol). Les autres unités (newton, joule, volt) sont dérivées."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Chiffres significatifs",
+      "md": "- Les chiffres significatifs sont tous les chiffres d'un nombre **sauf les zéros placés au début**. 0,0420 a 3 chiffres significatifs.\n- **Multiplication et division** : le résultat a autant de chiffres significatifs que la donnée qui en a le moins.\n- **Addition et soustraction** : le résultat garde autant de décimales que la donnée qui en a le moins.\n- L'écriture scientifique rend le nombre exact : 1,20 × 10² a 3 chiffres significatifs."
+    },
+    {
+      "type": "definition",
+      "term": "Incertitude",
+      "md": "L'**incertitude absolue** Δx d'une mesure x est la marge d'erreur estimée, dans l'unité de x. L'**incertitude relative** est Δx/x, souvent donnée en pourcentage. Le résultat s'écrit **x = x₀ ± Δx** : la valeur vraie est dans [x₀ − Δx ; x₀ + Δx]."
+    },
+    {
+      "type": "explain",
+      "title": "Incertitude de lecture et mesures répétées",
+      "md": "Pour un instrument gradué, on estime l'incertitude de lecture à **une demi-graduation** ou à une graduation selon l'instrument. Pour mesurer une petite durée, on mesure N périodes et on divise : l'incertitude est elle aussi divisée par N.\n\nEx. : 10 oscillations durent 15,8 s ± 0,1 s, donc T = 1,58 s ± 0,01 s.",
+      "simpler": "Mesurer plusieurs oscillations réduit l'erreur sur une seule."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Compatibilité de deux mesures",
+      "md": "Deux résultats x₁ ± Δx₁ et x₂ ± Δx₂ sont **compatibles** si leurs intervalles [x − Δx ; x + Δx] se **chevauchent**."
+    },
+    {
+      "type": "explain",
+      "title": "L'analyse dimensionnelle",
+      "md": "La **dimension** d'une grandeur exprime sa nature : L (longueur), M (masse), T (temps). Une formule est **homogène** si les deux membres ont la même dimension, et on ne peut additionner que des grandeurs de même dimension.\n\nExemples : [vitesse] = L·T⁻¹ ; [accélération] = L·T⁻² ; [force] = M·L·T⁻².",
+      "simpler": "On ne peut pas additionner des mètres et des secondes, tout comme on n'additionne pas des mangues et des litres."
+    },
+    {
+      "type": "example",
+      "title": "Chiffres significatifs",
+      "statement": "Un rectangle de 12,5 cm sur 3,2 cm. Donne son aire.",
+      "steps": [
+        "12,5 × 3,2 = 40,0.",
+        "3,2 a 2 chiffres significatifs, le moins précis.",
+        "On écrit A ≈ 40 cm²."
+      ],
+      "result": "A ≈ 40 cm² (2 chiffres significatifs)."
+    },
+    {
+      "type": "example",
+      "title": "Homogénéité",
+      "statement": "La formule d = ½ g t² est-elle homogène ? (g est une accélération)",
+      "steps": [
+        "[g t²] = L·T⁻² × T² = L.",
+        "d est une longueur : dimension L.",
+        "Les deux membres ont la même dimension."
+      ],
+      "result": "Oui, la formule est homogène."
+    },
+    {
+      "type": "method",
+      "title": "Écrire un résultat de mesure",
+      "steps": [
+        "Relever la valeur et estimer l'incertitude absolue.",
+        "Arrondir l'incertitude à 1 chiffre significatif.",
+        "Arrondir la valeur à la même décimale.",
+        "Écrire x = x₀ ± Δx avec l'unité, et calculer Δx/x si besoin."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Combien de chiffres significatifs dans 0,0420 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3"
+          },
+          {
+            "id": "b",
+            "label": "4",
+            "whyWrong": "Les zéros du début ne comptent pas."
+          },
+          {
+            "id": "c",
+            "label": "2",
+            "whyWrong": "Le zéro final après le 2 compte."
+          }
+        ],
+        "answer": "a",
+        "hint": "Zéros au début : non significatifs.",
+        "steps": [
+          "4, 2 et 0 : 3 chiffres."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 5,0 m et 5,00 m expriment la même précision.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compte les chiffres significatifs.",
+        "steps": [
+          "5,0 a 2 chiffres significatifs, 5,00 en a 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "L = 25,0 cm ± 0,1 cm. Incertitude relative en % ?",
+        "answer": "0.4",
+        "hint": "Δx/x.",
+        "steps": [
+          "0,1/25,0 = 0,004 = 0,4 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On mesure 20 oscillations en 32,4 s. Période en s ?",
+        "answer": "1.62",
+        "hint": "Divise par 20.",
+        "steps": [
+          "32,4/20 = 1,62 s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire 12,5 × 3,2 = 40,00.",
+      "why": "Le résultat ne peut pas être plus précis que la donnée la moins précise.",
+      "right": "A ≈ 40 cm²."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner une longueur et une durée pour « gagner du temps ».",
+      "why": "Les dimensions L et T sont différentes.",
+      "right": "Une somme n'a de sens que pour deux grandeurs de même dimension."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Les mesures 1,58 ± 0,01 s et 1,57 ± 0,02 s sont-elles compatibles ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Oui"
+          },
+          {
+            "id": "b",
+            "label": "Non",
+            "whyWrong": "Les intervalles [1,57 ; 1,59] et [1,55 ; 1,59] se chevauchent."
+          },
+          {
+            "id": "c",
+            "label": "On ne peut pas savoir",
+            "whyWrong": "La règle de compatibilité permet de conclure."
+          }
+        ],
+        "answer": "a",
+        "hint": "Compare les intervalles.",
+        "steps": [
+          "[1,57 ; 1,59] et [1,55 ; 1,59] ont une partie commune."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "La formule v = √(2 g h) donne-t-elle bien une vitesse ? Donne l'exposant de T dans la dimension de v.",
+        "answer": "-1",
+        "hint": "[g h] = L²·T⁻².",
+        "steps": [
+          "√(L²·T⁻²) = L·T⁻¹ : exposant −1."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi on mesure dix périodes plutôt qu'une seule pour trouver la période d'un pendule.",
+      "model": "Le déclenchement et l'arrêt du chronomètre donnent une erreur d'environ 0,1 s quelle que soit la durée. Si on mesure 10 périodes, cette erreur est répartie sur 10 : l'incertitude sur une période est divisée par 10 et la mesure devient plus précise.",
+      "checklist": [
+        "J'ai parlé de l'erreur de chronométrage",
+        "J'ai dit que l'erreur est divisée par le nombre de périodes",
+        "J'ai conclu que la mesure est plus précise"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le pendule de l'atelier",
+      "situation": "On mesure la durée de 10 oscillations d'un pendule : 15,8 s avec une incertitude de ±0,1 s.",
+      "tasks": [
+        {
+          "prompt": "Calcule la période T et son incertitude ΔT.",
+          "points": 2,
+          "answer": "T = 15,8/10 = **1,58 s** ; ΔT = 0,1/10 = **0,01 s**."
+        },
+        {
+          "prompt": "Écris le résultat sous la forme T = T₀ ± ΔT.",
+          "points": 1,
+          "answer": "**T = (1,58 ± 0,01) s**."
+        },
+        {
+          "prompt": "Calcule l'incertitude relative en pourcentage.",
+          "points": 1,
+          "answer": "0,01/1,58 ≈ **0,6 %**."
+        },
+        {
+          "prompt": "Une autre élève trouve T = 1,56 ± 0,02 s. Les deux résultats sont-ils compatibles ?",
+          "points": 2,
+          "answer": "[1,57 ; 1,59] et [1,54 ; 1,58] se chevauchent : **oui**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Chiffres significatifs : on ne compte pas les zéros du début.",
+        "Produit : minimum de chiffres significatifs ; somme : minimum de décimales.",
+        "x = x₀ ± Δx ; incertitude relative = Δx/x.",
+        "Deux résultats sont compatibles si leurs intervalles se chevauchent.",
+        "Une formule physique est homogène si les dimensions des deux membres sont égales."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Dimension d'une vitesse",
+          "back": "L·T⁻¹."
+        },
+        {
+          "front": "Incertitude relative",
+          "back": "Δx/x."
+        },
+        {
+          "front": "0,0420 : chiffres significatifs",
+          "back": "3."
+        },
+        {
+          "front": "Compatibilité",
+          "back": "Les intervalles se chevauchent."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "3,50 × 10² a combien de chiffres significatifs ?",
+          "answer": "3",
+          "hint": "Compte 3, 5 et 0.",
+          "steps": [
+            "3 chiffres."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "L = 40 cm ± 2 cm. Incertitude relative en % ?",
+          "answer": "5",
+          "hint": "2/40.",
+          "steps": [
+            "0,05 = 5 %."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la dimension de l'accélération ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L·T⁻²"
+            },
+            {
+              "id": "b",
+              "label": "L·T⁻¹",
+              "whyWrong": "C'est la vitesse."
+            },
+            {
+              "id": "c",
+              "label": "L·T²",
+              "whyWrong": "L'exposant du temps est négatif."
+            }
+          ],
+          "answer": "a",
+          "hint": "Vitesse par temps.",
+          "steps": [
+            "L·T⁻¹ divisé par T donne L·T⁻²."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : 2,3 + 1,25 s'écrit 3,6 (au dixième près).",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Addition : décimales du moins précis.",
+          "steps": [
+            "3,55 arrondi à une décimale donne 3,6."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Force = masse × accélération : exposant de T dans la dimension d'une force ?",
+          "answer": "-2",
+          "hint": "M·L·T⁻².",
+          "steps": [
+            "−2."
+          ]
+        }
+      ]
+    }
+  ]
+}

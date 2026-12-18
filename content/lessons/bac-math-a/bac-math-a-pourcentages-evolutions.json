@@ -1,0 +1,531 @@
+{
+  "slug": "bac-math-a-pourcentages-evolutions",
+  "locale": "fr",
+  "topicCode": "FM.A_POURCENT",
+  "title": "Pourcentages, taux d'évolution et coefficient multiplicateur",
+  "subject": "MATH",
+  "exams": [
+    "PROBATOIRE_A",
+    "BAC_A"
+  ],
+  "level": "Première et Terminale",
+  "series": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "ABI"
+  ],
+  "chapter": "Pourcentages et évolutions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Calculer une hausse ou une baisse en pourcentage à l'aide du coefficient multiplicateur",
+    "Calculer le taux d'évolution entre une valeur de départ et une valeur d'arrivée",
+    "Enchaîner des évolutions successives et trouver le taux réciproque",
+    "Lire et calculer un indice base 100"
+  ],
+  "competences": [
+    "Résoudre des problèmes de prix, de salaires et de taxes (TVA) en FCFA",
+    "Éviter le piège de l'addition des pourcentages successifs"
+  ],
+  "prerequisites": [
+    "CX.MATH.PROPORTION"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-A.POURC.1",
+    "BAC-MATH-A.POURC.2"
+  ],
+  "sources": [
+    "bac-math-a-cameroon-tribune-series-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché Mokolo de Yaoundé, la commerçante annonce : « Le sac de riz a pris 15 % ! ». À la radio, on apprend que le prix du transport a augmenté puis baissé. Comprendre les pourcentages, c'est savoir **vérifier soi-même** ce qu'on te dit sur les prix, les salaires et les taxes.\n\nDans cette leçon, un seul outil fait presque tout le travail : le **coefficient multiplicateur**."
+    },
+    {
+      "type": "explain",
+      "title": "Prendre un pourcentage d'une quantité",
+      "md": "Prendre t % d'une quantité, c'est la multiplier par t/100.\n\n- 15 % de 18 000 FCFA = 18 000 × 15/100 = 2 700 FCFA.\n- 8 % de 150 000 FCFA = 150 000 × 0,08 = 12 000 FCFA.\n\nLe mot **« de »** se traduit par une multiplication.",
+      "simpler": "1 % d'une somme, c'est cette somme divisée par 100. Ensuite, on multiplie par le nombre de pour-cent voulu. 1 % de 18 000 vaut 180, donc 15 % vaut 15 × 180 = 2 700.",
+      "more": "On peut écrire un pourcentage sous trois formes équivalentes : 15 %, 15/100 et 0,15. Pour les calculs, la forme décimale est la plus rapide."
+    },
+    {
+      "type": "lab",
+      "title": "Évolutions successives au même taux",
+      "caption": "Augmenter n fois de t % revient à multiplier par (1 + t/100)ⁿ, pas à ajouter n × t %.",
+      "params": [
+        {
+          "name": "V",
+          "label": "valeur de départ",
+          "min": 1000,
+          "max": 100000,
+          "step": 1000,
+          "value": 50000,
+          "unit": "FCFA"
+        },
+        {
+          "name": "t",
+          "label": "taux t",
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "name": "n",
+          "label": "nombre d'évolutions",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "value": 3
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 200000,
+        "curves": [
+          {
+            "expr": "V*(1+t/100)^x"
+          }
+        ],
+        "xLabel": "n",
+        "yLabel": "valeur"
+      },
+      "outputs": [
+        {
+          "label": "Valeur finale",
+          "expr": "V*(1+t/100)^n",
+          "digits": 0,
+          "unit": "FCFA"
+        },
+        {
+          "label": "Évolution globale",
+          "expr": "((1+t/100)^n-1)*100",
+          "digits": 1,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Coefficient multiplicateur",
+      "md": "Augmenter une quantité de t %, c'est la multiplier par **CM = 1 + t/100**.\n\nDiminuer une quantité de t %, c'est la multiplier par **CM = 1 − t/100**.\n\nExemples : une hausse de 15 % correspond à CM = 1,15 ; une baisse de 20 % correspond à CM = 0,80."
+    },
+    {
+      "type": "formula",
+      "label": "Valeur finale",
+      "expr": "Valeur finale = Valeur initiale × CM",
+      "md": "Si CM > 1, c'est une hausse ; si CM < 1, c'est une baisse ; si CM = 1, rien ne change."
+    },
+    {
+      "type": "example",
+      "title": "Hausse du prix d'un sac de riz",
+      "statement": "À Douala, un sac de riz de 25 kg coûte 18 000 FCFA. Son prix augmente de 15 %. Quel est le nouveau prix ?",
+      "steps": [
+        "Hausse de 15 % : CM = 1 + 0,15 = 1,15.",
+        "Nouveau prix = 18 000 × 1,15.",
+        "18 000 × 1,15 = 18 000 + 2 700 = 20 700."
+      ],
+      "result": "Le sac coûte désormais 20 700 FCFA."
+    },
+    {
+      "type": "explain",
+      "title": "Calculer un taux d'évolution",
+      "md": "Quand on connaît la valeur de départ V₀ et la valeur d'arrivée V₁, le **taux d'évolution** est :\n\n- t = (V₁ − V₀) / V₀\n\nOn multiplie ensuite par 100 pour l'exprimer en pourcentage. Un taux positif est une hausse, un taux négatif est une baisse.\n\nOn a aussi CM = V₁ / V₀ et t = CM − 1.",
+      "simpler": "On regarde de combien la valeur a bougé (V₁ − V₀), puis on compare ce changement à la valeur de **départ**. On divise toujours par la valeur de départ.",
+      "more": "Le taux d'évolution n'a pas d'unité : il compare deux grandeurs de même nature. Un prix qui passe de 300 à 350 FCFA et un salaire qui passe de 300 000 à 350 000 FCFA ont le même taux d'évolution, environ 16,67 %."
+    },
+    {
+      "type": "formula",
+      "label": "Taux d'évolution",
+      "expr": "t = (V₁ − V₀) / V₀ = V₁ / V₀ − 1"
+    },
+    {
+      "type": "example",
+      "title": "Hausse du ticket de bus",
+      "statement": "Un ticket de bus urbain passe de 300 FCFA à 350 FCFA. Calcule le taux d'évolution, arrondi à 0,01 %.",
+      "steps": [
+        "V₀ = 300 et V₁ = 350.",
+        "t = (350 − 300) / 300 = 50 / 300.",
+        "50 / 300 ≈ 0,16667, soit environ 16,67 %."
+      ],
+      "result": "Le prix du ticket a augmenté d'environ 16,67 %."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Évolutions successives",
+      "md": "Si une quantité subit plusieurs évolutions de coefficients CM₁, CM₂, …, le coefficient global est le **produit** :\n\n- CM global = CM₁ × CM₂ × …\n\nOn n'additionne **jamais** les pourcentages successifs."
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi on multiplie les coefficients",
+      "md": "Partons d'une valeur V. Après la première évolution, on obtient V × CM₁. La deuxième évolution s'applique à cette **nouvelle** valeur : on obtient (V × CM₁) × CM₂ = V × (CM₁ × CM₂). Le passage direct de V à la valeur finale se fait donc avec le coefficient CM₁ × CM₂."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Taux réciproque",
+      "md": "Pour annuler une évolution de coefficient CM, il faut une évolution de coefficient **1 / CM**.\n\nExemple : après une hausse de 25 % (CM = 1,25), il faut un coefficient 1 / 1,25 = 0,8, soit une **baisse de 20 %**, pour revenir au prix de départ."
+    },
+    {
+      "type": "method",
+      "title": "Traiter un problème d'évolutions",
+      "steps": [
+        "Traduis chaque hausse ou baisse en coefficient multiplicateur.",
+        "Multiplie les coefficients pour obtenir le coefficient global.",
+        "Calcule le taux global : t = CM global − 1, puis multiplie par 100.",
+        "Interprète le signe : positif = hausse, négatif = baisse."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une hausse puis une baisse de 10 %",
+      "statement": "Un pagne coûte 10 000 FCFA. Son prix augmente de 10 %, puis baisse de 10 %. Revient-il à 10 000 FCFA ?",
+      "steps": [
+        "CM₁ = 1,10 et CM₂ = 0,90.",
+        "CM global = 1,10 × 0,90 = 0,99.",
+        "Prix final = 10 000 × 0,99 = 9 900 FCFA.",
+        "t = 0,99 − 1 = −0,01, soit une baisse de 1 %."
+      ],
+      "result": "Non : le pagne coûte 9 900 FCFA, soit 1 % de moins qu'au départ."
+    },
+    {
+      "type": "definition",
+      "term": "Indice base 100",
+      "md": "On choisit une année de référence où l'indice vaut 100. L'indice d'une autre année est : **I = 100 × V / V_réf**. Un indice de 130 signifie une hausse de 30 % par rapport à l'année de référence."
+    },
+    {
+      "type": "example",
+      "title": "Indice du prix du savon",
+      "statement": "Un morceau de savon coûtait 500 FCFA en 2020 et 650 FCFA en 2024. Calcule l'indice de 2024, base 100 en 2020.",
+      "steps": [
+        "I = 100 × 650 / 500.",
+        "650 / 500 = 1,3.",
+        "I = 130."
+      ],
+      "result": "L'indice vaut 130 : le prix a augmenté de 30 % entre 2020 et 2024.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est le coefficient multiplicateur associé à une baisse de 12 % ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1,12",
+            "whyWrong": "1,12 correspond à une hausse de 12 %."
+          },
+          {
+            "id": "b",
+            "label": "0,88"
+          },
+          {
+            "id": "c",
+            "label": "0,12",
+            "whyWrong": "Multiplier par 0,12 donne 12 % de la quantité, pas la quantité diminuée de 12 %."
+          }
+        ],
+        "answer": "b",
+        "hint": "Pour une baisse de t %, CM = 1 − t/100.",
+        "steps": [
+          "CM = 1 − 12/100 = 1 − 0,12 = 0,88."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Le salaire de Mme Ngo Bayiha est de 150 000 FCFA. Il augmente de 8 %. Quel est son nouveau salaire, en FCFA ?",
+        "answer": "162000",
+        "hint": "Multiplie par le coefficient 1,08.",
+        "steps": [
+          "CM = 1 + 0,08 = 1,08.",
+          "150 000 × 1,08 = 162 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Le prix d'un régime de plantain passe de 2 500 FCFA à 2 000 FCFA. Donne le taux d'évolution en pourcentage (nombre négatif pour une baisse).",
+        "answer": "-20",
+        "hint": "t = (V₁ − V₀) / V₀, puis multiplie par 100.",
+        "steps": [
+          "t = (2 000 − 2 500) / 2 500 = −500 / 2 500 = −0,2.",
+          "−0,2 × 100 = −20 : c'est une baisse de 20 %."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Une hausse de 30 % suivie d'une baisse de 10 % donne une hausse de 20 %.",
+      "why": "La baisse de 10 % s'applique au prix déjà augmenté, pas au prix de départ. Les pourcentages ne s'additionnent pas : on multiplie les coefficients.",
+      "right": "CM global = 1,30 × 0,90 = 1,17 : c'est une hausse de 17 %."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour calculer un taux d'évolution, on divise par la valeur d'arrivée.",
+      "why": "Le taux d'évolution compare le changement à la valeur de départ. Diviser par la valeur d'arrivée donne un autre nombre.",
+      "right": "t = (V₁ − V₀) / V₀ : on divise toujours par la valeur de départ V₀."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Le prix d'un litre d'huile augmente de 30 %, puis baisse de 10 %. Le coefficient multiplicateur global est [1] ; le prix a donc augmenté de [2] %.",
+        "answer": "[\"1.17\",\"17\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "1.17"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "17"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Multiplie 1,30 par 0,90.",
+        "steps": [
+          "CM₁ = 1,30 et CM₂ = 0,90.",
+          "CM global = 1,30 × 0,90 = 1,17.",
+          "t = 1,17 − 1 = 0,17, soit une hausse de 17 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Après une hausse de 60 %, de quel pourcentage le prix doit-il baisser pour revenir à sa valeur de départ ? Donne le nombre (sans le signe %).",
+        "answer": "37.5",
+        "hint": "Cherche le coefficient réciproque 1 / 1,6.",
+        "steps": [
+          "CM de la hausse : 1,6.",
+          "Coefficient réciproque : 1 / 1,6 = 0,625.",
+          "0,625 = 1 − 0,375 : c'est une baisse de 37,5 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un prix qui augmente de 20 % puis baisse de 20 % revient à sa valeur de départ.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Calcule 1,2 × 0,8.",
+        "steps": [
+          "CM global = 1,2 × 0,8 = 0,96.",
+          "Le prix final vaut 96 % du prix de départ : il a baissé de 4 %."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "t % de Q = Q × t/100.",
+        "Hausse de t % : CM = 1 + t/100 ; baisse de t % : CM = 1 − t/100.",
+        "Taux d'évolution : t = (V₁ − V₀) / V₀, on divise par la valeur de départ.",
+        "Évolutions successives : on multiplie les coefficients, on n'additionne pas les pourcentages.",
+        "Taux réciproque : coefficient 1 / CM.",
+        "Indice base 100 : I = 100 × V / V_réf."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "CM d'une hausse de 15 %",
+          "back": "1,15"
+        },
+        {
+          "front": "CM d'une baisse de 20 %",
+          "back": "0,80"
+        },
+        {
+          "front": "Formule du taux d'évolution",
+          "back": "t = (V₁ − V₀) / V₀"
+        },
+        {
+          "front": "Coefficient global de deux évolutions",
+          "back": "Le produit CM₁ × CM₂"
+        },
+        {
+          "front": "Baisse qui annule une hausse de 25 %",
+          "back": "1 / 1,25 = 0,8 : une baisse de 20 %"
+        },
+        {
+          "front": "Indice 130 en base 100",
+          "back": "Hausse de 30 % par rapport à l'année de référence"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule 15 % de 40 000 FCFA.",
+          "answer": "6000",
+          "hint": "Multiplie 40 000 par 0,15.",
+          "steps": [
+            "40 000 × 0,15 = 6 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Au Cameroun, la TVA (avec centimes additionnels) est de 19,25 %. Un article coûte 10 000 FCFA hors taxe. Quel est son prix toutes taxes comprises (TTC) ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "11 925 FCFA"
+            },
+            {
+              "id": "b",
+              "label": "1 925 FCFA",
+              "whyWrong": "C'est seulement le montant de la taxe, pas le prix TTC."
+            },
+            {
+              "id": "c",
+              "label": "8 075 FCFA",
+              "whyWrong": "Tu as retiré la taxe au lieu de l'ajouter."
+            }
+          ],
+          "answer": "a",
+          "hint": "Prix TTC = prix HT × 1,1925.",
+          "steps": [
+            "CM = 1 + 0,1925 = 1,1925.",
+            "10 000 × 1,1925 = 11 925 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Avec une TVA de 19,25 %, un téléphone coûte 23 850 FCFA TTC. Quel est son prix hors taxe, en FCFA ?",
+          "answer": "20000",
+          "hint": "On remonte au prix de départ en divisant par le coefficient.",
+          "steps": [
+            "Prix TTC = Prix HT × 1,1925.",
+            "Prix HT = 23 850 / 1,1925 = 20 000 FCFA.",
+            "Vérification : 20 000 × 1,1925 = 23 850."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque coefficient multiplicateur à l'évolution correspondante.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "1,05"
+              },
+              {
+                "id": "2",
+                "label": "0,95"
+              },
+              {
+                "id": "3",
+                "label": "1,5"
+              },
+              {
+                "id": "4",
+                "label": "0,5"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Baisse de 50 %"
+              },
+              {
+                "id": "b",
+                "label": "Hausse de 5 %"
+              },
+              {
+                "id": "c",
+                "label": "Hausse de 50 %"
+              },
+              {
+                "id": "d",
+                "label": "Baisse de 5 %"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"d\",\"3\":\"c\",\"4\":\"a\"}",
+          "hint": "t = CM − 1.",
+          "steps": [
+            "1,05 − 1 = 0,05 : hausse de 5 %.",
+            "0,95 − 1 = −0,05 : baisse de 5 %.",
+            "1,5 − 1 = 0,5 : hausse de 50 %.",
+            "0,5 − 1 = −0,5 : baisse de 50 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un village de l'Ouest compte 5 000 habitants. Sa population augmente de 10 % chaque année. Combien d'habitants compte-t-il au bout de 2 ans ?",
+          "answer": "6050",
+          "hint": "Deux hausses successives de 10 % : coefficient 1,1 × 1,1.",
+          "steps": [
+            "CM global = 1,1 × 1,1 = 1,21.",
+            "5 000 × 1,21 = 6 050 habitants.",
+            "Attention : ce n'est pas 6 000 (ce serait une hausse de 20 %)."
+          ]
+        }
+      ]
+    }
+  ]
+}

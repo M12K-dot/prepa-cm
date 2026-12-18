@@ -1,0 +1,427 @@
+{
+  "slug": "gce-o-bio-genetics-monohybrid",
+  "locale": "en",
+  "topicCode": "PG.BIO.GENETICS",
+  "title": "Genetics and heredity: monohybrid crosses",
+  "subject": "SVT",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Coordination and reproduction",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define gene, allele, genotype, phenotype, dominant and recessive",
+    "Set out a monohybrid cross with a Punnett square",
+    "Explain sex determination and sickle-cell inheritance",
+    "Use a test cross to find an unknown genotype"
+  ],
+  "competences": [
+    "Predict ratios and probabilities of offspring",
+    "Deduce parental genotypes from offspring"
+  ],
+  "prerequisites": [
+    "PG.BIO.CELL_DIVISION"
+  ],
+  "syllabusRefs": [
+    "GCE-O.BIO.REP.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Two healthy parents in Yaoundé have a child with sickle-cell disease. Nobody did anything wrong: each parent silently carried one allele. Genetics shows how, and why testing before marriage matters."
+    },
+    {
+      "type": "definition",
+      "term": "Genetic vocabulary",
+      "md": "- **Gene**: a section of DNA controlling a characteristic.\n- **Allele**: one form of a gene.\n- **Genotype**: the alleles present (e.g. Tt). **Phenotype**: the observable characteristic.\n- **Homozygous**: two identical alleles (TT, tt). **Heterozygous**: two different alleles (Tt).\n- **Dominant** allele: expressed in the heterozygote. **Recessive**: expressed only when homozygous."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Mendel's first law (segregation)",
+      "md": "The two alleles of a gene separate during gamete formation (meiosis), so each gamete carries only one of them."
+    },
+    {
+      "type": "method",
+      "title": "Setting out a monohybrid cross",
+      "steps": [
+        "State the symbols: capital for dominant, small letter of the same shape for recessive.",
+        "Write parental phenotypes and genotypes.",
+        "Write the gametes of each parent, circled in your exercise book.",
+        "Draw a Punnett square and combine the gametes.",
+        "State offspring genotypes, phenotypes and their ratio.",
+        "Remember: a ratio is a probability for each birth, not a guarantee."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Heterozygous tall pea plants",
+      "statement": "T (tall) is dominant over t (short). Cross Tt × Tt.",
+      "steps": [
+        "Gametes: T and t from each parent.",
+        "Offspring: TT, Tt, Tt, tt.",
+        "Genotypes 1 TT : 2 Tt : 1 tt.",
+        "Phenotypes 3 tall : 1 short."
+      ],
+      "result": "3 tall : 1 short."
+    },
+    {
+      "type": "explain",
+      "title": "Test cross",
+      "md": "A tall plant may be TT or Tt. Cross it with a **homozygous recessive** (tt) plant.\n\n- All offspring tall (many offspring): the parent is very probably TT.\n- About half short: the parent is Tt. Even **one** short offspring proves it carries t."
+    },
+    {
+      "type": "explain",
+      "title": "Sex determination",
+      "md": "Human females are XX, males XY. All eggs carry X; half the sperm carry X and half carry Y. So the **father's sperm** determines the sex of the child, with probability ½ for each sex at every birth."
+    },
+    {
+      "type": "explain",
+      "title": "Sickle-cell inheritance",
+      "md": "The gene for haemoglobin has alleles Hb^A (normal) and Hb^S (sickle). The alleles are **codominant** at the molecular level:\n\n- AA: normal;\n- AS: carrier (sickle-cell trait), usually healthy, with some protection against severe malaria;\n- SS: sickle-cell disease.\n\nAS × AS gives 1 AA : 2 AS : 1 SS."
+    },
+    {
+      "type": "example",
+      "title": "Two carriers",
+      "statement": "Both parents are AS. What is the probability that their next child has sickle-cell disease, and that it is a carrier?",
+      "steps": [
+        "Gametes of each: A or S.",
+        "Offspring: AA, AS, AS, SS.",
+        "P(SS) = 1/4; P(AS) = 1/2."
+      ],
+      "result": "25 % disease, 50 % carrier, at each pregnancy."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which genotype is heterozygous?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "TT",
+            "whyWrong": "Both alleles are the same."
+          },
+          {
+            "id": "b",
+            "label": "tt",
+            "whyWrong": "Both alleles are the same."
+          },
+          {
+            "id": "c",
+            "label": "Tt"
+          }
+        ],
+        "answer": "c",
+        "hint": "Hetero means different.",
+        "steps": [
+          "Tt has two different alleles."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a recessive characteristic shows in a heterozygous individual.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Which allele masks the other?",
+        "steps": [
+          "The dominant allele is expressed in the heterozygote: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "In a cross Tt × tt, what percentage of offspring are expected to be short?",
+        "answer": "50",
+        "hint": "Draw the square.",
+        "steps": [
+          "Offspring Tt, Tt, tt, tt: 50 % short."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "In a cross TT × tt, what percentage of offspring are tall?",
+        "answer": "100",
+        "hint": "All receive one T.",
+        "steps": [
+          "All are Tt, so 100 % tall."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "A couple with a 1 in 4 risk who already have one SS child will have three healthy children next.",
+      "why": "Each fertilisation is an independent event.",
+      "right": "The risk is 1/4 again at every pregnancy."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using T for tall and S for short.",
+      "why": "Alleles of one gene must use the same letter.",
+      "right": "Use T and t."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Two heterozygous plants (Tt × Tt) give 400 seedlings. How many are expected to be short?",
+        "answer": "100",
+        "hint": "Short is 1/4.",
+        "steps": [
+          "400 × 1/4 = 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Brown eyes are modelled as dominant (B) over blue (b). Two brown-eyed parents have a blue-eyed child. What are the parents' genotypes?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "BB and Bb",
+            "whyWrong": "A BB parent could not give b to the child."
+          },
+          {
+            "id": "b",
+            "label": "Both Bb"
+          },
+          {
+            "id": "c",
+            "label": "Both BB",
+            "whyWrong": "No child could receive b."
+          }
+        ],
+        "answer": "b",
+        "hint": "The child is bb.",
+        "steps": [
+          "The child received one b from each parent.",
+          "Both parents are brown-eyed, so each is Bb."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how two parents who do not have a disease can have a child who has it.",
+      "model": "If the disease allele is recessive, each parent can have one normal allele and one disease allele: they are healthy carriers. At meiosis each gamete gets one of the two. If both the egg and the sperm carry the disease allele, the child has two copies and shows the disease. The chance is one in four for each child.",
+      "checklist": [
+        "Uses recessive and carrier",
+        "Mentions segregation into gametes",
+        "Gives probability 1/4"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Genetic counselling",
+      "situation": "A man with sickle-cell trait (AS) plans to marry a woman who has normal haemoglobin (AA).",
+      "tasks": [
+        {
+          "prompt": "(a) Draw the cross and give the possible genotypes of the children.",
+          "answer": "Gametes A, S × A, A. Children: **AA or AS**, in ratio 1 : 1."
+        },
+        {
+          "prompt": "(b) What is the probability of a child with sickle-cell disease?",
+          "answer": "**0**: no child can receive S from the mother."
+        },
+        {
+          "prompt": "(c) Why should their children still be tested later?",
+          "answer": "Half are expected to be carriers (AS) and could have an SS child with another carrier."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Genotype is the alleles; phenotype is what is observed.",
+        "Alleles separate into different gametes.",
+        "Tt × Tt gives 3 : 1 phenotypes and 1 : 2 : 1 genotypes.",
+        "A test cross uses a homozygous recessive partner.",
+        "XX female, XY male; sperm determines sex.",
+        "AS × AS: 1/4 risk of sickle-cell disease at each birth."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Allele",
+          "back": "One form of a gene"
+        },
+        {
+          "front": "Phenotype",
+          "back": "Observable characteristic"
+        },
+        {
+          "front": "Homozygous",
+          "back": "Two identical alleles"
+        },
+        {
+          "front": "Ratio from Tt × Tt",
+          "back": "3 dominant : 1 recessive phenotype"
+        },
+        {
+          "front": "Test cross partner",
+          "back": "Homozygous recessive"
+        },
+        {
+          "front": "Sickle-cell trait genotype",
+          "back": "AS"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "What is the phenotype of a Tt pea plant when T (tall) is dominant?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Tall"
+            },
+            {
+              "id": "b",
+              "label": "Short",
+              "whyWrong": "The recessive allele is masked."
+            },
+            {
+              "id": "c",
+              "label": "Medium height",
+              "whyWrong": "Complete dominance gives no intermediate."
+            }
+          ],
+          "answer": "a",
+          "hint": "Dominant wins.",
+          "steps": [
+            "T is expressed: tall."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "What is the percentage chance that a baby is a boy?",
+          "answer": "50",
+          "hint": "Half the sperm carry Y.",
+          "steps": [
+            "XX × XY gives 1 XX : 1 XY."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "In AS × AS, what is the percentage chance of an AA child?",
+          "answer": "25",
+          "hint": "One box of four.",
+          "steps": [
+            "AA is 1/4 = 25 %."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A tall plant crossed with a short plant gives 52 tall and 48 short. The tall parent is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "TT",
+              "whyWrong": "TT would give only tall offspring."
+            },
+            {
+              "id": "b",
+              "label": "Tt"
+            },
+            {
+              "id": "c",
+              "label": "tt",
+              "whyWrong": "tt is short."
+            }
+          ],
+          "answer": "b",
+          "hint": "About 1 : 1.",
+          "steps": [
+            "A 1 : 1 ratio comes from Tt × tt."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "From Tt × Tt, what fraction of the TALL offspring are heterozygous?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1/2",
+              "whyWrong": "This is the share of all offspring, short ones included."
+            },
+            {
+              "id": "b",
+              "label": "3/4",
+              "whyWrong": "This is the share of all offspring that are tall."
+            },
+            {
+              "id": "c",
+              "label": "2/3"
+            }
+          ],
+          "answer": "c",
+          "hint": "Look only at the tall boxes.",
+          "steps": [
+            "Tall: TT, Tt, Tt.",
+            "Two of three are Tt: 2/3."
+          ]
+        }
+      ]
+    }
+  ]
+}

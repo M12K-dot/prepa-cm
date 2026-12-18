@@ -1,0 +1,409 @@
+{
+  "slug": "premiere-physique-champ-magnetique-forces-laplace-lorentz",
+  "locale": "fr",
+  "topicCode": "FS.PHY.CHAMP_MAG",
+  "title": "Champ magnétique, forces de Laplace et de Lorentz",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Physique : électricité et optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Décrire un champ magnétique (aimant, solénoïde) et calculer sa valeur",
+    "Calculer la force de Laplace sur un conducteur et en donner le sens",
+    "Étudier le mouvement d'une particule chargée dans un champ magnétique uniforme"
+  ],
+  "competences": [
+    "Prévoir la direction, le sens et la valeur d'une force magnétique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.1.CHAMP_MAG"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une grue de casse soulève des carcasses de voitures avec un **électro-aimant** ; un haut-parleur transforme un courant en son grâce à un aimant ; un moteur électrique tourne parce qu'un courant plongé dans un champ magnétique subit une force. Tout repose sur le **champ magnétique**."
+    },
+    {
+      "type": "definition",
+      "term": "Champ magnétique",
+      "md": "Un **champ magnétique** B⃗ est créé par des aimants ou des courants. Sa valeur s'exprime en **tesla (T)** ; on le mesure avec un teslamètre. Une aiguille aimantée s'oriente selon B⃗, son pôle nord indiquant le sens du champ. Les **lignes de champ** sortent d'un aimant par son pôle **nord** et y entrent par son pôle sud."
+    },
+    {
+      "type": "formula",
+      "label": "Champ au centre d'un solénoïde long",
+      "expr": "B = μ₀ N I / ℓ = μ₀ n I",
+      "md": "N spires sur une longueur ℓ, n = N/ℓ spires par mètre, I en A, μ₀ = 4π × 10⁻⁷ T·m/A. À l'intérieur, loin des bords, le champ est **uniforme**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Force de Laplace",
+      "md": "Un conducteur rectiligne de longueur L parcouru par un courant I, plongé dans un champ magnétique **uniforme** B⃗, subit la force **F⃗ = I L⃗ ∧ B⃗**. Sa valeur est **F = I L B sin α**, où α est l'angle entre le conducteur et B⃗. Elle est nulle si le conducteur est parallèle à B⃗ et maximale s'il lui est perpendiculaire."
+    },
+    {
+      "type": "explain",
+      "title": "Direction et sens de la force",
+      "md": "La force de Laplace est **perpendiculaire** à la fois au conducteur et au champ. Le sens se trouve avec la **règle de la main droite** : le pouce suit le sens du courant I, l'index le sens du champ B⃗, le majeur donne alors le sens de la force F⃗.",
+      "simpler": "Les trois vecteurs I⃗, B⃗, F⃗ forment un trièdre direct."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Force de Lorentz",
+      "md": "Une particule de charge q, de vitesse v⃗, dans un champ magnétique B⃗ subit la force **F⃗ = q v⃗ ∧ B⃗**, de valeur **F = |q| v B sin α**. Cette force est toujours **perpendiculaire à la vitesse** : elle **ne travaille pas** et ne modifie pas la valeur de v."
+    },
+    {
+      "type": "explain",
+      "title": "Mouvement dans un champ uniforme",
+      "md": "Si v⃗ est perpendiculaire à B⃗ (α = 90°), la trajectoire est un **cercle** de rayon **R = m v / (|q| B)**. La vitesse reste constante en valeur (mouvement circulaire uniforme) et la période est **T = 2π m / (|q| B)**, indépendante de v.",
+      "simpler": "Plus la particule est rapide, plus le cercle est grand ; plus B est grand, plus il est petit."
+    },
+    {
+      "type": "example",
+      "title": "Force de Laplace",
+      "statement": "Une tige de longueur 0,20 m traversée par un courant de 5,0 A est perpendiculaire à un champ de 0,10 T. Calcule la force.",
+      "steps": [
+        "α = 90° donc sin α = 1.",
+        "F = I L B = 5,0 × 0,20 × 0,10 = 0,10 N."
+      ],
+      "result": "F = 0,10 N."
+    },
+    {
+      "type": "example",
+      "title": "Champ d'un solénoïde",
+      "statement": "Un solénoïde de 500 spires et de longueur 0,50 m est parcouru par I = 2,0 A. Calcule B à l'intérieur.",
+      "steps": [
+        "n = 500/0,50 = 1 000 spires/m.",
+        "B = 4π × 10⁻⁷ × 1 000 × 2,0 = 2,5 × 10⁻³ T."
+      ],
+      "result": "B ≈ 2,5 mT."
+    },
+    {
+      "type": "example",
+      "title": "Électron dans un champ",
+      "statement": "Un électron (m = 9,11 × 10⁻³¹ kg, e = 1,60 × 10⁻¹⁹ C) de vitesse 1,0 × 10⁷ m/s entre perpendiculairement dans un champ de 1,0 × 10⁻³ T. Calcule le rayon de sa trajectoire.",
+      "steps": [
+        "R = m v/(e B) = 9,11 × 10⁻³¹ × 1,0 × 10⁷/(1,60 × 10⁻¹⁹ × 1,0 × 10⁻³).",
+        "R = 9,11 × 10⁻²⁴/1,60 × 10⁻²² = 5,7 × 10⁻² m."
+      ],
+      "result": "R ≈ 5,7 cm."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une particule dans un champ magnétique",
+      "steps": [
+        "Représenter B⃗, v⃗ et déterminer le signe de q.",
+        "Donner la direction de F⃗ (perpendiculaire à v⃗ et B⃗) et son sens (main droite, en tenant compte du signe de q).",
+        "Si v⃗ ⟂ B⃗, conclure à un mouvement circulaire uniforme.",
+        "Calculer R = m v/(|q| B) et la période."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité du champ magnétique ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le tesla"
+          },
+          {
+            "id": "b",
+            "label": "Le weber",
+            "whyWrong": "Le weber est l'unité du flux magnétique."
+          },
+          {
+            "id": "c",
+            "label": "Le henry",
+            "whyWrong": "Le henry est l'unité d'inductance."
+          }
+        ],
+        "answer": "a",
+        "hint": "Symbole T.",
+        "steps": [
+          "B s'exprime en tesla."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la force de Lorentz modifie la valeur de la vitesse de la particule.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Elle est perpendiculaire à la vitesse.",
+        "steps": [
+          "Son travail est nul : v ne change pas en valeur."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Force de Laplace pour I = 10 A, L = 0,30 m, B = 0,20 T, conducteur perpendiculaire au champ, en N ?",
+        "answer": "0.6",
+        "hint": "F = I L B.",
+        "steps": [
+          "10 × 0,30 × 0,20 = 0,6 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Rayon du cercle pour un proton (m = 1,67 × 10⁻²⁷ kg) à v = 2,0 × 10⁶ m/s dans B = 0,50 T, en mm ?",
+        "answer": "42",
+        "tolerance": 0.01,
+        "hint": "R = m v/(e B).",
+        "steps": [
+          "1,67 × 10⁻²⁷ × 2 × 10⁶/(1,60 × 10⁻¹⁹ × 0,5) = 4,2 × 10⁻² m = 42 mm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que la force de Laplace a la direction du champ.",
+      "why": "Elle est perpendiculaire à I⃗ et à B⃗.",
+      "right": "Utiliser la règle de la main droite."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le signe de la charge pour le sens de la force.",
+      "why": "Pour q < 0, la force est inversée par rapport à celle d'une charge positive de même vitesse.",
+      "right": "F⃗ = q v⃗ ∧ B⃗ : le signe de q intervient."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Solénoïde de 1 000 spires sur 0,25 m, I = 0,50 A. Champ B en mT ? (μ₀ = 4π × 10⁻⁷)",
+        "answer": "2.51",
+        "tolerance": 0.01,
+        "hint": "B = μ₀ N I/ℓ.",
+        "steps": [
+          "4π × 10⁻⁷ × 1 000 × 0,5/0,25 = 2,51 × 10⁻³ T."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Période d'un électron dans B = 1,0 × 10⁻³ T, en ns ? (m = 9,11 × 10⁻³¹, e = 1,60 × 10⁻¹⁹)",
+        "answer": "35.8",
+        "tolerance": 0.01,
+        "hint": "T = 2π m/(e B).",
+        "steps": [
+          "2π × 9,11 × 10⁻³¹/(1,60 × 10⁻¹⁹ × 10⁻³) = 3,58 × 10⁻⁸ s = 35,8 ns."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une particule chargée lancée perpendiculairement à un champ magnétique uniforme décrit un cercle.",
+      "model": "La force de Lorentz est toujours perpendiculaire à la vitesse. Elle change donc la direction de la vitesse sans changer sa valeur. Comme elle a une valeur constante et reste dans le plan perpendiculaire à B, elle joue le rôle d'une force centripète : le mouvement est circulaire uniforme.",
+      "checklist": [
+        "J'ai dit que la force est perpendiculaire à la vitesse",
+        "J'ai dit que la valeur de la vitesse ne change pas",
+        "J'ai conclu à un mouvement circulaire uniforme"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le rail de Laplace",
+      "situation": "Une tige métallique de longueur L = 0,15 m et de masse m = 20 g est posée sur deux rails horizontaux, perpendiculaire à un champ vertical B = 0,40 T. Elle est traversée par I = 3,0 A. (g = 10 N/kg)",
+      "tasks": [
+        {
+          "prompt": "Calcule la valeur de la force de Laplace.",
+          "points": 2,
+          "answer": "F = I L B = 3,0 × 0,15 × 0,40 = **0,18 N**."
+        },
+        {
+          "prompt": "Indique la direction de cette force.",
+          "points": 1,
+          "answer": "Horizontale, perpendiculaire à la tige : elle fait **rouler ou glisser la tige le long des rails**."
+        },
+        {
+          "prompt": "Calcule l'accélération de la tige en l'absence de frottements.",
+          "points": 2,
+          "answer": "a = F/m = 0,18/0,020 = **9,0 m/s²**."
+        },
+        {
+          "prompt": "Que se passe-t-il si on inverse le courant ?",
+          "points": 1,
+          "answer": "Le sens de la force s'inverse : la tige part dans l'autre sens."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "B s'exprime en tesla ; lignes de champ de N vers S à l'extérieur d'un aimant.",
+        "Solénoïde : B = μ₀ n I, uniforme à l'intérieur.",
+        "Laplace : F = I L B sin α, perpendiculaire à I⃗ et B⃗.",
+        "Lorentz : F = |q| v B sin α, perpendiculaire à v⃗ : elle ne travaille pas.",
+        "v⃗ ⟂ B⃗ : cercle de rayon R = m v/(|q| B)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité de B",
+          "back": "Le tesla (T)."
+        },
+        {
+          "front": "Force de Laplace",
+          "back": "F = I L B sin α."
+        },
+        {
+          "front": "Rayon de la trajectoire",
+          "back": "R = m v/(|q| B)."
+        },
+        {
+          "front": "Travail de la force de Lorentz",
+          "back": "Nul."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "I = 4 A, L = 0,5 m, B = 0,1 T (perpendiculaires). F en N ?",
+          "answer": "0.2",
+          "hint": "F = I L B.",
+          "steps": [
+            "0,2 N."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "À l'intérieur d'un solénoïde long, le champ est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Uniforme"
+            },
+            {
+              "id": "b",
+              "label": "Nul",
+              "whyWrong": "Il vaut μ₀ n I."
+            },
+            {
+              "id": "c",
+              "label": "Radial",
+              "whyWrong": "Les lignes sont parallèles à l'axe."
+            }
+          ],
+          "answer": "a",
+          "hint": "Loin des bords.",
+          "steps": [
+            "Uniforme."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "n = 2 000 spires/m, I = 1,0 A. B en mT ? (μ₀ = 4π × 10⁻⁷)",
+          "answer": "2.51",
+          "tolerance": 0.01,
+          "hint": "B = μ₀ n I.",
+          "steps": [
+            "2,51 mT."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la force de Lorentz est nulle si la particule est lancée parallèlement au champ.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "sin α = 0.",
+          "steps": [
+            "F = |q| v B sin 0 = 0."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Si on double la vitesse d'une particule (B constant), par combien est multiplié le rayon ?",
+          "answer": "2",
+          "hint": "R = m v/(|q| B).",
+          "steps": [
+            "R est proportionnel à v."
+          ]
+        }
+      ]
+    }
+  ]
+}

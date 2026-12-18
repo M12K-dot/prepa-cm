@@ -1,0 +1,278 @@
+{
+  "slug": "gce-a-philo-propositional-logic",
+  "locale": "en",
+  "topicCode": "GA.PHILO.PROP_LOGIC",
+  "title": "Propositional logic: connectives, truth tables and validity",
+  "subject": "PHILO",
+  "exams": ["GCE_A"],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Logic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Translate statements into symbols using the logical connectives",
+    "Build truth tables for compound propositions",
+    "Decide whether an argument form is valid, and recognise tautologies and contradictions"
+  ],
+  "competences": [
+    "Compute the truth value of a compound proposition for each combination of inputs",
+    "Apply modus ponens and modus tollens, and spot the common formal fallacies"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["GCE-A.PHI.LOG.1"],
+  "sources": ["gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "\"If it rains, the match is cancelled. It rained. So the match was cancelled.\" Is this a good argument? Propositional logic answers such questions with a mechanical tool: the **truth table**. It replaces opinion with calculation, which is why it underlies both philosophy and computer circuits.\n\nExaminers note that candidates often confuse a valid form (modus ponens) with the fallacy of affirming the consequent. This lesson makes the difference exact."
+    },
+    {
+      "type": "definition",
+      "term": "Proposition and connective",
+      "md": "A **proposition** is a statement that is either **true (T)** or **false (F)**, never both. A **connective** joins propositions into a compound: **not (¬)**, **and (∧)**, **or (∨)**, **if…then (→)**, and **if and only if (↔)**."
+    },
+    {
+      "type": "explain",
+      "title": "The five connectives and their tables",
+      "md": "For propositions p and q:\n\n- **Negation ¬p**: true when p is false.\n- **Conjunction p ∧ q**: true only when **both** are true.\n- **Disjunction p ∨ q**: true when **at least one** is true (inclusive or).\n- **Conditional p → q**: false **only** when p is true and q is false; true in every other case.\n- **Biconditional p ↔ q**: true when p and q have the **same** truth value.\n\nThe conditional is the one that surprises students: it is **true** whenever the antecedent p is false, no matter what q is.",
+      "simpler": "AND needs both true. OR needs at least one true. IF-THEN only fails when a true start leads to a false end.",
+      "more": "p → q is logically equivalent to ¬p ∨ q — a useful rewriting when simplifying expressions."
+    },
+    {
+      "type": "explain",
+      "title": "Truth tables for compounds",
+      "md": "A **truth table** lists every combination of truth values for the simple propositions and computes the compound column by column. With n simple propositions there are **2ⁿ rows**.\n\nTo build one:\n1. List all 2ⁿ combinations of T/F for the inputs.\n2. Work out each sub-expression in brackets first.\n3. Combine them with the outer connective.\n\nA compound that is **true in every row** is a **tautology**; one **false in every row** is a **contradiction**; otherwise it is **contingent**.",
+      "simpler": "Try every possible world. If the statement holds in all of them, it is a tautology; if in none, a contradiction."
+    },
+    {
+      "type": "explain",
+      "title": "Validity by truth table",
+      "md": "An argument is **valid** if, in **every** row where all the premises are true, the conclusion is also true. Equivalently, the conditional (premises → conclusion) is a **tautology**.\n\nTwo valid forms to know:\n\n- **Modus ponens**: p → q, p ⊢ q.\n- **Modus tollens**: p → q, ¬q ⊢ ¬p.\n\nTwo common **fallacies** (invalid):\n\n- **Affirming the consequent**: p → q, q ⊢ p — invalid.\n- **Denying the antecedent**: p → q, ¬p ⊢ ¬q — invalid.",
+      "simpler": "Valid means: you can never have all premises true and the conclusion false at the same time."
+    },
+    {
+      "type": "example",
+      "title": "Evaluating a compound",
+      "statement": "Find the truth value of (p ∧ q) → p when p = T and q = F.",
+      "steps": [
+        "Inner conjunction: p ∧ q = T ∧ F = F.",
+        "Conditional: F → p = F → T.",
+        "A conditional with a false antecedent is true.",
+        "So the whole expression is T."
+      ],
+      "result": "(p ∧ q) → p is true when p = T, q = F (in fact it is a tautology)."
+    },
+    {
+      "type": "example",
+      "title": "Modus ponens vs affirming the consequent",
+      "statement": "Compare: (A) If it rains, the match is cancelled; it rained; so it was cancelled. (B) If it rains, the match is cancelled; it was cancelled; so it rained.",
+      "steps": [
+        "Let p = 'it rains', q = 'match cancelled'; the rule is p → q.",
+        "(A) uses p → q and p to conclude q: this is modus ponens — valid.",
+        "(B) uses p → q and q to conclude p: this is affirming the consequent.",
+        "(B) is invalid: the match could be cancelled for another reason (e.g. no referee)."
+      ],
+      "result": "(A) is valid (modus ponens); (B) is an invalid fallacy.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The conjunction p ∧ q is true when:",
+        "choices": [
+          { "id": "a", "label": "both p and q are true" },
+          { "id": "b", "label": "at least one of p, q is true", "whyWrong": "That describes disjunction (OR), not conjunction (AND)." },
+          { "id": "c", "label": "p is false", "whyWrong": "If p is false, p ∧ q is false." }
+        ],
+        "answer": "a",
+        "hint": "AND is strict.",
+        "steps": ["p ∧ q is true only when both are true."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a conditional p → q is true whenever p is false.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "v",
+        "hint": "A conditional fails only on T → F.",
+        "steps": ["p → q is false only when p is true and q is false; with p false it is always true."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "What is the truth value of p ∨ q when p = F and q = F?",
+        "choices": [
+          { "id": "a", "label": "False" },
+          { "id": "b", "label": "True", "whyWrong": "OR is true only if at least one input is true; here both are false." }
+        ],
+        "answer": "a",
+        "hint": "Inclusive OR needs at least one true.",
+        "steps": ["F ∨ F = F."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "How many rows does the truth table for a compound of three simple propositions have?",
+        "choices": [
+          { "id": "a", "label": "8" },
+          { "id": "b", "label": "6", "whyWrong": "Rows are 2ⁿ, not 2n; 2 × 3 = 6 is wrong." },
+          { "id": "c", "label": "3", "whyWrong": "Three is the number of propositions, not the number of rows." }
+        ],
+        "answer": "a",
+        "hint": "2 to the power of the number of propositions.",
+        "steps": ["2³ = 8 rows."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"If you study, you pass. You passed. Therefore you studied.\"",
+      "why": "This affirms the consequent: from p → q and q it concludes p. You might have passed for another reason, so the conclusion does not follow.",
+      "right": "Valid use would be modus ponens: p → q and p give q. From p → q and q, nothing valid follows about p."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Match each connective with its symbol.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "and" },
+            { "id": "2", "label": "or" },
+            { "id": "3", "label": "if…then" },
+            { "id": "4", "label": "not" }
+          ],
+          "right": [
+            { "id": "a", "label": "¬" },
+            { "id": "b", "label": "∧" },
+            { "id": "c", "label": "→" },
+            { "id": "d", "label": "∨" }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"d\",\"3\":\"c\",\"4\":\"a\"}",
+        "hint": "Negation is the single-argument one.",
+        "steps": ["and ∧; or ∨; if…then →; not ¬."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A proposition is true or false; connectives are ¬, ∧, ∨, →, ↔.",
+        "∧ needs both true; ∨ needs at least one; → is false only on T → F; ↔ true when values match.",
+        "A truth table has 2ⁿ rows; a tautology is true in every row, a contradiction false in every row.",
+        "An argument is valid iff whenever all premises are true, the conclusion is true (premises → conclusion is a tautology).",
+        "Valid: modus ponens, modus tollens. Fallacies: affirming the consequent, denying the antecedent."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "When is p ∧ q true?", "back": "Only when both p and q are true." },
+        { "front": "When is the conditional p → q false?", "back": "Only when p is true and q is false." },
+        { "front": "How many rows for n simple propositions?", "back": "2ⁿ rows." },
+        { "front": "State modus ponens.", "back": "From p → q and p, conclude q (valid)." },
+        { "front": "What is affirming the consequent?", "back": "From p → q and q, concluding p — an invalid fallacy." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The disjunction p ∨ q is false only when:",
+          "choices": [
+            { "id": "a", "label": "both p and q are false" },
+            { "id": "b", "label": "both p and q are true", "whyWrong": "If both are true, OR is true." },
+            { "id": "c", "label": "exactly one is true", "whyWrong": "If one is true, OR is true." }
+          ],
+          "answer": "a",
+          "hint": "Inclusive OR.",
+          "steps": ["p ∨ q is false only when both inputs are false."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Truth value of p → q when p = T and q = F?",
+          "choices": [
+            { "id": "a", "label": "False" },
+            { "id": "b", "label": "True", "whyWrong": "T → F is the only case where a conditional is false." }
+          ],
+          "answer": "a",
+          "hint": "The one failing case.",
+          "steps": ["T → F = F."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: the argument form 'p → q, ¬q ⊢ ¬p' (modus tollens) is valid.",
+          "choices": [
+            { "id": "v", "label": "True" },
+            { "id": "f", "label": "False" }
+          ],
+          "answer": "v",
+          "hint": "Deny the consequent, deny the antecedent.",
+          "steps": ["Modus tollens is valid: if p → q and q is false, then p must be false."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A compound proposition that is true in every row of its truth table is called a:",
+          "choices": [
+            { "id": "a", "label": "tautology" },
+            { "id": "b", "label": "contradiction", "whyWrong": "A contradiction is false in every row." },
+            { "id": "c", "label": "contingency", "whyWrong": "A contingency is true in some rows and false in others." }
+          ],
+          "answer": "a",
+          "hint": "Always true.",
+          "steps": ["Always-true = tautology."]
+        },
+        {
+          "id": "q5",
+          "kind": "CLOZE",
+          "difficulty": 4,
+          "prompt": "Name the fallacy: from 'p → q' and 'q' concluding 'p' is called affirming the [1]. From 'p → q' and '¬p' concluding '¬q' is called denying the [2].",
+          "data": {
+            "blanks": [
+              { "accept": ["consequent"] },
+              { "accept": ["antecedent"] }
+            ]
+          },
+          "answer": "[\"consequent\",\"antecedent\"]",
+          "hint": "q is the consequent; p is the antecedent.",
+          "steps": ["Affirming the consequent; denying the antecedent."]
+        }
+      ]
+    }
+  ]
+}

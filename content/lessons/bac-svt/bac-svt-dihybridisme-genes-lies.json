@@ -1,0 +1,338 @@
+{
+  "slug": "bac-svt-dihybridisme-genes-lies",
+  "locale": "fr",
+  "topicCode": "SVT.GENETIQUE",
+  "title": "Transmission de deux caractères : gènes indépendants et gènes liés",
+  "subject": "SVT",
+  "exams": ["BAC_D", "CL_TLE"],
+  "level": "Terminale",
+  "series": ["D"],
+  "chapter": "Reproduction et hérédité",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Reconnaître, à partir des résultats d'un croisement, si deux gènes sont indépendants ou liés",
+    "Relier les proportions obtenues aux brassages inter- et intrachromosomiques de la méiose",
+    "Calculer un taux de recombinaison"
+  ],
+  "competences": [
+    "Exploiter les résultats d'un croisement-test portant sur deux caractères",
+    "Construire un échiquier de croisement de dihybridisme"
+  ],
+  "prerequisites": ["PF.SVT.MEIOSE"],
+  "syllabusRefs": ["BAC-SVT.TLE.DIHYBRIDISME"],
+  "sources": ["bac-svt-dres-sud-bac-d-2026"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans une station agricole de l'Ouest, une technicienne veut obtenir une variété de haricot à la fois **résistante à une maladie** et **à gros grains**. Elle dispose de deux lignées : l'une résistante à petits grains, l'autre sensible à gros grains. Pourra-t-elle réunir les deux qualités dans une même plante ? Tout dépend de la position des deux gènes : sur deux chromosomes différents, ou sur le même chromosome.\n\nCette leçon t'apprend à le découvrir à partir des résultats d'un croisement."
+    },
+    {
+      "type": "explain",
+      "title": "Dihybridisme : deux gènes, deux caractères",
+      "md": "On parle de **dihybridisme** quand on suit deux caractères gouvernés par deux gènes différents. On croise deux lignées pures, puis on analyse la F1 et la descendance de la F1.\n\nDeux situations sont possibles :\n\n- les deux gènes sont portés par **deux paires de chromosomes différentes** : ils sont **indépendants** ;\n- les deux gènes sont portés par **la même paire de chromosomes** : ils sont **liés**.\n\nLa différence se voit dans les proportions des gamètes produits par la F1 double hétérozygote.",
+      "simpler": "Si les deux gènes sont sur deux chromosomes séparés, ils voyagent chacun de leur côté. S'ils sont sur le même chromosome, ils voyagent ensemble, sauf quand un crossing-over les sépare."
+    },
+    {
+      "type": "hotspots",
+      "title": "Gènes indépendants ou gènes liés ?",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#f8fafc'/><circle cx='100' cy='150' r='88' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><circle cx='300' cy='150' r='88' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><rect x='54' y='90' width='12' height='90' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='53' y='110' width='14' height='7' rx='1' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='2'/><rect x='79' y='90' width='12' height='90' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='78' y='110' width='14' height='7' rx='1' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><rect x='119' y='130' width='12' height='60' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='118' y='155' width='14' height='7' rx='1' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='144' y='130' width='12' height='60' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='143' y='155' width='14' height='7' rx='1' fill='#a16207' stroke='#a16207' stroke-width='2'/><rect x='264' y='85' width='12' height='130' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='263' y='105' width='14' height='7' rx='1' fill='#1d4ed8' stroke='#1d4ed8' stroke-width='2'/><rect x='263' y='180' width='14' height='7' rx='1' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='324' y='85' width='12' height='130' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='323' y='105' width='14' height='7' rx='1' fill='#b91c1c' stroke='#b91c1c' stroke-width='2'/><rect x='323' y='180' width='14' height='7' rx='1' fill='#a16207' stroke='#a16207' stroke-width='2'/><path d='M276 150L324 175M324 150L276 175' fill='none' stroke='#334155' stroke-width='3' stroke-linecap='round'/></svg>",
+      "alt": "Deux cellules : à gauche deux paires de chromosomes portant chacune un gène ; à droite une seule paire portant deux gènes, avec un échange entre chromosomes.",
+      "points": [
+        {
+          "x": 15,
+          "y": 37.7,
+          "label": "Allèle du premier gène",
+          "md": "Locus du gène 1 sur la première paire de chromosomes."
+        },
+        {
+          "x": 31.3,
+          "y": 52.7,
+          "label": "Gène porté par une autre paire",
+          "md": "Deux gènes sur deux paires différentes sont **indépendants** : brassage interchromosomique, 4 gamètes équiprobables."
+        },
+        {
+          "x": 67.5,
+          "y": 36,
+          "label": "Premier locus d'un groupe lié",
+          "md": "Les deux gènes sont sur le même chromosome : ils ont tendance à être transmis ensemble."
+        },
+        {
+          "x": 67.5,
+          "y": 61,
+          "label": "Second locus d'un groupe lié",
+          "md": "Plus les deux locus sont éloignés, plus un échange entre eux est probable."
+        },
+        {
+          "x": 75,
+          "y": 54.3,
+          "label": "Crossing-over",
+          "md": "Échange de segments entre chromatides homologues en prophase I : il produit les gamètes **recombinés**, minoritaires."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Gènes indépendants : brassage interchromosomique",
+      "md": "À l'anaphase I de la méiose, les paires de chromosomes homologues se séparent **indépendamment les unes des autres**. Un double hétérozygote AaBb produit donc quatre sortes de gamètes **équiprobables** : ¼ AB, ¼ Ab, ¼ aB, ¼ ab.\n\n- F1 × F1 : F2 en **9/16 – 3/16 – 3/16 – 1/16**.\n- Croisement-test (F1 × aabb) : **¼ – ¼ – ¼ – ¼**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Gènes liés : brassage intrachromosomique",
+      "md": "Si les deux gènes sont sur le même chromosome, la F1 produit surtout les gamètes de **type parental**. Des gamètes **recombinés** n'apparaissent que si un **crossing-over** (échange de segments entre chromatides homologues, en prophase I) a lieu entre les deux loci.\n\n- Croisement-test : deux phénotypes parentaux **majoritaires** et deux phénotypes recombinés **minoritaires**.\n- Liaison absolue (aucun crossing-over) : seulement les deux phénotypes parentaux, ½ – ½."
+    },
+    {
+      "type": "formula",
+      "label": "Taux de recombinaison",
+      "expr": "taux (%) = (nombre de recombinés / effectif total) × 100",
+      "md": "Plus les deux gènes sont éloignés sur le chromosome, plus le taux de recombinaison est grand. Il reste toujours inférieur à 50 %."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi les recombinés restent minoritaires",
+      "md": "En prophase I, chaque chromosome est formé de deux chromatides, et les homologues appariés forment une tétrade de quatre chromatides. Un crossing-over entre les deux loci n'échange des segments qu'entre **deux** de ces quatre chromatides : même dans une cellule où il se produit, deux gamètes sur quatre restent de type parental.\n\nDe plus, beaucoup de cellules ne présentent aucun crossing-over entre les deux loci. Résultat : les gamètes recombinés sont toujours moins nombreux que les gamètes parentaux, et le taux de recombinaison ne dépasse pas 50 %.",
+      "simpler": "Un échange touche seulement la moitié des chromatides, et pas dans toutes les cellules : les combinaisons nouvelles restent donc rares.",
+      "more": "Les généticiens utilisent ce taux comme une distance : 1 % de recombinaison correspond à 1 centimorgan (cM). C'est ainsi qu'on construit des cartes génétiques."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 170'><text x='70' y='16' font-size='12' text-anchor='middle' fill='#0f172a'>Gènes indépendants</text><rect x='40' y='30' width='10' height='80' rx='4' fill='#93c5fd'/><rect x='60' y='30' width='10' height='80' rx='4' fill='#fca5a5'/><rect x='90' y='45' width='10' height='60' rx='4' fill='#93c5fd'/><rect x='110' y='45' width='10' height='60' rx='4' fill='#fca5a5'/><text x='30' y='60' font-size='11'>A</text><text x='73' y='60' font-size='11'>a</text><text x='80' y='80' font-size='11'>B</text><text x='123' y='80' font-size='11'>b</text><text x='70' y='135' font-size='11' text-anchor='middle'>4 gamètes : ¼ chacun</text><text x='210' y='16' font-size='12' text-anchor='middle' fill='#0f172a'>Gènes liés</text><rect x='190' y='30' width='10' height='90' rx='4' fill='#93c5fd'/><rect x='215' y='30' width='10' height='90' rx='4' fill='#fca5a5'/><text x='178' y='55' font-size='11'>A</text><text x='178' y='95' font-size='11'>B</text><text x='229' y='55' font-size='11'>a</text><text x='229' y='95' font-size='11'>b</text><path d='M195 72 L220 80' stroke='#0f172a' stroke-dasharray='3 2'/><text x='235' y='76' font-size='9'>crossing-over</text><text x='210' y='135' font-size='11' text-anchor='middle'>AB, ab majoritaires</text><text x='210' y='150' font-size='11' text-anchor='middle'>Ab, aB minoritaires</text></svg>",
+      "alt": "À gauche, deux paires de chromosomes portant A/a et B/b ; à droite, une seule paire portant A et B sur un chromosome, a et b sur l'homologue, avec un crossing-over possible entre les deux loci.",
+      "caption": "Position des gènes et types de gamètes produits par un double hétérozygote."
+    },
+    {
+      "type": "method",
+      "title": "Indépendants ou liés ? La démarche",
+      "steps": [
+        "Étudier chaque caractère séparément pour trouver les relations de dominance (F1).",
+        "Repérer le croisement-test (F1 × double récessif) : ses proportions reflètent directement les gamètes de la F1.",
+        "Quatre phénotypes en proportions égales (¼ chacun) → gènes indépendants.",
+        "Deux phénotypes parentaux majoritaires et deux recombinés minoritaires → gènes liés avec crossing-over ; calculer le taux de recombinaison.",
+        "Deux phénotypes seulement, ½ – ½ → liaison absolue.",
+        "Justifier par un schéma des chromosomes à la méiose."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Drosophile : couleur du corps et longueur des ailes",
+      "statement": "On croise une femelle F1 (corps gris, ailes longues, double hétérozygote issue de lignées pures gris-longues × noir-vestigiales) avec un mâle à corps noir et ailes vestigiales. On obtient : 965 gris-longues, 944 noir-vestigiales, 206 gris-vestigiales, 185 noir-longues. Interprète.",
+      "steps": [
+        "Le mâle double récessif ne fournit que des gamètes (n, vg) : c'est un croisement-test, les phénotypes reflètent les gamètes de la femelle.",
+        "Quatre phénotypes en proportions inégales : les gènes ne sont pas indépendants.",
+        "Phénotypes parentaux (gris-longues et noir-vestigiales) : 965 + 944 = 1909, majoritaires.",
+        "Phénotypes recombinés : 206 + 185 = 391, minoritaires, produits par crossing-over en prophase I.",
+        "Effectif total : 1909 + 391 = 2300. Taux de recombinaison = 391 / 2300 × 100 = 17 %."
+      ],
+      "result": "Les deux gènes sont liés ; le taux de recombinaison est de 17 %."
+    },
+    {
+      "type": "example",
+      "title": "Pois : forme et couleur des graines",
+      "statement": "Des pois F1 à graines lisses et jaunes (LlJj) sont croisés avec des pois à graines ridées et vertes (lljj). On obtient 102 lisses-jaunes, 98 lisses-vertes, 97 ridées-jaunes et 103 ridées-vertes. Conclusion ?",
+      "steps": [
+        "C'est un croisement-test : les phénotypes reflètent les gamètes de la F1.",
+        "Effectif total 400 ; attendu en cas d'indépendance : 100 de chaque.",
+        "Les effectifs observés sont proches de 100 : proportions ¼ – ¼ – ¼ – ¼."
+      ],
+      "result": "Les deux gènes sont indépendants (brassage interchromosomique).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le crossing-over à l'origine du brassage intrachromosomique a lieu :",
+        "choices": [
+          { "id": "a", "label": "en prophase I de méiose" },
+          { "id": "b", "label": "en anaphase II de méiose", "whyWrong": "En anaphase II, ce sont les chromatides sœurs qui se séparent ; les échanges ont eu lieu bien avant." },
+          { "id": "c", "label": "pendant la fécondation", "whyWrong": "La fécondation réunit des gamètes déjà formés ; elle ne recombine pas les chromatides." }
+        ],
+        "answer": "a",
+        "hint": "Il faut que les chromosomes homologues soient appariés.",
+        "steps": ["Les homologues s'apparient en prophase I (tétrades) ; c'est là que se forment les chiasmas."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un croisement-test donnant quatre phénotypes à ¼ chacun indique que les deux gènes sont liés.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Quatre gamètes équiprobables : quel brassage ?",
+        "steps": ["Des proportions égales traduisent quatre gamètes équiprobables.", "C'est la signature du brassage interchromosomique : les gènes sont indépendants."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dans un croisement F1 × F1 de dihybridisme avec gènes indépendants et dominance complète, quelle fraction de la F2 est double récessive ? Donne la valeur décimale.",
+        "answer": "0.0625",
+        "tolerance": 0.001,
+        "hint": "Probabilité aa × probabilité bb.",
+        "steps": ["P(aa) = ¼ et P(bb) = ¼.", "Gènes indépendants : ¼ × ¼ = 1/16 = 0,0625."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un croisement-test donne 420 et 380 descendants de phénotypes parentaux, puis 110 et 90 descendants recombinés. Calcule le taux de recombinaison en %.",
+        "answer": "20",
+        "tolerance": 0.01,
+        "hint": "Recombinés / total × 100.",
+        "steps": ["Total = 420 + 380 + 110 + 90 = 1000.", "Recombinés = 110 + 90 = 200.", "Taux = 200 / 1000 × 100 = 20 %."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le taux de recombinaison en divisant les recombinés par les parentaux.",
+      "why": "Le taux se rapporte à l'effectif total de la descendance, pas seulement aux phénotypes parentaux.",
+      "right": "Taux = recombinés / (parentaux + recombinés) × 100."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chercher les proportions 9/3/3/1 dans un croisement-test.",
+      "why": "9/3/3/1 correspond à F1 × F1. Le croisement-test avec un double récessif donne 1/1/1/1 pour des gènes indépendants.",
+      "right": "F1 × F1 → 9/3/3/1 ; F1 × double récessif → 1/1/1/1 (gènes indépendants)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Associe chaque résultat de croisement-test à son interprétation.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "4 phénotypes à ¼ chacun" },
+            { "id": "2", "label": "2 phénotypes parentaux à ½ chacun" },
+            { "id": "3", "label": "2 phénotypes majoritaires, 2 minoritaires" }
+          ],
+          "right": [
+            { "id": "a", "label": "Gènes liés avec crossing-over" },
+            { "id": "b", "label": "Gènes indépendants" },
+            { "id": "c", "label": "Liaison absolue" }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+        "hint": "Pas de recombinés du tout : aucun crossing-over entre les loci.",
+        "steps": ["¼ partout : brassage interchromosomique, gènes indépendants.", "Seulement les parentaux : liaison absolue.", "Recombinés minoritaires : gènes liés avec crossing-over."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Deux gènes liés présentent un taux de recombinaison de 12 %. Sur 500 descendants d'un croisement-test, combien de descendants de phénotypes recombinés attend-on au total ?",
+        "answer": "60",
+        "hint": "Applique le pourcentage à l'effectif total.",
+        "steps": ["Recombinés attendus = 12 % de 500.", "0,12 × 500 = 60."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Dihybridisme : on suit deux caractères gouvernés par deux gènes.",
+        "Gènes indépendants (sur deux paires de chromosomes) : 4 gamètes équiprobables ; F2 9/3/3/1 ; croisement-test 1/1/1/1.",
+        "Gènes liés (même paire) : phénotypes parentaux majoritaires ; recombinés minoritaires dus aux crossing-over de prophase I.",
+        "Taux de recombinaison = recombinés / total × 100, toujours inférieur à 50 %.",
+        "Le croisement-test est l'outil clé : il révèle directement les gamètes de la F1."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Brassage interchromosomique", "back": "Répartition indépendante des paires d'homologues à l'anaphase I." },
+        { "front": "Brassage intrachromosomique", "back": "Échange de segments entre chromatides homologues (crossing-over) en prophase I." },
+        { "front": "F2 de dihybridisme, gènes indépendants", "back": "9/16 – 3/16 – 3/16 – 1/16." },
+        { "front": "Croisement-test, gènes indépendants", "back": "Quatre phénotypes à ¼ chacun." },
+        { "front": "Signature de gènes liés au croisement-test", "back": "Phénotypes parentaux majoritaires, recombinés minoritaires." },
+        { "front": "Taux de recombinaison", "back": "Recombinés / effectif total × 100." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Combien de types de gamètes, et dans quelles proportions, produit un double hétérozygote AaBb dont les gènes sont indépendants ?",
+          "choices": [
+            { "id": "a", "label": "2 types, ½ chacun", "whyWrong": "C'est le cas d'une liaison absolue." },
+            { "id": "b", "label": "4 types, ¼ chacun" },
+            { "id": "c", "label": "4 types, en proportions inégales", "whyWrong": "Ce sont des gènes liés avec crossing-over." }
+          ],
+          "answer": "b",
+          "hint": "Les paires de chromosomes se séparent au hasard.",
+          "steps": ["Brassage interchromosomique : AB, Ab, aB, ab, chacun ¼."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "En F2 de dihybridisme (gènes indépendants, dominance complète), quelle fraction présente les deux phénotypes dominants ? Donne la valeur décimale.",
+          "answer": "0.5625",
+          "tolerance": 0.001,
+          "hint": "P(dominant pour A) × P(dominant pour B).",
+          "steps": ["¾ × ¾ = 9/16.", "9/16 = 0,5625."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : plus deux gènes liés sont éloignés sur un chromosome, plus leur taux de recombinaison est élevé.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Plus la distance est grande, plus un crossing-over a de chances de se produire entre eux.",
+          "steps": ["La probabilité d'un crossing-over entre deux loci augmente avec la distance qui les sépare."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Croisement-test : 450 gris-longues, 440 noir-vestigiales, 55 gris-vestigiales, 55 noir-longues. Calcule le taux de recombinaison en %.",
+          "answer": "11",
+          "tolerance": 0.01,
+          "hint": "Les recombinés sont les phénotypes minoritaires.",
+          "steps": ["Total = 450 + 440 + 55 + 55 = 1000.", "Recombinés = 110.", "Taux = 110 / 1000 × 100 = 11 %."]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Pour la technicienne de l'introduction, les gènes « résistance » et « taille des grains » sont étroitement liés (taux de 2 %). Que peut-elle attendre du croisement-test de sa F1 ?",
+          "choices": [
+            { "id": "a", "label": "Environ 25 % de plantes résistantes à gros grains", "whyWrong": "25 % correspondrait à des gènes indépendants." },
+            { "id": "b", "label": "Environ 1 % de plantes résistantes à gros grains" },
+            { "id": "c", "label": "Aucune plante résistante à gros grains, jamais", "whyWrong": "Avec 2 % de recombinaison, des recombinés existent, même rares." }
+          ],
+          "answer": "b",
+          "hint": "Les 2 % de recombinés se partagent entre deux phénotypes recombinés.",
+          "steps": ["Recombinés : 2 % au total.", "Deux phénotypes recombinés en proportions voisines : environ 1 % chacun.", "Résistante à gros grains est recombinée : environ 1 %."]
+        }
+      ]
+    }
+  ]
+}

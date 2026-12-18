@@ -1,0 +1,427 @@
+{
+  "slug": "seconde-info-algorithmique-programmation",
+  "locale": "fr",
+  "topicCode": "INFO.ALGO",
+  "title": "Algorithmique et programmation (reconstitué à vérifier)",
+  "subject": "INFO",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Informatique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir algorithme, variable et type de donnée",
+    "Utiliser les structures séquentielle, conditionnelle et itérative",
+    "Dérouler un algorithme à la main (trace)"
+  ],
+  "competences": [
+    "Écrire un algorithme simple en pseudo-code",
+    "Tracer l'exécution d'un algorithme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.INFO.1"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une recette de cuisine, un mode d'emploi ou le calcul d'une moyenne suivent des étapes précises. En informatique, on décrit ces étapes dans un algorithme, avant de le traduire dans un langage de programmation."
+    },
+    {
+      "type": "definition",
+      "term": "Algorithme",
+      "md": "Un **algorithme** est une suite finie et ordonnée d'instructions non ambiguës qui permet de résoudre un problème. Il se compose de **données** (entrées), de **traitements** et de **résultats** (sorties)."
+    },
+    {
+      "type": "explain",
+      "title": "Variables et types",
+      "md": "Une **variable** est une zone de mémoire nommée qui contient une valeur. Chaque variable a un **nom**, un **type** (entier, réel, caractère/chaîne, booléen) et une **valeur**. L'**affectation** (note ←) range une valeur dans une variable : `a ← 5`. Exemple : `moyenne ← (n1 + n2) / 2`."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois structures de contrôle",
+      "md": "- **Séquentielle** : les instructions s'exécutent l'une après l'autre.\n- **Conditionnelle** : `Si condition Alors ... Sinon ... FinSi` : choisit un chemin selon la condition.\n- **Itérative** (boucle) : `Pour i de 1 à n Faire ... FinPour` (nombre de répétitions connu) ou `Tant que condition Faire ... FinTantQue` (répète tant que la condition est vraie)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Structure d'un algorithme",
+      "md": "Algorithme NomAlgo ; **Variables** : liste avec les types ; **Début** : instructions ; **Fin**. Il faut **lire** (entrées), **calculer** (traitement) et **afficher** (sortie). Une boucle `Tant que` doit contenir une instruction qui finit par rendre la condition fausse, sinon elle ne s'arrête jamais."
+    },
+    {
+      "type": "explain",
+      "title": "Trace d'exécution",
+      "md": "Dérouler un algorithme à la main consiste à noter, ligne par ligne, la valeur des variables. Cela permet de **vérifier** le résultat et de **déboguer**. Exemple : s ← 0 ; Pour i de 1 à 4 : s ← s + i. Après chaque tour, s vaut 1, 3, 6, 10."
+    },
+    {
+      "type": "example",
+      "title": "Moyenne de deux notes",
+      "statement": "Écris l'algorithme qui lit deux notes et affiche leur moyenne.",
+      "steps": [
+        "Lire n1, n2.",
+        "moyenne ← (n1 + n2)/2.",
+        "Afficher moyenne."
+      ],
+      "result": "Séquence lire - calculer - afficher."
+    },
+    {
+      "type": "example",
+      "title": "Somme avec une boucle",
+      "statement": "Que vaut s à la fin de : s ← 0 ; Pour i de 1 à 5 Faire s ← s + i ?",
+      "steps": [
+        "i = 1 : 1 ; i = 2 : 3 ; i = 3 : 6 ; i = 4 : 10 ; i = 5 : 15."
+      ],
+      "result": "s = 15."
+    },
+    {
+      "type": "method",
+      "title": "Écrire un algorithme",
+      "steps": [
+        "Identifier les entrées et les sorties.",
+        "Choisir les variables et leurs types.",
+        "Choisir les structures (si, boucle).",
+        "Dérouler sur un exemple pour vérifier."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle instruction place une valeur dans une variable ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L'affectation"
+          },
+          {
+            "id": "b",
+            "label": "La comparaison",
+            "whyWrong": "Elle teste une égalité."
+          },
+          {
+            "id": "c",
+            "label": "L'affichage",
+            "whyWrong": "Elle montre un résultat."
+          }
+        ],
+        "answer": "a",
+        "hint": "Symbole ←.",
+        "steps": [
+          "L'affectation."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : une boucle Pour répète un nombre connu de fois.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "De 1 à n.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "s ← 0 ; Pour i de 1 à 3 : s ← s + i. Valeur finale de s ?",
+        "answer": "6",
+        "hint": "1 + 2 + 3.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Quelle structure choisit entre deux actions ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La séquentielle",
+            "whyWrong": "Pas de choix."
+          },
+          {
+            "id": "b",
+            "label": "L'itérative",
+            "whyWrong": "Répétition."
+          },
+          {
+            "id": "c",
+            "label": "La conditionnelle"
+          }
+        ],
+        "answer": "c",
+        "hint": "Si ... Sinon.",
+        "steps": [
+          "La conditionnelle."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier d'initialiser une variable avant de l'utiliser.",
+      "why": "Sa valeur serait indéterminée.",
+      "right": "Écrire s ← 0 avant la boucle."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire une boucle Tant que sans modifier la condition.",
+      "why": "Elle ne s'arrête jamais.",
+      "right": "Faire évoluer la variable testée dans la boucle."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "a ← 4 ; b ← a × 3 ; a ← b − 2. Valeur finale de a ?",
+        "answer": "10",
+        "hint": "b = 12 puis a = 10.",
+        "steps": [
+          "10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "p ← 1 ; Pour i de 1 à 4 : p ← p × 2. Valeur finale de p ?",
+        "answer": "16",
+        "hint": "2 × 2 × 2 × 2.",
+        "steps": [
+          "16."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique la différence entre une boucle Pour et une boucle Tant que.",
+      "model": "La boucle Pour répète un nombre de fois connu à l'avance, avec un compteur. La boucle Tant que répète tant qu'une condition est vraie, sans savoir à l'avance combien de tours il y aura.",
+      "checklist": [
+        "J'ai parlé du nombre connu pour Pour",
+        "J'ai parlé de la condition pour Tant que",
+        "J'ai comparé les deux"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Pair ou impair",
+      "situation": "On veut un algorithme qui lit un entier n et dit s'il est pair. On note r le reste de la division de n par 2.",
+      "tasks": [
+        {
+          "prompt": "Quelle condition teste-t-on ?",
+          "points": 2,
+          "answer": "r = 0."
+        },
+        {
+          "prompt": "Écris la structure conditionnelle.",
+          "points": 2,
+          "answer": "Si r = 0 Alors Afficher « pair » Sinon Afficher « impair »."
+        },
+        {
+          "prompt": "Quel résultat pour n = 7 ?",
+          "points": 1,
+          "answer": "Reste 1 : **impair**."
+        },
+        {
+          "prompt": "Quel résultat pour n = 10 ?",
+          "points": 1,
+          "answer": "Reste 0 : **pair**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Algorithme : suite finie d'instructions.",
+        "Variable : nom, type, valeur ; affectation ←.",
+        "Structures : séquentielle, conditionnelle, itérative.",
+        "Tracer l'exécution pour vérifier."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Algorithme",
+          "back": "Suite finie d'instructions qui résout un problème."
+        },
+        {
+          "front": "Variable",
+          "back": "Zone mémoire nommée contenant une valeur."
+        },
+        {
+          "front": "Boucle Pour",
+          "back": "Nombre de répétitions connu."
+        },
+        {
+          "front": "Tant que",
+          "back": "Répète tant que la condition est vraie."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un algorithme est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Une suite finie d'instructions"
+            },
+            {
+              "id": "b",
+              "label": "Un langage",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Un ordinateur",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "Définition.",
+          "steps": [
+            "Suite finie d'instructions."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : une variable a un nom, un type et une valeur.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Trois éléments.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "s ← 0 ; Pour i de 1 à 4 : s ← s + i. Valeur de s ?",
+          "answer": "10",
+          "hint": "1+2+3+4.",
+          "steps": [
+            "10."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une condition fausse dans un Tant que :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La relance",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Efface les variables",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Arrête la boucle"
+            }
+          ],
+          "answer": "c",
+          "hint": "Test.",
+          "steps": [
+            "Arrête la boucle."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle structure répète des instructions ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La séquentielle",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "L'itérative"
+            },
+            {
+              "id": "c",
+              "label": "La conditionnelle",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Boucle.",
+          "steps": [
+            "L'itérative."
+          ]
+        }
+      ]
+    }
+  ]
+}

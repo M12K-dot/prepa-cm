@@ -1,0 +1,397 @@
+{
+  "slug": "tech-tva-declaration",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.TVA",
+  "title": "La TVA : calcul et déclaration mensuelle",
+  "subject": "COMPTA",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "BAC_TECH"
+  ],
+  "level": "Première et Terminale CG",
+  "series": [
+    "CG",
+    "STT"
+  ],
+  "chapter": "Technique comptable : la TVA",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer la TVA, le prix TTC et le prix HT au taux de 19,25 %",
+    "Distinguer TVA collectée et TVA déductible",
+    "Calculer la TVA due ou le crédit de TVA, puis passer l'écriture de liquidation"
+  ],
+  "competences": [
+    "Établir la déclaration de TVA d'un mois à partir des factures de ventes et d'achats"
+  ],
+  "prerequisites": [
+    "TE.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TECH.CG.FACTURE_TVA"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une quincaillerie de Douala vend du ciment et achète ses marchandises chez un grossiste. Sur chaque facture, une ligne **TVA** s'ajoute au prix. Cet argent n'appartient pas au commerçant : il le collecte pour l'État, puis il déduit ce qu'il a lui-même payé à ses fournisseurs. Chaque mois, il fait le solde : c'est la **déclaration de TVA**."
+    },
+    {
+      "type": "definition",
+      "term": "TVA (taxe sur la valeur ajoutée)",
+      "md": "Impôt indirect sur la consommation, supporté par le client final et reversé à l'État par les entreprises. Au Cameroun, le taux normal est de **19,25 %** (17,5 % de TVA plus 10 % de centimes additionnels communaux, soit 17,5 × 1,10 = 19,25)."
+    },
+    {
+      "type": "explain",
+      "title": "TVA collectée et TVA déductible",
+      "md": "- La **TVA collectée** est facturée aux clients sur les ventes. L'entreprise la doit à l'État.\n- La **TVA déductible** (ou récupérable) est payée aux fournisseurs sur les achats de biens et de services. L'entreprise peut la retrancher de ce qu'elle doit.\n\nL'entreprise ne paie donc à l'État que la différence : la TVA ne pèse que sur la valeur qu'elle a ajoutée.",
+      "simpler": "Je collecte pour l'État sur mes ventes, je retire ce que j'ai déjà payé sur mes achats, je verse le reste."
+    },
+    {
+      "type": "explain",
+      "title": "TVA due ou crédit de TVA",
+      "md": "Chaque mois, on compare les deux montants. Si la TVA collectée est **supérieure** à la TVA déductible, la différence est la **TVA due** : on la verse à l'État. Si elle est **inférieure**, l'entreprise a un **crédit de TVA** : elle ne paie rien et reporte ce crédit sur la déclaration suivante.",
+      "simpler": "Collectée plus grande : je paie la différence. Déductible plus grande : j'ai un crédit."
+    },
+    {
+      "type": "formula",
+      "label": "TVA et prix TTC",
+      "expr": "TVA = HT × 0,1925 ; TTC = HT × 1,1925",
+      "md": "Le taux se calcule toujours sur le prix hors taxe (HT)."
+    },
+    {
+      "type": "formula",
+      "label": "Retrouver le HT",
+      "expr": "HT = TTC / 1,1925",
+      "md": "On divise le TTC par 1,1925. On ne retire jamais 19,25 % du TTC."
+    },
+    {
+      "type": "formula",
+      "label": "TVA due",
+      "expr": "TVA due = TVA collectée - TVA déductible",
+      "md": "Si le résultat est négatif, l'entreprise a un **crédit de TVA** reportable le mois suivant."
+    },
+    {
+      "type": "method",
+      "title": "Établir la déclaration de TVA du mois",
+      "steps": [
+        "Additionner les ventes HT du mois et calculer la TVA collectée (× 0,1925).",
+        "Additionner les achats HT ouvrant droit à déduction (marchandises, services) et calculer la TVA déductible.",
+        "Calculer TVA due = collectée − déductible.",
+        "Si le résultat est positif, payer à l'État. S'il est négatif, constater un crédit de TVA à reporter.",
+        "Enregistrer l'écriture de liquidation au journal."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "TVA et TTC d'une facture",
+      "statement": "Une vente de 2 000 000 F HT est faite à un client. Calcule la TVA et le prix TTC.",
+      "steps": [
+        "TVA = 2 000 000 × 0,1925 = 385 000.",
+        "TTC = 2 000 000 + 385 000 = 2 385 000."
+      ],
+      "result": "TVA = 385 000 F ; TTC = 2 385 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Retrouver le HT",
+      "statement": "Un article coûte 1 192 500 F TTC. Quel est son prix HT et la TVA contenue ?",
+      "steps": [
+        "HT = 1 192 500 / 1,1925 = 1 000 000.",
+        "TVA = 1 192 500 − 1 000 000 = 192 500."
+      ],
+      "result": "HT = 1 000 000 F ; TVA = 192 500 F."
+    },
+    {
+      "type": "example",
+      "title": "TVA due d'un mois",
+      "statement": "Ventes du mois : 3 000 000 F HT. Achats du mois : 1 800 000 F HT. Calcule la TVA due.",
+      "steps": [
+        "Collectée : 3 000 000 × 0,1925 = 577 500.",
+        "Déductible : 1 800 000 × 0,1925 = 346 500.",
+        "Due : 577 500 − 346 500 = 231 000."
+      ],
+      "result": "TVA due = 231 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La TVA collectée est celle :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "facturée aux clients sur les ventes"
+          },
+          {
+            "id": "b",
+            "label": "payée aux fournisseurs sur les achats",
+            "whyWrong": "C'est la TVA déductible."
+          },
+          {
+            "id": "c",
+            "label": "versée aux salariés",
+            "whyWrong": "Les salaires ne portent pas de TVA."
+          }
+        ],
+        "answer": "a",
+        "hint": "Collecter = encaisser pour l'État.",
+        "steps": [
+          "La TVA collectée figure sur les factures de vente.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Vente de 500 000 F HT au taux de 19,25 %. Quel est le montant de la TVA (en F) ?",
+        "answer": "96250",
+        "tolerance": 0,
+        "hint": "HT × 0,1925.",
+        "steps": [
+          "500 000 × 0,1925 = 96 250."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un prix HT de 800 000 F. Calcule le prix TTC (en F).",
+        "answer": "954000",
+        "tolerance": 0,
+        "hint": "HT × 1,1925.",
+        "steps": [
+          "800 000 × 1,1925 = 954 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un prix TTC de 596 250 F. Calcule le prix HT (en F).",
+        "answer": "500000",
+        "tolerance": 0,
+        "hint": "Divise par 1,1925.",
+        "steps": [
+          "596 250 / 1,1925 = 500 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "TVA collectée 420 000 F ; TVA déductible 510 000 F. Quel est le crédit de TVA (en F) ?",
+        "answer": "90000",
+        "tolerance": 0,
+        "hint": "Déductible − collectée.",
+        "steps": [
+          "La déductible dépasse la collectée.",
+          "510 000 − 420 000 = 90 000 de crédit de TVA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Ventes TTC du mois : 2 385 000 F. Achats HT : 1 000 000 F. Calcule la TVA due (en F).",
+        "answer": "192500",
+        "tolerance": 0,
+        "hint": "Passe d'abord les ventes en HT.",
+        "steps": [
+          "Ventes HT = 2 385 000 / 1,1925 = 2 000 000.",
+          "Collectée = 2 000 000 × 0,1925 = 385 000.",
+          "Déductible = 1 000 000 × 0,1925 = 192 500.",
+          "Due = 385 000 − 192 500 = 192 500."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Retrouver le HT en retirant 19,25 % du prix TTC (TTC × 0,8075).",
+      "why": "Le taux de 19,25 % s'applique sur le HT. Le TTC vaut 119,25 % du HT : en retirer 19,25 % enlève trop, car 19,25 % du TTC est plus grand que 19,25 % du HT. Le HT obtenu est faux.",
+      "right": "Pour passer du TTC au HT, diviser par 1,1925."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi un commerçant ne paie pas à l'État toute la TVA qu'il facture à ses clients.",
+      "model": "Quand le commerçant vend, il facture la TVA au client : c'est la TVA collectée, qu'il doit à l'État. Mais lorsqu'il a acheté ses marchandises, ses fournisseurs lui ont déjà facturé de la TVA : c'est la TVA déductible. Pour ne pas taxer deux fois la même valeur, il retranche la TVA déductible de la TVA collectée et ne verse que la différence. Si la TVA déductible est plus grande, il a un crédit de TVA reporté sur le mois suivant.",
+      "checklist": [
+        "Distingue TVA collectée (ventes) et TVA déductible (achats)",
+        "Explique la soustraction collectée − déductible",
+        "Mentionne le crédit de TVA si le résultat est négatif"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Déclaration de TVA de la quincaillerie",
+      "situation": "En janvier, une quincaillerie de Douala réalise 4 000 000 F de ventes HT. Elle achète 2 500 000 F HT de marchandises et 200 000 F HT de transport, toutes ces dépenses donnant droit à déduction. Le taux de TVA est de 19,25 %.",
+      "tasks": [
+        {
+          "prompt": "Calcule la TVA collectée.",
+          "points": 2,
+          "hint": "Ventes HT × 0,1925.",
+          "answer": "4 000 000 × 0,1925 = 770 000 F."
+        },
+        {
+          "prompt": "Calcule la TVA déductible.",
+          "points": 2,
+          "hint": "Additionne d'abord les achats HT.",
+          "answer": "Achats HT = 2 500 000 + 200 000 = 2 700 000 ; 2 700 000 × 0,1925 = 519 750 F."
+        },
+        {
+          "prompt": "Calcule la TVA due.",
+          "points": 2,
+          "hint": "Collectée − déductible.",
+          "answer": "770 000 − 519 750 = 250 250 F."
+        },
+        {
+          "prompt": "Écris l'écriture de liquidation (comptes 4431 TVA facturée, 4452 TVA récupérable, 4441 État TVA due).",
+          "points": 2,
+          "hint": "L'écriture doit être équilibrée.",
+          "answer": "Débit 4431 : 770 000 ; Crédit 4452 : 519 750 ; Crédit 4441 : 250 250. Total débit = total crédit = 770 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "TVA = HT × 0,1925 ; TTC = HT × 1,1925 ; HT = TTC / 1,1925.",
+        "TVA collectée : sur les ventes ; TVA déductible : sur les achats.",
+        "TVA due = collectée − déductible ; si négatif, crédit de TVA reporté.",
+        "La TVA se calcule sur le HT, jamais sur le TTC.",
+        "Écriture de liquidation : débit 4431, crédit 4452 et crédit 4441 (TVA due)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Taux normal de TVA au Cameroun",
+          "back": "19,25 % (17,5 % + 10 % de centimes additionnels)."
+        },
+        {
+          "front": "Prix TTC",
+          "back": "HT × 1,1925."
+        },
+        {
+          "front": "Prix HT à partir du TTC",
+          "back": "TTC / 1,1925."
+        },
+        {
+          "front": "TVA due",
+          "back": "TVA collectée − TVA déductible."
+        },
+        {
+          "front": "Crédit de TVA",
+          "back": "Cas où la TVA déductible dépasse la collectée ; il est reporté."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Vente de 100 000 F HT. Montant de la TVA (en F) ?",
+          "answer": "19250",
+          "tolerance": 0,
+          "hint": "× 0,1925.",
+          "steps": [
+            "100 000 × 0,1925 = 19 250."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Prix HT de 250 000 F. Prix TTC (en F) ?",
+          "answer": "298125",
+          "tolerance": 0,
+          "hint": "× 1,1925.",
+          "steps": [
+            "250 000 × 1,1925 = 298 125."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "TVA collectée 300 000 F ; TVA déductible 120 000 F. TVA due (en F) ?",
+          "answer": "180000",
+          "tolerance": 0,
+          "hint": "Collectée − déductible.",
+          "steps": [
+            "300 000 − 120 000 = 180 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La TVA déductible provient :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "des achats de biens et de services"
+            },
+            {
+              "id": "b",
+              "label": "des ventes aux clients",
+              "whyWrong": "C'est la TVA collectée."
+            }
+          ],
+          "answer": "a",
+          "hint": "Ce qu'on a payé aux fournisseurs.",
+          "steps": [
+            "Elle a été facturée par les fournisseurs.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Prix TTC de 238 500 F. Montant de la TVA contenue (en F) ?",
+          "answer": "38500",
+          "tolerance": 0,
+          "hint": "HT d'abord.",
+          "steps": [
+            "HT = 238 500 / 1,1925 = 200 000.",
+            "TVA = 238 500 − 200 000 = 38 500."
+          ]
+        }
+      ]
+    }
+  ]
+}

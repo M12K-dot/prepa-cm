@@ -1,0 +1,512 @@
+{
+  "slug": "concours-sci-limites-derivees-qcm",
+  "locale": "fr",
+  "topicCode": "CS.MATH.ANALYSE_QCM",
+  "title": "Limites et nombres dérivés en QCM : méthodes express",
+  "subject": "MATH",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Analyse en temps limité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Lever les formes indéterminées classiques en moins d'une minute grâce aux limites de référence",
+    "Reconnaître une limite qui est en réalité un nombre dérivé",
+    "Éliminer rapidement les mauvaises propositions d'un QCM d'analyse"
+  ],
+  "competences": [
+    "Utiliser sin x / x, (eˣ − 1)/x, ln(1 + x)/x et (1 − cos x)/x² avec un changement de variable",
+    "Traiter les limites en l'infini par le terme dominant et la quantité conjuguée"
+  ],
+  "prerequisites": [
+    "MATH.LIMITES",
+    "MATH.DERIVATION",
+    "FM.LN",
+    "FM.EXP"
+  ],
+  "syllabusRefs": [
+    "CONC-SCI.MATH.LIMITES",
+    "CONC-SCI.MATH.DERIVEES"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au concours de Polytechnique Yaoundé ou de l'ENSET Douala, une épreuve de mathématiques peut contenir plusieurs questions de limites à traiter en quelques minutes chacune. Le candidat qui refait toute une étude de fonction pour chaque limite perd la course.\n\nAu BAC, tu as appris à **justifier** une limite. Au concours, il faut en plus la **trouver vite**. Cette leçon te donne trois réflexes : les limites de référence avec changement de variable, la reconnaissance d'un nombre dérivé, et le terme dominant en l'infini."
+    },
+    {
+      "type": "explain",
+      "title": "Réflexe 1 : les limites de référence en 0",
+      "md": "Quatre limites en 0 règlent la majorité des formes « 0/0 » :\n\n- sin x / x → 1\n- (eˣ − 1) / x → 1\n- ln(1 + x) / x → 1\n- (1 − cos x) / x² → 1/2\n\nL'astuce de concours est le **changement de variable** : si u(x) → 0, alors sin u / u → 1, même si u = 3x ou u = x². Il suffit de **fabriquer au dénominateur exactement ce qui est dans la fonction**.\n\nExemple : sin(3x) / x = 3 × [sin(3x) / (3x)] → 3 × 1 = 3.",
+      "simpler": "Près de 0, sin x « ressemble » à x, eˣ − 1 ressemble à x, ln(1 + x) ressemble à x et 1 − cos x ressemble à x²/2. Remplace mentalement, simplifie, et tu as la limite.",
+      "more": "Ces ressemblances s'appellent des équivalents ; on les étudie en détail en première année du supérieur. Au concours, elles servent à deviner la réponse en quelques secondes ; la rédaction propre passe ensuite par le changement de variable."
+    },
+    {
+      "type": "lab",
+      "title": "Fonction, dérivée et sommet",
+      "md": "Pour f(x) = ax² + bx + c, la dérivée f ′(x) = 2ax + b s'annule au sommet. La limite en ±∞ a le signe de a.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": -2,
+          "max": 2,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "value": -2
+        },
+        {
+          "name": "c",
+          "label": "c",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": -3
+        }
+      ],
+      "plot": {
+        "xMin": -5,
+        "xMax": 5,
+        "yMin": -10,
+        "yMax": 10,
+        "xLabel": "x",
+        "yLabel": "y",
+        "curves": [
+          {
+            "expr": "a*x^2+b*x+c",
+            "label": "f(x)"
+          },
+          {
+            "expr": "2*a*x+b",
+            "label": "f ′(x)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "sommet x = −b/(2a)",
+          "expr": "-b/(2*a)",
+          "digits": 2
+        }
+      ],
+      "caption": "Si a > 0, f → +∞ aux deux bouts ; si a < 0, f → −∞."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Limites de référence (u(x) tend vers 0)",
+      "md": "Si u(x) → 0 quand x → a, avec u(x) ≠ 0 près de a :\n\n- sin u(x) / u(x) → 1\n- (e^u(x) − 1) / u(x) → 1\n- ln(1 + u(x)) / u(x) → 1\n- (1 − cos u(x)) / u(x)² → 1/2"
+    },
+    {
+      "type": "explain",
+      "title": "Réflexe 2 : voir un nombre dérivé caché",
+      "md": "Une limite de la forme [f(x) − f(a)] / (x − a) quand x → a n'est rien d'autre que **f'(a)**. Le concours aime déguiser ce taux d'accroissement :\n\n- ln x / (x − 1) quand x → 1 : c'est [ln x − ln 1] / (x − 1), donc la dérivée de ln en 1, soit 1.\n- (x³ − 8) / (x − 2) quand x → 2 : c'est [x³ − 2³] / (x − 2), donc 3 × 2² = 12.\n- (√(1 + x) − 1) / x quand x → 0 : c'est la dérivée de √(1 + x) en 0, soit 1/2.\n\nOn évite ainsi factorisations et conjuguées.",
+      "simpler": "Si le numérateur vaut 0 quand x = a et que le dénominateur est x − a, cherche la fonction f et dérive-la en a."
+    },
+    {
+      "type": "formula",
+      "label": "Limite-nombre dérivé",
+      "expr": "lim (x→a) [f(x) − f(a)] / (x − a) = f'(a)",
+      "md": "Valable dès que f est dérivable en a."
+    },
+    {
+      "type": "explain",
+      "title": "Réflexe 3 : en l'infini, seul le terme dominant compte",
+      "md": "Pour une fraction rationnelle en ±∞, la limite est celle du **quotient des termes de plus haut degré**. Pour les autres fonctions, retiens la hiérarchie des croissances comparées : en +∞, eˣ l'emporte sur toute puissance xⁿ, qui l'emporte sur ln x.\n\nQuand une différence de racines donne « ∞ − ∞ », multiplie par la **quantité conjuguée** puis factorise par le terme dominant.",
+      "more": "Hiérarchie utile en 0⁺ : xⁿ ln x → 0 pour tout n > 0. En −∞ : xⁿ eˣ → 0."
+    },
+    {
+      "type": "definition",
+      "term": "Forme indéterminée",
+      "md": "Situation où les règles opératoires sur les limites ne permettent pas de conclure directement : « 0/0 », « ∞/∞ », « ∞ − ∞ » et « 0 × ∞ ». Il faut transformer l'écriture avant de passer à la limite."
+    },
+    {
+      "type": "method",
+      "title": "Stratégie face à une limite de QCM",
+      "steps": [
+        "Remplace directement x par la valeur : si ce n'est pas une forme indéterminée, c'est fini.",
+        "Forme 0/0 en un réel a : cherche un nombre dérivé caché ou une limite de référence avec changement de variable.",
+        "Forme en l'infini : garde les termes dominants ou utilise la quantité conjuguée.",
+        "Contrôle avec une valeur proche (x = 0,01 ou x = 1000) pour éliminer les propositions absurdes."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Un sinus à adapter",
+      "statement": "Calcule lim (x→0) sin(5x) / sin(2x).",
+      "steps": [
+        "Écris sin(5x) / sin(2x) = [sin(5x) / (5x)] × [(2x) / sin(2x)] × (5x / 2x).",
+        "Les deux premiers facteurs tendent vers 1.",
+        "Le dernier vaut 5/2 pour x ≠ 0."
+      ],
+      "result": "La limite vaut 5/2 = 2,5."
+    },
+    {
+      "type": "example",
+      "title": "Un nombre dérivé déguisé",
+      "statement": "Calcule lim (x→1) ln x / (x − 1).",
+      "steps": [
+        "ln 1 = 0, donc ln x / (x − 1) = [ln x − ln 1] / (x − 1).",
+        "C'est le taux d'accroissement de f = ln entre 1 et x.",
+        "f'(x) = 1/x, donc f'(1) = 1."
+      ],
+      "result": "La limite vaut 1."
+    },
+    {
+      "type": "example",
+      "title": "Quantité conjuguée en +∞",
+      "statement": "Calcule lim (x→+∞) [√(x² + x) − x].",
+      "steps": [
+        "Forme « ∞ − ∞ » : multiplie et divise par √(x² + x) + x.",
+        "On obtient (x² + x − x²) / [√(x² + x) + x] = x / [√(x² + x) + x].",
+        "Pour x > 0, factorise x : 1 / [√(1 + 1/x) + 1].",
+        "Quand x → +∞, √(1 + 1/x) → 1."
+      ],
+      "result": "La limite vaut 1/2.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la limite de (eˣ − 1) / x quand x tend vers 0 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "0",
+            "whyWrong": "Le numérateur tend vers 0 mais le dénominateur aussi : c'est une forme indéterminée, pas 0."
+          },
+          {
+            "id": "b",
+            "label": "1"
+          },
+          {
+            "id": "c",
+            "label": "e",
+            "whyWrong": "C'est la dérivée de exp en 0 qui intervient, et elle vaut e⁰ = 1."
+          },
+          {
+            "id": "d",
+            "label": "+∞",
+            "whyWrong": "Le quotient reste proche de 1 pour x petit : essaie x = 0,01."
+          }
+        ],
+        "answer": "b",
+        "hint": "C'est le taux d'accroissement de exp en 0.",
+        "steps": [
+          "(eˣ − 1)/x = (eˣ − e⁰)/(x − 0).",
+          "La limite est exp'(0) = e⁰ = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : lim (x→+∞) x⁵ e⁻ˣ = +∞, car x⁵ tend vers +∞.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Qui gagne entre une puissance et l'exponentielle ?",
+        "steps": [
+          "x⁵ e⁻ˣ = x⁵ / eˣ.",
+          "Par croissances comparées, eˣ l'emporte sur x⁵ en +∞.",
+          "La limite vaut 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule lim (x→0) (e⁴ˣ − 1) / (2x).",
+        "answer": "2",
+        "hint": "Fais apparaître 4x au dénominateur.",
+        "steps": [
+          "(e⁴ˣ − 1)/(2x) = 2 × (e⁴ˣ − 1)/(4x).",
+          "(e⁴ˣ − 1)/(4x) → 1 car 4x → 0.",
+          "La limite vaut 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule lim (x→0) (1 − cos 2x) / x².",
+        "answer": "2",
+        "hint": "Utilise (1 − cos u)/u² → 1/2 avec u = 2x.",
+        "steps": [
+          "(1 − cos 2x)/x² = 4 × (1 − cos 2x)/(2x)².",
+          "(1 − cos 2x)/(2x)² → 1/2.",
+          "La limite vaut 4 × 1/2 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule lim (x→2) (x³ − 8) / (x − 2) sans factoriser.",
+        "answer": "12",
+        "hint": "8 = 2³ : reconnais le taux d'accroissement de x ↦ x³ en 2.",
+        "steps": [
+          "(x³ − 8)/(x − 2) = (x³ − 2³)/(x − 2).",
+          "C'est f'(2) avec f(x) = x³, f'(x) = 3x².",
+          "f'(2) = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "lim (x→+∞) (3x² − x + 5) / (1 − 6x²) vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3",
+            "whyWrong": "Tu as oublié le dénominateur : il est aussi de degré 2."
+          },
+          {
+            "id": "b",
+            "label": "−1/2"
+          },
+          {
+            "id": "c",
+            "label": "1/2",
+            "whyWrong": "Attention au signe : le terme dominant du dénominateur est −6x²."
+          },
+          {
+            "id": "d",
+            "label": "5",
+            "whyWrong": "Ce sont les constantes qui deviennent négligeables en l'infini, pas l'inverse."
+          }
+        ],
+        "answer": "b",
+        "hint": "Garde seulement les termes de plus haut degré.",
+        "steps": [
+          "Termes dominants : 3x² au numérateur, −6x² au dénominateur.",
+          "3x² / (−6x²) = −1/2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "lim (x→0) sin(3x)/x = 1, puisque sin x / x → 1.",
+      "why": "La limite de référence exige le même argument en haut et en bas : sin(3x) doit être divisé par 3x, pas par x.",
+      "right": "sin(3x)/x = 3 × sin(3x)/(3x) → 3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Une forme ∞/∞ vaut 1.",
+      "why": "« ∞/∞ » n'est pas un nombre : c'est une forme indéterminée. (2x + 1)/x → 2 et x²/x → +∞ sont toutes deux de forme ∞/∞.",
+      "right": "Compare les termes dominants avant de conclure."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "En 0 : sin u/u → 1, (eᵘ − 1)/u → 1, ln(1 + u)/u → 1, (1 − cos u)/u² → 1/2, avec u(x) → 0.",
+        "Fabrique au dénominateur exactement l'argument de la fonction (3x, 2x, x²…).",
+        "[f(x) − f(a)]/(x − a) → f'(a) : un nombre dérivé caché évite tout calcul.",
+        "En l'infini : quotient des termes dominants pour une fraction rationnelle ; conjuguée pour ∞ − ∞.",
+        "Croissances comparées en +∞ : ln x ≪ xⁿ ≪ eˣ.",
+        "Contrôle numérique avec x = 0,01 ou x = 1000 pour éliminer les mauvais choix."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "lim (x→0) sin x / x",
+          "back": "1"
+        },
+        {
+          "front": "lim (x→0) (1 − cos x) / x²",
+          "back": "1/2"
+        },
+        {
+          "front": "lim (x→0) ln(1 + x) / x",
+          "back": "1"
+        },
+        {
+          "front": "lim (x→a) [f(x) − f(a)]/(x − a)",
+          "back": "f'(a), si f est dérivable en a"
+        },
+        {
+          "front": "lim (x→0⁺) x ln x",
+          "back": "0 (croissances comparées)"
+        },
+        {
+          "front": "Limite en ±∞ d'une fraction rationnelle",
+          "back": "Limite du quotient des termes de plus haut degré"
+        },
+        {
+          "front": "Que faire devant √A − √B de forme ∞ − ∞ ?",
+          "back": "Multiplier par la quantité conjuguée √A + √B"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule lim (x→0) ln(1 + 3x) / x.",
+          "answer": "3",
+          "hint": "Fais apparaître 3x au dénominateur.",
+          "steps": [
+            "ln(1 + 3x)/x = 3 × ln(1 + 3x)/(3x).",
+            "ln(1 + 3x)/(3x) → 1.",
+            "La limite vaut 3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : lim (x→0⁺) x ln x = 0.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Croissances comparées en 0⁺.",
+          "steps": [
+            "Forme 0 × (−∞).",
+            "Par croissances comparées, x l'emporte sur ln x en 0⁺ : x ln x → 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule lim (x→0) (√(1 + x) − 1) / x.",
+          "answer": "0.5",
+          "hint": "Nombre dérivé de f(x) = √(1 + x) en 0.",
+          "steps": [
+            "f(0) = 1, donc le quotient est [f(x) − f(0)]/(x − 0).",
+            "f'(x) = 1/(2√(1 + x)), f'(0) = 1/2.",
+            "La limite vaut 0,5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "lim (x→+∞) [√(x² + 4x) − x] vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0",
+              "whyWrong": "√(x² + 4x) n'est pas « presque x » à une quantité négligeable près : l'écart tend vers une constante non nulle."
+            },
+            {
+              "id": "b",
+              "label": "4",
+              "whyWrong": "Tu as oublié que le dénominateur conjugué tend vers 2x, pas vers x."
+            },
+            {
+              "id": "c",
+              "label": "2"
+            },
+            {
+              "id": "d",
+              "label": "+∞",
+              "whyWrong": "La quantité conjuguée montre que la différence reste bornée."
+            }
+          ],
+          "answer": "c",
+          "hint": "Multiplie par √(x² + 4x) + x.",
+          "steps": [
+            "√(x² + 4x) − x = 4x / [√(x² + 4x) + x].",
+            "Pour x > 0 : 4 / [√(1 + 4/x) + 1].",
+            "Limite : 4/2 = 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule lim (x→0) sin(7x) / sin(2x).",
+          "answer": "3.5",
+          "hint": "Écris le quotient comme produit de deux limites de référence et d'un rapport simple.",
+          "steps": [
+            "sin(7x)/sin(2x) = [sin 7x/(7x)] × [(2x)/sin 2x] × 7/2.",
+            "La limite vaut 7/2 = 3,5."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Calcule lim (x→+∞) x ln(1 + 1/x).",
+          "answer": "1",
+          "hint": "Pose t = 1/x, qui tend vers 0⁺.",
+          "steps": [
+            "Avec t = 1/x : x ln(1 + 1/x) = ln(1 + t)/t.",
+            "Quand x → +∞, t → 0⁺, et ln(1 + t)/t → 1.",
+            "La limite vaut 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

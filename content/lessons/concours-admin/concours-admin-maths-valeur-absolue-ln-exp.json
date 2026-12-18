@@ -1,0 +1,307 @@
+{
+  "slug": "concours-admin-maths-valeur-absolue-ln-exp",
+  "locale": "fr",
+  "topicCode": "CX.MATH.BAC_ENIEG",
+  "title": "Maths ENIEG niveau BAC : valeur absolue, ln, exp",
+  "subject": "MATH",
+  "exams": [
+    "ENIEG"
+  ],
+  "level": "Concours ENIEG (post-BAC)",
+  "series": [],
+  "chapter": "Mathématiques niveau BAC",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Résoudre des équations avec valeur absolue",
+    "Utiliser les propriétés de ln et de exp",
+    "Résoudre des équations simples avec ln et exp"
+  ],
+  "competences": [
+    "Maîtriser : Maths ENIEG niveau BAC : valeur absolue, ln, exp"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.MATH.BAC_ENIEG"
+  ],
+  "sources": [
+    "recon-enieg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les mathématiques du concours ENIEG au niveau BAC reposent sur trois outils : la **valeur absolue**, le **logarithme népérien** et l'**exponentielle**."
+    },
+    {
+      "type": "explain",
+      "title": "Valeur absolue",
+      "md": "|x| est la distance de x à 0 : |5| = 5, |−5| = 5. **|x − a| = b** (b > 0) a deux solutions : x = a + b ou x = a − b. **|x − a| < b** équivaut à a − b < x < a + b. Exemple : |x − 2| = 3 donne x = 5 ou x = −1."
+    },
+    {
+      "type": "explain",
+      "title": "ln et exp",
+      "md": "ln est définie pour x > 0. Propriétés : ln(ab) = ln a + ln b ; ln(a/b) = ln a − ln b ; ln(aⁿ) = n ln a ; ln 1 = 0 ; ln e = 1. exp(x) = eˣ > 0, e⁰ = 1, **ln(eˣ) = x** et **e^(ln x) = x** (x > 0). Pour résoudre : eˣ = k (k > 0) donne x = ln k ; ln x = k donne x = eᵏ."
+    },
+    {
+      "type": "example",
+      "title": "Valeur absolue",
+      "statement": "Résous |x − 3| = 5.",
+      "steps": [
+        "Deux cas : x − 3 = 5 ou x − 3 = −5."
+      ],
+      "result": "x = 8 ou x = −2."
+    },
+    {
+      "type": "example",
+      "title": "Équation en ln",
+      "statement": "Résous ln x = 2.",
+      "steps": [
+        "x = e²."
+      ],
+      "result": "x = e² (≈ 7,39)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "|−12| = ",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "Distance à 0.",
+        "steps": [
+          "Distance à 0. Résultat : 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "ln 1 = ",
+        "answer": "0",
+        "tolerance": 0,
+        "hint": "Propriété.",
+        "steps": [
+          "Propriété. Résultat : 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Solution positive de |x − 3| = 5 :",
+        "answer": "8",
+        "tolerance": 0,
+        "hint": "3 + 5.",
+        "steps": [
+          "3 + 5. Résultat : 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ln(e⁴) = ",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "ln(eˣ) = x.",
+        "steps": [
+          "ln(eˣ) = x. Résultat : 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "e^(ln 7) = ",
+        "answer": "7",
+        "tolerance": 0,
+        "hint": "e^(ln x) = x.",
+        "steps": [
+          "e^(ln x) = x. Résultat : 7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la condition d'existence de ln.",
+      "why": "ln n'est définie que pour x > 0 : une solution négative est à rejeter.",
+      "right": "Toujours vérifier x > 0 avant de garder une solution."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Équations de concours",
+      "situation": "Résous les équations suivantes.",
+      "tasks": [
+        {
+          "prompt": "|x − 2| = 3",
+          "points": 2,
+          "hint": "Deux cas.",
+          "answer": "x = 5 ou x = −1."
+        },
+        {
+          "prompt": "eˣ = e³",
+          "points": 1,
+          "hint": "ln.",
+          "answer": "x = 3."
+        },
+        {
+          "prompt": "ln(x) = 1",
+          "points": 2,
+          "hint": "e.",
+          "answer": "x = e."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "|x − a| = b : deux solutions.",
+        "ln définie sur ]0 ; +∞[.",
+        "ln(ab) = ln a + ln b.",
+        "ln et exp sont réciproques.",
+        "Vérifier le domaine."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "|x − a| = b",
+          "back": "x = a ± b."
+        },
+        {
+          "front": "ln(ab)",
+          "back": "ln a + ln b."
+        },
+        {
+          "front": "ln(eˣ)",
+          "back": "x."
+        },
+        {
+          "front": "Domaine de ln",
+          "back": "x > 0."
+        },
+        {
+          "front": "eˣ = k",
+          "back": "x = ln k."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "ln 2 + ln 3 est égal à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ln 5",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "ln 6"
+            },
+            {
+              "id": "c",
+              "label": "ln 23",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "ln(ab) = ln a + ln b.",
+          "steps": [
+            "La bonne réponse est : ln 6."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Solution de ln x = 0 :",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "x = e⁰.",
+          "steps": [
+            "x = e⁰. Résultat : 1."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Solution de eˣ = 1 :",
+          "answer": "0",
+          "tolerance": 0,
+          "hint": "ln 1.",
+          "steps": [
+            "ln 1. Résultat : 0."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "ln 8 / ln 2 = ",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "ln 8 = 3 ln 2.",
+          "steps": [
+            "ln 8 = 3 ln 2. Résultat : 3."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "|x| < 2 équivaut à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x < 2",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "x > −2 ou x < 2",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "−2 < x < 2"
+            }
+          ],
+          "answer": "c",
+          "hint": "Distance à 0 inférieure à 2.",
+          "steps": [
+            "La bonne réponse est : −2 < x < 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

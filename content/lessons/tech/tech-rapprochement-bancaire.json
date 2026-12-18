@@ -1,0 +1,404 @@
+{
+  "slug": "tech-rapprochement-bancaire",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.RAPPROCHEMENT",
+  "title": "État de rapprochement bancaire",
+  "subject": "COMPTA",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH"
+  ],
+  "level": "Première et Terminale CG",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Technique comptable : la banque",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Comparer le compte banque de l'entreprise et le relevé de la banque",
+    "Identifier les opérations en suspens",
+    "Établir l'état de rapprochement"
+  ],
+  "competences": [
+    "Justifier la différence entre le solde comptable et le solde du relevé"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.CG.RAPPROCHEMENT"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le comptable d'une quincaillerie de Douala trouve 500 000 F au compte banque. Mais le relevé de la banque indique 550 000 F. Il n'y a pas forcément d'erreur : les deux documents ne sont pas enregistrés en même temps. L'**état de rapprochement** explique la différence."
+    },
+    {
+      "type": "definition",
+      "term": "État de rapprochement bancaire",
+      "md": "Document qui compare le solde du **compte banque** de l'entreprise (comptabilité) au solde du **relevé** envoyé par la banque, et explique chaque écart par des opérations enregistrées par l'un mais pas encore par l'autre."
+    },
+    {
+      "type": "explain",
+      "title": "Les causes des différences",
+      "md": "- **Chèque émis non encore débité** par la banque : l'entreprise l'a déjà déduit, pas la banque.\n- **Chèque remis non encore crédité** : l'entreprise l'a déjà ajouté, pas la banque.\n- **Frais, agios, commissions** débités par la banque et non encore comptabilisés par l'entreprise.\n- **Virements ou prélèvements** reçus ou passés par la banque et inconnus de l'entreprise.\n- **Erreurs** d'enregistrement d'un côté ou de l'autre.",
+      "simpler": "Certaines opérations sont connues de l'un et pas encore de l'autre."
+    },
+    {
+      "type": "explain",
+      "title": "Le principe du pointage",
+      "md": "On compare ligne à ligne le compte banque (tenu par l'entreprise) et le relevé (envoyé par la banque). Chaque opération présente des deux côtés est **pointée**. Les lignes **non pointées** sont les opérations en suspens : ce sont elles, et elles seules, qui expliquent la différence entre les deux soldes.",
+      "more": "Faire le rapprochement chaque mois permet de détecter vite une erreur ou une fraude."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Qui corrige quoi",
+      "md": "- Les opérations **déjà comptabilisées par l'entreprise** (chèques émis, chèques remis) corrigent le **relevé** : elles seront reprises par la banque plus tard.\n- Les opérations **connues de la banque seulement** (frais, agios, virements reçus) corrigent la **comptabilité** : l'entreprise doit les enregistrer."
+    },
+    {
+      "type": "formula",
+      "label": "Solde du relevé ajusté",
+      "expr": "Solde relevé - chèques émis non débités + chèques remis non crédités",
+      "md": "Il doit être égal au solde comptable ajusté."
+    },
+    {
+      "type": "formula",
+      "label": "Solde comptable ajusté",
+      "expr": "Solde comptable - frais non comptabilisés + virements reçus non comptabilisés",
+      "md": "Si les deux soldes ajustés sont égaux, le rapprochement est juste."
+    },
+    {
+      "type": "method",
+      "title": "Établir l'état de rapprochement",
+      "steps": [
+        "Pointer chaque ligne du compte banque avec la ligne correspondante du relevé.",
+        "Lister les opérations non pointées côté entreprise et côté banque.",
+        "Corriger le relevé avec les opérations déjà comptabilisées par l'entreprise.",
+        "Corriger la comptabilité avec les opérations connues de la banque seulement.",
+        "Vérifier que les deux soldes ajustés sont égaux."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Rapprochement complet",
+      "statement": "Solde comptable : 500 000 F. Relevé : 550 000 F. Opérations : chèque émis non débité 100 000 F ; chèque remis non crédité 45 000 F ; frais bancaires 5 000 F non comptabilisés. Établis l'état de rapprochement.",
+      "steps": [
+        "Relevé ajusté = 550 000 − 100 000 + 45 000 = 495 000.",
+        "Comptabilité ajustée = 500 000 − 5 000 = 495 000.",
+        "Les deux soldes sont égaux : le rapprochement est juste."
+      ],
+      "result": "Solde ajusté commun : 495 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Écriture à passer",
+      "statement": "Quelle écriture l'entreprise passe-t-elle pour les 5 000 F de frais ?",
+      "steps": [
+        "Les frais ne sont connus que de la banque : il faut les comptabiliser.",
+        "Débit du compte de frais bancaires 5 000 ; crédit du compte banque 5 000.",
+        "Le solde du compte banque passe de 500 000 à 495 000."
+      ],
+      "result": "Frais en débit, banque en crédit : 5 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Un virement reçu",
+      "statement": "La banque a crédité un virement client de 20 000 F non connu de l'entreprise. Effet sur le solde comptable ?",
+      "steps": [
+        "Virement connu de la banque seulement : on corrige la comptabilité.",
+        "Solde comptable ajusté = solde comptable + 20 000."
+      ],
+      "result": "Le solde comptable augmente de 20 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un chèque émis non encore débité par la banque :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "corrige le relevé"
+          },
+          {
+            "id": "b",
+            "label": "corrige la comptabilité",
+            "whyWrong": "L'entreprise l'a déjà comptabilisé."
+          }
+        ],
+        "answer": "a",
+        "hint": "Qui l'a déjà enregistré ?",
+        "steps": [
+          "L'entreprise l'a enregistré, pas la banque.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Des frais bancaires non comptabilisés corrigent :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la comptabilité de l'entreprise"
+          },
+          {
+            "id": "b",
+            "label": "le relevé de la banque",
+            "whyWrong": "La banque les a déjà débités."
+          }
+        ],
+        "answer": "a",
+        "hint": "Connu de la banque seulement.",
+        "steps": [
+          "L'entreprise doit les enregistrer.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Relevé 550 000 F ; chèque émis non débité 100 000 F ; chèque remis non crédité 45 000 F. Relevé ajusté (en F) ?",
+        "answer": "495000",
+        "tolerance": 0,
+        "hint": "Relevé − émis + remis.",
+        "steps": [
+          "550 000 − 100 000 + 45 000 = 495 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Solde comptable 500 000 F ; frais bancaires non comptabilisés 5 000 F. Solde comptable ajusté (en F) ?",
+        "answer": "495000",
+        "tolerance": 0,
+        "hint": "Retire les frais.",
+        "steps": [
+          "500 000 − 5 000 = 495 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Solde comptable 300 000 F ; virement reçu non comptabilisé 20 000 F. Solde ajusté (en F) ?",
+        "answer": "320000",
+        "tolerance": 0,
+        "hint": "Ajoute le virement.",
+        "steps": [
+          "300 000 + 20 000 = 320 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Relevé 400 000 F ; chèques émis non débités 60 000 F ; aucun chèque remis en attente. Relevé ajusté (en F) ?",
+        "answer": "340000",
+        "tolerance": 0,
+        "hint": "Retire les chèques émis.",
+        "steps": [
+          "400 000 − 60 000 = 340 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Solde comptable 250 000 F ; frais 4 000 F ; virement reçu 14 000 F non comptabilisés. Solde ajusté (en F) ?",
+        "answer": "260000",
+        "tolerance": 0,
+        "hint": "Deux corrections.",
+        "steps": [
+          "250 000 − 4 000 + 14 000 = 260 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Corriger la comptabilité avec un chèque émis non encore débité par la banque.",
+      "why": "Ce chèque est déjà comptabilisé par l'entreprise. Le retirer une seconde fois fausse le solde comptable.",
+      "right": "Les chèques émis ou remis en attente corrigent le relevé ; les frais et virements inconnus corrigent la comptabilité."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi le solde du relevé et le solde comptable sont souvent différents sans erreur.",
+      "model": "L'entreprise enregistre ses chèques à la date de l'émission ou de la remise, alors que la banque ne les traite que quelques jours plus tard. La banque enregistre aussi des frais ou des virements que l'entreprise ne connaît pas encore. Les deux soldes diffèrent donc à une date donnée. L'état de rapprochement liste ces opérations en suspens et montre que, une fois corrigés, les deux soldes sont égaux.",
+      "checklist": [
+        "Parle du décalage de dates",
+        "Cite chèques et frais",
+        "Dit que les soldes ajustés sont égaux"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Rapprochement d'une quincaillerie",
+      "situation": "Compte banque : 500 000 F débiteur. Relevé : 550 000 F. Écarts : chèque n° 14 émis (100 000 F) non débité ; remise de chèque (45 000 F) non créditée ; frais de tenue de compte (5 000 F) débités par la banque.",
+      "tasks": [
+        {
+          "prompt": "Calcule le solde ajusté du relevé.",
+          "points": 3,
+          "hint": "Relevé − émis + remis.",
+          "answer": "550 000 − 100 000 + 45 000 = 495 000 F."
+        },
+        {
+          "prompt": "Calcule le solde ajusté de la comptabilité.",
+          "points": 2,
+          "hint": "Retire les frais.",
+          "answer": "500 000 − 5 000 = 495 000 F."
+        },
+        {
+          "prompt": "Écris l'écriture à passer.",
+          "points": 2,
+          "hint": "Frais en charge.",
+          "answer": "Débit frais bancaires 5 000 F ; crédit banque 5 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Le rapprochement explique l'écart solde comptable / relevé.",
+        "Chèque émis non débité : corrige le relevé (−).",
+        "Chèque remis non crédité : corrige le relevé (+).",
+        "Frais et virements inconnus : corrigent la comptabilité.",
+        "Les deux soldes ajustés doivent être égaux."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Chèque émis non débité",
+          "back": "Corrige le relevé (−)."
+        },
+        {
+          "front": "Chèque remis non crédité",
+          "back": "Corrige le relevé (+)."
+        },
+        {
+          "front": "Frais bancaires non comptabilisés",
+          "back": "Corrigent la comptabilité (−)."
+        },
+        {
+          "front": "Virement reçu non comptabilisé",
+          "back": "Corrige la comptabilité (+)."
+        },
+        {
+          "front": "Rapprochement juste",
+          "back": "Les deux soldes ajustés sont égaux."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Relevé 200 000 F ; chèque émis non débité 30 000 F. Relevé ajusté (en F) ?",
+          "answer": "170000",
+          "tolerance": 0,
+          "hint": "Retire.",
+          "steps": [
+            "170 000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un virement reçu inconnu de l'entreprise corrige :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la comptabilité"
+            },
+            {
+              "id": "b",
+              "label": "le relevé",
+              "whyWrong": "La banque le connaît déjà."
+            }
+          ],
+          "answer": "a",
+          "hint": "Banque seulement.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Relevé 100 000 F ; remise non créditée 25 000 F. Relevé ajusté (en F) ?",
+          "answer": "125000",
+          "tolerance": 0,
+          "hint": "Ajoute.",
+          "steps": [
+            "125 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Solde comptable 80 000 F ; frais 2 000 F. Solde ajusté (en F) ?",
+          "answer": "78000",
+          "tolerance": 0,
+          "hint": "Retire.",
+          "steps": [
+            "78 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Relevé 300 000 F ; émis non débité 50 000 F ; remis non crédité 20 000 F. Relevé ajusté (en F) ?",
+          "answer": "270000",
+          "tolerance": 0,
+          "hint": "Deux corrections.",
+          "steps": [
+            "300 000 − 50 000 + 20 000 = 270 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

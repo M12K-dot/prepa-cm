@@ -1,0 +1,422 @@
+{
+  "slug": "tech-seuil-rentabilite",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.SEUIL",
+  "title": "Coûts variables, seuil de rentabilité et point mort",
+  "subject": "COMPTA",
+  "exams": [
+    "BAC_TECH"
+  ],
+  "level": "Terminale CG",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Comptabilité analytique de gestion : coûts partiels",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer charges variables et charges fixes",
+    "Calculer la marge sur coût variable et son taux",
+    "Calculer le seuil de rentabilité, le point mort et la marge de sécurité"
+  ],
+  "competences": [
+    "Dire à partir de quel chiffre d'affaires une activité devient bénéficiaire",
+    "Dater le point mort d'une entreprise à activité régulière"
+  ],
+  "prerequisites": [
+    "TE.COMPTA.COUTS"
+  ],
+  "syllabusRefs": [
+    "TECH.CG.SEUIL"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Madame Hamadou ouvre une boulangerie à Ngaoundéré. Qu'elle vende beaucoup ou peu de pain, elle doit payer le loyer, le salaire de base de ses employés et l'amortissement du four. Chaque baguette vendue rapporte un peu plus que la farine et l'énergie qu'elle a coûtées.\n\nCombien doit-elle vendre pour **couvrir toutes ses charges fixes** ? À quelle date de l'année commencera-t-elle à gagner de l'argent ? C'est l'objet du **seuil de rentabilité**."
+    },
+    {
+      "type": "definition",
+      "term": "Charges variables et charges fixes",
+      "md": "- Les **charges variables** (CV) évoluent proportionnellement à l'activité : matières premières, emballages, commissions sur ventes, énergie de production.\n- Les **charges fixes** (CF) ne dépendent pas du volume d'activité à court terme : loyer, assurances, amortissements, salaires fixes. On les appelle aussi charges de structure."
+    },
+    {
+      "type": "lab",
+      "title": "Seuil de rentabilité (point mort)",
+      "md": "Le seuil est la quantité à vendre pour couvrir les charges fixes. Q* = charges fixes / (prix − coût variable unitaire).",
+      "params": [
+        {
+          "name": "CF",
+          "label": "charges fixes (FCFA)",
+          "min": 0,
+          "max": 5000000,
+          "step": 50000,
+          "value": 1000000
+        },
+        {
+          "name": "p",
+          "label": "prix de vente unitaire (FCFA)",
+          "min": 1,
+          "max": 20000,
+          "step": 100,
+          "value": 5000
+        },
+        {
+          "name": "v",
+          "label": "coût variable unitaire (FCFA)",
+          "min": 0,
+          "max": 20000,
+          "step": 100,
+          "value": 3000
+        }
+      ],
+      "outputs": [
+        {
+          "label": "marge sur coût variable (p − v)",
+          "expr": "p-v",
+          "unit": "FCFA",
+          "digits": 0
+        },
+        {
+          "label": "Q* = CF / (p − v)",
+          "expr": "CF/(p-v)",
+          "unit": "unités",
+          "digits": 0
+        }
+      ],
+      "caption": "Si p ≤ v, l'activité ne couvre jamais ses charges (pas de seuil)."
+    },
+    {
+      "type": "explain",
+      "title": "La marge sur coût variable",
+      "md": "La **marge sur coût variable** est MCV = CA − CV. Elle mesure ce qu'il reste des ventes après avoir payé les charges variables ; ce reste sert d'abord à **couvrir les charges fixes**, puis forme le **bénéfice** :\n\n**Résultat = MCV − CF.**\n\nComme les CV sont proportionnelles au chiffre d'affaires, la MCV l'est aussi. Son **taux** t = MCV / CA est constant : chaque franc de vente supplémentaire apporte t francs de marge.",
+      "simpler": "Sur chaque baguette, une partie paie la farine ; l'autre partie remplit petit à petit la « caisse des charges fixes ». Quand cette caisse est pleine, le reste est du bénéfice."
+    },
+    {
+      "type": "formula",
+      "label": "Seuil de rentabilité, point mort et marge de sécurité",
+      "expr": "SR = CF / t   ;   point mort = (SR / CA) × 12 mois   ;   MS = CA − SR   ;   indice de sécurité = MS / CA",
+      "md": "t = MCV / CA. En quantités : SR (unités) = CF / MCV unitaire. Le point mort suppose une activité régulière sur l'année."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Ce qui se passe au seuil",
+      "md": "Au seuil de rentabilité, MCV = CF : le **résultat est nul**.\n- En dessous du seuil, l'entreprise est en perte.\n- Au-dessus, chaque franc de chiffre d'affaires supplémentaire rapporte t francs de bénéfice.\n- Si les charges fixes augmentent (nouveau four, nouveau local), le seuil augmente."
+    },
+    {
+      "type": "explain",
+      "title": "Lecture graphique",
+      "md": "On peut représenter en fonction du chiffre d'affaires x :\n- la droite de la marge sur coût variable y = t x (passe par l'origine) ;\n- la droite horizontale des charges fixes y = CF.\n\nLe seuil de rentabilité est l'abscisse de leur **point d'intersection**. On peut aussi tracer la droite du résultat y = t x − CF : le seuil est le point où elle coupe l'axe des abscisses.",
+      "more": "Pour une activité saisonnière (vente de fournitures scolaires en septembre, par exemple), le point mort ne se calcule pas avec la règle de proportionnalité sur 12 mois : on cumule le chiffre d'affaires mois par mois jusqu'à atteindre le seuil."
+    },
+    {
+      "type": "method",
+      "title": "Calculer le seuil et dater le point mort",
+      "steps": [
+        "Classer les charges en variables et fixes.",
+        "Calculer MCV = CA − CV puis le taux t = MCV / CA.",
+        "Calculer SR = CF / t ; vérifier que t × SR = CF.",
+        "Calculer le point mort : (SR / CA) × 12 mois, puis le convertir en date à partir du début de l'exercice.",
+        "Calculer la marge de sécurité MS = CA − SR et l'indice de sécurité MS / CA."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "La boulangerie de Ngaoundéré",
+      "statement": "Pour l'année N, la boulangerie prévoit un chiffre d'affaires de 36 000 000 FCFA, des charges variables de 21 600 000 FCFA et des charges fixes de 9 000 000 FCFA. Son activité est régulière. Calcule le résultat, le seuil de rentabilité, le point mort et la marge de sécurité.",
+      "steps": [
+        "MCV = 36 000 000 − 21 600 000 = 14 400 000 FCFA ; t = 14 400 000 / 36 000 000 = 0,40.",
+        "Résultat = 14 400 000 − 9 000 000 = 5 400 000 FCFA.",
+        "SR = 9 000 000 / 0,40 = 22 500 000 FCFA (contrôle : 0,40 × 22 500 000 = 9 000 000).",
+        "Point mort = (22 500 000 / 36 000 000) × 12 = 7,5 mois, soit le 15 août N (exercice commencé le 1er janvier).",
+        "MS = 36 000 000 − 22 500 000 = 13 500 000 FCFA ; indice = 13 500 000 / 36 000 000 = 37,5 %."
+      ],
+      "result": "SR = 22 500 000 FCFA ; point mort le 15 août ; MS = 13 500 000 FCFA (37,5 % du CA)."
+    },
+    {
+      "type": "example",
+      "title": "Seuil en quantités",
+      "statement": "Un atelier de Garoua vend des sachets de jus de bissap 500 FCFA l'unité. Le coût variable unitaire est de 300 FCFA et les charges fixes annuelles de 4 000 000 FCFA. Combien de sachets faut-il vendre pour atteindre le seuil ?",
+      "steps": [
+        "MCV unitaire = 500 − 300 = 200 FCFA.",
+        "SR en quantités = 4 000 000 / 200 = 20 000 sachets.",
+        "SR en valeur = 20 000 × 500 = 10 000 000 FCFA (ou CF / t avec t = 200 / 500 = 0,40)."
+      ],
+      "result": "Il faut vendre 20 000 sachets, soit 10 000 000 FCFA de chiffre d'affaires.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lorsque le chiffre d'affaires est égal au seuil de rentabilité, le résultat est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "nul"
+          },
+          {
+            "id": "b",
+            "label": "égal aux charges fixes",
+            "whyWrong": "C'est la MCV qui est égale aux charges fixes, pas le résultat."
+          },
+          {
+            "id": "c",
+            "label": "maximal",
+            "whyWrong": "Le résultat continue d'augmenter au-delà du seuil."
+          }
+        ],
+        "answer": "a",
+        "hint": "Résultat = MCV − CF.",
+        "steps": [
+          "Au seuil, MCV = CF, donc résultat = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le loyer d'une boutique est une charge variable, car il augmente quand les ventes augmentent.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le loyer change-t-il si l'on vend deux fois plus ?",
+        "steps": [
+          "Le loyer est le même quel que soit le volume des ventes : c'est une charge fixe."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Une entreprise réalise 10 000 000 FCFA de chiffre d'affaires avec 6 000 000 FCFA de charges variables. Calcule le taux de marge sur coût variable, en %.",
+        "answer": "40",
+        "hint": "t = (CA − CV) / CA.",
+        "steps": [
+          "MCV = 4 000 000.",
+          "t = 4 000 000 / 10 000 000 = 0,40, soit 40 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Les charges fixes d'un cybercafé s'élèvent à 3 000 000 FCFA et le taux de MCV est de 25 %. Calcule le seuil de rentabilité, en FCFA.",
+        "answer": "12000000",
+        "hint": "SR = CF / t.",
+        "steps": [
+          "SR = 3 000 000 / 0,25 = 12 000 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une entreprise à activité régulière a un seuil de rentabilité de 18 000 000 FCFA pour un chiffre d'affaires annuel de 24 000 000 FCFA. Au bout de combien de mois atteint-elle son point mort ?",
+        "answer": "9",
+        "hint": "Point mort = (SR / CA) × 12.",
+        "steps": [
+          "(18 000 000 / 24 000 000) × 12 = 0,75 × 12 = 9 mois."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le taux de MCV d'une entreprise est de 30 % et ses charges fixes valent 6 000 000 FCFA. Quel est son résultat, en FCFA, pour un chiffre d'affaires de 25 000 000 FCFA ?",
+        "answer": "1500000",
+        "hint": "Résultat = t × CA − CF.",
+        "steps": [
+          "MCV = 0,30 × 25 000 000 = 7 500 000.",
+          "Résultat = 7 500 000 − 6 000 000 = 1 500 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le seuil en divisant les charges fixes par le taux de bénéfice (résultat / CA).",
+      "why": "Ce qui couvre les charges fixes, c'est la marge sur coût variable, pas le bénéfice.",
+      "right": "SR = CF / t, avec t = MCV / CA."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dater le point mort à 7,5 mois en écrivant « le 7 août ».",
+      "why": "0,5 mois correspond à environ 15 jours, pas à 5 jours : la partie décimale se convertit en fraction de mois.",
+      "right": "7,5 mois après le 1er janvier : 7 mois complets (fin juillet) plus un demi-mois, soit le 15 août."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Charges variables : proportionnelles à l'activité ; charges fixes : indépendantes du volume.",
+        "MCV = CA − CV ; taux t = MCV / CA ; résultat = MCV − CF.",
+        "Seuil de rentabilité : SR = CF / t (résultat nul).",
+        "Point mort = (SR / CA) × 12 mois pour une activité régulière.",
+        "Marge de sécurité = CA − SR ; indice de sécurité = MS / CA."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Marge sur coût variable",
+          "back": "MCV = CA − CV"
+        },
+        {
+          "front": "Résultat en coûts partiels",
+          "back": "MCV − charges fixes"
+        },
+        {
+          "front": "Seuil de rentabilité",
+          "back": "SR = CF / taux de MCV"
+        },
+        {
+          "front": "Seuil en quantités",
+          "back": "CF / MCV unitaire"
+        },
+        {
+          "front": "Point mort (activité régulière)",
+          "back": "(SR / CA) × 12 mois"
+        },
+        {
+          "front": "Marge de sécurité",
+          "back": "CA − SR"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un article est vendu 2 000 FCFA ; son coût variable unitaire est de 1 200 FCFA. Calcule la MCV unitaire, en FCFA.",
+          "answer": "800",
+          "hint": "Prix de vente − coût variable unitaire.",
+          "steps": [
+            "2 000 − 1 200 = 800 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Avec une MCV unitaire de 800 FCFA et des charges fixes de 1 600 000 FCFA, combien d'unités faut-il vendre pour atteindre le seuil ?",
+          "answer": "2000",
+          "hint": "CF / MCV unitaire.",
+          "steps": [
+            "1 600 000 / 800 = 2 000 unités."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La marge de sécurité représente :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la baisse de chiffre d'affaires que l'entreprise peut supporter avant d'être en perte"
+            },
+            {
+              "id": "b",
+              "label": "le bénéfice de l'exercice",
+              "whyWrong": "Le bénéfice est égal à t × MS, pas à MS."
+            },
+            {
+              "id": "c",
+              "label": "le montant des charges fixes",
+              "whyWrong": "Les charges fixes sont égales à la MCV au seuil, pas à la marge de sécurité."
+            }
+          ],
+          "answer": "a",
+          "hint": "MS = CA − SR.",
+          "steps": [
+            "Tant que le CA reste au-dessus du seuil, l'entreprise est bénéficiaire : MS mesure cet écart."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une entreprise réalise 40 000 000 FCFA de CA pour un seuil de rentabilité de 30 000 000 FCFA. Calcule son indice de sécurité, en %.",
+          "answer": "25",
+          "hint": "Indice = (CA − SR) / CA.",
+          "steps": [
+            "MS = 10 000 000.",
+            "Indice = 10 000 000 / 40 000 000 = 25 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : à taux de MCV constant, une hausse des charges fixes augmente le seuil de rentabilité.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "SR = CF / t.",
+          "steps": [
+            "SR est proportionnel à CF : si CF augmente, SR augmente."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une entreprise à activité régulière réalise 48 000 000 FCFA de CA, avec 28 800 000 FCFA de charges variables et 12 000 000 FCFA de charges fixes. Au bout de combien de mois atteint-elle son point mort ?",
+          "answer": "7.5",
+          "hint": "Calcule t, puis SR, puis (SR / CA) × 12.",
+          "steps": [
+            "MCV = 19 200 000 ; t = 0,40.",
+            "SR = 12 000 000 / 0,40 = 30 000 000.",
+            "Point mort = (30 000 000 / 48 000 000) × 12 = 7,5 mois."
+          ]
+        }
+      ]
+    }
+  ]
+}

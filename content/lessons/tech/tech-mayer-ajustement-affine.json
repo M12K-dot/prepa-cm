@@ -1,0 +1,391 @@
+{
+  "slug": "tech-mayer-ajustement-affine",
+  "locale": "fr",
+  "topicCode": "CX.MATH.MAYER",
+  "title": "Statistique à deux variables : droite de Mayer et prévision",
+  "subject": "MATH",
+  "exams": [
+    "BT",
+    "BAC_TECH",
+    "PROBATOIRE_TECH"
+  ],
+  "level": "Première et Terminale techniques",
+  "series": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "CG"
+  ],
+  "chapter": "Statistique à deux variables",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le point moyen d'un nuage",
+    "Déterminer la droite de Mayer",
+    "Faire une prévision à partir de la droite"
+  ],
+  "competences": [
+    "Ajuster un nuage de points par une droite et prévoir une valeur"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.BT.MAYER"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une entreprise de Douala note son chiffre d'affaires chaque année. Elle veut estimer celui de dans trois ans. Les points ne sont jamais parfaitement alignés, mais une **droite d'ajustement** résume la tendance. La **méthode de Mayer** en donne une facilement, à la main."
+    },
+    {
+      "type": "definition",
+      "term": "Point moyen",
+      "md": "Pour une série de couples (xᵢ ; yᵢ), le point moyen G a pour coordonnées (moyenne des x ; moyenne des y). La droite d'ajustement de Mayer passe par G."
+    },
+    {
+      "type": "explain",
+      "title": "Principe de la méthode de Mayer",
+      "md": "On range les points par abscisses croissantes et on les **coupe en deux groupes de même effectif**. On calcule le point moyen G₁ du premier groupe et G₂ du second. La **droite de Mayer** est la droite (G₁G₂). Elle passe aussi par le point moyen G de tout le nuage.",
+      "simpler": "Deux paquets de points, un point moyen pour chaque paquet, une droite entre les deux."
+    },
+    {
+      "type": "formula",
+      "label": "Équation de la droite de Mayer",
+      "expr": "y = a x + b, avec a = (y₂ - y₁) / (x₂ - x₁) et b = y₁ - a x₁",
+      "md": "(x₁ ; y₁) et (x₂ ; y₂) sont les coordonnées de G₁ et G₂."
+    },
+    {
+      "type": "explain",
+      "title": "Faire une prévision",
+      "md": "On remplace x par la valeur voulue dans y = ax + b. Cette prévision est fiable surtout près des données observées : plus on s'en éloigne, plus elle est incertaine.",
+      "more": "La droite de Mayer est une approximation, différente de la droite de régression par les moindres carrés."
+    },
+    {
+      "type": "method",
+      "title": "Déterminer la droite de Mayer",
+      "steps": [
+        "Ranger les points par x croissant et les couper en deux groupes de même effectif.",
+        "Calculer G₁ et G₂ (moyennes des x et des y de chaque groupe).",
+        "Calculer a = (y₂ − y₁)/(x₂ − x₁).",
+        "Calculer b = y₁ − a x₁.",
+        "Vérifier que G appartient à la droite."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Droite de Mayer",
+      "statement": "x : 1, 2, 3, 4, 5, 6 ; y : 8, 12, 13, 17, 20, 23. Détermine la droite de Mayer.",
+      "steps": [
+        "Groupe 1 (x = 1, 2, 3) : G₁ = (2 ; (8 + 12 + 13)/3) = (2 ; 11).",
+        "Groupe 2 (x = 4, 5, 6) : G₂ = (5 ; (17 + 20 + 23)/3) = (5 ; 20).",
+        "a = (20 − 11)/(5 − 2) = 3 ; b = 11 − 3 × 2 = 5.",
+        "Droite : y = 3x + 5."
+      ],
+      "result": "y = 3x + 5."
+    },
+    {
+      "type": "example",
+      "title": "Vérification avec G",
+      "statement": "Point moyen du même nuage ?",
+      "steps": [
+        "x moyen = 21/6 = 3,5 ; y moyen = 93/6 = 15,5.",
+        "3 × 3,5 + 5 = 15,5 : G est bien sur la droite."
+      ],
+      "result": "G (3,5 ; 15,5) appartient à la droite."
+    },
+    {
+      "type": "example",
+      "title": "Prévision",
+      "statement": "Avec y = 3x + 5, prévision pour x = 8 ?",
+      "steps": [
+        "y = 3 × 8 + 5 = 29."
+      ],
+      "result": "y = 29."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La méthode de Mayer sépare le nuage :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "en deux groupes de même effectif"
+          },
+          {
+            "id": "b",
+            "label": "en trois groupes",
+            "whyWrong": "Mayer utilise deux groupes."
+          }
+        ],
+        "answer": "a",
+        "hint": "Deux points moyens.",
+        "steps": [
+          "On forme G₁ et G₂.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "x = 1, 2, 3, 4, 5, 6. Moyenne des x ?",
+        "answer": "3.5",
+        "tolerance": 0,
+        "hint": "21/6.",
+        "steps": [
+          "21 / 6 = 3,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "G₁ = (2 ; 11) et G₂ = (5 ; 20). Coefficient directeur a ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "(y₂ − y₁)/(x₂ − x₁).",
+        "steps": [
+          "(20 − 11)/(5 − 2) = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Avec a = 3 et G₁ = (2 ; 11), valeur de b ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "b = y₁ − a x₁.",
+        "steps": [
+          "b = 11 − 6 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Droite y = 3x + 5. Prévision pour x = 10 ?",
+        "answer": "35",
+        "tolerance": 0,
+        "hint": "Remplace x.",
+        "steps": [
+          "3 × 10 + 5 = 35."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "G₁ = (2 ; 13) et G₂ = (6 ; 29). Ordonnée à l'origine b ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "a d'abord.",
+        "steps": [
+          "a = 16/4 = 4.",
+          "b = 13 − 4 × 2 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "x = 1, 2, 3, 4 ; y = 5, 7, 10, 12. Droite de Mayer : prévision pour x = 6 ?",
+        "answer": "17.25",
+        "tolerance": 0,
+        "hint": "G₁ et G₂ sur 2 points chacun.",
+        "steps": [
+          "G₁ = (1,5 ; 6) et G₂ = (3,5 ; 11).",
+          "a = 5/2 = 2,5 ; b = 6 − 2,5 × 1,5 = 2,25.",
+          "y(6) = 2,5 × 6 + 2,25 = 17,25."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Couper le nuage sans ranger les points par x croissant.",
+      "why": "Les deux groupes doivent correspondre aux petites puis aux grandes abscisses. Sans classement, G₁ et G₂ n'ont plus de sens et la droite est fausse.",
+      "right": "Ranger par x croissant, puis prendre la première moitié et la seconde moitié."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment la droite de Mayer résume un nuage de points.",
+      "model": "Je range les points par abscisses croissantes et je les sépare en deux groupes de même taille. Pour chaque groupe, je calcule le point moyen, G₁ et G₂. La droite qui passe par ces deux points résume la tendance du nuage. Je calcule son coefficient directeur et son ordonnée à l'origine, puis j'utilise l'équation pour prévoir une valeur.",
+      "checklist": [
+        "Range et sépare en deux groupes",
+        "Calcule G₁ et G₂",
+        "Trace la droite (G₁G₂)",
+        "Utilise l'équation pour prévoir"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Chiffre d'affaires d'une entreprise",
+      "situation": "Une entreprise relève son chiffre d'affaires y (en millions de F) pendant six ans : x = 1, 2, 3, 4, 5, 6 et y = 8, 12, 13, 17, 20, 23.",
+      "tasks": [
+        {
+          "prompt": "Calcule G₁ (trois premiers points) et G₂ (trois derniers).",
+          "points": 3,
+          "hint": "Moyennes.",
+          "answer": "G₁ = (2 ; 11) ; G₂ = (5 ; 20)."
+        },
+        {
+          "prompt": "Détermine l'équation de la droite de Mayer.",
+          "points": 3,
+          "hint": "a puis b.",
+          "answer": "a = 3 ; b = 5 ; y = 3x + 5."
+        },
+        {
+          "prompt": "Prévois le chiffre d'affaires pour x = 8.",
+          "points": 2,
+          "hint": "Remplace x.",
+          "answer": "y = 3 × 8 + 5 = 29 millions de F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Point moyen G = (moyenne des x ; moyenne des y).",
+        "Mayer : deux groupes de même effectif, points moyens G₁ et G₂.",
+        "a = (y₂ − y₁)/(x₂ − x₁) ; b = y₁ − a x₁.",
+        "La droite passe par G.",
+        "La prévision remplace x dans y = ax + b ; elle est fiable près des données."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Point moyen",
+          "back": "(moyenne des x ; moyenne des y)."
+        },
+        {
+          "front": "Droite de Mayer",
+          "back": "Droite (G₁G₂) ; passe aussi par G."
+        },
+        {
+          "front": "Coefficient directeur",
+          "back": "a = (y₂ − y₁)/(x₂ − x₁)."
+        },
+        {
+          "front": "Ordonnée à l'origine",
+          "back": "b = y₁ − a x₁."
+        },
+        {
+          "front": "Prévision",
+          "back": "Remplacer x dans y = ax + b."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "G₁ = (1 ; 4) et G₂ = (3 ; 10). a ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "(10 − 4)/(3 − 1).",
+          "steps": [
+            "6/2 = 3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Avec a = 3 et G₁ = (1 ; 4), b ?",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "4 − 3 × 1.",
+          "steps": [
+            "b = 1."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La droite de Mayer passe par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le point moyen G du nuage"
+            },
+            {
+              "id": "b",
+              "label": "l'origine du repère",
+              "whyWrong": "Rien ne l'impose."
+            }
+          ],
+          "answer": "a",
+          "hint": "Propriété de la méthode.",
+          "steps": [
+            "Elle passe par G.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Droite y = 3x + 1. Prévision pour x = 7 ?",
+          "answer": "22",
+          "tolerance": 0,
+          "hint": "3 × 7 + 1.",
+          "steps": [
+            "21 + 1 = 22."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "G₁ = (2 ; 13) et G₂ = (6 ; 29). Prévision pour x = 10 ?",
+          "answer": "45",
+          "tolerance": 0,
+          "hint": "a puis b.",
+          "steps": [
+            "a = 4 ; b = 13 − 8 = 5.",
+            "y = 4 × 10 + 5 = 45."
+          ]
+        }
+      ]
+    }
+  ]
+}

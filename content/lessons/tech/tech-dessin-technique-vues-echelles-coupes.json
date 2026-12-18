@@ -1,0 +1,379 @@
+{
+  "slug": "tech-dessin-technique-vues-echelles-coupes",
+  "locale": "fr",
+  "topicCode": "CX.TECH.DESSIN_VUES",
+  "title": "Dessin technique : traits, vues, échelles et coupes",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F1, F4",
+  "series": [
+    "F1",
+    "F4"
+  ],
+  "chapter": "Dessin technique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Choisir le bon type de trait",
+    "Placer les vues en projection orthogonale",
+    "Utiliser l'échelle",
+    "Reconnaître une coupe et ses hachures"
+  ],
+  "competences": [
+    "Lire et compléter un dessin d'ensemble ou de définition"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F1.LIAISONS"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation",
+    "tech-cameroon-tribune-bac-tech-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le dessin technique est le langage des techniciens. Un plan mal lu, c'est une pièce mal fabriquée. Il suit des règles : chaque **trait** a un sens, les **vues** sont alignées, les dimensions suivent une **échelle**, les **coupes** montrent l'intérieur."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les types de traits",
+      "md": "- **Continu fort** : contours et arêtes visibles.\n- **Interrompu fin** (tirets) : contours et arêtes cachés.\n- **Mixte fin** (trait-point) : axes de symétrie, axes de révolution.\n- **Continu fin** : lignes de cote, lignes d'attache, hachures."
+    },
+    {
+      "type": "explain",
+      "title": "Les vues en projection orthogonale",
+      "md": "On représente une pièce par plusieurs vues : **vue de face** (la plus informative, choisie comme vue principale), **vue de dessus** (placée **sous** la vue de face) et **vue de gauche** (placée à **droite** de la vue de face, en projection européenne). Les vues sont alignées : un point a la même largeur sur la vue de face et la vue de dessus, la même hauteur sur la vue de face et la vue de gauche.",
+      "simpler": "Dessus sous la face ; gauche à droite de la face."
+    },
+    {
+      "type": "explain",
+      "title": "Échelle et coupes",
+      "md": "L'**échelle** est le rapport entre une longueur sur le dessin et la longueur réelle : 1:2 (réduction), 1:1 (grandeur nature), 2:1 (agrandissement). Les **cotes** donnent toujours la dimension réelle, quelle que soit l'échelle. Une **coupe** montre l'intérieur : les parties coupées sont **hachurées** (traits continus fins à 45°), les hachures d'une même pièce ont le même sens et le même espacement. On distingue la coupe totale, la demi-coupe et la section sortie.",
+      "more": "Le plan de coupe est repéré par un trait mixte fin avec deux traits forts aux extrémités, des flèches et des lettres (A-A)."
+    },
+    {
+      "type": "formula",
+      "label": "Échelle",
+      "expr": "E = dimension sur le dessin / dimension réelle",
+      "md": "Dimension dessinée = E × dimension réelle."
+    },
+    {
+      "type": "method",
+      "title": "Lire un dessin",
+      "steps": [
+        "Repérer le cartouche, l'échelle et le format.",
+        "Identifier la vue de face.",
+        "Chercher les traits interrompus : ce sont les formes cachées.",
+        "Lire les cotes et les hachures."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Dimension sur le dessin",
+      "statement": "Pièce de 150 mm à l'échelle 1:5.",
+      "steps": [
+        "150 × 1/5 = 30."
+      ],
+      "result": "30 mm sur le dessin."
+    },
+    {
+      "type": "example",
+      "title": "Agrandissement",
+      "statement": "Un détail mesure 40 mm sur le dessin à l'échelle 2:1.",
+      "steps": [
+        "Dimension réelle = 40/2."
+      ],
+      "result": "20 mm réels."
+    },
+    {
+      "type": "example",
+      "title": "Retrouver l'échelle",
+      "statement": "Une longueur réelle de 100 mm est dessinée sur 25 mm.",
+      "steps": [
+        "E = 25/100 = 1/4."
+      ],
+      "result": "Échelle 1:4."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Les arêtes cachées se dessinent en :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "trait interrompu fin"
+          },
+          {
+            "id": "b",
+            "label": "trait continu fort",
+            "whyWrong": "Le trait continu fort est réservé aux arêtes visibles."
+          }
+        ],
+        "answer": "a",
+        "hint": "Tirets.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Angle des hachures par rapport à l'horizontale (degrés) :",
+        "answer": "45",
+        "tolerance": 0,
+        "hint": "Convention du dessin.",
+        "steps": [
+          "45°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Longueur sur le dessin (mm) d'une pièce de 150 mm à l'échelle 1:5 :",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "150/5.",
+        "steps": [
+          "30 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dimension réelle (mm) d'un détail de 40 mm dessiné à 2:1 :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "40/2.",
+        "steps": [
+          "20 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Échelle sous la forme 1:x pour 25 mm dessinés représentant 100 mm réels. x = ",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "100/25.",
+        "steps": [
+          "1:4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Longueur sur le dessin (mm) d'une poutre de 3 m à l'échelle 1:50 :",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "3 000/50.",
+        "steps": [
+          "60 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une pièce de 80 mm s'étend sur 160 mm sur le dessin. Le facteur d'agrandissement vaut :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "160/80.",
+        "steps": [
+          "Échelle 2:1."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Coter la dimension mesurée sur le dessin à l'échelle.",
+      "why": "La cote indique toujours la dimension **réelle** de la pièce. Si on cotait la dimension réduite, la pièce serait fabriquée trop petite.",
+      "right": "Écrire la valeur réelle, quelle que soit l'échelle."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment sont placées les vues d'une pièce.",
+      "model": "On choisit d'abord la vue de face. La vue de dessus se place en dessous, alignée verticalement. La vue de gauche se place à droite de la vue de face, alignée horizontalement. Ainsi, chaque point garde la même position d'une vue à l'autre.",
+      "checklist": [
+        "Cite la vue de face",
+        "Place le dessus et la gauche",
+        "Parle de l'alignement"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Lecture d'un dessin",
+      "situation": "Une pièce de 120 mm de long est représentée sur un dessin dont l'échelle est 1:2.",
+      "tasks": [
+        {
+          "prompt": "Quelle est la longueur sur le dessin ?",
+          "points": 2,
+          "hint": "120 × 1/2.",
+          "answer": "60 mm."
+        },
+        {
+          "prompt": "Quelle cote écrit-on sur le dessin ?",
+          "points": 2,
+          "hint": "Cote réelle.",
+          "answer": "120."
+        },
+        {
+          "prompt": "Comment dessine-t-on une rainure cachée ?",
+          "points": 2,
+          "hint": "Trait interrompu.",
+          "answer": "Trait interrompu fin."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Continu fort : visible ; interrompu fin : caché ; mixte fin : axes ; continu fin : cotes et hachures.",
+        "Dessus sous la face ; gauche à droite de la face.",
+        "Échelle = dessin / réel.",
+        "Cotes : valeurs réelles.",
+        "Coupe : parties coupées hachurées à 45°."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Trait interrompu fin",
+          "back": "Formes cachées."
+        },
+        {
+          "front": "Trait mixte fin",
+          "back": "Axes."
+        },
+        {
+          "front": "Échelle 2:1",
+          "back": "Agrandissement ×2."
+        },
+        {
+          "front": "Hachures",
+          "back": "Continu fin à 45°."
+        },
+        {
+          "front": "Cote",
+          "back": "Valeur réelle."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'échelle 1:1 signifie :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "grandeur nature"
+            },
+            {
+              "id": "b",
+              "label": "réduction",
+              "whyWrong": "Réduction : 1:2, 1:5..."
+            }
+          ],
+          "answer": "a",
+          "hint": "Dessin = réel.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Longueur dessinée (mm) pour 200 mm réels à 1:10 :",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "200/10.",
+          "steps": [
+            "20 mm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Longueur réelle (mm) pour 30 mm dessinés à 1:5 :",
+          "answer": "150",
+          "tolerance": 0,
+          "hint": "30 × 5.",
+          "steps": [
+            "150 mm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Longueur dessinée (mm) pour 15 mm réels à 4:1 :",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "15 × 4.",
+          "steps": [
+            "60 mm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un mur de 6 m est dessiné à l'échelle 1:100. Longueur dessinée (mm) :",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "6 000/100.",
+          "steps": [
+            "60 mm."
+          ]
+        }
+      ]
+    }
+  ]
+}

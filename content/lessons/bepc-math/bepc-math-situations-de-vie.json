@@ -1,0 +1,382 @@
+{
+  "slug": "bepc-math-situations-de-vie",
+  "locale": "fr",
+  "topicCode": "FM.SITUATION_BEPC",
+  "title": "Situations de vie : tarifs, clôtures et budgets (partie B)",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Équations, inéquations et systèmes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Traduire une situation par un calcul, une équation ou une inéquation",
+    "Comparer deux tarifs",
+    "Calculer le coût d'une clôture et vérifier un budget"
+  ],
+  "competences": [
+    "Résoudre une situation-problème et justifier une décision"
+  ],
+  "prerequisites": [
+    "MATH.EQUATIONS"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.EQ.4"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À la partie B de l'épreuve, on ne te demande pas seulement de calculer : on te demande de **conseiller** quelqu'un. Le père de Nana veut clôturer son terrain ; son budget suffit-il ?"
+    },
+    {
+      "type": "explain",
+      "title": "Ce qu'on attend de toi",
+      "md": "Une situation de vie donne un **contexte**, des **données** (parfois certaines sont inutiles) et des **tâches**. Pour chaque tâche, il faut :\n1. dire ce que l'on calcule ;\n2. calculer avec les unités ;\n3. **répondre par une phrase** qui prend la décision.",
+      "simpler": "Chiffres seuls = réponse incomplète. Termine toujours par « donc… »."
+    },
+    {
+      "type": "definition",
+      "term": "Tarif à part fixe",
+      "md": "Un tarif avec **abonnement** (part fixe) b et prix a par unité s'écrit **y = a × x + b**, où x est le nombre d'unités. Sans part fixe, y = a × x."
+    },
+    {
+      "type": "formula",
+      "label": "Outils fréquents",
+      "expr": "Périmètre d'un rectangle = 2 × (L + l)    Circonférence = 2 × π × r    Coût = quantité × prix unitaire"
+    },
+    {
+      "type": "explain",
+      "title": "Clôtures, piquets et rouleaux",
+      "md": "- La longueur de grillage est le **périmètre**, moins la largeur du **portail**.\n- Pour des piquets sur un contour **fermé**, nombre d'intervalles = périmètre / espacement ; il y a autant de piquets que d'intervalles.\n- Les rouleaux ne se coupent pas à l'achat : on **arrondit à l'entier supérieur**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Comparer deux tarifs",
+      "md": "On écrit chaque tarif en fonction de x, puis on résout **tarif A < tarif B**. La valeur de x qui rend les deux tarifs égaux est le **seuil** à partir duquel le choix change."
+    },
+    {
+      "type": "method",
+      "title": "Traiter une situation",
+      "steps": [
+        "Lire deux fois et souligner les données utiles.",
+        "Choisir l'inconnue x et dire ce qu'elle représente, avec son unité.",
+        "Écrire le calcul, l'équation ou l'inéquation.",
+        "Résoudre.",
+        "Vérifier que le résultat est plausible (entier, positif, bonne unité).",
+        "Répondre par une phrase."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Coût d'une clôture",
+      "statement": "Un terrain rectangulaire de 25 m sur 15 m a un portail de 3 m. Le grillage se vend en rouleaux de 10 m à 12 500 F. Quel est le coût du grillage ?",
+      "steps": [
+        "Périmètre : 2 × (25 + 15) = 80 m.",
+        "Grillage nécessaire : 80 − 3 = 77 m.",
+        "Rouleaux : 77 / 10 = 7,7, donc 8 rouleaux.",
+        "Coût : 8 × 12 500 = 100 000 F."
+      ],
+      "result": "Le grillage coûte 100 000 F CFA."
+    },
+    {
+      "type": "example",
+      "title": "Choisir un tarif",
+      "statement": "Cybercafé A : 300 F l'heure. Cybercafé B : carte à 1 500 F puis 200 F l'heure. À partir de combien d'heures B est-il plus avantageux ?",
+      "steps": [
+        "A(x) = 300x et B(x) = 200x + 1 500.",
+        "B < A : 200x + 1 500 < 300x.",
+        "1 500 < 100x, donc x > 15."
+      ],
+      "result": "B est plus avantageux au-delà de 15 heures ; à 15 heures les deux coûtent 4 500 F."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Acheter 7 rouleaux de 10 m pour 77 m parce que 7,7 « s'arrondit à 7 ».",
+      "why": "7 rouleaux ne donnent que 70 m : la clôture reste ouverte.",
+      "right": "On arrondit toujours à l'entier supérieur quand il faut couvrir un besoin."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de retirer le portail, ou de répondre à la question « le budget suffit-il ? ».",
+      "why": "Le coût est faux ou la tâche reste sans conclusion.",
+      "right": "Soustraire les ouvertures et comparer clairement coût et budget."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment comparer deux forfaits.",
+      "model": "J'appelle x la quantité consommée. J'écris le prix de chaque forfait en fonction de x. Je cherche quand l'un est inférieur à l'autre avec une inéquation. Je trouve un **seuil** et je conseille selon que la consommation est en dessous ou au-dessus.",
+      "checklist": [
+        "J'ai défini x",
+        "J'ai écrit les deux expressions",
+        "J'ai trouvé le seuil",
+        "J'ai donné un conseil"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le champ de M. Nana",
+      "situation": "M. Nana, à Dschang, clôture un champ rectangulaire de **40 m sur 30 m** avec des piquets espacés de **2 m** et **3 rangées** de fil barbelé. Un piquet coûte **500 F**, un rouleau de **100 m** de fil coûte **18 000 F**, la main-d'œuvre **25 000 F**. Il dispose de **150 000 F**.",
+      "tasks": [
+        {
+          "prompt": "Combien de piquets faut-il et combien coûtent-ils ?",
+          "points": 3,
+          "hint": "Contour fermé.",
+          "answer": "Périmètre : 2 × (40 + 30) = 140 m. Piquets : 140 / 2 = **70**. Coût : 70 × 500 = **35 000 F**."
+        },
+        {
+          "prompt": "Combien de rouleaux de fil faut-il et à quel coût ?",
+          "points": 3,
+          "answer": "Longueur : 3 × 140 = 420 m, soit 4,2 rouleaux : **5 rouleaux**, 5 × 18 000 = **90 000 F**."
+        },
+        {
+          "prompt": "Son budget suffit-il ? Justifie.",
+          "points": 2,
+          "answer": "Total : 35 000 + 90 000 + 25 000 = **150 000 F**. Le budget suffit **exactement**, sans aucune marge."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un taxi demande 500 F de prise en charge puis 200 F par kilomètre. Le prix pour x km est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "200x + 500"
+          },
+          {
+            "id": "b",
+            "label": "500x + 200",
+            "whyWrong": "La part fixe ne se multiplie pas."
+          },
+          {
+            "id": "c",
+            "label": "700x",
+            "whyWrong": "Les 500 F ne sont payés qu'une fois."
+          }
+        ],
+        "answer": "a",
+        "hint": "Part fixe + part variable.",
+        "steps": [
+          "y = 200x + 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Combien de mètres de grillage pour un carré de 12 m de côté avec un portail de 2 m ?",
+        "answer": "46",
+        "hint": "Périmètre moins portail.",
+        "steps": [
+          "4 × 12 − 2 = 46 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Il faut 53 m de tuyau, vendu par longueurs de 6 m. Combien de longueurs acheter ?",
+        "answer": "9",
+        "hint": "Arrondis au-dessus.",
+        "steps": [
+          "53 / 6 ≈ 8,8, donc 9."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Avec 20 000 F, on paie 5 000 F de frais fixes puis des cahiers à 350 F. Nombre maximal de cahiers ?",
+        "answer": "42",
+        "hint": "350x + 5 000 ≤ 20 000.",
+        "steps": [
+          "350x ≤ 15 000.",
+          "x ≤ 42,86 : au plus 42 cahiers."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : sur un contour fermé de 60 m avec un piquet tous les 3 m, il faut 20 piquets.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Autant de piquets que d'intervalles.",
+        "steps": [
+          "60 / 3 = 20."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Définir l'inconnue et son unité.",
+        "Tarif avec abonnement : y = ax + b.",
+        "Comparer des tarifs : résoudre une inéquation et trouver le seuil.",
+        "Arrondir au-dessus pour un achat, au-dessous pour un nombre maximal avec un budget.",
+        "Toujours conclure par une phrase."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Périmètre d'un rectangle ?",
+          "back": "2 × (L + l)."
+        },
+        {
+          "front": "Circonférence d'un cercle ?",
+          "back": "2 × π × r."
+        },
+        {
+          "front": "Tarif avec part fixe ?",
+          "back": "y = ax + b."
+        },
+        {
+          "front": "Combien de rouleaux pour 7,2 ?",
+          "back": "8."
+        },
+        {
+          "front": "Piquets sur contour fermé ?",
+          "back": "Périmètre / espacement."
+        },
+        {
+          "front": "Que signifie le seuil de deux tarifs ?",
+          "back": "La quantité pour laquelle ils coûtent le même prix."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Prix de 6 km avec y = 200x + 500 (en F) ?",
+          "answer": "1700",
+          "hint": "Remplace x par 6.",
+          "steps": [
+            "200 × 6 + 500 = 1 700 F."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Tarif A : 150x. Tarif B : 100x + 2 000. Pour quelle valeur de x sont-ils égaux ?",
+          "answer": "40",
+          "hint": "150x = 100x + 2 000.",
+          "steps": [
+            "50x = 2 000, x = 40."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Longueur d'une clôture autour d'un bassin circulaire de rayon 5 m (π ≈ 3,14), en m ?",
+          "answer": "31.4",
+          "tolerance": 0.01,
+          "hint": "2πr.",
+          "steps": [
+            "2 × 3,14 × 5 = 31,4 m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Remets les étapes dans l'ordre.",
+          "answer": "a,b,c,d",
+          "data": {
+            "items": [
+              {
+                "id": "c",
+                "label": "Résoudre"
+              },
+              {
+                "id": "a",
+                "label": "Choisir l'inconnue"
+              },
+              {
+                "id": "d",
+                "label": "Conclure par une phrase"
+              },
+              {
+                "id": "b",
+                "label": "Écrire l'équation"
+              }
+            ]
+          },
+          "hint": "Du choix de x à la réponse.",
+          "steps": [
+            "Inconnue, équation, résolution, conclusion."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : au seuil, les deux tarifs coûtent le même prix.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Définition.",
+          "steps": [
+            "C'est la solution de l'égalité."
+          ]
+        }
+      ]
+    }
+  ]
+}

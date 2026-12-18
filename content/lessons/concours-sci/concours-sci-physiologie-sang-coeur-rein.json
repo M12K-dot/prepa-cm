@@ -1,0 +1,378 @@
+{
+  "slug": "concours-sci-physiologie-sang-coeur-rein",
+  "locale": "fr",
+  "topicCode": "CS.SVT.PHYSIO",
+  "title": "Physiologie : sang, cœur et rein",
+  "subject": "SVT",
+  "exams": [
+    "FMSB",
+    "ENS_SCIENCES"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Physiologie humaine",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire la composition du sang",
+    "Décrire le fonctionnement du cœur et la circulation",
+    "Calculer un débit cardiaque",
+    "Décrire la formation de l'urine"
+  ],
+  "competences": [
+    "Répondre aux QCM de physiologie"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.SVT.PHYSIO"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le cœur bat environ 100 000 fois par jour et le rein filtre l'équivalent de tout le sang plusieurs fois. Trois organes à connaître : le **sang** qui transporte, le **cœur** qui pompe et le **rein** qui épure."
+    },
+    {
+      "type": "explain",
+      "title": "Le sang",
+      "md": "Le sang est un tissu liquide formé du **plasma** (eau, sels, protéines, glucose) et des **cellules** : globules rouges (transport de O₂ grâce à l'hémoglobine, 4,5 à 5 millions/mm³), globules blancs (défense, 4 000 à 10 000/mm³), plaquettes (coagulation, 150 000 à 400 000/mm³).",
+      "simpler": "Plasma = le liquide ; globules rouges = transport ; globules blancs = défense ; plaquettes = coagulation."
+    },
+    {
+      "type": "explain",
+      "title": "Le cœur et la circulation",
+      "md": "Le cœur a **quatre cavités** : deux oreillettes et deux ventricules. La circulation est **double et fermée** : la petite circulation (cœur droit, poumons) oxygène le sang ; la grande circulation (cœur gauche, organes) distribue le sang oxygéné. Les valvules imposent un sens unique. Un cycle cardiaque dure environ 0,8 s : systole auriculaire, systole ventriculaire, diastole générale.",
+      "more": "Les artères partent du cœur ; les veines y reviennent."
+    },
+    {
+      "type": "formula",
+      "label": "Débit cardiaque",
+      "expr": "Q_c = f_c × V_es",
+      "md": "f_c : fréquence cardiaque (battements/min). V_es : volume d'éjection systolique (mL par battement). Q_c en mL/min."
+    },
+    {
+      "type": "explain",
+      "title": "Le rein et l'urine",
+      "md": "Le **néphron** est l'unité du rein. Dans le glomérule, la **filtration** produit environ 180 L par jour d'urine primitive. Le **tubule** réabsorbe l'eau, le glucose et les sels utiles ; il **sécrète** certaines substances. L'urine définitive (≈ 1,5 L par jour) contient l'eau, l'urée et les déchets. Le glucose n'apparaît dans l'urine qu'en cas de diabète (dépassement du seuil de réabsorption).",
+      "more": "Les reins participent aussi au maintien de l'équilibre de l'eau et du pH."
+    },
+    {
+      "type": "method",
+      "title": "Passer d'une durée de cycle à une fréquence",
+      "steps": [
+        "Convertir la durée en secondes.",
+        "f_c = 60 / T (battements par minute).",
+        "Utiliser ensuite Q_c = f_c × V_es."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Fréquence cardiaque",
+      "statement": "Un cycle dure 0,8 s.",
+      "steps": [
+        "f_c = 60/0,8."
+      ],
+      "result": "f_c = 75 battements par minute."
+    },
+    {
+      "type": "example",
+      "title": "Débit cardiaque",
+      "statement": "f_c = 75 /min, V_es = 80 mL.",
+      "steps": [
+        "Q_c = 75 × 80 = 6 000 mL/min."
+      ],
+      "result": "Q_c = 6 L/min."
+    },
+    {
+      "type": "example",
+      "title": "Lecture d'une analyse",
+      "statement": "Du glucose est détecté dans l'urine d'un patient.",
+      "steps": [
+        "Le tubule réabsorbe normalement tout le glucose.",
+        "Un excès de glucose dans le sang dépasse la capacité de réabsorption."
+      ],
+      "result": "Signe possible de diabète."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le transport du dioxygène est assuré par :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "les globules rouges"
+          },
+          {
+            "id": "b",
+            "label": "les plaquettes",
+            "whyWrong": "Les plaquettes servent à la coagulation."
+          }
+        ],
+        "answer": "a",
+        "hint": "Hémoglobine.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre de cavités du cœur :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "Deux oreillettes, deux ventricules.",
+        "steps": [
+          "4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f_c (battements/min) pour un cycle de 0,8 s :",
+        "answer": "75",
+        "tolerance": 0,
+        "hint": "60/0,8.",
+        "steps": [
+          "75."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Q_c (L/min) : f_c = 75 /min, V_es = 80 mL.",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "6 000 mL.",
+        "steps": [
+          "6 L/min."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Q_c (L/min) : f_c = 70 /min, V_es = 70 mL.",
+        "answer": "4.9",
+        "tolerance": 0.05,
+        "hint": "70 × 70 = 4 900 mL.",
+        "steps": [
+          "4,9 L/min."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Volume éjecté (L) en 10 min au débit de 5 L/min :",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "5 × 10.",
+        "steps": [
+          "50 L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Sur 180 L filtrés par jour, 1,5 L sont excrétés. Volume réabsorbé (L) :",
+        "answer": "178.5",
+        "tolerance": 0.05,
+        "hint": "180 − 1,5.",
+        "steps": [
+          "178,5 L."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que les veines transportent toujours du sang pauvre en dioxygène.",
+      "why": "Ce qui définit une veine, c'est le sens du trajet vers le cœur, pas la richesse en O₂. Les veines pulmonaires conduisent du sang oxygéné vers le cœur.",
+      "right": "Artère : s'éloigne du cœur. Veine : revient au cœur."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment se forme l'urine.",
+      "model": "Le sang est filtré dans le glomérule du néphron : cela donne l'urine primitive, environ 180 litres par jour. Le tubule réabsorbe l'eau, le glucose et les sels utiles. Il ne reste que 1,5 litre d'urine définitive, chargée en urée et en déchets.",
+      "checklist": [
+        "Cite la filtration glomérulaire",
+        "Parle de la réabsorption tubulaire",
+        "Compare 180 L et 1,5 L"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le cœur d'un sportif",
+      "situation": "Un sportif au repos a un cycle cardiaque de 1 s et un volume d'éjection systolique de 90 mL.",
+      "tasks": [
+        {
+          "prompt": "Calcule sa fréquence cardiaque.",
+          "points": 2,
+          "hint": "60/T.",
+          "answer": "60 battements/min."
+        },
+        {
+          "prompt": "Calcule son débit cardiaque.",
+          "points": 3,
+          "hint": "f_c × V_es.",
+          "answer": "60 × 90 = 5 400 mL/min = 5,4 L/min."
+        },
+        {
+          "prompt": "Quel volume de sang éjecte-t-il en une heure ?",
+          "points": 3,
+          "hint": "× 60 min.",
+          "answer": "5,4 × 60 = 324 L."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sang : plasma + globules rouges, blancs et plaquettes.",
+        "Cœur : 4 cavités ; circulation double et fermée.",
+        "Q_c = f_c × V_es.",
+        "Rein : filtration (180 L/jour) puis réabsorption.",
+        "Urine définitive : ≈ 1,5 L/jour."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Globules rouges",
+          "back": "Transport de O₂."
+        },
+        {
+          "front": "Plaquettes",
+          "back": "Coagulation."
+        },
+        {
+          "front": "Débit cardiaque",
+          "back": "f_c × V_es."
+        },
+        {
+          "front": "Néphron",
+          "back": "Unité de filtration du rein."
+        },
+        {
+          "front": "Urine primitive",
+          "back": "≈ 180 L par jour."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f_c (battements/min) pour un cycle de 1 s :",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "60/1.",
+          "steps": [
+            "60."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La filtration du sang a lieu dans :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le glomérule"
+            },
+            {
+              "id": "b",
+              "label": "le tubule",
+              "whyWrong": "Le tubule réabsorbe."
+            }
+          ],
+          "answer": "a",
+          "hint": "Début du néphron.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Q_c (mL/min) : f_c = 60, V_es = 80 mL.",
+          "answer": "4800",
+          "tolerance": 0,
+          "hint": "60 × 80.",
+          "steps": [
+            "4 800."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Cycle de 0,6 s. f_c (battements/min) :",
+          "answer": "100",
+          "tolerance": 0,
+          "hint": "60/0,6.",
+          "steps": [
+            "100."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Q_c = 5 L/min. Volume éjecté (L) en 24 h :",
+          "answer": "7200",
+          "tolerance": 0,
+          "hint": "5 × 60 × 24.",
+          "steps": [
+            "7 200 L."
+          ]
+        }
+      ]
+    }
+  ]
+}

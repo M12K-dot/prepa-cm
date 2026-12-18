@@ -1,0 +1,407 @@
+{
+  "slug": "bac-pc-fission-fusion-nucleaires",
+  "locale": "fr",
+  "topicCode": "PF.PHY.FISSION_FUSION",
+  "title": "Réactions nucléaires provoquées : fission et fusion",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Physique nucléaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire les équations de fission et de fusion",
+    "Calculer l'énergie libérée par défaut de masse E = Δm c²",
+    "Expliquer la réaction en chaîne et le principe d'un réacteur"
+  ],
+  "competences": [
+    "Comparer fission et fusion"
+  ],
+  "prerequisites": [
+    "PHY.NUCLEAIRE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.NUCLEAIRE"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une centrale nucléaire produit l'électricité avec quelques kilogrammes de combustible, là où une centrale à gaz brûlerait des milliers de tonnes. Et le Soleil brille grâce à la **fusion** de l'hydrogène. Deux réactions nucléaires **provoquées**, une même idée : la masse se transforme en énergie."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Équivalence masse-énergie",
+      "md": "Une réaction libère l'énergie **E = |Δm| c²**, où |Δm| est la différence de masse entre réactifs et produits. 1 u = 931,5 MeV/c² donc **1 u ↔ 931,5 MeV**."
+    },
+    {
+      "type": "definition",
+      "term": "Fission nucléaire",
+      "md": "Cassure d'un noyau lourd (uranium 235) sous l'impact d'un neutron lent en deux noyaux plus légers, avec émission de 2 à 3 neutrons et libération d'environ **200 MeV**."
+    },
+    {
+      "type": "formula",
+      "label": "Exemple de fission",
+      "expr": "²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n",
+      "md": "Lois de Soddy : 235 + 1 = 141 + 92 + 3 = 236 et 92 + 0 = 56 + 36 + 0."
+    },
+    {
+      "type": "explain",
+      "title": "Réaction en chaîne et réacteur",
+      "md": "Les neutrons émis peuvent provoquer d'autres fissions : c'est la **réaction en chaîne**. Dans un réacteur :\n\n- le **modérateur** (eau, graphite) ralentit les neutrons ;\n- les **barres de contrôle** (cadmium, bore) absorbent les neutrons et règlent la puissance ;\n- le **fluide caloporteur** transporte la chaleur vers un échangeur et une turbine.",
+      "simpler": "Un neutron en libère trois : si on ne contrôle pas, le nombre de fissions explose, d'où les barres de contrôle."
+    },
+    {
+      "type": "explain",
+      "title": "Bilan énergétique d'une réaction nucléaire",
+      "md": "L'énergie libérée vient de la perte de masse : **E = Δm · c²**, avec Δm = m(réactifs) − m(produits) en kg et c = 3,00 × 10⁸ m/s.\n\nEn physique nucléaire on utilise souvent l'unité u : 1 u correspond à **931,5 MeV**. Une réaction est exoénergique si Δm > 0.",
+      "simpler": "Un peu de masse disparaît et devient de l'énergie."
+    },
+    {
+      "type": "definition",
+      "term": "Fusion nucléaire",
+      "md": "Réunion de deux noyaux légers en un noyau plus lourd. Elle exige une température de l'ordre de 10⁷ à 10⁸ K pour vaincre la répulsion électrique."
+    },
+    {
+      "type": "formula",
+      "label": "Exemple de fusion",
+      "expr": "²₁H + ³₁H → ⁴₂He + ¹₀n + 17,6 MeV",
+      "md": "Deutérium et tritium. Le Soleil fusionne l'hydrogène en hélium."
+    },
+    {
+      "type": "method",
+      "title": "Calculer l'énergie libérée",
+      "steps": [
+        "Écrire l'équation et vérifier A et Z.",
+        "Calculer Δm = m(réactifs) − m(produits) en u.",
+        "Convertir : E = Δm × 931,5 MeV.",
+        "Pour une masse donnée, calculer le nombre de noyaux N = (m/M) N_A.",
+        "Énergie totale = N × énergie par réaction."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Énergie de la fusion D–T",
+      "statement": "m(²H) = 2,01410 u ; m(³H) = 3,01605 u ; m(⁴He) = 4,00260 u ; m(n) = 1,00866 u. Calcule l'énergie libérée.",
+      "steps": [
+        "Réactifs : 2,01410 + 3,01605 = 5,03015 u.",
+        "Produits : 4,00260 + 1,00866 = 5,01126 u.",
+        "Δm = 0,01889 u ; E = 0,01889 × 931,5."
+      ],
+      "result": "E ≈ 17,6 MeV par réaction."
+    },
+    {
+      "type": "example",
+      "title": "Un kilogramme d'uranium 235",
+      "statement": "Chaque fission libère 200 MeV. M(²³⁵U) = 235 g/mol, N_A = 6,02 × 10²³. Quelle énergie pour 1 kg ?",
+      "steps": [
+        "n = 1000/235 = 4,26 mol ; N = 2,56 × 10²⁴ noyaux.",
+        "E₁ = 200 MeV = 200 × 1,6 × 10⁻¹³ J = 3,2 × 10⁻¹¹ J.",
+        "E = 2,56 × 10²⁴ × 3,2 × 10⁻¹¹."
+      ],
+      "result": "E ≈ 8,2 × 10¹³ J, équivalent à environ 2 800 tonnes de charbon."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La fission d'un noyau d'uranium 235 est déclenchée par :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un neutron lent"
+          },
+          {
+            "id": "b",
+            "label": "un proton rapide",
+            "whyWrong": "Répulsion électrique."
+          },
+          {
+            "id": "c",
+            "label": "un photon visible",
+            "whyWrong": "Pas assez d'énergie."
+          }
+        ],
+        "answer": "a",
+        "hint": "Neutron.",
+        "steps": [
+          "Neutron thermique."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre de neutrons émis par la fission ²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + x n ?",
+        "answer": "3",
+        "hint": "Conservation de A.",
+        "steps": [
+          "236 − 233 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Δm = 0,2 u. E en MeV ?",
+        "tolerance": 0.01,
+        "answer": "186.3",
+        "hint": "× 931,5.",
+        "steps": [
+          "186,3 MeV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "1 g de matière converti totalement en énergie. E en J ? (c = 3,0 × 10⁸) ; réponse en 10¹³ J",
+        "answer": "9",
+        "hint": "mc².",
+        "steps": [
+          "10⁻³ × 9 × 10¹⁶ = 9 × 10¹³ J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une fusion libère 17,6 MeV. Énergie en J ? (en 10⁻¹² J)",
+        "tolerance": 0.01,
+        "answer": "2.82",
+        "hint": "× 1,6 × 10⁻¹³.",
+        "steps": [
+          "17,6 × 1,6 × 10⁻¹³ = 2,82 × 10⁻¹² J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : la fusion se produit facilement à température ambiante.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Répulsion coulombienne.",
+        "steps": [
+          "Il faut 10⁷ K ou plus."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de vérifier la conservation de A et Z dans l'équation",
+      "why": "Une équation nucléaire fausse donne des produits inexistants.",
+      "right": "Équilibrer nucléons et charges."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre masse molaire et masse du noyau",
+      "why": "Pour N, utiliser m/M × N_A ; pour Δm, utiliser des masses en u.",
+      "right": "Ne pas mélanger les deux."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une réaction en chaîne a besoin de barres de contrôle.",
+      "model": "Chaque fission libère deux à trois neutrons qui peuvent en provoquer d'autres. Sans freinage, le nombre de fissions croît de façon exponentielle. Les barres de contrôle absorbent des neutrons et maintiennent en moyenne un seul neutron par fission qui en provoque une autre : la puissance reste stable.",
+      "checklist": [
+        "Neutrons multipliés",
+        "Croissance exponentielle",
+        "Absorption par les barres",
+        "Un neutron utile par fission"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Centrale nucléaire",
+      "situation": "Une centrale de puissance électrique P = 900 MW a un rendement de 33 %. Chaque fission libère 200 MeV.",
+      "tasks": [
+        {
+          "prompt": "Quelle est la puissance thermique ?",
+          "points": 1,
+          "hint": "P/η.",
+          "answer": "900/0,33 ≈ 2 730 MW."
+        },
+        {
+          "prompt": "Combien de fissions par seconde ?",
+          "points": 2,
+          "hint": "Puissance / énergie par fission.",
+          "answer": "2,73 × 10⁹ / 3,2 × 10⁻¹¹ ≈ 8,5 × 10¹⁹ fissions/s."
+        },
+        {
+          "prompt": "Quelle masse d'uranium 235 est consommée par jour ?",
+          "points": 2,
+          "hint": "N = fissions/s × 86 400 ; m = N/N_A × 235.",
+          "answer": "N ≈ 7,4 × 10²⁴ ; m ≈ 2,9 kg."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "E = |Δm| c² ; 1 u ↔ 931,5 MeV.",
+        "Fission : noyau lourd + neutron lent → deux noyaux + 2 à 3 neutrons + 200 MeV.",
+        "Réaction en chaîne contrôlée par barres de contrôle et modérateur.",
+        "Fusion : noyaux légers → noyau plus lourd, 10⁷ à 10⁸ K.",
+        "D + T → ⁴He + n + 17,6 MeV.",
+        "Conservation de A et Z."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Énergie libérée",
+          "back": "E = Δm c²"
+        },
+        {
+          "front": "1 u en énergie",
+          "back": "931,5 MeV"
+        },
+        {
+          "front": "Fission de l'U-235",
+          "back": "environ 200 MeV par noyau"
+        },
+        {
+          "front": "Rôle du modérateur",
+          "back": "ralentir les neutrons"
+        },
+        {
+          "front": "Fusion D–T",
+          "back": "17,6 MeV"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Δm = 0,1 u. E en MeV ?",
+          "tolerance": 0.01,
+          "answer": "93.15",
+          "hint": "× 931,5.",
+          "steps": [
+            "93,15."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Les barres de contrôle servent à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "absorber des neutrons"
+            },
+            {
+              "id": "b",
+              "label": "ralentir les neutrons",
+              "whyWrong": "Rôle du modérateur."
+            },
+            {
+              "id": "c",
+              "label": "produire la chaleur",
+              "whyWrong": "La chaleur vient des fissions."
+            }
+          ],
+          "answer": "a",
+          "hint": "Contrôle.",
+          "steps": [
+            "Absorption."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Équation ²³⁵U + n → ¹⁴⁴Ba + ⁸⁹Kr + x n. x ?",
+          "answer": "3",
+          "hint": "A.",
+          "steps": [
+            "236 − 233 = 3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la fusion libère plus d'énergie par nucléon que la fission.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Ordre de grandeur.",
+          "steps": [
+            "Environ 3,5 MeV contre 0,85 MeV par nucléon."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Fission : 8,2 × 10¹³ J pour 1 kg d'U-235. Pour 3 kg ? (en 10¹⁴ J)",
+          "tolerance": 0.01,
+          "answer": "2.46",
+          "hint": "× 3.",
+          "steps": [
+            "2,46 × 10¹⁴ J."
+          ]
+        }
+      ]
+    }
+  ]
+}

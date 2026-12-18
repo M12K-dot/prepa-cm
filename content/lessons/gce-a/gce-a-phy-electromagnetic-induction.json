@@ -1,0 +1,402 @@
+{
+  "slug": "gce-a-phy-electromagnetic-induction",
+  "locale": "en",
+  "topicCode": "PG.APHY.INDUCTION",
+  "title": "Electromagnetic induction",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Electromagnetism",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use magnetic flux Φ = BA cos θ",
+    "Apply Faraday's and Lenz's laws",
+    "Calculate emf in a moving conductor, a generator and a transformer"
+  ],
+  "competences": [
+    "Predict the direction of an induced current",
+    "Relate emf to the rate of change of flux"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.PHY.PG.4"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A bicycle dynamo lights a lamp when the wheel turns, and power stations make electricity for Cameroon with the same principle. A changing magnetic field produces an emf: **electromagnetic induction**."
+    },
+    {
+      "type": "explain",
+      "title": "Flux and Faraday's law",
+      "md": "The magnetic flux through a coil of area A in a field B at angle θ between B and the normal is Φ = BA cos θ (weber, Wb = T m²). **Faraday's law:** the induced emf equals the rate of change of flux linkage: ε = −N dΦ/dt. **Lenz's law:** the induced current opposes the change that causes it (the minus sign).",
+      "simpler": "No change of flux, no emf; faster change, larger emf."
+    },
+    {
+      "type": "explain",
+      "title": "Applications",
+      "md": "A rod of length l moving at speed v perpendicular to B has ε = Blv. A coil rotating at angular speed ω gives ε = NBAω sin ωt. A transformer links two coils on an iron core: V_s/V_p = N_s/N_p, and for an ideal one V_pI_p = V_sI_s. Transformers work only with changing (a.c.) current.",
+      "simpler": "Spinning a coil or sliding a rod in a field changes the flux."
+    },
+    {
+      "type": "definition",
+      "term": "Magnetic flux linkage",
+      "md": "NΦ, the product of the number of turns and the flux through each."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Faraday and Lenz",
+      "md": "ε = −N ΔΦ/Δt. The direction of the induced current is such as to oppose the change in flux."
+    },
+    {
+      "type": "formula",
+      "label": "Flux",
+      "expr": "Φ = B A cos θ"
+    },
+    {
+      "type": "formula",
+      "label": "Faraday",
+      "expr": "ε = N |ΔΦ/Δt|"
+    },
+    {
+      "type": "formula",
+      "label": "Moving rod",
+      "expr": "ε = B l v"
+    },
+    {
+      "type": "formula",
+      "label": "Generator",
+      "expr": "ε = N B A ω sin ωt"
+    },
+    {
+      "type": "formula",
+      "label": "Transformer",
+      "expr": "V_s/V_p = N_s/N_p"
+    },
+    {
+      "type": "method",
+      "title": "Induction problems",
+      "steps": [
+        "Find the flux before and after (or the rate of change).",
+        "Calculate ΔΦ/Δt.",
+        "Multiply by N.",
+        "Use Lenz's law for the direction.",
+        "Use I = ε/R for the current."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Changing field",
+      "statement": "A coil of 200 turns and area 0.010 m² has B rising from 0 to 0.50 T in 0.10 s, perpendicular to the coil. Find the emf.",
+      "steps": [
+        "ΔΦ = 0.50 × 0.010 = 5.0×10⁻³ Wb.",
+        "ε = 200 × 5.0×10⁻³/0.10."
+      ],
+      "result": "ε = 10 V"
+    },
+    {
+      "type": "example",
+      "title": "Moving rod",
+      "statement": "A rod 0.50 m long moves at 4.0 m s⁻¹ perpendicular to B = 0.20 T in a circuit of resistance 2.0 Ω. Find ε, I and the force needed.",
+      "steps": [
+        "ε = 0.20 × 0.50 × 4.0 = 0.40 V.",
+        "I = 0.20 A.",
+        "F = BIl = 0.20 × 0.20 × 0.50 = 0.020 N."
+      ],
+      "result": "0.40 V, 0.20 A, 0.020 N"
+    },
+    {
+      "type": "example",
+      "title": "Transformer",
+      "statement": "A transformer steps 230 V down to 12 V. The primary has 1150 turns. Find the secondary turns.",
+      "steps": [
+        "N_s = 1150 × 12/230."
+      ],
+      "result": "60 turns"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lenz's law says that the induced current:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "opposes the change producing it"
+          },
+          {
+            "id": "b",
+            "label": "always flows clockwise",
+            "whyWrong": "Direction depends on the situation."
+          },
+          {
+            "id": "c",
+            "label": "is proportional to the resistance",
+            "whyWrong": "Current depends on ε/R."
+          }
+        ],
+        "answer": "a",
+        "hint": "Conservation of energy.",
+        "steps": [
+          "It opposes the change."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: an emf is induced in a coil only when the flux linkage changes.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Faraday.",
+        "steps": [
+          "A steady flux induces nothing."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "B = 0.30 T and A = 0.020 m² perpendicular. Find the flux in mWb.",
+        "answer": "6",
+        "hint": "BA.",
+        "steps": [
+          "6.0×10⁻³ Wb."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A rod of 0.2 m moves at 3 m s⁻¹ perpendicular to B = 0.5 T. Find the emf in volts.",
+        "answer": "0.3",
+        "hint": "Blv.",
+        "steps": [
+          "0.5 × 0.2 × 3 = 0.3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A transformer has N_p = 500, N_s = 50 and V_p = 230 V. Find V_s in volts.",
+        "answer": "23",
+        "hint": "N ratio.",
+        "steps": [
+          "230 × 50/500 = 23."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A coil of 100 turns has its flux fall from 0.04 Wb to 0.01 Wb in 0.05 s. Find the size of the emf in volts.",
+        "answer": "60",
+        "hint": "N ΔΦ/Δt.",
+        "steps": [
+          "100 × 0.03/0.05 = 60."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Forgetting the number of turns N.",
+      "why": "The emf is proportional to the flux linkage NΦ.",
+      "right": "Multiply the flux change by N."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how Lenz's law follows from conservation of energy.",
+      "model": "If the induced current helped the change, the system would speed up by itself and create energy from nothing. So the induced current must oppose the change, and work must be done to move the magnet or conductor.",
+      "checklist": [
+        "I linked Lenz's law to energy conservation",
+        "I said the current opposes the change",
+        "I mentioned the work done by the mover"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A simple generator",
+      "situation": "A coil has 50 turns of area 0.020 m² and rotates at 50 Hz in a uniform field of 0.40 T.",
+      "tasks": [
+        {
+          "prompt": "Find ω.",
+          "points": 1,
+          "hint": "2πf.",
+          "answer": "ω = 2π × 50 = 314 rad s⁻¹."
+        },
+        {
+          "prompt": "Find the peak emf.",
+          "points": 2,
+          "hint": "NBAω.",
+          "answer": "ε₀ = NBAω = 50 × 0.40 × 0.020 × 314 = 126 V."
+        },
+        {
+          "prompt": "Find the r.m.s. emf and the flux when the emf is zero.",
+          "points": 3,
+          "hint": "Emf is greatest when flux changes fastest.",
+          "answer": "ε_rms = 126/√2 = 89 V. At zero emf the flux is maximum, Φ = BA = 8.0×10⁻³ Wb."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Flux",
+          "back": "BA cos θ"
+        },
+        {
+          "front": "Faraday's law",
+          "back": "ε = N ΔΦ/Δt"
+        },
+        {
+          "front": "Moving rod",
+          "back": "Blv"
+        },
+        {
+          "front": "Transformer",
+          "back": "V_s/V_p = N_s/N_p"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Changing flux induces an emf.",
+        "Lenz: the induced current opposes the change.",
+        "Blv for rods; NBAω for coils.",
+        "Transformers need a.c."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The weber is equivalent to:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "T m²"
+            },
+            {
+              "id": "b",
+              "label": "T m",
+              "whyWrong": "Flux needs an area."
+            },
+            {
+              "id": "c",
+              "label": "V s⁻¹",
+              "whyWrong": "A volt is a weber per second."
+            }
+          ],
+          "answer": "a",
+          "hint": "Φ = BA.",
+          "steps": [
+            "T m²."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An ideal transformer delivers 12 V at 2 A. Find the primary power in watts.",
+          "answer": "24",
+          "hint": "Power in = power out.",
+          "steps": [
+            "12 × 2 = 24 W."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a transformer can step up a steady d.c. voltage.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "No change of flux.",
+          "steps": [
+            "It needs changing current."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "The speed of a rod in a field is doubled. By what factor does the emf change?",
+          "answer": "2",
+          "hint": "ε = Blv.",
+          "steps": [
+            "Proportional to v: 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A single coil has Φ = 0.2t² (Wb, t in s). Find the size of the emf at t = 2 s in volts.",
+          "answer": "0.8",
+          "hint": "dΦ/dt = 0.4t.",
+          "steps": [
+            "0.4 × 2 = 0.8 V."
+          ]
+        }
+      ]
+    }
+  ]
+}

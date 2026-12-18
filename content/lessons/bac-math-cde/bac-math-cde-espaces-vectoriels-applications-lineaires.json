@@ -1,0 +1,413 @@
+{
+  "slug": "bac-math-cde-espaces-vectoriels-applications-lineaires",
+  "locale": "fr",
+  "topicCode": "FM.ESP_VECT",
+  "title": "Espaces vectoriels et applications linéaires",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Algèbre linéaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Reconnaître un sous-espace vectoriel et une base",
+    "Calculer la dimension d'un espace et d'un sous-espace",
+    "Déterminer le noyau et l'image d'une application linéaire et utiliser le théorème du rang"
+  ],
+  "competences": [
+    "Démontrer qu'une application est linéaire et en étudier l'injectivité et la surjectivité"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.ESV.1"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un menuisier de Bertoua mélange du bois (a kg) et du vernis (b L) selon des recettes. Toute recette est une **combinaison linéaire** de deux produits de base. Les **espaces vectoriels** étudient ce principe en toute généralité : sommes de vecteurs, multiples, familles qui engendrent tout l'espace."
+    },
+    {
+      "type": "definition",
+      "term": "Espace vectoriel réel",
+      "md": "Ensemble E muni d'une addition interne et d'une multiplication externe par les réels, vérifiant les règles usuelles (associativité, commutativité, vecteur nul, opposé, distributivité). Exemples : ℝ², ℝ³, l'ensemble des polynômes, l'ensemble des fonctions de ℝ dans ℝ."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Sous-espace vectoriel",
+      "md": "F ⊂ E est un **sous-espace vectoriel** si et seulement si :\n\n- F contient le vecteur nul ;\n- F est stable par addition : u, v ∈ F ⇒ u + v ∈ F ;\n- F est stable par multiplication par un réel : u ∈ F, λ ∈ ℝ ⇒ λu ∈ F."
+    },
+    {
+      "type": "explain",
+      "title": "Familles libres, génératrices, bases",
+      "md": "- Une famille (u₁, …, u_p) est **libre** si λ₁u₁ + … + λ_pu_p = 0 entraîne λ₁ = … = λ_p = 0.\n- Elle est **génératrice** de E si tout vecteur de E s'écrit comme combinaison linéaire des uᵢ.\n- Une **base** est une famille à la fois libre et génératrice : tout vecteur s'écrit alors **de façon unique** dans cette base.\n\nLa **dimension** de E est le nombre de vecteurs d'une base (toutes les bases ont le même cardinal). dim ℝⁿ = n.",
+      "simpler": "Une base, c'est la plus petite équipe de vecteurs capable de fabriquer tous les autres, sans doublon.",
+      "more": "Dans un espace de dimension n : une famille libre de n vecteurs est une base ; une famille génératrice de n vecteurs est une base."
+    },
+    {
+      "type": "explain",
+      "title": "Vérifier qu'une application est linéaire",
+      "md": "Pour montrer que f : E → F est linéaire, on vérifie, pour tous vecteurs u, v et tout scalaire λ :\n\n1. f(u + v) = f(u) + f(v) ;\n2. f(λu) = λ f(u).\n\nOn peut regrouper : f(λu + v) = λ f(u) + f(v). Conséquence utile : f(0) = 0. Si f(0) ≠ 0, l'application n'est pas linéaire.",
+      "simpler": "Une application linéaire respecte la somme et la multiplication par un nombre."
+    },
+    {
+      "type": "definition",
+      "term": "Application linéaire",
+      "md": "f : E → F est **linéaire** si f(u + v) = f(u) + f(v) et f(λu) = λ f(u) pour tous u, v ∈ E et λ ∈ ℝ. Son **noyau** est Ker f = {u ∈ E : f(u) = 0} et son **image** est Im f = {f(u) : u ∈ E}."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Noyau, image, théorème du rang",
+      "md": "Ker f est un sous-espace de E et Im f un sous-espace de F.\n\n- f injective ⇔ Ker f = {0}.\n- f surjective ⇔ Im f = F.\n- **Théorème du rang** (E de dimension finie) : **dim E = dim Ker f + dim Im f**."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une application linéaire de ℝ³ dans ℝ²",
+      "steps": [
+        "Vérifier la linéarité avec f(u + v) et f(λu).",
+        "Résoudre f(x, y, z) = (0, 0) pour trouver Ker f.",
+        "En déduire une base de Ker f et sa dimension.",
+        "Appliquer le théorème du rang : dim Im f = 3 − dim Ker f.",
+        "Conclure sur injectivité (Ker f = {0}) et surjectivité (dim Im f = dim de l'espace d'arrivée)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Un sous-espace de ℝ³",
+      "statement": "Montre que F = {(x, y, z) ∈ ℝ³ : x + y − z = 0} est un sous-espace et donne une base.",
+      "steps": [
+        "(0, 0, 0) ∈ F.",
+        "Si (x, y, z) et (x', y', z') sont dans F, la somme vérifie (x + x') + (y + y') − (z + z') = 0 ; le produit par λ aussi.",
+        "Un élément de F s'écrit (x, y, x + y) = x(1, 0, 1) + y(0, 1, 1).",
+        "Les deux vecteurs ne sont pas colinéaires : ils sont libres."
+      ],
+      "result": "F est un plan de ℝ³, de base ((1, 0, 1), (0, 1, 1)) et de dimension 2."
+    },
+    {
+      "type": "example",
+      "title": "Noyau et image",
+      "statement": "f(x, y, z) = (x + y, y − z). Détermine Ker f, Im f et étudie injectivité et surjectivité.",
+      "steps": [
+        "Linéaire : chaque composante est une expression linéaire des coordonnées.",
+        "f(x, y, z) = (0, 0) ⇔ x = −y et z = y : Ker f = {(−t, t, t)} = Vect(−1, 1, 1), dimension 1.",
+        "Rang : dim Im f = 3 − 1 = 2 = dim ℝ², donc Im f = ℝ²."
+      ],
+      "result": "f n'est pas injective (Ker f ≠ {0}) mais elle est surjective."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "dim ℝ³ est égale à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3"
+          },
+          {
+            "id": "b",
+            "label": "2",
+            "whyWrong": "Plan."
+          },
+          {
+            "id": "c",
+            "label": "9",
+            "whyWrong": "Pas le cardinal d'une base."
+          }
+        ],
+        "answer": "a",
+        "hint": "Base canonique.",
+        "steps": [
+          "(1,0,0), (0,1,0), (0,0,1)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Dimension de ℝ⁵ ?",
+        "answer": "5",
+        "hint": "Base canonique.",
+        "steps": [
+          "5 vecteurs."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f : ℝ³ → ℝ² linéaire avec dim Ker f = 1. Quel est le rang de f ?",
+        "answer": "2",
+        "hint": "Théorème du rang.",
+        "steps": [
+          "3 − 1 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "f : ℝ⁴ → ℝ² linéaire surjective. Quelle est la dimension de son noyau ?",
+        "answer": "2",
+        "hint": "dim Im f = 2.",
+        "steps": [
+          "4 − 2 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Parmi ces ensembles, lequel est un sous-espace de ℝ² ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "{(x, y) : x = 2y}"
+          },
+          {
+            "id": "b",
+            "label": "{(x, y) : x + y = 1}",
+            "whyWrong": "Il ne contient pas (0, 0)."
+          },
+          {
+            "id": "c",
+            "label": "{(x, y) : x ≥ 0}",
+            "whyWrong": "Non stable par multiplication par −1."
+          }
+        ],
+        "answer": "a",
+        "hint": "Vérifie (0, 0) et la stabilité.",
+        "steps": [
+          "Droite vectorielle passant par l'origine."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : une famille de 3 vecteurs de ℝ² peut être libre.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "dim ℝ² = 2.",
+        "steps": [
+          "Dans un espace de dimension 2, toute famille libre a au plus 2 vecteurs."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de vérifier que le vecteur nul appartient au sous-ensemble",
+      "why": "Un ensemble sans vecteur nul ne peut pas être un sous-espace.",
+      "right": "Toujours commencer par (0, …, 0) ∈ F."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Conclure qu'une famille est libre parce qu'aucun vecteur n'est un multiple d'un autre, avec plus de deux vecteurs",
+      "why": "Trois vecteurs peuvent être dépendants sans que deux d'entre eux soient colinéaires.",
+      "right": "Résoudre λ₁u₁ + λ₂u₂ + λ₃u₃ = 0."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique avec tes mots ce que dit le théorème du rang.",
+      "model": "Une application linéaire envoie l'espace de départ sur son image. Les vecteurs du noyau « disparaissent » : ils sont envoyés sur 0. La dimension de départ se partage donc entre ce qui disparaît (noyau) et ce qui reste (image) : dim E = dim Ker f + dim Im f.",
+      "checklist": [
+        "Noyau = ce qui est écrasé",
+        "Image = ce qui reste",
+        "Les dimensions s'ajoutent",
+        "Application pour injectivité et surjectivité"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Étude d'une application",
+      "situation": "Soit f : ℝ³ → ℝ³ définie par f(x, y, z) = (x − y, y − z, z − x).",
+      "tasks": [
+        {
+          "prompt": "Montrer que f est linéaire.",
+          "points": 1,
+          "hint": "Chaque composante est une combinaison linéaire.",
+          "answer": "f(u + v) = f(u) + f(v) et f(λu) = λf(u)."
+        },
+        {
+          "prompt": "Déterminer Ker f.",
+          "points": 2,
+          "hint": "Résous x = y = z.",
+          "answer": "x − y = 0, y − z = 0, z − x = 0 donnent x = y = z : Ker f = Vect(1, 1, 1), dimension 1."
+        },
+        {
+          "prompt": "En déduire dim Im f. f est-elle bijective ?",
+          "points": 2,
+          "hint": "Théorème du rang.",
+          "answer": "dim Im f = 3 − 1 = 2 < 3 : ni surjective ni injective, donc non bijective."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sous-espace : contient 0, stable par + et par multiplication par un réel.",
+        "Famille libre : seule combinaison nulle = coefficients nuls.",
+        "Base = famille libre et génératrice ; dim = nombre de vecteurs d'une base.",
+        "f linéaire : f(u + v) = f(u) + f(v), f(λu) = λf(u).",
+        "Ker f = {u : f(u) = 0} ; Im f = {f(u)}.",
+        "Théorème du rang : dim E = dim Ker f + dim Im f."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Sous-espace vectoriel",
+          "back": "contient 0, stable par addition et par multiplication externe"
+        },
+        {
+          "front": "Base",
+          "back": "famille libre et génératrice"
+        },
+        {
+          "front": "f injective",
+          "back": "Ker f = {0}"
+        },
+        {
+          "front": "Théorème du rang",
+          "back": "dim E = dim Ker f + dim Im f"
+        },
+        {
+          "front": "dim ℝⁿ",
+          "back": "n"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "dim ℝ⁷ ?",
+          "answer": "7",
+          "hint": "n.",
+          "steps": [
+            "7."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f : ℝ⁵ → ℝ³ linéaire, dim Ker f = 3. rang de f ?",
+          "answer": "2",
+          "hint": "5 − 3.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Si Ker f = {0}, alors f est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "injective"
+            },
+            {
+              "id": "b",
+              "label": "surjective",
+              "whyWrong": "Pas forcément."
+            },
+            {
+              "id": "c",
+              "label": "nulle",
+              "whyWrong": "Elle ne l'est pas forcément."
+            }
+          ],
+          "answer": "a",
+          "hint": "Critère d'injectivité.",
+          "steps": [
+            "Ker f = {0} ⇔ f injective."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "F = Vect((1, 0, 0), (0, 1, 0)) dans ℝ³. dim F ?",
+          "answer": "2",
+          "hint": "Deux vecteurs libres.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : toute application linéaire envoie 0 sur 0.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "f(0·u) = 0·f(u).",
+          "steps": [
+            "f(0) = 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

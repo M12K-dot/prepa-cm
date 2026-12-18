@@ -1,0 +1,407 @@
+{
+  "slug": "gce-a-acc-adjustments-depreciation",
+  "locale": "en",
+  "topicCode": "GA.COMPTA.ADJUSTMENTS",
+  "title": "Final accounts: depreciation and adjustments",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Accounting",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate depreciation by the straight-line and reducing-balance methods",
+    "Adjust accounts for accruals, prepayments, bad debts and provisions",
+    "Explain the matching and prudence concepts"
+  ],
+  "competences": [
+    "Compute the figure to charge to the profit and loss account",
+    "Compute net book value"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ACC.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At the end of the year a business must record costs that belong to the year even if not yet paid, and spread the cost of equipment over its life. These adjustments make final accounts fair and comparable."
+    },
+    {
+      "type": "explain",
+      "title": "Depreciation",
+      "md": "A non-current asset such as a vehicle loses value through use and time. **Depreciation** spreads its cost over its useful life as an expense in the profit and loss account; the asset is shown in the balance sheet at **net book value (NBV)** = cost − accumulated depreciation. **Straight-line**: annual charge = (cost − residual value) ÷ useful life in years, equal each year. **Reducing balance**: annual charge = fixed percentage × NBV at the start of the year, so the charge falls each year. Depreciation is a non-cash expense: it does not move money, and the asset is not 'revalued'.",
+      "simpler": "Straight-line gives equal charges; reducing balance gives larger early charges."
+    },
+    {
+      "type": "explain",
+      "title": "Accruals, prepayments, bad debts and provisions",
+      "md": "The **accruals (matching) concept** says expenses and revenues are recorded in the period they relate to, not when cash moves. An **accrued expense** is owed at the year end (add to the expense and show as a current liability). A **prepayment** is paid in advance for the next period (deduct from the expense and show as a current asset). A **bad debt** is a debt that will not be paid and is written off as an expense. A **provision for doubtful debts** (for example 5% of debtors) is an estimate of future bad debts, and only the **change** in the provision is charged to the profit and loss account, following the **prudence concept** (do not overstate profit or assets). Closing inventory is valued at the **lower of cost and net realisable value**.",
+      "simpler": "Match expenses to the period, and be prudent in valuing assets."
+    },
+    {
+      "type": "definition",
+      "term": "Net book value",
+      "md": "The cost of a non-current asset minus its accumulated depreciation."
+    },
+    {
+      "type": "definition",
+      "term": "Prepayment",
+      "md": "A payment made in advance for a benefit that falls in a later period, treated as a current asset."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Provision for doubtful debts",
+      "md": "Only the increase or decrease in the provision is recorded as an expense or income in the profit and loss account."
+    },
+    {
+      "type": "formula",
+      "label": "Straight-line depreciation",
+      "expr": "annual charge = (cost − residual value) ÷ useful life"
+    },
+    {
+      "type": "formula",
+      "label": "Reducing balance",
+      "expr": "annual charge = rate × net book value at start of year"
+    },
+    {
+      "type": "method",
+      "title": "Making year-end adjustments",
+      "steps": [
+        "Identify each adjustment from the trial balance notes.",
+        "Adjust the expense or income account for the period.",
+        "Show the accrual or prepayment in the balance sheet.",
+        "Calculate depreciation and update the NBV.",
+        "Calculate the change in the provision."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Straight-line",
+      "statement": "A vehicle costs 5 000 000 FCFA, residual value 500 000 FCFA, life 5 years. Find the annual charge.",
+      "steps": [
+        "(5 000 000 − 500 000) ÷ 5."
+      ],
+      "result": "900 000 FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Reducing balance",
+      "statement": "A machine costing 4 000 000 FCFA is depreciated at 20% on reducing balance. Find the charge in year 2.",
+      "steps": [
+        "Year 1: 20% × 4 000 000 = 800 000, NBV 3 200 000.",
+        "Year 2: 20% × 3 200 000."
+      ],
+      "result": "640 000 FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Prepayment",
+      "statement": "Insurance of 120 000 FCFA was paid for the 12 months from 1 October. The year end is 31 December. Find the prepayment.",
+      "steps": [
+        "9 months fall in the next year.",
+        "9 ÷ 12 × 120 000."
+      ],
+      "result": "90 000 FCFA"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Depreciation is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a non-cash expense"
+          },
+          {
+            "id": "b",
+            "label": "a cash payment",
+            "whyWrong": "No cash moves."
+          },
+          {
+            "id": "c",
+            "label": "an asset",
+            "whyWrong": "It is an expense."
+          }
+        ],
+        "answer": "a",
+        "hint": "Spreading cost.",
+        "steps": [
+          "Non-cash expense."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a prepayment is shown as a current asset.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Paid in advance.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Cost 3 000 000, residual value 300 000, life 9 years, straight line. Find the annual charge.",
+        "answer": "300000",
+        "hint": "(3 000 000 − 300 000) ÷ 9.",
+        "steps": [
+          "2 700 000 ÷ 9 = 300 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Debtors are 800 000 and the provision is 5%. Find the provision.",
+        "answer": "40000",
+        "hint": "5% of 800 000.",
+        "steps": [
+          "40 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The old provision was 30 000 and the new provision is 40 000. How much is charged to profit and loss?",
+        "answer": "10000",
+        "hint": "The increase.",
+        "steps": [
+          "40 000 − 30 000 = 10 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "An asset costing 2 500 000 has accumulated depreciation of 1 000 000. Find the NBV.",
+        "answer": "1500000",
+        "hint": "Cost minus depreciation.",
+        "steps": [
+          "1 500 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Charging the whole provision, not the change, to profit and loss.",
+      "why": "The provision is carried forward each year; only the increase or decrease goes through the account.",
+      "right": "Compare the new and the old provision."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why depreciation is charged.",
+      "model": "An asset gives benefit over several years, so its cost is spread over its life, matching cost with the revenue it helps to earn. It also reflects the fall in value of the asset.",
+      "checklist": [
+        "I mentioned spreading the cost",
+        "I mentioned matching",
+        "I mentioned that no cash moves"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Year-end adjustments",
+      "situation": "A trader's rent paid is 600 000 FCFA, of which 100 000 relates to the next year. Wages paid are 900 000, and 150 000 is owed.",
+      "tasks": [
+        {
+          "prompt": "Find the rent expense for the year.",
+          "points": 2,
+          "hint": "Deduct the prepayment.",
+          "answer": "600 000 − 100 000 = 500 000 FCFA."
+        },
+        {
+          "prompt": "Find the wages expense for the year.",
+          "points": 2,
+          "hint": "Add the accrual.",
+          "answer": "900 000 + 150 000 = 1 050 000 FCFA."
+        },
+        {
+          "prompt": "Where does the 150 000 appear in the balance sheet?",
+          "points": 1,
+          "hint": "It is owed.",
+          "answer": "As a current liability (accrued expenses)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Straight-line",
+          "back": "(cost − residual) ÷ life"
+        },
+        {
+          "front": "NBV",
+          "back": "Cost − accumulated depreciation"
+        },
+        {
+          "front": "Accrued expense",
+          "back": "Owed; current liability"
+        },
+        {
+          "front": "Prepayment",
+          "back": "Paid ahead; current asset"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Depreciation spreads cost over life.",
+        "Accruals and prepayments match expenses to the year.",
+        "Only the change in the provision is charged.",
+        "Prudence values assets cautiously."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "An accrued expense is shown as:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a current liability"
+            },
+            {
+              "id": "b",
+              "label": "a current asset",
+              "whyWrong": "That is a prepayment."
+            },
+            {
+              "id": "c",
+              "label": "capital",
+              "whyWrong": "It is not capital."
+            }
+          ],
+          "answer": "a",
+          "hint": "Owed.",
+          "steps": [
+            "Current liability."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "20% reducing balance on an asset of NBV 500 000. Find the charge.",
+          "answer": "100000",
+          "hint": "20% × 500 000.",
+          "steps": [
+            "100 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: depreciation involves a cash payment each year.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "It is non-cash.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Insurance of 240 000 for 12 months; 3 months fall in the next year. Find the prepayment.",
+          "answer": "60000",
+          "hint": "3/12 × 240 000.",
+          "steps": [
+            "60 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Inventory is valued at:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "the lower of cost and net realisable value"
+            },
+            {
+              "id": "b",
+              "label": "selling price",
+              "whyWrong": "Not prudent."
+            },
+            {
+              "id": "c",
+              "label": "the higher of cost and selling price",
+              "whyWrong": "Not prudent."
+            }
+          ],
+          "answer": "a",
+          "hint": "Prudence.",
+          "steps": [
+            "Lower of cost and NRV."
+          ]
+        }
+      ]
+    }
+  ]
+}

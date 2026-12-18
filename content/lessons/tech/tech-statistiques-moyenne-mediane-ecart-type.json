@@ -1,0 +1,302 @@
+{
+  "slug": "tech-statistiques-moyenne-mediane-ecart-type",
+  "locale": "fr",
+  "topicCode": "TE.MATH.STATS",
+  "title": "Statistiques descriptives",
+  "subject": "MATH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "CL_1ERE",
+    "BAC_TECH",
+    "CL_TLE"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4",
+    "G1"
+  ],
+  "chapter": "Maths : statistiques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer moyenne, médiane et mode",
+    "Calculer fréquences et pourcentages",
+    "Calculer variance et écart type"
+  ],
+  "competences": [
+    "Maîtriser : Statistiques descriptives"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.STATS"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une série de notes, de prix, de tailles : les **statistiques** la résument en quelques nombres. Moyenne, médiane et écart type n'ont pas le même rôle."
+    },
+    {
+      "type": "explain",
+      "title": "Position",
+      "md": "**Effectif total** N = somme des effectifs. **Fréquence = effectif / N**. **Moyenne = Σ(valeur × effectif) / N**. **Mode** : valeur d'effectif maximal. **Médiane** : valeur qui coupe la série ordonnée en deux moitiés égales ; pour N impair c'est la valeur du milieu, pour N pair c'est la moyenne des deux valeurs centrales. **Étendue = max − min**. Exemple 4, 6, 6, 8, 10 : moyenne 6,8 ; médiane 6 ; mode 6 ; étendue 6."
+    },
+    {
+      "type": "explain",
+      "title": "Dispersion",
+      "md": "La **variance** V est la moyenne des carrés des écarts à la moyenne : **V = Σ(xᵢ − x̄)² / N**. L'**écart type σ = √V**. Pour 2, 4, 6 : x̄ = 4 ; écarts −2, 0, 2 ; carrés 4, 0, 4 ; V = 8/3 ≈ 2,67 ; σ ≈ 1,63. Plus σ est petit, plus les valeurs sont proches de la moyenne. Pour des données regroupées en classes, on prend le **centre** de chaque classe."
+    },
+    {
+      "type": "example",
+      "title": "Moyenne et médiane",
+      "statement": "Notes : 4, 6, 6, 8, 10.",
+      "steps": [
+        "Somme 34 ; 34/5.",
+        "Médiane : valeur centrale."
+      ],
+      "result": "Moyenne 6,8 ; médiane 6."
+    },
+    {
+      "type": "example",
+      "title": "Écart type",
+      "statement": "Valeurs 2, 4, 6.",
+      "steps": [
+        "x̄ = 4.",
+        "V = (4 + 0 + 4)/3.",
+        "σ = √(8/3)."
+      ],
+      "result": "σ ≈ 1,63."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Moyenne de 4, 6, 6, 8, 10 :",
+        "answer": "6.8",
+        "tolerance": 0,
+        "hint": "34/5.",
+        "steps": [
+          "34/5. Résultat : 6.8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Médiane de 4, 6, 6, 8, 10 :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Valeur centrale.",
+        "steps": [
+          "Valeur centrale. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Mode de 4, 6, 6, 8, 10 :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Plus fréquent.",
+        "steps": [
+          "Plus fréquent. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Étendue de 4, 6, 6, 8, 10 :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "10 − 4.",
+        "steps": [
+          "10 − 4. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Médiane de 2, 4, 6, 8 :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "(4 + 6)/2.",
+        "steps": [
+          "(4 + 6)/2. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre moyenne et médiane.",
+      "why": "La moyenne dépend de toutes les valeurs ; la médiane est le milieu et résiste aux valeurs extrêmes.",
+      "right": "Ordonner la série avant de chercher la médiane."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Notes d'une classe",
+      "situation": "Notes de 5 élèves : 8, 10, 12, 12, 18.",
+      "tasks": [
+        {
+          "prompt": "Calcule la moyenne.",
+          "points": 2,
+          "hint": "60/5.",
+          "answer": "12."
+        },
+        {
+          "prompt": "Donne la médiane et le mode.",
+          "points": 2,
+          "hint": "Valeur centrale ; la plus fréquente.",
+          "answer": "Médiane 12 ; mode 12."
+        },
+        {
+          "prompt": "Calcule l'étendue.",
+          "points": 1,
+          "hint": "18 − 8.",
+          "answer": "10."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Moyenne pondérée.",
+        "Médiane : ordonner d'abord.",
+        "Mode = plus fréquent.",
+        "Étendue = max − min.",
+        "σ = √V."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Moyenne",
+          "back": "Σ(valeur × effectif)/N."
+        },
+        {
+          "front": "Médiane",
+          "back": "Valeur du milieu."
+        },
+        {
+          "front": "Mode",
+          "back": "Valeur la plus fréquente."
+        },
+        {
+          "front": "Étendue",
+          "back": "Max − min."
+        },
+        {
+          "front": "Écart type",
+          "back": "Racine de la variance."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Fréquence (%) d'une valeur d'effectif 5 sur un total de 20 :",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "5/20.",
+          "steps": [
+            "5/20. Résultat : 25."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Moyenne pondérée : notes 10 (effectif 2) et 14 (effectif 3).",
+          "answer": "12.4",
+          "tolerance": 0.001,
+          "hint": "(20 + 42)/5.",
+          "steps": [
+            "(20 + 42)/5. Résultat : 12.4."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Variance de 2, 4, 6 (valeur approchée) :",
+          "answer": "2.67",
+          "tolerance": 0.01,
+          "hint": "8/3.",
+          "steps": [
+            "8/3. Résultat : 2.67."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Écart type de 3, 3, 3 :",
+          "answer": "0",
+          "tolerance": 0.001,
+          "hint": "Aucune dispersion.",
+          "steps": [
+            "Aucune dispersion. Résultat : 0."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Un écart type petit signifie :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "des valeurs très dispersées",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "des valeurs proches de la moyenne"
+            },
+            {
+              "id": "c",
+              "label": "une moyenne nulle",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Dispersion.",
+          "steps": [
+            "La bonne réponse est : des valeurs proches de la moyenne."
+          ]
+        }
+      ]
+    }
+  ]
+}

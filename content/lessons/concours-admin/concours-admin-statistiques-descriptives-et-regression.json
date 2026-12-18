@@ -1,0 +1,310 @@
+{
+  "slug": "concours-admin-statistiques-descriptives-et-regression",
+  "locale": "fr",
+  "topicCode": "CG.MATH.STATS",
+  "title": "Statistique descriptive et ajustement",
+  "subject": "MATH",
+  "exams": [
+    "ESSEC",
+    "ISSEA",
+    "IFORD",
+    "IIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Maths : statistiques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer paramètres de position et de dispersion",
+    "Ajuster une droite",
+    "Interpréter une corrélation"
+  ],
+  "competences": [
+    "Maîtriser : Statistique descriptive et ajustement"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.MATH.STATS"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les statistiques résument des données. Au niveau concours : **moyenne**, **écart type**, **droite de régression**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Série à une variable",
+      "md": "**Moyenne** x̄ = Σ(xᵢ nᵢ)/N. **Médiane** : valeur centrale de la série ordonnée. **Variance** V = Σ nᵢ(xᵢ − x̄)²/N ; **écart type σ = √V**. Pour 2, 4, 6 : x̄ = 4, V = 8/3, σ ≈ 1,63. **Quartiles** Q1 et Q3 encadrent la moitié centrale ; **écart interquartile** = Q3 − Q1. **Fréquence** = effectif/N. Données groupées en classes : on prend le **centre de classe**."
+    },
+    {
+      "type": "explain",
+      "title": "Deux variables",
+      "md": "Le **point moyen** G(x̄ ; ȳ) appartient à la droite de régression **y = ax + b**, avec **a = cov(x, y)/V(x)** et **b = ȳ − a x̄**. **cov(x, y) = (1/N)Σxᵢyᵢ − x̄ȳ**. Le **coefficient de corrélation r** est entre −1 et 1 : proche de ±1, la liaison est forte. Exemple : x = 1, 2, 3, 4, 5 ; y = 2, 4, 5, 4, 5 : x̄ = 3, ȳ = 4, a = 0,6 ; b = 2,2 ; pour x = 6, on prévoit y = 5,8. **Corrélation n'est pas causalité**."
+    },
+    {
+      "type": "example",
+      "title": "Moyenne",
+      "statement": "Notes : 4, 6, 6, 8, 10.",
+      "steps": [
+        "34/5."
+      ],
+      "result": "Moyenne 6,8 ; médiane 6."
+    },
+    {
+      "type": "example",
+      "title": "Prévision",
+      "statement": "Droite y = 0,6x + 2,2.",
+      "steps": [
+        "x = 6."
+      ],
+      "result": "y = 5,8."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Moyenne de 4, 6, 6, 8, 10 :",
+        "answer": "6.8",
+        "tolerance": 0,
+        "hint": "34/5.",
+        "steps": [
+          "34/5. Résultat : 6.8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Médiane de 4, 6, 6, 8, 10 :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Valeur centrale.",
+        "steps": [
+          "Valeur centrale. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Étendue de 4, 6, 6, 8, 10 :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "10 − 4.",
+        "steps": [
+          "10 − 4. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Variance de 2, 4, 6 (valeur approchée) :",
+        "answer": "2.67",
+        "tolerance": 0.01,
+        "hint": "8/3.",
+        "steps": [
+          "8/3. Résultat : 2.67."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Écart type de 2, 4, 6 (valeur approchée) :",
+        "answer": "1.63",
+        "tolerance": 0.01,
+        "hint": "√2,67.",
+        "steps": [
+          "√2,67. Résultat : 1.63."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prolonger la droite très loin des données.",
+      "why": "L'extrapolation est peu fiable.",
+      "right": "Prévoir seulement près des données."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Ajuster une droite",
+      "situation": "Dépenses de publicité x (en milliers de F) : 10, 20, 30, 40 ; ventes y : 100, 150, 160, 210.",
+      "tasks": [
+        {
+          "prompt": "Calcule x̄ et ȳ.",
+          "points": 2,
+          "hint": "100/4 ; 620/4.",
+          "answer": "x̄ = 25 ; ȳ = 155."
+        },
+        {
+          "prompt": "Calcule a, sachant cov = 262,5 et V(x) = 125.",
+          "points": 3,
+          "hint": "262,5/125.",
+          "answer": "a = 2,1."
+        },
+        {
+          "prompt": "Écris la droite et prévois y pour x = 50.",
+          "points": 3,
+          "hint": "b = 155 − 52,5 = 102,5.",
+          "answer": "y = 2,1x + 102,5 ; y(50) = 207,5."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Moyenne, médiane, écart type.",
+        "Point moyen G.",
+        "a = cov/V.",
+        "r proche de ±1.",
+        "Extrapolation prudente."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Moyenne",
+          "back": "Σ nᵢxᵢ/N."
+        },
+        {
+          "front": "σ",
+          "back": "Racine de la variance."
+        },
+        {
+          "front": "Point moyen",
+          "back": "(x̄ ; ȳ)."
+        },
+        {
+          "front": "a",
+          "back": "cov/V(x)."
+        },
+        {
+          "front": "r",
+          "back": "Entre −1 et 1."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Coefficient a : cov = 1,2 et V(x) = 2 :",
+          "answer": "0.6",
+          "tolerance": 0.001,
+          "hint": "1,2/2.",
+          "steps": [
+            "1,2/2. Résultat : 0.6."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "b = ȳ − a x̄ avec ȳ = 4, a = 0,6, x̄ = 3 :",
+          "answer": "2.2",
+          "tolerance": 0.001,
+          "hint": "4 − 1,8.",
+          "steps": [
+            "4 − 1,8. Résultat : 2.2."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Prévision y pour x = 6 avec y = 0,6x + 2,2 :",
+          "answer": "5.8",
+          "tolerance": 0.001,
+          "hint": "3,6 + 2,2.",
+          "steps": [
+            "3,6 + 2,2. Résultat : 5.8."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un coefficient r proche de −1 indique :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une forte liaison négative"
+            },
+            {
+              "id": "b",
+              "label": "aucune liaison",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une forte liaison positive",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "y baisse quand x monte.",
+          "steps": [
+            "La bonne réponse est : une forte liaison négative."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La droite de régression passe par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'origine toujours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le point moyen"
+            },
+            {
+              "id": "c",
+              "label": "aucun point",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "G.",
+          "steps": [
+            "La bonne réponse est : le point moyen."
+          ]
+        }
+      ]
+    }
+  ]
+}

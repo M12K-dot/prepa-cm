@@ -1,0 +1,294 @@
+{
+  "slug": "bepc-math-applications-affines",
+  "locale": "fr",
+  "topicCode": "MATH.FONCTIONS_AFF",
+  "title": "Applications linéaires et applications affines",
+  "subject": "MATH",
+  "exams": ["BEPC", "CL_3E"],
+  "level": "3e",
+  "series": [],
+  "chapter": "Applications affines",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Reconnaître une application linéaire et une application affine, calculer une image et un antécédent",
+    "Déterminer une application affine connaissant deux nombres et leurs images",
+    "Représenter graphiquement une application affine et lire son sens de variation"
+  ],
+  "competences": [
+    "Modéliser un tarif ou un coût par une application affine",
+    "Comparer deux offres par le calcul et graphiquement"
+  ],
+  "prerequisites": ["MATH.EQUATIONS", "FM.REPERE_DROITES"],
+  "syllabusRefs": ["BEPC-MATH.FA.1", "BEPC-MATH.FA.2", "BEPC-MATH.FA.3"],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Maroua, un réparateur de motos demande 2 000 FCFA pour se déplacer, plus 1 500 FCFA par heure de travail. Pour x heures, il facture 1 500x + 2 000 FCFA. Ce prix est une **application affine** du temps de travail.\n\nAu BEPC, les applications affines servent à comparer des tarifs, à lire un graphique et à résoudre des problèmes de la vie courante."
+    },
+    {
+      "type": "explain",
+      "title": "Application linéaire : la proportionnalité",
+      "md": "Une **application linéaire** est une application de la forme f : x ↦ ax, où a est un nombre fixé appelé **coefficient**.\n\nElle traduit une situation de **proportionnalité** : si 1 kg de tomates coûte 600 FCFA, x kg coûtent 600x FCFA.\n\nSa représentation graphique est une **droite qui passe par l'origine** du repère.",
+      "simpler": "Linéaire = proportionnel : quand x double, f(x) double aussi.",
+      "more": "Le coefficient a s'obtient en divisant une image par son nombre : a = f(x) / x pour x ≠ 0."
+    },
+    {
+      "type": "definition",
+      "term": "Application affine",
+      "md": "Une **application affine** est une application de la forme f : x ↦ ax + b, où a et b sont deux nombres fixés.\n\n- a est le **coefficient directeur** ;\n- b est l'**ordonnée à l'origine** : b = f(0).\n\nSi b = 0, l'application est linéaire. Si a = 0, elle est constante."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Sens de variation et représentation graphique",
+      "md": "Soit f(x) = ax + b.\n\n- Si a > 0, f est **croissante** ; si a < 0, f est **décroissante** ; si a = 0, f est constante.\n- Sa représentation graphique est une **droite** qui coupe l'axe des ordonnées au point (0 ; b).\n- Pour deux nombres distincts x₁ et x₂ : a = [f(x₂) − f(x₁)] / (x₂ − x₁)."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'><line x1='10' y1='160' x2='230' y2='160' stroke='#475569'/><line x1='50' y1='195' x2='50' y2='5' stroke='#475569'/><line x1='10' y1='170' x2='170' y2='10' stroke='#047857' stroke-width='2.5'/><circle cx='50' cy='130' r='4' fill='#b45309'/><circle cx='110' cy='70' r='4' fill='#b45309'/><line x1='50' y1='130' x2='110' y2='130' stroke='#b45309' stroke-dasharray='4 3'/><line x1='110' y1='130' x2='110' y2='70' stroke='#b45309' stroke-dasharray='4 3'/><text x='56' y='126' font-size='11' fill='#0f172a'>(0 ; b)</text><text x='72' y='145' font-size='11' fill='#b45309'>+1</text><text x='114' y='104' font-size='11' fill='#b45309'>+a</text><text x='150' y='50' font-size='12' fill='#047857'>y = ax + b</text></svg>",
+      "alt": "Repère avec une droite verte croissante ; elle coupe l'axe vertical au point (0 ; b) ; un petit escalier orange montre que, quand x augmente de 1, y augmente de a.",
+      "caption": "Quand x augmente de 1, f(x) augmente de a."
+    },
+    {
+      "type": "lab",
+      "title": "Fais bouger la droite y = ax + b",
+      "md": "Déplace les curseurs : **a** change l'inclinaison, **b** fait monter ou descendre la droite.",
+      "params": [
+        { "name": "a", "label": "coefficient a", "min": -3, "max": 3, "step": 0.5, "value": 1 },
+        { "name": "b", "label": "ordonnée à l'origine b", "min": -4, "max": 4, "step": 1, "value": 2 }
+      ],
+      "plot": { "xMin": -5, "xMax": 5, "yMin": -6, "yMax": 6, "xLabel": "x", "yLabel": "y", "curves": [{ "expr": "a*x+b", "label": "f(x) = ax + b" }] },
+      "outputs": [
+        { "label": "f(0)", "expr": "b" },
+        { "label": "f(2)", "expr": "2*a+b" }
+      ],
+      "caption": "Si a > 0 la droite monte, si a < 0 elle descend, si a = 0 elle est horizontale."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade ce que représentent a et b dans f(x) = ax + b, et comment on trace la droite.",
+      "model": "Dans f(x) = ax + b, **b** est l'ordonnée à l'origine : la droite coupe l'axe vertical au point (0 ; b). **a** est le coefficient directeur : quand x augmente de 1, f(x) augmente de a (ou diminue si a est négatif). Pour tracer la droite, on place deux points, par exemple (0 ; b) et (1 ; a + b), puis on les relie à la règle.",
+      "checklist": [
+        "J'ai dit que b est l'ordonnée à l'origine (point (0 ; b)).",
+        "J'ai dit que a donne la pente : +1 sur x donne +a sur y.",
+        "J'ai dit ce qui se passe si a est négatif.",
+        "J'ai expliqué qu'il suffit de deux points pour tracer la droite."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Image et antécédent",
+      "statement": "Soit g(x) = −2x + 5. Calcule l'image de 3 et l'antécédent de 11.",
+      "steps": [
+        "Image de 3 : g(3) = −2 × 3 + 5 = −6 + 5 = −1.",
+        "Antécédent de 11 : on résout −2x + 5 = 11.",
+        "−2x = 6, donc x = −3.",
+        "Vérification : g(−3) = 6 + 5 = 11."
+      ],
+      "result": "L'image de 3 est −1 ; l'antécédent de 11 est −3."
+    },
+    {
+      "type": "method",
+      "title": "Trouver f(x) = ax + b à partir de deux images",
+      "steps": [
+        "Calcule a = [f(x₂) − f(x₁)] / (x₂ − x₁).",
+        "Remplace a et un couple (x₁ ; f(x₁)) dans f(x₁) = a x₁ + b.",
+        "Résous pour trouver b.",
+        "Vérifie avec l'autre couple."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Déterminer une application affine",
+      "statement": "f est affine, f(2) = 7 et f(5) = 16. Détermine f(x).",
+      "steps": [
+        "a = (16 − 7) / (5 − 2) = 9 / 3 = 3.",
+        "f(2) = 3 × 2 + b = 7, donc b = 1.",
+        "Vérification : f(5) = 15 + 1 = 16."
+      ],
+      "result": "f(x) = 3x + 1."
+    },
+    {
+      "type": "explain",
+      "title": "Comparer deux tarifs",
+      "md": "Une salle de jeux de Limbé propose deux formules :\n\n- **Formule A** : 500 FCFA par partie, soit A(x) = 500x (linéaire) ;\n- **Formule B** : carte de 2 000 FCFA, puis 300 FCFA par partie, soit B(x) = 300x + 2 000 (affine).\n\nLes deux formules coûtent le même prix quand 500x = 300x + 2 000, soit 200x = 2 000, donc x = 10 parties. Au-delà de 10 parties, la formule B est moins chère ; en dessous, c'est la formule A.\n\nGraphiquement, les deux droites se coupent au point d'abscisse 10.",
+      "simpler": "On cherche le nombre de parties pour lequel les deux prix sont égaux ; de part et d'autre, une formule devient plus avantageuse.",
+      "more": "Pour 15 parties : A = 7 500 FCFA et B = 6 500 FCFA. Pour 5 parties : A = 2 500 FCFA et B = 3 500 FCFA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Laquelle de ces applications est linéaire ?",
+        "choices": [
+          { "id": "a", "label": "f(x) = 4x" },
+          { "id": "b", "label": "f(x) = 4x + 1", "whyWrong": "Il y a un terme constant b = 1 : elle est affine, pas linéaire." },
+          { "id": "c", "label": "f(x) = x²", "whyWrong": "x² n'est ni linéaire ni affine." }
+        ],
+        "answer": "a",
+        "hint": "Linéaire : f(x) = ax, sans terme constant.",
+        "steps": ["f(x) = 4x est de la forme ax avec a = 4."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : l'application f(x) = −3x + 7 est croissante.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Regarde le signe du coefficient a.",
+        "steps": ["a = −3 < 0.", "L'application est décroissante."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Soit f(x) = 2x − 3. Calcule f(4).",
+        "answer": "5",
+        "hint": "Remplace x par 4.",
+        "steps": ["f(4) = 2 × 4 − 3 = 8 − 3 = 5."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Soit h(x) = 4x − 2. Quel est l'antécédent de 10 par h ?",
+        "answer": "3",
+        "hint": "Résous 4x − 2 = 10.",
+        "steps": ["4x = 12.", "x = 3."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "a = (x₂ − x₁) / (f(x₂) − f(x₁))",
+      "why": "Le rapport est inversé. Le coefficient directeur mesure la variation de f(x) pour une variation de x.",
+      "right": "a = (f(x₂) − f(x₁)) / (x₂ − x₁)"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre image et antécédent : « l'antécédent de 11 par g est g(11) »",
+      "why": "g(11) est l'image de 11. L'antécédent de 11 est le nombre x tel que g(x) = 11 : il faut résoudre une équation.",
+      "right": "Antécédent de 11 : résoudre g(x) = 11"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "f est affine avec f(1) = 5 et f(3) = 1. Alors f(x) = [1]x + [2].",
+        "answer": "[\"-2\",\"7\"]",
+        "data": { "blanks": [{ "accept": ["-2"], "numeric": true }, { "accept": ["7"], "numeric": true }] },
+        "hint": "a = (1 − 5) / (3 − 1).",
+        "steps": ["a = −4 / 2 = −2.", "f(1) = −2 + b = 5, donc b = 7.", "Vérification : f(3) = −6 + 7 = 1."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un taxi-brousse facture 1 000 FCFA de prise en charge et 50 FCFA par km. Un autre facture 75 FCFA par km sans prise en charge. À partir de combien de km les deux prix sont-ils égaux ?",
+        "answer": "40",
+        "hint": "Résous 50x + 1 000 = 75x.",
+        "steps": ["50x + 1 000 = 75x.", "1 000 = 25x.", "x = 40 km.", "Vérification : 50 × 40 + 1 000 = 3 000 et 75 × 40 = 3 000."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Linéaire : f(x) = ax, droite passant par l'origine, situation de proportionnalité.",
+        "Affine : f(x) = ax + b, droite coupant l'axe des ordonnées en (0 ; b).",
+        "a > 0 : croissante ; a < 0 : décroissante.",
+        "a = (f(x₂) − f(x₁)) / (x₂ − x₁), puis b se calcule avec un point.",
+        "Image : on calcule f(x) ; antécédent : on résout f(x) = valeur."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Forme d'une application affine", "back": "f(x) = ax + b" },
+        { "front": "Que vaut b ?", "back": "b = f(0), l'ordonnée à l'origine." },
+        { "front": "Calcul de a à partir de deux points", "back": "a = (f(x₂) − f(x₁)) / (x₂ − x₁)" },
+        { "front": "Représentation d'une application linéaire", "back": "Une droite qui passe par l'origine." },
+        { "front": "f(x) = ax + b avec a < 0", "back": "f est décroissante." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f est linéaire et f(3) = 12. Quel est le coefficient de f ?",
+          "answer": "4",
+          "hint": "a = f(3) / 3.",
+          "steps": ["a = 12 / 3 = 4."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La représentation graphique de f(x) = 2x − 5 est :",
+          "choices": [
+            { "id": "a", "label": "une droite passant par l'origine", "whyWrong": "f(0) = −5, pas 0 : la droite ne passe pas par l'origine." },
+            { "id": "b", "label": "une droite passant par le point (0 ; −5)" },
+            { "id": "c", "label": "une droite passant par le point (0 ; 2)", "whyWrong": "2 est le coefficient directeur, pas l'ordonnée à l'origine." }
+          ],
+          "answer": "b",
+          "hint": "Calcule f(0).",
+          "steps": ["f(0) = −5.", "La droite coupe l'axe des ordonnées en (0 ; −5)."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "f est affine avec f(2) = 1 et f(6) = 9. Calcule f(0).",
+          "answer": "-3",
+          "hint": "Trouve a, puis b = f(0).",
+          "steps": ["a = (9 − 1) / (6 − 2) = 8 / 4 = 2.", "f(2) = 4 + b = 1, donc b = −3.", "f(0) = b = −3."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Le réparateur de motos facture 1 500x + 2 000 FCFA pour x heures. Combien paie-t-on, en FCFA, pour 3 heures de travail ?",
+          "answer": "6500",
+          "hint": "Remplace x par 3.",
+          "steps": ["1 500 × 3 + 2 000 = 4 500 + 2 000 = 6 500 FCFA."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "f est affine avec f(−1) = 4 et f(2) = −5. Quel est l'antécédent de −14 par f ?",
+          "answer": "5",
+          "hint": "Détermine d'abord f(x) = ax + b.",
+          "steps": ["a = (−5 − 4) / (2 − (−1)) = −9 / 3 = −3.", "f(−1) = 3 + b = 4, donc b = 1 : f(x) = −3x + 1.", "−3x + 1 = −14 donne −3x = −15, donc x = 5."]
+        }
+      ]
+    }
+  ]
+}

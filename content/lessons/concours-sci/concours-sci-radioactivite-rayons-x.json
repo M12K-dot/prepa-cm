@@ -1,0 +1,515 @@
+{
+  "slug": "concours-sci-radioactivite-rayons-x",
+  "locale": "fr",
+  "topicCode": "CS.PHY.RADIO_RX",
+  "title": "Radioactivité et rayons X : bilans, demi-vie et calculs express",
+  "subject": "PHY",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI",
+    "FMSB"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Physique nucléaire et rayonnements",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Compter les désintégrations α et β⁻ d'une famille radioactive par les lois de conservation",
+    "Calculer une quantité restante, une activité ou une durée à l'aide des demi-vies",
+    "Calculer une énergie de liaison et la longueur d'onde minimale d'un tube à rayons X"
+  ],
+  "competences": [
+    "Raisonner en nombre de demi-vies plutôt qu'avec l'exponentielle quand c'est possible",
+    "Utiliser 1 u ↔ 931,5 MeV et hc ≈ 1 240 eV·nm pour des calculs sans calculatrice"
+  ],
+  "prerequisites": [
+    "FS.PHY.PHOTON",
+    "FM.EXP",
+    "FM.LN"
+  ],
+  "syllabusRefs": [
+    "CONC-SCI.PHY.RADIO"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-kamerpower-enspy"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au service de médecine nucléaire de l'Hôpital général de Yaoundé, l'iode 131 sert à soigner certaines maladies de la thyroïde. Le service de radiologie, lui, utilise des tubes à rayons X. Le médecin doit savoir combien de produit reste actif au bout de quelques jours, et le radiologue quelle tension appliquer au tube.\n\nCes situations reviennent dans les concours de médecine (FMSB) comme dans ceux des écoles d'ingénieurs. Les calculs sont simples si l'on raisonne **en nombre de demi-vies** et si l'on retient deux constantes pratiques."
+    },
+    {
+      "type": "explain",
+      "title": "Lois de conservation et familles radioactives",
+      "md": "Lors d'une désintégration, on conserve le **nombre de masse A** et le **nombre de charge Z** (lois de Soddy) :\n\n- émission α (noyau ⁴₂He) : A diminue de 4, Z diminue de 2 ;\n- émission β⁻ (électron) : A inchangé, Z augmente de 1 ;\n- émission β⁺ (positon) : A inchangé, Z diminue de 1 ;\n- émission γ (photon) : ni A ni Z ne changent.\n\nPour une **famille radioactive**, seules les α modifient A. On trouve donc d'abord le nombre x de désintégrations α par la variation de A, puis le nombre y de β⁻ par la variation de Z.",
+      "simpler": "A ne bouge qu'avec les α, de 4 en 4. Compte les α avec A, puis corrige Z avec les β⁻."
+    },
+    {
+      "type": "lab",
+      "title": "Décroissance radioactive N = N₀·e^(−λt)",
+      "md": "Le nombre de noyaux restants décroît exponentiellement. λ est la constante radioactive ; la demi-vie t½ = ln2/λ.",
+      "params": [
+        {
+          "name": "N0",
+          "label": "noyaux initiaux N₀",
+          "min": 100,
+          "max": 1000,
+          "step": 50,
+          "value": 1000
+        },
+        {
+          "name": "lam",
+          "label": "constante λ (par unité de temps)",
+          "min": 0.05,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.1
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 1000,
+        "xLabel": "t",
+        "yLabel": "N(t)",
+        "curves": [
+          {
+            "expr": "N0*exp(-lam*x)",
+            "label": "N = N₀·e^(−λt)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "demi-vie t½ = ln2 / λ",
+          "expr": "ln(2)/lam",
+          "digits": 2
+        }
+      ],
+      "caption": "Après chaque demi-vie, il reste la moitié des noyaux."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de décroissance radioactive",
+      "md": "Le nombre N de noyaux non désintégrés à l'instant t vérifie :\n\n- N(t) = N₀ e^(−λt), avec λ la constante radioactive (s⁻¹) ;\n- la **demi-vie** T vérifie T = ln 2 / λ ;\n- après n demi-vies, N = N₀ / 2ⁿ ;\n- l'**activité** A = λN (en becquerels, Bq) décroît selon la même loi : A(t) = A₀ e^(−λt).\n\nLa masse restante suit aussi cette loi : m(t) = m₀ / 2ⁿ après n demi-vies."
+    },
+    {
+      "type": "definition",
+      "term": "Demi-vie (période radioactive)",
+      "md": "Durée T au bout de laquelle la moitié des noyaux radioactifs présents se sont désintégrés. Elle ne dépend ni de la quantité initiale, ni de la température, ni de l'état chimique de l'échantillon."
+    },
+    {
+      "type": "explain",
+      "title": "Énergie de liaison et rayons X",
+      "md": "**Énergie de liaison.** La masse d'un noyau est inférieure à la somme des masses de ses nucléons. Ce **défaut de masse** Δm correspond à l'énergie de liaison E_l = Δm c². Repère pratique : 1 u correspond à 931,5 MeV. L'énergie de liaison **par nucléon** E_l / A mesure la stabilité du noyau.\n\n**Rayons X.** Dans un tube, des électrons accélérés sous une tension U frappent une anode. Un photon X emporte au plus l'énergie cinétique e U d'un électron, d'où une longueur d'onde minimale :\n\n- λ_min = h c / (e U)\n\nAvec hc ≈ 1 240 eV·nm, si U est en volts : λ_min (en nm) ≈ 1 240 / U.",
+      "more": "Plus la tension est élevée, plus λ_min est petite et plus les rayons X sont pénétrants (« durs »). Les rayons utilisés en radiographie médicale sont produits sous quelques dizaines de kilovolts."
+    },
+    {
+      "type": "formula",
+      "label": "Relation demi-vie / constante radioactive",
+      "expr": "T = ln 2 / λ ≈ 0,693 / λ"
+    },
+    {
+      "type": "method",
+      "title": "Problème de décroissance en QCM",
+      "steps": [
+        "Calcule le rapport t / T : si c'est un entier n, le résultat est N₀ / 2ⁿ sans exponentielle.",
+        "Si on donne un rapport N/N₀ = 1/2ⁿ, la durée vaut n T.",
+        "Sinon, utilise N = N₀ e^(−λt) avec λ = ln 2 / T, et prends le logarithme.",
+        "Vérifie les unités : λ et t doivent être dans des unités de temps cohérentes."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "De l'uranium 238 au plomb 206",
+      "statement": "L'uranium ²³⁸₉₂U se transforme, après une suite de désintégrations α et β⁻, en plomb ²⁰⁶₈₂Pb stable. Combien de désintégrations α et β⁻ ?",
+      "steps": [
+        "Variation de A : 238 − 206 = 32 = 4x, donc x = 8 désintégrations α.",
+        "Les 8 α font passer Z de 92 à 92 − 16 = 76.",
+        "Il faut remonter de 76 à 82 : 6 désintégrations β⁻ (chacune ajoute 1)."
+      ],
+      "result": "8 désintégrations α et 6 désintégrations β⁻."
+    },
+    {
+      "type": "example",
+      "title": "L'iode 131 à l'hôpital",
+      "statement": "Un patient reçoit 40 mg d'iode 131 (demi-vie 8 jours). Quelle masse d'iode 131 reste-t-il au bout de 24 jours, en supposant qu'aucune élimination biologique n'a lieu ?",
+      "steps": [
+        "t / T = 24 / 8 = 3 demi-vies.",
+        "m = m₀ / 2³ = 40 / 8."
+      ],
+      "result": "Il reste 5 mg d'iode 131."
+    },
+    {
+      "type": "example",
+      "title": "Tube de radiologie",
+      "statement": "Un tube à rayons X fonctionne sous 25 kV. Calcule la longueur d'onde minimale émise (hc ≈ 1 240 eV·nm).",
+      "steps": [
+        "E_max = e U = 25 000 eV.",
+        "λ_min = 1 240 / 25 000 nm."
+      ],
+      "result": "λ_min ≈ 0,050 nm, soit 5,0 × 10⁻¹¹ m.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lors d'une désintégration β⁻, le noyau fils a :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le même A et un Z augmenté de 1"
+          },
+          {
+            "id": "b",
+            "label": "le même A et un Z diminué de 1",
+            "whyWrong": "C'est le cas de l'émission β⁺."
+          },
+          {
+            "id": "c",
+            "label": "A diminué de 4 et Z diminué de 2",
+            "whyWrong": "C'est l'émission α."
+          },
+          {
+            "id": "d",
+            "label": "les mêmes A et Z",
+            "whyWrong": "C'est l'émission γ seule."
+          }
+        ],
+        "answer": "a",
+        "hint": "Un électron ⁰₋₁e est émis : écris la conservation de Z.",
+        "steps": [
+          "Conservation de A : A' + 0 = A.",
+          "Conservation de Z : Z' − 1 = Z, donc Z' = Z + 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la demi-vie d'un échantillon de cobalt 60 est deux fois plus grande si l'échantillon contient deux fois plus de noyaux.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "La demi-vie dépend-elle de N₀ ?",
+        "steps": [
+          "T = ln 2 / λ ne dépend que du noyau considéré.",
+          "Elle est indépendante de la quantité initiale."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quel pourcentage des noyaux initiaux reste-t-il après 3 demi-vies ?",
+        "answer": "12.5",
+        "hint": "N = N₀ / 2³.",
+        "steps": [
+          "1/2³ = 1/8 = 0,125.",
+          "Il reste 12,5 % des noyaux."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une source de cobalt 60 (demi-vie 5,3 ans) est utilisée en radiothérapie. Au bout de combien d'années son activité est-elle divisée par 16 ?",
+        "answer": "21.2",
+        "tolerance": 0.01,
+        "hint": "16 = 2⁴.",
+        "steps": [
+          "A = A₀ / 16 = A₀ / 2⁴ : il faut 4 demi-vies.",
+          "t = 4 × 5,3 = 21,2 ans."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Le thorium ²³²₉₀Th aboutit au plomb ²⁰⁸₈₂Pb. Il faut [1] désintégrations α et [2] désintégrations β⁻.",
+        "answer": "[\"6\",\"4\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "6"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Commence par A : seules les α le modifient.",
+        "steps": [
+          "232 − 208 = 24 = 4 × 6 : 6 désintégrations α.",
+          "Z passe alors de 90 à 90 − 12 = 78.",
+          "De 78 à 82 : 4 désintégrations β⁻."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "La demi-vie de l'iode 131 est de 8 jours. Calcule sa constante radioactive λ en jour⁻¹ (ln 2 ≈ 0,693), à 0,001 près.",
+        "answer": "0.0866",
+        "tolerance": 0.01,
+        "hint": "λ = ln 2 / T.",
+        "steps": [
+          "λ = 0,693 / 8 ≈ 0,0866 jour⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le défaut de masse du noyau d'hélium 4 vaut 0,0304 u. Calcule son énergie de liaison en MeV, à 0,1 près (1 u ↔ 931,5 MeV).",
+        "answer": "28.3",
+        "tolerance": 0.01,
+        "hint": "E_l = Δm × 931,5 MeV/u.",
+        "steps": [
+          "E_l = 0,0304 × 931,5 ≈ 28,3 MeV.",
+          "Par nucléon : 28,3 / 4 ≈ 7,1 MeV."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Après deux demi-vies, tous les noyaux se sont désintégrés.",
+      "why": "Chaque demi-vie divise par 2 ce qui reste, elle ne retire pas la moitié de la quantité initiale.",
+      "right": "Après deux demi-vies, il reste N₀/4 ; après n demi-vies, N₀/2ⁿ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer e^(−λt) avec λ en s⁻¹ et t en jours.",
+      "why": "Le produit λt doit être sans dimension : les unités de temps doivent être les mêmes.",
+      "right": "Exprime λ et t dans la même unité (secondes, jours ou années) avant de calculer."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Conservation de A et de Z : α (A − 4, Z − 2), β⁻ (Z + 1), β⁺ (Z − 1), γ (rien).",
+        "Famille radioactive : nombre de α par ΔA/4, puis nombre de β⁻ par l'écart de Z.",
+        "N = N₀ e^(−λt), T = ln 2 / λ ; après n demi-vies, N = N₀/2ⁿ.",
+        "Activité A = λN, en becquerels, décroît comme N.",
+        "Énergie de liaison : E_l = Δm c², avec 1 u ↔ 931,5 MeV.",
+        "Rayons X : λ_min = hc/(eU), soit λ_min (nm) ≈ 1 240 / U (V)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Émission α : effet sur A et Z",
+          "back": "A − 4 et Z − 2"
+        },
+        {
+          "front": "Émission β⁻ : effet sur A et Z",
+          "back": "A inchangé, Z + 1"
+        },
+        {
+          "front": "Relation entre T et λ",
+          "back": "T = ln 2 / λ"
+        },
+        {
+          "front": "Fraction restante après n demi-vies",
+          "back": "1 / 2ⁿ"
+        },
+        {
+          "front": "Définition de l'activité",
+          "back": "A = λN, nombre de désintégrations par seconde (Bq)"
+        },
+        {
+          "front": "Équivalence énergétique de 1 u",
+          "back": "931,5 MeV"
+        },
+        {
+          "front": "Longueur d'onde minimale d'un tube X sous U",
+          "back": "λ_min = hc/(eU) ≈ 1 240/U nm (U en V)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une particule α est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un électron",
+              "whyWrong": "L'électron est la particule β⁻."
+            },
+            {
+              "id": "b",
+              "label": "un noyau d'hélium 4"
+            },
+            {
+              "id": "c",
+              "label": "un photon",
+              "whyWrong": "Le photon émis par un noyau est le rayonnement γ."
+            },
+            {
+              "id": "d",
+              "label": "un neutron",
+              "whyWrong": "Un neutron n'a pas de charge ; la particule α a une charge +2e."
+            }
+          ],
+          "answer": "b",
+          "hint": "A = 4 et Z = 2.",
+          "steps": [
+            "La particule α est ⁴₂He : 2 protons et 2 neutrons."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un morceau de bois trouvé dans un site archéologique a une activité en carbone 14 égale à 25 % de celle d'un bois récent. Sachant que la demi-vie du carbone 14 vaut 5 730 ans, estime son âge en années.",
+          "answer": "11460",
+          "tolerance": 0.01,
+          "hint": "25 % = 1/4 = 1/2².",
+          "steps": [
+            "A/A₀ = 1/4 : 2 demi-vies se sont écoulées.",
+            "t = 2 × 5 730 = 11 460 ans."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un tube à rayons X fonctionne sous 50 kV. Calcule λ_min en nanomètres (hc ≈ 1 240 eV·nm).",
+          "answer": "0.0248",
+          "tolerance": 0.02,
+          "hint": "λ_min (nm) = 1 240 / U (V).",
+          "steps": [
+            "λ_min = 1 240 / 50 000 = 0,0248 nm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Au bout d'une durée égale à la moitié de la demi-vie (t = T/2), la fraction de noyaux restants vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3/4",
+              "whyWrong": "La décroissance est exponentielle, pas linéaire : on ne prend pas le milieu entre 1 et 1/2."
+            },
+            {
+              "id": "b",
+              "label": "1/4",
+              "whyWrong": "C'est la fraction restante après 2 demi-vies."
+            },
+            {
+              "id": "c",
+              "label": "1/√2 ≈ 0,71"
+            },
+            {
+              "id": "d",
+              "label": "1/2",
+              "whyWrong": "C'est la fraction après une demi-vie entière."
+            }
+          ],
+          "answer": "c",
+          "hint": "N/N₀ = (1/2)^(t/T).",
+          "steps": [
+            "t/T = 1/2.",
+            "N/N₀ = (1/2)^(1/2) = 1/√2 ≈ 0,71."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un échantillon contient 10²⁰ noyaux radioactifs de constante λ = 10⁻¹⁰ s⁻¹. Calcule son activité en gigabecquerels (1 GBq = 10⁹ Bq).",
+          "answer": "10",
+          "hint": "A = λN.",
+          "steps": [
+            "A = 10⁻¹⁰ × 10²⁰ = 10¹⁰ Bq.",
+            "10¹⁰ Bq = 10 GBq."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : une émission γ seule ne modifie ni A ni Z.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Le photon n'a ni masse au repos ni charge.",
+          "steps": [
+            "Le photon γ a A = 0 et Z = 0.",
+            "Le noyau passe seulement d'un état excité à un état d'énergie plus basse."
+          ]
+        }
+      ]
+    }
+  ]
+}

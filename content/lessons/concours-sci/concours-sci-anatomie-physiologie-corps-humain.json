@@ -1,0 +1,352 @@
+{
+  "slug": "concours-sci-anatomie-physiologie-corps-humain",
+  "locale": "fr",
+  "topicCode": "CX.SVT.CORPS_HUMAIN",
+  "title": "Anatomie et physiologie du corps humain",
+  "subject": "SVT",
+  "exams": [
+    "IDE"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "SVT : anatomie et physiologie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Décrire les grands appareils du corps",
+    "Calculer un débit cardiaque",
+    "Suivre le trajet du sang et de l'air"
+  ],
+  "competences": [
+    "Maîtriser : Anatomie et physiologie du corps humain"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.SVT.CORPS_HUMAIN"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un infirmier doit connaître le corps pour comprendre les soins. Quatre appareils sont toujours demandés : **circulatoire**, **respiratoire**, **digestif**, **urinaire**."
+    },
+    {
+      "type": "explain",
+      "title": "Circulation et respiration",
+      "md": "Le **cœur** a quatre cavités : deux oreillettes et deux ventricules. Le sang circule en **double circuit** : petite circulation (cœur droit → poumons → cœur gauche) où le sang se charge en O₂, et grande circulation (cœur gauche → organes → cœur droit). Les **artères** quittent le cœur ; les **veines** y reviennent ; les **capillaires** assurent les échanges. **Débit cardiaque = fréquence cardiaque × volume d'éjection systolique**. Respiration : air → trachée → bronches → **alvéoles** où O₂ passe dans le sang et CO₂ en sort."
+    },
+    {
+      "type": "explain",
+      "title": "Digestion et excrétion",
+      "md": "La **digestion** transforme les aliments en nutriments absorbés dans l'**intestin grêle** (villosités). L'eau est surtout absorbée dans le gros intestin. Le **foie** produit la bile et stocke le glucose (glycogène). Les **reins** filtrent le sang : ils éliminent l'**urée**, régulent l'eau et les sels ; l'urine passe par l'uretère, la vessie et l'urètre. Le **système nerveux** (cerveau, moelle épinière, nerfs) commande mouvements et organes ; les **neurones** transmettent des messages."
+    },
+    {
+      "type": "example",
+      "title": "Débit cardiaque",
+      "statement": "Fréquence 70 battements/min ; volume d'éjection 70 mL.",
+      "steps": [
+        "70 × 70 = 4 900 mL/min."
+      ],
+      "result": "Débit cardiaque : 4,9 L/min."
+    },
+    {
+      "type": "example",
+      "title": "Trajet de l'air",
+      "statement": "Une inspiration entre par le nez.",
+      "steps": [
+        "Nez → pharynx → larynx → trachée → bronches → bronchioles → alvéoles."
+      ],
+      "result": "Les échanges gazeux ont lieu dans les alvéoles."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Cavités du cœur :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "Deux oreillettes, deux ventricules.",
+        "steps": [
+          "Deux oreillettes, deux ventricules. Résultat : 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Débit cardiaque (mL/min) : 70 battements/min et 70 mL.",
+        "answer": "4900",
+        "tolerance": 0,
+        "hint": "FC × VES.",
+        "steps": [
+          "FC × VES. Résultat : 4900."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Débit cardiaque (mL/min) : 80 battements/min et 75 mL.",
+        "answer": "6000",
+        "tolerance": 0,
+        "hint": "80 × 75.",
+        "steps": [
+          "80 × 75. Résultat : 6000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Volume d'éjection (mL) : débit 5 000 mL/min et 100 battements/min.",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "Débit/FC.",
+        "steps": [
+          "Débit/FC. Résultat : 50."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Battements en 10 min à 72 par minute :",
+        "answer": "720",
+        "tolerance": 0,
+        "hint": "72 × 10.",
+        "steps": [
+          "72 × 10. Résultat : 720."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire que toutes les artères portent du sang riche en O₂.",
+      "why": "L'artère pulmonaire porte du sang pauvre en O₂ ; les veines pulmonaires portent du sang riche en O₂.",
+      "right": "Artère : s'éloigne du cœur ; veine : y revient."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un bilan cardio-respiratoire",
+      "situation": "Un adulte au repos a un pouls de 75 battements/min et un volume d'éjection de 80 mL. Sa fréquence respiratoire est de 15 mouvements/min.",
+      "tasks": [
+        {
+          "prompt": "Calcule le débit cardiaque.",
+          "points": 2,
+          "hint": "75 × 80.",
+          "answer": "6 000 mL/min soit 6 L/min."
+        },
+        {
+          "prompt": "Combien de battements en une heure ?",
+          "points": 2,
+          "hint": "75 × 60.",
+          "answer": "4 500."
+        },
+        {
+          "prompt": "Combien de mouvements respiratoires en une heure ?",
+          "points": 2,
+          "hint": "15 × 60.",
+          "answer": "900."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Cœur à quatre cavités.",
+        "Double circulation.",
+        "Alvéoles : échanges gazeux.",
+        "Intestin grêle : absorption.",
+        "Débit = FC × VES."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Cœur",
+          "back": "Quatre cavités."
+        },
+        {
+          "front": "Artère",
+          "back": "Quitte le cœur."
+        },
+        {
+          "front": "Alvéole",
+          "back": "Échanges gazeux."
+        },
+        {
+          "front": "Rein",
+          "back": "Filtre le sang."
+        },
+        {
+          "front": "Débit cardiaque",
+          "back": "FC × volume d'éjection."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Les échanges gazeux se font dans :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les alvéoles pulmonaires"
+            },
+            {
+              "id": "b",
+              "label": "la trachée",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "les bronches",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Fines parois.",
+          "steps": [
+            "La bonne réponse est : les alvéoles pulmonaires."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Les nutriments sont surtout absorbés dans :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'estomac",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'intestin grêle"
+            },
+            {
+              "id": "c",
+              "label": "le gros intestin",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Villosités.",
+          "steps": [
+            "La bonne réponse est : l'intestin grêle."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Les reins éliminent notamment :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le glucose",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'oxygène",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'urée"
+            }
+          ],
+          "answer": "c",
+          "hint": "Déchet azoté.",
+          "steps": [
+            "La bonne réponse est : l'urée."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Les vaisseaux qui quittent le cœur sont :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les artères"
+            },
+            {
+              "id": "b",
+              "label": "les veines",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "les capillaires",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Éloignement.",
+          "steps": [
+            "La bonne réponse est : les artères."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Le foie stocke le glucose sous forme de :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "amidon",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "glycogène"
+            },
+            {
+              "id": "c",
+              "label": "cellulose",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Réserve.",
+          "steps": [
+            "La bonne réponse est : glycogène."
+          ]
+        }
+      ]
+    }
+  ]
+}

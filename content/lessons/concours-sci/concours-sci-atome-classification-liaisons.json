@@ -1,0 +1,309 @@
+{
+  "slug": "concours-sci-atome-classification-liaisons",
+  "locale": "fr",
+  "topicCode": "CX.CHI.ATOMES",
+  "title": "Atome, classification et liaisons",
+  "subject": "CHI",
+  "exams": [
+    "IDE"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "Chimie : atome et classification",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Compter protons, neutrons et électrons",
+    "Écrire une configuration électronique simple",
+    "Distinguer liaison ionique et covalente"
+  ],
+  "competences": [
+    "Maîtriser : Atome, classification et liaisons"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.CHI.ATOMES"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'atome explique la matière : un noyau (protons et neutrons) entouré d'électrons. Trois idées suffisent pour réussir les questions du concours : **compter les particules**, **placer les électrons**, **prévoir la liaison**."
+    },
+    {
+      "type": "explain",
+      "title": "Particules et notation",
+      "md": "Un atome X de numéro atomique **Z** et de nombre de masse **A** contient **Z protons**, **Z électrons** (atome neutre) et **N = A − Z neutrons**. Un **ion** a gagné ou perdu des électrons : Na⁺ a un électron de moins, O²⁻ deux de plus. Le numéro atomique identifie l'élément."
+    },
+    {
+      "type": "explain",
+      "title": "Configuration et liaisons",
+      "md": "Les électrons occupent les couches : **2 sur la première, 8 sur la deuxième, 8 sur la troisième** (pour Z ≤ 18). Na (Z = 11) : 2.8.1 ; Cl (Z = 17) : 2.8.7. Les électrons de la dernière couche sont les **électrons de valence**. Le **numéro de la période** est le nombre de couches ; le **numéro de la colonne** reflète les électrons de valence. Une **liaison covalente** partage des électrons (H₂O, CH₄) ; une **liaison ionique** transfère un électron d'un métal vers un non-métal (NaCl)."
+    },
+    {
+      "type": "example",
+      "title": "Compter les particules",
+      "statement": "Chlore : Z = 17, A = 35.",
+      "steps": [
+        "Protons = électrons = 17.",
+        "Neutrons = 35 − 17."
+      ],
+      "result": "17 protons, 17 électrons, 18 neutrons ; configuration 2.8.7."
+    },
+    {
+      "type": "example",
+      "title": "Nature de la liaison",
+      "statement": "Dans NaCl, Na (2.8.1) cède un électron à Cl (2.8.7).",
+      "steps": [
+        "Na devient Na⁺ (2.8), Cl devient Cl⁻ (2.8.8).",
+        "Transfert d'électron entre un métal et un non-métal."
+      ],
+      "result": "Liaison ionique ; ions Na⁺ et Cl⁻."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Neutrons du chlore (A = 35, Z = 17) :",
+        "answer": "18",
+        "tolerance": 0,
+        "hint": "A − Z.",
+        "steps": [
+          "A − Z. Résultat : 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Électrons de valence du chlore (2.8.7) :",
+        "answer": "7",
+        "tolerance": 0,
+        "hint": "Dernière couche.",
+        "steps": [
+          "Dernière couche. Résultat : 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Électrons de l'ion Na⁺ (Z = 11) :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "11 − 1.",
+        "steps": [
+          "11 − 1. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Électrons de l'ion O²⁻ (Z = 8) :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "8 + 2.",
+        "steps": [
+          "8 + 2. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre de masse d'un atome à 6 protons et 6 neutrons :",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "Z + N.",
+        "steps": [
+          "Z + N. Résultat : 12."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre numéro atomique et nombre de masse.",
+      "why": "Le nombre de protons est Z, pas A. A compte aussi les neutrons.",
+      "right": "Neutrons = A − Z."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un atome inconnu",
+      "situation": "Un élément a pour numéro atomique 11 et pour nombre de masse 23.",
+      "tasks": [
+        {
+          "prompt": "Combien de protons, d'électrons ?",
+          "points": 1,
+          "hint": "Z.",
+          "answer": "11 et 11."
+        },
+        {
+          "prompt": "Combien de neutrons ?",
+          "points": 2,
+          "hint": "A − Z.",
+          "answer": "12."
+        },
+        {
+          "prompt": "Donne la configuration et la valence.",
+          "points": 3,
+          "hint": "11 électrons : 2 + 8 + 1.",
+          "answer": "2.8.1 ; 1 électron de valence (colonne 1)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Z = protons = électrons (atome neutre).",
+        "N = A − Z.",
+        "Couches : 2, 8, 8.",
+        "Valence = dernière couche.",
+        "Métal + non-métal : ionique."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Neutrons",
+          "back": "A − Z."
+        },
+        {
+          "front": "Électrons de valence",
+          "back": "Électrons de la dernière couche."
+        },
+        {
+          "front": "Liaison covalente",
+          "back": "Partage d'électrons."
+        },
+        {
+          "front": "Liaison ionique",
+          "back": "Transfert d'électron."
+        },
+        {
+          "front": "Période",
+          "back": "Nombre de couches."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La liaison dans NaCl est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ionique"
+            },
+            {
+              "id": "b",
+              "label": "covalente",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "métallique et covalente à la fois",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Métal + non-métal.",
+          "steps": [
+            "La bonne réponse est : ionique."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Électrons de valence du carbone (Z = 6) :",
+          "answer": "4",
+          "tolerance": 0,
+          "hint": "2.4.",
+          "steps": [
+            "2.4. Résultat : 4."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Période du chlore (trois couches) :",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "Nombre de couches.",
+          "steps": [
+            "Nombre de couches. Résultat : 3."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La liaison dans H₂O est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "covalente"
+            },
+            {
+              "id": "b",
+              "label": "ionique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "métallique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Partage d'électrons.",
+          "steps": [
+            "La bonne réponse est : covalente."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Électrons de valence du magnésium (Z = 12) :",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "2.8.2.",
+          "steps": [
+            "2.8.2. Résultat : 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

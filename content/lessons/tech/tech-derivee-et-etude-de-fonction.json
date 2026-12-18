@@ -1,0 +1,332 @@
+{
+  "slug": "tech-derivee-et-etude-de-fonction",
+  "locale": "fr",
+  "topicCode": "TE.MATH.FONCTION",
+  "title": "Dérivée et étude de fonction (séries F)",
+  "subject": "MATH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "CL_1ERE",
+    "BAC_TECH",
+    "CL_TLE",
+    "BT"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "F3",
+    "F4"
+  ],
+  "chapter": "Maths : dérivée",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Dériver une fonction polynôme",
+    "Dresser un tableau de variation",
+    "Calculer un extremum"
+  ],
+  "competences": [
+    "Maîtriser : Dérivée et étude de fonction (séries F)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.FONCTION"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La **dérivée** donne la **pente** d'une courbe : si elle est positive, la fonction monte ; négative, elle descend. Elle permet de trouver un maximum ou un minimum, utile en économie et en physique."
+    },
+    {
+      "type": "explain",
+      "title": "Dériver",
+      "md": "Dérivées : (k)′ = 0 ; (x)′ = 1 ; **(xⁿ)′ = n xⁿ⁻¹** ; (k f)′ = k f′ ; (f + g)′ = f′ + g′. Exemple : f(x) = x² − 4x + 3 donne **f′(x) = 2x − 4**. Pour g(x) = x³ − 3x : g′(x) = 3x² − 3. **Nombre dérivé f′(a)** = pente de la tangente au point d'abscisse a. Tangente : **y = f′(a)(x − a) + f(a)**."
+    },
+    {
+      "type": "explain",
+      "title": "Variations et extremum",
+      "md": "**f′ > 0** : f croissante ; **f′ < 0** : f décroissante ; **f′ = 0** : tangente horizontale, extremum possible. Pour f(x) = x² − 4x + 3 : f′ s'annule en x = 2 ; f′ < 0 avant, f′ > 0 après ; f est décroissante puis croissante : **minimum** f(2) = 4 − 8 + 3 = **−1**. Pour g(x) = x³ − 3x : g′ = 0 en x = ±1 ; g(−1) = 2 (maximum local) et g(1) = −2 (minimum local)."
+    },
+    {
+      "type": "example",
+      "title": "Minimum",
+      "statement": "f(x) = x² − 4x + 3.",
+      "steps": [
+        "f′(x) = 2x − 4 = 0 donne x = 2.",
+        "f(2) = 4 − 8 + 3."
+      ],
+      "result": "Minimum de −1 en x = 2."
+    },
+    {
+      "type": "example",
+      "title": "Tangente",
+      "statement": "f(x) = x² − 4x + 3 en a = 3.",
+      "steps": [
+        "f′(3) = 2.",
+        "f(3) = 0.",
+        "y = 2(x − 3) + 0."
+      ],
+      "result": "y = 2x − 6."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "f′(x) pour f(x) = x² − 4x + 3 en x = 3 :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "2 × 3 − 4.",
+        "steps": [
+          "2 × 3 − 4. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Solution de f′(x) = 2x − 4 = 0 :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "x = 2.",
+        "steps": [
+          "x = 2. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Valeur minimale de f(x) = x² − 4x + 3 :",
+        "answer": "-1",
+        "tolerance": 0,
+        "hint": "f(2).",
+        "steps": [
+          "f(2). Résultat : -1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "g′(1) pour g(x) = x³ − 3x :",
+        "answer": "0",
+        "tolerance": 0,
+        "hint": "3 − 3.",
+        "steps": [
+          "3 − 3. Résultat : 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "g(1) pour g(x) = x³ − 3x :",
+        "answer": "-2",
+        "tolerance": 0,
+        "hint": "1 − 3.",
+        "steps": [
+          "1 − 3. Résultat : -2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de dériver le facteur constant.",
+      "why": "(3x²)′ = 3 × 2x = 6x, pas 3x.",
+      "right": "On multiplie l'exposant par le coefficient."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Bénéfice maximal",
+      "situation": "Le bénéfice d'un artisan est B(x) = −x² + 20x − 36 (en milliers de F), x en dizaines de pièces.",
+      "tasks": [
+        {
+          "prompt": "Calcule B′(x).",
+          "points": 2,
+          "hint": "(−x²)′ + 20.",
+          "answer": "B′(x) = −2x + 20."
+        },
+        {
+          "prompt": "Pour quelle valeur de x le bénéfice est-il maximal ?",
+          "points": 2,
+          "hint": "B′ = 0.",
+          "answer": "x = 10."
+        },
+        {
+          "prompt": "Quel est ce bénéfice maximal ?",
+          "points": 3,
+          "hint": "B(10) = −100 + 200 − 36.",
+          "answer": "64 milliers de F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "(xⁿ)′ = n xⁿ⁻¹.",
+        "Signe de f′ = variations.",
+        "f′ = 0 : extremum.",
+        "Tangente.",
+        "Calculer f à l'extremum."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "(xⁿ)′",
+          "back": "n xⁿ⁻¹."
+        },
+        {
+          "front": "f′ > 0",
+          "back": "f croissante."
+        },
+        {
+          "front": "f′ = 0",
+          "back": "Extremum possible."
+        },
+        {
+          "front": "Tangente",
+          "back": "y = f′(a)(x − a) + f(a)."
+        },
+        {
+          "front": "Constante",
+          "back": "Dérivée nulle."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "g(−1) pour g(x) = x³ − 3x :",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "−1 + 3.",
+          "steps": [
+            "−1 + 3. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Pente de la tangente à f(x) = x² en x = 5 :",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "f′(5) = 10.",
+          "steps": [
+            "f′(5) = 10. Résultat : 10."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Si f′ > 0 sur un intervalle, f est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "décroissante",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "constante",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "croissante"
+            }
+          ],
+          "answer": "c",
+          "hint": "Pente positive.",
+          "steps": [
+            "La bonne réponse est : croissante."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La dérivée de 5x³ est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "15x²"
+            },
+            {
+              "id": "b",
+              "label": "5x²",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "15x³",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "5 × 3.",
+          "steps": [
+            "La bonne réponse est : 15x²."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La dérivée d'une constante est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "0"
+            },
+            {
+              "id": "c",
+              "label": "la constante",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Règle.",
+          "steps": [
+            "La bonne réponse est : 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

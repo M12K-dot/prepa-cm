@@ -1,0 +1,397 @@
+{
+  "slug": "concours-admin-suites-de-nombres",
+  "locale": "fr",
+  "topicCode": "CG.LOGIC.SUITES_NUM",
+  "title": "Suites de nombres : trouver le terme suivant",
+  "subject": "LOGIC",
+  "exams": [
+    "POLICE",
+    "GENDARMERIE",
+    "DOUANES",
+    "EMIA"
+  ],
+  "level": "Concours des corps en tenue (post-BAC)",
+  "series": [],
+  "chapter": "Tests psychotechniques et raisonnement logique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Repérer la règle d'une suite de nombres : différences, rapports, alternance",
+    "Gérer les différences croissantes et la suite de Fibonacci",
+    "Trouver le terme suivant en moins d'une minute"
+  ],
+  "competences": [
+    "Identifier la règle d'une suite de nombres dans un test psychotechnique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-ADM.LOGIC.SUITES"
+  ],
+  "sources": [
+    "concours-admin-prc-arrete-dgsn"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un test psychotechnique de police ou de gendarmerie, on vous montre : 3, 7, 11, 15, … et on vous demande le terme suivant. Le jury veut voir si vous **repérez une règle** vite et sans erreur. Il n'y a qu'une poignée de règles possibles : les connaître vous fait gagner de précieuses secondes."
+    },
+    {
+      "type": "explain",
+      "title": "Les règles les plus fréquentes",
+      "md": "1. **Différence constante** : on ajoute toujours le même nombre (3, 7, 11, 15 : +4).\n2. **Rapport constant** : on multiplie toujours par le même nombre (2, 6, 18, 54 : ×3).\n3. **Différences qui varient régulièrement** : 1, 2, 4, 7, 11 : les différences sont 1, 2, 3, 4.\n4. **Carrés ou cubes** : 1, 4, 9, 16 ; 1, 8, 27, 64.\n5. **Somme des deux termes précédents** (Fibonacci) : 1, 1, 2, 3, 5, 8.\n6. **Deux suites entrelacées** : un terme sur deux suit une règle, les autres une autre.\n7. **Opérations alternées** : par exemple ×2 puis −1, en alternance.",
+      "simpler": "Calcule les différences, puis les rapports. Si rien ne marche, cherche deux suites mêlées."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi le test existe",
+      "md": "Ce type d'exercice mesure le **raisonnement logique** : repérer une régularité cachée, la formuler, puis l'appliquer. Une réponse juste obtenue au hasard ne compte pas : le jury attend une règle **cohérente avec tous les termes** donnés. C'est pourquoi on vérifie toujours la règle sur chaque paire de termes consécutifs avant de répondre.",
+      "simpler": "Trouve une règle qui marche pour tous les nombres donnés, pas seulement pour les deux premiers."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Ordre de travail",
+      "md": "Toujours dans cet ordre : (1) calcule les **différences** entre termes voisins ; (2) si elles ne sont pas constantes, regarde si **elles forment elles-mêmes une suite** ; (3) calcule les **rapports** ; (4) cherche des **carrés**, des sommes de termes précédents ; (5) sépare les termes de **rang pair et impair**."
+    },
+    {
+      "type": "method",
+      "title": "Trouver le terme suivant",
+      "steps": [
+        "Écrire la suite et calculer les différences entre termes voisins.",
+        "Si les différences sont constantes, ajouter cette différence.",
+        "Si elles varient régulièrement, prolonger la suite des différences.",
+        "Sinon, essayer les rapports, les carrés, ou la somme des deux termes précédents.",
+        "En dernier recours, séparer les termes de rang impair et de rang pair."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Différence constante et rapport constant",
+      "statement": "Trouve le terme suivant de 3, 7, 11, 15, … et de 2, 6, 18, 54, …",
+      "steps": [
+        "3, 7, 11, 15 : différences 4, 4, 4. Suivant : 15 + 4 = 19.",
+        "2, 6, 18, 54 : rapports 3, 3, 3. Suivant : 54 × 3 = 162."
+      ],
+      "result": "19 et 162."
+    },
+    {
+      "type": "example",
+      "title": "Différences croissantes",
+      "statement": "Trouve le terme suivant de 1, 2, 4, 7, 11, …",
+      "steps": [
+        "Différences : 1, 2, 3, 4.",
+        "La différence suivante est 5.",
+        "Terme suivant : 11 + 5 = 16."
+      ],
+      "result": "16."
+    },
+    {
+      "type": "example",
+      "title": "Deux suites entrelacées",
+      "statement": "Trouve le terme suivant de 2, 5, 4, 10, 6, 15, …",
+      "steps": [
+        "Termes de rang impair : 2, 4, 6 (+2).",
+        "Termes de rang pair : 5, 10, 15 (+5).",
+        "Le terme suivant est de rang impair : 6 + 2 = 8."
+      ],
+      "result": "8."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la première chose à calculer devant une suite ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "les différences entre termes voisins"
+          },
+          {
+            "id": "b",
+            "label": "la somme de tous les termes",
+            "whyWrong": "Cela ne révèle pas la règle."
+          },
+          {
+            "id": "c",
+            "label": "le produit des termes",
+            "whyWrong": "Cela ne révèle pas la règle."
+          }
+        ],
+        "answer": "a",
+        "hint": "Première étape de la méthode.",
+        "steps": [
+          "On commence par les différences.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "5, 9, 13, 17, … Terme suivant ?",
+        "answer": "21",
+        "tolerance": 0,
+        "hint": "Différence de 4.",
+        "steps": [
+          "Différences 4, 4, 4.",
+          "17 + 4 = 21."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "3, 6, 12, 24, … Terme suivant ?",
+        "answer": "48",
+        "tolerance": 0,
+        "hint": "Rapports.",
+        "steps": [
+          "Rapports 2, 2, 2.",
+          "24 × 2 = 48."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "2, 3, 5, 8, 12, … Terme suivant ?",
+        "answer": "17",
+        "tolerance": 0,
+        "hint": "Différences : 1, 2, 3, 4.",
+        "steps": [
+          "Différences 1, 2, 3, 4 puis 5.",
+          "12 + 5 = 17."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "1, 3, 6, 10, 15, … Terme suivant ?",
+        "answer": "21",
+        "tolerance": 0,
+        "hint": "Différences 2, 3, 4, 5.",
+        "steps": [
+          "Différences 2, 3, 4, 5 puis 6.",
+          "15 + 6 = 21."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "4, 3, 8, 6, 12, 9, … Terme suivant ?",
+        "answer": "16",
+        "tolerance": 0,
+        "hint": "Sépare les rangs impairs et pairs.",
+        "steps": [
+          "Rangs impairs : 4, 8, 12 (+4).",
+          "Rangs pairs : 3, 6, 9 (+3).",
+          "Le terme suivant est de rang impair : 12 + 4 = 16."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "2, 3, 5, 9, 17, … Terme suivant ?",
+        "answer": "33",
+        "tolerance": 0,
+        "hint": "Différences 1, 2, 4, 8.",
+        "steps": [
+          "Différences 1, 2, 4, 8 : elles doublent.",
+          "Différence suivante 16 : 17 + 16 = 33."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "S'arrêter à la règle trouvée sur les deux premiers termes sans la vérifier sur toute la suite.",
+      "why": "Plusieurs règles collent avec 2 termes (par exemple +2 ou ×2 pour 2, 4). Seule une règle vérifiée sur tous les termes donnés est la bonne.",
+      "right": "Vérifier la règle sur chaque paire de termes consécutifs avant de répondre."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment procéder quand les différences d'une suite ne sont pas constantes.",
+      "model": "Si les différences ne sont pas constantes, je regarde d'abord si elles forment elles-mêmes une suite régulière, par exemple 1, 2, 3, 4, ou 1, 2, 4, 8. Dans ce cas, je prolonge les différences et j'ajoute la suivante au dernier terme. Sinon, je teste les rapports, puis les carrés, ou la somme des deux termes précédents. Si rien ne marche, je sépare les termes de rang pair et impair, qui suivent parfois deux règles distinctes.",
+      "checklist": [
+        "Regarde si les différences forment une suite",
+        "Cite les rapports ou les carrés",
+        "Cite la séparation rangs pairs et impairs"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Série de suites de concours",
+      "situation": "Pour chaque suite, trouve le terme suivant et justifie la règle : (A) 10, 20, 30, 40, … (B) 100, 95, 85, 70, … (C) 1, 4, 9, 16, 25, … (D) 1, 1, 2, 3, 5, 8, 13, …",
+      "tasks": [
+        {
+          "prompt": "Suite A : 10, 20, 30, 40, …",
+          "points": 1,
+          "hint": "Différences.",
+          "answer": "Différence constante de 10 : terme suivant 50."
+        },
+        {
+          "prompt": "Suite B : 100, 95, 85, 70, …",
+          "points": 3,
+          "hint": "Différences.",
+          "answer": "Différences −5, −10, −15 : la suivante est −20. Terme suivant : 70 − 20 = 50."
+        },
+        {
+          "prompt": "Suite C : 1, 4, 9, 16, 25, …",
+          "points": 2,
+          "hint": "Carrés.",
+          "answer": "Carrés des entiers (1², 2², …) : terme suivant 6² = 36."
+        },
+        {
+          "prompt": "Suite D : 1, 1, 2, 3, 5, 8, 13, …",
+          "points": 2,
+          "hint": "Somme des deux précédents.",
+          "answer": "Chaque terme est la somme des deux précédents : 8 + 13 = 21."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "D'abord les différences, puis les rapports.",
+        "Différences qui varient régulièrement : prolonger la suite des différences.",
+        "Carrés : 1, 4, 9, 16, 25, 36 ; Fibonacci : chaque terme = somme des deux précédents.",
+        "Deux suites entrelacées : séparer rangs impairs et pairs.",
+        "Vérifier la règle sur tous les termes donnés."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Suite à différence constante",
+          "back": "On ajoute toujours le même nombre."
+        },
+        {
+          "front": "Suite à rapport constant",
+          "back": "On multiplie toujours par le même nombre."
+        },
+        {
+          "front": "Carrés parfaits",
+          "back": "1, 4, 9, 16, 25, 36, 49."
+        },
+        {
+          "front": "Fibonacci",
+          "back": "1, 1, 2, 3, 5, 8, 13, 21 : somme des deux précédents."
+        },
+        {
+          "front": "Suites entrelacées",
+          "back": "Séparer les termes de rang impair et de rang pair."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "10, 20, 30, 40, … Terme suivant ?",
+          "answer": "50",
+          "tolerance": 0,
+          "hint": "+10.",
+          "steps": [
+            "Différence 10.",
+            "40 + 10 = 50."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "2, 4, 8, 16, … : la règle est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "× 2"
+            },
+            {
+              "id": "b",
+              "label": "+ 2",
+              "whyWrong": "2 + 2 = 4 mais 4 + 2 = 6 et non 8."
+            }
+          ],
+          "answer": "a",
+          "hint": "Rapports.",
+          "steps": [
+            "Rapports 2, 2, 2.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "1, 1, 2, 3, 5, 8, 13, … Terme suivant ?",
+          "answer": "21",
+          "tolerance": 0,
+          "hint": "Somme des deux précédents.",
+          "steps": [
+            "8 + 13 = 21."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "1, 4, 9, 16, 25, … Terme suivant ?",
+          "answer": "36",
+          "tolerance": 0,
+          "hint": "Carrés.",
+          "steps": [
+            "6² = 36."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "100, 95, 85, 70, … Terme suivant ?",
+          "answer": "50",
+          "tolerance": 0,
+          "hint": "Différences −5, −10, −15.",
+          "steps": [
+            "Différence suivante −20.",
+            "70 − 20 = 50."
+          ]
+        }
+      ]
+    }
+  ]
+}

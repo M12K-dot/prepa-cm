@@ -1,0 +1,396 @@
+{
+  "slug": "premiere-physique-champ-electrostatique-travail",
+  "locale": "fr",
+  "topicCode": "FS.PHY.CHAMP_ELEC",
+  "title": "Champ électrostatique, force et travail électriques",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Physique : électricité et optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculer la force de Coulomb et le champ électrique d'une charge ponctuelle",
+    "Exploiter un champ uniforme entre deux plaques",
+    "Calculer le travail de la force électrique et la vitesse d'une particule accélérée"
+  ],
+  "competences": [
+    "Prévoir le mouvement d'une particule chargée dans un champ uniforme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.PHY.CHAMP_ELEC"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une photocopieuse attire de la poudre noire sur une feuille grâce à des charges électriques. Dans un tube d'oscilloscope ancien, un faisceau d'électrons est dévié par des plaques. Dans les deux cas, un **champ électrique** agit sur des charges."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de Coulomb",
+      "md": "Deux charges ponctuelles q₁ et q₂ distantes de r exercent l'une sur l'autre des forces de même intensité, portées par la droite qui les joint : **F = k |q₁ q₂| / r²**, avec k = 9,0 × 10⁹ N·m²/C². Les charges de **même signe se repoussent**, de signes **contraires s'attirent**."
+    },
+    {
+      "type": "definition",
+      "term": "Champ électrostatique",
+      "md": "Une charge q placée en un point subit la force **F⃗ = q E⃗**, où E⃗ est le **champ électrostatique** en ce point (en V/m ou N/C). Si q > 0, F⃗ a le sens de E⃗ ; si **q < 0**, F⃗ est de sens **opposé** à E⃗."
+    },
+    {
+      "type": "formula",
+      "label": "Champ créé par une charge ponctuelle Q",
+      "expr": "E = k |Q| / r²",
+      "md": "Le champ est radial : il s'éloigne d'une charge positive et converge vers une charge négative."
+    },
+    {
+      "type": "explain",
+      "title": "Le champ uniforme entre deux plaques",
+      "md": "Entre deux plaques planes parallèles et chargées, séparées de d et soumises à la tension U, le champ est **uniforme** : même direction, même sens, même valeur en tout point. Il est **perpendiculaire aux plaques**, dirigé de la plaque **positive** vers la plaque **négative**.\n\n**E = U / d** (E en V/m, U en V, d en m).",
+      "simpler": "Un champ uniforme se représente par des lignes de champ parallèles et également espacées."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Travail de la force électrique",
+      "md": "Pour une charge q passant d'un point A à un point B : **W(A→B) = q (V_A − V_B) = q U_AB**. Le travail ne dépend pas du chemin suivi. Dans un champ uniforme et pour un déplacement d parallèle au champ : W = q E d."
+    },
+    {
+      "type": "explain",
+      "title": "Particule accélérée",
+      "md": "Si seule la force électrique agit, le théorème de l'énergie cinétique donne : **½ m v² − ½ m v₀² = q U_AB**. Une particule partant du repos et accélérée sous la tension U atteint v = √(2 |q| U / m).\n\nLe **poids** de particules aussi petites (électron, proton) est négligeable devant la force électrique."
+    },
+    {
+      "type": "example",
+      "title": "Champ uniforme et force",
+      "statement": "Deux plaques distantes de 4,0 cm sont soumises à U = 200 V. Une charge q = 2,0 µC est placée entre elles. Calcule E, F et le travail pour aller d'une plaque à l'autre.",
+      "steps": [
+        "E = U/d = 200/0,040 = 5 000 V/m.",
+        "F = qE = 2,0 × 10⁻⁶ × 5 000 = 1,0 × 10⁻² N.",
+        "W = qU = 2,0 × 10⁻⁶ × 200 = 4,0 × 10⁻⁴ J."
+      ],
+      "result": "E = 5 000 V/m ; F = 1,0 × 10⁻² N ; W = 4,0 × 10⁻⁴ J."
+    },
+    {
+      "type": "example",
+      "title": "Électron accéléré",
+      "statement": "Un électron part du repos et est accéléré sous 100 V. Calcule v. (e = 1,60 × 10⁻¹⁹ C ; m = 9,11 × 10⁻³¹ kg)",
+      "steps": [
+        "Ec = eU = 1,60 × 10⁻¹⁹ × 100 = 1,60 × 10⁻¹⁷ J.",
+        "v = √(2 Ec/m) = √(3,51 × 10¹³).",
+        "v ≈ 5,9 × 10⁶ m/s."
+      ],
+      "result": "v ≈ 5,9 × 10⁶ m/s."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une charge dans un champ",
+      "steps": [
+        "Représenter le champ E⃗ et le signe de la charge.",
+        "Écrire la force F⃗ = qE⃗ et en donner le sens.",
+        "Pour un déplacement, calculer W = qU_AB.",
+        "Appliquer le théorème de l'énergie cinétique.",
+        "Négliger le poids pour une particule élémentaire (le vérifier par un ordre de grandeur)."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une charge négative dans un champ E⃗ subit une force :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "De sens opposé à E⃗"
+          },
+          {
+            "id": "b",
+            "label": "De même sens que E⃗",
+            "whyWrong": "C'est le cas d'une charge positive."
+          },
+          {
+            "id": "c",
+            "label": "Nulle",
+            "whyWrong": "La force vaut qE⃗, non nulle."
+          }
+        ],
+        "answer": "a",
+        "hint": "F⃗ = qE⃗.",
+        "steps": [
+          "q < 0 : sens opposé."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le champ entre deux plaques parallèles chargées est uniforme.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Même valeur partout, loin des bords.",
+        "steps": [
+          "Il vaut E = U/d en tout point."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Deux plaques distantes de 0,10 m sous 500 V. Valeur de E en V/m ?",
+        "answer": "5000",
+        "hint": "E = U/d.",
+        "steps": [
+          "500/0,10 = 5 000 V/m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Champ à 0,50 m d'une charge de 5,0 nC. Valeur en V/m ? (k = 9 × 10⁹)",
+        "answer": "180",
+        "hint": "E = k Q/r².",
+        "steps": [
+          "9 × 10⁹ × 5 × 10⁻⁹/0,25 = 180 V/m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que la force sur un électron a le sens du champ.",
+      "why": "L'électron est négatif.",
+      "right": "F⃗ = −eE⃗ : sens opposé au champ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer E = U × d.",
+      "why": "On confond avec un produit.",
+      "right": "E = U/d ; V/m."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Deux charges de 3,0 µC et −2,0 µC à 0,30 m l'une de l'autre. Force entre elles en N ? (k = 9 × 10⁹)",
+        "answer": "0.6",
+        "hint": "F = k|q₁q₂|/r².",
+        "steps": [
+          "9 × 10⁹ × 6 × 10⁻¹²/0,09 = 0,6 N, attractive."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un proton (1,60 × 10⁻¹⁹ C) est accéléré du repos sous 1 000 V. Énergie cinétique en eV ?",
+        "answer": "1000",
+        "hint": "1 eV = 1,60 × 10⁻¹⁹ J.",
+        "steps": [
+          "Ec = eU = 1 000 eV."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi, pour un électron dans un champ de 6 000 V/m, on peut négliger son poids.",
+      "model": "La force électrique vaut eE, soit environ 10⁻¹⁵ N. Le poids vaut mg, environ 10⁻³⁰ N. Le poids est environ 10¹⁴ fois plus petit : son effet est totalement négligeable.",
+      "checklist": [
+        "J'ai comparé force électrique et poids",
+        "J'ai donné des ordres de grandeur",
+        "J'ai conclu que le poids est négligeable"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le canon à électrons",
+      "situation": "Un électron part du repos à la plaque A et est accéléré vers la plaque B, à d = 5,0 cm, avec U = 300 V. (e = 1,60 × 10⁻¹⁹ C ; m = 9,11 × 10⁻³¹ kg ; g = 9,8 N/kg)",
+      "tasks": [
+        {
+          "prompt": "Calcule la valeur du champ entre les plaques.",
+          "points": 1,
+          "answer": "E = 300/0,050 = **6 000 V/m**."
+        },
+        {
+          "prompt": "Calcule la force électrique et compare-la au poids de l'électron.",
+          "points": 2,
+          "answer": "F = eE = **9,6 × 10⁻¹⁶ N** ; P = mg ≈ **8,9 × 10⁻³⁰ N** ; F/P ≈ 10¹⁴ : le poids est négligeable."
+        },
+        {
+          "prompt": "Calcule l'énergie cinétique à l'arrivée en B.",
+          "points": 1,
+          "answer": "Ec = eU = **4,8 × 10⁻¹⁷ J**."
+        },
+        {
+          "prompt": "Calcule la vitesse de l'électron en B.",
+          "points": 2,
+          "answer": "v = √(2 × 4,8 × 10⁻¹⁷/9,11 × 10⁻³¹) ≈ **1,0 × 10⁷ m/s**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Coulomb : F = k|q₁q₂|/r².",
+        "F⃗ = qE⃗ : sens opposé à E⃗ si q < 0.",
+        "Plaques parallèles : champ uniforme, E = U/d, de la plaque + vers la plaque −.",
+        "W = q U_AB, indépendant du chemin.",
+        "Accélération d'une particule : ½ m v² = |q| U."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité du champ électrique",
+          "back": "V/m, ou N/C."
+        },
+        {
+          "front": "Charges de même signe",
+          "back": "Elles se repoussent."
+        },
+        {
+          "front": "Travail de la force électrique",
+          "back": "W = q U_AB."
+        },
+        {
+          "front": "1 eV",
+          "back": "1,60 × 10⁻¹⁹ J."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "E = 4 000 V/m, q = 1,0 µC. F en mN ?",
+          "answer": "4",
+          "hint": "F = qE.",
+          "steps": [
+            "4 × 10⁻³ N = 4 mN."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "q = 2 µC, U_AB = 50 V. Travail en µJ ?",
+          "answer": "100",
+          "hint": "W = qU.",
+          "steps": [
+            "100 µJ."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le champ créé par une charge négative est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Dirigé vers la charge"
+            },
+            {
+              "id": "b",
+              "label": "Dirigé en s'éloignant de la charge",
+              "whyWrong": "C'est le cas d'une charge positive."
+            },
+            {
+              "id": "c",
+              "label": "Nul",
+              "whyWrong": "Le champ existe autour de toute charge."
+            }
+          ],
+          "answer": "a",
+          "hint": "Sens du champ : celui de la force sur une charge +.",
+          "steps": [
+            "Une charge + serait attirée."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Combien vaut U pour accélérer un électron du repos à Ec = 3,2 × 10⁻¹⁷ J ? (e = 1,6 × 10⁻¹⁹ C)",
+          "answer": "200",
+          "hint": "U = Ec/e.",
+          "steps": [
+            "200 V."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : le travail de la force électrique dépend du chemin suivi entre A et B.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Il vaut qU_AB.",
+          "steps": [
+            "Il ne dépend que des points de départ et d'arrivée."
+          ]
+        }
+      ]
+    }
+  ]
+}

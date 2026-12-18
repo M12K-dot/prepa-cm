@@ -1,0 +1,386 @@
+{
+  "slug": "tech-redressement-hacheur",
+  "locale": "fr",
+  "topicCode": "TE.TECH.PUISSANCE_ELEC",
+  "title": "Électronique de puissance : redressement et hacheur",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F2",
+  "series": [
+    "F2",
+    "F3"
+  ],
+  "chapter": "Électronique de puissance",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer la valeur moyenne après redressement monoalternance et double alternance",
+    "Calculer le rapport cyclique et la tension moyenne d'un hacheur",
+    "Déterminer le courant moyen dans une charge résistive"
+  ],
+  "competences": [
+    "Prévoir la tension moyenne fournie à une charge par un redresseur ou un hacheur"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F2.PUISSANCE"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le réseau fournit du courant alternatif, mais la batterie d'un onduleur ou le moteur d'un treuil à courant continu demandent du courant continu. Le **redresseur** transforme l'alternatif en continu, et le **hacheur** règle ensuite la tension continue par fractions de temps."
+    },
+    {
+      "type": "explain",
+      "title": "Le redressement",
+      "md": "Une diode ne conduit que dans un sens. Avec **une diode** (monoalternance), seule l'alternance positive passe. Avec un **pont de diodes** (double alternance), les deux alternances sont utilisées, mais redressées dans le même sens. La tension obtenue est unidirectionnelle mais **ondulée** : on la caractérise par sa **valeur moyenne**.",
+      "simpler": "Le redresseur retourne l'alternance négative pour qu'elle devienne positive."
+    },
+    {
+      "type": "formula",
+      "label": "Valeur moyenne, monoalternance",
+      "expr": "Umoy = Umax / π",
+      "md": "Pour une tension sinusoïdale Umax sin(ωt), diodes idéales."
+    },
+    {
+      "type": "formula",
+      "label": "Valeur moyenne, double alternance",
+      "expr": "Umoy = 2 × Umax / π",
+      "md": "C'est le double de la monoalternance : deux alternances par période."
+    },
+    {
+      "type": "explain",
+      "title": "Le hacheur série",
+      "md": "Un interrupteur commandé relie la source à la charge pendant **αT** puis l'isole pendant (1 − α)T. Le rapport **α = T_on / T** s'appelle le **rapport cyclique** (entre 0 et 1). La tension moyenne sur la charge est réduite : on peut ainsi faire varier la vitesse d'un moteur à courant continu.",
+      "more": "Le hacheur série est un abaisseur de tension : Umoy ne dépasse jamais la tension d'entrée."
+    },
+    {
+      "type": "formula",
+      "label": "Hacheur série",
+      "expr": "α = T_on / T ; Umoy = α × U ; Imoy = Umoy / R",
+      "md": "Pour une charge résistive R."
+    },
+    {
+      "type": "method",
+      "title": "Prévoir la sortie d'un convertisseur",
+      "steps": [
+        "Repérer le type de convertisseur (monoalternance, double alternance, hacheur).",
+        "Appliquer la formule de la valeur moyenne.",
+        "Pour une charge résistive, calculer Imoy = Umoy / R.",
+        "Vérifier que Umoy est cohérente avec l'ordre de grandeur de Umax ou de U."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Double alternance",
+      "statement": "Umax = 31,4 V, redressement double alternance (π = 3,14). Calcule Umoy.",
+      "steps": [
+        "Umoy = 2 × 31,4 / 3,14 = 20 V."
+      ],
+      "result": "Umoy = 20 V."
+    },
+    {
+      "type": "example",
+      "title": "Monoalternance",
+      "statement": "Même Umax, redressement monoalternance. Umoy ?",
+      "steps": [
+        "Umoy = 31,4 / 3,14 = 10 V."
+      ],
+      "result": "Umoy = 10 V."
+    },
+    {
+      "type": "example",
+      "title": "Hacheur",
+      "statement": "Un hacheur est alimenté sous 100 V ; T = 5 ms, T_on = 3 ms, charge de 10 Ω. Calcule α, Umoy et Imoy.",
+      "steps": [
+        "α = 3 / 5 = 0,6.",
+        "Umoy = 0,6 × 100 = 60 V.",
+        "Imoy = 60 / 10 = 6 A."
+      ],
+      "result": "α = 0,6 ; Umoy = 60 V ; Imoy = 6 A."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le rapport cyclique d'un hacheur est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "T_on / T"
+          },
+          {
+            "id": "b",
+            "label": "T / T_on",
+            "whyWrong": "Ce rapport serait supérieur à 1."
+          }
+        ],
+        "answer": "a",
+        "hint": "Temps de conduction sur période.",
+        "steps": [
+          "α = T_on / T.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Hacheur sous 100 V avec α = 0,5. Umoy (en V) ?",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "α U.",
+        "steps": [
+          "0,5 × 100 = 50."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Umax = 31,4 V, double alternance (π = 3,14). Umoy (en V) ?",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "2 Umax / π.",
+        "steps": [
+          "62,8 / 3,14 = 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Umax = 31,4 V, monoalternance (π = 3,14). Umoy (en V) ?",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "Umax / π.",
+        "steps": [
+          "31,4 / 3,14 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "T = 5 ms ; T_on = 3 ms. Rapport cyclique ?",
+        "answer": "0.6",
+        "tolerance": 0,
+        "hint": "T_on / T.",
+        "steps": [
+          "3/5 = 0,6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Hacheur sous 100 V, α = 0,6. Umoy (en V) ?",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "α U.",
+        "steps": [
+          "60."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Même hacheur, charge de 10 Ω. Courant moyen (en A) ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Umoy / R.",
+        "steps": [
+          "60 / 10 = 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la tension moyenne d'un hacheur en divisant la tension d'entrée par α.",
+      "why": "Le hacheur série est un abaisseur : Umoy = α U, avec α compris entre 0 et 1. Diviser par α donnerait une tension supérieure à celle de la source.",
+      "right": "Umoy = α × U."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi le double alternance donne une tension moyenne plus grande que le monoalternance.",
+      "model": "Le monoalternance n'utilise que l'alternance positive : pendant l'autre moitié de la période, la sortie est nulle. Le double alternance redresse aussi l'alternance négative, donc la sortie est positive pendant toute la période. La moyenne est ainsi le double : 2 Umax / π contre Umax / π.",
+      "checklist": [
+        "Dit que le monoalternance perd une alternance",
+        "Dit que le double alternance les utilise toutes les deux",
+        "Donne les deux formules"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Alimentation d'un petit moteur",
+      "situation": "Un pont de diodes redresse une tension d'amplitude 31,4 V (π = 3,14). Cette tension continue est ensuite appliquée à un hacheur de rapport cyclique 0,5 qui alimente une charge de 5 Ω.",
+      "tasks": [
+        {
+          "prompt": "Calcule la tension moyenne après le pont.",
+          "points": 2,
+          "hint": "2 Umax / π.",
+          "answer": "20 V."
+        },
+        {
+          "prompt": "Calcule la tension moyenne après le hacheur.",
+          "points": 3,
+          "hint": "α U.",
+          "answer": "0,5 × 20 = 10 V."
+        },
+        {
+          "prompt": "Calcule le courant moyen dans la charge.",
+          "points": 3,
+          "hint": "Umoy / R.",
+          "answer": "10 / 5 = 2 A."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Monoalternance : Umoy = Umax / π ; double alternance : 2 Umax / π.",
+        "Hacheur série : α = T_on / T ; Umoy = α U.",
+        "Imoy = Umoy / R pour une charge résistive.",
+        "Le hacheur série abaisse la tension.",
+        "On règle la vitesse d'un moteur CC en faisant varier α."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Umoy monoalternance",
+          "back": "Umax / π."
+        },
+        {
+          "front": "Umoy double alternance",
+          "back": "2 Umax / π."
+        },
+        {
+          "front": "Rapport cyclique",
+          "back": "α = T_on / T."
+        },
+        {
+          "front": "Tension moyenne d'un hacheur série",
+          "back": "α × U."
+        },
+        {
+          "front": "Rôle du pont de diodes",
+          "back": "Redresser les deux alternances."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "α = 0,25 ; U = 200 V. Umoy (en V) ?",
+          "answer": "50",
+          "tolerance": 0,
+          "hint": "α U.",
+          "steps": [
+            "50."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un hacheur série :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "abaisse la tension continue"
+            },
+            {
+              "id": "b",
+              "label": "élève la tension",
+              "whyWrong": "Le hacheur série est un abaisseur."
+            }
+          ],
+          "answer": "a",
+          "hint": "Umoy = α U ≤ U.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Umax = 62,8 V, double alternance (π = 3,14). Umoy (en V) ?",
+          "answer": "40",
+          "tolerance": 0,
+          "hint": "2 Umax / π.",
+          "steps": [
+            "125,6 / 3,14 = 40."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "T = 10 ms, T_on = 4 ms. α ?",
+          "answer": "0.4",
+          "tolerance": 0,
+          "hint": "T_on / T.",
+          "steps": [
+            "0,4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Umoy = 24 V sur une charge de 8 Ω. Courant moyen (en A) ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "U / R.",
+          "steps": [
+            "3."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "slug": "gce-a-phy-nuclear-binding-fission-fusion",
+  "locale": "en",
+  "topicCode": "PG.APHY.NUCLEAR",
+  "title": "Nuclear physics: binding energy, fission and fusion",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Modern physics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate mass defect and binding energy using E = Δmc²",
+    "Explain the binding-energy-per-nucleon curve and fission and fusion",
+    "Use radioactive decay laws"
+  ],
+  "competences": [
+    "Convert between u, MeV and joules",
+    "Estimate the energy output of a reactor"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.PHY.PG.5"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Nuclear power plants and the Sun both release energy from the nucleus. The key to both is that the mass of a nucleus is **less** than the sum of its parts. Data: 1 u = 931.5 MeV, 1 eV = 1.60 × 10⁻¹⁹ J, N_A = 6.02 × 10²³ mol⁻¹."
+    },
+    {
+      "type": "explain",
+      "title": "Mass defect and binding energy",
+      "md": "The mass of a nucleus is less than the total mass of its separate nucleons. This **mass defect** Δm corresponds to the **binding energy** E = Δmc², the energy needed to separate the nucleons. A greater binding energy **per nucleon** means a more stable nucleus. The curve peaks near iron-56.",
+      "simpler": "The missing mass has become the glue that holds the nucleus together."
+    },
+    {
+      "type": "explain",
+      "title": "Fission, fusion and decay",
+      "md": "**Fission**: a heavy nucleus such as U-235 splits into two medium nuclei, releasing about 200 MeV per fission. **Fusion**: light nuclei join, for example deuterium + tritium → helium + neutron (17.6 MeV); it needs very high temperatures to overcome electrostatic repulsion. Radioactive decay is random: N = N₀e^(−λt), t½ = ln 2/λ, and the activity A = λN.",
+      "simpler": "Move towards iron, and energy is released."
+    },
+    {
+      "type": "definition",
+      "term": "Binding energy",
+      "md": "The energy needed to separate a nucleus completely into its individual nucleons."
+    },
+    {
+      "type": "definition",
+      "term": "Half-life",
+      "md": "The time for the number of undecayed nuclei, or the activity, to fall to half."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Mass–energy equivalence",
+      "md": "E = Δm c². A mass of 1 u is equivalent to 931.5 MeV."
+    },
+    {
+      "type": "formula",
+      "label": "Mass defect",
+      "expr": "Δm = Z m_p + (A − Z) m_n − m_nucleus"
+    },
+    {
+      "type": "formula",
+      "label": "Energy",
+      "expr": "E = Δm c²"
+    },
+    {
+      "type": "formula",
+      "label": "Decay",
+      "expr": "N = N₀ e^(−λt) ; t½ = ln 2 / λ ; A = λN"
+    },
+    {
+      "type": "method",
+      "title": "Binding energy calculation",
+      "steps": [
+        "Add the masses of the separate nucleons.",
+        "Subtract the nuclear (or atomic, with hydrogen atoms) mass to find Δm.",
+        "Convert: E = Δm × 931.5 MeV.",
+        "Divide by A for the energy per nucleon."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Helium-4",
+      "statement": "Masses: ¹H atom 1.00783 u, neutron 1.00867 u, ⁴He atom 4.0026 u. Find the binding energy of ⁴He and per nucleon.",
+      "steps": [
+        "Δm = 2(1.00783) + 2(1.00867) − 4.0026 = 0.0304 u.",
+        "E = 0.0304 × 931.5 = 28.3 MeV.",
+        "Per nucleon: 28.3/4 = 7.08 MeV."
+      ],
+      "result": "28.3 MeV, 7.08 MeV per nucleon"
+    },
+    {
+      "type": "example",
+      "title": "Energy from fission",
+      "statement": "Each fission of U-235 releases 200 MeV. Find the energy from 1.00 kg.",
+      "steps": [
+        "N = (1000/235) × 6.02×10²³ = 2.56×10²⁴.",
+        "E = 2.56×10²⁴ × 200 × 1.60×10⁻¹³ J."
+      ],
+      "result": "E ≈ 8.2×10¹³ J"
+    },
+    {
+      "type": "example",
+      "title": "Half-life",
+      "statement": "Carbon-14 has t½ = 5730 y. What fraction remains after 11 460 years?",
+      "steps": [
+        "11 460 = 2 half-lives.",
+        "(1/2)² = 1/4."
+      ],
+      "result": "1/4"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The binding energy per nucleon is greatest for nuclei near:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "hydrogen",
+            "whyWrong": "Light nuclei have a low value."
+          },
+          {
+            "id": "b",
+            "label": "iron-56"
+          },
+          {
+            "id": "c",
+            "label": "uranium-238",
+            "whyWrong": "Heavy nuclei are less tightly bound per nucleon."
+          }
+        ],
+        "answer": "b",
+        "hint": "The peak of the curve.",
+        "steps": [
+          "Iron."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: fusion of light nuclei can release energy.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Move towards iron.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A mass defect of 0.0100 u corresponds to what energy in MeV, to 1 decimal place?",
+        "tolerance": 0.01,
+        "answer": "9.3",
+        "hint": "×931.5.",
+        "steps": [
+          "9.315 MeV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find λ in h⁻¹ for a half-life of 10 h, to 4 decimal places.",
+        "tolerance": 0.005,
+        "answer": "0.0693",
+        "hint": "ln2/t½.",
+        "steps": [
+          "0.0693."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "N = 1.0×10²⁰ nuclei and t½ = 1.0×10⁴ s. Find the activity in units of 10¹⁵ Bq, to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "6.93",
+        "hint": "A = λN.",
+        "steps": [
+          "λ = 6.93×10⁻⁵ s⁻¹.",
+          "A = 6.93×10¹⁵ Bq."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The D–T fusion reaction releases 17.6 MeV. Find the mass converted in u to 4 decimal places.",
+        "tolerance": 0.01,
+        "answer": "0.0189",
+        "hint": "E/931.5.",
+        "steps": [
+          "17.6/931.5 = 0.0189 u."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the atomic mass of the heavy atom with proton masses.",
+      "why": "Atomic masses include electrons. With hydrogen atoms the electrons balance.",
+      "right": "Use hydrogen atom masses with atomic masses, or proton masses with nuclear masses."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why both fission and fusion release energy.",
+      "model": "Both reactions move nuclei towards the peak of the binding-energy-per-nucleon curve, near iron. The products are more tightly bound, so the extra binding energy is released as kinetic energy and radiation.",
+      "checklist": [
+        "I mentioned the binding energy curve",
+        "I mentioned moving towards iron",
+        "I said energy is released"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A reactor",
+      "situation": "A reactor produces thermal power of 100 MW. Each fission of U-235 releases 200 MeV.",
+      "tasks": [
+        {
+          "prompt": "Find the energy per fission in joules.",
+          "points": 1,
+          "hint": "1 MeV = 1.60×10⁻¹³ J.",
+          "answer": "200 × 1.60×10⁻¹³ = 3.2×10⁻¹¹ J."
+        },
+        {
+          "prompt": "Find the number of fissions per second.",
+          "points": 2,
+          "hint": "Power over energy.",
+          "answer": "10⁸/3.2×10⁻¹¹ = 3.1×10¹⁸ s⁻¹."
+        },
+        {
+          "prompt": "Find the mass of U-235 consumed each day.",
+          "points": 3,
+          "hint": "Convert moles to mass with 235 g mol⁻¹.",
+          "answer": "N = 3.1×10¹⁸ × 86 400 = 2.7×10²³ → 0.45 mol → 105 g."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "E = Δmc²",
+          "back": "1 u = 931.5 MeV"
+        },
+        {
+          "front": "Peak of BE/A curve",
+          "back": "Iron-56"
+        },
+        {
+          "front": "Fission",
+          "back": "A heavy nucleus splits, ≈ 200 MeV"
+        },
+        {
+          "front": "Decay law",
+          "back": "N = N₀e^(−λt)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Mass defect gives binding energy.",
+        "BE per nucleon peaks near iron.",
+        "Fission and fusion move towards iron.",
+        "Decay is random with a constant λ."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Nuclear fission is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "the joining of two light nuclei",
+              "whyWrong": "That is fusion."
+            },
+            {
+              "id": "b",
+              "label": "the splitting of a heavy nucleus into lighter nuclei"
+            },
+            {
+              "id": "c",
+              "label": "the emission of an electron",
+              "whyWrong": "That is beta decay."
+            }
+          ],
+          "answer": "b",
+          "hint": "Splitting.",
+          "steps": [
+            "A heavy nucleus splits."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A mass defect of 0.20 u corresponds to what energy in MeV, to the nearest whole number?",
+          "tolerance": 0.01,
+          "answer": "186",
+          "hint": "×931.5.",
+          "steps": [
+            "186.3 MeV."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: fusion requires high temperatures because the nuclei repel each other.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Both positive.",
+          "steps": [
+            "They must approach very closely."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "What fraction remains after 3 half-lives, as a decimal?",
+          "answer": "0.125",
+          "hint": "(1/2)³.",
+          "steps": [
+            "0.125."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A count rate is 800 s⁻¹. Find it after 3 half-lives.",
+          "answer": "100",
+          "hint": "Divide by 8.",
+          "steps": [
+            "100."
+          ]
+        }
+      ]
+    }
+  ]
+}

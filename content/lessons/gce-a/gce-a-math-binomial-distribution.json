@@ -1,0 +1,336 @@
+{
+  "slug": "gce-a-math-binomial-distribution",
+  "locale": "en",
+  "topicCode": "GA.MATH.RANDOM_VAR",
+  "title": "Discrete random variables and the binomial distribution",
+  "subject": "MATH",
+  "exams": ["GCE_A"],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Probability distributions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Find the expectation and variance of a discrete random variable from its probability table",
+    "Recognise situations modelled by a binomial distribution B(n, p)",
+    "Calculate binomial probabilities, the mean np and the variance np(1 − p)"
+  ],
+  "competences": [
+    "State and check the conditions for a binomial model",
+    "Use complements (\"at least one\") to shorten calculations"
+  ],
+  "prerequisites": ["GA.MATH.PROBABILITY"],
+  "syllabusRefs": ["GCE-A.MATH.STA.2"],
+  "sources": ["gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A farmer near Bafoussam buys certified maize seed. The packet says 80 % of the seeds germinate. If she sows 5 seeds in a hole, how likely is it that at least 4 come up? A seed seller in Bamenda wants to know how many bad seeds to expect in a batch.\n\nQuestions like these, where the same trial is repeated with two possible outcomes, are answered by the **binomial distribution**, one of the most used models in the A Level statistics paper."
+    },
+    {
+      "type": "lab",
+      "title": "Move p for X ~ B(5, p)",
+      "md": "5 seeds are sown. Change the germination probability and watch the probabilities, mean and variance.",
+      "params": [
+        {
+          "name": "p",
+          "label": "Probability of germination",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.8
+        }
+      ],
+      "outputs": [
+        {
+          "label": "P(X = 0)",
+          "expr": "(1-p)^5",
+          "digits": 4
+        },
+        {
+          "label": "P(X = 4)",
+          "expr": "5*p^4*(1-p)",
+          "digits": 4
+        },
+        {
+          "label": "P(X = 5)",
+          "expr": "p^5",
+          "digits": 4
+        },
+        {
+          "label": "P(X ≥ 4)",
+          "expr": "5*p^4*(1-p)+p^5",
+          "digits": 4
+        },
+        {
+          "label": "Mean np",
+          "expr": "5*p",
+          "digits": 2
+        },
+        {
+          "label": "Variance np(1 − p)",
+          "expr": "5*p*(1-p)",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Discrete random variables",
+      "md": "A **discrete random variable** X takes separate values x₁, x₂, … with probabilities P(X = xᵢ) that add up to 1.\n\nIts **expectation** (mean) is E(X) = Σ x P(X = x). Its **variance** measures spread: Var(X) = E(X²) − [E(X)]², where E(X²) = Σ x² P(X = x).\n\nExample: X takes 0, 1, 2 with probabilities 0.2, 0.5, 0.3. E(X) = 0 + 0.5 + 0.6 = 1.1; E(X²) = 0 + 0.5 + 1.2 = 1.7; Var(X) = 1.7 − 1.21 = 0.49.",
+      "simpler": "The expectation is the long-run average value. The variance tells you how far, on average, the values are scattered around that average (in squared units).",
+      "more": "Useful rules: E(aX + b) = aE(X) + b and Var(aX + b) = a²Var(X). Adding a constant moves the distribution without changing its spread."
+    },
+    {
+      "type": "definition",
+      "term": "Binomial distribution",
+      "md": "X ~ B(n, p) when X counts the number of **successes** in n trials such that:\n1. the number of trials n is fixed;\n2. each trial has only two outcomes (success or failure);\n3. the trials are independent;\n4. the probability of success p is the same for every trial."
+    },
+    {
+      "type": "formula",
+      "label": "Binomial probabilities, mean and variance",
+      "expr": "P(X = r) = ⁿCᵣ pʳ (1 − p)ⁿ⁻ʳ ; E(X) = np ; Var(X) = np(1 − p)",
+      "md": "ⁿCᵣ = n! / (r!(n − r)!) counts the ways of placing r successes among n trials; r = 0, 1, …, n."
+    },
+    {
+      "type": "explain",
+      "title": "Where the formula comes from",
+      "md": "Take n = 5 seeds with p = 0.8. One particular order with 4 successes and 1 failure, for example SSSSF, has probability 0.8⁴ × 0.2 by independence.\n\nThe failure could be in any of 5 positions, and each order has the same probability. So P(X = 4) = 5 × 0.8⁴ × 0.2. The factor 5 is ⁵C₄.",
+      "simpler": "Probability of one arrangement × number of possible arrangements."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Use the complement for \"at least one\"",
+      "md": "P(X ≥ 1) = 1 − P(X = 0) = 1 − (1 − p)ⁿ. It is much quicker than adding P(X = 1) + … + P(X = n)."
+    },
+    {
+      "type": "method",
+      "title": "Solving a binomial problem",
+      "steps": [
+        "Define X in words (\"number of seeds that germinate\").",
+        "Check the four conditions and write X ~ B(n, p).",
+        "Translate the question into an event: X = r, X ≤ r, X ≥ r…",
+        "Use the formula for each value needed, or the complement if shorter.",
+        "Give the answer to 3 significant figures (or as asked)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Maize seeds in Bafoussam",
+      "statement": "Each seed germinates with probability 0.8, independently. 5 seeds are sown. Find P(X = 4) and P(X ≥ 4), where X is the number that germinate.",
+      "steps": [
+        "X ~ B(5, 0.8).",
+        "P(X = 4) = ⁵C₄ × 0.8⁴ × 0.2 = 5 × 0.4096 × 0.2 = 0.4096.",
+        "P(X = 5) = 0.8⁵ = 0.32768.",
+        "P(X ≥ 4) = 0.4096 + 0.32768 = 0.73728."
+      ],
+      "result": "P(X = 4) ≈ 0.410 and P(X ≥ 4) ≈ 0.737."
+    },
+    {
+      "type": "example",
+      "title": "Guessing in a multiple-choice test",
+      "statement": "A student guesses all 10 questions of a quiz, each with 4 options. Find P(no correct answer), P(at most one correct answer), and the mean and variance of the number of correct answers.",
+      "steps": [
+        "X ~ B(10, 0.25).",
+        "P(X = 0) = 0.75¹⁰ ≈ 0.0563.",
+        "P(X = 1) = 10 × 0.25 × 0.75⁹ ≈ 10 × 0.25 × 0.07508 ≈ 0.1877.",
+        "P(X ≤ 1) ≈ 0.0563 + 0.1877 = 0.2440.",
+        "E(X) = 10 × 0.25 = 2.5; Var(X) = 10 × 0.25 × 0.75 = 1.875."
+      ],
+      "result": "P(X = 0) ≈ 0.0563, P(X ≤ 1) ≈ 0.244, mean 2.5, variance 1.875."
+    },
+    {
+      "type": "example",
+      "title": "Quality control at a bottling plant",
+      "statement": "1 bottle in 10 from a machine is badly sealed. How many bottles must an inspector check so that the probability of finding at least one bad bottle exceeds 0.5?",
+      "steps": [
+        "X ~ B(n, 0.1); we need 1 − 0.9ⁿ > 0.5, i.e. 0.9ⁿ < 0.5.",
+        "Taking logarithms: n > ln 0.5 / ln 0.9 ≈ 6.58 (the inequality reverses because ln 0.9 < 0).",
+        "Check: 0.9⁶ ≈ 0.531 (too big), 0.9⁷ ≈ 0.478 (< 0.5)."
+      ],
+      "result": "At least 7 bottles.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which situation is NOT well modelled by a binomial distribution?",
+        "choices": [
+          { "id": "a", "label": "Drawing 3 balls without replacement from a bag of 5 red and 3 blue, counting the red ones" },
+          { "id": "b", "label": "Tossing a fair coin 20 times and counting heads", "whyWrong": "Fixed n, two outcomes, independent tosses, constant p = 0.5: binomial." },
+          { "id": "c", "label": "Counting the seeds that germinate among 12, each with probability 0.7 independently", "whyWrong": "All four conditions hold." }
+        ],
+        "answer": "a",
+        "hint": "Check whether p stays the same from one trial to the next.",
+        "steps": ["Without replacement, the probability of red changes after each draw, so the trials are not independent with constant p."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: if X ~ B(20, 0.5), then Var(X) = 5.",
+        "choices": [{ "id": "v", "label": "True" }, { "id": "f", "label": "False" }],
+        "answer": "v",
+        "hint": "Var(X) = np(1 − p).",
+        "steps": ["20 × 0.5 × 0.5 = 5."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "X ~ B(12, 0.25). Find E(X).",
+        "answer": "3",
+        "hint": "E(X) = np.",
+        "steps": ["12 × 0.25 = 3."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "X ~ B(4, 0.5). Find P(X = 2).",
+        "answer": "0.375",
+        "tolerance": 0.01,
+        "hint": "⁴C₂ = 6.",
+        "steps": ["P(X = 2) = 6 × 0.5² × 0.5² = 6/16 = 0.375."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "For X ~ B(6, 0.3), P(X = 3) = 0.3³ × 0.7³ ≈ 0.00926.",
+      "why": "This is the probability of one particular order (for example SSSFFF). There are ⁶C₃ = 20 different orders, all equally likely.",
+      "right": "P(X = 3) = 20 × 0.3³ × 0.7³ ≈ 0.185."
+    },
+    {
+      "type": "mistake",
+      "wrong": "P(X > 2) = 1 − P(X ≤ 3).",
+      "why": "For a discrete variable, X > 2 means X ≥ 3, whose complement is X ≤ 2. Write out the integer values to avoid this error.",
+      "right": "P(X > 2) = 1 − P(X ≤ 2)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "X ~ B(6, 0.3). Find P(X = 3), to 3 significant figures.",
+        "answer": "0.185",
+        "tolerance": 0.01,
+        "hint": "⁶C₃ = 20.",
+        "steps": ["P(X = 3) = 20 × 0.027 × 0.343 = 20 × 0.009261 = 0.18522 ≈ 0.185."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On a busy road in Douala, 10 % of moto-taxis carry more than two passengers. A police officer stops 8 moto-taxis at random. Find the probability that at least one carries more than two passengers, to 3 significant figures.",
+        "answer": "0.570",
+        "tolerance": 0.01,
+        "hint": "Use the complement: 1 − P(X = 0).",
+        "steps": ["X ~ B(8, 0.1).", "P(X = 0) = 0.9⁸ ≈ 0.4305.", "P(X ≥ 1) = 1 − 0.4305 ≈ 0.570."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "For a discrete random variable: Σ P(X = x) = 1, E(X) = Σ x P(X = x), Var(X) = E(X²) − [E(X)]².",
+        "B(n, p): fixed n, two outcomes, independent trials, constant p.",
+        "P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ.",
+        "E(X) = np and Var(X) = np(1 − p).",
+        "\"At least one\": P(X ≥ 1) = 1 − (1 − p)ⁿ.",
+        "Write out integer values carefully: X > 2 means X ≥ 3."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Four conditions for B(n, p)", "back": "Fixed n; two outcomes; independent trials; constant p" },
+        { "front": "P(X = r) for B(n, p)", "back": "ⁿCᵣ pʳ (1 − p)ⁿ⁻ʳ" },
+        { "front": "Mean of B(n, p)", "back": "np" },
+        { "front": "Variance of B(n, p)", "back": "np(1 − p)" },
+        { "front": "Var(X) for any discrete X", "back": "E(X²) − [E(X)]²" },
+        { "front": "P(X ≥ 1) for B(n, p)", "back": "1 − (1 − p)ⁿ" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calculate ⁵C₂.",
+          "answer": "10",
+          "hint": "5! / (2! × 3!).",
+          "steps": ["120 / (2 × 6) = 10."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "X ~ B(50, 0.2). Which gives E(X) and Var(X)?",
+          "choices": [
+            { "id": "a", "label": "E(X) = 10, Var(X) = 8" },
+            { "id": "b", "label": "E(X) = 10, Var(X) = 10", "whyWrong": "Var(X) = np(1 − p), not np." },
+            { "id": "c", "label": "E(X) = 8, Var(X) = 10", "whyWrong": "The mean and the variance are swapped." }
+          ],
+          "answer": "a",
+          "hint": "np and np(1 − p).",
+          "steps": ["E(X) = 50 × 0.2 = 10.", "Var(X) = 10 × 0.8 = 8."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "X ~ B(3, 0.4). Find P(X = 1).",
+          "answer": "0.432",
+          "tolerance": 0.01,
+          "hint": "³C₁ = 3.",
+          "steps": ["P(X = 1) = 3 × 0.4 × 0.6² = 3 × 0.4 × 0.36 = 0.432."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A discrete random variable has P(X = x) = kx for x = 1, 2, 3, 4. Find k.",
+          "answer": "0.1",
+          "tolerance": 0.01,
+          "hint": "The probabilities must add up to 1.",
+          "steps": ["k(1 + 2 + 3 + 4) = 10k = 1.", "k = 0.1."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "X ~ B(8, 0.1). Find P(X ≤ 1), to 3 significant figures.",
+          "answer": "0.813",
+          "tolerance": 0.01,
+          "hint": "P(X = 0) + P(X = 1).",
+          "steps": ["P(X = 0) = 0.9⁸ ≈ 0.43047.", "P(X = 1) = 8 × 0.1 × 0.9⁷ ≈ 8 × 0.1 × 0.47830 ≈ 0.38264.", "P(X ≤ 1) ≈ 0.43047 + 0.38264 = 0.81311 ≈ 0.813."]
+        }
+      ]
+    }
+  ]
+}

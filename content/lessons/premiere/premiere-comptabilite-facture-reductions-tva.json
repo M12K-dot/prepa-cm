@@ -1,0 +1,384 @@
+{
+  "slug": "premiere-comptabilite-facture-reductions-tva",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.FACTURE",
+  "title": "La facture : réductions et TVA",
+  "subject": "COMPTA",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_TECH"
+  ],
+  "level": "Première",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Technique comptable — Première CG",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguer réductions commerciales et financières",
+    "Calculer le net commercial, le net financier et la TVA",
+    "Établir le net à payer d'une facture"
+  ],
+  "competences": [
+    "Présenter une facture de doit juste et ordonnée"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.CG.FACTURE_TVA"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg",
+    "tech-cameroon-tribune-bac-tech-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les Établissements Ngono de Yaoundé livrent des fournitures à une librairie d'Ebolowa. La **facture** doit montrer, ligne après ligne, comment on passe du prix catalogue à la somme à payer."
+    },
+    {
+      "type": "definition",
+      "term": "Facture de doit",
+      "md": "La **facture de doit** est le document établi par le vendeur qui constate la vente et la **dette du client**. Elle indique les parties, la date, le numéro, les articles, les montants et les conditions de paiement."
+    },
+    {
+      "type": "explain",
+      "title": "Les réductions commerciales",
+      "md": "Elles portent sur le prix :\n\n- **rabais** : défaut de qualité ou non-conformité ;\n- **remise** : quantité importante ou qualité du client ;\n- **ristourne** : calculée sur le total des achats d'une période.\n\nElles se calculent **en cascade** : chaque taux s'applique au montant restant après la réduction précédente. On obtient le **net commercial**.",
+      "simpler": "Deux remises de 10 % puis 5 % ne font pas 15 % : la seconde porte sur un montant déjà réduit."
+    },
+    {
+      "type": "explain",
+      "title": "La réduction financière : l'escompte",
+      "md": "L'**escompte de règlement** récompense un paiement au comptant ou anticipé. Il se calcule sur le **net commercial**. Le résultat est le **net financier**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "La TVA au Cameroun",
+      "md": "Le taux général est de **19,25 %** (17,5 % de TVA majorés des centimes additionnels communaux). La TVA se calcule sur le montant hors taxe **après toutes les réductions**. Vérifie le taux dans la loi de finances en vigueur ou dans l'énoncé."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "L'ordre de la facture",
+      "md": "1. Montant brut HT\n2. − Rabais, remises, ristournes = **Net commercial**\n3. − Escompte = **Net financier**\n4. + Port facturé HT (éventuel)\n5. + TVA sur la base HT (net financier + port)\n6. + Emballages consignés (non soumis à la TVA)\n7. − Avance déjà versée\n8. = **Net à payer**"
+    },
+    {
+      "type": "example",
+      "title": "Facture simple",
+      "statement": "Marchandises : 500 000 F HT, remise 20 %, TVA 19,25 %. Calcule le net à payer.",
+      "steps": [
+        "Remise : 500 000 × 20 % = 100 000 F.",
+        "Net commercial : 400 000 F.",
+        "TVA : 400 000 × 19,25 % = 77 000 F.",
+        "Net à payer : 477 000 F."
+      ],
+      "result": "477 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Réductions en cascade et escompte",
+      "statement": "Brut 1 000 000 F ; remises 10 % puis 5 % ; escompte 2 % ; TVA 19,25 %.",
+      "steps": [
+        "1re remise : 100 000 F, reste 900 000 F.",
+        "2e remise : 900 000 × 5 % = 45 000 F, net commercial 855 000 F.",
+        "Escompte : 855 000 × 2 % = 17 100 F, net financier 837 900 F.",
+        "TVA : 837 900 × 19,25 % = 161 295,75, arrondie à 161 296 F.",
+        "Net à payer : 837 900 + 161 296 = 999 196 F."
+      ],
+      "result": "Net à payer : 999 196 F."
+    },
+    {
+      "type": "method",
+      "title": "Établir la facture",
+      "steps": [
+        "Calculer le montant brut : quantité × prix unitaire HT.",
+        "Appliquer les réductions commerciales en cascade.",
+        "Appliquer l'escompte sur le net commercial.",
+        "Ajouter le port, calculer la TVA, puis les emballages consignés.",
+        "Déduire les avances et inscrire le net à payer."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'escompte de règlement est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Une réduction commerciale",
+            "whyWrong": "Il ne dépend ni de la qualité ni de la quantité."
+          },
+          {
+            "id": "b",
+            "label": "Une réduction financière"
+          },
+          {
+            "id": "c",
+            "label": "Un impôt",
+            "whyWrong": "Il diminue la somme, il ne l'augmente pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "Il dépend du moment du paiement.",
+        "steps": [
+          "Il récompense un paiement anticipé."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la TVA se calcule sur le montant brut avant remise.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le client ne paie pas de taxe sur une somme qu'on lui enlève.",
+        "steps": [
+          "La base est le montant HT après réductions."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Brut 200 000 F, remise 10 %. Net commercial en F ?",
+        "answer": "180000",
+        "hint": "Retire 10 %.",
+        "steps": [
+          "200 000 − 20 000 = 180 000 F."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Net financier 200 000 F. Montant de la TVA à 19,25 % en F ?",
+        "answer": "38500",
+        "hint": "Multiplie par 0,1925.",
+        "steps": [
+          "200 000 × 0,1925 = 38 500 F."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les remises : 10 % + 5 % = 15 %.",
+      "why": "La seconde remise porte sur le montant déjà réduit.",
+      "right": "Calculer en cascade : le coefficient est 0,90 × 0,95 = 0,855."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer la TVA aux emballages consignés.",
+      "why": "La consignation est une somme remboursable, pas une vente.",
+      "right": "Ajouter la consignation après la TVA."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Brut 600 000 F, remise 5 %, escompte 2 %. Net financier en F ?",
+        "answer": "558600",
+        "hint": "Deux calculs successifs.",
+        "steps": [
+          "Net commercial : 570 000 F.",
+          "Escompte : 11 400 F.",
+          "Net financier : 558 600 F."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Net commercial 400 000 F, port HT 20 000 F, emballages consignés 15 000 F, TVA 19,25 %. Net à payer en F ?",
+        "answer": "515850",
+        "hint": "La TVA porte sur marchandises + port.",
+        "steps": [
+          "Base TVA : 420 000 F.",
+          "TVA : 80 850 F.",
+          "TTC : 500 850 F.",
+          "Avec consignation : 515 850 F."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi deux remises de 10 % ne font pas 20 %, et où se place la TVA.",
+      "model": "La seconde remise se calcule sur le prix déjà diminué : on garde 90 % puis 90 % de ce qui reste, soit 81 %, donc une réduction de 19 %. La TVA se calcule après toutes les réductions, sur le montant hors taxe réellement dû.",
+      "checklist": [
+        "J'ai parlé du calcul en cascade",
+        "J'ai donné le résultat 19 % ou 81 %",
+        "J'ai placé la TVA après les réductions"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Facture des Établissements Ngono",
+      "situation": "Vente de 200 cartons à 4 000 F HT l'un. Remise 5 %, escompte 2 %, port HT 20 000 F, TVA 19,25 %, emballages consignés 10 000 F, avance déjà versée 100 000 F.",
+      "tasks": [
+        {
+          "prompt": "Calcule le montant brut et le net commercial.",
+          "points": 2,
+          "answer": "Brut : 200 × 4 000 = **800 000 F**. Remise : 40 000 F. Net commercial : **760 000 F**."
+        },
+        {
+          "prompt": "Calcule le net financier.",
+          "points": 1,
+          "answer": "Escompte : 15 200 F. Net financier : **744 800 F**."
+        },
+        {
+          "prompt": "Calcule la base de TVA et la TVA.",
+          "points": 2,
+          "answer": "Base : 744 800 + 20 000 = **764 800 F** ; TVA : **147 224 F**."
+        },
+        {
+          "prompt": "Calcule le net à payer.",
+          "points": 2,
+          "hint": "Consignation après la TVA, puis retire l'avance.",
+          "answer": "764 800 + 147 224 + 10 000 − 100 000 = **822 024 F**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Rabais, remise, ristourne : réductions commerciales, en cascade.",
+        "L'escompte est une réduction financière calculée sur le net commercial.",
+        "TVA au taux général de 19,25 % sur la base HT après réductions.",
+        "Emballages consignés : ajoutés après la TVA.",
+        "Les avances se déduisent pour trouver le net à payer."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Remise",
+          "back": "Réduction pour quantité importante ou qualité du client."
+        },
+        {
+          "front": "Net financier",
+          "back": "Net commercial moins escompte."
+        },
+        {
+          "front": "Taux général de TVA au Cameroun",
+          "back": "19,25 %."
+        },
+        {
+          "front": "Consignation",
+          "back": "Ajoutée après la TVA, non taxée."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une réduction accordée pour un défaut de qualité est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un rabais"
+            },
+            {
+              "id": "b",
+              "label": "Une ristourne",
+              "whyWrong": "La ristourne porte sur les achats d'une période."
+            },
+            {
+              "id": "c",
+              "label": "Un escompte",
+              "whyWrong": "L'escompte dépend du délai de paiement."
+            }
+          ],
+          "answer": "a",
+          "hint": "Il y a un problème sur la marchandise.",
+          "steps": [
+            "C'est un rabais."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Brut 100 000 F, remises 10 % puis 10 %. Net commercial en F ?",
+          "answer": "81000",
+          "hint": "En cascade.",
+          "steps": [
+            "90 000 puis 81 000 F."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Net HT 80 000 F, TVA 19,25 %. Montant TTC en F ?",
+          "answer": "95400",
+          "hint": "Multiplie par 1,1925.",
+          "steps": [
+            "80 000 × 1,1925 = 95 400 F."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Net commercial 300 000 F, escompte 3 %. Net financier en F ?",
+          "answer": "291000",
+          "hint": "Retire 3 %.",
+          "steps": [
+            "300 000 − 9 000 = 291 000 F."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un client paie 238 500 F TTC (TVA 19,25 %). Quel est le montant HT en F ?",
+          "answer": "200000",
+          "hint": "Divise par 1,1925.",
+          "steps": [
+            "238 500 / 1,1925 = 200 000 F."
+          ]
+        }
+      ]
+    }
+  ]
+}

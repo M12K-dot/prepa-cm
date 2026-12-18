@@ -1,0 +1,388 @@
+{
+  "slug": "bac-math-cde-variables-aleatoires-loi-binomiale",
+  "locale": "fr",
+  "topicCode": "FM.LOIS_PROBA",
+  "title": "Variables aléatoires et loi binomiale",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Probabilités",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Établir la loi d'une variable aléatoire discrète",
+    "Calculer espérance, variance, écart-type et fonction de répartition",
+    "Modéliser une répétition d'épreuves par une loi binomiale"
+  ],
+  "competences": [
+    "Résoudre un problème de jeu ou de contrôle qualité par une loi binomiale"
+  ],
+  "prerequisites": [
+    "MATH.PROBA"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.PRO.2",
+    "BAC-MATH-CDE.PRO.3"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une usine de Bonabéri produit des piles. 2 % sont défectueuses. En contrôlant un lot de 50 piles : **combien de piles défectueuses doit-on attendre ? Avec quelle probabilité n'en trouve-t-on aucune ?** Une variable aléatoire et une loi binomiale répondent."
+    },
+    {
+      "type": "definition",
+      "term": "Variable aléatoire discrète",
+      "md": "Fonction X qui associe un nombre à chaque issue d'une expérience aléatoire, et prend un nombre fini de valeurs x₁, …, x_n. Sa **loi** donne pᵢ = P(X = xᵢ), avec Σ pᵢ = 1."
+    },
+    {
+      "type": "explain",
+      "title": "Interpréter espérance et écart-type",
+      "md": "L'**espérance** est la valeur moyenne obtenue si on répète l'expérience un très grand nombre de fois ; elle n'est pas forcément une valeur possible de X.\n\nL'**écart-type** mesure la dispersion autour de cette moyenne : plus il est grand, plus les résultats varient. Un jeu est **équitable** si E(gain) = 0.",
+      "simpler": "L'espérance, c'est la moyenne à long terme ; l'écart-type dit si les résultats s'en écartent beaucoup."
+    },
+    {
+      "type": "formula",
+      "label": "Espérance, variance, écart-type",
+      "expr": "E(X) = Σ pᵢxᵢ ; V(X) = Σ pᵢxᵢ² − E(X)² ; σ(X) = √V(X)",
+      "md": "Linéarité : E(aX + b) = aE(X) + b et V(aX + b) = a²V(X)."
+    },
+    {
+      "type": "definition",
+      "term": "Fonction de répartition",
+      "md": "F(x) = P(X ≤ x). C'est une fonction en escalier, croissante, de 0 à 1."
+    },
+    {
+      "type": "explain",
+      "title": "Épreuve et schéma de Bernoulli",
+      "md": "Une **épreuve de Bernoulli** a deux issues : succès (probabilité p) ou échec (q = 1 − p).\n\nUn **schéma de Bernoulli** répète n fois la même épreuve de façon **indépendante**.",
+      "simpler": "Pile ou face répété n fois, avec une pièce éventuellement truquée.",
+      "more": "Tirages avec remise : schéma de Bernoulli. Sans remise : non (probabilités modifiées)."
+    },
+    {
+      "type": "formula",
+      "label": "Loi binomiale B(n ; p)",
+      "expr": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ ; E(X) = np ; V(X) = np(1 − p)",
+      "md": "X compte les succès, k = 0, 1, …, n."
+    },
+    {
+      "type": "method",
+      "title": "Utiliser la loi binomiale",
+      "steps": [
+        "Identifier l'épreuve, le succès et p.",
+        "Vérifier répétitions identiques et indépendantes.",
+        "Poser X ~ B(n ; p).",
+        "Traduire la question : P(X = k), P(X ≥ 1) = 1 − (1 − p)ⁿ, P(X ≤ k) en additionnant.",
+        "Calculer et interpréter (E(X) = np)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Loi d'un gain",
+      "statement": "On lance un dé équilibré. On gagne 10 FCFA si on obtient 6, perd 2 FCFA sinon. Donne la loi du gain G et E(G).",
+      "steps": [
+        "P(G = 10) = 1/6 ; P(G = −2) = 5/6.",
+        "E(G) = 10/6 − 10/6 = 0.",
+        "V(G) = 100/6 + 4 × 5/6 − 0 = 120/6 = 20."
+      ],
+      "result": "E(G) = 0 : jeu équitable ; V(G) = 20."
+    },
+    {
+      "type": "example",
+      "title": "Contrôle de piles",
+      "statement": "Dans un lot de 50 piles, chacune est défectueuse avec la probabilité 0,02, indépendamment. X compte les défectueuses. Calcule E(X) et P(X = 0).",
+      "steps": [
+        "X ~ B(50 ; 0,02).",
+        "E(X) = 50 × 0,02 = 1.",
+        "P(X = 0) = 0,98⁵⁰ ≈ 0,364."
+      ],
+      "result": "E(X) = 1 pile ; P(X = 0) ≈ 0,364."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La somme de toutes les probabilités pᵢ d'une loi vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1"
+          },
+          {
+            "id": "b",
+            "label": "E(X)",
+            "whyWrong": "Seulement par hasard."
+          },
+          {
+            "id": "c",
+            "label": "0",
+            "whyWrong": "Impossible."
+          }
+        ],
+        "answer": "a",
+        "hint": "Axiome.",
+        "steps": [
+          "Σ pᵢ = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "P(X = 1) = 0,3 ; P(X = 2) = 0,5 ; P(X = 4) = 0,2. E(X) ?",
+        "answer": "2.1",
+        "hint": "Σ pᵢxᵢ.",
+        "steps": [
+          "0,3 + 1 + 0,8 = 2,1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "X ~ B(8 ; 0,25). Variance ?",
+        "answer": "1.5",
+        "hint": "np(1 − p).",
+        "steps": [
+          "8 × 0,25 × 0,75 = 1,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "X ~ B(3 ; 0,5). P(X = 2) ?",
+        "answer": "0.375",
+        "hint": "C(3, 2) × 0,5³.",
+        "steps": [
+          "3 × 0,125 = 0,375."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "X ~ B(4 ; 0,1). P(X ≥ 1) ? (4 décimales)",
+        "tolerance": 0.001,
+        "answer": "0.3439",
+        "hint": "Passe par le contraire.",
+        "steps": [
+          "1 − 0,9⁴ = 0,3439."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : V(2X + 3) = 2V(X) + 3.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Linéarité de la variance.",
+        "steps": [
+          "V(aX + b) = a²V(X), soit 4V(X)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la loi binomiale pour des tirages sans remise",
+      "why": "Les probabilités changent à chaque tirage : les épreuves ne sont pas indépendantes.",
+      "right": "Avec remise seulement, sinon dénombrement."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire V(X) = Σ pᵢ(xᵢ − E)² sans élever E correctement",
+      "why": "Beaucoup oublient le carré ou la soustraction de E(X)².",
+      "right": "V(X) = E(X²) − E(X)²."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi E(X) = np pour une loi binomiale.",
+      "model": "X est la somme de n variables de Bernoulli indépendantes, chacune d'espérance p. L'espérance d'une somme est la somme des espérances : np. De même les variances s'additionnent par indépendance : n p (1 − p).",
+      "checklist": [
+        "X = X₁ + … + X_n",
+        "E(Xᵢ) = p",
+        "Linéarité de l'espérance",
+        "Variance additive par indépendance"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Questionnaire à choix",
+      "situation": "Un QCM de 10 questions propose 4 réponses par question, une seule bonne. Un candidat répond au hasard. X est le nombre de bonnes réponses.",
+      "tasks": [
+        {
+          "prompt": "Quelle est la loi de X ?",
+          "points": 1,
+          "hint": "Épreuve répétée 10 fois.",
+          "answer": "X ~ B(10 ; 0,25)."
+        },
+        {
+          "prompt": "Calculer E(X) et σ(X).",
+          "points": 2,
+          "hint": "np et √(npq).",
+          "answer": "E(X) = 2,5 ; V(X) = 1,875 ; σ ≈ 1,37."
+        },
+        {
+          "prompt": "Calculer P(X = 0).",
+          "points": 2,
+          "hint": "0,75¹⁰.",
+          "answer": "P(X = 0) ≈ 0,0563."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "E(X) = Σ pᵢxᵢ ; V(X) = Σ pᵢxᵢ² − E².",
+        "E(aX + b) = aE + b ; V(aX + b) = a²V.",
+        "Schéma de Bernoulli : n épreuves indépendantes identiques.",
+        "P(X = k) = C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ.",
+        "E = np ; V = np(1 − p).",
+        "P(X ≥ 1) = 1 − (1 − p)ⁿ."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Variance",
+          "back": "V(X) = Σ pᵢxᵢ² − E(X)²"
+        },
+        {
+          "front": "V(aX + b)",
+          "back": "a² V(X)"
+        },
+        {
+          "front": "P(X = k), loi binomiale",
+          "back": "C(n, k)pᵏ(1 − p)ⁿ⁻ᵏ"
+        },
+        {
+          "front": "Espérance de B(n ; p)",
+          "back": "np"
+        },
+        {
+          "front": "P(X ≥ 1)",
+          "back": "1 − (1 − p)ⁿ"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "X ~ B(10 ; 0,3). E(X) ?",
+          "answer": "3",
+          "hint": "np.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "C(6, 2) ?",
+          "answer": "15",
+          "hint": "6!/(2!4!).",
+          "steps": [
+            "15."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "E(X) = 4 et V(X) = 2. E(3X − 1) ?",
+          "answer": "11",
+          "hint": "Linéarité.",
+          "steps": [
+            "12 − 1 = 11."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "V(3X − 1) avec V(X) = 2 ?",
+          "answer": "18",
+          "hint": "a²V.",
+          "steps": [
+            "9 × 2 = 18."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : un tirage sans remise de boules suit une loi binomiale.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Indépendance.",
+          "steps": [
+            "Les tirages ne sont pas indépendants."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "slug": "gce-o-cs-algorithms-flowcharts",
+  "locale": "en",
+  "topicCode": "GO.CS.ALGO",
+  "title": "Algorithms, flowcharts and pseudocode",
+  "subject": "INFO",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Logic and algorithms",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define an algorithm and describe it in a flowchart or pseudocode",
+    "Use sequence, selection and iteration",
+    "Trace an algorithm with a trace table and recognise types of error"
+  ],
+  "competences": [
+    "Write pseudocode for a simple problem",
+    "Complete a trace table to find an output"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.CS.ALG.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A shopkeeper in Bamenda adds up prices, applies a discount when the total passes 10 000 FCFA, and prints a bill. That is a step-by-step procedure: an **algorithm**, which a computer can follow exactly."
+    },
+    {
+      "type": "definition",
+      "term": "Algorithm, flowchart, pseudocode",
+      "md": "An **algorithm** is a finite, ordered set of clear instructions that solves a problem. A **flowchart** shows it with symbols and arrows. **Pseudocode** writes it in structured English, independent of any programming language."
+    },
+    {
+      "type": "explain",
+      "title": "Flowchart symbols",
+      "md": "- **Oval** (terminator): START and STOP.\n- **Rectangle**: a process or calculation.\n- **Parallelogram**: input or output.\n- **Diamond**: a decision with two exits, YES and NO.\n- **Arrows**: the order of the steps."
+    },
+    {
+      "type": "explain",
+      "title": "Three building blocks",
+      "md": "- **Sequence**: instructions in order.\n- **Selection**: a choice, IF condition THEN … ELSE … ENDIF.\n- **Iteration**: repeating, FOR i ← 1 TO n … NEXT, or WHILE condition … ENDWHILE.\n\nEvery algorithm is built from these three.",
+      "simpler": "Do this, choose between that, repeat until done."
+    },
+    {
+      "type": "explain",
+      "title": "Variables and assignment",
+      "md": "A **variable** is a named storage place. Assignment is written total ← total + price: the right side is calculated first and then stored in the variable on the left."
+    },
+    {
+      "type": "explain",
+      "title": "Types of programming error",
+      "md": "- **Syntax error**: breaks the rules of the language (the program will not run).\n- **Logic error**: the program runs but gives wrong results (wrong formula or condition).\n- **Runtime error**: the program stops while running (for example division by zero)."
+    },
+    {
+      "type": "method",
+      "title": "Writing and testing an algorithm",
+      "steps": [
+        "State the inputs, the processing and the output.",
+        "Write the steps in order in pseudocode or a flowchart.",
+        "Add selection or iteration where needed.",
+        "Trace it with test data in a trace table.",
+        "Compare the result with what you expected and fix errors."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Sum with a loop",
+      "statement": "Trace: total ← 0; FOR i ← 1 TO 5: total ← total + i; NEXT; OUTPUT total.",
+      "steps": [
+        "i = 1: total = 1.",
+        "i = 2: total = 3.",
+        "i = 3: total = 6.",
+        "i = 4: total = 10.",
+        "i = 5: total = 15."
+      ],
+      "result": "The output is 15."
+    },
+    {
+      "type": "example",
+      "title": "Selection",
+      "statement": "Write pseudocode that outputs PASS if a mark is 10 or more, otherwise FAIL.",
+      "steps": [
+        "INPUT mark",
+        "IF mark >= 10 THEN OUTPUT \"PASS\"",
+        "ELSE OUTPUT \"FAIL\"",
+        "ENDIF"
+      ],
+      "result": "A single IF … ELSE … ENDIF decides the output."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which flowchart symbol is used for a decision?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Diamond"
+          },
+          {
+            "id": "b",
+            "label": "Rectangle",
+            "whyWrong": "A process step."
+          },
+          {
+            "id": "c",
+            "label": "Oval",
+            "whyWrong": "START or STOP."
+          }
+        ],
+        "answer": "a",
+        "hint": "It has YES and NO exits.",
+        "steps": [
+          "A decision is a diamond."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a logic error stops the program with an error message.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Which error lets the program run?",
+        "steps": [
+          "A logic error lets the program run but gives wrong results: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "total ← 10; total ← total + 5; total ← total × 2. Find total.",
+        "answer": "30",
+        "hint": "Go line by line.",
+        "steps": [
+          "10 + 5 = 15; 15 × 2 = 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "FOR i ← 1 TO 8 repeats an instruction. How many times does it repeat?",
+        "answer": "8",
+        "hint": "i takes each value from 1 to 8.",
+        "steps": [
+          "8 times."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing total + price ← total.",
+      "why": "In an assignment the variable that receives the value must be on the left.",
+      "right": "total ← total + price."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using IF mark > 10 to mean 10 or more.",
+      "why": "Strictly greater than excludes 10 itself.",
+      "right": "Use mark >= 10."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "count ← 0; WHILE count < 4: count ← count + 2. What is count at the end?",
+        "answer": "4",
+        "hint": "Test the condition each time.",
+        "steps": [
+          "0 → 2 → 4.",
+          "At 4 the condition 4 < 4 is false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "total ← 0; FOR i ← 1 TO 4: total ← total + i × i; NEXT. Find total.",
+        "answer": "30",
+        "hint": "Square each i.",
+        "steps": [
+          "1 + 4 + 9 + 16 = 30."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why we trace an algorithm with test data before running it on a computer.",
+      "model": "Tracing shows the value of each variable after every step, so we can check that the algorithm gives the output we expect. A logic error such as a wrong condition does not stop the program, so it can only be found by comparing results with expected ones.",
+      "checklist": [
+        "Mentions variable values",
+        "Mentions expected vs actual output",
+        "Names logic errors"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A bill with discount",
+      "situation": "A shop gives 10 % discount when the total exceeds 10 000 FCFA.",
+      "tasks": [
+        {
+          "prompt": "(a) Write the pseudocode.",
+          "answer": "INPUT total; IF total > 10000 THEN total ← total × 0.9 ENDIF; OUTPUT total."
+        },
+        {
+          "prompt": "(b) Trace it for 12 000 FCFA.",
+          "answer": "12 000 > 10 000 is true, so total = 12 000 × 0.9 = **10 800 FCFA**."
+        },
+        {
+          "prompt": "(c) Trace it for exactly 10 000 FCFA.",
+          "answer": "10 000 > 10 000 is false: no discount, output **10 000 FCFA**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "An algorithm is a finite, ordered set of clear steps.",
+        "Flowchart symbols: oval, rectangle, parallelogram, diamond.",
+        "Sequence, selection and iteration build every algorithm.",
+        "total ← total + x updates a variable.",
+        "Trace tables test an algorithm with data.",
+        "Errors: syntax, logic and runtime."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Algorithm",
+          "back": "A finite ordered set of clear instructions to solve a problem"
+        },
+        {
+          "front": "Decision symbol",
+          "back": "Diamond"
+        },
+        {
+          "front": "Selection keyword",
+          "back": "IF … THEN … ELSE … ENDIF"
+        },
+        {
+          "front": "Iteration keywords",
+          "back": "FOR … NEXT, WHILE … ENDWHILE"
+        },
+        {
+          "front": "Logic error",
+          "back": "Program runs but gives wrong results"
+        },
+        {
+          "front": "Purpose of a trace table",
+          "back": "Follow the values of variables step by step"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Pseudocode is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a structured, language-independent description of an algorithm"
+            },
+            {
+              "id": "b",
+              "label": "a type of computer virus",
+              "whyWrong": "It is a description of steps."
+            },
+            {
+              "id": "c",
+              "label": "a programming language compiler",
+              "whyWrong": "It is not run by a computer."
+            }
+          ],
+          "answer": "a",
+          "hint": "It is written in English-like steps.",
+          "steps": [
+            "Pseudocode describes an algorithm without any specific syntax."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "x ← 6; x ← x − 2; OUTPUT x. What is output?",
+          "answer": "4",
+          "hint": "Subtract 2 from 6.",
+          "steps": [
+            "6 − 2 = 4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Division by zero while a program is running is a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "syntax error",
+              "whyWrong": "Syntax errors prevent the program from starting."
+            },
+            {
+              "id": "b",
+              "label": "runtime error"
+            },
+            {
+              "id": "c",
+              "label": "logic error",
+              "whyWrong": "A logic error does not stop the program."
+            }
+          ],
+          "answer": "b",
+          "hint": "The program stops.",
+          "steps": [
+            "It happens while running."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "total ← 0; FOR i ← 2 TO 6: total ← total + i; NEXT. Find total.",
+          "answer": "20",
+          "hint": "Add 2, 3, 4, 5, 6.",
+          "steps": [
+            "2 + 3 + 4 + 5 + 6 = 20."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "n ← 1; WHILE n < 50: n ← n × 3. What is n at the end?",
+          "answer": "81",
+          "hint": "Keep multiplying until n ≥ 50.",
+          "steps": [
+            "1 → 3 → 9 → 27 → 81.",
+            "81 < 50 is false, so it stops."
+          ]
+        }
+      ]
+    }
+  ]
+}

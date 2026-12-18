@@ -1,0 +1,396 @@
+{
+  "slug": "gce-a-eco-national-income-multiplier",
+  "locale": "en",
+  "topicCode": "GA.ECO.NATIONAL_INCOME",
+  "title": "National income and the multiplier",
+  "subject": "ECO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Macroeconomics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate GDP by the expenditure method",
+    "Find equilibrium income with a consumption function",
+    "Calculate and apply the multiplier"
+  ],
+  "competences": [
+    "Distinguish real from nominal GDP",
+    "Distinguish injections from leakages"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ECO.MAC.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Cameroon's government reports growth in GDP each year. What does GDP measure, and why does a new road project raise income by more than its cost? The first answer is national income accounting; the second is the **multiplier**."
+    },
+    {
+      "type": "explain",
+      "title": "Measuring national income",
+      "md": "Expenditure method: GDP = C + I + G + (X − M). **Nominal** GDP uses current prices; **real** GDP removes price changes. The GDP deflator = (nominal/real) × 100.",
+      "simpler": "Add up everything spent on the goods and services produced inside the country."
+    },
+    {
+      "type": "explain",
+      "title": "Equilibrium and multiplier",
+      "md": "With C = a + bY (b is the marginal propensity to consume, MPC), equilibrium income satisfies Y = C + I. An increase in injections raises income by a multiple k, since each round of spending creates income that is again partly spent. k = 1/(1 − MPC) = 1/MPS.",
+      "simpler": "Your spending is someone else's income, who then spends a part of it."
+    },
+    {
+      "type": "definition",
+      "term": "Marginal propensity to consume",
+      "md": "MPC = ΔC/ΔY, the share of extra income that is spent."
+    },
+    {
+      "type": "definition",
+      "term": "Injections and leakages",
+      "md": "Injections (I, G, X) add to the circular flow; leakages (S, T, M) remove from it."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Equilibrium",
+      "md": "Planned injections equal planned leakages: I + G + X = S + T + M, equivalently Y = C + I + G + X − M."
+    },
+    {
+      "type": "formula",
+      "label": "Expenditure GDP",
+      "expr": "GDP = C + I + G + X − M"
+    },
+    {
+      "type": "formula",
+      "label": "Multiplier",
+      "expr": "k = 1/(1 − MPC) = 1/MPS = 1/(MPS + MPT + MPM)"
+    },
+    {
+      "type": "formula",
+      "label": "Change in income",
+      "expr": "ΔY = k × ΔInjection"
+    },
+    {
+      "type": "method",
+      "title": "Finding equilibrium income",
+      "steps": [
+        "Write Y = C + I (+ G + X − M).",
+        "Substitute C = a + bY.",
+        "Collect Y terms: Y(1 − b) = a + I + …",
+        "Divide by (1 − b).",
+        "Find the multiplier 1/(1 − b) for changes."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Expenditure method",
+      "statement": "C = 8000, I = 2000, G = 3000, X = 2500, M = 1500 (billion FCFA). Find GDP.",
+      "steps": [
+        "8000 + 2000 + 3000 + 2500 − 1500."
+      ],
+      "result": "GDP = 14 000 billion FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Equilibrium",
+      "statement": "C = 200 + 0.8Y and I = 100. Find the equilibrium Y and the multiplier. What happens if I rises by 50?",
+      "steps": [
+        "Y = 200 + 0.8Y + 100, so 0.2Y = 300 and Y = 1500.",
+        "k = 1/0.2 = 5.",
+        "ΔY = 5 × 50 = 250."
+      ],
+      "result": "Y = 1500, k = 5, Y rises by 250"
+    },
+    {
+      "type": "example",
+      "title": "Multiplier with leakages",
+      "statement": "MPS = 0.1, MPT = 0.2, MPM = 0.2. Find k.",
+      "steps": [
+        "k = 1/(0.1 + 0.2 + 0.2)."
+      ],
+      "result": "k = 2"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which is an injection into the circular flow?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Saving",
+            "whyWrong": "Saving is a leakage."
+          },
+          {
+            "id": "b",
+            "label": "Government spending"
+          },
+          {
+            "id": "c",
+            "label": "Imports",
+            "whyWrong": "Imports are a leakage."
+          }
+        ],
+        "answer": "b",
+        "hint": "Injections: I, G, X.",
+        "steps": [
+          "G is an injection."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: real GDP is measured at current prices.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Nominal or real?",
+        "steps": [
+          "Real GDP adjusts for price changes; nominal uses current prices."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "MPC = 0.75. Find the multiplier.",
+        "answer": "4",
+        "hint": "1/(1 − MPC).",
+        "steps": [
+          "1/0.25 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Investment rises by 20 and the multiplier is 4. Find the rise in income.",
+        "answer": "80",
+        "hint": "k × ΔI.",
+        "steps": [
+          "4 × 20 = 80."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "C = 100 + 0.6Y and I = 60. Find the equilibrium income.",
+        "answer": "400",
+        "hint": "Y(1 − 0.6) = 160.",
+        "steps": [
+          "0.4Y = 160, Y = 400."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nominal GDP is 1200 and real GDP is 1000. Find the GDP deflator.",
+        "answer": "120",
+        "hint": "(nominal/real) × 100.",
+        "steps": [
+          "1.2 × 100 = 120."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the multiplier 1/MPC.",
+      "why": "The multiplier depends on what is **not** spent.",
+      "right": "k = 1/(1 − MPC) = 1/MPS."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the multiplier is greater than 1.",
+      "model": "A first round of spending becomes income for others. They spend a fraction MPC of it, creating further income, and so on. The total is the sum of the series, 1/(1 − MPC) times the first injection.",
+      "checklist": [
+        "I described rounds of spending",
+        "I mentioned MPC",
+        "I said the total is larger than the initial amount"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A small economy",
+      "situation": "C = 300 + 0.75Y, I = 200, G = 100 and X − M = −50 (billion FCFA).",
+      "tasks": [
+        {
+          "prompt": "Find equilibrium income.",
+          "points": 2,
+          "hint": "Add the injections.",
+          "answer": "Y = 300 + 0.75Y + 250, so 0.25Y = 550 and Y = 2200."
+        },
+        {
+          "prompt": "Government spending rises by 40. Find the new income.",
+          "points": 2,
+          "hint": "Use the multiplier.",
+          "answer": "k = 4, ΔY = 160, new Y = 2360."
+        },
+        {
+          "prompt": "Full-employment income is 2500. By how much must G rise from the original level?",
+          "points": 3,
+          "hint": "Divide the gap by k.",
+          "answer": "Gap = 300, so ΔG = 300/4 = 75."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "GDP",
+          "back": "C + I + G + X − M"
+        },
+        {
+          "front": "Multiplier",
+          "back": "1/(1 − MPC) = 1/MPS"
+        },
+        {
+          "front": "Injections",
+          "back": "I, G, X"
+        },
+        {
+          "front": "Leakages",
+          "back": "S, T, M"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "GDP by expenditure adds C, I, G and net exports.",
+        "Real GDP removes price changes.",
+        "Equilibrium: injections equal leakages.",
+        "Multiplier = 1/MPS."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "In the expenditure formula, X − M stands for:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "net exports"
+            },
+            {
+              "id": "b",
+              "label": "net investment",
+              "whyWrong": "That would be I minus depreciation."
+            },
+            {
+              "id": "c",
+              "label": "net taxes",
+              "whyWrong": "Taxes appear in T, not here."
+            }
+          ],
+          "answer": "a",
+          "hint": "Exports less imports.",
+          "steps": [
+            "Net exports."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "MPS = 0.2. Find the multiplier.",
+          "answer": "5",
+          "hint": "1/MPS.",
+          "steps": [
+            "5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: an increase in saving is an injection.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Saving is a leakage.",
+          "steps": [
+            "It removes money from the circular flow."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "C = 50 + 0.5Y and I = 50. Find equilibrium income.",
+          "answer": "200",
+          "hint": "0.5Y = 100.",
+          "steps": [
+            "Y = 200."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Real GDP rises from 1000 to 1050. Find the growth rate in per cent.",
+          "answer": "5",
+          "hint": "Change ÷ original.",
+          "steps": [
+            "50/1000 = 5 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

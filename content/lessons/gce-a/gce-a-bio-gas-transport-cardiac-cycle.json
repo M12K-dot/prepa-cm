@@ -1,0 +1,437 @@
+{
+  "slug": "gce-a-bio-gas-transport-cardiac-cycle",
+  "locale": "en",
+  "topicCode": "GA.SVT.TRANSPORT",
+  "title": "Transport of respiratory gases and the cardiac cycle",
+  "subject": "SVT",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Physiology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Explain oxygen transport and the oxyhaemoglobin dissociation curve",
+    "Describe the Bohr effect and CO₂ transport",
+    "Describe the events of the cardiac cycle"
+  ],
+  "competences": [
+    "Interpret the dissociation curve",
+    "Link pressure changes to valve movement"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.BIO.PHY.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A footballer in Garoua sprints and breathes harder. Her muscles need more oxygen and the blood must deliver it, driven by the beating heart. Haemoglobin and the cardiac cycle make this work."
+    },
+    {
+      "type": "explain",
+      "title": "Oxygen and carbon dioxide transport",
+      "md": "Haemoglobin (Hb) carries up to four O₂ molecules to form oxyhaemoglobin. The dissociation curve is S-shaped: Hb is nearly saturated in the lungs (high pO₂) and unloads O₂ in tissues (low pO₂). More CO₂ lowers the affinity of Hb for O₂ and shifts the curve to the right (the **Bohr effect**), so more O₂ is released in active muscle. Foetal Hb and myoglobin have curves to the left (higher affinity). CO₂ is carried mostly as hydrogencarbonate ions (about 85 %): CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻, catalysed by carbonic anhydrase in red cells. The rest is carried dissolved or as carbaminohaemoglobin.",
+      "simpler": "Hb loads O₂ where it is plentiful and unloads it where it is scarce and CO₂ is high."
+    },
+    {
+      "type": "explain",
+      "title": "The cardiac cycle",
+      "md": "Each cycle has three phases. **Atrial systole:** the atria contract and push blood into the ventricles. **Ventricular systole:** the ventricles contract, pressure rises above the atria, the atrioventricular (AV) valves close ('lub'), then pressure exceeds the arteries and the semilunar valves open to eject blood. **Diastole:** all chambers relax, the semilunar valves close ('dub') and the heart refills. At rest the cycle lasts about 0.8 s (heart rate about 75 beats per minute). Cardiac output = stroke volume × heart rate.",
+      "simpler": "Blood moves from high pressure to low pressure; valves stop it going back."
+    },
+    {
+      "type": "definition",
+      "term": "Bohr effect",
+      "md": "The decrease in the affinity of haemoglobin for oxygen when the CO₂ concentration rises, shifting the dissociation curve to the right."
+    },
+    {
+      "type": "definition",
+      "term": "Cardiac output",
+      "md": "The volume of blood pumped by one ventricle per minute."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Valve rule",
+      "md": "A valve opens when the pressure behind it is higher than the pressure in front, and closes when the pressure in front is higher."
+    },
+    {
+      "type": "formula",
+      "label": "Cardiac output",
+      "expr": "CO = SV × HR"
+    },
+    {
+      "type": "formula",
+      "label": "Heart rate from cycle length",
+      "expr": "HR = 60 / cycle time (s)"
+    },
+    {
+      "type": "method",
+      "title": "Dissociation curve and cycle questions",
+      "steps": [
+        "Read the % saturation at the given pO₂ on the curve.",
+        "A curve shifted right means lower affinity and more unloading.",
+        "For the cardiac cycle, compare pressures on both sides of each valve.",
+        "Use CO = SV × HR for output."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Cardiac output",
+      "statement": "Stroke volume is 70 cm³ and heart rate is 75 beats per minute. Find the cardiac output.",
+      "steps": [
+        "CO = 70 × 75 = 5250 cm³ min⁻¹."
+      ],
+      "result": "5.25 dm³ per minute"
+    },
+    {
+      "type": "example",
+      "title": "Heart rate",
+      "statement": "One cardiac cycle lasts 0.60 s. Find the heart rate.",
+      "steps": [
+        "HR = 60/0.60 = 100."
+      ],
+      "result": "100 beats per minute"
+    },
+    {
+      "type": "example",
+      "title": "Exercise",
+      "statement": "Explain why more oxygen is unloaded in an active muscle.",
+      "steps": [
+        "Respiration raises CO₂ and lowers pH.",
+        "The Bohr effect lowers Hb affinity, shifting the curve right, so Hb releases more O₂."
+      ],
+      "result": "The Bohr effect increases unloading"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The Bohr effect makes haemoglobin:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "release oxygen more readily when CO₂ is high"
+          },
+          {
+            "id": "b",
+            "label": "hold oxygen more tightly in tissues",
+            "whyWrong": "That is the opposite."
+          },
+          {
+            "id": "c",
+            "label": "stop carrying oxygen",
+            "whyWrong": "It still carries oxygen."
+          }
+        ],
+        "answer": "a",
+        "hint": "Active tissue.",
+        "steps": [
+          "Release more O₂."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: most carbon dioxide is transported as hydrogencarbonate ions.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "About 85 %.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find cardiac output in cm³ min⁻¹ for a stroke volume of 80 cm³ and a heart rate of 70 beats per minute.",
+        "answer": "5600",
+        "hint": "SV × HR.",
+        "steps": [
+          "80 × 70 = 5600."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "One cardiac cycle takes 0.75 s. Find the heart rate in beats per minute.",
+        "answer": "80",
+        "hint": "60/0.75.",
+        "steps": [
+          "80."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A person has a heart rate of 72 beats per minute and a cardiac output of 5.04 dm³ min⁻¹. Find the stroke volume in cm³.",
+        "answer": "70",
+        "hint": "SV = CO/HR.",
+        "steps": [
+          "5040/72 = 70."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "During ventricular systole, the AV valves are closed because:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ventricular pressure is higher than atrial pressure"
+          },
+          {
+            "id": "b",
+            "label": "atrial pressure is higher than ventricular pressure",
+            "whyWrong": "That would open them."
+          },
+          {
+            "id": "c",
+            "label": "the semilunar valves are open",
+            "whyWrong": "That does not close the AV valves."
+          }
+        ],
+        "answer": "a",
+        "hint": "Compare pressures.",
+        "steps": [
+          "Ventricle above atrium."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying the heart sounds are the valves opening.",
+      "why": "The sounds are caused by the valves closing.",
+      "right": "'Lub' is the AV valves closing; 'dub' is the semilunar valves closing."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how the cardiac cycle makes blood go the right way.",
+      "model": "Contraction raises the pressure in a chamber above the next one, so blood flows forwards. When the pressure drops, the blood in front pushes the valves shut, preventing backflow.",
+      "checklist": [
+        "I mentioned pressure differences",
+        "I named the valves",
+        "I explained backflow prevention"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Marathon training",
+      "situation": "At rest, an athlete has SV = 90 cm³ and HR = 55 beats per minute. During a race, SV = 130 cm³ and HR = 175.",
+      "tasks": [
+        {
+          "prompt": "Find the resting cardiac output.",
+          "points": 1,
+          "hint": "SV × HR.",
+          "answer": "90 × 55 = 4950 cm³ min⁻¹."
+        },
+        {
+          "prompt": "Find the cardiac output during the race.",
+          "points": 1,
+          "hint": "Same formula.",
+          "answer": "130 × 175 = 22 750 cm³ min⁻¹."
+        },
+        {
+          "prompt": "Compare the two and explain the benefit.",
+          "points": 3,
+          "hint": "Divide.",
+          "answer": "About 4.6 times greater (22 750/4950); more O₂ and glucose are delivered to the muscles and CO₂ is removed."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Hb carries",
+          "back": "Up to 4 O₂"
+        },
+        {
+          "front": "Bohr effect",
+          "back": "Curve shifts right with more CO₂"
+        },
+        {
+          "front": "CO₂ transport",
+          "back": "About 85 % as HCO₃⁻"
+        },
+        {
+          "front": "CO",
+          "back": "SV × HR"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Hb is nearly saturated in the lungs and unloads in tissues.",
+        "More CO₂ shifts the curve right.",
+        "CO₂ is carried mainly as hydrogencarbonate.",
+        "Valves open and close with pressure; CO = SV × HR."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The S-shaped curve shows that:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "small changes in pO₂ cause large changes in saturation at the steep part"
+            },
+            {
+              "id": "b",
+              "label": "saturation is always proportional to pO₂",
+              "whyWrong": "That would be a straight line."
+            },
+            {
+              "id": "c",
+              "label": "Hb never releases O₂",
+              "whyWrong": "It does in tissues."
+            }
+          ],
+          "answer": "a",
+          "hint": "Look at the steep section.",
+          "steps": [
+            "Steep section."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find cardiac output in dm³ min⁻¹ for SV = 60 cm³ and HR = 100 beats per minute.",
+          "answer": "6",
+          "hint": "6000 cm³.",
+          "steps": [
+            "60 × 100 = 6000 cm³ = 6 dm³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: myoglobin has a higher affinity for oxygen than adult haemoglobin.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Its curve is to the left.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which enzyme speeds the formation of carbonic acid in red blood cells?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "carbonic anhydrase"
+            },
+            {
+              "id": "b",
+              "label": "amylase",
+              "whyWrong": "That digests starch."
+            },
+            {
+              "id": "c",
+              "label": "rubisco",
+              "whyWrong": "That is in plants."
+            }
+          ],
+          "answer": "a",
+          "hint": "CO₂ + H₂O.",
+          "steps": [
+            "Carbonic anhydrase."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The semilunar valves open when:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ventricular pressure exceeds arterial pressure"
+            },
+            {
+              "id": "b",
+              "label": "atrial pressure exceeds ventricular pressure",
+              "whyWrong": "That opens the AV valves."
+            },
+            {
+              "id": "c",
+              "label": "all chambers relax",
+              "whyWrong": "They close then."
+            }
+          ],
+          "answer": "a",
+          "hint": "Ejection.",
+          "steps": [
+            "Ventricle above artery."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+import { googleEnabled } from "@/auth";
+import { AuthForm } from "../auth-form";
+
+export default function RegisterPage() {
+  return <AuthForm mode="register" googleEnabled={googleEnabled} />;
+}

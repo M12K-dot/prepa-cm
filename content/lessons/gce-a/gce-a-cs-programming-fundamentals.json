@@ -1,0 +1,252 @@
+{
+  "slug": "gce-a-cs-programming-fundamentals",
+  "locale": "en",
+  "topicCode": "GA.INFO.PROGRAMMING",
+  "title": "Programming fundamentals: pseudocode, control structures and tracing",
+  "subject": "INFO",
+  "exams": ["GCE_A"],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Programming and data",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Write pseudocode using sequence, selection and iteration",
+    "Trace an algorithm by hand using a trace table to find its output",
+    "Choose the correct loop and condition for a given problem"
+  ],
+  "competences": [
+    "Translate a problem statement into a correct algorithm",
+    "Predict the output of a given algorithm and locate logic errors by tracing"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["GCE-A.INF.PRG.1"],
+  "sources": ["gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Before a program runs on any computer it is first an **algorithm**: an ordered set of steps that always ends and always produces the right result. At A Level you write algorithms in **pseudocode** — structured English that is independent of any one programming language — and you prove they work by **tracing** them by hand.\n\nExaminers report that most lost marks come from the wrong loop condition (off-by-one errors) and from not initialising a variable. This lesson drills both through tracing."
+    },
+    {
+      "type": "definition",
+      "term": "Algorithm, pseudocode and the three control structures",
+      "md": "An **algorithm** is a finite, ordered set of unambiguous steps that solves a problem. **Pseudocode** expresses it in structured English. Every algorithm is built from three **control structures**:\n\n- **Sequence**: steps one after another.\n- **Selection**: a choice, using IF…THEN…ELSE.\n- **Iteration**: repetition, using a loop (FOR, WHILE or REPEAT)."
+    },
+    {
+      "type": "explain",
+      "title": "Selection: making choices",
+      "md": "**Selection** runs different steps depending on a condition:\n\n```\nIF mark >= 50 THEN\n    OUTPUT \"Pass\"\nELSE\n    OUTPUT \"Fail\"\nENDIF\n```\n\nConditions use comparison operators: `=`, `<>` (not equal), `<`, `>`, `<=`, `>=`, combined with `AND`, `OR`, `NOT`. Getting the boundary right matters: `>= 50` includes 50, while `> 50` does not.",
+      "simpler": "Selection is a fork in the road: test a condition, then do one thing or the other.",
+      "more": "Nested or chained selection (IF … ELSE IF … ELSE) handles more than two cases, such as grading A/B/C/Fail."
+    },
+    {
+      "type": "explain",
+      "title": "Iteration: repeating steps",
+      "md": "**Iteration** repeats a block of steps. Choose the loop to match the problem:\n\n- **FOR** — when you know the number of repetitions in advance:\n  `FOR i ← 1 TO 10 ... ENDFOR`\n- **WHILE** — test **before** the body; may run zero times:\n  `WHILE total < 100 ... ENDWHILE`\n- **REPEAT … UNTIL** — test **after** the body; always runs at least once.\n\nA loop that never makes its condition false is an **infinite loop** — a common bug. Always update the variable the condition depends on inside the loop.",
+      "simpler": "FOR = a known count. WHILE = keep going while a condition holds, maybe zero times. REPEAT = do it, then check — at least once.",
+      "more": "An accumulator variable (e.g. total) must be initialised (usually to 0) before the loop, or the first addition is meaningless."
+    },
+    {
+      "type": "explain",
+      "title": "Tracing with a trace table",
+      "md": "A **trace table** records the value of each variable after every step, so you can prove what an algorithm outputs without running it.\n\nColumns are the variables (and output); rows are the steps. Work line by line, writing the new value whenever a variable changes. Tracing is the surest way to catch an off-by-one error or an uninitialised variable.",
+      "simpler": "A trace table is a hand-run of the program: one column per variable, one row per step, writing each value as it changes."
+    },
+    {
+      "type": "example",
+      "title": "Writing and desk-checking a sum",
+      "statement": "Write pseudocode that outputs the sum of the integers from 1 to 5, then state the output.",
+      "steps": [
+        "Initialise an accumulator: total ← 0.",
+        "Loop with a known count: FOR i ← 1 TO 5.",
+        "Inside the loop: total ← total + i.",
+        "After the loop: OUTPUT total.",
+        "Trace: total becomes 1, 3, 6, 10, 15."
+      ],
+      "result": "The algorithm outputs 15 (1+2+3+4+5)."
+    },
+    {
+      "type": "example",
+      "title": "Finding an off-by-one error",
+      "statement": "An algorithm is meant to count numbers from 1 to 10 but uses `WHILE i < 10`. What goes wrong?",
+      "steps": [
+        "With i starting at 1 and condition i < 10, the loop body runs for i = 1 up to i = 9.",
+        "When i becomes 10 the condition 10 < 10 is false, so the body does not run for 10.",
+        "So only 9 numbers are processed, not 10.",
+        "Fix: use i <= 10 (or WHILE i < 11)."
+      ],
+      "result": "`i < 10` stops one step early; use `i <= 10` to include 10.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which control structure is used to repeat a block of steps?",
+        "choices": [
+          { "id": "a", "label": "iteration" },
+          { "id": "b", "label": "selection", "whyWrong": "Selection chooses between alternatives; it does not repeat." },
+          { "id": "c", "label": "sequence", "whyWrong": "Sequence runs steps once, in order." }
+        ],
+        "answer": "a",
+        "hint": "Looping.",
+        "steps": ["Iteration (a loop) repeats steps."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a WHILE loop tests its condition before running the body, so it may run zero times.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "v",
+        "hint": "Compare with REPEAT…UNTIL.",
+        "steps": ["WHILE tests first, so the body can run zero times."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which loop is best when the number of repetitions is known in advance?",
+        "choices": [
+          { "id": "a", "label": "FOR" },
+          { "id": "b", "label": "WHILE", "whyWrong": "WHILE suits an unknown count controlled by a condition." },
+          { "id": "c", "label": "REPEAT…UNTIL", "whyWrong": "REPEAT suits a loop that must run at least once with an unknown count." }
+        ],
+        "answer": "a",
+        "hint": "A counted loop.",
+        "steps": ["FOR is the counted loop."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Trace: total ← 0; FOR i ← 1 TO 4: total ← total + i. What is the final value of total?",
+        "answer": "10",
+        "hint": "1+2+3+4.",
+        "steps": ["total = 1, 3, 6, 10 → 10."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing `FOR i ← 1 TO 5: total ← total + i` without first setting `total ← 0`.",
+      "why": "An accumulator must be initialised before the loop. If total has no starting value, the first addition is undefined and the result is wrong.",
+      "right": "Always initialise: `total ← 0` before the loop, then add inside it."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Trace: total ← 0; i ← 1; WHILE i <= 5: total ← total + i; i ← i + 1; ENDWHILE. What is total at the end?",
+        "answer": "15",
+        "hint": "Sum 1 to 5.",
+        "steps": ["i runs 1..5, total = 1,3,6,10,15 → 15."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "An algorithm is a finite, ordered, unambiguous set of steps; pseudocode expresses it language-independently.",
+        "Three control structures: sequence, selection (IF…THEN…ELSE), iteration (FOR/WHILE/REPEAT).",
+        "FOR = known count; WHILE = test before (can run zero times); REPEAT…UNTIL = test after (runs at least once).",
+        "Initialise accumulators before a loop; update the loop variable inside, or the loop never ends.",
+        "Trace with a trace table to prove the output and catch off-by-one and uninitialised-variable errors."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Name the three control structures.", "back": "Sequence, selection, iteration." },
+        { "front": "When do you use a FOR loop?", "back": "When the number of repetitions is known in advance." },
+        { "front": "WHILE vs REPEAT…UNTIL?", "back": "WHILE tests before the body (can run 0 times); REPEAT tests after (runs at least once)." },
+        { "front": "What is a trace table for?", "back": "To hand-run an algorithm, recording each variable's value to find the output and errors." },
+        { "front": "Why initialise an accumulator?", "back": "Without a starting value (e.g. total ← 0), the first addition is undefined." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "IF…THEN…ELSE is an example of:",
+          "choices": [
+            { "id": "a", "label": "selection" },
+            { "id": "b", "label": "iteration", "whyWrong": "Iteration repeats; IF…THEN…ELSE chooses." },
+            { "id": "c", "label": "sequence", "whyWrong": "Sequence is plain ordered steps, not a choice." }
+          ],
+          "answer": "a",
+          "hint": "A choice.",
+          "steps": ["IF…THEN…ELSE is selection."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Trace: total ← 0; FOR i ← 1 TO 3: total ← total + (i * i). What is total?",
+          "answer": "14",
+          "hint": "1 + 4 + 9.",
+          "steps": ["1²+2²+3² = 1+4+9 = 14."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a loop whose condition never becomes false is an infinite loop.",
+          "choices": [
+            { "id": "v", "label": "True" },
+            { "id": "f", "label": "False" }
+          ],
+          "answer": "v",
+          "hint": "It never stops.",
+          "steps": ["If the condition stays true forever, the loop never ends."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A loop must run its body at least once, then stop when a condition becomes true. Which structure fits best?",
+          "choices": [
+            { "id": "a", "label": "REPEAT…UNTIL" },
+            { "id": "b", "label": "WHILE", "whyWrong": "WHILE tests first and may run zero times." },
+            { "id": "c", "label": "FOR", "whyWrong": "FOR is a counted loop, not a condition-until loop." }
+          ],
+          "answer": "a",
+          "hint": "Test after the body.",
+          "steps": ["REPEAT…UNTIL runs once then tests."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Trace: count ← 0; FOR i ← 1 TO 10: IF i MOD 2 = 0 THEN count ← count + 1. What is count at the end?",
+          "answer": "5",
+          "hint": "How many even numbers from 1 to 10?",
+          "steps": ["Evens are 2,4,6,8,10 → count = 5."]
+        }
+      ]
+    }
+  ]
+}

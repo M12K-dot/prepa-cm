@@ -1,0 +1,385 @@
+{
+  "slug": "tech-composants-resistances-diode-transistor",
+  "locale": "fr",
+  "topicCode": "CX.TECH.COMPOSANTS",
+  "title": "Composants : résistances, diode et transistor",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F2",
+  "series": [
+    "F2"
+  ],
+  "chapter": "Électronique : les composants",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Associer des résistances en série et en parallèle",
+    "Dimensionner la résistance de limitation d'une diode",
+    "Utiliser la relation Ic = β Ib du transistor"
+  ],
+  "competences": [
+    "Calculer les grandeurs d'un petit circuit à résistances, diode et transistor"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F2.COMPOSANTS"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une lampe de poche à LED, un chargeur, un petit amplificateur : tous utilisent résistances, diodes et transistors. Un technicien doit savoir choisir la **résistance de protection** d'une diode ou calculer le courant qu'un transistor peut commander."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi d'Ohm et associations",
+      "md": "- **Loi d'Ohm** : U = R × I.\n- **Série** : Rs = R₁ + R₂ + … (même courant).\n- **Parallèle** : 1/Rp = 1/R₁ + 1/R₂ + … ; pour deux résistances, Rp = R₁R₂/(R₁ + R₂) (même tension)."
+    },
+    {
+      "type": "explain",
+      "title": "La diode",
+      "md": "Une diode laisse passer le courant dans **un seul sens**. En sens direct, elle conduit et présente à ses bornes une tension de seuil Vd (environ **0,7 V** pour le silicium). En sens inverse, elle est bloquée. Comme son courant n'est pas limité par elle-même, on place toujours une **résistance en série** pour la protéger.",
+      "simpler": "Une diode, c'est un clapet anti-retour pour le courant."
+    },
+    {
+      "type": "formula",
+      "label": "Résistance de limitation",
+      "expr": "R = (E - Vd) / I",
+      "md": "E : tension d'alimentation ; Vd : tension de seuil de la diode ou de la LED ; I : courant voulu."
+    },
+    {
+      "type": "explain",
+      "title": "Le transistor bipolaire",
+      "md": "Le transistor a trois bornes : base, collecteur, émetteur. Un **petit courant de base Ib** commande un **grand courant de collecteur Ic**. En fonctionnement linéaire : Ic = β × Ib, où β est le gain en courant (de l'ordre de 100). Saturé, le transistor se comporte comme un interrupteur fermé ; bloqué (Ib = 0), comme un interrupteur ouvert.",
+      "more": "Le courant d'émetteur vaut Ie = Ic + Ib."
+    },
+    {
+      "type": "formula",
+      "label": "Gain en courant du transistor",
+      "expr": "Ic = β × Ib"
+    },
+    {
+      "type": "method",
+      "title": "Protéger une diode",
+      "steps": [
+        "Relever E, Vd et le courant voulu I.",
+        "Calculer la tension aux bornes de la résistance : E − Vd.",
+        "Calculer R = (E − Vd) / I.",
+        "Choisir la valeur normalisée immédiatement supérieure."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Associations",
+      "statement": "Calcule 100 Ω + 200 Ω en série, et 100 Ω en parallèle avec 100 Ω.",
+      "steps": [
+        "Série : 100 + 200 = 300 Ω.",
+        "Parallèle : 100 × 100 / (100 + 100) = 50 Ω."
+      ],
+      "result": "300 Ω ; 50 Ω."
+    },
+    {
+      "type": "example",
+      "title": "Résistance de la diode",
+      "statement": "E = 5,7 V, Vd = 0,7 V, I = 10 mA. Calcule R.",
+      "steps": [
+        "E − Vd = 5 V.",
+        "I = 0,010 A.",
+        "R = 5 / 0,010 = 500 Ω."
+      ],
+      "result": "R = 500 Ω."
+    },
+    {
+      "type": "example",
+      "title": "Courant de collecteur",
+      "statement": "β = 100, Ib = 0,05 mA. Calcule Ic.",
+      "steps": [
+        "Ic = 100 × 0,05 mA = 5 mA."
+      ],
+      "result": "Ic = 5 mA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une diode polarisée en sens direct :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "conduit le courant"
+          },
+          {
+            "id": "b",
+            "label": "bloque le courant",
+            "whyWrong": "C'est le sens inverse."
+          }
+        ],
+        "answer": "a",
+        "hint": "Sens direct.",
+        "steps": [
+          "Elle laisse passer le courant.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Deux résistances de 100 Ω et 220 Ω en série. Résistance totale (en Ω) ?",
+        "answer": "320",
+        "tolerance": 0,
+        "hint": "Addition.",
+        "steps": [
+          "100 + 220 = 320."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Deux résistances de 60 Ω en parallèle. Résistance équivalente (en Ω) ?",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "R1R2/(R1+R2).",
+        "steps": [
+          "3 600 / 120 = 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "20 Ω en parallèle avec 30 Ω. Résistance équivalente (en Ω) ?",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "600 / 50.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "E = 5,7 V ; Vd = 0,7 V ; I = 10 mA. R (en Ω) ?",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "(E − Vd)/I.",
+        "steps": [
+          "5 / 0,01 = 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "β = 150 ; Ib = 0,04 mA. Ic (en mA) ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "β Ib.",
+        "steps": [
+          "150 × 0,04 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Ic = 6 mA traverse une résistance de collecteur de 1 000 Ω. Tension à ses bornes (en V) ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "U = R I.",
+        "steps": [
+          "1 000 × 0,006 = 6 V."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la résistance de limitation avec E au lieu de E − Vd.",
+      "why": "La diode garde ses 0,7 V à ses bornes ; seule la tension restante, E − Vd, est appliquée à la résistance. Avec E, le courant réel est plus faible que voulu.",
+      "right": "R = (E − Vd) / I."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi on met toujours une résistance en série avec une diode.",
+      "model": "Une diode conductrice a une tension presque constante à ses bornes et une très faible résistance : si on la branche directement sur une source, le courant n'est limité par rien et peut la détruire. La résistance en série impose le courant : I = (E − Vd)/R. On choisit R pour obtenir le courant voulu.",
+      "checklist": [
+        "Dit que la diode ne limite pas le courant",
+        "Écrit I = (E − Vd)/R",
+        "Dit que la résistance protège la diode"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "LED de contrôle",
+      "situation": "Un voyant à LED (Vd = 2 V) est alimenté sous 5 V avec un courant de 10 mA. Un transistor (β = 100) commande ensuite un relais.",
+      "tasks": [
+        {
+          "prompt": "Calcule la résistance de limitation.",
+          "points": 3,
+          "hint": "(E − Vd)/I.",
+          "answer": "R = (5 − 2)/0,010 = 300 Ω."
+        },
+        {
+          "prompt": "Quel courant de base faut-il pour un courant de collecteur de 5 mA ?",
+          "points": 3,
+          "hint": "Ib = Ic/β.",
+          "answer": "Ib = 5/100 = 0,05 mA."
+        },
+        {
+          "prompt": "Quelle est la résistance équivalente de deux résistances de 600 Ω en parallèle ?",
+          "points": 2,
+          "hint": "R/2.",
+          "answer": "300 Ω."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Série : Rs = R₁ + R₂ ; parallèle : Rp = R₁R₂/(R₁ + R₂).",
+        "Diode : conduit en sens direct, seuil de 0,7 V (silicium).",
+        "R = (E − Vd)/I protège la diode.",
+        "Transistor : Ic = β Ib.",
+        "Transistor saturé : interrupteur fermé ; bloqué : ouvert."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Résistances en série",
+          "back": "Rs = R₁ + R₂."
+        },
+        {
+          "front": "Deux résistances en parallèle",
+          "back": "R₁R₂/(R₁ + R₂)."
+        },
+        {
+          "front": "Tension de seuil du silicium",
+          "back": "Environ 0,7 V."
+        },
+        {
+          "front": "R de limitation d'une diode",
+          "back": "(E − Vd)/I."
+        },
+        {
+          "front": "Gain en courant",
+          "back": "Ic = β Ib."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "10 Ω + 15 Ω en série. Total (en Ω) ?",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "Addition.",
+          "steps": [
+            "25."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un transistor bloqué se comporte comme :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un interrupteur ouvert"
+            },
+            {
+              "id": "b",
+              "label": "un interrupteur fermé",
+              "whyWrong": "C'est l'état saturé."
+            }
+          ],
+          "answer": "a",
+          "hint": "Ib = 0.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "100 Ω // 100 Ω. Résistance équivalente (en Ω) ?",
+          "answer": "50",
+          "tolerance": 0,
+          "hint": "R/2.",
+          "steps": [
+            "50."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "E = 9,7 V ; Vd = 0,7 V ; I = 30 mA. R (en Ω) ?",
+          "answer": "300",
+          "tolerance": 0,
+          "hint": "(E − Vd)/I.",
+          "steps": [
+            "9/0,03 = 300."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "β = 200 ; Ib = 0,025 mA. Ic (en mA) ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "β Ib.",
+          "steps": [
+            "200 × 0,025 = 5."
+          ]
+        }
+      ]
+    }
+  ]
+}

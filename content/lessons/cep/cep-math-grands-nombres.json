@@ -1,0 +1,344 @@
+{
+  "slug": "cep-math-grands-nombres",
+  "locale": "fr",
+  "topicCode": "CEP.MATH_NUMERATION",
+  "title": "Les grands nombres et les nombres décimaux",
+  "subject": "MATH",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Numération et opérations",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Lire, écrire et décomposer un nombre entier jusqu'aux milliards",
+    "Trouver la valeur d'un chiffre selon sa place dans le nombre",
+    "Comparer, ranger et arrondir des nombres entiers et décimaux"
+  ],
+  "competences": [
+    "Utiliser le tableau de numération pour lire et écrire les grands nombres",
+    "Comparer des nombres décimaux sans se tromper"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["CEP.MATH.NUM.1", "CEP.MATH.NUM.2"],
+  "sources": ["cep-minedub-curriculum-primaire-2018", "cep-cameroon-tribune-2026-epreuves"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le Cameroun compte plus de 28 millions d'habitants. Une grande commune peut recevoir un budget de plusieurs milliards de francs CFA. Pour lire ces nombres sans se tromper, il faut connaître les **classes** : unités, mille, millions, milliards.\n\nDans cette leçon, tu apprends à lire, écrire, décomposer, comparer et arrondir les grands nombres et les nombres décimaux."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 452 120'><text x='68' y='16' font-size='12' text-anchor='middle' fill='#6d28d9'>milliards</text><text x='176' y='16' font-size='12' text-anchor='middle' fill='#1d4ed8'>millions</text><text x='280' y='16' font-size='12' text-anchor='middle' fill='#047857'>mille</text><text x='384' y='16' font-size='12' text-anchor='middle' fill='#b45309'>unités</text><rect x='20' y='26' width='32' height='40' fill='#ede9fe' stroke='#94a3b8'/><rect x='52' y='26' width='32' height='40' fill='#ede9fe' stroke='#94a3b8'/><rect x='84' y='26' width='32' height='40' fill='#ede9fe' stroke='#94a3b8'/><rect x='128' y='26' width='32' height='40' fill='#dbeafe' stroke='#94a3b8'/><rect x='160' y='26' width='32' height='40' fill='#dbeafe' stroke='#94a3b8'/><rect x='192' y='26' width='32' height='40' fill='#dbeafe' stroke='#94a3b8'/><rect x='232' y='26' width='32' height='40' fill='#dcfce7' stroke='#94a3b8'/><rect x='264' y='26' width='32' height='40' fill='#dcfce7' stroke='#94a3b8'/><rect x='296' y='26' width='32' height='40' fill='#dcfce7' stroke='#94a3b8'/><rect x='336' y='26' width='32' height='40' fill='#fef3c7' stroke='#94a3b8'/><rect x='368' y='26' width='32' height='40' fill='#fef3c7' stroke='#94a3b8'/><rect x='400' y='26' width='32' height='40' fill='#fef3c7' stroke='#94a3b8'/><text x='100' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>3</text><text x='144' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>4</text><text x='176' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>5</text><text x='208' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>0</text><text x='248' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>2</text><text x='280' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>0</text><text x='312' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>7</text><text x='352' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>8</text><text x='384' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>1</text><text x='416' y='54' font-size='22' text-anchor='middle' font-family='monospace' fill='#0f172a'>6</text><text x='226' y='96' font-size='17' text-anchor='middle' font-family='monospace' fill='#0f172a'>3 450 207 816</text></svg>",
+      "alt": "Tableau de numération en quatre classes (milliards, millions, mille, unités), chaque classe ayant trois cases. Le nombre 3 450 207 816 y est placé : 3 dans les milliards, 450 dans les millions, 207 dans les mille, 816 dans les unités.",
+      "caption": "Se lit : trois milliards quatre cent cinquante millions deux cent sept mille huit cent seize."
+    },
+    {
+      "type": "lab",
+      "title": "Construire un grand nombre par classes",
+      "md": "Choisis chaque classe et lis le nombre obtenu.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Milliards",
+          "min": 0,
+          "max": 9,
+          "step": 1,
+          "value": 2
+        },
+        {
+          "name": "b",
+          "label": "Millions",
+          "min": 0,
+          "max": 999,
+          "step": 1,
+          "value": 305
+        },
+        {
+          "name": "c",
+          "label": "Mille",
+          "min": 0,
+          "max": 999,
+          "step": 1,
+          "value": 40
+        },
+        {
+          "name": "d",
+          "label": "Unités",
+          "min": 0,
+          "max": 999,
+          "step": 1,
+          "value": 600
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Nombre obtenu",
+          "expr": "a*1000000000+b*1000000+c*1000+d",
+          "digits": 0
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Les classes et le tableau de numération",
+      "md": "On range les chiffres d'un nombre entier par **groupes de trois**, en partant de la droite. Chaque groupe est une **classe** :\n\n- la classe des **unités** (centaines, dizaines, unités) ;\n- la classe des **mille** ;\n- la classe des **millions** ;\n- la classe des **milliards**.\n\nExemple : 3 450 207 816 se lit « trois milliards quatre cent cinquante millions deux cent sept mille huit cent seize ».\n\nOn laisse un petit espace entre les classes : cela rend la lecture facile.",
+      "simpler": "Coupe le nombre en paquets de 3 chiffres à partir de la droite. Lis chaque paquet comme un petit nombre, puis dis le nom de sa classe : milliards, millions, mille.",
+      "more": "Quand une classe ne contient que des zéros, on ne la dit pas. 5 000 000 012 se lit « cinq milliards douze »."
+    },
+    {
+      "type": "definition",
+      "term": "Chiffre et nombre",
+      "md": "Il y a seulement **dix chiffres** : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Avec eux, on écrit tous les **nombres**. Dans 7 254, le **chiffre** des centaines est 2, mais le **nombre** de centaines est 72 (car 7 254 = 72 centaines et 54 unités)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "La valeur d'un chiffre dépend de sa place",
+      "md": "Un même chiffre n'a pas la même valeur selon sa place. Dans 4 444 :\n\n- le premier 4 vaut 4 000 ;\n- le deuxième vaut 400 ;\n- le troisième vaut 40 ;\n- le dernier vaut 4.\n\nChaque fois qu'on avance d'un rang vers la gauche, la valeur est **multipliée par 10**."
+    },
+    {
+      "type": "example",
+      "title": "Décomposer un grand nombre",
+      "statement": "Décompose le nombre 2 305 040 600 selon ses classes.",
+      "steps": [
+        "On fait les paquets : 2 | 305 | 040 | 600.",
+        "2 milliards, 305 millions, 40 mille, 600 unités.",
+        "2 305 040 600 = 2 000 000 000 + 305 000 000 + 40 000 + 600."
+      ],
+      "result": "Deux milliards trois cent cinq millions quarante mille six cents."
+    },
+    {
+      "type": "explain",
+      "title": "Les nombres décimaux",
+      "md": "Un nombre décimal a une **partie entière** et une **partie décimale**, séparées par une **virgule**. On les rencontre surtout dans les mesures, par exemple la longueur d'un tissu de pagne : 12,375 m.\n\n- 12 est la partie entière (12 mètres) ;\n- 3 est le chiffre des **dixièmes** ;\n- 7 est le chiffre des **centièmes** ;\n- 5 est le chiffre des **millièmes**.\n\nAinsi 12,375 m = 12 m + 3 dm + 7 cm + 5 mm.",
+      "simpler": "À droite de la virgule, on trouve dans l'ordre : dixièmes, centièmes, millièmes. Un dixième, c'est une unité coupée en 10 parts égales.",
+      "more": "Ajouter des zéros à la fin de la partie décimale ne change pas le nombre : 4,5 = 4,50 = 4,500. C'est très utile pour comparer."
+    },
+    {
+      "type": "method",
+      "title": "Comparer deux nombres décimaux",
+      "steps": [
+        "Compare d'abord les parties entières : la plus grande donne le plus grand nombre.",
+        "Si les parties entières sont égales, écris les deux nombres avec le même nombre de chiffres après la virgule (ajoute des zéros).",
+        "Compare alors les parties décimales comme des nombres entiers."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Ranger des tailles d'élèves",
+      "statement": "À l'école publique de Bafoussam, trois élèves mesurent 1,4 m ; 1,38 m et 1,405 m. Range ces tailles de la plus petite à la plus grande.",
+      "steps": [
+        "Les parties entières sont toutes égales à 1.",
+        "On écrit avec trois chiffres après la virgule : 1,400 ; 1,380 ; 1,405.",
+        "On compare 400, 380 et 405 : 380 < 400 < 405."
+      ],
+      "result": "1,38 m < 1,4 m < 1,405 m."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Arrondir un nombre",
+      "md": "Pour arrondir à la centaine (ou au mille, au million…) : regarde le chiffre **juste à droite** du rang demandé.\n\n- S'il vaut 0, 1, 2, 3 ou 4, on garde le chiffre du rang et on remplace la suite par des zéros.\n- S'il vaut 5, 6, 7, 8 ou 9, on ajoute 1 au chiffre du rang, puis on met des zéros."
+    },
+    {
+      "type": "example",
+      "title": "Arrondir une population",
+      "statement": "Une ville compte 487 650 habitants. Arrondis ce nombre au millier près.",
+      "steps": [
+        "Le chiffre des milliers est 7 (487 650).",
+        "Le chiffre juste à droite est 6 (les centaines) : 6 ≥ 5.",
+        "On ajoute 1 au chiffre des milliers : 487 devient 488, puis on met des zéros."
+      ],
+      "result": "487 650 ≈ 488 000 habitants.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans le nombre 6 482 315, quel est le chiffre des centaines de mille ?",
+        "choices": [
+          { "id": "a", "label": "6", "whyWrong": "6 est le chiffre des millions." },
+          { "id": "b", "label": "4" },
+          { "id": "c", "label": "3", "whyWrong": "3 est le chiffre des centaines (classe des unités)." },
+          { "id": "d", "label": "8", "whyWrong": "8 est le chiffre des dizaines de mille." }
+        ],
+        "answer": "b",
+        "hint": "Fais les paquets : 6 | 482 | 315. La classe des mille est 482.",
+        "steps": ["6 482 315 → 6 millions | 482 mille | 315 unités.", "Dans la classe des mille, 4 est le chiffre des centaines de mille."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : 3,7 est plus petit que 3,25 parce que 7 est plus petit que 25.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Écris les deux nombres avec deux chiffres après la virgule.",
+        "steps": ["3,7 = 3,70.", "On compare 70 et 25 : 70 > 25.", "Donc 3,7 > 3,25 : l'affirmation est fausse."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Écris en chiffres (sans espace) : « quarante-deux millions six cent mille trente ».",
+        "answer": "42600030",
+        "hint": "Prépare trois paquets : millions | mille | unités.",
+        "steps": ["Millions : 42.", "Mille : 600.", "Unités : 30, écrit 030 dans son paquet.", "On obtient 42 600 030."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Combien y a-t-il de centaines dans 7 254 ? (le nombre de centaines, pas le chiffre)",
+        "answer": "72",
+        "hint": "Cache les deux derniers chiffres.",
+        "steps": ["7 254 = 72 centaines + 54 unités.", "Le nombre de centaines est 72."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Comparer 5,8 et 5,15 en disant : 15 > 8, donc 5,15 > 5,8.",
+      "why": "Les chiffres après la virgule n'ont pas le même rang : 8 est un chiffre des dixièmes, alors que 1 est le chiffre des dixièmes de 5,15. Il faut comparer rang par rang.",
+      "right": "5,8 = 5,80 et 80 > 15, donc 5,8 > 5,15."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire « deux millions cinq mille » : 2 5 000 ou 25 000.",
+      "why": "Chaque classe doit avoir exactement trois chiffres, sauf la première à gauche. La classe des mille vaut ici 005.",
+      "right": "2 005 000"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Range ces nombres du plus petit au plus grand.",
+        "data": {
+          "items": [
+            { "id": "a", "label": "10,09" },
+            { "id": "b", "label": "10,1" },
+            { "id": "c", "label": "9,99" },
+            { "id": "d", "label": "10,099" }
+          ]
+        },
+        "answer": "c,a,d,b",
+        "hint": "Écris-les tous avec trois chiffres après la virgule.",
+        "steps": ["9,990 ; 10,090 ; 10,100 ; 10,099.", "9,990 a la plus petite partie entière.", "Pour les autres : 090 < 099 < 100.", "Ordre : 9,99 < 10,09 < 10,099 < 10,1."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Le budget d'une commune est de 2 748 500 000 FCFA. Arrondis-le au million près (écris le nombre sans espace).",
+        "answer": "2749000000",
+        "hint": "Le chiffre des millions est le 8 de 748. Regarde le chiffre juste à sa droite.",
+        "steps": ["2 748 | 500 | 000 : chiffre des millions = 8.", "Chiffre à droite (centaines de mille) = 5, donc on arrondit au-dessus.", "748 devient 749 : 2 749 000 000 FCFA."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "On groupe les chiffres par trois à partir de la droite : unités, mille, millions, milliards.",
+        "La valeur d'un chiffre dépend de sa place ; un rang vers la gauche multiplie par 10.",
+        "Après la virgule : dixièmes, centièmes, millièmes.",
+        "Pour comparer des décimaux, on complète avec des zéros pour avoir autant de chiffres après la virgule.",
+        "Pour arrondir, on regarde le chiffre juste à droite du rang : de 0 à 4 on garde, de 5 à 9 on augmente de 1."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Combien de chiffres dans une classe ?", "back": "Trois (centaines, dizaines, unités de la classe)." },
+        { "front": "Ordre des classes de droite à gauche", "back": "Unités, mille, millions, milliards." },
+        { "front": "Premier chiffre après la virgule", "back": "Le chiffre des dixièmes." },
+        { "front": "4,5 et 4,50 sont-ils égaux ?", "back": "Oui : ajouter un zéro à la fin de la partie décimale ne change pas le nombre." },
+        { "front": "Arrondir 3 460 à la centaine", "back": "3 500 (le chiffre à droite des centaines est 6, donc on augmente)." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Comment lit-on 1 000 000 000 ?",
+          "choices": [
+            { "id": "a", "label": "Un million", "whyWrong": "Un million s'écrit 1 000 000 : deux classes de zéros seulement." },
+            { "id": "b", "label": "Un milliard" },
+            { "id": "c", "label": "Cent millions", "whyWrong": "Cent millions s'écrit 100 000 000." }
+          ],
+          "answer": "b",
+          "hint": "Compte les paquets de trois zéros.",
+          "steps": ["1 | 000 | 000 | 000 : trois classes de zéros après le 1.", "C'est la classe des milliards : un milliard."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Quelle est la valeur du chiffre 5 dans 3 052 118 ?",
+          "answer": "50000",
+          "hint": "Repère sa place dans la classe des mille.",
+          "steps": ["3 | 052 | 118.", "5 est le chiffre des dizaines de mille.", "Il vaut 5 × 10 000 = 50 000."]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel est le plus grand nombre ?",
+          "choices": [
+            { "id": "a", "label": "0,9" },
+            { "id": "b", "label": "0,89", "whyWrong": "0,89 = 0,890 < 0,900." },
+            { "id": "c", "label": "0,899", "whyWrong": "0,899 < 0,900." }
+          ],
+          "answer": "a",
+          "hint": "Écris-les avec trois chiffres après la virgule.",
+          "steps": ["0,900 ; 0,890 ; 0,899.", "900 est le plus grand : 0,9 est le plus grand nombre."]
+        },
+        {
+          "id": "q4",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "12,375 m = 12 m + [1] dm + 7 cm + [2] mm.",
+          "answer": "[\"3\",\"5\"]",
+          "data": { "blanks": [{ "accept": ["3"], "numeric": true }, { "accept": ["5"], "numeric": true }] },
+          "hint": "Dixièmes de mètre = décimètres ; millièmes de mètre = millimètres.",
+          "steps": ["3 est le chiffre des dixièmes : 3 dm.", "5 est le chiffre des millièmes : 5 mm."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Le recensement donne 1 349 870 élèves dans une région. Arrondis ce nombre à la centaine de mille près (écris sans espace).",
+          "answer": "1300000",
+          "hint": "Chiffre des centaines de mille : 3. Le chiffre à sa droite est 4.",
+          "steps": ["1 | 349 | 870 : chiffre des centaines de mille = 3.", "Chiffre à droite (dizaines de mille) = 4, donc on garde 3.", "Arrondi : 1 300 000."]
+        }
+      ]
+    }
+  ]
+}

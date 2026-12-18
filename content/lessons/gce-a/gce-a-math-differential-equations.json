@@ -1,0 +1,400 @@
+{
+  "slug": "gce-a-math-differential-equations",
+  "locale": "en",
+  "topicCode": "GA.MATH.DIFF_EQ",
+  "title": "First-order differential equations",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Pure Mathematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Solve separable first-order differential equations",
+    "Solve linear equations dy/dx + P(x)y = Q(x) with an integrating factor",
+    "Use an initial condition and model growth, decay and cooling"
+  ],
+  "competences": [
+    "Form a differential equation from a rate statement",
+    "Check a solution by differentiating it"
+  ],
+  "prerequisites": [
+    "GA.MATH.INTEGRATION",
+    "GA.MATH.LOG_EXP"
+  ],
+  "syllabusRefs": [
+    "GCE-A.MATH.PURE.4"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A cup of tea left on a table in Buea cools quickly at first, then more and more slowly. What we know is not the temperature itself but **how fast it changes**. An equation that links a function to its rate of change is a **differential equation**.\n\nThis lesson gives the two standard A Level techniques for first-order equations."
+    },
+    {
+      "type": "explain",
+      "title": "What does solving mean?",
+      "md": "A first-order differential equation involves x, y and dy/dx. Solving it means finding the function y(x). The **general solution** contains one arbitrary constant; an **initial condition** such as y(0) = 2 fixes it and gives the **particular solution**.",
+      "simpler": "You are told the slope everywhere, and you rebuild the curve. One known point tells you which curve."
+    },
+    {
+      "type": "explain",
+      "title": "Two shapes to recognise",
+      "md": "**Separable**: dy/dx = f(x)·g(y). All the y go to one side and all the x to the other.\n\n**Linear**: dy/dx + P(x)y = Q(x). Multiply by the integrating factor I(x) = e^(∫P dx); the left side then becomes the derivative of I·y.",
+      "simpler": "Product f(x)g(y): separate. y and y' appear only to the first power: use the integrating factor."
+    },
+    {
+      "type": "definition",
+      "term": "Order of a differential equation",
+      "md": "The order of the highest derivative present. A **first-order** equation contains dy/dx but no second or higher derivative."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Separation of variables",
+      "md": "If dy/dx = f(x)g(y) with g(y) ≠ 0, then ∫ dy / g(y) = ∫ f(x) dx + C. Check separately whether g(y) = 0 gives a constant solution."
+    },
+    {
+      "type": "formula",
+      "label": "Integrating factor",
+      "expr": "I(x) = e^(∫P(x) dx)",
+      "md": "Then (I·y)' = I·Q, so y = (∫ I·Q dx + C) / I."
+    },
+    {
+      "type": "formula",
+      "label": "Exponential growth and decay",
+      "expr": "dN/dt = kN ⇒ N = N₀ e^(kt)",
+      "md": "k > 0: growth; k < 0: decay."
+    },
+    {
+      "type": "method",
+      "title": "Solving a first-order equation",
+      "steps": [
+        "Identify the type: separable, or linear in y.",
+        "For a linear equation, first make the coefficient of dy/dx equal to 1.",
+        "Separate and integrate, or multiply by the integrating factor and integrate.",
+        "Add the constant of integration at the moment you integrate.",
+        "Use the initial condition, then check by differentiating."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Separable equation",
+      "statement": "Solve dy/dx = 3x²y given that y = 2 when x = 0.",
+      "steps": [
+        "Separate: ∫ dy/y = ∫ 3x² dx.",
+        "ln|y| = x³ + C.",
+        "y = A e^(x³), where A = ±e^C.",
+        "y(0) = 2 gives A = 2."
+      ],
+      "result": "y = 2e^(x³)"
+    },
+    {
+      "type": "example",
+      "title": "Integrating factor",
+      "statement": "Solve dy/dx + 2y = 6 with y(0) = 0.",
+      "steps": [
+        "P = 2, so I = e^(2x).",
+        "(y e^(2x))' = 6e^(2x).",
+        "y e^(2x) = 3e^(2x) + C.",
+        "y(0) = 0 gives C = −3."
+      ],
+      "result": "y = 3(1 − e^(−2x))"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which equation is separable?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "dy/dx = x + y",
+            "whyWrong": "A sum x + y cannot be written as f(x)·g(y)."
+          },
+          {
+            "id": "b",
+            "label": "dy/dx = x·e^y"
+          },
+          {
+            "id": "c",
+            "label": "dy/dx = sin(xy)",
+            "whyWrong": "sin(xy) does not factorise."
+          }
+        ],
+        "answer": "b",
+        "hint": "Look for a product f(x)·g(y).",
+        "steps": [
+          "x·e^y is f(x)g(y): e^(−y) dy = x dx."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "What is an integrating factor of dy/dx + (3/x)y = x, for x > 0?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "x³"
+          },
+          {
+            "id": "b",
+            "label": "3x",
+            "whyWrong": "You must exponentiate the integral of P."
+          },
+          {
+            "id": "c",
+            "label": "e^(3x)",
+            "whyWrong": "P is 3/x, not 3."
+          }
+        ],
+        "answer": "a",
+        "hint": "∫(3/x) dx = 3 ln x.",
+        "steps": [
+          "I = e^(3 ln x) = x³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "dy/dx = 2x and y = 4 when x = 1. Find y when x = 3.",
+        "answer": "12",
+        "hint": "Integrate, then find C.",
+        "steps": [
+          "y = x² + C.",
+          "4 = 1 + C so C = 3.",
+          "y(3) = 9 + 3 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "dy/dx = 0.5y and y(0) = 10. Find y(2) to 2 decimal places.",
+        "tolerance": 0.001,
+        "answer": "27.18",
+        "hint": "y = 10e^(0.5x).",
+        "steps": [
+          "y(2) = 10e = 27.18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Solve dy/dx = y² with y(0) = 1, then give y(0.5).",
+        "answer": "2",
+        "hint": "∫ y^(−2) dy = ∫ dx.",
+        "steps": [
+          "−1/y = x + C, with C = −1.",
+          "y = 1/(1 − x).",
+          "y(0.5) = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "x dy/dx + y = 4x³ and y(1) = 3. Find y(2).",
+        "answer": "9",
+        "hint": "The left side is already the derivative of xy.",
+        "steps": [
+          "(xy)' = 4x³ so xy = x⁴ + C.",
+          "3 = 1 + C, C = 2.",
+          "2y(2) = 16 + 2 = 18, so y(2) = 9."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "From ln y = x² + C, writing y = e^(x²) + C.",
+      "why": "The exponential applies to the whole right side: e^(x² + C) = e^C·e^(x²). The constant multiplies, it is not added.",
+      "right": "y = A e^(x²)"
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain to a classmate why the integrating factor works.",
+      "model": "We look for a function I such that I·y' + I·P·y is exactly (I·y)'. By the product rule (I·y)' = I·y' + I'·y, so we need I' = I·P, hence I = e^(∫P dx). Then one integration gives I·y.",
+      "checklist": [
+        "I mentioned the product rule",
+        "I showed that I' = I·P",
+        "I said that we then integrate both sides"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Cooling of a cup of tea",
+      "situation": "Tea at 90 °C is left in a room at 25 °C. Its temperature θ (°C) after t minutes satisfies dθ/dt = −k(θ − 25). After 10 minutes the temperature is 60 °C.",
+      "tasks": [
+        {
+          "prompt": "Express θ in terms of t and k.",
+          "points": 3,
+          "hint": "Separate the variables.",
+          "answer": "θ − 25 = A e^(−kt) with A = 65, so θ = 25 + 65e^(−kt)."
+        },
+        {
+          "prompt": "Find k to 3 significant figures.",
+          "points": 2,
+          "hint": "Use θ(10) = 60.",
+          "answer": "60 = 25 + 65e^(−10k) gives k = ln(65/35)/10 = 0.0619 min⁻¹."
+        },
+        {
+          "prompt": "When will the tea be at 40 °C?",
+          "points": 2,
+          "hint": "Solve for t with the value of k.",
+          "answer": "15 = 65e^(−kt) gives t = ln(65/15)/k ≈ 23.7 minutes."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Separable equation",
+          "back": "dy/dx = f(x)g(y): ∫dy/g(y) = ∫f(x)dx"
+        },
+        {
+          "front": "Integrating factor for y' + Py = Q",
+          "back": "I = e^(∫P dx)"
+        },
+        {
+          "front": "Solution of dN/dt = kN",
+          "back": "N = N₀ e^(kt)"
+        },
+        {
+          "front": "General vs particular solution",
+          "back": "General: has an arbitrary constant. Particular: constant fixed by a condition."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Identify the type first: separable or linear.",
+        "Separable: put y with dy and x with dx, then integrate.",
+        "Linear: multiply by e^(∫P dx).",
+        "One initial condition fixes the constant."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The general solution of dy/dx = y is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "y = x + C",
+              "whyWrong": "That solves dy/dx = 1."
+            },
+            {
+              "id": "b",
+              "label": "y = A e^x"
+            },
+            {
+              "id": "c",
+              "label": "y = e^x + C",
+              "whyWrong": "Adding a constant does not satisfy y' = y."
+            }
+          ],
+          "answer": "b",
+          "hint": "Which function equals its derivative?",
+          "steps": [
+            "y = Ae^x."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "dy/dx = 4x³ and y(0) = 1. Find y(2).",
+          "answer": "17",
+          "hint": "Integrate.",
+          "steps": [
+            "y = x⁴ + 1, so y(2) = 17."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the equation dy/dx + y = x is separable.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Try to write x − y as f(x)g(y).",
+          "steps": [
+            "dy/dx = x − y does not factorise; it is linear and needs an integrating factor."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "dy/dx = x/y, y > 0 and y(0) = 3. Find y(4).",
+          "answer": "5",
+          "hint": "y dy = x dx.",
+          "steps": [
+            "y² = x² + 9.",
+            "y(4) = √25 = 5."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A bacterial population satisfies dN/dt = kN and doubles in 3 hours. By what factor is it multiplied in 9 hours?",
+          "answer": "8",
+          "hint": "9 hours is three doubling times.",
+          "steps": [
+            "2³ = 8."
+          ]
+        }
+      ]
+    }
+  ]
+}

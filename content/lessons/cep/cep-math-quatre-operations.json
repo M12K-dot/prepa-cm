@@ -1,0 +1,320 @@
+{
+  "slug": "cep-math-quatre-operations",
+  "locale": "fr",
+  "topicCode": "CEP.MATH_NUMERATION",
+  "title": "Les quatre opérations : addition, soustraction, multiplication, division",
+  "subject": "MATH",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Numération et opérations",
+  "order": 3,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Poser et effectuer les quatre opérations",
+    "Connaître le vocabulaire : somme, différence, produit, quotient",
+    "Effectuer une division avec quotient et reste",
+    "Calculer rapidement avec des nombres ronds"
+  ],
+  "competences": [
+    "Choisir la bonne opération dans un calcul",
+    "Vérifier un résultat"
+  ],
+  "prerequisites": ["CEP.MATH_NUMERATION"],
+  "syllabusRefs": ["CEP.MATH.NUM.3"],
+  "sources": ["cep-minedub-curriculum-primaire-2018"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Compter la monnaie au marché, partager des mangues entre amis, savoir combien coûtent 6 cahiers : tout cela demande les **quatre opérations** — addition, soustraction, multiplication et division.\n\nDans cette leçon, nous revoyons comment poser et effectuer chaque opération, et le vocabulaire à connaître pour le CEP."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 150'><text x='18' y='42' font-size='24' font-family='monospace' fill='#0f172a'>38</text><line x1='58' y1='16' x2='58' y2='66' stroke='#334155' stroke-width='2'/><text x='70' y='42' font-size='24' font-family='monospace' fill='#0f172a'>5</text><line x1='58' y1='52' x2='104' y2='52' stroke='#334155' stroke-width='2'/><text x='70' y='78' font-size='24' font-family='monospace' fill='#047857'>7</text><text x='12' y='70' font-size='22' font-family='monospace' fill='#b91c1c'>-35</text><line x1='12' y1='80' x2='52' y2='80' stroke='#94a3b8' stroke-width='1'/><text x='30' y='100' font-size='24' font-family='monospace' fill='#b45309'>3</text><text x='150' y='30' font-size='13' fill='#0f172a'>38 = dividende</text><text x='150' y='52' font-size='13' fill='#0f172a'>5 = diviseur</text><text x='150' y='74' font-size='13' fill='#047857'>7 = quotient</text><text x='150' y='96' font-size='13' fill='#b45309'>3 = reste</text><text x='150' y='126' font-size='13' fill='#334155'>Controle : 7 x 5 + 3 = 38</text></svg>",
+      "alt": "Division posée de 38 par 5 : quotient 7, reste 3. À droite, le vocabulaire : 38 dividende, 5 diviseur, 7 quotient, 3 reste, et le contrôle 7 × 5 + 3 = 38.",
+      "caption": "La division posée : le reste (3) est toujours plus petit que le diviseur (5)."
+    },
+    {
+      "type": "lab",
+      "title": "Les quatre opérations sur deux nombres",
+      "md": "Change a et b : somme, différence et produit sont exacts. Pour la division, règle le diviseur **d**, le quotient **q** et le reste **r** : le dividende est q × d + r, et le reste doit rester **plus petit que d**.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Premier nombre",
+          "min": 10,
+          "max": 1000,
+          "step": 10,
+          "value": 350
+        },
+        {
+          "name": "b",
+          "label": "Deuxième nombre",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "value": 6
+        },
+        {
+          "name": "d",
+          "label": "Diviseur",
+          "min": 2,
+          "max": 9,
+          "step": 1,
+          "value": 5
+        },
+        {
+          "name": "q",
+          "label": "Quotient",
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "value": 7
+        },
+        {
+          "name": "r",
+          "label": "Reste",
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "value": 3
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Somme a + b",
+          "expr": "a+b",
+          "digits": 0
+        },
+        {
+          "label": "Différence a − b",
+          "expr": "a-b",
+          "digits": 0
+        },
+        {
+          "label": "Produit a × b",
+          "expr": "a*b",
+          "digits": 0
+        },
+        {
+          "label": "Dividende q × d + r",
+          "expr": "q*d+r",
+          "digits": 0
+        },
+        {
+          "label": "d − r (doit être > 0)",
+          "expr": "d-r",
+          "digits": 0
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Addition et soustraction",
+      "md": "L'**addition** (+) réunit : son résultat s'appelle la **somme**. On pose les nombres en alignant les unités sous les unités, les dizaines sous les dizaines... On ajoute de droite à gauche, avec les **retenues**.\n\nLa **soustraction** (−) enlève : son résultat s'appelle la **différence**. On aligne de la même façon et on calcule de droite à gauche, avec des **emprunts** si besoin.\n\nVérification : pour une soustraction, différence + petit nombre = grand nombre.",
+      "simpler": "Addition = mettre ensemble (somme). Soustraction = enlever (différence). On aligne les chiffres et on calcule de droite à gauche.",
+      "more": "On peut toujours vérifier une soustraction en ajoutant : si 50 − 18 = 32, alors 32 + 18 doit faire 50."
+    },
+    {
+      "type": "explain",
+      "title": "Multiplication et division",
+      "md": "La **multiplication** (×) ajoute un même nombre plusieurs fois : son résultat s'appelle le **produit**. « 6 × 250 » veut dire « 6 fois 250 ». On utilise les **tables** de multiplication.\n\nLa **division** (÷) partage en parts égales : son résultat s'appelle le **quotient**. Souvent il reste quelque chose, le **reste**. Exemple : 17 ÷ 5 donne 3 et il reste 2, car 5 × 3 = 15 et 17 − 15 = 2.\n\nContrôle : quotient × diviseur + reste = nombre de départ (3 × 5 + 2 = 17).",
+      "simpler": "Multiplier = répéter une addition (produit). Diviser = partager en parts égales (quotient), parfois avec un reste.",
+      "more": "Le reste est toujours plus petit que le diviseur. Si on divise par 5, le reste va de 0 à 4."
+    },
+    {
+      "type": "example",
+      "title": "Une multiplication",
+      "statement": "Un cahier coûte 350 FCFA. Combien coûtent 6 cahiers ?",
+      "steps": [
+        "On répète 350 six fois : c'est une multiplication.",
+        "350 × 6 = 2100."
+      ],
+      "result": "6 cahiers coûtent 2100 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Une division avec reste",
+      "statement": "On partage 38 mangues entre 5 enfants, à parts égales. Combien chacun en reçoit-il ? Combien en reste-t-il ?",
+      "steps": [
+        "On divise 38 par 5.",
+        "5 × 7 = 35, et 38 − 35 = 3.",
+        "Quotient 7, reste 3."
+      ],
+      "result": "Chaque enfant reçoit 7 mangues ; il en reste 3.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Comment s'appelle le résultat d'une multiplication ?",
+        "choices": [
+          { "id": "a", "label": "La somme", "whyWrong": "La somme est le résultat d'une addition." },
+          { "id": "b", "label": "Le produit" },
+          { "id": "c", "label": "Le quotient", "whyWrong": "Le quotient est le résultat d'une division." }
+        ],
+        "answer": "b",
+        "hint": "Pense à la table de multiplication.",
+        "steps": ["Le résultat d'une multiplication s'appelle le produit."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien font 248 + 136 ?",
+        "answer": "384",
+        "hint": "Aligne les unités et ajoute avec la retenue.",
+        "steps": ["8 + 6 = 14 (je pose 4, je retiens 1).", "4 + 3 + 1 = 8.", "2 + 1 = 3. Résultat : 384."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule 500 − 275.",
+        "answer": "225",
+        "hint": "Tu peux vérifier : résultat + 275 = 500.",
+        "steps": ["500 − 275 = 225.", "Vérification : 225 + 275 = 500."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dans la division 29 ÷ 4, quel est le reste ?",
+        "answer": "1",
+        "hint": "Cherche 4 × combien s'approche de 29 sans dépasser.",
+        "steps": ["4 × 7 = 28, et 29 − 28 = 1.", "Quotient 7, reste 1."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dans 23 ÷ 5, répondre quotient 4 reste 3 sans vérifier.",
+      "why": "Il faut toujours contrôler : le reste doit être plus petit que le diviseur, et quotient × diviseur + reste doit redonner le nombre de départ.",
+      "right": "4 × 5 + 3 = 23 et 3 < 5 : la réponse est correcte. On vérifie à chaque fois."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un commerçant a 1500 FCFA. Il achète 4 savons à 275 FCFA chacun. Combien lui reste-t-il ?",
+        "answer": "400",
+        "hint": "Calcule d'abord le coût des 4 savons, puis soustrais.",
+        "steps": ["4 × 275 = 1100 FCFA.", "1500 − 1100 = 400 FCFA."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Associe chaque opération au nom de son résultat.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "Addition" },
+            { "id": "2", "label": "Soustraction" },
+            { "id": "3", "label": "Division" }
+          ],
+          "right": [
+            { "id": "a", "label": "Différence" },
+            { "id": "b", "label": "Quotient" },
+            { "id": "c", "label": "Somme" }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+        "hint": "Somme, différence, produit, quotient.",
+        "steps": ["Addition → somme. Soustraction → différence. Division → quotient."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Addition (+) → somme ; soustraction (−) → différence.",
+        "Multiplication (×) → produit ; division (÷) → quotient (parfois avec un reste).",
+        "On pose les opérations en alignant unités, dizaines, centaines.",
+        "Division : quotient × diviseur + reste = nombre ; le reste est plus petit que le diviseur.",
+        "On vérifie toujours son résultat (par l'opération inverse)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Résultat d'une addition ?", "back": "La somme." },
+        { "front": "Résultat d'une soustraction ?", "back": "La différence." },
+        { "front": "Résultat d'une multiplication ?", "back": "Le produit." },
+        { "front": "Résultat d'une division ?", "back": "Le quotient (parfois avec un reste)." },
+        { "front": "Contrôle de la division", "back": "Quotient × diviseur + reste = nombre de départ ; reste < diviseur." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Combien font 7 × 8 ?",
+          "answer": "56",
+          "hint": "Table de 7 ou de 8.",
+          "steps": ["7 × 8 = 56."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Combien font 1000 − 650 ?",
+          "answer": "350",
+          "hint": "650 + combien = 1000 ?",
+          "steps": ["1000 − 650 = 350 (car 650 + 350 = 1000)."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Quel est le quotient de 45 ÷ 9 ?",
+          "answer": "5",
+          "hint": "9 × combien = 45 ?",
+          "steps": ["9 × 5 = 45 : le quotient est 5, reste 0."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "On partage 50 cahiers en paquets de 8. Combien reste-t-il de cahiers ? Donne le reste.",
+          "answer": "2",
+          "hint": "8 × 6 = 48.",
+          "steps": ["8 × 6 = 48 ; 50 − 48 = 2.", "6 paquets complets, reste 2."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une école reçoit 12 cartons de 144 craies. Combien de craies en tout ?",
+          "answer": "1728",
+          "hint": "Multiplie 144 par 12.",
+          "steps": ["144 × 12 = 1440 + 288 = 1728 craies."]
+        }
+      ]
+    }
+  ]
+}

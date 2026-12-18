@@ -1,0 +1,425 @@
+{
+  "slug": "seconde-math-polynomes-factorisation-signe",
+  "locale": "fr",
+  "topicCode": "FM.POLYNOMES",
+  "title": "Polynômes : factorisation et signe",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Activités numériques et algébriques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Reconnaître un polynôme et son degré",
+    "Factoriser par (x − a) quand a est une racine",
+    "Étudier le signe d'un produit avec un tableau"
+  ],
+  "competences": [
+    "Résoudre une équation ou une inéquation de degré 3 à partir d'une racine évidente"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.MATH.ALG.2"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une boîte sans couvercle fabriquée à Maroua a un volume qui s'écrit avec x³ quand x est la longueur du découpage. Pour savoir quand ce volume dépasse une valeur donnée, il faut savoir **factoriser** et **étudier le signe** d'un polynôme."
+    },
+    {
+      "type": "definition",
+      "term": "Polynôme et degré",
+      "md": "Un **polynôme** est une expression du type P(x) = aₙxⁿ + … + a₁x + a₀. Si aₙ ≠ 0, le **degré** de P est n. Exemple : 4x³ − x + 7 est de degré 3."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Égalité de deux polynômes",
+      "md": "Deux polynômes non nuls sont égaux pour tout x si et seulement s'ils ont le **même degré** et les **mêmes coefficients** pour chaque puissance de x."
+    },
+    {
+      "type": "definition",
+      "term": "Racine",
+      "md": "Un réel a est une **racine** de P si **P(a) = 0**. On teste d'abord les petites valeurs : 1, −1, 2, −2, 3, −3 (racines évidentes)."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Factorisation par (x − a)",
+      "md": "Si P(a) = 0, alors il existe un polynôme Q de degré inférieur d'une unité tel que **P(x) = (x − a) Q(x)**."
+    },
+    {
+      "type": "explain",
+      "title": "Trouver Q par identification",
+      "md": "Pour un polynôme de degré 3, on pose Q(x) = ax² + bx + c, on développe (x − r)Q(x) et on **identifie** les coefficients avec ceux de P.\n\nLe coefficient de x³ donne a, le terme constant donne c, puis le coefficient de x² donne b.",
+      "simpler": "On devine un morceau, puis on cherche les nombres manquants pour que le développement redonne exactement P."
+    },
+    {
+      "type": "example",
+      "title": "Factoriser un polynôme de degré 3",
+      "statement": "Soit P(x) = x³ − 2x² − 5x + 6. Factorise P.",
+      "steps": [
+        "P(1) = 1 − 2 − 5 + 6 = 0 : 1 est racine.",
+        "P(x) = (x − 1)(x² + bx + c).",
+        "Développement : x³ + (b − 1)x² + (c − b)x − c.",
+        "−c = 6 donne c = −6 ; b − 1 = −2 donne b = −1. Contrôle : c − b = −5.",
+        "x² − x − 6 = (x − 3)(x + 2)."
+      ],
+      "result": "P(x) = (x − 1)(x − 3)(x + 2)."
+    },
+    {
+      "type": "explain",
+      "title": "Le tableau de signes",
+      "md": "Le signe d'un produit vient du signe de chaque facteur. Pour x − a : négatif avant a, nul en a, positif après a.\n\nOn range les racines **dans l'ordre croissant**, puis on applique la règle des signes colonne par colonne : un nombre pair de facteurs négatifs donne un produit positif."
+    },
+    {
+      "type": "example",
+      "title": "Résoudre une inéquation",
+      "statement": "Résous (x − 1)(x − 3)(x + 2) ≥ 0.",
+      "steps": [
+        "Racines dans l'ordre : −2, 1, 3.",
+        "x < −2 : trois facteurs négatifs, produit négatif.",
+        "−2 < x < 1 : deux facteurs négatifs, produit positif.",
+        "1 < x < 3 : un facteur négatif, produit négatif.",
+        "x > 3 : produit positif.",
+        "L'inégalité est large : les racines sont incluses."
+      ],
+      "result": "S = [−2 ; 1] ∪ [3 ; +∞[."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre P(x) > 0 avec P de degré 3",
+      "steps": [
+        "Chercher une racine évidente a.",
+        "Écrire P(x) = (x − a)Q(x) par identification.",
+        "Factoriser Q si c'est possible.",
+        "Dresser le tableau de signes et lire la solution."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est le degré de 2x² − 5x⁴ + x ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "2",
+            "whyWrong": "C'est le premier terme écrit, pas le plus grand exposant."
+          },
+          {
+            "id": "b",
+            "label": "4"
+          },
+          {
+            "id": "c",
+            "label": "7",
+            "whyWrong": "On n'additionne pas les exposants."
+          }
+        ],
+        "answer": "b",
+        "hint": "Cherche le plus grand exposant.",
+        "steps": [
+          "Le plus grand exposant est 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si P(−4) = 0, alors on peut factoriser P(x) par (x − 4).",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le facteur est (x − a).",
+        "steps": [
+          "a = −4, donc le facteur est (x + 4)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "P(x) = x³ − 7x + 6. Calcule P(2).",
+        "answer": "0",
+        "hint": "Remplace x par 2.",
+        "steps": [
+          "8 − 14 + 6 = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "x² + x − 6 = (x − 2)(x + [1]).",
+        "answer": "[\"3\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Le produit des termes constants vaut −6.",
+        "steps": [
+          "(−2) × 3 = −6.",
+          "Contrôle : (x − 2)(x + 3) = x² + x − 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour résoudre (x − 2)(x + 5) > 0, écrire x > 2 et x > −5.",
+      "why": "Un produit est positif aussi quand les deux facteurs sont négatifs.",
+      "right": "Tableau de signes : S = ]−∞ ; −5[ ∪ ]2 ; +∞[."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Simplifier P(x) = 0 en divisant par x : x³ = 4x devient x² = 4.",
+      "why": "On perd la solution x = 0.",
+      "right": "x³ − 4x = x(x − 2)(x + 2) = 0 : solutions 0, 2 et −2."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "x³ − 7x + 6 = (x − 2)(x² + bx − 3). Que vaut b ?",
+        "answer": "2",
+        "hint": "Compare les coefficients de x².",
+        "steps": [
+          "Le coefficient de x² du développement est b − 2.",
+          "Il doit être nul : b = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien l'équation (x − 1)(x² + 4) = 0 a-t-elle de solutions réelles ?",
+        "answer": "1",
+        "hint": "x² + 4 peut-il être nul ?",
+        "steps": [
+          "x² + 4 est toujours positif.",
+          "Seule solution : x = 1."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à quoi sert de trouver une racine évidente d'un polynôme de degré 3.",
+      "model": "Si a est une racine, alors le polynôme s'écrit (x − a) multiplié par un polynôme de degré 2. On sait étudier le degré 2 : on obtient alors une factorisation complète, qui donne les solutions de P(x) = 0 et le signe de P avec un tableau.",
+      "checklist": [
+        "J'ai dit que racine signifie P(a) = 0",
+        "J'ai écrit la forme (x − a)Q(x)",
+        "J'ai cité l'utilité : équation ou signe"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La boîte sans couvercle",
+      "situation": "Dans une plaque carrée de 12 cm de côté, on découpe aux quatre coins des carrés de côté x (0 < x < 6), puis on plie pour obtenir une boîte sans couvercle.",
+      "tasks": [
+        {
+          "prompt": "Montre que le volume est V(x) = 4x³ − 48x² + 144x.",
+          "points": 2,
+          "answer": "Base carrée de côté 12 − 2x, hauteur x : V(x) = x(12 − 2x)² = **4x³ − 48x² + 144x**."
+        },
+        {
+          "prompt": "Calcule V(2).",
+          "points": 1,
+          "answer": "V(2) = 2 × 8² = **128 cm³**."
+        },
+        {
+          "prompt": "Vérifie que V(x) − 128 = 4(x − 2)(x² − 10x + 16), puis factorise complètement.",
+          "points": 2,
+          "answer": "V(x) − 128 = 4(x³ − 12x² + 36x − 32). En développant (x − 2)(x² − 10x + 16) on retrouve la parenthèse. x² − 10x + 16 = (x − 2)(x − 8), donc **V(x) − 128 = 4(x − 2)²(x − 8)**."
+        },
+        {
+          "prompt": "Déduis-en que 128 cm³ est le volume maximal.",
+          "points": 2,
+          "hint": "Étudie le signe de la différence.",
+          "answer": "Pour 0 < x < 6, (x − 2)² ≥ 0 et x − 8 < 0, donc V(x) − 128 ≤ 0. **Le maximum est 128 cm³, atteint pour x = 2 cm.**"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Le degré est le plus grand exposant à coefficient non nul.",
+        "a est racine de P si P(a) = 0.",
+        "P(a) = 0 permet d'écrire P(x) = (x − a)Q(x).",
+        "On trouve Q par identification des coefficients.",
+        "Le signe d'un produit se lit dans un tableau de signes."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Racine d'un polynôme",
+          "back": "Réel a tel que P(a) = 0."
+        },
+        {
+          "front": "P(a) = 0 implique",
+          "back": "P(x) = (x − a)Q(x)."
+        },
+        {
+          "front": "Signe de x − a",
+          "back": "Négatif si x < a, positif si x > a."
+        },
+        {
+          "front": "Égalité de polynômes",
+          "back": "Même degré et mêmes coefficients."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule P(−1) pour P(x) = x³ + 2x² − 1.",
+          "answer": "0",
+          "hint": "(−1)³ = −1.",
+          "steps": [
+            "−1 + 2 − 1 = 0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel facteur divise x³ − 8 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x + 2",
+              "whyWrong": "(−2)³ − 8 = −16, donc −2 n'est pas racine."
+            },
+            {
+              "id": "b",
+              "label": "x − 8",
+              "whyWrong": "8³ − 8 n'est pas nul."
+            },
+            {
+              "id": "c",
+              "label": "x − 2"
+            }
+          ],
+          "answer": "c",
+          "hint": "Cherche a tel que a³ = 8.",
+          "steps": [
+            "2³ − 8 = 0, donc x − 2 est un facteur."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "x² + ax + 5 = (x + 1)(x + b). a = [1] et b = [2].",
+          "answer": "[\"6\",\"5\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "6"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "5"
+                ],
+                "numeric": true
+              }
+            ]
+          },
+          "hint": "Développe (x + 1)(x + b).",
+          "steps": [
+            "x² + (b + 1)x + b.",
+            "b = 5 et a = 6."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : (x − 3)² (x + 1) est négatif pour x < −1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Un carré est positif ou nul.",
+          "steps": [
+            "(x − 3)² > 0 et x + 1 < 0 : produit négatif."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Quelle est la plus grande solution de x³ − 4x² + 3x = 0 ?",
+          "answer": "3",
+          "hint": "Mets x en facteur.",
+          "steps": [
+            "x(x² − 4x + 3) = x(x − 1)(x − 3).",
+            "Solutions 0, 1 et 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "slug": "concours-sci-algorithmique-de-base",
+  "locale": "fr",
+  "topicCode": "CS.INFO.ALGO",
+  "title": "Algorithmique de base",
+  "subject": "INFO",
+  "exams": [
+    "ENSP",
+    "IUT",
+    "ENSPT",
+    "ENSET",
+    "ENS_SCIENCES",
+    "COLTECH"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Informatique : algorithmique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Suivre un algorithme pas à pas",
+    "Utiliser conditions et boucles",
+    "Calculer le résultat d'une boucle"
+  ],
+  "competences": [
+    "Maîtriser : Algorithmique de base"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.INFO.ALGO"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un **algorithme** est une suite d'instructions précises. Au concours, on te donne un algorithme et on te demande son **résultat** : il faut le dérouler à la main."
+    },
+    {
+      "type": "explain",
+      "title": "Les briques",
+      "md": "Une **variable** a un nom et une valeur (s ← 0). L'**affectation** donne une valeur (s ← s + i). Une **condition** choisit : SI x > 0 ALORS … SINON …. Une **boucle POUR** répète un nombre connu de fois : POUR i DE 1 À 5. Une **boucle TANT QUE** répète tant qu'une condition est vraie. Pour comprendre un algorithme, on construit un **tableau de trace** : une colonne par variable, une ligne par étape."
+    },
+    {
+      "type": "explain",
+      "title": "Exemples classiques",
+      "md": "**Somme** : s ← 0 ; POUR i DE 1 À n : s ← s + i. Pour n = 4 : 1 + 2 + 3 + 4 = 10. **Factorielle** : p ← 1 ; POUR i DE 1 À n : p ← p × i ; pour n = 5, p = 120. **Reste** : x MOD 2 = 0 signifie que x est pair. **Maximum** : on compare chaque nombre au meilleur trouvé."
+    },
+    {
+      "type": "example",
+      "title": "Trace",
+      "statement": "s ← 0 ; POUR i DE 1 À 4 : s ← s + i.",
+      "steps": [
+        "i = 1 : s = 1.",
+        "i = 2 : s = 3.",
+        "i = 3 : s = 6.",
+        "i = 4 : s = 10."
+      ],
+      "result": "s = 10."
+    },
+    {
+      "type": "example",
+      "title": "Tant que",
+      "statement": "n ← 20 ; TANT QUE n > 5 : n ← n − 6.",
+      "steps": [
+        "20 → 14 → 8 → 2.",
+        "2 n'est plus supérieur à 5."
+      ],
+      "result": "n = 2 après 3 tours."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Valeur de s : s ← 0 ; POUR i DE 1 À 5 : s ← s + i.",
+        "answer": "15",
+        "tolerance": 0,
+        "hint": "1+2+3+4+5.",
+        "steps": [
+          "1+2+3+4+5. Résultat : 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Valeur de p : p ← 1 ; POUR i DE 1 À 5 : p ← p × i.",
+        "answer": "120",
+        "tolerance": 0,
+        "hint": "5!.",
+        "steps": [
+          "5!. Résultat : 120."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Valeur finale de n : n ← 20 ; TANT QUE n > 5 : n ← n − 6.",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "20, 14, 8, 2.",
+        "steps": [
+          "20, 14, 8, 2. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre de tours : n ← 20 ; TANT QUE n > 5 : n ← n − 6.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "Compter.",
+        "steps": [
+          "Compter. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Valeur de x : x ← 3 ; x ← x × 2 ; x ← x + 1.",
+        "answer": "7",
+        "tolerance": 0,
+        "hint": "6 puis 7.",
+        "steps": [
+          "6 puis 7. Résultat : 7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier d'initialiser la variable.",
+      "why": "Si s n'est pas mis à 0 avant la boucle, le résultat est faux.",
+      "right": "Toujours initialiser : s ← 0."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Trace d'un algorithme",
+      "situation": "a ← 2 ; b ← 5 ; POUR i DE 1 À 3 : a ← a + b ; b ← b − 1.",
+      "tasks": [
+        {
+          "prompt": "Valeur de a après le tour 1.",
+          "points": 2,
+          "hint": "2 + 5.",
+          "answer": "7."
+        },
+        {
+          "prompt": "Valeur de a après le tour 2 (b vaut 4).",
+          "points": 2,
+          "hint": "7 + 4.",
+          "answer": "11."
+        },
+        {
+          "prompt": "Valeur finale de a (b vaut 3).",
+          "points": 3,
+          "hint": "11 + 3.",
+          "answer": "14."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Initialiser les variables.",
+        "POUR : nombre connu.",
+        "TANT QUE : condition.",
+        "Tableau de trace.",
+        "x MOD 2 = 0 : pair."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Variable",
+          "back": "Nom et valeur."
+        },
+        {
+          "front": "Affectation",
+          "back": "s ← s + i."
+        },
+        {
+          "front": "POUR",
+          "back": "Nombre de tours connu."
+        },
+        {
+          "front": "TANT QUE",
+          "back": "Tant que la condition est vraie."
+        },
+        {
+          "front": "MOD",
+          "back": "Reste de la division."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "SI 7 MOD 2 = 0 ALORS A SINON B : le résultat est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "ni A ni B",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "B"
+            }
+          ],
+          "answer": "c",
+          "hint": "7 est impair.",
+          "steps": [
+            "La bonne réponse est : B."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Valeur de s : s ← 0 ; POUR i DE 1 À 4 : s ← s + 2 × i.",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "2 × 10.",
+          "steps": [
+            "2 × 10. Résultat : 20."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Valeur de c : c ← 0 ; POUR i DE 1 À 10 : SI i MOD 2 = 0 ALORS c ← c + 1.",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "Pairs de 1 à 10.",
+          "steps": [
+            "Pairs de 1 à 10. Résultat : 5."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une boucle POUR s'utilise quand :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "on ne sait jamais combien",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "il n'y a pas de variable",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le nombre de répétitions est connu"
+            }
+          ],
+          "answer": "c",
+          "hint": "Compteur.",
+          "steps": [
+            "La bonne réponse est : le nombre de répétitions est connu."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Valeur de m : m ← 3 ; pour chaque nombre 8, 5, 12 on remplace m par le nombre s'il est plus grand. Valeur finale :",
+          "answer": "12",
+          "tolerance": 0,
+          "hint": "Maximum.",
+          "steps": [
+            "Maximum. Résultat : 12."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "slug": "concours-sci-tests-psychotechniques",
+  "locale": "fr",
+  "topicCode": "CS.LOGIC.PSYCHOTECHNIQUE",
+  "title": "Tests psychotechniques",
+  "subject": "LOGIC",
+  "exams": [
+    "IUT",
+    "UCAC_ICAM",
+    "ENSTP"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Logique : psychotechnique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Repérer une règle dans une série",
+    "Résoudre une analogie",
+    "Gérer le temps d'un test"
+  ],
+  "competences": [
+    "Maîtriser : Tests psychotechniques"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.LOGIC.PSYCHOTECHNIQUE"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les tests psychotechniques mesurent la **vitesse de raisonnement**. Peu de théorie, beaucoup d'entraînement : repérer la **règle**, la vérifier sur tous les termes, répondre."
+    },
+    {
+      "type": "explain",
+      "title": "Séries et analogies",
+      "md": "Dans une **série**, cherche d'abord la **différence** constante, puis le **rapport** constant, puis des alternances. 2, 4, 8, 16 → ×2, donc 32. Une **analogie** A : B = C : D garde la même relation : chat est à chaton comme chien est à chiot. L'**intrus** est l'élément qui ne partage pas la propriété commune : parmi pomme, orange, carotte, mangue, l'intrus est carotte (légume)."
+    },
+    {
+      "type": "explain",
+      "title": "Horloge et vitesse",
+      "md": "L'angle entre les aiguilles d'une horloge : l'aiguille des **heures** tourne de **30° par heure** (0,5° par minute), celle des **minutes** de **6° par minute**. À 3 h : 90°. À 6 h : 180°. **Gestion du temps** : si un item résiste plus d'une minute, passe au suivant et reviens-y. Ne laisse pas de réponse vide si les erreurs ne sont pas pénalisées."
+    },
+    {
+      "type": "example",
+      "title": "Série",
+      "statement": "Trouve le terme suivant : 3, 6, 12, 24, ?",
+      "steps": [
+        "Chaque terme est multiplié par 2."
+      ],
+      "result": "48."
+    },
+    {
+      "type": "example",
+      "title": "Angle",
+      "statement": "Quel angle forment les aiguilles à 6 h ?",
+      "steps": [
+        "Les aiguilles sont opposées."
+      ],
+      "result": "180°."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Terme suivant : 2, 4, 8, 16, ?",
+        "answer": "32",
+        "tolerance": 0,
+        "hint": "× 2.",
+        "steps": [
+          "× 2. Résultat : 32."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Terme suivant : 5, 10, 15, 20, ?",
+        "answer": "25",
+        "tolerance": 0,
+        "hint": "+ 5.",
+        "steps": [
+          "+ 5. Résultat : 25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Terme suivant : 100, 90, 80, 70, ?",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "− 10.",
+        "steps": [
+          "− 10. Résultat : 60."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Angle (°) des aiguilles à 3 h :",
+        "answer": "90",
+        "tolerance": 0,
+        "hint": "3 × 30.",
+        "steps": [
+          "3 × 30. Résultat : 90."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Angle (°) des aiguilles à 6 h :",
+        "answer": "180",
+        "tolerance": 0,
+        "hint": "6 × 30.",
+        "steps": [
+          "6 × 30. Résultat : 180."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chercher une règle trop compliquée.",
+      "why": "Teste d'abord une différence constante ou un rapport constant.",
+      "right": "Règle simple d'abord."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un test de 5 items",
+      "situation": "Série A : 7, 14, 28, 56 ? ; série B : 50, 45, 40, 35 ?",
+      "tasks": [
+        {
+          "prompt": "Trouve le terme suivant de la série A.",
+          "points": 2,
+          "hint": "× 2.",
+          "answer": "112."
+        },
+        {
+          "prompt": "Trouve le terme suivant de la série B.",
+          "points": 2,
+          "hint": "− 5.",
+          "answer": "30."
+        },
+        {
+          "prompt": "Quel angle à 9 h ?",
+          "points": 2,
+          "hint": "9 × 30 = 270 → 90°.",
+          "answer": "90° (angle le plus petit)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Différence puis rapport.",
+        "Analogie : même relation.",
+        "Intrus : propriété commune.",
+        "30° par heure, 6° par minute.",
+        "Gérer le temps."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Série arithmétique",
+          "back": "Différence constante."
+        },
+        {
+          "front": "Série géométrique",
+          "back": "Rapport constant."
+        },
+        {
+          "front": "Analogie",
+          "back": "Même relation."
+        },
+        {
+          "front": "Heure",
+          "back": "30° par heure."
+        },
+        {
+          "front": "Minute",
+          "back": "6° par minute."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "chat : chaton = chien : ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "chienne",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "aboiement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "chiot"
+            }
+          ],
+          "answer": "c",
+          "hint": "Petit.",
+          "steps": [
+            "La bonne réponse est : chiot."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'intrus parmi pomme, orange, carotte, mangue est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "carotte"
+            },
+            {
+              "id": "b",
+              "label": "pomme",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "mangue",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Légume.",
+          "steps": [
+            "La bonne réponse est : carotte."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Terme suivant : 1, 4, 9, 16, ?",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "Carrés.",
+          "steps": [
+            "Carrés. Résultat : 25."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Angle (°) parcouru par l'aiguille des minutes en 10 min :",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "10 × 6.",
+          "steps": [
+            "10 × 6. Résultat : 60."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Si un item résiste trop longtemps :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "on passe au suivant et on y revient"
+            },
+            {
+              "id": "b",
+              "label": "on abandonne le test",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "on répond au hasard sans revenir",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Gestion du temps.",
+          "steps": [
+            "La bonne réponse est : on passe au suivant et on y revient."
+          ]
+        }
+      ]
+    }
+  ]
+}

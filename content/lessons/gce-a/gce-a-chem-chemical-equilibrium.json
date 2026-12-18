@@ -1,0 +1,311 @@
+{
+  "slug": "gce-a-chem-chemical-equilibrium",
+  "locale": "en",
+  "topicCode": "GA.CHI.EQUILIBRIUM",
+  "title": "Chemical equilibrium, Kc and Le Chatelier's principle",
+  "subject": "CHI",
+  "exams": ["GCE_A"],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Physical chemistry: equilibria",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe a dynamic equilibrium in a closed system",
+    "Write the expression and units of Kc and calculate it from equilibrium amounts",
+    "Use Le Chatelier's principle to predict the effect of concentration, pressure, temperature and catalysts"
+  ],
+  "competences": [
+    "Build an initial-change-equilibrium table from a balanced equation",
+    "Explain the compromise conditions chosen in an industrial process"
+  ],
+  "prerequisites": ["GA.CHI.ENERGETICS", "GO.CHEM.MOLE"],
+  "syllabusRefs": ["GCE-A.CHEM.PHY.4"],
+  "sources": ["gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Farmers in the West and North-West Regions depend on nitrogen fertilisers such as urea and ammonium nitrate, both made from ammonia. Ammonia is produced from nitrogen and hydrogen, but the reaction never goes to completion: in a closed reactor it reaches a state where ammonia forms and decomposes at the same rate.\n\nUnderstanding this **equilibrium**, and how to push it in the right direction, decides how much product a plant makes and at what cost in FCFA. The same ideas explain the making of fruity esters used as food flavourings."
+    },
+    {
+      "type": "explain",
+      "title": "Dynamic equilibrium",
+      "md": "In a **reversible reaction** in a closed system, the forward reaction slows down as reactants are used up, while the reverse reaction speeds up as products accumulate. Eventually the two rates become **equal**.\n\nAt that point the concentrations stay constant, but the reactions have not stopped: molecules keep reacting in both directions. This is a **dynamic equilibrium**. It can be reached from either side, starting with reactants or with products.",
+      "simpler": "Picture a market in Bamenda where as many people enter as leave each minute: the crowd inside stays the same size, yet people never stop moving.",
+      "more": "The system must be closed (no substance escapes). If a product is removed, for example a gas leaving an open vessel, equilibrium is never established and the reaction can go to completion."
+    },
+    {
+      "type": "definition",
+      "term": "Equilibrium constant Kc",
+      "md": "For aA + bB ⇌ cC + dD at equilibrium, Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ), where [ ] are equilibrium concentrations in mol dm⁻³. Kc is constant at a given temperature. A large Kc means the equilibrium lies to the right (mostly products)."
+    },
+    {
+      "type": "formula",
+      "label": "Ammonia synthesis",
+      "expr": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹ ; Kc = [NH₃]² / ([N₂][H₂]³)",
+      "md": "Units: (mol dm⁻³)² / (mol dm⁻³)⁴ = mol⁻² dm⁶. Work out the units each time from the expression."
+    },
+    {"type":"lab","title":"H₂ + I₂ ⇌ 2HI: where does the equilibrium lie?","md":"Equal initial concentrations of H₂ and I₂, no HI. Change **Kc** (this means changing the temperature) and the initial concentration. With Kc = 49 and 0.45 mol dm⁻³ you recover the worked example (0.10, 0.10 and 0.70 mol dm⁻³).","params":[{"name":"K","label":"Equilibrium constant Kc","min":1,"max":100,"step":1,"value":49},{"name":"a","label":"Initial [H₂] = [I₂]","unit":"mol dm⁻³","min":0.05,"max":2,"step":0.05,"value":0.45}],"plot":{"xMin":0,"xMax":100,"yMin":0,"yMax":100,"xLabel":"Kc","yLabel":"conversion (%)","curves":[{"expr":"100*sqrt(x)/(2+sqrt(x))","label":"H₂ converted"}]},"outputs":[{"label":"[H₂] = [I₂] at equilibrium","expr":"a-a*sqrt(K)/(2+sqrt(K))","unit":"mol dm⁻³","digits":3},{"label":"[HI] at equilibrium","expr":"2*a*sqrt(K)/(2+sqrt(K))","unit":"mol dm⁻³","digits":3},{"label":"Percentage converted","expr":"100*sqrt(K)/(2+sqrt(K))","unit":"%","digits":1}],"caption":"The percentage converted depends on Kc, not on the initial concentration (same number of moles on both sides)."},
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Le Chatelier's principle",
+      "md": "If a system at equilibrium is disturbed, the position of equilibrium shifts so as to **oppose** the change.\n- Adding a reactant: shift to the right.\n- Increasing the pressure: shift towards the side with fewer gas molecules.\n- Increasing the temperature: shift in the **endothermic** direction.\n- A catalyst: no shift; equilibrium is simply reached faster."
+    },
+    {
+      "type": "explain",
+      "title": "What changes Kc and what does not",
+      "md": "Changing a concentration or the pressure moves the **position** of equilibrium, but the concentrations readjust so that Kc keeps the same value.\n\n**Only temperature changes Kc.** For an exothermic forward reaction (ΔH < 0), raising the temperature shifts the equilibrium to the left and Kc decreases. For an endothermic forward reaction, Kc increases with temperature.\n\nFor ammonia: 4 gas molecules on the left, 2 on the right, so high pressure increases the yield; the forward reaction is exothermic, so low temperature also increases the yield, but makes the reaction too slow. Industry uses a compromise: about 450 °C, 200 atm and an iron catalyst.",
+      "simpler": "Pressure and concentration push the mixture around; temperature changes the rule itself (the value of Kc).",
+      "more": "Very high pressures would give more ammonia, but thick-walled reactors and powerful compressors are expensive to build and run. The final choice balances yield, rate and cost."
+    },
+    {
+      "type": "method",
+      "title": "Calculating Kc with an I-C-E table",
+      "steps": [
+        "Write the balanced equation and the Kc expression.",
+        "Initial line: amounts (mol) at the start.",
+        "Change line: use the mole ratio from the equation and one known equilibrium amount.",
+        "Equilibrium line: initial + change for each species.",
+        "Divide by the volume to get concentrations (the volume cancels if the moles on each side are equal).",
+        "Substitute into Kc and give the units."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Making an ester for flavourings",
+      "statement": "0.60 mol of ethanoic acid and 0.60 mol of ethanol are mixed and left to reach equilibrium: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. At equilibrium there are 0.40 mol of ester. Calculate Kc.",
+      "steps": [
+        "Initial: acid 0.60, ethanol 0.60, ester 0, water 0.",
+        "Change: −0.40, −0.40, +0.40, +0.40.",
+        "Equilibrium: acid 0.20, ethanol 0.20, ester 0.40, water 0.40.",
+        "Equal numbers of moles on each side, so the volume V cancels.",
+        "Kc = (0.40 × 0.40) / (0.20 × 0.20) = 0.16 / 0.04 = 4.0."
+      ],
+      "result": "Kc = 4.0 (no units)."
+    },
+    {
+      "type": "example",
+      "title": "Hydrogen iodide",
+      "statement": "For H₂(g) + I₂(g) ⇌ 2HI(g) at 450 °C, the equilibrium concentrations are [H₂] = 0.10, [I₂] = 0.10 and [HI] = 0.70 mol dm⁻³. Calculate Kc.",
+      "steps": [
+        "Kc = [HI]² / ([H₂][I₂]).",
+        "Kc = 0.70² / (0.10 × 0.10) = 0.49 / 0.010 = 49."
+      ],
+      "result": "Kc = 49 (no units)."
+    },
+    {
+      "type": "example",
+      "title": "Sulfur trioxide in the Contact process",
+      "statement": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), a 2.0 dm³ vessel contains at equilibrium 0.40 mol SO₂, 0.20 mol O₂ and 1.6 mol SO₃. Calculate Kc.",
+      "steps": [
+        "Concentrations: [SO₂] = 0.20, [O₂] = 0.10, [SO₃] = 0.80 mol dm⁻³.",
+        "Kc = [SO₃]² / ([SO₂]²[O₂]) = 0.64 / (0.04 × 0.10) = 0.64 / 0.004 = 160.",
+        "Units: (mol dm⁻³)² / (mol dm⁻³)³ = mol⁻¹ dm³."
+      ],
+      "result": "Kc = 160 mol⁻¹ dm³.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the effect of adding a catalyst to a system at equilibrium?",
+        "choices": [
+          { "id": "a", "label": "No change in the position of equilibrium; equilibrium is reached faster" },
+          { "id": "b", "label": "The equilibrium shifts to the right", "whyWrong": "A catalyst speeds up the forward and reverse reactions equally." },
+          { "id": "c", "label": "Kc increases", "whyWrong": "Only temperature changes Kc." }
+        ],
+        "answer": "a",
+        "hint": "A catalyst lowers the activation energy of both directions.",
+        "steps": ["Both rates increase by the same factor, so the position and Kc are unchanged."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: at equilibrium, the forward and reverse reactions have stopped.",
+        "choices": [{ "id": "v", "label": "True" }, { "id": "f", "label": "False" }],
+        "answer": "f",
+        "hint": "The equilibrium is dynamic.",
+        "steps": ["Both reactions continue at equal rates; only the concentrations stay constant."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For H₂ + I₂ ⇌ 2HI, at equilibrium [HI] = 0.80, [H₂] = 0.10 and [I₂] = 0.20 mol dm⁻³. Calculate Kc.",
+        "answer": "32",
+        "tolerance": 0.01,
+        "hint": "Kc = [HI]² / ([H₂][I₂]).",
+        "steps": ["Kc = 0.64 / (0.10 × 0.20) = 0.64 / 0.020 = 32."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "For N₂O₄(g) ⇌ 2NO₂(g), what happens when the pressure is increased at constant temperature?",
+        "choices": [
+          { "id": "a", "label": "The equilibrium shifts to the left" },
+          { "id": "b", "label": "The equilibrium shifts to the right", "whyWrong": "The right side has more gas molecules (2 against 1)." },
+          { "id": "c", "label": "No change, because Kc is constant", "whyWrong": "Kc is unchanged, but the position of equilibrium does move." }
+        ],
+        "answer": "a",
+        "hint": "Count the gas molecules on each side.",
+        "steps": ["1 molecule on the left, 2 on the right.", "Higher pressure favours the side with fewer gas molecules: the left."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Increasing the concentration of nitrogen increases Kc for the ammonia synthesis.",
+      "why": "Adding nitrogen shifts the position to the right, but the new equilibrium concentrations give the same value of Kc. Kc depends only on temperature.",
+      "right": "Adding N₂ increases the yield of NH₃; Kc stays the same."
+    },
+    {
+      "type": "mistake",
+      "wrong": "For 2SO₂ + O₂ ⇌ 2SO₃, Kc = [SO₃] / ([SO₂][O₂]).",
+      "why": "Each concentration must be raised to the power of its coefficient in the balanced equation.",
+      "right": "Kc = [SO₃]² / ([SO₂]²[O₂])."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "For the esterification CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, Kc = 4.0. Starting with 1.0 mol of acid and 1.0 mol of ethanol, how many moles of ester are present at equilibrium? Give 3 significant figures.",
+        "answer": "0.667",
+        "tolerance": 0.01,
+        "hint": "Let x mol of ester form: Kc = x² / (1 − x)².",
+        "steps": ["x² / (1 − x)² = 4.0 ⇒ x / (1 − x) = 2 (positive root).", "x = 2 − 2x ⇒ 3x = 2 ⇒ x = 0.667 mol."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, match each change with its effect.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "Increase the temperature" },
+            { "id": "2", "label": "Increase the pressure" },
+            { "id": "3", "label": "Add an iron catalyst" }
+          ],
+          "right": [
+            { "id": "a", "label": "Shift to the right; Kc unchanged" },
+            { "id": "b", "label": "No shift; equilibrium reached faster" },
+            { "id": "c", "label": "Shift to the left; Kc decreases" }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+        "hint": "The forward reaction is exothermic and reduces the number of gas molecules.",
+        "steps": ["Higher temperature favours the endothermic (reverse) direction, so Kc decreases.", "Higher pressure favours fewer gas molecules (right); Kc is unchanged.", "A catalyst does not move the equilibrium."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Dynamic equilibrium: closed system, forward rate = reverse rate, constant concentrations.",
+        "Kc = [products]^coefficients / [reactants]^coefficients, using equilibrium concentrations.",
+        "Work out the units of Kc from its expression; they may cancel.",
+        "Le Chatelier: the equilibrium shifts to oppose any change imposed.",
+        "Only temperature changes Kc; a catalyst changes only the time taken to reach equilibrium.",
+        "Industrial conditions are a compromise between yield, rate and cost."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Dynamic equilibrium", "back": "Forward and reverse rates are equal; concentrations constant; reactions continue" },
+        { "front": "Kc for aA + bB ⇌ cC + dD", "back": "[C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)" },
+        { "front": "Le Chatelier's principle", "back": "A system at equilibrium shifts to oppose a change imposed on it" },
+        { "front": "Only factor that changes Kc", "back": "Temperature" },
+        { "front": "Effect of higher pressure", "back": "Shift towards the side with fewer gas molecules" },
+        { "front": "Haber process conditions", "back": "About 450 °C, 200 atm, iron catalyst" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: the value of Kc for a given reaction changes only when the temperature changes.",
+          "choices": [{ "id": "v", "label": "True" }, { "id": "f", "label": "False" }],
+          "answer": "v",
+          "hint": "Think about what concentration and pressure changes do.",
+          "steps": ["Concentration and pressure changes move the position but leave Kc unchanged; temperature changes Kc."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "What are the units of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+          "choices": [
+            { "id": "a", "label": "mol⁻² dm⁶" },
+            { "id": "b", "label": "mol² dm⁻⁶", "whyWrong": "There are more concentration terms in the denominator (4) than in the numerator (2)." },
+            { "id": "c", "label": "no units", "whyWrong": "Units cancel only when the powers are equal on top and bottom." }
+          ],
+          "answer": "a",
+          "hint": "(mol dm⁻³)² / (mol dm⁻³)⁴.",
+          "steps": ["(mol dm⁻³)⁻² = mol⁻² dm⁶."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), the equilibrium concentrations are [PCl₅] = 0.50, [PCl₃] = 0.20 and [Cl₂] = 0.20 mol dm⁻³. Calculate Kc in mol dm⁻³.",
+          "answer": "0.08",
+          "tolerance": 0.01,
+          "hint": "Kc = [PCl₃][Cl₂] / [PCl₅].",
+          "steps": ["Kc = 0.20 × 0.20 / 0.50 = 0.04 / 0.50 = 0.080 mol dm⁻³."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A forward reaction is exothermic. What happens when the temperature is raised?",
+          "choices": [
+            { "id": "a", "label": "The equilibrium shifts to the left and Kc decreases" },
+            { "id": "b", "label": "The equilibrium shifts to the right and Kc increases", "whyWrong": "Raising the temperature favours the endothermic direction, which here is the reverse reaction." },
+            { "id": "c", "label": "The equilibrium shifts to the left but Kc is unchanged", "whyWrong": "A change of temperature does change Kc." }
+          ],
+          "answer": "a",
+          "hint": "The system absorbs the extra heat.",
+          "steps": ["The endothermic reverse reaction is favoured, so products decrease and Kc decreases."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), a 1.0 dm³ vessel contains at equilibrium 0.50 mol SO₂, 0.25 mol O₂ and 1.0 mol SO₃. Calculate Kc in mol⁻¹ dm³.",
+          "answer": "16",
+          "tolerance": 0.01,
+          "hint": "Kc = [SO₃]² / ([SO₂]²[O₂]).",
+          "steps": ["Kc = 1.0² / (0.50² × 0.25) = 1 / (0.25 × 0.25) = 1 / 0.0625 = 16 mol⁻¹ dm³."]
+        }
+      ]
+    }
+  ]
+}

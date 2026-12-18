@@ -1,0 +1,353 @@
+{
+  "slug": "cep-math-mesures-conversions",
+  "locale": "fr",
+  "topicCode": "CEP.MATH_MESURES",
+  "title": "Les mesures de longueur, de masse et de capacité",
+  "subject": "MATH",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Mesures",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Connaître les unités de longueur, de masse et de capacité",
+    "Convertir une mesure d'une unité à une autre avec le tableau de conversion",
+    "Additionner des mesures exprimées dans des unités différentes"
+  ],
+  "competences": [
+    "Utiliser le tableau de conversion sans erreur de rang",
+    "Résoudre des problèmes de mesure de la vie courante"
+  ],
+  "prerequisites": ["CEP.MATH_NUMERATION"],
+  "syllabusRefs": ["CEP.MATH.MES.1"],
+  "sources": ["cep-minedub-curriculum-primaire-2018"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché de Mfoundi, on achète le riz au kilogramme, l'huile de palme au litre et le tissu au mètre. Le camion qui apporte le cacao de Mbalmayo à Douala parcourt des kilomètres et transporte des tonnes.\n\nPour calculer juste, il faut savoir passer d'une unité à une autre : c'est la **conversion**."
+    },
+    {
+      "type": "lab",
+      "title": "Convertir en direct",
+      "md": "Change une mesure et regarde le résultat dans la petite unité.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Distance",
+          "min": 0,
+          "max": 10,
+          "step": 0.1,
+          "value": 2.6,
+          "unit": "km"
+        },
+        {
+          "name": "b",
+          "label": "Masse",
+          "min": 0,
+          "max": 10,
+          "step": 0.1,
+          "value": 1.5,
+          "unit": "kg"
+        },
+        {
+          "name": "c",
+          "label": "Huile",
+          "min": 0,
+          "max": 10,
+          "step": 0.5,
+          "value": 3,
+          "unit": "l"
+        },
+        {
+          "name": "t",
+          "label": "Cacao",
+          "min": 0,
+          "max": 20,
+          "step": 0.5,
+          "value": 4,
+          "unit": "t"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Distance en mètres",
+          "expr": "a*1000",
+          "digits": 0,
+          "unit": "m"
+        },
+        {
+          "label": "Masse en grammes",
+          "expr": "b*1000",
+          "digits": 0,
+          "unit": "g"
+        },
+        {
+          "label": "Huile en centilitres",
+          "expr": "c*100",
+          "digits": 0,
+          "unit": "cl"
+        },
+        {
+          "label": "Cacao en kilogrammes",
+          "expr": "t*1000",
+          "digits": 0,
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Trois familles d'unités qui fonctionnent pareil",
+      "md": "- **Longueur** (unité principale : le mètre, m) : km, hm, dam, **m**, dm, cm, mm.\n- **Masse** (unité principale : le gramme, g) : kg, hg, dag, **g**, dg, cg, mg.\n- **Capacité** (unité principale : le litre, l) : hl, dal, **l**, dl, cl, ml.\n\nLes préfixes ont toujours le même sens :\n\n- **kilo** = 1 000 fois ; **hecto** = 100 fois ; **déca** = 10 fois ;\n- **déci** = un dixième ; **centi** = un centième ; **milli** = un millième.\n\nDans chaque famille, chaque unité vaut **10 fois** l'unité placée juste à sa droite.",
+      "simpler": "kilo, hecto, déca, unité, déci, centi, milli : sept cases. Pour passer à la case de droite, on multiplie par 10.",
+      "more": "Pour les grosses masses, on utilise aussi le **quintal** (1 q = 100 kg) et la **tonne** (1 t = 1 000 kg). Un sac de cacao pèse souvent autour de 60 à 65 kg."
+    },
+    {
+      "type": "formula",
+      "label": "Égalités à retenir",
+      "expr": "1 km = 1 000 m ; 1 m = 100 cm ; 1 kg = 1 000 g ; 1 l = 100 cl ; 1 t = 1 000 kg ; 1 q = 100 kg"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 350 70'><g font-size='12' fill='#0f172a' text-anchor='middle'><rect x='5' y='10' width='340' height='50' fill='#fff' stroke='#0f172a'/><line x1='53' y1='10' x2='53' y2='60' stroke='#0f172a'/><line x1='101' y1='10' x2='101' y2='60' stroke='#0f172a'/><line x1='149' y1='10' x2='149' y2='60' stroke='#0f172a'/><line x1='197' y1='10' x2='197' y2='60' stroke='#0f172a'/><line x1='245' y1='10' x2='245' y2='60' stroke='#0f172a'/><line x1='293' y1='10' x2='293' y2='60' stroke='#0f172a'/><line x1='5' y1='32' x2='345' y2='32' stroke='#0f172a'/><text x='29' y='26'>km</text><text x='77' y='26'>hm</text><text x='125' y='26'>dam</text><text x='173' y='26' font-weight='bold'>m</text><text x='221' y='26'>dm</text><text x='269' y='26'>cm</text><text x='319' y='26'>mm</text><text x='173' y='52'>3</text><text x='221' y='52'>4</text><text x='269' y='52'>5</text></g></svg>",
+      "alt": "Tableau de conversion des longueurs à sept colonnes : km, hm, dam, m, dm, cm, mm. Le nombre 3,45 m y est écrit : 3 dans la colonne m, 4 en dm, 5 en cm.",
+      "caption": "3,45 m placé dans le tableau : on lit aussi 345 cm ou 34,5 dm."
+    },
+    {
+      "type": "method",
+      "title": "Convertir avec le tableau",
+      "steps": [
+        "Place le chiffre des unités du nombre dans la colonne de l'unité de départ.",
+        "Écris les autres chiffres, un par colonne, de part et d'autre.",
+        "Repère la colonne de l'unité d'arrivée : la virgule se place juste après cette colonne.",
+        "Complète les colonnes vides par des zéros si besoin et lis le résultat."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Convertir une longueur",
+      "statement": "Convertis 2,6 km en mètres.",
+      "steps": [
+        "2 va dans la colonne km, 6 dans la colonne hm.",
+        "On veut des mètres : on remplit dam et m avec des zéros.",
+        "km 2 | hm 6 | dam 0 | m 0 : la virgule se place après m."
+      ],
+      "result": "2,6 km = 2 600 m."
+    },
+    {
+      "type": "example",
+      "title": "Convertir une capacité",
+      "statement": "Une bouteille contient 75 cl. Combien de litres est-ce ?",
+      "steps": [
+        "75 cl : 5 dans la colonne cl, 7 dans la colonne dl.",
+        "On veut des litres : la colonne l est vide, on y met 0.",
+        "La virgule se place après la colonne l : 0,75."
+      ],
+      "result": "75 cl = 0,75 l."
+    },
+    {
+      "type": "explain",
+      "title": "Calculer avec des mesures",
+      "md": "On ne peut additionner ou comparer des mesures que si elles sont dans **la même unité**. On convertit d'abord, puis on calcule.\n\nExemple : 1,2 kg + 350 g. On convertit 1,2 kg = 1 200 g, puis 1 200 g + 350 g = 1 550 g, soit 1,55 kg.",
+      "simpler": "On n'additionne pas des kilos avec des grammes, comme on n'additionne pas des mangues avec des avocats. On met tout dans la même unité d'abord."
+    },
+    {
+      "type": "example",
+      "title": "Le chargement d'un pick-up",
+      "statement": "Un pick-up transporte 3 sacs de riz de 50 kg et un régime de bananes de 25 kg. Exprime la masse totale en quintaux.",
+      "steps": [
+        "Riz : 3 × 50 = 150 kg.",
+        "Total : 150 + 25 = 175 kg.",
+        "1 q = 100 kg, donc 175 kg = 1,75 q."
+      ],
+      "result": "La masse totale est 1,75 q.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que signifie le préfixe « centi » ?",
+        "choices": [
+          { "id": "a", "label": "Cent fois plus grand", "whyWrong": "C'est « hecto » qui signifie 100 fois." },
+          { "id": "b", "label": "Un centième" },
+          { "id": "c", "label": "Mille fois plus petit", "whyWrong": "C'est « milli »." }
+        ],
+        "answer": "b",
+        "hint": "1 m = 100 cm.",
+        "steps": ["1 cm est la centième partie du mètre : centi = un centième."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 1 quintal = 1 000 kg.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Pense à la différence entre quintal et tonne.",
+        "steps": ["1 q = 100 kg ; c'est la tonne qui vaut 1 000 kg.", "L'affirmation est fausse."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convertis 4,08 m en centimètres.",
+        "answer": "408",
+        "hint": "1 m = 100 cm.",
+        "steps": ["m 4 | dm 0 | cm 8.", "4,08 m = 408 cm."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convertis 2 500 g en kilogrammes.",
+        "answer": "2.5",
+        "hint": "1 kg = 1 000 g. La virgule se place après la colonne kg.",
+        "steps": ["kg 2 | hg 5 | dag 0 | g 0.", "La virgule va après kg : 2,500 kg = 2,5 kg."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "3 m = 30 cm",
+      "why": "Entre le mètre et le centimètre il y a deux rangs (dm puis cm), donc on multiplie par 10 deux fois, c'est-à-dire par 100.",
+      "right": "3 m = 300 cm"
+    },
+    {
+      "type": "mistake",
+      "wrong": "2 kg + 300 g = 302 g (ou 2,3 g)",
+      "why": "On a additionné des nombres exprimés dans des unités différentes. Il faut convertir avant d'additionner.",
+      "right": "2 kg = 2 000 g, donc 2 000 g + 300 g = 2 300 g = 2,3 kg"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Associe chaque mesure à son égale.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "0,5 l" },
+            { "id": "2", "label": "1,2 km" },
+            { "id": "3", "label": "350 cg" }
+          ],
+          "right": [
+            { "id": "a", "label": "1 200 m" },
+            { "id": "b", "label": "3,5 g" },
+            { "id": "c", "label": "50 cl" }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+        "hint": "Utilise le tableau de conversion pour chaque mesure.",
+        "steps": ["0,5 l = 50 cl.", "1,2 km = 1 200 m.", "350 cg : 3 en g, 5 en dg, 0 en cg → 3,5 g."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une revendeuse de Kribi a un bidon de 20 l de jus de bissap. Elle remplit des bouteilles de 50 cl. Combien de bouteilles pleines obtient-elle ?",
+        "answer": "40",
+        "hint": "Convertis 20 l en centilitres.",
+        "steps": ["20 l = 2 000 cl.", "2 000 ÷ 50 = 40 bouteilles."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Longueur : km, hm, dam, m, dm, cm, mm ; masse : kg, hg, dag, g, dg, cg, mg ; capacité : hl, dal, l, dl, cl, ml.",
+        "Chaque unité vaut 10 fois l'unité placée juste à sa droite.",
+        "1 t = 1 000 kg et 1 q = 100 kg.",
+        "Dans le tableau, la virgule se place juste après la colonne de l'unité voulue.",
+        "On convertit toujours dans la même unité avant d'additionner ou de comparer."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "1 km = … m", "back": "1 000 m" },
+        { "front": "1 l = … cl", "back": "100 cl" },
+        { "front": "1 tonne = … kg", "back": "1 000 kg" },
+        { "front": "1 quintal = … kg", "back": "100 kg" },
+        { "front": "Que veut dire « hecto » ?", "back": "100 fois l'unité (1 hl = 100 l)." },
+        { "front": "250 cm = … m", "back": "2,5 m" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Combien de mètres y a-t-il dans 5 km ?",
+          "answer": "5000",
+          "hint": "1 km = 1 000 m.",
+          "steps": ["5 × 1 000 = 5 000 m."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convertis 1,5 l en centilitres.",
+          "answer": "150",
+          "hint": "1 l = 100 cl.",
+          "steps": ["1,5 × 100 = 150 cl."]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle masse est la plus grande ?",
+          "choices": [
+            { "id": "a", "label": "0,8 kg", "whyWrong": "0,8 kg = 800 g." },
+            { "id": "b", "label": "750 g", "whyWrong": "750 g < 850 g." },
+            { "id": "c", "label": "85 dag" }
+          ],
+          "answer": "c",
+          "hint": "Convertis tout en grammes.",
+          "steps": ["0,8 kg = 800 g.", "85 dag = 850 g.", "850 g est la plus grande masse."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Ndzana parcourt 1,25 km pour aller à l'école, puis revient à la maison par le même chemin. Quelle distance fait-il en tout, en mètres ?",
+          "answer": "2500",
+          "hint": "Aller + retour, puis convertis.",
+          "steps": ["1,25 km = 1 250 m.", "Aller-retour : 1 250 × 2 = 2 500 m."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un camion transporte 2,4 t de sacs de ciment. Chaque sac pèse 50 kg. Combien de sacs y a-t-il ?",
+          "answer": "48",
+          "hint": "Convertis 2,4 t en kilogrammes.",
+          "steps": ["2,4 t = 2 400 kg.", "2 400 ÷ 50 = 48 sacs."]
+        }
+      ]
+    }
+  ]
+}

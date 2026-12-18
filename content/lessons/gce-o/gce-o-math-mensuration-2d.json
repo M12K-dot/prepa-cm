@@ -1,0 +1,368 @@
+{
+  "slug": "gce-o-math-mensuration-2d",
+  "locale": "en",
+  "topicCode": "PG.MATH.MENSURATION_2D",
+  "title": "Perimeters, areas, arcs and sectors",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Geometry, mensuration and trigonometry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculate perimeters and areas of triangles, quadrilaterals and circles",
+    "Find the length of an arc and the area of a sector",
+    "Solve problems on composite plane figures with consistent units"
+  ],
+  "competences": [
+    "Split a composite figure into simple shapes",
+    "Choose and rearrange the correct mensuration formula"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.MATH.GEO.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A farmer in Santa wants to fence a plot and know how much maize seed to buy. The fence depends on the **perimeter** (length around the plot); the seed depends on the **area** (surface inside it). Mixing the two up costs money."
+    },
+    {
+      "type": "definition",
+      "term": "Perimeter, area, arc, sector",
+      "md": "- **Perimeter**: total length of the boundary of a plane figure (units: cm, m).\n- **Area**: amount of surface enclosed (units: cm², m²).\n- **Arc**: part of the circumference of a circle.\n- **Sector**: region bounded by two radii and an arc.\n- **Segment**: region bounded by a chord and an arc."
+    },
+    {
+      "type": "explain",
+      "title": "Areas of the basic polygons",
+      "md": "- Rectangle: A = length × width; P = 2(l + w).\n- Triangle: A = ½ × base × **perpendicular** height, or A = ½ab sin C when two sides and the included angle are known.\n- Parallelogram: A = base × perpendicular height.\n- Trapezium: A = ½(a + b)h, where a and b are the parallel sides.\n- Rhombus or kite: A = ½ × d₁ × d₂ (the diagonals).",
+      "simpler": "A triangle is half of a parallelogram. A trapezium is the average of the parallel sides times the height."
+    },
+    {
+      "type": "explain",
+      "title": "Circles, arcs and sectors",
+      "md": "A circle of radius r has circumference C = 2πr and area A = πr².\n\nA sector with angle θ degrees is the fraction θ/360 of the whole circle. So both its arc length and its area are that same fraction:\n\n- arc length = (θ/360) × 2πr\n- sector area = (θ/360) × πr²\n- **perimeter of a sector = arc length + 2r**",
+      "simpler": "A sector is a slice of cake: the angle tells you which fraction of the cake you have."
+    },
+    {
+      "type": "formula",
+      "label": "Length of an arc",
+      "expr": "l = (θ/360) × 2πr",
+      "md": "θ is in degrees."
+    },
+    {
+      "type": "formula",
+      "label": "Area of a sector",
+      "expr": "A = (θ/360) × πr²",
+      "md": "Also A = ½ × l × r."
+    },
+    {
+      "type": "method",
+      "title": "Composite figures",
+      "steps": [
+        "Draw the figure and label every known length with the same unit.",
+        "Cut it into rectangles, triangles, trapezia and sectors (or see it as a big shape minus a hole).",
+        "Find any missing length (Pythagoras, symmetry).",
+        "Calculate each part, then add or subtract.",
+        "For a perimeter, count only the outer boundary.",
+        "State the unit: length for perimeter, square units for area."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Arc and sector",
+      "statement": "A sector of radius 21 cm has an angle of 120°. Take π = 22/7. Find its arc length, area and perimeter.",
+      "steps": [
+        "Fraction of the circle: 120/360 = 1/3.",
+        "Arc = 1/3 × 2 × 22/7 × 21 = 1/3 × 132 = 44 cm.",
+        "Area = 1/3 × 22/7 × 21² = 1/3 × 1386 = 462 cm².",
+        "Perimeter = 44 + 21 + 21 = 86 cm."
+      ],
+      "result": "Arc 44 cm, area 462 cm², perimeter 86 cm."
+    },
+    {
+      "type": "example",
+      "title": "Composite figure",
+      "statement": "A window is a rectangle 14 cm wide and 20 cm high, with a semicircle on the top side. Take π = 22/7. Find its area and perimeter.",
+      "steps": [
+        "Radius of the semicircle: 14 ÷ 2 = 7 cm.",
+        "Area = 14 × 20 + ½ × 22/7 × 7² = 280 + 77 = 357 cm².",
+        "Outer boundary: bottom 14, two sides 20 + 20, semicircular arc 22/7 × 7 = 22.",
+        "Perimeter = 14 + 40 + 22 = 76 cm."
+      ],
+      "result": "Area 357 cm², perimeter 76 cm."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the perimeter of a sector equals its arc length only.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Walk all the way around the slice.",
+        "steps": [
+          "The boundary has the arc and two radii.",
+          "Perimeter = arc + 2r, so the statement is false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which formula gives the area of a trapezium with parallel sides a and b and height h?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "(a + b)h",
+            "whyWrong": "This is twice the area."
+          },
+          {
+            "id": "b",
+            "label": "½(a + b)h"
+          },
+          {
+            "id": "c",
+            "label": "½abh",
+            "whyWrong": "The parallel sides are added, not multiplied."
+          }
+        ],
+        "answer": "b",
+        "hint": "Average of the parallel sides times the height.",
+        "steps": [
+          "Area = ½(a + b)h."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A trapezium has parallel sides 8 cm and 14 cm and height 5 cm. Find its area in cm².",
+        "answer": "55",
+        "hint": "Use ½(a + b)h.",
+        "steps": [
+          "½ × (8 + 14) × 5 = 55 cm²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the area, in cm², of a circle of radius 14 cm. Take π = 22/7.",
+        "answer": "616",
+        "hint": "A = πr².",
+        "steps": [
+          "22/7 × 14 × 14 = 616 cm²."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the diameter 14 cm as r in A = πr².",
+      "why": "The formula needs the radius, which is half the diameter. Using the diameter gives an area four times too big.",
+      "right": "r = 7 cm, so A = 22/7 × 7² = 154 cm²."
+    },
+    {
+      "type": "mistake",
+      "wrong": "1 m² = 100 cm².",
+      "why": "Area scales with the square of the length factor.",
+      "right": "1 m² = 100 cm × 100 cm = 10 000 cm²."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The area of a triangle is 36 cm² and its base is 9 cm. Find the perpendicular height in cm.",
+        "answer": "8",
+        "hint": "Rearrange A = ½bh.",
+        "steps": [
+          "h = 2A/b = 72/9 = 8 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "An arc of a circle of radius 12 cm has length 4π cm. Find the angle at the centre in degrees.",
+        "answer": "60",
+        "hint": "Set (θ/360) × 2π × 12 equal to 4π.",
+        "steps": [
+          "θ/360 × 24π = 4π.",
+          "θ/360 = 1/6, so θ = 60°."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain to a classmate why the formulas for arc length and sector area both contain θ/360.",
+      "model": "A full turn is 360°. A sector of angle θ covers θ out of 360 equal degree-slices of the circle, so it takes the fraction θ/360 of the circle. It therefore has that fraction of the circumference (its arc) and that fraction of the area.",
+      "checklist": [
+        "Mentions that a full circle is 360°",
+        "Calls θ/360 a fraction of the circle",
+        "Applies it to both circumference and area"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fencing a garden",
+      "situation": "A school garden in Dschang is a rectangle 30 m by 14 m with a semicircle attached to one of the 14 m sides, outside the rectangle. Take π = 22/7.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the area of the garden.",
+          "answer": "30 × 14 + ½ × 22/7 × 7² = 420 + 77 = **497 m²**.",
+          "hint": "Rectangle plus semicircle of radius 7 m."
+        },
+        {
+          "prompt": "(b) Find the length of fence needed to go round it.",
+          "answer": "30 + 30 + 14 + (22/7 × 7 = 22) = **96 m**.",
+          "hint": "The shared 14 m side is not on the boundary."
+        },
+        {
+          "prompt": "(c) Fencing costs 1 500 FCFA per metre. Find the total cost.",
+          "answer": "96 × 1 500 = **144 000 FCFA**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Perimeter is a length; area is measured in square units.",
+        "Triangle ½bh or ½ab sin C; trapezium ½(a + b)h.",
+        "Circle: C = 2πr, A = πr².",
+        "Arc and sector take the fraction θ/360 of the circle.",
+        "Sector perimeter = arc + 2r.",
+        "For composite shapes, add or subtract simple parts."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Circumference of a circle",
+          "back": "2πr"
+        },
+        {
+          "front": "Area of a circle",
+          "back": "πr²"
+        },
+        {
+          "front": "Arc length (θ in degrees)",
+          "back": "(θ/360) × 2πr"
+        },
+        {
+          "front": "Sector area",
+          "back": "(θ/360) × πr²"
+        },
+        {
+          "front": "Area of a triangle from two sides and included angle",
+          "back": "½ab sin C"
+        },
+        {
+          "front": "1 m² in cm²",
+          "back": "10 000 cm²"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A rectangle measures 12 cm by 7 cm. Find its perimeter in cm.",
+          "answer": "38",
+          "hint": "2(l + w).",
+          "steps": [
+            "2 × (12 + 7) = 38 cm."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the circumference, in cm, of a circle of radius 3.5 cm. Take π = 22/7.",
+          "answer": "22",
+          "hint": "C = 2πr.",
+          "steps": [
+            "2 × 22/7 × 3.5 = 22 cm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the area, in cm², of a quadrant of radius 14 cm. Take π = 22/7.",
+          "answer": "154",
+          "hint": "A quadrant is a quarter circle.",
+          "steps": [
+            "¼ × 22/7 × 196 = 154 cm²."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Two sides of a triangle are 10 cm and 6 cm and the angle between them is 30°. Find its area in cm².",
+          "answer": "15",
+          "hint": "½ab sin C.",
+          "steps": [
+            "½ × 10 × 6 × 0.5 = 15 cm²."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A square of side 14 cm has the largest possible circle cut out of it. Take π = 22/7. Find the remaining area in cm².",
+          "answer": "42",
+          "hint": "The circle's diameter equals the side.",
+          "steps": [
+            "Square 196, circle 22/7 × 49 = 154.",
+            "196 − 154 = 42 cm²."
+          ]
+        }
+      ]
+    }
+  ]
+}

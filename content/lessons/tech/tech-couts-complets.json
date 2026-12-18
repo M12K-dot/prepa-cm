@@ -1,0 +1,302 @@
+{
+  "slug": "tech-couts-complets",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.COUTS",
+  "title": "Comptabilité analytique : la méthode des coûts complets",
+  "subject": "COMPTA",
+  "exams": ["BAC_TECH"],
+  "level": "Terminale CG",
+  "series": ["CG"],
+  "chapter": "Comptabilité analytique de gestion : coûts complets",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguer charges directes et charges indirectes",
+    "Calculer le coût d'unité d'œuvre d'un centre d'analyse",
+    "Calculer successivement le coût d'achat, le coût de production, le coût de revient et le résultat analytique"
+  ],
+  "competences": [
+    "Déterminer le prix de revient d'un produit fabriqué par une PME camerounaise",
+    "Juger la rentabilité d'un produit à partir de son résultat analytique"
+  ],
+  "prerequisites": ["TE.COMPTA.JOURNAL"],
+  "syllabusRefs": ["TECH.CG.COUTS"],
+  "sources": ["tech-minesec-programmes-stt-cg"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Monsieur Essomba dirige une menuiserie à Douala qui fabrique des chaises en bois. La comptabilité générale lui donne un bénéfice global, mais elle ne répond pas à sa vraie question : **combien me coûte une chaise ?** Sans cette réponse, il ne sait pas si son prix de 35 000 FCFA est rentable.\n\nLa **comptabilité analytique** recalcule les coûts étape par étape, de l'achat du bois à la livraison au client. La méthode des **coûts complets** incorpore toutes les charges, directes et indirectes."
+    },
+    {
+      "type": "definition",
+      "term": "Charges directes et charges indirectes",
+      "md": "- Une **charge directe** se rattache sans calcul intermédiaire à un coût précis : bois acheté pour les chaises, salaire de l'ouvrier pendant ses heures de fabrication (main-d'œuvre directe, MOD).\n- Une **charge indirecte** concerne plusieurs coûts à la fois et doit être **répartie** : loyer de l'atelier, électricité, salaire du chef d'atelier, entretien des machines."
+    },
+    {
+      "type": "explain",
+      "title": "Centres d'analyse et unités d'œuvre",
+      "md": "Les charges indirectes sont regroupées dans des **centres d'analyse** : Administration, Approvisionnement, Production, Distribution…\n\n1. **Répartition primaire** : chaque charge indirecte est ventilée entre les centres selon des clés (pourcentages).\n2. **Répartition secondaire** : les centres auxiliaires (Administration, Entretien) sont vidés dans les centres principaux.\n3. Pour chaque centre principal, on choisit une **unité d'œuvre** (UO) qui mesure son activité : kilogramme acheté, heure de main-d'œuvre, heure-machine, 1 000 FCFA de chiffre d'affaires…\n\n**Coût de l'unité d'œuvre = total du centre / nombre d'unités d'œuvre.**",
+      "simpler": "On met les dépenses communes dans des « paniers » (les centres), puis on facture chaque produit selon ce qu'il a utilisé de chaque panier.",
+      "more": "Quand l'unité d'œuvre est une somme d'argent (par exemple 1 000 FCFA d'achats ou de ventes), on parle plutôt de taux de frais. Le principe reste le même : imputer les charges en proportion de l'activité."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "La cascade des coûts",
+      "md": "1. **Coût d'achat** = prix d'achat + frais d'achat directs + charges indirectes du centre Approvisionnement.\n2. **Coût de production** = coût d'achat des matières consommées + MOD + charges indirectes des centres de production.\n3. **Coût de revient** = coût de production des produits **vendus** + coût de distribution.\n4. **Résultat analytique** = chiffre d'affaires − coût de revient."
+    },
+    {
+      "type": "formula",
+      "label": "Imputation d'un centre à un coût",
+      "expr": "charges imputées = nombre d'UO consommées × coût de l'UO"
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi distinguer produits fabriqués et produits vendus ?",
+      "md": "Le coût de production porte sur **toutes les unités fabriquées** pendant la période. Mais seules les unités **vendues** rapportent un chiffre d'affaires. Les unités non vendues entrent en **stock** de produits finis, évaluées à leur coût de production unitaire ; elles seront comptées dans le coût de revient de la période où elles seront vendues.\n\nDe même, les matières achetées mais non consommées restent en stock de matières, au coût d'achat unitaire.",
+      "simpler": "On ne compare au prix de vente que ce qui a vraiment été vendu ; le reste attend dans le magasin avec son coût.",
+      "more": "Lorsque des stocks existent en début de période à un autre coût, on valorise les sorties au coût moyen unitaire pondéré (CMUP) : (valeur du stock initial + valeur des entrées) / (quantité initiale + quantités entrées)."
+    },
+    {
+      "type": "method",
+      "title": "Calculer un coût de revient par la méthode des coûts complets",
+      "steps": [
+        "Terminer le tableau de répartition et calculer le coût de l'unité d'œuvre de chaque centre principal.",
+        "Calculer le coût d'achat des matières (et le coût unitaire).",
+        "Calculer le coût de production : matières consommées + MOD + centres de production.",
+        "Calculer le coût de revient des produits vendus : coût de production des quantités vendues + distribution.",
+        "Calculer le résultat analytique : chiffre d'affaires − coût de revient, au total et par unité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Coût d'achat du bois",
+      "statement": "En mars, la menuiserie achète 200 planches à 5 000 FCFA l'une. Le centre Approvisionnement totalise 150 000 FCFA ; son unité d'œuvre est la planche achetée. Calcule le coût de l'UO et le coût d'achat d'une planche.",
+      "steps": [
+        "Prix d'achat : 200 × 5 000 = 1 000 000 FCFA.",
+        "Coût de l'UO Approvisionnement : 150 000 / 200 = 750 FCFA par planche.",
+        "Coût d'achat total : 1 000 000 + 200 × 750 = 1 150 000 FCFA.",
+        "Coût d'achat unitaire : 1 150 000 / 200 = 5 750 FCFA."
+      ],
+      "result": "Coût de l'UO : 750 FCFA ; coût d'achat : 1 150 000 FCFA, soit 5 750 FCFA la planche."
+    },
+    {
+      "type": "example",
+      "title": "Coût de production des chaises",
+      "statement": "Les 200 planches sont toutes utilisées pour fabriquer 100 chaises. La MOD représente 300 heures à 1 500 FCFA. Le centre Production totalise 600 000 FCFA ; son UO est l'heure de MOD. Calcule le coût de production d'une chaise.",
+      "steps": [
+        "Matières consommées : 200 × 5 750 = 1 150 000 FCFA.",
+        "MOD : 300 × 1 500 = 450 000 FCFA.",
+        "Coût de l'UO Production : 600 000 / 300 = 2 000 FCFA par heure ; imputation : 300 × 2 000 = 600 000 FCFA.",
+        "Coût de production : 1 150 000 + 450 000 + 600 000 = 2 200 000 FCFA.",
+        "Coût unitaire : 2 200 000 / 100 = 22 000 FCFA par chaise."
+      ],
+      "result": "Coût de production : 2 200 000 FCFA, soit 22 000 FCFA par chaise."
+    },
+    {
+      "type": "example",
+      "title": "Coût de revient et résultat analytique",
+      "statement": "La menuiserie vend 80 chaises à 35 000 FCFA. Le centre Distribution totalise 280 000 FCFA. Calcule le coût de revient et le résultat analytique.",
+      "steps": [
+        "Chiffre d'affaires : 80 × 35 000 = 2 800 000 FCFA.",
+        "Coût de production des chaises vendues : 80 × 22 000 = 1 760 000 FCFA.",
+        "Coût de revient : 1 760 000 + 280 000 = 2 040 000 FCFA, soit 25 500 FCFA par chaise.",
+        "Résultat analytique : 2 800 000 − 2 040 000 = 760 000 FCFA, soit 9 500 FCFA par chaise.",
+        "Les 20 chaises non vendues restent en stock, évaluées à leur coût de production (22 000 FCFA)."
+      ],
+      "result": "Coût de revient : 2 040 000 FCFA ; bénéfice analytique : 760 000 FCFA (9 500 FCFA par chaise).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Laquelle de ces charges est une charge directe pour la fabrication des chaises ?",
+        "choices": [
+          { "id": "a", "label": "Le loyer de l'atelier", "whyWrong": "Le loyer concerne toute l'activité : c'est une charge indirecte." },
+          { "id": "b", "label": "Le salaire de l'ouvrier pour ses heures de fabrication des chaises" },
+          { "id": "c", "label": "La facture d'électricité de l'atelier", "whyWrong": "L'électricité sert à plusieurs fonctions : elle est répartie dans les centres." }
+        ],
+        "answer": "b",
+        "hint": "Une charge directe se rattache au produit sans calcul de répartition.",
+        "steps": ["Les heures de l'ouvrier sur les chaises sont mesurées : c'est de la main-d'œuvre directe."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le coût de revient est égal au coût de production des produits vendus augmenté du coût de distribution.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "Revois la cascade des coûts.",
+        "steps": ["Coût de revient = coût de production des produits vendus + coût de distribution."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Le centre Production d'une boulangerie totalise 480 000 FCFA pour 1 600 heures-machine. Calcule le coût de l'unité d'œuvre, en FCFA.",
+        "answer": "300",
+        "hint": "Total du centre / nombre d'UO.",
+        "steps": ["480 000 / 1 600 = 300 FCFA par heure-machine."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une savonnerie de Douala achète 500 kg d'huile de palme à 800 FCFA le kg. Le centre Approvisionnement lui impute 60 000 FCFA. Calcule le coût d'achat d'un kg, en FCFA.",
+        "answer": "920",
+        "hint": "Coût d'achat = prix d'achat + charges du centre Approvisionnement.",
+        "steps": ["Prix d'achat : 500 × 800 = 400 000.", "Coût d'achat : 400 000 + 60 000 = 460 000.", "Par kg : 460 000 / 500 = 920 FCFA."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Pour fabriquer 400 tables-bancs, un atelier consomme 700 000 FCFA de matières, 200 000 FCFA de MOD et le centre Production lui impute 300 000 FCFA. Calcule le coût de production d'une table-banc, en FCFA.",
+        "answer": "3000",
+        "hint": "Additionne les trois éléments puis divise par la quantité.",
+        "steps": ["Coût de production : 700 000 + 200 000 + 300 000 = 1 200 000.", "Coût unitaire : 1 200 000 / 400 = 3 000 FCFA."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le même atelier vend 150 tables-bancs à 5 000 FCFA l'une. Le coût de distribution s'élève à 75 000 FCFA. Calcule le résultat analytique, en FCFA (coût de production unitaire : 3 000 FCFA).",
+        "answer": "225000",
+        "hint": "Ne prends que le coût de production des unités vendues.",
+        "steps": ["CA : 150 × 5 000 = 750 000.", "Coût de production des vendus : 150 × 3 000 = 450 000.", "Coût de revient : 450 000 + 75 000 = 525 000.", "Résultat : 750 000 − 525 000 = 225 000 FCFA."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le coût de revient avec le coût de production de toutes les unités fabriquées, même celles qui ne sont pas vendues.",
+      "why": "Les unités non vendues restent en stock : leur coût n'est pas encore une charge de la période vendue.",
+      "right": "Coût de revient = coût de production des seules unités vendues + coût de distribution."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Diviser le total d'un centre par le nombre de produits fabriqués au lieu du nombre d'unités d'œuvre.",
+      "why": "Le coût de l'UO mesure le prix d'une unité d'activité du centre (une heure, un kg…), pas le prix d'un produit.",
+      "right": "Coût de l'UO = total du centre / nombre d'UO ; puis imputation = UO consommées × coût de l'UO."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Charges directes : affectées sans calcul ; charges indirectes : réparties dans des centres d'analyse.",
+        "Coût de l'unité d'œuvre = total du centre / nombre d'UO.",
+        "Coût d'achat → coût de production → coût de revient → résultat analytique.",
+        "Le coût de revient ne porte que sur les produits vendus.",
+        "Résultat analytique = chiffre d'affaires − coût de revient."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Charge directe", "back": "Charge affectée à un coût sans calcul intermédiaire (matière, MOD)" },
+        { "front": "Charge indirecte", "back": "Charge commune à plusieurs coûts, répartie dans les centres d'analyse" },
+        { "front": "Coût de l'unité d'œuvre", "back": "Total du centre / nombre d'unités d'œuvre" },
+        { "front": "Coût de production", "back": "Matières consommées + MOD + charges des centres de production" },
+        { "front": "Coût de revient", "back": "Coût de production des produits vendus + coût de distribution" },
+        { "front": "Résultat analytique", "back": "Chiffre d'affaires − coût de revient" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Range dans l'ordre de calcul les étapes de la méthode des coûts complets.",
+          "data": {
+            "items": [
+              { "id": "a", "label": "Coût d'achat" },
+              { "id": "p", "label": "Coût de production" },
+              { "id": "r", "label": "Coût de revient" },
+              { "id": "s", "label": "Résultat analytique" }
+            ]
+          },
+          "answer": "a,p,r,s",
+          "hint": "On suit le chemin du produit : on achète, on fabrique, on vend.",
+          "steps": ["Achat, production, revient (après distribution), puis résultat."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un centre Distribution totalise 250 000 FCFA pour 500 unités d'œuvre. Quel est le coût de l'UO, en FCFA ?",
+          "answer": "500",
+          "hint": "Total / nombre d'UO.",
+          "steps": ["250 000 / 500 = 500 FCFA."]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour un centre Production où travaillent surtout des ouvriers, quelle unité d'œuvre est la plus adaptée ?",
+          "choices": [
+            { "id": "a", "label": "L'heure de main-d'œuvre directe" },
+            { "id": "b", "label": "Le kilogramme de matière achetée", "whyWrong": "Cette unité convient au centre Approvisionnement." },
+            { "id": "c", "label": "1 000 FCFA de chiffre d'affaires", "whyWrong": "Cette unité convient plutôt au centre Distribution." }
+          ],
+          "answer": "a",
+          "hint": "L'UO doit mesurer l'activité réelle du centre.",
+          "steps": ["L'activité d'un atelier manuel se mesure en heures de main-d'œuvre."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un produit est vendu 12 000 FCFA et son coût de revient unitaire est de 9 500 FCFA. Calcule le résultat analytique unitaire, en FCFA.",
+          "answer": "2500",
+          "hint": "Prix de vente − coût de revient.",
+          "steps": ["12 000 − 9 500 = 2 500 FCFA de bénéfice par unité."]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : les charges indirectes sont affectées directement au coût d'un produit, sans passer par les centres d'analyse.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "f",
+          "hint": "Que veut dire « indirecte » ?",
+          "steps": ["Les charges indirectes sont d'abord réparties dans les centres, puis imputées aux coûts grâce aux unités d'œuvre."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une entreprise fabrique 100 unités pour un coût de production total de 2 000 000 FCFA. Elle en vend 90 à 30 000 FCFA. Le coût de distribution vaut 5 % du chiffre d'affaires. Calcule le résultat analytique, en FCFA.",
+          "answer": "765000",
+          "hint": "Coût de production unitaire : 20 000 FCFA ; ne compte que les 90 unités vendues.",
+          "steps": ["CA : 90 × 30 000 = 2 700 000.", "Coût de production des vendus : 90 × 20 000 = 1 800 000.", "Distribution : 5 % × 2 700 000 = 135 000.", "Coût de revient : 1 935 000 ; résultat : 2 700 000 − 1 935 000 = 765 000 FCFA."]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "slug": "concours-sci-agriculture-developpement-rural",
+  "locale": "fr",
+  "topicCode": "CS.CG.AGRICULTURE_CAMEROUN",
+  "title": "Agriculture, développement rural et économie régionale",
+  "subject": "CG",
+  "exams": [
+    "FASA",
+    "ENSAI",
+    "FMSB",
+    "IUT"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Culture générale : agriculture",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Situer les grandes cultures du Cameroun",
+    "Calculer un rendement",
+    "Calculer un revenu agricole"
+  ],
+  "competences": [
+    "Maîtriser : Agriculture, développement rural et économie régionale"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.CG.AGRICULTURE_CAMEROUN"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'agriculture occupe une grande partie de la population. Les concours agronomiques posent des questions de culture générale et de calcul simple. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Zones et cultures",
+      "md": "Le Cameroun compte **cinq zones agroécologiques** : soudano-sahélienne (Nord, Extrême-Nord : coton, mil, sorgho), hautes savanes guinéennes (Adamaoua : élevage), hauts plateaux de l'Ouest (café arabica, maraîchage), zone forestière à pluviométrie monomodale (littoral et Sud-Ouest : banane, hévéa, palmier à huile) et zone forestière à pluviométrie bimodale (Centre, Sud, Est : cacao, manioc). Les **cultures de rente** (cacao, café, coton, banane) sont vendues à l'exportation ; les **cultures vivrières** (manioc, plantain, maïs, arachide) nourrissent la population."
+    },
+    {
+      "type": "explain",
+      "title": "Calculs agricoles",
+      "md": "**Rendement = production / superficie** (en kg/ha ou t/ha). **Revenu brut = production × prix**. **Marge = revenu − charges**. **Taux de perte = quantité perdue / production × 100**. 1 hectare = 10 000 m². Un développement rural réussi demande routes, crédit, formation, intrants et organisation en coopératives."
+    },
+    {
+      "type": "example",
+      "title": "Rendement",
+      "statement": "Un champ de 4 ha produit 12 000 kg de maïs.",
+      "steps": [
+        "12 000/4."
+      ],
+      "result": "Rendement : 3 000 kg/ha."
+    },
+    {
+      "type": "example",
+      "title": "Marge",
+      "statement": "Un planteur récolte 3 000 kg de cacao vendus à 1 200 F/kg ; ses charges sont de 1 000 000 F.",
+      "steps": [
+        "Revenu = 3 000 × 1 200 = 3 600 000.",
+        "Marge = 3 600 000 − 1 000 000."
+      ],
+      "result": "Marge : 2 600 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Rendement (kg/ha) : 12 000 kg sur 4 ha.",
+        "answer": "3000",
+        "tolerance": 0,
+        "hint": "Production/surface.",
+        "steps": [
+          "Production/surface. Résultat : 3000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Production (kg) : 25 ha à 2 500 kg/ha.",
+        "answer": "62500",
+        "tolerance": 0,
+        "hint": "Surface × rendement.",
+        "steps": [
+          "Surface × rendement. Résultat : 62500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Revenu (F) : 3 000 kg à 1 200 F/kg.",
+        "answer": "3600000",
+        "tolerance": 0,
+        "hint": "Production × prix.",
+        "steps": [
+          "Production × prix. Résultat : 3600000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Marge (F) : revenu 3 600 000, charges 1 000 000.",
+        "answer": "2600000",
+        "tolerance": 0,
+        "hint": "Revenu − charges.",
+        "steps": [
+          "Revenu − charges. Résultat : 2600000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Taux de perte (%) : 200 kg perdus sur 2 000 kg.",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "Perte/production.",
+        "steps": [
+          "Perte/production. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre rendement et production.",
+      "why": "La production est une quantité totale ; le rendement la rapporte à la surface.",
+      "right": "Rendement = production/surface."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un planteur de cacao",
+      "situation": "Un planteur cultive 5 ha de cacao ; son rendement est de 600 kg/ha, le prix est de 1 000 F/kg et ses charges sont de 800 000 F.",
+      "tasks": [
+        {
+          "prompt": "Calcule la production.",
+          "points": 2,
+          "hint": "5 × 600.",
+          "answer": "3 000 kg."
+        },
+        {
+          "prompt": "Calcule le revenu.",
+          "points": 2,
+          "hint": "3 000 × 1 000.",
+          "answer": "3 000 000 F."
+        },
+        {
+          "prompt": "Calcule la marge.",
+          "points": 2,
+          "hint": "3 000 000 − 800 000.",
+          "answer": "2 200 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Cinq zones agroécologiques.",
+        "Rente et vivrier.",
+        "Rendement = production/surface.",
+        "Marge = revenu − charges.",
+        "1 ha = 10 000 m²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rendement",
+          "back": "Production/surface."
+        },
+        {
+          "front": "Culture de rente",
+          "back": "Vendue à l'exportation."
+        },
+        {
+          "front": "Culture vivrière",
+          "back": "Pour l'alimentation locale."
+        },
+        {
+          "front": "Marge",
+          "back": "Revenu − charges."
+        },
+        {
+          "front": "1 ha",
+          "back": "10 000 m²."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une culture de rente est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le manioc",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le cacao"
+            },
+            {
+              "id": "c",
+              "label": "le plantain",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Vendue à l'exportation.",
+          "steps": [
+            "La bonne réponse est : le cacao."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le coton est cultivé surtout dans :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le Littoral",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le Sud",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le Nord"
+            }
+          ],
+          "answer": "c",
+          "hint": "Zone soudano-sahélienne.",
+          "steps": [
+            "La bonne réponse est : le Nord."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Nombre de zones agroécologiques :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "Compter.",
+          "steps": [
+            "Compter. Résultat : 5."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Superficie (m²) de 3 ha :",
+          "answer": "30000",
+          "tolerance": 0,
+          "hint": "3 × 10 000.",
+          "steps": [
+            "3 × 10 000. Résultat : 30000."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'élevage est important dans :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le Littoral",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le Sud-Ouest",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'Adamaoua"
+            }
+          ],
+          "answer": "c",
+          "hint": "Hautes savanes.",
+          "steps": [
+            "La bonne réponse est : l'Adamaoua."
+          ]
+        }
+      ]
+    }
+  ]
+}

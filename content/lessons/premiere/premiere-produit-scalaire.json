@@ -1,0 +1,445 @@
+{
+  "slug": "premiere-produit-scalaire",
+  "locale": "fr",
+  "topicCode": "MATH.PROD_SCAL",
+  "title": "Produit scalaire dans le plan et relations métriques",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C"
+  ],
+  "level": "Première",
+  "series": [
+    "C"
+  ],
+  "chapter": "Produit scalaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer un produit scalaire avec les normes et l'angle, avec les coordonnées ou par projection",
+    "Utiliser le produit scalaire pour démontrer une orthogonalité",
+    "Appliquer le théorème d'Al-Kashi et le théorème de la médiane dans un triangle"
+  ],
+  "competences": [
+    "Choisir l'expression du produit scalaire la plus adaptée aux données d'un problème",
+    "Calculer une longueur ou un angle inconnu dans un triangle quelconque"
+  ],
+  "prerequisites": [
+    "MATH.VECT_BARY",
+    "MATH.TRIGO"
+  ],
+  "syllabusRefs": [
+    "CL1.MATH.PROD_SCAL"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur la plage de Limbé, un pêcheur tire sa pirogue avec une corde. La corde est inclinée : une partie de son effort sert à faire avancer la pirogue, une autre partie la soulève inutilement. Combien de son effort est vraiment utile ?\n\nLe **produit scalaire** répond exactement à cette question : il mesure « combien un vecteur va dans la direction d'un autre ». C'est aussi un outil très efficace pour calculer des longueurs, des angles et prouver que deux droites sont perpendiculaires."
+    },
+    {
+      "type": "explain",
+      "title": "L'idée : projeter un vecteur sur un autre",
+      "md": "Soient deux vecteurs non nuls u = AB et v = AC, et H le projeté orthogonal de C sur la droite (AB). Le produit scalaire u·v vaut :\n\n- AB × AH si H est du **même côté** que B par rapport à A ;\n- −AB × AH si H est du **côté opposé**.\n\nDans le triangle rectangle AHC, AH = AC × |cos θ|, où θ est l'angle entre u et v. On obtient la formule u·v = ‖u‖ × ‖v‖ × cos θ.",
+      "simpler": "On écrase v sur la direction de u, comme une ombre à midi. On multiplie la longueur de u par la longueur de cette ombre. Si l'ombre part dans le mauvais sens, le résultat est négatif.",
+      "more": "Le produit scalaire est un **nombre**, pas un vecteur. Son signe indique si l'angle est aigu (positif), droit (nul) ou obtus (négatif)."
+    },
+    {
+      "type": "lab",
+      "title": "Produit scalaire de deux vecteurs",
+      "md": "u = (a, b) et v = (c, d). Le produit scalaire u·v = ac + bd. S'il vaut 0, les vecteurs sont orthogonaux.",
+      "params": [
+        {
+          "name": "a",
+          "label": "uₓ (a)",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 3
+        },
+        {
+          "name": "b",
+          "label": "u_y (b)",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 1
+        },
+        {
+          "name": "c",
+          "label": "vₓ (c)",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 1
+        },
+        {
+          "name": "d",
+          "label": "v_y (d)",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 2
+        }
+      ],
+      "outputs": [
+        {
+          "label": "u·v = ac + bd",
+          "expr": "a*c+b*d",
+          "digits": 2
+        },
+        {
+          "label": "‖u‖ = √(a² + b²)",
+          "expr": "sqrt(a^2+b^2)",
+          "digits": 2
+        },
+        {
+          "label": "‖v‖ = √(c² + d²)",
+          "expr": "sqrt(c^2+d^2)",
+          "digits": 2
+        }
+      ],
+      "caption": "u·v = 0 ⇔ u ⊥ v."
+    },
+    {
+      "type": "definition",
+      "term": "Produit scalaire",
+      "md": "Le **produit scalaire** de deux vecteurs u et v est le nombre réel u·v = ‖u‖ × ‖v‖ × cos(u, v). Si l'un des vecteurs est nul, u·v = 0."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 160'><line x1='30' y1='130' x2='230' y2='130' stroke='#475569' stroke-dasharray='3 3'/><line x1='40' y1='130' x2='200' y2='130' stroke='#047857' stroke-width='2.5'/><polygon points='200,130 190,125 190,135' fill='#047857'/><line x1='40' y1='130' x2='140' y2='40' stroke='#d97706' stroke-width='2.5'/><polygon points='140,40 128,44 135,52' fill='#d97706'/><line x1='140' y1='40' x2='140' y2='130' stroke='#0f172a' stroke-dasharray='4 3'/><rect x='140' y='120' width='10' height='10' fill='none' stroke='#0f172a'/><text x='28' y='148' font-size='12' fill='#0f172a'>A</text><text x='198' y='148' font-size='12' fill='#0f172a'>B</text><text x='144' y='36' font-size='12' fill='#0f172a'>C</text><text x='136' y='148' font-size='12' fill='#0f172a'>H</text><text x='62' y='122' font-size='12' fill='#0f172a'>θ</text></svg>",
+      "alt": "Vecteurs AB en vert et AC en orange, partant de A ; H est le pied de la perpendiculaire issue de C sur la droite (AB).",
+      "caption": "AB·AC = AB × AH : on projette C en H sur (AB)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Expressions et propriétés du produit scalaire",
+      "md": "Dans un repère orthonormé, si u(x ; y) et v(x' ; y') :\n\n- u·v = xx' + yy'\n- u·u = u² = ‖u‖² = x² + y²\n- u·v = v·u ; u·(v + w) = u·v + u·w ; (ku)·v = k(u·v)\n- (u + v)² = u² + 2u·v + v²\n- **u et v sont orthogonaux ⇔ u·v = 0**"
+    },
+    {
+      "type": "example",
+      "title": "Calcul avec les coordonnées",
+      "statement": "Dans un repère orthonormé, u(3 ; −2) et v(4 ; 5). Calcule u·v. Les vecteurs sont-ils orthogonaux ?",
+      "steps": [
+        "u·v = 3 × 4 + (−2) × 5 = 12 − 10 = 2.",
+        "u·v ≠ 0, donc u et v ne sont pas orthogonaux.",
+        "u·v > 0 : l'angle entre u et v est aigu."
+      ],
+      "result": "u·v = 2 ; les vecteurs ne sont pas orthogonaux."
+    },
+    {
+      "type": "example",
+      "title": "Le travail utile du pêcheur",
+      "statement": "Le pêcheur tire la pirogue avec une force F d'intensité 200 N, inclinée de 60° par rapport au sol. La pirogue avance de 10 m en ligne droite (vecteur déplacement AB). Le travail de la force est W = F·AB. Calcule W.",
+      "steps": [
+        "W = ‖F‖ × AB × cos 60°.",
+        "W = 200 × 10 × 0,5.",
+        "W = 1000."
+      ],
+      "result": "W = 1000 J : seule la moitié de l'effort « tiré sur 10 m » sert à avancer, car cos 60° = 0,5."
+    },
+    {
+      "type": "explain",
+      "title": "Deux théorèmes pour le triangle quelconque",
+      "md": "Dans un triangle ABC, on note a = BC, b = CA, c = AB.\n\nEn écrivant BC = AC − AB et en développant BC² = (AC − AB)², on obtient le **théorème d'Al-Kashi** :\n\na² = b² + c² − 2bc cos Â.\n\nSi Â = 90°, cos Â = 0 et on retrouve Pythagore : Al-Kashi le généralise à tous les triangles.\n\nSi I est le milieu de [AB], pour tout point M, le **théorème de la médiane** affirme : MA² + MB² = 2MI² + AB²/2.",
+      "simpler": "Al-Kashi, c'est Pythagore avec une correction : le terme −2bc cos Â tient compte du fait que l'angle n'est pas droit."
+    },
+    {
+      "type": "formula",
+      "label": "Théorème d'Al-Kashi",
+      "expr": "BC² = AB² + AC² − 2 × AB × AC × cos Â"
+    },
+    {
+      "type": "method",
+      "title": "Choisir la bonne expression du produit scalaire",
+      "steps": [
+        "Si on connaît les coordonnées : u·v = xx' + yy'.",
+        "Si on connaît les longueurs et l'angle : u·v = ‖u‖ × ‖v‖ × cos θ.",
+        "Si une projection orthogonale apparaît sur la figure : AB·AC = AB·AH.",
+        "Pour prouver une perpendicularité : montrer que le produit scalaire est nul.",
+        "Pour une longueur dans un triangle quelconque : Al-Kashi."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Distance entre deux villages",
+      "statement": "Depuis le carrefour A, une route mène au village B (5 km) et une autre au village C (8 km). Les deux routes font un angle de 60°. Quelle est la distance à vol d'oiseau BC ?",
+      "steps": [
+        "Al-Kashi : BC² = AB² + AC² − 2 × AB × AC × cos 60°.",
+        "BC² = 25 + 64 − 2 × 5 × 8 × 0,5 = 89 − 40 = 49.",
+        "BC = √49 = 7."
+      ],
+      "result": "BC = 7 km.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Deux vecteurs non nuls u et v vérifient u·v = 0. Que peut-on conclure ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "u et v sont colinéaires",
+            "whyWrong": "Pour des vecteurs colinéaires non nuls, cos θ = ±1 et le produit scalaire n'est pas nul."
+          },
+          {
+            "id": "b",
+            "label": "u et v sont orthogonaux"
+          },
+          {
+            "id": "c",
+            "label": "u et v ont la même norme",
+            "whyWrong": "La nullité du produit scalaire ne dit rien sur les normes."
+          }
+        ],
+        "answer": "b",
+        "hint": "cos 90° = 0.",
+        "steps": [
+          "u·v = ‖u‖ × ‖v‖ × cos θ avec ‖u‖ ≠ 0 et ‖v‖ ≠ 0.",
+          "u·v = 0 impose cos θ = 0, donc θ = 90° : u et v sont orthogonaux."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si l'angle entre u et v est obtus (entre 90° et 180°), alors u·v < 0.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Quel est le signe du cosinus d'un angle obtus ?",
+        "steps": [
+          "Pour 90° < θ ≤ 180°, cos θ < 0.",
+          "Les normes étant positives, u·v = ‖u‖ × ‖v‖ × cos θ < 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Dans un repère orthonormé, u(2 ; 5) et v(−3 ; 4). Calcule u·v.",
+        "answer": "14",
+        "hint": "u·v = xx' + yy'.",
+        "steps": [
+          "u·v = 2 × (−3) + 5 × 4 = −6 + 20 = 14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "‖u‖ = 4, ‖v‖ = 3 et l'angle entre u et v vaut 60°. Calcule u·v.",
+        "answer": "6",
+        "hint": "cos 60° = 1/2.",
+        "steps": [
+          "u·v = 4 × 3 × cos 60° = 12 × 0,5 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Trouve le réel m pour que les vecteurs u(m ; 3) et v(2 ; −4) soient orthogonaux.",
+        "answer": "6",
+        "hint": "Écris u·v = 0.",
+        "steps": [
+          "u·v = 2m + 3 × (−4) = 2m − 12.",
+          "2m − 12 = 0 ⇔ m = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Dans un triangle ABC, AB = 3 cm, AC = 5 cm et l'angle Â mesure 120°. Calcule BC en cm.",
+        "answer": "7",
+        "hint": "cos 120° = −1/2 : attention au signe.",
+        "steps": [
+          "BC² = 9 + 25 − 2 × 3 × 5 × cos 120°.",
+          "BC² = 34 − 30 × (−0,5) = 34 + 15 = 49.",
+          "BC = 7 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "u(2 ; 3) et v(4 ; 1) : u·v = (2 × 3) + (4 × 1) = 10.",
+      "why": "On a multiplié les coordonnées d'un même vecteur entre elles. Il faut multiplier les abscisses entre elles et les ordonnées entre elles.",
+      "right": "u·v = 2 × 4 + 3 × 1 = 11."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Avec Â = 120°, écrire BC² = AB² + AC² − 2 × AB × AC × 0,5.",
+      "why": "cos 120° vaut −0,5 et non 0,5. Pour un angle obtus, le terme −2bc cos Â devient positif : BC est plus long que dans le cas d'un angle aigu.",
+      "right": "BC² = AB² + AC² + AB × AC lorsque Â = 120°."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "u·v = ‖u‖ × ‖v‖ × cos θ = xx' + yy' (repère orthonormé).",
+        "AB·AC = AB·AH, où H est le projeté orthogonal de C sur (AB).",
+        "u et v orthogonaux ⇔ u·v = 0.",
+        "Al-Kashi : a² = b² + c² − 2bc cos Â.",
+        "Médiane : MA² + MB² = 2MI² + AB²/2, avec I milieu de [AB]."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Expression analytique de u·v",
+          "back": "xx' + yy' (repère orthonormé)"
+        },
+        {
+          "front": "Condition d'orthogonalité",
+          "back": "u·v = 0"
+        },
+        {
+          "front": "Norme de u(x ; y)",
+          "back": "‖u‖ = √(x² + y²)"
+        },
+        {
+          "front": "Théorème d'Al-Kashi",
+          "back": "a² = b² + c² − 2bc cos Â"
+        },
+        {
+          "front": "Théorème de la médiane",
+          "back": "MA² + MB² = 2MI² + AB²/2"
+        },
+        {
+          "front": "Signe de u·v si l'angle est aigu",
+          "back": "Positif"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule la norme du vecteur u(6 ; 8) dans un repère orthonormé.",
+          "answer": "10",
+          "hint": "‖u‖ = √(x² + y²).",
+          "steps": [
+            "‖u‖ = √(36 + 64) = √100 = 10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : pour tous vecteurs u et v, (u + v)² = u² + 2u·v + v².",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Développe avec la distributivité du produit scalaire.",
+          "steps": [
+            "(u + v)·(u + v) = u·u + u·v + v·u + v·v.",
+            "Comme u·v = v·u, on obtient u² + 2u·v + v²."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "u(1 ; 0) et v(1 ; 1). Calcule cos θ, où θ est l'angle entre u et v (arrondi au centième).",
+          "answer": "0.71",
+          "tolerance": 0.01,
+          "hint": "cos θ = u·v / (‖u‖ × ‖v‖).",
+          "steps": [
+            "u·v = 1 × 1 + 0 × 1 = 1.",
+            "‖u‖ = 1 et ‖v‖ = √2.",
+            "cos θ = 1/√2 ≈ 0,71 (θ = 45°)."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "ABC est rectangle en A. Que vaut AB·AC ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "AB × AC",
+              "whyWrong": "Ce serait vrai si les vecteurs étaient colinéaires et de même sens."
+            },
+            {
+              "id": "b",
+              "label": "0"
+            },
+            {
+              "id": "c",
+              "label": "BC²",
+              "whyWrong": "BC² = AB² + AC² par Pythagore, ce n'est pas le produit scalaire."
+            }
+          ],
+          "answer": "b",
+          "hint": "Les vecteurs AB et AC sont perpendiculaires.",
+          "steps": [
+            "L'angle en A est droit, cos 90° = 0.",
+            "Donc AB·AC = 0."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "AB = 6 et I est le milieu de [AB]. Un point M vérifie MI = 4. Calcule MA² + MB².",
+          "answer": "50",
+          "hint": "Théorème de la médiane.",
+          "steps": [
+            "MA² + MB² = 2MI² + AB²/2.",
+            "= 2 × 16 + 36/2 = 32 + 18 = 50."
+          ]
+        }
+      ]
+    }
+  ]
+}

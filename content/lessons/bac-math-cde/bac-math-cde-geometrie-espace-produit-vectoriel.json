@@ -1,0 +1,386 @@
+{
+  "slug": "bac-math-cde-geometrie-espace-produit-vectoriel",
+  "locale": "fr",
+  "topicCode": "FM.ESPACE_TLE",
+  "title": "Géométrie analytique de l'espace et produit vectoriel",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Géométrie de l'espace",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer produit scalaire et produit vectoriel en repère orthonormé direct",
+    "Établir l'équation d'un plan et la représentation paramétrique d'une droite",
+    "Calculer des distances et des aires"
+  ],
+  "competences": [
+    "Étudier les positions relatives de droites et de plans"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.GEO.3"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour poser un panneau solaire sur le toit d'une case à Maroua, il faut connaître l'orientation exacte du toit : c'est un **plan**, repéré par un **vecteur normal**. Le **produit vectoriel** fabrique ce vecteur à partir de deux arêtes du toit.\n\nDans toute la leçon, le repère (O ; i, j, k) est **orthonormé direct**."
+    },
+    {
+      "type": "explain",
+      "title": "Produit scalaire",
+      "md": "Pour u(x ; y ; z) et v(x' ; y' ; z') : **u·v = xx' + yy' + zz'** et ‖u‖ = √(x² + y² + z²).\n\nu·v = ‖u‖ × ‖v‖ × cos(u, v). Ainsi **u ⊥ v si et seulement si u·v = 0**.",
+      "simpler": "On multiplie les coordonnées deux à deux et on additionne ; zéro veut dire angle droit."
+    },
+    {
+      "type": "definition",
+      "term": "Produit vectoriel",
+      "md": "u ∧ v est le vecteur nul si u et v sont colinéaires. Sinon il est **orthogonal à u et à v**, le triplet (u, v, u ∧ v) est direct, et sa norme vaut ‖u‖ × ‖v‖ × |sin(u, v)|."
+    },
+    {
+      "type": "formula",
+      "label": "Coordonnées du produit vectoriel",
+      "expr": "u ∧ v = (yz' − zy' ; zx' − xz' ; xy' − yx')",
+      "md": "Attention : v ∧ u = −(u ∧ v)."
+    },
+    {
+      "type": "formula",
+      "label": "Aire et volume",
+      "expr": "aire(ABC) = ½ ‖AB ∧ AC‖ ; volume(ABCD) = (1/6) |(AB ∧ AC)·AD|",
+      "md": "‖AB ∧ AC‖ est l'aire du parallélogramme construit sur AB et AC."
+    },
+    {
+      "type": "explain",
+      "title": "Plans et droites",
+      "md": "**Plan** passant par A, de vecteur normal n(a ; b ; c) : M ∈ P si et seulement si AM·n = 0, d'où **ax + by + cz + d = 0**.\n\n**Droite** passant par A(x_A ; y_A ; z_A), de vecteur directeur u(α ; β ; γ) : x = x_A + αt, y = y_A + βt, z = z_A + γt, t ∈ ℝ.",
+      "simpler": "Un plan se donne par un point et la direction qui le « pique » à angle droit ; une droite par un point et sa direction.",
+      "more": "Droite et plan sont parallèles si u·n = 0 ; sinon ils se coupent en un seul point."
+    },
+    {
+      "type": "formula",
+      "label": "Distances",
+      "expr": "d(M, P) = |ax_M + by_M + cz_M + d| / √(a² + b² + c²) ; d(M, (AB)) = ‖AM ∧ AB‖ / ‖AB‖"
+    },
+    {
+      "type": "method",
+      "title": "Équation du plan (ABC)",
+      "steps": [
+        "Calculer les vecteurs AB et AC.",
+        "Calculer n = AB ∧ AC ; si n = 0, les points sont alignés et ne définissent pas un plan.",
+        "Écrire ax + by + cz + d = 0 avec les coordonnées de n.",
+        "Trouver d avec les coordonnées de A.",
+        "Vérifier avec B et C."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Plan passant par trois points",
+      "statement": "A(1 ; 0 ; 0), B(0 ; 2 ; 0), C(0 ; 0 ; 3). Détermine le plan (ABC) et l'aire du triangle.",
+      "steps": [
+        "AB(−1 ; 2 ; 0), AC(−1 ; 0 ; 3).",
+        "AB ∧ AC = (2×3 − 0×0 ; 0×(−1) − (−1)×3 ; (−1)×0 − 2×(−1)) = (6 ; 3 ; 2).",
+        "6x + 3y + 2z + d = 0 ; avec A : d = −6.",
+        "‖AB ∧ AC‖ = √(36 + 9 + 4) = 7."
+      ],
+      "result": "(ABC) : 6x + 3y + 2z − 6 = 0 ; aire = 3,5."
+    },
+    {
+      "type": "example",
+      "title": "Intersection droite-plan",
+      "statement": "Droite : x = 1 + t, y = 2t, z = 3 − t. Plan : x + y + z − 8 = 0. Trouve le point d'intersection.",
+      "steps": [
+        "Substituer : (1 + t) + 2t + (3 − t) − 8 = 0.",
+        "2t − 4 = 0 donc t = 2.",
+        "Coordonnées : (3 ; 4 ; 1)."
+      ],
+      "result": "La droite coupe le plan en I(3 ; 4 ; 1)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "u ∧ v est un vecteur :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "orthogonal à u et à v"
+          },
+          {
+            "id": "b",
+            "label": "parallèle à u",
+            "whyWrong": "C'est l'inverse : il est orthogonal."
+          },
+          {
+            "id": "c",
+            "label": "égal à v ∧ u",
+            "whyWrong": "Il est opposé à v ∧ u."
+          }
+        ],
+        "answer": "a",
+        "hint": "Définition.",
+        "steps": [
+          "u ∧ v est orthogonal aux deux vecteurs."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "u(1 ; 2 ; 3) et v(4 ; −5 ; 2). Calcule u·v.",
+        "answer": "0",
+        "hint": "xx' + yy' + zz'.",
+        "steps": [
+          "4 − 10 + 6 = 0 : les vecteurs sont orthogonaux."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Distance du point O au plan 2x − y + 2z − 9 = 0 ?",
+        "answer": "3",
+        "hint": "|d|/‖n‖.",
+        "steps": [
+          "9 / √(4 + 1 + 4) = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "u(1 ; 1 ; 0) et v(0 ; 1 ; 1). Quelle est la deuxième coordonnée de u ∧ v ?",
+        "answer": "-1",
+        "hint": "zx' − xz'.",
+        "steps": [
+          "0×0 − 1×1 = −1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A(0;0;0), B(2;0;0), C(0;3;0), D(0;0;4). Volume du tétraèdre ABCD ?",
+        "answer": "4",
+        "hint": "(1/6)|(AB ∧ AC)·AD|.",
+        "steps": [
+          "AB ∧ AC = (0 ; 0 ; 6) ; ·AD = 24.",
+          "24/6 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : v ∧ u = u ∧ v.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Pense à l'orientation.",
+        "steps": [
+          "Le produit vectoriel est antisymétrique : v ∧ u = −u ∧ v."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire la 2e coordonnée de u ∧ v comme xz' − zx'",
+      "why": "Le signe de la composante du milieu est inversé.",
+      "right": "2e coordonnée : zx' − xz'. Vérifier que le résultat est orthogonal à u et v."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre un vecteur directeur du plan comme vecteur normal",
+      "why": "(a ; b ; c) dans l'équation est orthogonal au plan.",
+      "right": "Le normal s'obtient par n = AB ∧ AC."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi n = AB ∧ AC permet d'écrire l'équation du plan (ABC).",
+      "model": "n est orthogonal à AB et AC, donc à toutes les directions du plan. Un point M est dans le plan exactement quand AM est orthogonal à n, soit AM·n = 0. En développant on obtient ax + by + cz + d = 0.",
+      "checklist": [
+        "n orthogonal aux deux vecteurs",
+        "AM·n = 0",
+        "Coefficients = coordonnées de n",
+        "Points non alignés"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Toit d'un hangar",
+      "situation": "Un pan de toit passe par A(0;0;3), B(4;0;3), C(0;3;4). Unités en mètres.",
+      "tasks": [
+        {
+          "prompt": "Calculer AB ∧ AC.",
+          "points": 2,
+          "hint": "AB(4;0;0), AC(0;3;1).",
+          "answer": "AB ∧ AC = (0 ; −4 ; 12)."
+        },
+        {
+          "prompt": "Donner une équation du plan.",
+          "points": 2,
+          "hint": "Simplifie le vecteur normal.",
+          "answer": "n' = (0 ; −1 ; 3) : −y + 3z − 9 = 0."
+        },
+        {
+          "prompt": "Calculer l'aire du triangle ABC.",
+          "points": 2,
+          "hint": "Demi-norme.",
+          "answer": "½√(16 + 144) = 2√10 ≈ 6,32 m²."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "u·v = xx' + yy' + zz' ; nul si orthogonaux.",
+        "u ∧ v = (yz' − zy' ; zx' − xz' ; xy' − yx').",
+        "u ∧ v = 0 si et seulement si u, v colinéaires.",
+        "Plan : ax + by + cz + d = 0 avec n(a ; b ; c) normal.",
+        "aire(ABC) = ½‖AB ∧ AC‖.",
+        "d(M, P) = |ax + by + cz + d|/‖n‖."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "u ∧ v en coordonnées",
+          "back": "(yz' − zy' ; zx' − xz' ; xy' − yx')"
+        },
+        {
+          "front": "Aire du triangle ABC",
+          "back": "½ ‖AB ∧ AC‖"
+        },
+        {
+          "front": "Distance point-plan",
+          "back": "|ax + by + cz + d| / √(a² + b² + c²)"
+        },
+        {
+          "front": "u ∧ v = 0",
+          "back": "u et v colinéaires"
+        },
+        {
+          "front": "Vecteur normal au plan ax + by + cz + d = 0",
+          "back": "(a ; b ; c)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Norme de u(2 ; 3 ; 6) ?",
+          "answer": "7",
+          "hint": "Racine de la somme des carrés.",
+          "steps": [
+            "√49 = 7."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Pour quel m les vecteurs (1 ; m ; 2) et (3 ; 1 ; −2) sont-ils orthogonaux ?",
+          "answer": "1",
+          "hint": "Produit scalaire nul.",
+          "steps": [
+            "3 + m − 4 = 0, m = 1."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "i ∧ j = k. Quelle est la 3e coordonnée de j ∧ i ?",
+          "answer": "-1",
+          "hint": "Antisymétrie.",
+          "steps": [
+            "j ∧ i = −k."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Aire du parallélogramme construit sur u(3;0;0) et v(1;2;0) ?",
+          "answer": "6",
+          "hint": "‖u ∧ v‖.",
+          "steps": [
+            "u ∧ v = (0;0;6)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la droite de vecteur directeur (1;1;−2) est parallèle au plan x + y + z = 1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Calcule u·n.",
+          "steps": [
+            "1 + 1 − 2 = 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

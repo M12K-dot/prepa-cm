@@ -1,0 +1,372 @@
+{
+  "slug": "gce-o-cs-logic-gates",
+  "locale": "en",
+  "topicCode": "GO.CS.LOGIC",
+  "title": "Logic gates and truth tables",
+  "subject": "INFO",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Logic and algorithms",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe the NOT, AND, OR, NAND, NOR and XOR gates",
+    "Complete truth tables for single gates and simple circuits",
+    "Write and evaluate a Boolean expression for a circuit"
+  ],
+  "competences": [
+    "Build a truth table with all 2ⁿ input combinations",
+    "Translate a sentence into a logic expression"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.CS.LOG.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A school alarm in Ngaoundéré rings when the door is opened **and** the system is armed, or when the panic button is pressed. Such decisions are built from **logic gates**, the switches inside every processor."
+    },
+    {
+      "type": "definition",
+      "term": "Logic gate and truth table",
+      "md": "A **logic gate** takes one or more binary inputs (0 or 1) and gives one binary output. A **truth table** lists every combination of inputs with the resulting output. With n inputs there are **2ⁿ rows**."
+    },
+    {
+      "type": "explain",
+      "title": "The basic gates",
+      "md": "- **NOT** (inverter): output is the opposite of the input.\n- **AND**: output 1 only when **all** inputs are 1.\n- **OR**: output 1 when **at least one** input is 1.\n- **NAND**: NOT AND: output 0 only when all inputs are 1.\n- **NOR**: NOT OR: output 1 only when all inputs are 0.\n- **XOR**: output 1 when the inputs are **different**.",
+      "simpler": "AND is strict (everyone must agree). OR is relaxed (one is enough)."
+    },
+    {
+      "type": "explain",
+      "title": "Truth tables for two inputs",
+      "md": "For inputs A, B in the order 00, 01, 10, 11:\n\n- AND: 0, 0, 0, 1\n- OR: 0, 1, 1, 1\n- NAND: 1, 1, 1, 0\n- NOR: 1, 0, 0, 0\n- XOR: 0, 1, 1, 0\n\nNOT: input 0 gives 1; input 1 gives 0."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Boolean notation",
+      "md": "AND is written A . B, OR is A + B, NOT is Ā (or NOT A). Use brackets to show the order: evaluate NOT first, then AND, then OR."
+    },
+    {
+      "type": "method",
+      "title": "Truth table of a circuit",
+      "steps": [
+        "List all 2ⁿ input combinations in counting order.",
+        "Add a column for each intermediate gate output.",
+        "Fill each column from the gate's rule.",
+        "The last column is the output.",
+        "Check the count of rows."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Alarm circuit",
+      "statement": "Q = (A AND B) OR C. Find Q for A = 1, B = 0, C = 1.",
+      "steps": [
+        "A AND B = 1 AND 0 = 0.",
+        "0 OR C = 0 OR 1 = 1."
+      ],
+      "result": "Q = 1."
+    },
+    {
+      "type": "example",
+      "title": "Truth table",
+      "statement": "Complete the truth table of Q = NOT(A AND B).",
+      "steps": [
+        "A, B = 00: A AND B = 0, so Q = 1.",
+        "01: 0, so Q = 1.",
+        "10: 0, so Q = 1.",
+        "11: 1, so Q = 0.",
+        "This is the NAND gate."
+      ],
+      "result": "Q = 1, 1, 1, 0."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the output of an AND gate is 1 when only one input is 1.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "AND needs all inputs 1.",
+        "steps": [
+          "Both inputs must be 1: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which gate gives output 1 only when its inputs are different?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "OR",
+            "whyWrong": "OR is also 1 when both inputs are 1."
+          },
+          {
+            "id": "b",
+            "label": "NAND",
+            "whyWrong": "NAND is 1 for 00."
+          },
+          {
+            "id": "c",
+            "label": "XOR"
+          }
+        ],
+        "answer": "c",
+        "hint": "Exclusive OR.",
+        "steps": [
+          "XOR is 1 for 01 and 10 only."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many rows has the truth table of a circuit with 3 inputs?",
+        "answer": "8",
+        "hint": "2ⁿ.",
+        "steps": [
+          "2³ = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A = 1, B = 1. Find the output of a NOR gate.",
+        "answer": "0",
+        "hint": "NOR is NOT OR.",
+        "steps": [
+          "A OR B = 1, so NOR = 0."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The output of NAND is 1 only when both inputs are 1.",
+      "why": "That describes AND. NAND is the opposite of AND.",
+      "right": "NAND is 0 only when both inputs are 1."
+    },
+    {
+      "type": "mistake",
+      "wrong": "A truth table for 3 inputs needs 6 rows.",
+      "why": "Each input doubles the number of combinations.",
+      "right": "2³ = 8 rows."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find Q = NOT A OR B for A = 1, B = 0. NOT is applied to A only.",
+        "answer": "0",
+        "hint": "NOT A first.",
+        "steps": [
+          "NOT 1 = 0.",
+          "0 OR 0 = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "In the truth table of Q = (A OR B) AND NOT(A AND B), how many rows give Q = 1?",
+        "answer": "2",
+        "hint": "This is XOR.",
+        "steps": [
+          "For 00: 0. For 01 and 10: 1. For 11: 0.",
+          "Two rows."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between an AND gate and an OR gate using the alarm example.",
+      "model": "With AND, the alarm rings only if the door is open and the system is armed: every condition must be true. With OR, it rings if the door is open or the button is pressed: one true condition is enough.",
+      "checklist": [
+        "States AND needs all inputs",
+        "States OR needs at least one",
+        "Uses an everyday example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Safe door lock",
+      "situation": "A safe opens (Q = 1) only if the key is turned (K) AND either the code is correct (C) or the manager's card is used (M).",
+      "tasks": [
+        {
+          "prompt": "(a) Write the Boolean expression.",
+          "answer": "**Q = K AND (C OR M)**."
+        },
+        {
+          "prompt": "(b) Find Q for K = 1, C = 0, M = 1.",
+          "answer": "C OR M = 1; K AND 1 = **1**: the safe opens."
+        },
+        {
+          "prompt": "(c) How many rows has the truth table?",
+          "answer": "Three inputs: 2³ = **8 rows**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Logic gates work on binary values 0 and 1.",
+        "n inputs give 2ⁿ rows in a truth table.",
+        "AND needs all inputs 1; OR needs at least one.",
+        "NAND and NOR are the opposites of AND and OR.",
+        "XOR is 1 when the inputs differ.",
+        "Evaluate NOT, then AND, then OR."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "AND output",
+          "back": "1 only when all inputs are 1"
+        },
+        {
+          "front": "OR output",
+          "back": "1 when at least one input is 1"
+        },
+        {
+          "front": "NOT",
+          "back": "Reverses the input"
+        },
+        {
+          "front": "NAND",
+          "back": "0 only when all inputs are 1"
+        },
+        {
+          "front": "XOR",
+          "back": "1 when inputs differ"
+        },
+        {
+          "front": "Rows for n inputs",
+          "back": "2ⁿ"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "NOT gate with input 1. Find the output.",
+          "answer": "0",
+          "hint": "It reverses.",
+          "steps": [
+            "NOT 1 = 0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which gate has the truth table 0, 1, 1, 1 for inputs 00, 01, 10, 11?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "AND",
+              "whyWrong": "AND gives 0, 0, 0, 1."
+            },
+            {
+              "id": "b",
+              "label": "OR"
+            },
+            {
+              "id": "c",
+              "label": "XOR",
+              "whyWrong": "XOR gives 0, 1, 1, 0."
+            }
+          ],
+          "answer": "b",
+          "hint": "At least one is 1.",
+          "steps": [
+            "The output is 1 unless both inputs are 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An AND gate has inputs 1 and 0. Find the output.",
+          "answer": "0",
+          "hint": "Both must be 1.",
+          "steps": [
+            "1 AND 0 = 0."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find Q = (A AND B) OR C for A = 0, B = 1, C = 0.",
+          "answer": "0",
+          "hint": "Evaluate the bracket first.",
+          "steps": [
+            "0 AND 1 = 0; 0 OR 0 = 0."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "How many rows of the truth table of Q = NOT(A OR B) have Q = 1?",
+          "answer": "1",
+          "hint": "This is NOR.",
+          "steps": [
+            "Only A = 0, B = 0 gives 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

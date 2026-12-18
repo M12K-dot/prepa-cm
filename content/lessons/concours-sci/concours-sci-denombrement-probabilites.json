@@ -1,0 +1,391 @@
+{
+  "slug": "concours-sci-denombrement-probabilites",
+  "locale": "fr",
+  "topicCode": "CS.MATH.DENOMBREMENT_PROBA",
+  "title": "Dénombrement et probabilités élémentaires",
+  "subject": "MATH",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Probabilités et dénombrement",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguer permutation, arrangement et combinaison",
+    "Calculer un nombre de cas favorables et possibles",
+    "Calculer une probabilité en situation d'équiprobabilité"
+  ],
+  "competences": [
+    "Dénombrer et calculer une probabilité dans un tirage ou un choix"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.MATH.PROBA"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Combien de codes à 3 chiffres ? Combien de podiums possibles pour 5 coureurs ? Combien de comités de 3 personnes dans une classe de 8 ? Ces questions de **dénombrement** sont la base du calcul des probabilités."
+    },
+    {
+      "type": "definition",
+      "term": "Factorielle",
+      "md": "n! = n × (n − 1) × … × 1, avec 0! = 1. Exemple : 5! = 120."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Les trois cas de base",
+      "md": "- **Permutations** de n objets : n!.\n- **Arrangements** de p objets parmi n (l'ordre compte) : A(n,p) = n!/(n − p)!.\n- **Combinaisons** de p objets parmi n (l'ordre ne compte pas) : C(n,p) = n!/(p!(n − p)!).\n- Avec répétition de p choix parmi n : nᵖ."
+    },
+    {
+      "type": "formula",
+      "label": "Propriétés de C(n,p)",
+      "expr": "C(n,p) = C(n, n - p) ; C(n,0) = 1 ; C(n,1) = n",
+      "md": "Exemple : C(10,8) = C(10,2) = 45."
+    },
+    {
+      "type": "explain",
+      "title": "L'ordre compte-t-il ?",
+      "md": "Pour un podium, la 1re, la 2e et la 3e place sont différentes : l'ordre compte, c'est un **arrangement**. Pour un comité de 3 personnes, seul le groupe compte : c'est une **combinaison**. Se poser cette question est la clé de chaque exercice.",
+      "simpler": "Si changer l'ordre change le résultat, c'est un arrangement."
+    },
+    {
+      "type": "explain",
+      "title": "Probabilité équiprobable",
+      "md": "Quand tous les cas sont également possibles, P(A) = nombre de cas favorables / nombre de cas possibles. On dénombre les deux avec les outils ci-dessus. La probabilité est toujours comprise entre 0 et 1.",
+      "more": "P(non A) = 1 − P(A)."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice de dénombrement",
+      "steps": [
+        "Identifier ce qu'on choisit et si l'ordre compte.",
+        "Choisir : nᵖ, arrangement ou combinaison.",
+        "Calculer les cas favorables et les cas possibles.",
+        "Diviser pour une probabilité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Un podium",
+      "statement": "5 coureurs : combien de podiums possibles ?",
+      "steps": [
+        "L'ordre compte : A(5,3).",
+        "5 × 4 × 3 = 60."
+      ],
+      "result": "60 podiums."
+    },
+    {
+      "type": "example",
+      "title": "Un comité",
+      "statement": "Choisir 3 élèves parmi 8.",
+      "steps": [
+        "L'ordre ne compte pas : C(8,3).",
+        "8 × 7 × 6 / 6 = 56."
+      ],
+      "result": "56 comités."
+    },
+    {
+      "type": "example",
+      "title": "Probabilité",
+      "statement": "Urne : 3 boules rouges et 2 noires. On tire 2 boules en même temps. P(2 rouges) ?",
+      "steps": [
+        "Cas possibles : C(5,2) = 10.",
+        "Cas favorables : C(3,2) = 3.",
+        "3/10 = 0,3."
+      ],
+      "result": "P = 0,3."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Choisir 3 délégués parmi 8 sans ordre : on utilise :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "une combinaison"
+          },
+          {
+            "id": "b",
+            "label": "un arrangement",
+            "whyWrong": "L'ordre ne compte pas."
+          }
+        ],
+        "answer": "a",
+        "hint": "Seul le groupe compte.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "5! = ?",
+        "answer": "120",
+        "tolerance": 0,
+        "hint": "5 × 4 × 3 × 2 × 1.",
+        "steps": [
+          "120."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A(5,3) = ?",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "5 × 4 × 3.",
+        "steps": [
+          "60."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "C(5,2) = ?",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "5 × 4 / 2.",
+        "steps": [
+          "10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Codes à 3 chiffres (0 à 9, répétitions permises) :",
+        "answer": "1000",
+        "tolerance": 0,
+        "hint": "10³.",
+        "steps": [
+          "1 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Anagrammes distincts du mot MAMA :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "4!/(2! × 2!).",
+        "steps": [
+          "24/4 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Urne : 3 rouges, 2 noires. Tirage simultané de 2 boules. P(2 rouges) ?",
+        "answer": "0.3",
+        "tolerance": 0,
+        "hint": "C(3,2)/C(5,2).",
+        "steps": [
+          "3/10 = 0,3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser une combinaison pour un podium.",
+      "why": "Dans un podium, être premier ou troisième n'est pas pareil : l'ordre compte. La combinaison compterait chaque groupe une seule fois et donnerait un résultat trop petit.",
+      "right": "Ordre qui compte : arrangement ; ordre indifférent : combinaison."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade la différence entre arrangement et combinaison.",
+      "model": "Dans un arrangement, l'ordre des éléments compte, par exemple un podium. Dans une combinaison, seul le groupe compte, par exemple un comité. Pour passer d'un arrangement à une combinaison, on divise par p!, le nombre de façons d'ordonner les p éléments.",
+      "checklist": [
+        "Parle de l'ordre",
+        "Donne un exemple de chaque",
+        "Cite la division par p!"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un comité de classe",
+      "situation": "Une classe compte 10 élèves : 6 filles et 4 garçons. On forme un comité de 3 élèves au hasard.",
+      "tasks": [
+        {
+          "prompt": "Combien de comités possibles ?",
+          "points": 2,
+          "hint": "C(10,3).",
+          "answer": "120."
+        },
+        {
+          "prompt": "Combien de comités avec 2 filles et 1 garçon ?",
+          "points": 3,
+          "hint": "C(6,2) × C(4,1).",
+          "answer": "15 × 4 = 60."
+        },
+        {
+          "prompt": "Probabilité d'avoir 2 filles et 1 garçon ?",
+          "points": 3,
+          "hint": "Favorables / possibles.",
+          "answer": "60/120 = 0,5."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Permutations : n!.",
+        "Arrangement : A(n,p) = n!/(n − p)!, l'ordre compte.",
+        "Combinaison : C(n,p), l'ordre ne compte pas.",
+        "Avec répétition : nᵖ.",
+        "P(A) = cas favorables / cas possibles."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "n!",
+          "back": "n × (n − 1) × … × 1."
+        },
+        {
+          "front": "A(n,p)",
+          "back": "n!/(n − p)!."
+        },
+        {
+          "front": "C(n,p)",
+          "back": "n!/(p!(n − p)!)."
+        },
+        {
+          "front": "C(n,p) et C(n, n−p)",
+          "back": "Égaux."
+        },
+        {
+          "front": "Probabilité équiprobable",
+          "back": "Favorables / possibles."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "4! = ?",
+          "answer": "24",
+          "tolerance": 0,
+          "hint": "4 × 3 × 2 × 1.",
+          "steps": [
+            "24."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un podium relève d'un :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "arrangement"
+            },
+            {
+              "id": "b",
+              "label": "combinaison",
+              "whyWrong": "L'ordre compte."
+            }
+          ],
+          "answer": "a",
+          "hint": "L'ordre compte.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "C(6,3) = ?",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "6×5×4/6.",
+          "steps": [
+            "20."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "C(10,8) = ?",
+          "answer": "45",
+          "tolerance": 0,
+          "hint": "C(10,2).",
+          "steps": [
+            "45."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un dé est lancé 2 fois. Nombre total de résultats ?",
+          "answer": "36",
+          "tolerance": 0,
+          "hint": "6².",
+          "steps": [
+            "36."
+          ]
+        }
+      ]
+    }
+  ]
+}

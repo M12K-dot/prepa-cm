@@ -1,0 +1,486 @@
+{
+  "slug": "bac-math-cde-logarithme-neperien",
+  "locale": "fr",
+  "topicCode": "FM.LN",
+  "title": "La fonction logarithme népérien",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Fonction logarithme népérien",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Utiliser les propriétés algébriques de ln pour simplifier et résoudre des équations et inéquations",
+    "Connaître la dérivée, les limites de référence et les croissances comparées de ln",
+    "Dériver une fonction de la forme ln u"
+  ],
+  "competences": [
+    "Déterminer le domaine de validité avant de résoudre une équation avec ln",
+    "Étudier les variations d'une fonction contenant ln"
+  ],
+  "prerequisites": [
+    "MATH.DERIVATION",
+    "MATH.LIMITES"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.LN.1",
+    "BAC-MATH-CDE.LN.2"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une association de Bafoussam place sa caisse à 10 % d'intérêts composés par an. Au bout de n années, le capital est multiplié par 1,1ⁿ. Combien d'années faut-il pour le **doubler** ? Il faut résoudre 1,1ⁿ ≥ 2, où l'inconnue est en exposant. L'outil qui « fait descendre » les exposants, c'est le **logarithme népérien**, noté ln.\n\nCette fonction apparaît dans presque tous les problèmes du BAC C, D, E et TI : études de fonctions, calcul intégral, suites."
+    },
+    {
+      "type": "explain",
+      "title": "Définition et premières valeurs",
+      "md": "La fonction **ln** est l'unique primitive de x ↦ 1/x sur ]0 ; +∞[ qui s'annule en 1. On en tire :\n\n- ln est définie **seulement sur ]0 ; +∞[** ;\n- ln 1 = 0 ;\n- (ln x)' = 1/x > 0 : ln est strictement croissante ;\n- il existe un unique réel, noté **e** (e ≈ 2,718), tel que ln e = 1.\n\nComme ln est strictement croissante : ln a = ln b ⇔ a = b, et ln a < ln b ⇔ a < b (pour a > 0 et b > 0). Le signe : ln x < 0 si 0 < x < 1, ln x > 0 si x > 1.",
+      "simpler": "ln transforme les multiplications en additions. Elle n'accepte que des nombres strictement positifs, vaut 0 en 1 et monte toujours, mais de plus en plus lentement."
+    },
+    {
+      "type": "lab",
+      "title": "Compare ln(x) et a·ln(x) + b",
+      "caption": "ln n'existe que pour x > 0 et ln(1) = 0. Le paramètre a étire la courbe, b la décale vers le haut.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": 0
+        }
+      ],
+      "plot": {
+        "xMin": 0.05,
+        "xMax": 8,
+        "yMin": -5,
+        "yMax": 5,
+        "curves": [
+          {
+            "expr": "ln(x)",
+            "label": "ln(x)"
+          },
+          {
+            "expr": "a*ln(x)+b",
+            "label": "a·ln(x)+b"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Image de 1",
+          "expr": "b",
+          "digits": 2
+        },
+        {
+          "label": "Image de e",
+          "expr": "a+b",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Propriétés algébriques",
+      "md": "Pour a > 0, b > 0 et n entier :\n\n- ln(ab) = ln a + ln b\n- ln(a / b) = ln a − ln b\n- ln(1 / a) = −ln a\n- ln(aⁿ) = n ln a\n- ln(√a) = (1/2) ln a"
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi ln(ab) = ln a + ln b",
+      "md": "Fixons a > 0 et posons g(x) = ln(ax) − ln x sur ]0 ; +∞[. Alors g'(x) = a / (ax) − 1/x = 0, donc g est constante. Or g(1) = ln a − 0 = ln a. Ainsi ln(ax) = ln a + ln x pour tout x > 0 ; avec x = b on obtient ln(ab) = ln a + ln b."
+    },
+    {
+      "type": "explain",
+      "title": "Limites et croissances comparées",
+      "md": "Limites de référence :\n\n- lim (x→+∞) ln x = +∞\n- lim (x→0, x > 0) ln x = −∞ : l'axe des ordonnées est asymptote verticale\n- lim (x→+∞) (ln x) / x = 0\n- lim (x→0, x > 0) x ln x = 0\n- lim (x→0) ln(1 + x) / x = 1\n\nLes deux du milieu disent que **x l'emporte sur ln x** : en +∞, x grandit beaucoup plus vite que ln x.",
+      "simpler": "ln x finit par dépasser n'importe quel nombre, mais très lentement : ln(1 000 000) ne vaut qu'environ 13,8.",
+      "more": "La dernière limite est le nombre dérivé de x ↦ ln(1 + x) en 0, qui vaut 1/(1 + 0) = 1."
+    },
+    {
+      "type": "formula",
+      "label": "Dérivée de ln u",
+      "expr": "(ln u)' = u' / u",
+      "md": "Valable sur tout intervalle où u est dérivable et strictement positive."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une équation avec des logarithmes",
+      "steps": [
+        "Écrire les conditions d'existence : chaque expression sous un ln doit être strictement positive.",
+        "Regrouper avec les propriétés pour obtenir ln A = ln B (ou ln A = k).",
+        "En déduire A = B (ou A = eᵏ) et résoudre.",
+        "Ne garder que les solutions qui respectent les conditions d'existence."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une équation avec domaine",
+      "statement": "Résous ln(x − 1) + ln(x + 1) = ln 3.",
+      "steps": [
+        "Conditions : x − 1 > 0 et x + 1 > 0, soit x > 1.",
+        "ln[(x − 1)(x + 1)] = ln 3, donc x² − 1 = 3.",
+        "x² = 4, d'où x = 2 ou x = −2.",
+        "−2 ne vérifie pas x > 1 : on l'élimine."
+      ],
+      "result": "La seule solution est x = 2."
+    },
+    {
+      "type": "example",
+      "title": "Étudier x − ln x",
+      "statement": "Soit f(x) = x − ln x sur ]0 ; +∞[. Étudie ses variations et déduis-en le signe de f.",
+      "steps": [
+        "f'(x) = 1 − 1/x = (x − 1) / x.",
+        "Sur ]0 ; +∞[, x > 0 : f'(x) a le signe de x − 1.",
+        "f est décroissante sur ]0 ; 1] et croissante sur [1 ; +∞[.",
+        "Son minimum est f(1) = 1 − 0 = 1."
+      ],
+      "result": "Pour tout x > 0, x − ln x ≥ 1 > 0, donc ln x < x."
+    },
+    {
+      "type": "example",
+      "title": "Doubler la caisse de l'association",
+      "statement": "Trouve le plus petit entier n tel que 1,1ⁿ ≥ 2.",
+      "steps": [
+        "ln est croissante : 1,1ⁿ ≥ 2 ⇔ n ln 1,1 ≥ ln 2.",
+        "ln 1,1 > 0, donc n ≥ ln 2 / ln 1,1.",
+        "ln 2 / ln 1,1 ≈ 0,6931 / 0,0953 ≈ 7,27."
+      ],
+      "result": "Il faut 8 années.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "À quoi est égal ln 6 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ln 2 × ln 3",
+            "whyWrong": "ln transforme un produit en somme, pas en produit."
+          },
+          {
+            "id": "b",
+            "label": "ln 2 + ln 3"
+          },
+          {
+            "id": "c",
+            "label": "ln 4 + ln 2",
+            "whyWrong": "ln 4 + ln 2 = ln 8, pas ln 6."
+          }
+        ],
+        "answer": "b",
+        "hint": "6 = 2 × 3.",
+        "steps": [
+          "ln(2 × 3) = ln 2 + ln 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Résous ln(2x − 1) = 0.",
+        "answer": "1",
+        "hint": "ln A = 0 signifie A = 1.",
+        "steps": [
+          "Condition : 2x − 1 > 0, soit x > 1/2.",
+          "2x − 1 = 1, donc x = 1, qui vérifie la condition."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "ln 8 − ln 2 = [1] ln 2.",
+        "answer": "[\"2\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Utilise ln(a / b) puis ln(aⁿ).",
+        "steps": [
+          "ln 8 − ln 2 = ln(8 / 2) = ln 4.",
+          "ln 4 = ln(2²) = 2 ln 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Soit f(x) = ln(x² + 1). Calcule f'(1).",
+        "answer": "1",
+        "hint": "(ln u)' = u'/u avec u(x) = x² + 1.",
+        "steps": [
+          "f'(x) = 2x / (x² + 1).",
+          "f'(1) = 2 / 2 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Quel est le plus petit entier n tel que 2ⁿ ≥ 1000 ?",
+        "answer": "10",
+        "hint": "Applique ln aux deux membres.",
+        "steps": [
+          "2ⁿ ≥ 1000 ⇔ n ln 2 ≥ ln 1000.",
+          "n ≥ ln 1000 / ln 2 ≈ 6,9078 / 0,6931 ≈ 9,97.",
+          "Le plus petit entier est 10 (vérification : 2¹⁰ = 1024 et 2⁹ = 512)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : pour a > 0 et b > 0, ln(a + b) = ln a + ln b.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Teste avec a = b = 1.",
+        "steps": [
+          "Avec a = b = 1 : ln 2 ≈ 0,69 alors que ln 1 + ln 1 = 0.",
+          "La propriété concerne le produit : ln(ab) = ln a + ln b."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "ln(x + 3) = ln x + ln 3",
+      "why": "ln ne transforme pas une somme : c'est le produit qui devient une somme.",
+      "right": "ln(3x) = ln 3 + ln x ; ln(x + 3) ne se décompose pas."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Résoudre ln(x − 1) + ln(x + 1) = ln 3 et garder x = −2",
+      "why": "Pour x = −2, ln(x − 1) = ln(−3) n'existe pas. Les conditions d'existence se posent avant de résoudre.",
+      "right": "On pose x > 1 au départ, puis on élimine x = −2 : la seule solution est 2."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "ln est définie sur ]0 ; +∞[, ln 1 = 0, ln e = 1, (ln x)' = 1/x.",
+        "ln(ab) = ln a + ln b ; ln(a/b) = ln a − ln b ; ln(aⁿ) = n ln a.",
+        "ln a = ln b ⇔ a = b ; ln a < ln b ⇔ a < b.",
+        "Limites : ln x → +∞ en +∞ ; ln x → −∞ en 0⁺ ; (ln x)/x → 0 en +∞ ; x ln x → 0 en 0⁺.",
+        "(ln u)' = u'/u.",
+        "Toujours écrire les conditions d'existence avant de résoudre."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ensemble de définition de ln",
+          "back": "]0 ; +∞["
+        },
+        {
+          "front": "ln(ab)",
+          "back": "ln a + ln b (a > 0, b > 0)"
+        },
+        {
+          "front": "ln(aⁿ)",
+          "back": "n ln a"
+        },
+        {
+          "front": "lim (x→+∞) (ln x)/x",
+          "back": "0"
+        },
+        {
+          "front": "lim (x→0⁺) x ln x",
+          "back": "0"
+        },
+        {
+          "front": "Dérivée de ln u",
+          "back": "u' / u"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule ln(e³).",
+          "answer": "3",
+          "hint": "ln(aⁿ) = n ln a et ln e = 1.",
+          "steps": [
+            "ln(e³) = 3 ln e = 3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Que vaut lim (x→+∞) (ln x) / x ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "+∞",
+              "whyWrong": "x grandit plus vite que ln x : le quotient ne grandit pas."
+            },
+            {
+              "id": "b",
+              "label": "1",
+              "whyWrong": "ln x et x ne sont pas équivalents en +∞."
+            },
+            {
+              "id": "c",
+              "label": "0"
+            }
+          ],
+          "answer": "c",
+          "hint": "Croissances comparées : qui l'emporte entre x et ln x ?",
+          "steps": [
+            "C'est une limite de référence : x l'emporte sur ln x, donc (ln x)/x tend vers 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Résous ln x + ln(x − 3) = ln 4.",
+          "answer": "4",
+          "hint": "Conditions : x > 3. Puis x(x − 3) = 4.",
+          "steps": [
+            "Conditions : x > 0 et x > 3, soit x > 3.",
+            "x(x − 3) = 4 ⇔ x² − 3x − 4 = 0 ⇔ (x − 4)(x + 1) = 0.",
+            "x = 4 ou x = −1 ; seul 4 vérifie x > 3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Pour x > 0, quelles égalités sont vraies ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ln(x²) = 2 ln x"
+            },
+            {
+              "id": "b",
+              "label": "ln(1/x) = −ln x"
+            },
+            {
+              "id": "c",
+              "label": "(ln x)² = 2 ln x",
+              "whyWrong": "(ln x)² est le carré de ln x ; c'est ln(x²) qui vaut 2 ln x."
+            },
+            {
+              "id": "d",
+              "label": "ln(√x) = (1/2) ln x"
+            }
+          ],
+          "answer": "a,b,d",
+          "hint": "Distingue ln(x²) et (ln x)².",
+          "steps": [
+            "ln(x²) = 2 ln x : vrai.",
+            "ln(1/x) = ln 1 − ln x = −ln x : vrai.",
+            "(ln x)² ≠ 2 ln x en général (x = e donne 1 ≠ 2) : faux.",
+            "ln(√x) = ln(x^(1/2)) = (1/2) ln x : vrai."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Soit f(x) = x ln x − x sur ]0 ; +∞[. Calcule f'(e).",
+          "answer": "1",
+          "hint": "Dérivée d'un produit pour x ln x.",
+          "steps": [
+            "(x ln x)' = 1 × ln x + x × 1/x = ln x + 1.",
+            "f'(x) = ln x + 1 − 1 = ln x.",
+            "f'(e) = ln e = 1."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : l'ensemble des solutions de ln(3 − x) ≥ 0 est ]−∞ ; 2].",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Condition : 3 − x > 0. Puis ln A ≥ 0 ⇔ A ≥ 1.",
+          "steps": [
+            "Condition : x < 3.",
+            "ln(3 − x) ≥ 0 ⇔ 3 − x ≥ 1 ⇔ x ≤ 2.",
+            "x ≤ 2 entraîne x < 3 : S = ]−∞ ; 2]."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "slug": "tech-emprunts-indivis-et-annuites",
+  "locale": "fr",
+  "topicCode": "TE.MATH.EMPRUNT",
+  "title": "Emprunts indivis et annuités",
+  "subject": "MATH",
+  "exams": [
+    "BAC_TECH",
+    "CL_TLE",
+    "BTS",
+    "HND"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "F4",
+    "G1"
+  ],
+  "chapter": "Maths : emprunts",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer l'annuité constante",
+    "Construire les premières lignes du tableau",
+    "Contrôler un tableau d'amortissement"
+  ],
+  "competences": [
+    "Maîtriser : Emprunts indivis et annuités"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.EMPRUNT"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un emprunt **indivis** est remboursé à une seule banque par **annuités**. L'annuité est **constante** : la part d'intérêt baisse, la part de capital augmente. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "L'annuité constante",
+      "md": "Pour un emprunt de **V** au taux **i** par période sur **n** périodes : **a = V × i / (1 − (1 + i)⁻ⁿ)**. Exemple : V = 1 000 000 F ; i = 10 % ; n = 2 : 1,1⁻² = 0,826446 ; 1 − 0,826446 = 0,173554 ; a = 100 000/0,173554 ≈ **576 190 F**. La somme des annuités est supérieure à V : la différence est le **coût du crédit**."
+    },
+    {
+      "type": "explain",
+      "title": "Tableau d'amortissement",
+      "md": "Chaque ligne : **intérêt = taux × capital restant dû au début**, **amortissement = annuité − intérêt**, **capital restant = capital précédent − amortissement**. Année 1 : intérêt 100 000 ; amortissement 476 190 ; capital restant 523 810. Année 2 : intérêt 52 381 ; amortissement 523 809 ; capital restant 0. **Contrôle** : la somme des amortissements égale le capital emprunté."
+    },
+    {
+      "type": "example",
+      "title": "Année 1",
+      "statement": "V = 1 000 000 ; i = 10 % ; a ≈ 576 190.",
+      "steps": [
+        "Intérêt = 100 000.",
+        "Amortissement = 576 190 − 100 000."
+      ],
+      "result": "Amortissement 476 190 ; capital restant 523 810."
+    },
+    {
+      "type": "example",
+      "title": "Année 2",
+      "statement": "Capital restant 523 810 ; i = 10 %.",
+      "steps": [
+        "Intérêt = 52 381.",
+        "Amortissement = 576 190 − 52 381."
+      ],
+      "result": "Amortissement 523 809 ; capital restant ≈ 0."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Intérêt année 1 (F) : 10 % de 1 000 000.",
+        "answer": "100000",
+        "tolerance": 0,
+        "hint": "Taux × capital.",
+        "steps": [
+          "Taux × capital. Résultat : 100000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Annuité (F) : V = 1 000 000 ; i = 10 % ; n = 2 (valeur approchée).",
+        "answer": "576190",
+        "tolerance": 0.001,
+        "hint": "V·i/(1 − 1,1⁻²).",
+        "steps": [
+          "V·i/(1 − 1,1⁻²). Résultat : 576190."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Amortissement année 1 (F) : annuité 576 190 − intérêt 100 000 (valeur approchée).",
+        "answer": "476190",
+        "tolerance": 0.001,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 476190."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Capital restant après l'année 1 (F) (valeur approchée) :",
+        "answer": "523810",
+        "tolerance": 0.001,
+        "hint": "1 000 000 − 476 190.",
+        "steps": [
+          "1 000 000 − 476 190. Résultat : 523810."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Intérêt année 2 (F) : 10 % de 523 810 (valeur approchée).",
+        "answer": "52381",
+        "tolerance": 0.001,
+        "hint": "Taux × restant.",
+        "steps": [
+          "Taux × restant. Résultat : 52381."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre annuité et amortissement.",
+      "why": "L'annuité contient les intérêts ; l'amortissement est la part de capital remboursée.",
+      "right": "Annuité = intérêt + amortissement."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un petit prêt",
+      "situation": "Une artisane emprunte 500 000 F à 12 % l'an, remboursés en 2 annuités constantes. 1,12⁻² ≈ 0,797194.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'annuité.",
+          "points": 3,
+          "hint": "500 000 × 0,12/(1 − 0,797194).",
+          "answer": "≈ 295 849 F."
+        },
+        {
+          "prompt": "Calcule l'intérêt de l'année 1.",
+          "points": 1,
+          "hint": "12 % × 500 000.",
+          "answer": "60 000 F."
+        },
+        {
+          "prompt": "Calcule le capital restant après l'année 1.",
+          "points": 3,
+          "hint": "500 000 − (295 849 − 60 000).",
+          "answer": "≈ 264 151 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Formule de l'annuité.",
+        "Intérêt sur capital restant.",
+        "Amortissement = annuité − intérêt.",
+        "Intérêt en baisse.",
+        "Contrôle final."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Annuité constante",
+          "back": "V·i/(1 − (1+i)⁻ⁿ)."
+        },
+        {
+          "front": "Intérêt",
+          "back": "Taux × capital restant."
+        },
+        {
+          "front": "Amortissement",
+          "back": "Annuité − intérêt."
+        },
+        {
+          "front": "Capital restant",
+          "back": "Capital précédent − amortissement."
+        },
+        {
+          "front": "Contrôle",
+          "back": "Σ amortissements = capital."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Somme des deux annuités (F) (valeur approchée) :",
+          "answer": "1152380",
+          "tolerance": 0.001,
+          "hint": "2 × 576 190.",
+          "steps": [
+            "2 × 576 190. Résultat : 1152380."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Coût du crédit (F) : 1 152 380 − 1 000 000 (valeur approchée).",
+          "answer": "152380",
+          "tolerance": 0.001,
+          "hint": "Différence.",
+          "steps": [
+            "Différence. Résultat : 152380."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Dans l'annuité constante, la part d'intérêt :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "augmente",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "diminue avec le temps"
+            },
+            {
+              "id": "c",
+              "label": "reste constante",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Capital restant en baisse.",
+          "steps": [
+            "La bonne réponse est : diminue avec le temps."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le contrôle d'un tableau : la somme des amortissements vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le total des intérêts",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "zéro",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le capital emprunté"
+            }
+          ],
+          "answer": "c",
+          "hint": "Remboursement complet.",
+          "steps": [
+            "La bonne réponse est : le capital emprunté."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'annuité est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "intérêt + amortissement"
+            },
+            {
+              "id": "b",
+              "label": "intérêt − amortissement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "amortissement seul",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Définition.",
+          "steps": [
+            "La bonne réponse est : intérêt + amortissement."
+          ]
+        }
+      ]
+    }
+  ]
+}

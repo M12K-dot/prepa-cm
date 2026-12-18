@@ -1,0 +1,393 @@
+{
+  "slug": "bac-pc-amines-acides-amines",
+  "locale": "fr",
+  "topicCode": "FS.CHI.AMINES_AA",
+  "title": "Amines, acides α-aminés et peptides",
+  "subject": "CHI",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Chimie organique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Reconnaître et nommer les amines et leur classe",
+    "Décrire le caractère basique des amines et le zwitterion des acides α-aminés",
+    "Écrire la formation d'une liaison peptidique"
+  ],
+  "competences": [
+    "Écrire les formes ionisées d'un acide α-aminé selon le pH"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.CHI.T.AMINES"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les protéines du soja, du niébé ou de la viande sont des chaînes d'**acides α-aminés**. La digestion les casse, le corps en refait ses propres protéines. Pour comprendre, il faut connaître la fonction **amine** et la **liaison peptidique**."
+    },
+    {
+      "type": "definition",
+      "term": "Amine",
+      "md": "Composé dérivé de l'ammoniac NH₃ par remplacement d'un ou plusieurs H par des groupes alkyles. **Primaire** R–NH₂, **secondaire** R–NH–R', **tertiaire** NR₃."
+    },
+    {
+      "type": "explain",
+      "title": "Caractère basique",
+      "md": "Le doublet non liant de l'azote capte un proton : R–NH₂ + H₂O ⇌ R–NH₃⁺ + HO⁻.\n\nUne amine est une **base faible** ; le couple est R–NH₃⁺/R–NH₂.",
+      "simpler": "L'azote a un doublet disponible qu'il prête à un proton."
+    },
+    {
+      "type": "definition",
+      "term": "Acide α-aminé",
+      "md": "Molécule portant sur le même carbone (carbone α) un groupe amine –NH₂ et un groupe carboxyle –COOH : **H₂N–CHR–COOH**. Le plus simple : la glycine (R = H)."
+    },
+    {
+      "type": "explain",
+      "title": "Zwitterion et forme selon le pH",
+      "md": "En solution aqueuse, le proton passe du carboxyle à l'amine : **H₃N⁺–CHR–COO⁻** (zwitterion, ion dipolaire). Selon le pH :\n\n- milieu très acide : cation H₃N⁺–CHR–COOH ;\n- milieu intermédiaire : zwitterion ;\n- milieu très basique : anion H₂N–CHR–COO⁻.\n\nLe **pH isoélectrique pHᵢ** est celui où le zwitterion domine : pHᵢ = (pKa₁ + pKa₂)/2.",
+      "simpler": "Un acide aminé est à la fois acide et base : il se charge différemment selon l'acidité du milieu."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Chiralité",
+      "md": "Sauf la glycine, le carbone α est **asymétrique** (4 groupes différents). Les acides α-aminés naturels sont de la série **L**. Un mélange équimolaire des deux énantiomères est racémique."
+    },
+    {
+      "type": "explain",
+      "title": "Liaison peptidique",
+      "md": "Condensation du –COOH d'un acide aminé et du –NH₂ d'un autre, avec élimination d'eau :\n\nH₂N–CHR–COOH + H₂N–CHR'–COOH → H₂N–CHR–CO–NH–CHR'–COOH + H₂O.\n\nLa fonction –CO–NH– est la **liaison peptidique**. n acides aminés forment un peptide en libérant (n − 1) molécules d'eau.",
+      "simpler": "On colle deux acides aminés bout à bout en retirant une molécule d'eau."
+    },
+    {
+      "type": "method",
+      "title": "Écrire un dipeptide",
+      "steps": [
+        "Écrire les deux acides aminés avec leur groupe amine à gauche et carboxyle à droite.",
+        "Choisir celui qui perd son –OH (N-terminal à gauche).",
+        "Éliminer H de l'amine du second et OH du carboxyle du premier.",
+        "Relier C(=O) et N pour obtenir –CO–NH–.",
+        "Nommer : acide aminé N-terminal en premier."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Glycylalanine",
+      "statement": "Écris la formation du dipeptide Gly–Ala. (Ala : R = CH₃)",
+      "steps": [
+        "H₂N–CH₂–COOH + H₂N–CH(CH₃)–COOH → H₂N–CH₂–CO–NH–CH(CH₃)–COOH + H₂O."
+      ],
+      "result": "Gly–Ala, avec une liaison peptidique et une molécule d'eau libérée."
+    },
+    {
+      "type": "example",
+      "title": "pH isoélectrique de la glycine",
+      "statement": "pKa₁ = 2,3 (COOH) et pKa₂ = 9,6 (NH₃⁺). Calcule pHᵢ.",
+      "steps": [
+        "pHᵢ = (2,3 + 9,6)/2 = 5,95."
+      ],
+      "result": "pHᵢ ≈ 6,0."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une amine est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "une base faible"
+          },
+          {
+            "id": "b",
+            "label": "un acide fort",
+            "whyWrong": "Elle capte les protons."
+          },
+          {
+            "id": "c",
+            "label": "un composé neutre sans caractère acido-basique",
+            "whyWrong": "Elle réagit avec l'eau."
+          }
+        ],
+        "answer": "a",
+        "hint": "Doublet de l'azote.",
+        "steps": [
+          "Elle capte H⁺."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien de molécules d'eau libérées pour former un tripeptide ?",
+        "answer": "2",
+        "hint": "n − 1.",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un tétrapeptide contient combien de liaisons peptidiques ?",
+        "answer": "3",
+        "hint": "n − 1.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "pKa₁ = 2,2 et pKa₂ = 9,2. pHᵢ ?",
+        "answer": "5.7",
+        "hint": "Moyenne.",
+        "steps": [
+          "5,7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Masse molaire du dipeptide Gly–Gly (g/mol), avec M(Gly) = 75 ?",
+        "answer": "132",
+        "hint": "2 × 75 − 18.",
+        "steps": [
+          "150 − 18 = 132."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : la glycine possède un carbone asymétrique.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "R = H.",
+        "steps": [
+          "Deux groupes identiques (H, H) : pas de chiralité."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier l'eau libérée",
+      "why": "La formation de la liaison peptidique est une condensation.",
+      "right": "Équation : acide aminé + acide aminé → dipeptide + H₂O."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire le zwitterion avec –NH₂ et –COOH",
+      "why": "Le proton a été transféré.",
+      "right": "Zwitterion : H₃N⁺–CHR–COO⁻."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi un acide aminé est dit amphotère.",
+      "model": "Il porte un groupe carboxyle, acide, et un groupe amine, basique. Il peut donc céder un proton ou en capter un, selon le milieu : il est à la fois acide et base. Le zwitterion illustre cette double nature.",
+      "checklist": [
+        "COOH acide",
+        "NH₂ basique",
+        "Peut céder ou capter H⁺",
+        "Zwitterion"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Digestion des protéines",
+      "situation": "Un peptide de formule Gly–Ala–Gly est hydrolysé complètement. M(Gly) = 75 g/mol, M(Ala) = 89 g/mol, M(H₂O) = 18.",
+      "tasks": [
+        {
+          "prompt": "Combien de molécules d'eau faut-il pour l'hydrolyse complète ?",
+          "points": 1,
+          "hint": "n − 1.",
+          "answer": "2."
+        },
+        {
+          "prompt": "Calculer la masse molaire du tripeptide.",
+          "points": 2,
+          "hint": "Somme moins deux eaux.",
+          "answer": "75 + 89 + 75 − 36 = 203 g/mol."
+        },
+        {
+          "prompt": "Quels produits obtient-on ?",
+          "points": 1,
+          "hint": "Acides aminés.",
+          "answer": "2 Gly et 1 Ala."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Amine : dérivé de NH₃ ; classe primaire, secondaire, tertiaire.",
+        "Amine : base faible, couple R–NH₃⁺/R–NH₂.",
+        "Acide α-aminé : –NH₂ et –COOH sur le carbone α.",
+        "Zwitterion H₃N⁺–CHR–COO⁻ ; pHᵢ = (pKa₁ + pKa₂)/2.",
+        "Liaison peptidique –CO–NH– : condensation, libère H₂O.",
+        "n acides aminés : n − 1 liaisons peptidiques."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Amine primaire",
+          "back": "R–NH₂"
+        },
+        {
+          "front": "Zwitterion",
+          "back": "H₃N⁺–CHR–COO⁻"
+        },
+        {
+          "front": "pH isoélectrique",
+          "back": "(pKa₁ + pKa₂)/2"
+        },
+        {
+          "front": "Liaison peptidique",
+          "back": "–CO–NH–"
+        },
+        {
+          "front": "Acide aminé non chiral",
+          "back": "glycine"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "(CH₃)₂NH est une amine :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "secondaire"
+            },
+            {
+              "id": "b",
+              "label": "primaire",
+              "whyWrong": "Deux groupes alkyles sur N."
+            },
+            {
+              "id": "c",
+              "label": "tertiaire",
+              "whyWrong": "Il faudrait trois groupes."
+            }
+          ],
+          "answer": "a",
+          "hint": "Compte les groupes alkyles.",
+          "steps": [
+            "Secondaire."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un pentapeptide : combien d'eau lors de la formation ?",
+          "answer": "4",
+          "hint": "n − 1.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "M(Ala) = 89. M(Ala–Ala) en g/mol ?",
+          "answer": "160",
+          "hint": "2 × 89 − 18.",
+          "steps": [
+            "160."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : à très bas pH, un acide aminé est sous forme de cation.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Protons en excès.",
+          "steps": [
+            "H₃N⁺–CHR–COOH."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "pKa₁ = 1,8 et pKa₂ = 9,0. pHᵢ ?",
+          "answer": "5.4",
+          "hint": "Moyenne.",
+          "steps": [
+            "5,4."
+          ]
+        }
+      ]
+    }
+  ]
+}

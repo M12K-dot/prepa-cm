@@ -1,0 +1,341 @@
+{
+  "slug": "bts-glt-gestion-stocks",
+  "locale": "fr",
+  "topicCode": "BTS.LOGISTIQUE",
+  "title": "Rotation et stock moyen",
+  "subject": "Logistique",
+  "exams": [
+    "BTS_GLT",
+    "BTS_CI"
+  ],
+  "level": "BTS Gestion logistique et transport",
+  "series": [
+    "GLT"
+  ],
+  "chapter": "Gestion des stocks",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer le stock moyen",
+    "Calculer la rotation des stocks",
+    "Interpréter la couverture de stock"
+  ],
+  "competences": [
+    "Exploiter les indicateurs de gestion de stock",
+    "Diagnostiquer un surstock ou une rupture"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BTS.GLT.STOCK.1",
+    "BTS.GLT.STOCK.2"
+  ],
+  "sources": [
+    "bts-minesup-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un grossiste de Garoua stocke du riz. Trop de stock immobilise de l'argent et risque la péremption ; trop peu, c'est la rupture et le client perdu. Les **indicateurs de stock** aident à trouver le bon équilibre : c'est le cœur du métier en logistique."
+    },
+    {
+      "type": "formula",
+      "label": "Stock moyen",
+      "expr": "SM = (stock_initial + stock_final) / 2",
+      "md": "Moyenne simple sur la période."
+    },
+    {
+      "type": "explain",
+      "title": "Stock moyen",
+      "md": "Le **stock moyen** sur une période : `SM = (stock initial + stock final) / 2`. Il sert de base aux autres indicateurs.",
+      "simpler": "La moyenne entre ce qu'on avait au début et à la fin."
+    },
+    {
+      "type": "explain",
+      "title": "Rotation des stocks",
+      "md": "La **rotation** `R = consommation / stock moyen` indique combien de fois le stock se renouvelle sur la période. Une rotation élevée = stock qui tourne vite = peu d'argent immobilisé.",
+      "more": "La consommation (ou sorties) et le stock moyen doivent être exprimés dans la même unité."
+    },
+    {
+      "type": "explain",
+      "title": "Couverture de stock",
+      "md": "La **couverture** (ou durée de stockage) = durée de la période / rotation. Elle dit combien de temps le stock actuel permet de tenir. Exemple : 360 jours / rotation.",
+      "simpler": "Pendant combien de jours le stock suffit."
+    },
+    {
+      "type": "example",
+      "title": "Stock moyen",
+      "statement": "Stock initial 200 sacs, stock final 100 sacs. Stock moyen ?",
+      "steps": [
+        "SM = (200 + 100) / 2.",
+        "SM = 150."
+      ],
+      "result": "150 sacs."
+    },
+    {
+      "type": "example",
+      "title": "Rotation",
+      "statement": "Consommation annuelle 1 800 sacs, stock moyen 150 sacs. Rotation ?",
+      "steps": [
+        "R = consommation / stock moyen.",
+        "R = 1800 / 150 = 12."
+      ],
+      "result": "R = 12 : le stock tourne 12 fois par an."
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "glt-a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Stock initial 300, stock final 100. Stock moyen ?",
+        "answer": "200",
+        "tolerance": 0.001,
+        "hint": "(SI+SF)/2.",
+        "steps": [
+          "(300+100)/2 = 200.",
+          "SM = 200."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "glt-a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Consommation 1 200, stock moyen 100. Rotation ?",
+        "answer": "12",
+        "tolerance": 0.001,
+        "hint": "conso / SM.",
+        "steps": [
+          "1200/100 = 12.",
+          "R = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "glt-p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Rotation 12, période 360 jours. Couverture (jours) ?",
+        "answer": "30",
+        "tolerance": 0.001,
+        "hint": "période / rotation.",
+        "steps": [
+          "360/12 = 30.",
+          "30 jours."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "glt-p2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Une rotation élevée signifie :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le stock se renouvelle souvent"
+          },
+          {
+            "id": "b",
+            "label": "le stock dort longtemps",
+            "whyWrong": "Ça, c'est une rotation faible."
+          }
+        ],
+        "answer": "a",
+        "hint": "Tourne vite.",
+        "steps": [
+          "Rotation haute = renouvellement fréquent.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "glt-p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Consommation 3 600, SI 250, SF 150. Rotation ? (R = conso / SM)",
+        "answer": "18",
+        "tolerance": 0.001,
+        "hint": "D'abord SM.",
+        "steps": [
+          "SM = (250+150)/2 = 200.",
+          "R = 3600/200 = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "glt-c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le stock moyen se calcule par :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "(stock initial + stock final) / 2"
+          },
+          {
+            "id": "b",
+            "label": "stock initial × stock final",
+            "whyWrong": "Ce n'est pas une moyenne."
+          }
+        ],
+        "answer": "a",
+        "hint": "Moyenne.",
+        "steps": [
+          "Moyenne des deux stocks.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "glt-c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "SI 400, SF 0. Stock moyen ?",
+        "answer": "200",
+        "tolerance": 0.001,
+        "hint": "(400+0)/2.",
+        "steps": [
+          "(400+0)/2 = 200.",
+          "SM = 200."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la rotation avec le stock final au lieu du stock moyen.",
+      "why": "Le stock final est une photo à un instant donné ; il peut être très bas (juste après une vente) ou très haut. La rotation doit se baser sur le stock MOYEN pour refléter la période entière.",
+      "right": "Toujours R = consommation / stock moyen, avec SM = (SI + SF) / 2."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Stock moyen : SM = (stock initial + stock final) / 2.",
+        "Rotation : R = consommation / stock moyen (nombre de renouvellements).",
+        "Couverture : durée de la période / rotation.",
+        "Rotation élevée = stock qui tourne = peu d'argent immobilisé."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Stock moyen",
+          "back": "(stock initial + stock final) / 2."
+        },
+        {
+          "front": "Rotation des stocks",
+          "back": "Consommation / stock moyen."
+        },
+        {
+          "front": "Couverture de stock",
+          "back": "Durée de la période / rotation."
+        },
+        {
+          "front": "Rotation élevée",
+          "back": "Le stock se renouvelle souvent, peu d'immobilisation."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "glt-q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "SI 500, SF 100. Stock moyen ?",
+          "answer": "300",
+          "tolerance": 0.001,
+          "hint": "(SI+SF)/2.",
+          "steps": [
+            "(500+100)/2=300.",
+            "SM=300."
+          ]
+        },
+        {
+          "id": "glt-q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Conso 2 400, SM 200. Rotation ?",
+          "answer": "12",
+          "tolerance": 0.001,
+          "hint": "conso/SM.",
+          "steps": [
+            "2400/200=12.",
+            "R=12."
+          ]
+        },
+        {
+          "id": "glt-q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Rotation 10, période 360 j. Couverture (j) ?",
+          "answer": "36",
+          "tolerance": 0.001,
+          "hint": "période/rotation.",
+          "steps": [
+            "360/10=36.",
+            "36 j."
+          ]
+        },
+        {
+          "id": "glt-q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le stock moyen est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une moyenne SI et SF"
+            },
+            {
+              "id": "b",
+              "label": "le plus grand des deux",
+              "whyWrong": "Non, une moyenne."
+            }
+          ],
+          "answer": "a",
+          "hint": "Moyenne.",
+          "steps": [
+            "(SI+SF)/2.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "glt-q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Conso 3 000, SI 300, SF 200. Rotation ?",
+          "answer": "12",
+          "tolerance": 0.001,
+          "hint": "SM d'abord.",
+          "steps": [
+            "SM=(300+200)/2=250.",
+            "R=3000/250=12."
+          ]
+        }
+      ]
+    }
+  ]
+}

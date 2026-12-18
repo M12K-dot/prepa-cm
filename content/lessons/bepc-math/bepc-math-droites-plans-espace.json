@@ -1,0 +1,385 @@
+{
+  "slug": "bepc-math-droites-plans-espace",
+  "locale": "fr",
+  "topicCode": "PF.MATH.ESPACE_4E",
+  "title": "Droites et plans de l'espace : positions relatives",
+  "subject": "MATH",
+  "exams": [
+    "CL_4E",
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Géométrie dans l'espace",
+  "order": 50,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Reconnaître les positions relatives de droites et de plans",
+    "Utiliser parallélisme et orthogonalité dans un solide",
+    "Compter sommets, arêtes et faces"
+  ],
+  "competences": [
+    "Lire une perspective cavalière",
+    "Justifier un parallélisme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.ES.1"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans une salle de classe, le plafond, le sol et les murs sont des plans ; les coins de la salle sont des arêtes. Deux lignes de la salle peuvent se croiser, être parallèles ou ne jamais se rencontrer sans être parallèles. Comment les distinguer avec précision ?"
+    },
+    {
+      "type": "definition",
+      "term": "Droites coplanaires",
+      "md": "Deux droites sont **coplanaires** si elles sont dans un même plan : elles sont alors **sécantes** ou **parallèles**. Sinon, elles sont **non coplanaires** et n'ont aucun point commun."
+    },
+    {
+      "type": "definition",
+      "term": "Droite et plan",
+      "md": "Une droite et un plan sont : **sécants** (un seul point commun), **parallèles** (aucun point commun) ou la droite est **contenue** dans le plan."
+    },
+    {
+      "type": "definition",
+      "term": "Deux plans",
+      "md": "Deux plans sont **parallèles** (aucun point commun) ou **sécants** : ils se coupent alors suivant une **droite**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Propriétés de parallélisme",
+      "md": "(1) Deux droites parallèles à une même troisième sont parallèles entre elles. (2) Si une droite est parallèle à une droite d'un plan, elle est parallèle à ce plan (si elle n'y est pas contenue). (3) Si deux plans parallèles sont coupés par un troisième plan, les droites d'intersection sont parallèles."
+    },
+    {
+      "type": "explain",
+      "title": "Dans un cube ou un pavé droit",
+      "md": "Un **cube** a **8 sommets**, **12 arêtes** et **6 faces**. Chaque arête a **3 arêtes parallèles** (les 3 autres de sa direction). Deux arêtes qui ne sont ni parallèles ni sécantes sont **non coplanaires** (dans un pavé ABCDEFGH, les arêtes [AB] et [CG] ne sont ni parallèles ni sécantes).",
+      "simpler": "Parallèles = même direction ; sécantes = se touchent ; sinon non coplanaires."
+    },
+    {
+      "type": "explain",
+      "title": "Orthogonalité",
+      "md": "Une droite est **perpendiculaire à un plan** si elle est perpendiculaire à **deux droites sécantes** de ce plan. Dans un cube, une arête verticale est perpendiculaire à la face du dessous. Deux plans sont **perpendiculaires** si l'un contient une droite perpendiculaire à l'autre.",
+      "more": "Relation d'Euler pour un solide convexe : sommets − arêtes + faces = 2 (cube : 8 − 12 + 6 = 2)."
+    },
+    {
+      "type": "method",
+      "title": "Déterminer la position de deux droites",
+      "steps": [
+        "Chercher un plan qui les contient toutes les deux.",
+        "S'il existe : sont-elles parallèles ou sécantes ?",
+        "Sinon : elles sont non coplanaires.",
+        "Justifier avec le solide (faces, arêtes)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Arêtes parallèles",
+      "statement": "Dans un cube ABCDEFGH, combien d'arêtes (autres que [AB]) sont parallèles à [AB] ?",
+      "steps": [
+        "Chaque direction compte 4 arêtes, dont [AB]."
+      ],
+      "result": "3 arêtes."
+    },
+    {
+      "type": "example",
+      "title": "Compter",
+      "statement": "Combien de faces, sommets et arêtes a une pyramide à base carrée ?",
+      "steps": [
+        "Base + 4 faces latérales = 5 faces ; 4 sommets de base + 1 sommet = 5 ; 4 + 4 = 8 arêtes."
+      ],
+      "result": "5 faces, 5 sommets, 8 arêtes."
+    },
+    {
+      "type": "example",
+      "title": "Plan et droite",
+      "statement": "Une arête de la face du dessus d'un pavé est parallèle à une arête du dessous. Que dire de cette arête et du plan du dessous ?",
+      "steps": [
+        "Elle est parallèle à une droite du plan.",
+        "Elle n'est pas contenue dans ce plan."
+      ],
+      "result": "Elle est parallèle au plan du dessous.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Deux droites qui ne se coupent pas sont parallèles. »",
+      "why": "Dans l'espace, elles peuvent être non coplanaires.",
+      "right": "Vérifier qu'elles sont dans un même plan."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre arête et face.",
+      "why": "L'arête est un segment ; la face est une surface.",
+      "right": "Arêtes : 12 pour un cube ; faces : 6."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade la différence entre droites sécantes, parallèles et non coplanaires.",
+      "model": "Sécantes : elles se coupent en un point. Parallèles : même direction, aucun point commun, dans un même plan. Non coplanaires : pas de plan commun, pas de point commun, et elles ne sont pas parallèles.",
+      "checklist": [
+        "Trois cas",
+        "Notion de plan commun",
+        "Un exemple"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Étude d'un pavé droit",
+      "situation": "On considère un **pavé droit ABCDEFGH** (base ABCD en bas, EFGH en haut, [AE], [BF], [CG], [DH] verticales).",
+      "tasks": [
+        {
+          "prompt": "Combien a-t-il de sommets, d'arêtes et de faces ?",
+          "points": 2,
+          "answer": "8 sommets, 12 arêtes, 6 faces."
+        },
+        {
+          "prompt": "Donne trois arêtes parallèles à [AE].",
+          "points": 2,
+          "answer": "[BF], [CG], [DH]."
+        },
+        {
+          "prompt": "Les droites (AB) et (CG) sont-elles coplanaires ?",
+          "points": 2,
+          "answer": "Non : elles ne sont ni sécantes ni parallèles."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Deux droites coplanaires sans point commun sont :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Parallèles"
+          },
+          {
+            "id": "b",
+            "label": "Sécantes"
+          },
+          {
+            "id": "c",
+            "label": "Confondues"
+          }
+        ],
+        "answer": "a",
+        "hint": "Même plan.",
+        "steps": [
+          "Parallèles."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien d'arêtes a un cube ?",
+        "answer": "12",
+        "hint": "Quatre par direction.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Combien de faces a une pyramide à base carrée ?",
+        "answer": "5",
+        "hint": "Base + faces latérales.",
+        "steps": [
+          "5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Cube : combien d'arêtes parallèles à [AB] (sans [AB]) ?",
+        "answer": "3",
+        "hint": "4 arêtes dans la direction.",
+        "steps": [
+          "4 − 1 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : deux plans sécants se coupent suivant une droite.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Intersection.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Droites : parallèles, sécantes ou non coplanaires.",
+        "Droite et plan : sécants, parallèles ou contenue.",
+        "Plans : parallèles ou sécants (droite).",
+        "Cube : 8 sommets, 12 arêtes, 6 faces.",
+        "Perpendiculaire à un plan : à deux droites sécantes du plan."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Non coplanaires ?",
+          "back": "Pas de plan commun."
+        },
+        {
+          "front": "Arêtes d'un cube ?",
+          "back": "12."
+        },
+        {
+          "front": "Droite ⟂ plan ?",
+          "back": "⟂ à deux droites sécantes du plan."
+        },
+        {
+          "front": "Euler ?",
+          "back": "S − A + F = 2."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Combien de sommets a un cube ?",
+          "answer": "8",
+          "hint": "Coins.",
+          "steps": [
+            "8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Deux plans parallèles ont :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Aucun point commun"
+            },
+            {
+              "id": "b",
+              "label": "Une droite commune"
+            },
+            {
+              "id": "c",
+              "label": "Un point commun"
+            }
+          ],
+          "answer": "a",
+          "hint": "Parallèles.",
+          "steps": [
+            "Aucun point commun."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : deux droites sans point commun sont toujours parallèles.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Non coplanaires possible.",
+          "steps": [
+            "Faux."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les solides qui ont 5 faces.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Pyramide à base carrée"
+            },
+            {
+              "id": "b",
+              "label": "Prisme à base triangulaire"
+            },
+            {
+              "id": "c",
+              "label": "Cube"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Cube : 6.",
+          "steps": [
+            "Cube a 6 faces."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Sommets d'un prisme à base triangulaire ?",
+          "answer": "6",
+          "hint": "3 + 3.",
+          "steps": [
+            "6."
+          ]
+        }
+      ]
+    }
+  ]
+}

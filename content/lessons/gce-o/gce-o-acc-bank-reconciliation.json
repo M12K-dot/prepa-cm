@@ -1,0 +1,390 @@
+{
+  "slug": "gce-o-acc-bank-reconciliation",
+  "locale": "en",
+  "topicCode": "GO.COMPTA.BANK_REC",
+  "title": "Bank reconciliation statements",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Recording transactions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Explain why the cash book and the bank statement balances differ",
+    "Update the cash book for items shown only on the bank statement",
+    "Prepare a bank reconciliation statement"
+  ],
+  "competences": [
+    "Classify each item as a cash book adjustment or a reconciling item",
+    "Check that the reconciled balances agree"
+  ],
+  "prerequisites": [
+    "GO.COMPTA.DOUBLE_ENTRY"
+  ],
+  "syllabusRefs": [
+    "GCE-O.ACC.REC.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A trader in Garoua sees 247 000 FCFA in her cash book but 277 000 FCFA on the bank statement. Neither is necessarily wrong. A **bank reconciliation statement** explains the difference item by item."
+    },
+    {
+      "type": "definition",
+      "term": "Cash book and bank statement",
+      "md": "The **cash book** is the business's own record of money paid in and out of the bank. The **bank statement** is the bank's record of the same account. Both should describe the same money, but entries appear at different times."
+    },
+    {
+      "type": "explain",
+      "title": "Why the balances differ",
+      "md": "**Timing differences** (the business already knows, the bank does not yet):\n- **Unpresented cheques**: cheques issued but not yet paid by the bank.\n- **Uncredited lodgements** (deposits not yet credited): money paid in but not yet on the statement.\n\n**Items the bank knows and the business has not yet recorded**:\n- bank charges and interest;\n- direct debits and standing orders paid by the bank;\n- direct credits and transfers received by the bank;\n- dishonoured (bounced) cheques from customers.\n\nErrors in either record can also cause differences."
+    },
+    {
+      "type": "explain",
+      "title": "Reading the two records side by side",
+      "md": "Take the bank statement and the cash book and tick every item that appears in both. Items left unticked in the cash book (cheques issued, deposits made) are timing differences. Items left unticked on the statement (charges, direct debits, direct credits, dishonoured cheques) must be entered in the cash book. Always update the cash book first, then reconcile."
+    },
+    {
+      "type": "method",
+      "title": "Preparing the reconciliation",
+      "steps": [
+        "Compare the bank statement with the cash book and tick matching items.",
+        "Update the cash book: add receipts shown only on the statement; deduct charges, direct debits and dishonoured cheques; find the corrected cash book balance.",
+        "Start from the bank statement balance.",
+        "Add uncredited lodgements.",
+        "Deduct unpresented cheques.",
+        "The result must equal the updated cash book balance."
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Reconciliation layout",
+      "md": "Balance per bank statement + uncredited lodgements − unpresented cheques = **balance per updated cash book**."
+    },
+    {
+      "type": "example",
+      "title": "Updating the cash book",
+      "statement": "The cash book balance is 250 000 FCFA debit. The statement shows bank charges 8 000, a standing order for insurance 20 000, a direct credit from a customer 40 000 and a dishonoured cheque of 15 000, none of which is in the cash book. Find the updated balance.",
+      "steps": [
+        "Start: 250 000.",
+        "Deduct charges 8 000: 242 000.",
+        "Deduct standing order 20 000: 222 000.",
+        "Add direct credit 40 000: 262 000.",
+        "Deduct dishonoured cheque 15 000: 247 000."
+      ],
+      "result": "The updated cash book balance is 247 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "The reconciliation",
+      "statement": "Unpresented cheques total 60 000 FCFA and uncredited lodgements total 30 000 FCFA. Using the updated balance of 247 000, find the balance per bank statement.",
+      "steps": [
+        "Statement balance + 30 000 − 60 000 = 247 000.",
+        "Statement balance = 247 000 − 30 000 + 60 000.",
+        "= 277 000."
+      ],
+      "result": "The bank statement shows 277 000 FCFA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "An unpresented cheque is one that has been",
+        "choices": [
+          {
+            "id": "a",
+            "label": "written by the business but not yet paid by the bank"
+          },
+          {
+            "id": "b",
+            "label": "received but not yet paid in",
+            "whyWrong": "That is not a cheque issued."
+          },
+          {
+            "id": "c",
+            "label": "refused by the bank",
+            "whyWrong": "That is a dishonoured cheque."
+          }
+        ],
+        "answer": "a",
+        "hint": "Issued but not yet cleared.",
+        "steps": [
+          "The bank has not yet processed it."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: bank charges shown on the statement must be entered in the cash book.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Which record did not know?",
+        "steps": [
+          "The business has not recorded them: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Cash book balance 100 000 FCFA; bank charges of 3 000 FCFA on the statement. Find the updated cash book balance in FCFA.",
+        "answer": "97000",
+        "hint": "Deduct charges.",
+        "steps": [
+          "100 000 − 3 000 = 97 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Bank statement balance 90 000 FCFA; unpresented cheques 25 000 FCFA; uncredited lodgements 10 000 FCFA. Find the cash book balance in FCFA.",
+        "answer": "75000",
+        "hint": "Statement + lodgements − cheques.",
+        "steps": [
+          "90 000 + 10 000 − 25 000 = 75 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adjusting the cash book for unpresented cheques.",
+      "why": "Unpresented cheques are already in the cash book. They are only timing differences and appear in the reconciliation.",
+      "right": "Deduct them in the reconciliation statement, not in the cash book."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding a dishonoured cheque back to the cash book balance.",
+      "why": "A dishonoured cheque means the money was not received, so the earlier receipt must be reversed.",
+      "right": "Deduct it from the cash book balance."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Cash book 180 000 FCFA debit. Statement shows a direct credit of 25 000, a standing order of 10 000 and charges of 2 000, none recorded. Find the updated balance in FCFA.",
+        "answer": "193000",
+        "hint": "Add and deduct.",
+        "steps": [
+          "180 000 + 25 000 − 10 000 − 2 000 = 193 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Updated cash book 193 000 FCFA; unpresented cheques 40 000 FCFA; uncredited lodgements 15 000 FCFA. Find the bank statement balance in FCFA.",
+        "answer": "218000",
+        "hint": "Reverse the layout.",
+        "steps": [
+          "Statement + 15 000 − 40 000 = 193 000.",
+          "Statement = 193 000 − 15 000 + 40 000 = 218 000."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a reconciliation is done even when no one has made a mistake.",
+      "model": "The business and the bank record transactions at different times. A cheque we write takes days to be paid, and a deposit may not be credited immediately. The bank also charges fees we have not yet seen. The reconciliation explains these differences, brings the cash book up to date and may expose real errors or fraud.",
+      "checklist": [
+        "Mentions timing differences",
+        "Mentions bank charges or direct payments",
+        "Mentions checking for errors or fraud"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A year-end reconciliation",
+      "situation": "On 31 December a shop's cash book shows a balance of 320 000 FCFA debit. The statement shows 342 000 FCFA. Cheques of 45 000 FCFA have not been presented. A deposit of 20 000 FCFA is not yet credited. The bank charged 3 000 FCFA, not in the cash book.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the updated cash book balance.",
+          "answer": "320 000 − 3 000 = **317 000 FCFA**."
+        },
+        {
+          "prompt": "(b) Prepare the reconciliation from the bank statement balance.",
+          "answer": "342 000 + 20 000 − 45 000 = **317 000 FCFA**."
+        },
+        {
+          "prompt": "(c) What does the agreement show?",
+          "answer": "That all differences are explained: the **updated cash book and statement agree**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A reconciliation explains the difference between cash book and bank statement.",
+        "Unpresented cheques and uncredited lodgements are timing differences.",
+        "Charges, direct debits, direct credits and dishonoured cheques must be entered in the cash book.",
+        "Update the cash book first.",
+        "Bank statement + uncredited lodgements − unpresented cheques = updated cash book.",
+        "Both sides must agree."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unpresented cheque",
+          "back": "Cheque issued, not yet paid by the bank"
+        },
+        {
+          "front": "Uncredited lodgement",
+          "back": "Deposit not yet shown on the statement"
+        },
+        {
+          "front": "Dishonoured cheque",
+          "back": "Cheque refused by the payer's bank; deduct from the cash book"
+        },
+        {
+          "front": "First step in the process",
+          "back": "Update the cash book"
+        },
+        {
+          "front": "Layout",
+          "back": "Statement + lodgements − unpresented cheques = cash book"
+        },
+        {
+          "front": "Direct debit",
+          "back": "Payment taken by the bank on the business's authority"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A bank charge appears on the statement only. What do you do?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Deduct it from the cash book"
+            },
+            {
+              "id": "b",
+              "label": "Add it to the cash book",
+              "whyWrong": "A charge reduces the bank balance."
+            },
+            {
+              "id": "c",
+              "label": "Ignore it",
+              "whyWrong": "The cash book would be wrong."
+            }
+          ],
+          "answer": "a",
+          "hint": "The business has not recorded it.",
+          "steps": [
+            "Charges reduce the balance."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Cash book balance 60 000; a direct credit of 12 000 not yet recorded. Find the updated balance in FCFA.",
+          "answer": "72000",
+          "hint": "Add.",
+          "steps": [
+            "60 000 + 12 000 = 72 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which is a timing difference?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Bank charges",
+              "whyWrong": "The bank knows, the business has not recorded."
+            },
+            {
+              "id": "b",
+              "label": "A dishonoured cheque",
+              "whyWrong": "Not a timing difference."
+            },
+            {
+              "id": "c",
+              "label": "A cheque issued but not yet cleared"
+            }
+          ],
+          "answer": "c",
+          "hint": "Both parties will record it.",
+          "steps": [
+            "The bank will pay it later."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Statement balance 150 000; unpresented cheques 30 000; uncredited lodgements 18 000. Find the updated cash book balance in FCFA.",
+          "answer": "138000",
+          "hint": "Statement + lodgements − cheques.",
+          "steps": [
+            "150 000 + 18 000 − 30 000 = 138 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Updated cash book balance 138 000; the cash book balance before updating was 145 000, after a bank charge and a dishonoured cheque of 5 000. Find the bank charge in FCFA.",
+          "answer": "2000",
+          "hint": "Difference minus the cheque.",
+          "steps": [
+            "145 000 − 138 000 = 7 000 in total.",
+            "7 000 − 5 000 = 2 000 charge."
+          ]
+        }
+      ]
+    }
+  ]
+}

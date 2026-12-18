@@ -1,0 +1,432 @@
+{
+  "slug": "concours-sci-suffisance-des-donnees",
+  "locale": "fr",
+  "topicCode": "CS.LOGIC.SUFFISANCE",
+  "title": "Suffisance des données",
+  "subject": "LOGIC",
+  "exams": [
+    "UCAC_ICAM",
+    "ENSTP",
+    "IUT",
+    "ENSP"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Logique : suffisance des données",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Comprendre le format du test",
+    "Tester chaque information séparément",
+    "Conclure avec les deux informations"
+  ],
+  "competences": [
+    "Maîtriser : Suffisance des données"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.LOGIC.SUFFISANCE"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans ce test, on ne te demande pas de **calculer** la réponse, mais de dire si les informations données **suffisent** pour la calculer."
+    },
+    {
+      "type": "explain",
+      "title": "Le format",
+      "md": "On pose une question, puis deux informations (1) et (2). Réponses possibles : **(1) seule suffit** ; **(2) seule suffit** ; **(1) et (2) ensemble suffisent, mais aucune seule** ; **chacune suffit seule** ; **même ensemble, elles ne suffisent pas**. Une information suffit si elle permet de trouver **une seule valeur** pour la grandeur demandée."
+    },
+    {
+      "type": "explain",
+      "title": "Méthode",
+      "md": "1. Écris la question. 2. Teste **(1) seule** : y a-t-il une seule réponse possible ? 3. Teste **(2) seule**. 4. Si aucune ne suffit, teste **(1) + (2)**. Attention : une équation à deux inconnues ne suffit pas, il faut une deuxième équation indépendante. Ne suppose rien qui n'est pas dit."
+    },
+    {
+      "type": "example",
+      "title": "Deux informations",
+      "statement": "Question : quelle est la valeur de x ? (1) x + y = 10. (2) y = 4.",
+      "steps": [
+        "(1) seule : x dépend de y, donc non.",
+        "(2) seule : on ne connaît pas x, donc non.",
+        "Ensemble : x = 10 − 4."
+      ],
+      "result": "Ensemble suffisent : x = 6."
+    },
+    {
+      "type": "example",
+      "title": "Information suffisante",
+      "statement": "Question : quel est l'âge de Paul ? (1) Paul a le double de l'âge de Luc. (2) Paul a 20 ans.",
+      "steps": [
+        "(2) donne directement l'âge."
+      ],
+      "result": "(2) seule suffit."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "x + y = 10 seule suffit-elle pour trouver x ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "oui",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "non"
+          },
+          {
+            "id": "c",
+            "label": "seulement si x est entier",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "Deux inconnues.",
+        "steps": [
+          "La bonne réponse est : non."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "x + y = 10 et y = 4 ensemble :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ne suffisent pas",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "donnent deux valeurs",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "c",
+            "label": "suffisent pour trouver x"
+          }
+        ],
+        "answer": "c",
+        "hint": "x = 6.",
+        "steps": [
+          "La bonne réponse est : suffisent pour trouver x."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Question : valeur de x ? (1) x = 5. Cette information :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "suffit seule"
+          },
+          {
+            "id": "b",
+            "label": "ne suffit pas",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "c",
+            "label": "est contradictoire",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          }
+        ],
+        "answer": "a",
+        "hint": "Valeur directe.",
+        "steps": [
+          "La bonne réponse est : suffit seule."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Question : x est-il positif ? (1) x² = 4. L'information :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "suffit",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "ne suffit pas"
+          },
+          {
+            "id": "c",
+            "label": "donne x = 2",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "x = 2 ou −2.",
+        "steps": [
+          "La bonne réponse est : ne suffit pas."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Question : x est-il positif ? (1) x² = 4 ; (2) x > 0. Ensemble :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ne suffisent pas",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "sont contradictoires",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "c",
+            "label": "suffisent"
+          }
+        ],
+        "answer": "c",
+        "hint": "x = 2.",
+        "steps": [
+          "La bonne réponse est : suffisent."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Résoudre le problème au lieu de juger la suffisance.",
+      "why": "Il faut seulement décider si une réponse unique existe.",
+      "right": "Conclure dès que la valeur est unique ou impossible à fixer."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Trois questions",
+      "situation": "Décide pour chaque question si les informations suffisent.",
+      "tasks": [
+        {
+          "prompt": "Quel est le prix d'un stylo ? (1) 2 stylos coûtent 400 F.",
+          "points": 2,
+          "hint": "Un seul prix.",
+          "answer": "(1) suffit seule : 200 F."
+        },
+        {
+          "prompt": "Quel est l'âge d'Awa ? (1) Awa a 3 ans de plus que Brice.",
+          "points": 2,
+          "hint": "Brice inconnu.",
+          "answer": "Ne suffit pas."
+        },
+        {
+          "prompt": "Quelle est l'aire d'un carré ? (1) son côté vaut 5 cm.",
+          "points": 2,
+          "hint": "Carré.",
+          "answer": "(1) suffit : 25 cm²."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Tester (1) seule, (2) seule, puis ensemble.",
+        "Valeur unique = suffisance.",
+        "Deux inconnues : deux équations.",
+        "Ne rien supposer.",
+        "Ne pas calculer inutilement."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Suffire",
+          "back": "Donner une valeur unique."
+        },
+        {
+          "front": "Test de (1)",
+          "back": "Étudier l'information 1 seule."
+        },
+        {
+          "front": "Ensemble",
+          "back": "Combiner (1) et (2)."
+        },
+        {
+          "front": "Une équation, deux inconnues",
+          "back": "Ne suffit pas."
+        },
+        {
+          "front": "Valeur double",
+          "back": "Information insuffisante."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Deux équations indépendantes à deux inconnues :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "suffisent en général"
+            },
+            {
+              "id": "b",
+              "label": "ne suffisent jamais",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "donnent trois solutions",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Système.",
+          "steps": [
+            "La bonne réponse est : suffisent en général."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une information qui donne deux valeurs possibles :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "suffit",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "ne suffit pas"
+            },
+            {
+              "id": "c",
+              "label": "est fausse",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Pas unique.",
+          "steps": [
+            "La bonne réponse est : ne suffit pas."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Face à ce test, on cherche :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la plus grande valeur",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la plus petite valeur",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une réponse unique"
+            }
+          ],
+          "answer": "c",
+          "hint": "Suffisance.",
+          "steps": [
+            "La bonne réponse est : une réponse unique."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Si (1) et (2) donnent des informations identiques non suffisantes :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "elles ne suffisent pas ensemble"
+            },
+            {
+              "id": "b",
+              "label": "elles suffisent ensemble",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "elles se contredisent forcément",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Pas de nouvelle information.",
+          "steps": [
+            "La bonne réponse est : elles ne suffisent pas ensemble."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pour un rectangle, périmètre seul pour trouver l'aire :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "suffit",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "ne suffit pas"
+            },
+            {
+              "id": "c",
+              "label": "est inutile mais donne l'aire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Plusieurs rectangles.",
+          "steps": [
+            "La bonne réponse est : ne suffit pas."
+          ]
+        }
+      ]
+    }
+  ]
+}

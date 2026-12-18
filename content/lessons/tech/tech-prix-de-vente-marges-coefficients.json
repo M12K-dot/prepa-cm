@@ -1,0 +1,314 @@
+{
+  "slug": "tech-prix-de-vente-marges-coefficients",
+  "locale": "fr",
+  "topicCode": "TE.COMM.PRIX",
+  "title": "Prix de vente, marges et coefficients",
+  "subject": "COMM",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "BAC_TECH"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4"
+  ],
+  "chapter": "Commerce : prix et marges",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer prix de revient et prix de vente",
+    "Calculer une marge",
+    "Utiliser le coefficient multiplicateur"
+  ],
+  "competences": [
+    "Maîtriser : Prix de vente, marges et coefficients"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.COMM.PRIX"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un commerçant achète, ajoute ses frais et sa marge, puis fixe son prix de vente. Les calculs sont simples mais il faut distinguer **HT** et **TTC**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "De l'achat à la vente",
+      "md": "**Prix d'achat net = prix d'achat brut − réductions**. **Coût d'achat = prix d'achat net + frais d'achat** (transport, douane). **Prix de revient = coût d'achat + frais de vente**. **Marge brute = prix de vente HT − coût d'achat**. **Taux de marge = marge / coût d'achat × 100**. **Taux de marque = marge / prix de vente HT × 100**."
+    },
+    {
+      "type": "explain",
+      "title": "Coefficient multiplicateur",
+      "md": "**Prix de vente TTC = prix de vente HT × (1 + taux de TVA)**, soit × 1,1925 avec la TVA de 19,25 %. Le **coefficient multiplicateur** passe du prix d'achat HT au prix de vente TTC : k = prix de vente TTC / prix d'achat HT. Exemple : achat 10 000 F HT ; marge 30 % du coût d'achat → vente HT 13 000 ; TTC = 13 000 × 1,1925 = 15 502,5 F ; k = 1,55025."
+    },
+    {
+      "type": "example",
+      "title": "Prix de vente",
+      "statement": "Achat 10 000 F HT, taux de marge 30 %, TVA 19,25 %.",
+      "steps": [
+        "Marge = 3 000.",
+        "Vente HT = 13 000.",
+        "TTC = 13 000 × 1,1925."
+      ],
+      "result": "15 502,5 F TTC."
+    },
+    {
+      "type": "example",
+      "title": "Taux de marque",
+      "statement": "Achat 10 000 ; vente HT 13 000.",
+      "steps": [
+        "Marge 3 000 ; 3 000/13 000."
+      ],
+      "result": "Taux de marque ≈ 23,08 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Marge brute (F) : vente HT 13 000, coût d'achat 10 000.",
+        "answer": "3000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 3000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Taux de marge (%) : 3 000 sur 10 000.",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "Marge/achat.",
+        "steps": [
+          "Marge/achat. Résultat : 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Prix de vente HT (F) : achat 10 000, marge 30 %.",
+        "answer": "13000",
+        "tolerance": 0,
+        "hint": "× 1,3.",
+        "steps": [
+          "× 1,3. Résultat : 13000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prix TTC (F) : vente HT 20 000, TVA 19,25 %.",
+        "answer": "23850",
+        "tolerance": 0,
+        "hint": "× 1,1925.",
+        "steps": [
+          "× 1,1925. Résultat : 23850."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Coût d'achat (F) : prix net 50 000 + transport 5 000.",
+        "answer": "55000",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 55000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre taux de marge et taux de marque.",
+      "why": "Le taux de marge se calcule sur le coût d'achat ; le taux de marque sur le prix de vente.",
+      "right": "Marge/achat ≠ marge/vente."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fixer un prix",
+      "situation": "Un commerçant achète une machine 200 000 F HT, paie 10 000 F de transport et veut un taux de marge de 20 % sur le coût d'achat. TVA 19,25 %.",
+      "tasks": [
+        {
+          "prompt": "Calcule le coût d'achat.",
+          "points": 1,
+          "hint": "Somme.",
+          "answer": "210 000 F."
+        },
+        {
+          "prompt": "Calcule le prix de vente HT.",
+          "points": 2,
+          "hint": "× 1,2.",
+          "answer": "252 000 F."
+        },
+        {
+          "prompt": "Calcule le prix de vente TTC.",
+          "points": 2,
+          "hint": "× 1,1925.",
+          "answer": "300 510 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Coût d'achat = prix net + frais.",
+        "Marge = vente HT − achat.",
+        "Marge sur achat ; marque sur vente.",
+        "TTC = HT × 1,1925.",
+        "Coefficient multiplicateur."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Coût d'achat",
+          "back": "Prix net + frais d'achat."
+        },
+        {
+          "front": "Marge",
+          "back": "Vente HT − coût d'achat."
+        },
+        {
+          "front": "Taux de marge",
+          "back": "Marge/coût d'achat."
+        },
+        {
+          "front": "Taux de marque",
+          "back": "Marge/vente HT."
+        },
+        {
+          "front": "TTC",
+          "back": "HT × 1,1925."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Taux de marque (%) : marge 5 000 sur vente HT 20 000.",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "Marge/vente.",
+          "steps": [
+            "Marge/vente. Résultat : 25."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Prix de vente HT (F) pour achat 8 000 et coefficient 1,25.",
+          "answer": "10000",
+          "tolerance": 0,
+          "hint": "× 1,25.",
+          "steps": [
+            "× 1,25. Résultat : 10000."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le taux de marge se calcule sur :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le prix de vente",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le coût d'achat"
+            },
+            {
+              "id": "c",
+              "label": "la TVA",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Base achat.",
+          "steps": [
+            "La bonne réponse est : le coût d'achat."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le taux de marque se calcule sur :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le coût d'achat",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le prix TTC",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le prix de vente HT"
+            }
+          ],
+          "answer": "c",
+          "hint": "Base vente.",
+          "steps": [
+            "La bonne réponse est : le prix de vente HT."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Prix de revient (F) : coût d'achat 55 000 + frais de vente 3 000.",
+          "answer": "58000",
+          "tolerance": 0,
+          "hint": "Somme.",
+          "steps": [
+            "Somme. Résultat : 58000."
+          ]
+        }
+      ]
+    }
+  ]
+}

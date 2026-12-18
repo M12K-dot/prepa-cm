@@ -1,0 +1,400 @@
+{
+  "slug": "bac-pc-effet-photoelectrique-niveaux-energie",
+  "locale": "fr",
+  "topicCode": "FS.PHY.PHOTON",
+  "title": "Effet photoélectrique et niveaux d'énergie de l'atome",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Physique moderne",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Utiliser l'énergie du photon E = hν et l'équation d'Einstein",
+    "Interpréter seuil, travail d'extraction et courant de saturation",
+    "Calculer des transitions entre niveaux d'énergie de l'atome d'hydrogène"
+  ],
+  "competences": [
+    "Expliquer pourquoi la lumière se comporte comme un faisceau de photons"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.PHOTON"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le panneau solaire d'un lampadaire à Bamenda transforme la lumière en courant. Ce phénomène, étudié par Einstein, ne s'explique pas avec des ondes seules : il faut des **grains de lumière**, les **photons**."
+    },
+    {
+      "type": "definition",
+      "term": "Effet photoélectrique",
+      "md": "Émission d'électrons par un métal éclairé par une lumière de fréquence suffisante. Observations : il existe une **fréquence seuil ν₀** en dessous de laquelle rien ne se passe, quelle que soit l'intensité."
+    },
+    {
+      "type": "formula",
+      "label": "Énergie d'un photon",
+      "expr": "E = h ν = h c / λ",
+      "md": "h = 6,63 × 10⁻³⁴ J·s ; c = 3,00 × 10⁸ m/s ; 1 eV = 1,6 × 10⁻¹⁹ J."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Équation d'Einstein",
+      "md": "L'énergie d'un photon est transférée en bloc à un électron : **hν = W₀ + E_c max**, avec W₀ = hν₀ le **travail d'extraction** du métal.\n\n- hν < W₀ : aucune émission ;\n- hν ≥ W₀ : émission, avec E_c max = hν − W₀ = h(ν − ν₀)."
+    },
+    {
+      "type": "explain",
+      "title": "Intensité et courant",
+      "md": "L'intensité lumineuse fixe le **nombre de photons** par seconde, donc le nombre d'électrons émis et le **courant de saturation**. L'énergie cinétique maximale dépend, elle, de la fréquence uniquement.",
+      "simpler": "Plus de photons : plus d'électrons. Photons plus énergiques : électrons plus rapides.",
+      "more": "Le potentiel d'arrêt U₀ vérifie eU₀ = E_c max."
+    },
+    {
+      "type": "explain",
+      "title": "Niveaux d'énergie de l'atome",
+      "md": "L'énergie d'un atome est **quantifiée** : seuls certains niveaux Eₙ sont possibles. Pour l'hydrogène : **Eₙ = −13,6/n² eV** (n = 1, 2, 3 …).\n\nUne transition entre niveaux se fait par émission ou absorption d'un photon d'énergie **hν = |Eₙ − Eₚ|**.",
+      "simpler": "L'atome est un escalier : il ne peut être que sur une marche à la fois."
+    },
+    {
+      "type": "formula",
+      "label": "Longueur d'onde du photon d'une transition",
+      "expr": "λ = h c / |Eₙ − Eₚ|",
+      "md": "Absorption si E augmente, émission si E diminue ; le photon absorbé doit avoir exactement l'énergie de la marche."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter une transition",
+      "steps": [
+        "Calculer les énergies des deux niveaux en eV.",
+        "Calculer ΔE = |Eₙ − Eₚ| et la convertir en joules (× 1,6 × 10⁻¹⁹).",
+        "Appliquer λ = hc/ΔE.",
+        "Comparer à 400 – 800 nm pour dire s'il s'agit de lumière visible.",
+        "Identifier émission ou absorption."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Effet photoélectrique sur le césium",
+      "statement": "W₀ = 1,9 eV. On éclaire avec une lumière de λ = 400 nm. Calcule l'énergie cinétique maximale.",
+      "steps": [
+        "E photon = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / 4 × 10⁻⁷ = 4,97 × 10⁻¹⁹ J = 3,1 eV.",
+        "E_c max = 3,1 − 1,9."
+      ],
+      "result": "E_c max ≈ 1,2 eV."
+    },
+    {
+      "type": "example",
+      "title": "Raie Hα de l'hydrogène",
+      "statement": "Transition de n = 3 vers n = 2. Calcule la longueur d'onde émise.",
+      "steps": [
+        "E₃ = −13,6/9 = −1,51 eV ; E₂ = −3,40 eV.",
+        "ΔE = 1,89 eV = 3,02 × 10⁻¹⁹ J.",
+        "λ = hc/ΔE = 1,989 × 10⁻²⁵ / 3,02 × 10⁻¹⁹."
+      ],
+      "result": "λ ≈ 6,6 × 10⁻⁷ m = 660 nm (rouge)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Si la fréquence est inférieure au seuil ν₀ :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "aucun électron n'est émis, même avec une lumière très intense"
+          },
+          {
+            "id": "b",
+            "label": "des électrons sont émis avec peu d'énergie",
+            "whyWrong": "Pas d'émission sous le seuil."
+          },
+          {
+            "id": "c",
+            "label": "l'émission dépend de l'intensité seulement",
+            "whyWrong": "La fréquence est déterminante."
+          }
+        ],
+        "answer": "a",
+        "hint": "Seuil.",
+        "steps": [
+          "Pas d'émission."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie d'un photon de 5,0 × 10¹⁴ Hz en eV ? (h = 6,63 × 10⁻³⁴)",
+        "tolerance": 0.01,
+        "answer": "2.07",
+        "hint": "hν/1,6 × 10⁻¹⁹.",
+        "steps": [
+          "3,315 × 10⁻¹⁹ J = 2,07 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "E₁ de l'hydrogène (eV) ?",
+        "answer": "-13.6",
+        "hint": "n = 1.",
+        "steps": [
+          "−13,6/1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Photon de 3,0 eV sur un métal de W₀ = 2,0 eV. E_c max en eV ?",
+        "answer": "1",
+        "hint": "hν − W₀.",
+        "steps": [
+          "1,0 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Énergie minimale (eV) pour ioniser l'hydrogène depuis n = 1 ?",
+        "answer": "13.6",
+        "hint": "Vers E = 0.",
+        "steps": [
+          "0 − (−13,6) = 13,6 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : augmenter l'intensité lumineuse augmente l'énergie cinétique maximale des électrons.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Nombre contre énergie.",
+        "steps": [
+          "Elle augmente leur nombre, pas leur énergie."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mélanger eV et joules",
+      "why": "Une énergie en eV ne peut pas être additionnée à une énergie en J.",
+      "right": "1 eV = 1,6 × 10⁻¹⁹ J."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire Eₙ = 13,6/n² sans signe",
+      "why": "Les niveaux liés ont une énergie négative.",
+      "right": "Eₙ = −13,6/n² eV."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi la physique des ondes n'explique pas l'effet photoélectrique.",
+      "model": "Avec une onde, une lumière très intense finirait toujours par arracher des électrons, même de faible fréquence. Or il existe un seuil : en dessous, rien ne se passe. L'explication d'Einstein : la lumière arrive en paquets d'énergie hν ; un électron absorbe un seul photon à la fois, et ce photon doit apporter au moins W₀.",
+      "checklist": [
+        "Seuil observé",
+        "Intensité sans effet sous le seuil",
+        "Photon d'énergie hν",
+        "Un photon pour un électron"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Cellule photoélectrique",
+      "situation": "La cathode d'une cellule a un travail d'extraction W₀ = 2,25 eV. On l'éclaire avec une lumière de λ = 450 nm. (h = 6,63 × 10⁻³⁴ J·s, c = 3,00 × 10⁸ m/s)",
+      "tasks": [
+        {
+          "prompt": "Calculer ν₀ en Hz.",
+          "points": 2,
+          "hint": "ν₀ = W₀/h.",
+          "answer": "ν₀ = 2,25 × 1,6 × 10⁻¹⁹ / 6,63 × 10⁻³⁴ ≈ 5,4 × 10¹⁴ Hz."
+        },
+        {
+          "prompt": "Y a-t-il effet photoélectrique ?",
+          "points": 1,
+          "hint": "Compare λ au seuil.",
+          "answer": "Photon : 2,76 eV > 2,25 eV, oui."
+        },
+        {
+          "prompt": "Calculer E_c max et la vitesse maximale (m = 9,1 × 10⁻³¹ kg).",
+          "points": 2,
+          "hint": "E_c = ½ mv².",
+          "answer": "E_c max ≈ 0,51 eV ≈ 8,2 × 10⁻²⁰ J ; v ≈ 4,2 × 10⁵ m/s."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "E = hν = hc/λ ; 1 eV = 1,6 × 10⁻¹⁹ J.",
+        "Einstein : hν = W₀ + E_c max.",
+        "Seuil : ν₀ = W₀/h.",
+        "Intensité : nombre d'électrons ; fréquence : énergie.",
+        "Hydrogène : Eₙ = −13,6/n² eV.",
+        "Transition : hν = |Eₙ − Eₚ|."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Énergie d'un photon",
+          "back": "E = hν = hc/λ"
+        },
+        {
+          "front": "Équation d'Einstein",
+          "back": "hν = W₀ + E_c max"
+        },
+        {
+          "front": "Niveaux de l'hydrogène",
+          "back": "Eₙ = −13,6/n² eV"
+        },
+        {
+          "front": "Fréquence seuil",
+          "back": "ν₀ = W₀/h"
+        },
+        {
+          "front": "Énergie d'ionisation de H",
+          "back": "13,6 eV"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Énergie en eV d'un photon de 620 nm (h = 6,63 × 10⁻³⁴) ?",
+          "tolerance": 0.02,
+          "answer": "2",
+          "hint": "hc/λ.",
+          "steps": [
+            "≈ 3,2 × 10⁻¹⁹ J = 2,0 eV."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "E₂ de l'hydrogène (eV) ?",
+          "answer": "-3.4",
+          "hint": "−13,6/4.",
+          "steps": [
+            "−3,4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Un électron de l'hydrogène passe de n = 2 à n = 1. Le photon est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "émis"
+            },
+            {
+              "id": "b",
+              "label": "absorbé",
+              "whyWrong": "L'énergie diminue : émission."
+            },
+            {
+              "id": "c",
+              "label": "ni l'un ni l'autre",
+              "whyWrong": "La transition libère de l'énergie."
+            }
+          ],
+          "answer": "a",
+          "hint": "Énergie décroissante.",
+          "steps": [
+            "Émis."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Énergie du photon de la raie n = 2 → n = 1 (eV) ?",
+          "answer": "10.2",
+          "hint": "13,6 − 3,4.",
+          "steps": [
+            "10,2 eV."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : le travail d'extraction dépend du métal.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "W₀ = hν₀.",
+          "steps": [
+            "Chaque métal a son W₀."
+          ]
+        }
+      ]
+    }
+  ]
+}

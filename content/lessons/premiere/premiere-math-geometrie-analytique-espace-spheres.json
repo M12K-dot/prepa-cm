@@ -1,0 +1,410 @@
+{
+  "slug": "premiere-math-geometrie-analytique-espace-spheres",
+  "locale": "fr",
+  "topicCode": "PF.MATH.ESPACE_SPHERE",
+  "title": "Géométrie analytique de l'espace et sphères",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Géométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculer distances, milieux et produits scalaires avec des coordonnées dans l'espace",
+    "Déterminer l'équation d'un plan et la distance d'un point à un plan",
+    "Écrire l'équation d'une sphère et étudier son intersection avec un plan"
+  ],
+  "competences": [
+    "Résoudre analytiquement un problème sur des plans et des sphères"
+  ],
+  "prerequisites": [
+    "FM.GEO_ESPACE"
+  ],
+  "syllabusRefs": [
+    "CL1.MATH.ESPACE_SPHERE"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un GPS donne trois nombres pour situer un avion : longitude, latitude, altitude. Pour calculer la distance entre deux avions ou vérifier qu'un drone reste dans une sphère de sécurité, on utilise des **coordonnées dans l'espace**."
+    },
+    {
+      "type": "formula",
+      "label": "Distance et milieu",
+      "expr": "AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)",
+      "md": "Dans un repère orthonormé. Milieu I de [AB] : I((x_A + x_B)/2 ; (y_A + y_B)/2 ; (z_A + z_B)/2)."
+    },
+    {
+      "type": "formula",
+      "label": "Produit scalaire",
+      "expr": "u⃗ · v⃗ = x x′ + y y′ + z z′",
+      "md": "u⃗ (x ; y ; z) et v⃗ (x′ ; y′ ; z′). Norme : ‖u⃗‖ = √(x² + y² + z²). u⃗ et v⃗ sont **orthogonaux** si et seulement si u⃗ · v⃗ = 0."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Équation d'un plan",
+      "md": "Tout plan admet une équation de la forme **a x + b y + c z + d = 0** avec (a ; b ; c) ≠ (0 ; 0 ; 0), et le vecteur **n⃗ (a ; b ; c)** est un **vecteur normal** (orthogonal à tous les vecteurs du plan). Réciproquement, le plan passant par A(x_A ; y_A ; z_A) et de vecteur normal n⃗ a pour équation a (x − x_A) + b (y − y_A) + c (z − z_A) = 0."
+    },
+    {
+      "type": "formula",
+      "label": "Distance d'un point à un plan",
+      "expr": "d(M₀ ; P) = |a x₀ + b y₀ + c z₀ + d| / √(a² + b² + c²)",
+      "md": "M₀(x₀ ; y₀ ; z₀), plan P : a x + b y + c z + d = 0."
+    },
+    {
+      "type": "definition",
+      "term": "Sphère",
+      "md": "La **sphère** de centre Ω(a ; b ; c) et de rayon R est l'ensemble des points M tels que ΩM = R, soit **(x − a)² + (y − b)² + (z − c)² = R²**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Intersection d'une sphère et d'un plan",
+      "md": "Soit d la distance du centre Ω de la sphère (rayon R) au plan P :\n- **d < R** : l'intersection est un **cercle** de centre le projeté orthogonal de Ω sur P et de rayon **√(R² − d²)** ;\n- **d = R** : le plan est **tangent**, un seul point commun ;\n- **d > R** : pas de point commun."
+    },
+    {
+      "type": "example",
+      "title": "Distance et équation d'une sphère",
+      "statement": "Soit A(1 ; 2 ; 3) et B(4 ; 6 ; 3). Calcule AB, puis détermine la sphère de diamètre [AB].",
+      "steps": [
+        "AB = √(9 + 16 + 0) = 5.",
+        "Centre : milieu I(2,5 ; 4 ; 3) ; rayon : 2,5.",
+        "(x − 2,5)² + (y − 4)² + (z − 3)² = 6,25."
+      ],
+      "result": "AB = 5 ; sphère de centre I(2,5 ; 4 ; 3) et de rayon 2,5."
+    },
+    {
+      "type": "example",
+      "title": "Reconnaître une sphère",
+      "statement": "Montre que x² + y² + z² − 2x + 4y − 6z − 11 = 0 est une sphère et donne son centre et son rayon.",
+      "steps": [
+        "Mise sous forme canonique : (x − 1)² − 1 + (y + 2)² − 4 + (z − 3)² − 9 − 11 = 0.",
+        "(x − 1)² + (y + 2)² + (z − 3)² = 25."
+      ],
+      "result": "Sphère de centre Ω(1 ; −2 ; 3) et de rayon 5."
+    },
+    {
+      "type": "example",
+      "title": "Plan et sphère",
+      "statement": "La sphère de centre O et de rayon 5 est coupée par le plan P : 2x − y + 2z − 6 = 0. Détermine l'intersection.",
+      "steps": [
+        "d(O ; P) = |−6|/√(4 + 1 + 4) = 6/3 = 2.",
+        "d = 2 < 5 : l'intersection est un cercle.",
+        "Rayon du cercle : √(25 − 4) = √21 ≈ 4,58."
+      ],
+      "result": "Cercle de rayon √21 ≈ 4,58."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi le vecteur (a ; b ; c) est normal au plan",
+      "md": "Si A(x_A ; y_A ; z_A) est un point du plan et M(x ; y ; z) un point quelconque, le vecteur AM est dans le plan. Dire que n⃗ (a ; b ; c) est normal, c'est dire que n⃗ · AM = 0, soit a (x − x_A) + b (y − y_A) + c (z − z_A) = 0. En développant, on obtient a x + b y + c z + d = 0 avec d = −(a x_A + b y_A + c z_A). C'est pourquoi les coefficients de x, y, z se lisent directement comme un vecteur normal."
+    },
+    {
+      "type": "explain",
+      "title": "Vecteurs, droites et plans : le dictionnaire",
+      "md": "Dans l'espace, une **droite** n'a pas d'équation unique : on la décrit par un point A et un vecteur directeur u⃗, avec M ∈ (d) ⇔ AM⃗ = t u⃗ (t réel). Un **plan** se décrit par un point et un vecteur normal. Deux plans sont **parallèles** si leurs vecteurs normaux sont colinéaires, **perpendiculaires** si leurs vecteurs normaux sont orthogonaux (produit scalaire nul). Une droite est **orthogonale** à un plan si son vecteur directeur est colinéaire à un vecteur normal du plan."
+    },
+    {
+      "type": "method",
+      "title": "Étudier plan et sphère",
+      "steps": [
+        "Mettre l'équation de la sphère sous forme canonique pour lire centre et rayon.",
+        "Calculer la distance du centre au plan avec la formule.",
+        "Comparer à R : cercle, tangent ou vide.",
+        "Pour le rayon du cercle : √(R² − d²)."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un vecteur normal au plan 3x − y + 2z + 5 = 0 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "(3 ; −1 ; 2)"
+          },
+          {
+            "id": "b",
+            "label": "(3 ; 1 ; 2)",
+            "whyWrong": "Le signe de b est −1."
+          },
+          {
+            "id": "c",
+            "label": "(5 ; 0 ; 0)",
+            "whyWrong": "Ce n'est pas la lecture des coefficients."
+          }
+        ],
+        "answer": "a",
+        "hint": "Coefficients de x, y, z.",
+        "steps": [
+          "(a ; b ; c)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : deux vecteurs sont orthogonaux si leur produit scalaire est nul.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Définition.",
+        "steps": [
+          "Vrai."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Distance AB pour A(0 ; 0 ; 0) et B(2 ; 3 ; 6) ?",
+        "answer": "7",
+        "hint": "√(4 + 9 + 36).",
+        "steps": [
+          "√49 = 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Distance de O au plan x + 2y + 2z − 9 = 0 ?",
+        "answer": "3",
+        "hint": "9/√9.",
+        "steps": [
+          "9/3 = 3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le rayon au carré dans l'équation d'une sphère.",
+      "why": "On écrit (x − a)² + (y − b)² + (z − c)² = R au lieu de R².",
+      "right": "Le second membre est R²."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre la distance au plan sans valeur absolue.",
+      "why": "Une distance est positive.",
+      "right": "Utiliser |a x₀ + b y₀ + c z₀ + d|."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Produit scalaire de u⃗(1 ; 2 ; 3) et v⃗(2 ; 1 ; −1) ?",
+        "answer": "1",
+        "hint": "xx′ + yy′ + zz′.",
+        "steps": [
+          "2 + 2 − 3 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Rayon de la sphère x² + y² + z² − 4x + 2y − 4 = 0 ?",
+        "answer": "3",
+        "hint": "Forme canonique.",
+        "steps": [
+          "(x − 2)² + (y + 1)² + z² = 4 + 1 + 4 = 9 : R = 3."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment savoir si un plan coupe une sphère selon un cercle.",
+      "model": "Je calcule la distance d du centre de la sphère au plan. Je la compare au rayon R : si d est plus petite que R, le plan coupe la sphère selon un cercle de rayon √(R² − d²). Si d = R, le plan est tangent. Si d > R, il n'y a pas d'intersection.",
+      "checklist": [
+        "J'ai parlé de la distance du centre au plan",
+        "J'ai comparé d et R",
+        "J'ai donné le rayon du cercle √(R² − d²)"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Sphère et plan tangent",
+      "situation": "L'espace est muni d'un repère orthonormé. Soit la sphère S d'équation x² + y² + z² − 2x + 4y − 6z − 11 = 0 et le plan P : 2x − y + 2z − 6 = 0.",
+      "tasks": [
+        {
+          "prompt": "Détermine le centre Ω et le rayon R de S.",
+          "points": 2,
+          "answer": "(x − 1)² + (y + 2)² + (z − 3)² = 25 : **Ω(1 ; −2 ; 3) et R = 5**."
+        },
+        {
+          "prompt": "Calcule la distance de Ω à P.",
+          "points": 2,
+          "answer": "d = |2 × 1 − (−2) + 2 × 3 − 6|/3 = |4|/3 = **4/3 ≈ 1,33**."
+        },
+        {
+          "prompt": "Quelle est l'intersection de S et de P ?",
+          "points": 2,
+          "answer": "d = 4/3 < 5 : **un cercle** de rayon √(25 − 16/9) = √209/3 ≈ **4,82**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "AB = √(Δx² + Δy² + Δz²).",
+        "u⃗ · v⃗ = 0 ⇔ vecteurs orthogonaux.",
+        "Plan : a x + b y + c z + d = 0, vecteur normal (a ; b ; c).",
+        "Sphère : (x − a)² + (y − b)² + (z − c)² = R².",
+        "d < R : cercle de rayon √(R² − d²) ; d = R : tangent."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vecteur normal à ax + by + cz + d = 0",
+          "back": "(a ; b ; c)."
+        },
+        {
+          "front": "Équation d'une sphère",
+          "back": "(x − a)² + (y − b)² + (z − c)² = R²."
+        },
+        {
+          "front": "Plan tangent à une sphère",
+          "back": "Distance du centre au plan égale à R."
+        },
+        {
+          "front": "Rayon du cercle d'intersection",
+          "back": "√(R² − d²)."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Milieu de A(2 ; 4 ; 6) et B(4 ; 0 ; 2) : ordonnée ?",
+          "answer": "2",
+          "hint": "(4 + 0)/2.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La sphère (x − 1)² + y² + (z + 2)² = 9 a pour centre :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "(1 ; 0 ; −2)"
+            },
+            {
+              "id": "b",
+              "label": "(−1 ; 0 ; 2)",
+              "whyWrong": "Attention au signe : x − 1 donne a = 1."
+            },
+            {
+              "id": "c",
+              "label": "(1 ; 0 ; 2)",
+              "whyWrong": "z + 2 donne c = −2."
+            }
+          ],
+          "answer": "a",
+          "hint": "Lire a, b, c.",
+          "steps": [
+            "(1 ; 0 ; −2)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Rayon de cette sphère ?",
+          "answer": "3",
+          "hint": "√9.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Distance de O à x + y + z − 3 = 0 (arrondie au centième) ?",
+          "answer": "1.73",
+          "tolerance": 0.005,
+          "hint": "3/√3.",
+          "steps": [
+            "√3 ≈ 1,73."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : si d = R, le plan est tangent à la sphère.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Un seul point commun.",
+          "steps": [
+            "Vrai."
+          ]
+        }
+      ]
+    }
+  ]
+}

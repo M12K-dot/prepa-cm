@@ -1,0 +1,383 @@
+{
+  "slug": "seconde-math-barycentre-points-ponderes",
+  "locale": "fr",
+  "topicCode": "MATH.VECT_BARY",
+  "title": "Barycentre de deux ou trois points pondérés",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Géométrie plane",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir et construire le barycentre de deux ou trois points pondérés",
+    "Calculer ses coordonnées",
+    "Utiliser la réduction de Σ aMA⃗"
+  ],
+  "competences": [
+    "Placer un point d'équilibre pondéré dans une situation concrète"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.MATH.GEO.3"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Trois villages A, B et C de l'Ouest veulent installer un centre de santé commun. Plus un village est peuplé, plus le centre doit être proche de lui. Le point d'équilibre pondéré par la population est un **barycentre**."
+    },
+    {
+      "type": "definition",
+      "term": "Point pondéré",
+      "md": "Un **point pondéré** est un couple (A, a), où A est un point et a un réel appelé **coefficient** ou masse."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Barycentre de deux points",
+      "md": "Si a + b ≠ 0, il existe un **unique point G** tel que **a GA⃗ + b GB⃗ = 0⃗**. G est le barycentre de (A, a) et (B, b), il est sur la droite (AB) et : **AG⃗ = b/(a + b) AB⃗**."
+    },
+    {
+      "type": "explain",
+      "title": "Lire le résultat",
+      "md": "G est **plus proche du point de plus grand coefficient**. Si a = b, G est le **milieu** de [AB] (isobarycentre). Si a et b sont de même signe, G est dans le segment [AB]. Si les deux coefficients sont multipliés par un même réel non nul, G ne change pas : c'est l'**homogénéité**.",
+      "simpler": "Sur une balançoire, l'adulte lourd est près du centre, l'enfant léger loin : le point d'équilibre est près du plus lourd."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Coordonnées et réduction",
+      "md": "- Coordonnées : **xG = (a xA + b xB)/(a + b)** et de même pour y.\n- **Réduction** : pour tout point M, **a MA⃗ + b MB⃗ = (a + b) MG⃗**.\n\nPour trois points pondérés (A, a), (B, b), (C, c) avec a + b + c ≠ 0 : G existe et est unique, xG = (a xA + b xB + c xC)/(a + b + c), et a MA⃗ + b MB⃗ + c MC⃗ = (a + b + c) MG⃗."
+    },
+    {
+      "type": "explain",
+      "title": "Associativité (barycentre partiel)",
+      "md": "On peut remplacer deux points par leur barycentre partiel affecté de la somme de leurs coefficients, si cette somme n'est pas nulle. Si H est barycentre de (A, a), (B, b), alors G, barycentre de (A, a), (B, b), (C, c), est le barycentre de (H, a + b) et (C, c)."
+    },
+    {
+      "type": "example",
+      "title": "Coordonnées",
+      "statement": "A(1 ; 2) et B(7 ; 5). Calcule le barycentre G de (A, 2) et (B, 1).",
+      "steps": [
+        "a + b = 3.",
+        "xG = (2 × 1 + 1 × 7)/3 = 9/3 = 3.",
+        "yG = (2 × 2 + 1 × 5)/3 = 9/3 = 3.",
+        "Contrôle : AG⃗ = (1/3) AB⃗ = (2 ; 1), donc G = (3 ; 3)."
+      ],
+      "result": "G(3 ; 3)."
+    },
+    {
+      "type": "example",
+      "title": "Isobarycentre et pondération",
+      "statement": "A(0 ; 0), B(6 ; 0), C(0 ; 6). Calcule l'isobarycentre puis le barycentre de (A, 1), (B, 2), (C, 3).",
+      "steps": [
+        "Isobarycentre : ((0 + 6 + 0)/3 ; (0 + 0 + 6)/3) = (2 ; 2).",
+        "Pondéré : somme 6. x = (0 + 12 + 0)/6 = 2, y = (0 + 0 + 18)/6 = 3.",
+        "G = (2 ; 3)."
+      ],
+      "result": "Isobarycentre (2 ; 2) ; barycentre pondéré (2 ; 3)."
+    },
+    {
+      "type": "method",
+      "title": "Construire ou calculer un barycentre",
+      "steps": [
+        "Vérifier que la somme des coefficients n'est pas nulle.",
+        "Utiliser AG⃗ = b/(a + b) AB⃗ ou les formules de coordonnées.",
+        "Placer G sur [AB] plus près du plus grand coefficient.",
+        "Vérifier avec a GA⃗ + b GB⃗ = 0⃗."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : le barycentre de (A, 1) et (B, 1) est le milieu de [AB].",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Coefficients égaux.",
+        "steps": [
+          "AG⃗ = 1/2 AB⃗."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Pour (A, 3) et (B, 1), où est G ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Plus près de B",
+            "whyWrong": "Le plus grand coefficient attire G."
+          },
+          {
+            "id": "b",
+            "label": "Plus près de A"
+          },
+          {
+            "id": "c",
+            "label": "Au milieu",
+            "whyWrong": "Les coefficients ne sont pas égaux."
+          }
+        ],
+        "answer": "b",
+        "hint": "AG⃗ = 1/4 AB⃗.",
+        "steps": [
+          "G est au quart de [AB] à partir de A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "(A, 1), (B, 3) avec AB = 8 cm. Longueur AG en cm ?",
+        "answer": "6",
+        "hint": "AG⃗ = 3/4 AB⃗.",
+        "steps": [
+          "3/4 × 8 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A(2 ; 0), B(8 ; 0), coefficients 1 et 2. Abscisse de G ?",
+        "answer": "6",
+        "hint": "(1 × 2 + 2 × 8)/3.",
+        "steps": [
+          "18/3 = 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chercher le barycentre de (A, 3) et (B, −3).",
+      "why": "La somme des coefficients est nulle : il n'existe pas.",
+      "right": "Il faut a + b ≠ 0."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Placer G plus près du point de plus petit coefficient.",
+      "why": "Le plus grand coefficient attire G.",
+      "right": "G est plus proche du point de coefficient le plus élevé (en valeur, pour des coefficients positifs)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "(A, 2) et (B, 3), AB = 10. Longueur AG ?",
+        "answer": "6",
+        "hint": "AG⃗ = 3/5 AB⃗.",
+        "steps": [
+          "3/5 × 10 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "G barycentre de (A, 1), (B, 1), (C, 1), A(1 ; 1), B(4 ; 1), C(1 ; 7). Ordonnée de G ?",
+        "answer": "3",
+        "hint": "Moyenne des ordonnées.",
+        "steps": [
+          "(1 + 1 + 7)/3 = 3."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi le barycentre de deux points est plus proche de celui qui a le plus grand coefficient.",
+      "model": "Dans a GA⃗ + b GB⃗ = 0⃗, les deux vecteurs se compensent. Pour que a GA⃗ compense b GB⃗ avec a plus grand que b, il faut que GA soit plus petit que GB : G est donc plus près de A, le point au plus grand coefficient.",
+      "checklist": [
+        "J'ai écrit la relation a GA⃗ + b GB⃗ = 0⃗",
+        "J'ai parlé de compensation",
+        "J'ai conclu que G est près du plus grand coefficient"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le centre de santé",
+      "situation": "Dans un repère en kilomètres, les villages ont pour coordonnées A(0 ; 0), B(6 ; 0), C(0 ; 6) et pour populations 1 000, 2 000 et 3 000 habitants. On place le centre de santé G au barycentre pondéré par ces populations.",
+      "tasks": [
+        {
+          "prompt": "Quels coefficients prendre ?",
+          "points": 1,
+          "answer": "On peut prendre **1, 2 et 3** (homogénéité)."
+        },
+        {
+          "prompt": "Calcule les coordonnées de G.",
+          "points": 2,
+          "answer": "xG = (1 × 0 + 2 × 6 + 3 × 0)/6 = **2** ; yG = (0 + 0 + 3 × 6)/6 = **3**. G(2 ; 3)."
+        },
+        {
+          "prompt": "Calcule la distance de G au village C.",
+          "points": 1,
+          "answer": "GC = √((0 − 2)² + (6 − 3)²) = √13 ≈ **3,6 km**."
+        },
+        {
+          "prompt": "Montre que 1·MA⃗ + 2·MB⃗ + 3·MC⃗ = 6·MG⃗ quel que soit M.",
+          "points": 2,
+          "answer": "C'est la propriété de réduction : la somme des coefficients vaut 6 et G est le barycentre."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "a + b ≠ 0 : le barycentre G de (A, a), (B, b) existe et est unique.",
+        "AG⃗ = b/(a + b) AB⃗ ; G plus près du plus grand coefficient.",
+        "Coefficients égaux : isobarycentre (milieu pour deux points).",
+        "Coordonnées : moyenne pondérée.",
+        "Réduction : Σ a MA⃗ = (Σ a) MG⃗."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Définition du barycentre de deux points",
+          "back": "a GA⃗ + b GB⃗ = 0⃗ avec a + b ≠ 0."
+        },
+        {
+          "front": "Isobarycentre de A et B",
+          "back": "Le milieu de [AB]."
+        },
+        {
+          "front": "Réduction",
+          "back": "a MA⃗ + b MB⃗ = (a + b) MG⃗."
+        },
+        {
+          "front": "Homogénéité",
+          "back": "Multiplier tous les coefficients par k ≠ 0 ne change pas G."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "G barycentre de (A, 1) et (B, 1), A(0 ; 0), B(4 ; 6). Abscisse de G ?",
+          "answer": "2",
+          "hint": "Milieu.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "(A, 1) et (B, 4), AB = 10. AG ?",
+          "answer": "8",
+          "hint": "4/5 × 10.",
+          "steps": [
+            "8."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour (A, 2) et (B, −2), le barycentre :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "N'existe pas"
+            },
+            {
+              "id": "b",
+              "label": "Est le milieu de [AB]",
+              "whyWrong": "Il faudrait des coefficients égaux."
+            },
+            {
+              "id": "c",
+              "label": "Est confondu avec A",
+              "whyWrong": "Impossible."
+            }
+          ],
+          "answer": "a",
+          "hint": "a + b = 0.",
+          "steps": [
+            "La somme est nulle."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A(1 ; 0), B(5 ; 4). G barycentre de (A, 3), (B, 1). Ordonnée de G ?",
+          "answer": "1",
+          "hint": "(3 × 0 + 1 × 4)/4.",
+          "steps": [
+            "1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : si G est le barycentre de (A, a), (B, b), alors a MA⃗ + b MB⃗ = (a + b) MG⃗ pour tout M.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Propriété de réduction.",
+          "steps": [
+            "C'est la propriété de réduction."
+          ]
+        }
+      ]
+    }
+  ]
+}

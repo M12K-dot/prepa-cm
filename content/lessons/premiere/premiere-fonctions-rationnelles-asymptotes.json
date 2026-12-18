@@ -1,0 +1,429 @@
+{
+  "slug": "premiere-fonctions-rationnelles-asymptotes",
+  "locale": "fr",
+  "topicCode": "FM.FONC_RAT",
+  "title": "Fonctions rationnelles : asymptotes et centre de symétrie",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Algèbre et analyse",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Déterminer l'ensemble de définition d'une fonction rationnelle",
+    "Trouver les asymptotes verticale, horizontale ou oblique",
+    "Prouver qu'un point est centre de symétrie de la courbe"
+  ],
+  "competences": [
+    "Étudier une fonction rationnelle et tracer sa courbe avec ses éléments remarquables"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.MATH.FONC_RAT"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une coopérative de Dschang paie 6 000 F de frais fixes pour transporter ses sacs de pommes de terre, plus 200 F par sac. Le coût par sac est (200x + 6 000)/x. Plus x est grand, plus ce coût **se rapproche de 200 F**, sans jamais l'atteindre.\n\nCette droite dont la courbe se rapproche est une **asymptote**. Tu vas apprendre à la trouver."
+    },
+    {
+      "type": "definition",
+      "term": "Fonction rationnelle",
+      "md": "Une **fonction rationnelle** est un quotient de deux polynômes : f(x) = P(x)/Q(x). Elle est définie pour tous les réels x tels que **Q(x) ≠ 0**."
+    },
+    {
+      "type": "explain",
+      "title": "Écrire f sous une forme plus lisible",
+      "md": "Pour f(x) = (ax + b)/(cx + d), ou pour un numérateur de degré 2 sur un dénominateur de degré 1, on écrit :\n\n- f(x) = α + β/(x − x₀), ou\n- f(x) = αx + β + γ/(x − x₀).\n\nExemple : (2x + 1)/(x − 1). On remarque que 2x + 1 = 2(x − 1) + 3, donc f(x) = 2 + 3/(x − 1).",
+      "simpler": "On « sort » du quotient la partie entière. Le reste est une petite fraction qui devient presque nulle quand x est très grand."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Les trois types d'asymptotes",
+      "md": "- Si f(x) tend vers +∞ ou −∞ quand x tend vers a, la droite **x = a** est asymptote **verticale**.\n- Si f(x) tend vers un réel L quand x tend vers +∞ (ou −∞), la droite **y = L** est asymptote **horizontale**.\n- Si f(x) − (ax + b) tend vers 0 quand x tend vers +∞ (ou −∞), avec a ≠ 0, la droite **y = ax + b** est asymptote **oblique**."
+    },
+    {
+      "type": "example",
+      "title": "Asymptotes d'une fonction homographique",
+      "statement": "Étudie les asymptotes de f(x) = (2x + 1)/(x − 1).",
+      "steps": [
+        "Df = ℝ privé de 1.",
+        "f(x) = 2 + 3/(x − 1).",
+        "Quand x tend vers 1, x − 1 tend vers 0 : f(x) tend vers +∞ à droite et vers −∞ à gauche. Asymptote verticale x = 1.",
+        "Quand x tend vers ±∞, 3/(x − 1) tend vers 0, donc f(x) tend vers 2. Asymptote horizontale y = 2."
+      ],
+      "result": "Asymptotes : x = 1 et y = 2."
+    },
+    {
+      "type": "explain",
+      "title": "Position de la courbe par rapport à l'asymptote",
+      "md": "On étudie le **signe de la différence** d(x) = f(x) − (ax + b).\n\n- d(x) > 0 : la courbe est **au-dessus** de la droite.\n- d(x) < 0 : la courbe est **en dessous**.\n\nPour f(x) = 2 + 3/(x − 1), d(x) = 3/(x − 1) a le signe de x − 1 : courbe au-dessus de y = 2 si x > 1, en dessous si x < 1."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Centre de symétrie",
+      "md": "Le point I(a ; b) est **centre de symétrie** de la courbe de f si, pour tout h tel que a + h appartient à Df :\n\n- a − h appartient aussi à Df ;\n- **f(a + h) + f(a − h) = 2b**."
+    },
+    {
+      "type": "example",
+      "title": "Asymptote oblique et centre de symétrie",
+      "statement": "Soit g(x) = (x² + x − 1)/(x − 1). Trouve les asymptotes et montre que I(1 ; 3) est centre de symétrie.",
+      "steps": [
+        "Division : x² + x − 1 = (x − 1)(x + 2) + 1, donc g(x) = x + 2 + 1/(x − 1).",
+        "En 1, le terme 1/(x − 1) tend vers l'infini : asymptote verticale x = 1.",
+        "g(x) − (x + 2) = 1/(x − 1) tend vers 0 à l'infini : asymptote oblique y = x + 2.",
+        "g(1 + h) = 3 + h + 1/h et g(1 − h) = 3 − h − 1/h.",
+        "g(1 + h) + g(1 − h) = 6 = 2 × 3."
+      ],
+      "result": "Asymptotes x = 1 et y = x + 2 ; centre de symétrie I(1 ; 3), point d'intersection des asymptotes."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une fonction rationnelle",
+      "steps": [
+        "Chercher les valeurs qui annulent le dénominateur : ensemble de définition.",
+        "Calculer les limites aux bornes de l'ensemble de définition.",
+        "En déduire les asymptotes et la position de la courbe.",
+        "Calculer la dérivée, étudier son signe, dresser le tableau de variation.",
+        "Vérifier l'éventuel centre de symétrie, puis tracer les asymptotes avant la courbe."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est l'ensemble de définition de f(x) = (x + 4)/(2x − 6) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ℝ privé de −4",
+            "whyWrong": "−4 annule le numérateur ; seul le dénominateur compte."
+          },
+          {
+            "id": "b",
+            "label": "ℝ privé de 3"
+          },
+          {
+            "id": "c",
+            "label": "ℝ privé de 6",
+            "whyWrong": "Il faut résoudre 2x − 6 = 0, ce qui donne x = 3."
+          }
+        ],
+        "answer": "b",
+        "hint": "Résous 2x − 6 = 0.",
+        "steps": [
+          "2x − 6 = 0 donne x = 3, valeur interdite."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si f(x) = 5 + 2/(x + 3), la droite y = 5 est asymptote horizontale.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Que devient 2/(x + 3) quand x est très grand ?",
+        "steps": [
+          "2/(x + 3) tend vers 0, donc f(x) tend vers 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Écris f(x) = (3x + 5)/(x + 1) sous la forme α + β/(x + 1). α = [1] et β = [2].",
+        "answer": "[\"3\",\"2\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Fais apparaître 3(x + 1) au numérateur.",
+        "steps": [
+          "3x + 5 = 3(x + 1) + 2.",
+          "f(x) = 3 + 2/(x + 1)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Quelle est l'ordonnée de l'asymptote horizontale de f(x) = (4x − 1)/(2x + 7) ?",
+        "answer": "2",
+        "hint": "À l'infini, compare les termes de plus haut degré.",
+        "steps": [
+          "La limite est celle de 4x/(2x) = 2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire : le numérateur s'annule en x = a, donc x = a est asymptote verticale.",
+      "why": "Une asymptote verticale vient d'une valeur interdite où f tend vers l'infini, donc du dénominateur. Un numérateur nul donne seulement f(x) = 0.",
+      "right": "Chercher les zéros du dénominateur, puis vérifier la limite."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le facteur 2 : montrer f(a + h) + f(a − h) = b.",
+      "why": "La relation traduit que b est la moyenne des deux images.",
+      "right": "f(a + h) + f(a − h) = 2b."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "g(x) = x − 4 + 3/(x − 2). Quelle est l'ordonnée du centre de symétrie (point d'intersection des asymptotes) ?",
+        "answer": "-2",
+        "hint": "Le centre est sur x = 2 et sur l'asymptote oblique.",
+        "steps": [
+          "Asymptotes : x = 2 et y = x − 4.",
+          "En x = 2 : y = 2 − 4 = −2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "h(x) = (x² − 2x + 4)/(x − 2) s'écrit x + c/(x − 2). Que vaut c ?",
+        "answer": "4",
+        "hint": "Mets x en facteur dans x² − 2x.",
+        "steps": [
+          "x² − 2x + 4 = x(x − 2) + 4.",
+          "h(x) = x + 4/(x − 2), donc c = 4."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade ce qu'est une asymptote et comment on trouve l'asymptote oblique.",
+      "model": "Une asymptote est une droite dont la courbe se rapproche autant qu'on veut quand on part vers l'infini. Pour une asymptote oblique y = ax + b, on écrit f(x) = ax + b + un reste, puis on montre que ce reste tend vers 0. Le signe du reste dit si la courbe est au-dessus ou en dessous.",
+      "checklist": [
+        "J'ai dit qu'une asymptote est une droite approchée à l'infini",
+        "J'ai parlé de f(x) − (ax + b) qui tend vers 0",
+        "J'ai relié le signe de la différence à la position de la courbe"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le coût de transport d'un sac",
+      "situation": "Une coopérative paie 6 000 F de frais fixes et 200 F par sac transporté. Le coût moyen d'un sac, pour x sacs (x > 0), est C(x) = (200x + 6 000)/x.",
+      "tasks": [
+        {
+          "prompt": "Écris C(x) sous la forme α + β/x.",
+          "points": 1,
+          "answer": "C(x) = **200 + 6 000/x**."
+        },
+        {
+          "prompt": "Calcule C(30) et interprète.",
+          "points": 1,
+          "answer": "C(30) = 200 + 200 = **400 F** : avec 30 sacs, chaque sac revient à 400 F."
+        },
+        {
+          "prompt": "Donne l'asymptote horizontale et interprète.",
+          "points": 2,
+          "answer": "6 000/x tend vers 0 : **y = 200**. Le coût moyen se rapproche de 200 F sans l'atteindre."
+        },
+        {
+          "prompt": "À partir de combien de sacs le coût moyen est-il au plus 250 F ?",
+          "points": 2,
+          "hint": "Isole 6 000/x.",
+          "answer": "200 + 6 000/x ≤ 250 donne 6 000/x ≤ 50, soit **x ≥ 120** (car x > 0)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "f = P/Q est définie là où Q(x) ≠ 0.",
+        "Limite infinie en a : asymptote verticale x = a.",
+        "Limite finie L à l'infini : asymptote horizontale y = L.",
+        "f(x) − (ax + b) tend vers 0 : asymptote oblique y = ax + b.",
+        "I(a ; b) centre de symétrie : f(a + h) + f(a − h) = 2b."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ensemble de définition d'une fonction rationnelle",
+          "back": "Tous les réels qui n'annulent pas le dénominateur."
+        },
+        {
+          "front": "Asymptote verticale",
+          "back": "x = a quand f(x) tend vers l'infini en a."
+        },
+        {
+          "front": "Asymptote oblique",
+          "back": "y = ax + b quand f(x) − (ax + b) tend vers 0 à l'infini."
+        },
+        {
+          "front": "Centre de symétrie I(a ; b)",
+          "back": "f(a + h) + f(a − h) = 2b."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Quelle valeur de x est interdite pour f(x) = 7/(x + 5) ?",
+          "answer": "-5",
+          "hint": "Annule le dénominateur.",
+          "steps": [
+            "x + 5 = 0 donne x = −5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est l'asymptote horizontale de f(x) = (x + 1)/(x² + 1) ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "y = 0"
+            },
+            {
+              "id": "b",
+              "label": "y = 1",
+              "whyWrong": "Le dénominateur est de degré 2 : il l'emporte sur le numérateur."
+            },
+            {
+              "id": "c",
+              "label": "Il n'y en a pas",
+              "whyWrong": "La limite à l'infini existe et vaut 0."
+            }
+          ],
+          "answer": "a",
+          "hint": "Compare les degrés.",
+          "steps": [
+            "La limite est celle de x/x² = 1/x, soit 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la courbe de f(x) = 2x + 1 + 5/x admet y = 2x + 1 comme asymptote oblique.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Calcule f(x) − (2x + 1).",
+          "steps": [
+            "f(x) − (2x + 1) = 5/x, qui tend vers 0."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "f(x) = 3 − 2/(x + 4). Quelle est l'abscisse du centre de symétrie de sa courbe ?",
+          "answer": "-4",
+          "hint": "Il se trouve sur l'asymptote verticale.",
+          "steps": [
+            "L'asymptote verticale est x = −4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Pour f(x) = x + 2 + 1/(x − 1), où est la courbe par rapport à la droite y = x + 2 quand x < 1 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Au-dessus",
+              "whyWrong": "Pour x < 1, x − 1 est négatif, donc 1/(x − 1) aussi."
+            },
+            {
+              "id": "b",
+              "label": "Sur la droite",
+              "whyWrong": "1/(x − 1) n'est jamais nul."
+            },
+            {
+              "id": "c",
+              "label": "En dessous"
+            }
+          ],
+          "answer": "c",
+          "hint": "Étudie le signe de 1/(x − 1).",
+          "steps": [
+            "f(x) − (x + 2) = 1/(x − 1) < 0 pour x < 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

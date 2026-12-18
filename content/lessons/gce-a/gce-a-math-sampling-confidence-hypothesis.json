@@ -1,0 +1,404 @@
+{
+  "slug": "gce-a-math-sampling-confidence-hypothesis",
+  "locale": "en",
+  "topicCode": "PG.AMATH.SAMPLING",
+  "title": "Sampling, confidence intervals and hypothesis tests",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Statistics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe random sampling and its purpose",
+    "Construct confidence intervals for a mean when σ is known",
+    "Carry out and interpret a z-test of a mean"
+  ],
+  "competences": [
+    "State hypotheses before calculating",
+    "Interpret a result in the context of the problem"
+  ],
+  "prerequisites": [
+    "GA.MATH.STATS_DATA"
+  ],
+  "syllabusRefs": [
+    "GCE-A.MATH.PG.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A teacher in Bamenda wants to know whether the mean score of her class matches the national mean of 60. She cannot test every pupil in the country, so she uses a **sample** and the rules of inference."
+    },
+    {
+      "type": "explain",
+      "title": "Sampling and the sample mean",
+      "md": "A **random sample** gives every member an equal chance of selection. If X has mean μ and standard deviation σ, the sample mean X̄ of n values has mean μ and standard error σ/√n, and is normally distributed if X is normal (or n is large).",
+      "simpler": "Averages of bigger samples vary less."
+    },
+    {
+      "type": "explain",
+      "title": "Confidence intervals and tests",
+      "md": "A 95 % confidence interval for μ when σ is known is x̄ ± 1.96 σ/√n. A hypothesis test compares a null hypothesis H₀ with an alternative H₁, uses the test statistic z = (x̄ − μ)/(σ/√n) and rejects H₀ if z falls in the critical region.",
+      "simpler": "How far is the sample mean from the claimed mean, in standard errors?"
+    },
+    {
+      "type": "definition",
+      "term": "Standard error",
+      "md": "The standard deviation of the sample mean, σ/√n."
+    },
+    {
+      "type": "definition",
+      "term": "Significance level",
+      "md": "The probability of rejecting H₀ when it is true (a type I error). Usually 5 %."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Critical values",
+      "md": "For a 5 % significance level: ±1.96 (two-tailed) and 1.645 (one-tailed). For 90 % confidence use 1.645; for 99 %, 2.576."
+    },
+    {
+      "type": "formula",
+      "label": "Confidence interval",
+      "expr": "x̄ ± z (σ/√n)"
+    },
+    {
+      "type": "formula",
+      "label": "Test statistic",
+      "expr": "z = (x̄ − μ₀)/(σ/√n)"
+    },
+    {
+      "type": "formula",
+      "label": "Sample size for margin e",
+      "expr": "n ≥ (zσ/e)²"
+    },
+    {
+      "type": "method",
+      "title": "Hypothesis test of a mean",
+      "steps": [
+        "State H₀ and H₁ (one- or two-tailed).",
+        "Choose the significance level.",
+        "Calculate z.",
+        "Compare with the critical value.",
+        "State the conclusion in context, without saying that H₀ is ‘proved’."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Confidence interval",
+      "statement": "A sample of n = 36 has mean 52, with σ = 12. Find a 95 % confidence interval.",
+      "steps": [
+        "SE = 12/6 = 2.",
+        "Margin = 1.96 × 2 = 3.92."
+      ],
+      "result": "(48.08, 55.92)"
+    },
+    {
+      "type": "example",
+      "title": "One-tailed test",
+      "statement": "H₀: μ = 50, H₁: μ > 50, σ = 10. A sample of 25 has mean 53. Test at 5 %.",
+      "steps": [
+        "SE = 10/5 = 2.",
+        "z = 3/2 = 1.5.",
+        "1.5 < 1.645."
+      ],
+      "result": "Do not reject H₀: insufficient evidence of an increase"
+    },
+    {
+      "type": "example",
+      "title": "Sample size",
+      "statement": "How large must n be for a 95 % margin of error of at most 1 when σ = 12?",
+      "steps": [
+        "n ≥ (1.96 × 12/1)² = 553.2."
+      ],
+      "result": "n = 554"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In a random sample:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "every member has an equal chance of selection"
+          },
+          {
+            "id": "b",
+            "label": "the first volunteers are chosen",
+            "whyWrong": "That is a convenience sample."
+          },
+          {
+            "id": "c",
+            "label": "only typical members are chosen",
+            "whyWrong": "That is biased."
+          }
+        ],
+        "answer": "a",
+        "hint": "Think of a lottery.",
+        "steps": [
+          "Equal chance."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: increasing the sample size makes a confidence interval narrower, other things equal.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "SE = σ/√n.",
+        "steps": [
+          "SE falls as n rises."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "σ = 20 and n = 100. Find the standard error.",
+        "answer": "2",
+        "hint": "σ/√n.",
+        "steps": [
+          "20/10 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "The standard error is 2. Find the margin of a 95 % confidence interval to 2 decimal places.",
+        "tolerance": 0.001,
+        "answer": "3.92",
+        "hint": "1.96 × SE.",
+        "steps": [
+          "3.92."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "x̄ = 105, μ₀ = 100, σ = 15 and n = 36. Find z.",
+        "answer": "2",
+        "hint": "SE = 2.5.",
+        "steps": [
+          "z = 5/2.5 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Find the smallest n for a 95 % margin of at most 2 when σ = 10.",
+        "answer": "97",
+        "hint": "(1.96σ/e)².",
+        "steps": [
+          "(9.8)² = 96.04, so n = 97."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing ‘H₀ is true’ after failing to reject it.",
+      "why": "The test only shows that the evidence is not strong enough against H₀.",
+      "right": "Say ‘there is insufficient evidence to reject H₀’."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain what a 95 % confidence interval means.",
+      "model": "If we repeated the sampling many times and built an interval each time, about 95 % of those intervals would contain the true mean. A single interval either contains μ or not.",
+      "checklist": [
+        "I referred to repeated sampling",
+        "I said 95 % of intervals contain μ",
+        "I did not say μ moves"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A teacher's claim",
+      "situation": "A teacher claims the mean mark is 60. A sample of 49 pupils has mean 57. The standard deviation of marks is known to be 14.",
+      "tasks": [
+        {
+          "prompt": "State the hypotheses.",
+          "points": 1,
+          "hint": "Two-tailed.",
+          "answer": "H₀: μ = 60, H₁: μ ≠ 60."
+        },
+        {
+          "prompt": "Test at the 5 % level.",
+          "points": 3,
+          "hint": "Compare with ±1.96.",
+          "answer": "SE = 14/7 = 2, z = −1.5. |z| < 1.96, so do not reject H₀."
+        },
+        {
+          "prompt": "Construct a 95 % confidence interval for μ and comment.",
+          "points": 2,
+          "hint": "x̄ ± 1.96 SE.",
+          "answer": "57 ± 3.92 = (53.08, 60.92). It contains 60, consistent with the test."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Standard error",
+          "back": "σ/√n"
+        },
+        {
+          "front": "95 % critical value",
+          "back": "1.96 two-tailed"
+        },
+        {
+          "front": "Test statistic",
+          "back": "(x̄ − μ₀)/(σ/√n)"
+        },
+        {
+          "front": "Type I error",
+          "back": "Rejecting a true H₀"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Random samples avoid bias.",
+        "SE = σ/√n.",
+        "95 % CI: x̄ ± 1.96 SE.",
+        "Compare z with the critical value.",
+        "Conclude in context."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The null hypothesis H₀ is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "the claim assumed true unless the data contradict it"
+            },
+            {
+              "id": "b",
+              "label": "always what the researcher wants to prove",
+              "whyWrong": "That is usually H₁."
+            },
+            {
+              "id": "c",
+              "label": "the sample mean",
+              "whyWrong": "That is a statistic."
+            }
+          ],
+          "answer": "a",
+          "hint": "Innocent until proved guilty.",
+          "steps": [
+            "The default claim."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the margin of a 90 % confidence interval (z = 1.645) when σ = 10 and n = 100.",
+          "tolerance": 0.001,
+          "answer": "1.645",
+          "hint": "z × σ/√n.",
+          "steps": [
+            "1.645 × 1 = 1.645."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a type I error means rejecting a true null hypothesis.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Definition.",
+          "steps": [
+            "Probability equals the significance level."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A two-tailed test gives z = 1.96. Find the p-value.",
+          "tolerance": 0.01,
+          "answer": "0.05",
+          "hint": "Both tails.",
+          "steps": [
+            "2 × 0.025 = 0.05."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "n = 64, σ = 8 and x̄ = 100. Find the lower limit of the 95 % confidence interval to 2 decimal places.",
+          "tolerance": 0.001,
+          "answer": "98.04",
+          "hint": "SE = 1.",
+          "steps": [
+            "100 − 1.96 = 98.04."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "slug": "bepc-math-pgcd-ppcm",
+  "locale": "fr",
+  "topicCode": "FM.ARITH_PGCD",
+  "title": "Nombres premiers, PGCD et PPCM",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Nombres et calculs",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Décomposer un entier en produit de facteurs premiers",
+    "Calculer un PGCD et un PPCM",
+    "Rendre une fraction irréductible"
+  ],
+  "competences": [
+    "Choisir entre PGCD et PPCM pour résoudre un problème de la vie courante"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.NC.2"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Maman Abena a **48 mangues** et **60 oranges**. Elle veut faire le plus grand nombre de paniers identiques sans rien laisser. Combien de paniers ? La réponse s'appelle un **PGCD**."
+    },
+    {
+      "type": "definition",
+      "term": "Nombre premier",
+      "md": "Un entier naturel est **premier** s'il a **exactement deux diviseurs** : 1 et lui-même. Exemples : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. Le nombre **1 n'est pas premier**."
+    },
+    {
+      "type": "explain",
+      "title": "Décomposer en facteurs premiers",
+      "md": "Tout entier supérieur ou égal à 2 s'écrit comme produit de nombres premiers, d'une seule façon (à l'ordre près). On divise par 2 tant qu'on peut, puis par 3, 5, 7…\n\n60 = 2 × 30 = 2 × 2 × 15 = 2 × 2 × 3 × 5, soit **60 = 2² × 3 × 5**.",
+      "simpler": "Les nombres premiers sont les briques : chaque nombre se construit en les multipliant."
+    },
+    {
+      "type": "definition",
+      "term": "PGCD et PPCM",
+      "md": "- **PGCD(a ; b)** : le plus grand entier qui divise à la fois a et b.\n- **PPCM(a ; b)** : le plus petit entier non nul qui est à la fois multiple de a et de b.\n\nDeux nombres sont **premiers entre eux** quand leur PGCD vaut 1."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Avec les décompositions",
+      "md": "- PGCD : on prend les facteurs premiers **communs**, avec le **plus petit** exposant.\n- PPCM : on prend **tous** les facteurs premiers, avec le **plus grand** exposant."
+    },
+    {
+      "type": "formula",
+      "label": "Lien entre PGCD et PPCM",
+      "expr": "PGCD(a ; b) × PPCM(a ; b) = a × b"
+    },
+    {
+      "type": "explain",
+      "title": "L'algorithme d'Euclide",
+      "md": "Pour des nombres difficiles à décomposer : on fait la division euclidienne du plus grand par le plus petit, puis on recommence avec le diviseur et le reste. Le **PGCD est le dernier reste non nul**."
+    },
+    {
+      "type": "method",
+      "title": "Rendre une fraction irréductible",
+      "steps": [
+        "Calculer le PGCD du numérateur et du dénominateur.",
+        "Diviser le numérateur par ce PGCD.",
+        "Diviser le dénominateur par ce PGCD.",
+        "Vérifier que les deux nouveaux nombres sont premiers entre eux."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "PGCD et PPCM de 48 et 60",
+      "statement": "Calcule PGCD(48 ; 60) et PPCM(48 ; 60).",
+      "steps": [
+        "48 = 2⁴ × 3 et 60 = 2² × 3 × 5.",
+        "PGCD = 2² × 3 = 12.",
+        "PPCM = 2⁴ × 3 × 5 = 240.",
+        "Vérification : 12 × 240 = 2 880 = 48 × 60."
+      ],
+      "result": "PGCD = 12 ; PPCM = 240."
+    },
+    {
+      "type": "example",
+      "title": "Euclide, puis fraction irréductible",
+      "statement": "Calcule PGCD(462 ; 198) puis simplifie 198/462.",
+      "steps": [
+        "462 = 198 × 2 + 66.",
+        "198 = 66 × 3 + 0.",
+        "Le dernier reste non nul est 66.",
+        "198 / 66 = 3 et 462 / 66 = 7."
+      ],
+      "result": "PGCD = 66 et 198/462 = 3/7."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour le PGCD, prendre tous les facteurs avec les plus grands exposants.",
+      "why": "C'est la règle du PPCM ; le résultat serait plus grand que les nombres de départ, il ne pourrait pas les diviser.",
+      "right": "PGCD : facteurs communs, plus petits exposants."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« 51 est premier. »",
+      "why": "5 + 1 = 6 est divisible par 3, donc 51 aussi : 51 = 3 × 17.",
+      "right": "Toujours tester la divisibilité par 2, 3, 5, 7, 11… avant de conclure."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment tu sais, dans un problème, s'il faut un PGCD ou un PPCM.",
+      "model": "Si je **partage** ou découpe en parts égales les plus grandes possibles sans reste, je cherche un **diviseur** commun : le **PGCD**. Si des évènements se **répètent** et que je cherche la prochaine fois où ils tombent ensemble, je cherche un **multiple** commun : le **PPCM**.",
+      "checklist": [
+        "J'ai relié partage à PGCD",
+        "J'ai relié répétition à PPCM",
+        "J'ai donné un exemple"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Les paniers et les mototaxis",
+      "situation": "Maman Abena a 48 mangues et 60 oranges. Devant son étal, deux lignes de minibus partent ensemble à **6 h 00** ; l'une repart toutes les **12 minutes**, l'autre toutes les **18 minutes**.",
+      "tasks": [
+        {
+          "prompt": "Quel est le plus grand nombre de paniers identiques qu'elle peut faire ?",
+          "points": 2,
+          "hint": "Partage sans reste.",
+          "answer": "PGCD(48 ; 60) = **12 paniers**."
+        },
+        {
+          "prompt": "Que contient chaque panier ?",
+          "points": 1,
+          "answer": "48 / 12 = **4 mangues** et 60 / 12 = **5 oranges**."
+        },
+        {
+          "prompt": "À quelle heure les deux minibus repartent-ils de nouveau ensemble ?",
+          "points": 2,
+          "hint": "Répétition.",
+          "answer": "PPCM(12 ; 18) = 36 minutes, donc à **6 h 36**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lequel de ces nombres est premier ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1",
+            "whyWrong": "1 n'a qu'un seul diviseur."
+          },
+          {
+            "id": "b",
+            "label": "21",
+            "whyWrong": "21 = 3 × 7."
+          },
+          {
+            "id": "c",
+            "label": "23"
+          }
+        ],
+        "answer": "c",
+        "hint": "Exactement deux diviseurs.",
+        "steps": [
+          "23 n'est divisible que par 1 et 23."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule PGCD(36 ; 90).",
+        "answer": "18",
+        "hint": "Décompose les deux nombres.",
+        "steps": [
+          "36 = 2² × 3² ; 90 = 2 × 3² × 5.",
+          "PGCD = 2 × 3² = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule PPCM(8 ; 14).",
+        "answer": "56",
+        "hint": "8 = 2³ ; 14 = 2 × 7.",
+        "steps": [
+          "PPCM = 2³ × 7 = 56."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Avec l'algorithme d'Euclide, calcule PGCD(1 053 ; 325).",
+        "answer": "13",
+        "hint": "1053 = 325 × 3 + 78.",
+        "steps": [
+          "1053 = 325 × 3 + 78.",
+          "325 = 78 × 4 + 13.",
+          "78 = 13 × 6 + 0.",
+          "PGCD = 13."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 14 et 15 sont premiers entre eux.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Cherche un diviseur commun.",
+        "steps": [
+          "14 = 2 × 7 et 15 = 3 × 5 : PGCD = 1."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un nombre premier a exactement deux diviseurs ; 1 n'est pas premier.",
+        "PGCD : facteurs communs, plus petits exposants.",
+        "PPCM : tous les facteurs, plus grands exposants.",
+        "Euclide : le PGCD est le dernier reste non nul.",
+        "Fraction irréductible : diviser les deux termes par leur PGCD."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Définition d'un nombre premier ?",
+          "back": "Exactement deux diviseurs : 1 et lui-même."
+        },
+        {
+          "front": "Décomposition de 60 ?",
+          "back": "2² × 3 × 5."
+        },
+        {
+          "front": "Que vaut PGCD × PPCM ?",
+          "back": "Le produit a × b."
+        },
+        {
+          "front": "Quand deux nombres sont-ils premiers entre eux ?",
+          "back": "Quand leur PGCD vaut 1."
+        },
+        {
+          "front": "Partage maximal sans reste ?",
+          "back": "PGCD."
+        },
+        {
+          "front": "Prochaine coïncidence de deux cycles ?",
+          "back": "PPCM."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La décomposition de 84 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2² × 3 × 7"
+            },
+            {
+              "id": "b",
+              "label": "4 × 21",
+              "whyWrong": "4 et 21 ne sont pas premiers."
+            },
+            {
+              "id": "c",
+              "label": "2 × 3 × 14",
+              "whyWrong": "14 n'est pas premier."
+            }
+          ],
+          "answer": "a",
+          "hint": "Tous les facteurs doivent être premiers.",
+          "steps": [
+            "84 = 2 × 2 × 3 × 7."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "PGCD(75 ; 120) ?",
+          "answer": "15",
+          "hint": "75 = 3 × 5².",
+          "steps": [
+            "120 = 2³ × 3 × 5 ; PGCD = 3 × 5 = 15."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "PPCM(15 ; 20) ?",
+          "answer": "60",
+          "hint": "Plus grands exposants.",
+          "steps": [
+            "2² × 3 × 5 = 60."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "La forme irréductible de 84/126 est [1]/[2].",
+          "answer": "[\"2\",\"3\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "2"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "3"
+                ],
+                "numeric": true
+              }
+            ]
+          },
+          "hint": "PGCD(84 ; 126) = 42.",
+          "steps": [
+            "84 / 42 = 2 et 126 / 42 = 3."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : 2 est le seul nombre premier pair.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Un autre pair est divisible par 2.",
+          "steps": [
+            "Tout pair plus grand que 2 a au moins trois diviseurs."
+          ]
+        }
+      ]
+    }
+  ]
+}

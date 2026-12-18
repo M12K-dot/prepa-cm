@@ -1,0 +1,500 @@
+{
+  "slug": "premiere-derivee-sens-de-variation",
+  "locale": "fr",
+  "topicCode": "MATH.DERIV1",
+  "title": "Dérivée, sens de variation et extremums",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Dérivation et étude de fonctions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Déterminer le sens de variation d'une fonction à partir du signe de sa dérivée",
+    "Dresser le tableau de variation d'une fonction polynôme ou rationnelle simple",
+    "Trouver les extremums locaux d'une fonction et résoudre un problème d'optimisation"
+  ],
+  "competences": [
+    "Étudier le signe d'une dérivée factorisée à l'aide d'un tableau de signes",
+    "Modéliser une situation de la vie courante (bénéfice, aire) par une fonction et en chercher le maximum"
+  ],
+  "prerequisites": [
+    "MATH.SECOND_DEGRE",
+    "FM.POLYNOMES"
+  ],
+  "syllabusRefs": [
+    "CL1.MATH.DERIV"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Awa, tailleuse au marché A de Bafoussam, se demande combien de chemises elle doit coudre chaque semaine pour gagner le plus d'argent. Si elle en fait trop peu, elle gagne peu ; si elle en fait trop, elle doit baisser ses prix et acheter plus de tissu. Il existe un **nombre idéal**.\n\nPour le trouver sans essayer toutes les valeurs, on utilise un outil puissant : le **signe de la dérivée**. Il dit où une fonction monte, où elle descend, et où elle atteint son sommet."
+    },
+    {
+      "type": "explain",
+      "title": "Le signe de la dérivée donne le sens de variation",
+      "md": "Le nombre dérivé f'(a) est la pente de la tangente à la courbe au point d'abscisse a.\n\n- Si la pente est **positive** sur tout un intervalle, la courbe **monte** : f est croissante.\n- Si la pente est **négative** sur tout un intervalle, la courbe **descend** : f est décroissante.\n- Si la pente est **nulle** sur tout un intervalle, f est constante.\n\nAinsi, pour étudier les variations de f, on n'a plus besoin de comparer f(a) et f(b) : il suffit d'étudier le **signe de f'(x)**.",
+      "simpler": "Imagine que tu marches sur la courbe de gauche à droite. Si ta pente est positive, tu montes ; si elle est négative, tu descends. La dérivée, c'est ta pente à chaque pas.",
+      "more": "On peut affiner : si f'(x) > 0 sur I sauf en quelques points isolés où f'(x) = 0, f est encore strictement croissante sur I. C'est le cas de x ↦ x³ sur ℝ, dont la dérivée 3x² s'annule seulement en 0."
+    },
+    {
+      "type": "lab",
+      "title": "Une fonction et sa dérivée",
+      "md": "Bouge a, b et c. La courbe bleue est f, la verte est sa dérivée f ′. Là où f ′ coupe l'axe des x (f ′ = 0), f change de sens de variation.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": -2,
+          "max": 2,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "value": -3
+        },
+        {
+          "name": "c",
+          "label": "c",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 0
+        }
+      ],
+      "plot": {
+        "xMin": -3,
+        "xMax": 3,
+        "yMin": -10,
+        "yMax": 10,
+        "xLabel": "x",
+        "yLabel": "y",
+        "curves": [
+          {
+            "expr": "a*x^3+b*x+c",
+            "label": "f(x) = ax³ + bx + c"
+          },
+          {
+            "expr": "3*a*x^2+b",
+            "label": "f ′(x) = 3ax² + b"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "f ′(0)",
+          "expr": "b",
+          "digits": 2
+        }
+      ],
+      "caption": "Quand f ′ > 0, f monte ; quand f ′ < 0, f descend."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Signe de la dérivée et variations",
+      "md": "Soit f une fonction dérivable sur un intervalle I.\n\n- Si f'(x) > 0 pour tout x de I (sauf éventuellement en des points isolés), f est **strictement croissante** sur I.\n- Si f'(x) < 0 pour tout x de I (sauf éventuellement en des points isolés), f est **strictement décroissante** sur I.\n- Si f'(x) = 0 pour tout x de I, f est **constante** sur I."
+    },
+    {
+      "type": "explain",
+      "title": "Maximum et minimum locaux",
+      "md": "Quand f' **change de signe** en a, la courbe change de direction : elle passe de la montée à la descente (sommet) ou de la descente à la montée (creux).\n\n- f' passe de + à − en a : f admet un **maximum local** en a.\n- f' passe de − à + en a : f admet un **minimum local** en a.\n\nAttention : f'(a) = 0 ne suffit pas. Il faut que f' **change de signe** en a.",
+      "simpler": "Au sommet d'une colline, la pente est nulle, et juste avant on montait, juste après on descend. Sur un replat au milieu d'une montée, la pente est nulle aussi, mais on continue de monter : ce n'est pas un sommet."
+    },
+    {
+      "type": "definition",
+      "term": "Extremum local",
+      "md": "f admet un **maximum local** en a s'il existe un intervalle ouvert J contenant a tel que f(x) ≤ f(a) pour tout x de J. On définit de même un **minimum local** avec f(x) ≥ f(a). Maximum et minimum sont des **extremums**."
+    },
+    {
+      "type": "formula",
+      "label": "Dérivées à connaître pour cette leçon",
+      "expr": "(xⁿ)' = n xⁿ⁻¹ ; (1/x)' = −1/x² ; (u/v)' = (u'v − uv')/v²"
+    },
+    {
+      "type": "method",
+      "title": "Étudier les variations d'une fonction",
+      "steps": [
+        "Préciser l'ensemble de définition de f.",
+        "Calculer f'(x).",
+        "Factoriser f'(x) pour pouvoir étudier son signe.",
+        "Dresser le tableau de signes de f'(x).",
+        "En déduire le tableau de variation de f : flèche montante où f' > 0, descendante où f' < 0.",
+        "Calculer les valeurs de f aux points où f' change de signe : ce sont les extremums locaux."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Variations d'une fonction polynôme de degré 3",
+      "statement": "Soit f(x) = x³ − 3x + 1 définie sur ℝ. Étudie ses variations et donne ses extremums locaux.",
+      "steps": [
+        "f est un polynôme, donc dérivable sur ℝ : f'(x) = 3x² − 3.",
+        "On factorise : f'(x) = 3(x² − 1) = 3(x − 1)(x + 1).",
+        "Signe : f'(x) > 0 si x < −1 ou x > 1 ; f'(x) < 0 si −1 < x < 1.",
+        "f est croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[.",
+        "f(−1) = −1 + 3 + 1 = 3 et f(1) = 1 − 3 + 1 = −1."
+      ],
+      "result": "f admet un maximum local 3 en x = −1 et un minimum local −1 en x = 1."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 150'><rect x='5' y='5' width='310' height='140' fill='none' stroke='#475569'/><line x1='5' y1='35' x2='315' y2='35' stroke='#475569'/><line x1='5' y1='65' x2='315' y2='65' stroke='#475569'/><line x1='55' y1='5' x2='55' y2='145' stroke='#475569'/><text x='22' y='25' font-size='13' fill='#0f172a'>x</text><text x='18' y='55' font-size='13' fill='#0f172a'>f'(x)</text><text x='20' y='110' font-size='13' fill='#0f172a'>f</text><text x='62' y='25' font-size='12' fill='#0f172a'>−∞</text><text x='128' y='25' font-size='12' fill='#0f172a'>−1</text><text x='215' y='25' font-size='12' fill='#0f172a'>1</text><text x='285' y='25' font-size='12' fill='#0f172a'>+∞</text><text x='95' y='55' font-size='14' fill='#047857'>+</text><text x='130' y='55' font-size='12' fill='#0f172a'>0</text><text x='175' y='55' font-size='14' fill='#b91c1c'>−</text><text x='216' y='55' font-size='12' fill='#0f172a'>0</text><text x='255' y='55' font-size='14' fill='#047857'>+</text><text x='130' y='82' font-size='12' fill='#0f172a'>3</text><text x='212' y='138' font-size='12' fill='#0f172a'>−1</text><line x1='70' y1='130' x2='122' y2='82' stroke='#047857' stroke-width='2'/><line x1='145' y1='82' x2='205' y2='130' stroke='#b91c1c' stroke-width='2'/><line x1='232' y1='130' x2='290' y2='82' stroke='#047857' stroke-width='2'/></svg>",
+      "alt": "Tableau de variation de f(x) = x³ − 3x + 1 : f' positive puis négative entre −1 et 1 puis positive ; f monte jusqu'à 3 en −1, descend jusqu'à −1 en 1, puis remonte.",
+      "caption": "Tableau de variation de f(x) = x³ − 3x + 1."
+    },
+    {
+      "type": "example",
+      "title": "Le bénéfice maximal de la tailleuse",
+      "statement": "Awa coud x chemises par semaine, avec 0 ≤ x ≤ 60. Son bénéfice, en milliers de FCFA, est B(x) = −0,5x² + 40x − 300. Combien de chemises doit-elle coudre pour un bénéfice maximal ? Quel est ce bénéfice ?",
+      "steps": [
+        "B'(x) = −0,5 × 2x + 40 = −x + 40.",
+        "B'(x) > 0 si x < 40 et B'(x) < 0 si x > 40 : B est croissante sur [0 ; 40] puis décroissante sur [40 ; 60].",
+        "B admet donc son maximum en x = 40.",
+        "B(40) = −0,5 × 1600 + 40 × 40 − 300 = −800 + 1600 − 300 = 500."
+      ],
+      "result": "Awa doit coudre 40 chemises par semaine ; son bénéfice est alors de 500 milliers de FCFA, soit 500 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Variations d'une fonction rationnelle",
+      "statement": "Soit f(x) = (x² + 3) / (x − 1) sur ]1 ; +∞[. Étudie ses variations.",
+      "steps": [
+        "u(x) = x² + 3, u'(x) = 2x ; v(x) = x − 1, v'(x) = 1.",
+        "f'(x) = [2x(x − 1) − (x² + 3)] / (x − 1)² = (x² − 2x − 3) / (x − 1)².",
+        "x² − 2x − 3 = (x − 3)(x + 1). Sur ]1 ; +∞[, x + 1 > 0 et (x − 1)² > 0 : f'(x) a le signe de x − 3.",
+        "f est décroissante sur ]1 ; 3] et croissante sur [3 ; +∞[.",
+        "f(3) = (9 + 3) / 2 = 6."
+      ],
+      "result": "f admet un minimum égal à 6 en x = 3 sur ]1 ; +∞[.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Sur l'intervalle [2 ; 5], la dérivée d'une fonction g vérifie g'(x) < 0. Que peut-on dire de g sur [2 ; 5] ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "g est strictement croissante",
+            "whyWrong": "Une dérivée négative signifie que la courbe descend."
+          },
+          {
+            "id": "b",
+            "label": "g est strictement décroissante"
+          },
+          {
+            "id": "c",
+            "label": "g est négative",
+            "whyWrong": "Le signe de g' renseigne sur les variations de g, pas sur le signe de g elle-même."
+          }
+        ],
+        "answer": "b",
+        "hint": "Pense à la pente de la tangente.",
+        "steps": [
+          "g'(x) < 0 sur [2 ; 5] : la pente est négative partout.",
+          "Donc g est strictement décroissante sur [2 ; 5]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si f'(a) = 0, alors f admet forcément un extremum local en a.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Étudie la fonction cube en 0.",
+        "steps": [
+          "Pour f(x) = x³, f'(x) = 3x², donc f'(0) = 0.",
+          "Mais f' ne change pas de signe en 0 (3x² ≥ 0) : f est croissante sur ℝ.",
+          "Il n'y a pas d'extremum en 0 : l'affirmation est fausse."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Soit f(x) = x² − 6x + 5. Pour quelle valeur de x la fonction f atteint-elle son minimum ?",
+        "answer": "3",
+        "hint": "Résous f'(x) = 0 puis vérifie le changement de signe.",
+        "steps": [
+          "f'(x) = 2x − 6.",
+          "f'(x) = 0 pour x = 3 ; f' est négative avant 3 et positive après.",
+          "Le minimum est atteint en x = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Soit f(x) = 2x³ − 6x. La dérivée f'(x) = 6x² − 6 s'annule en x = [1] et en x = [2] (écris la plus petite valeur en premier).",
+        "answer": "[\"-1\",\"1\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "-1"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "1"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Factorise 6x² − 6 = 6(x² − 1).",
+        "steps": [
+          "6x² − 6 = 6(x − 1)(x + 1).",
+          "Ce produit est nul pour x = −1 ou x = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Soit f(x) = −x³ + 3x² + 2 sur ℝ. Calcule la valeur du maximum local de f.",
+        "answer": "6",
+        "hint": "Factorise f'(x) = −3x² + 6x, puis étudie son signe.",
+        "steps": [
+          "f'(x) = −3x² + 6x = −3x(x − 2).",
+          "f'(x) < 0 si x < 0, f'(x) > 0 si 0 < x < 2, f'(x) < 0 si x > 2.",
+          "f' passe de + à − en 2 : maximum local en x = 2.",
+          "f(2) = −8 + 12 + 2 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Range dans l'ordre les étapes de l'étude des variations d'une fonction.",
+        "data": {
+          "items": [
+            {
+              "id": "t",
+              "label": "Dresser le tableau de variation"
+            },
+            {
+              "id": "d",
+              "label": "Calculer f'(x)"
+            },
+            {
+              "id": "s",
+              "label": "Étudier le signe de f'(x)"
+            },
+            {
+              "id": "e",
+              "label": "Calculer les extremums"
+            },
+            {
+              "id": "f",
+              "label": "Factoriser f'(x)"
+            }
+          ]
+        },
+        "answer": "d,f,s,t,e",
+        "hint": "On ne peut pas étudier un signe avant d'avoir factorisé.",
+        "steps": [
+          "Dériver.",
+          "Factoriser la dérivée.",
+          "Étudier son signe.",
+          "En déduire le tableau de variation.",
+          "Calculer les valeurs aux changements de sens."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "f'(x) = 0 en a, donc f a un maximum en a.",
+      "why": "Une dérivée nulle peut correspondre à un maximum, à un minimum ou à aucun des deux (exemple : x³ en 0). Il faut regarder le signe de f' de part et d'autre de a.",
+      "right": "f a un maximum local en a si f' passe de + à − en a ; un minimum local si f' passe de − à +."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre le signe de f et le signe de f' : « f'(x) > 0 donc f(x) > 0 ».",
+      "why": "La fonction f(x) = x − 10 a une dérivée égale à 1 > 0, mais f(0) = −10 < 0. Le signe de f' parle des variations, pas des valeurs.",
+      "right": "f'(x) > 0 sur I signifie que f est croissante sur I, quel que soit le signe de f(x)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "f' > 0 sur I : f strictement croissante ; f' < 0 sur I : f strictement décroissante.",
+        "Pour étudier le signe de f', on la factorise puis on fait un tableau de signes.",
+        "Extremum local en a : f' s'annule en a ET change de signe.",
+        "f' de + à − : maximum ; f' de − à + : minimum.",
+        "Problème d'optimisation : modéliser par une fonction, étudier ses variations, lire le maximum ou le minimum."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "f'(x) > 0 sur un intervalle I signifie…",
+          "back": "f est strictement croissante sur I."
+        },
+        {
+          "front": "Condition pour un maximum local en a",
+          "back": "f'(a) = 0 et f' passe du signe + au signe − en a."
+        },
+        {
+          "front": "Condition pour un minimum local en a",
+          "back": "f'(a) = 0 et f' passe du signe − au signe + en a."
+        },
+        {
+          "front": "Un contre-exemple : f'(a) = 0 sans extremum",
+          "back": "f(x) = x³ en a = 0."
+        },
+        {
+          "front": "Abscisse du sommet de f(x) = ax² + bx + c",
+          "back": "x = −b / (2a), là où f'(x) = 2ax + b s'annule."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Soit f(x) = x² + 4x − 1. Quelle est la valeur minimale de f ?",
+          "answer": "-5",
+          "hint": "Trouve d'abord où f' s'annule.",
+          "steps": [
+            "f'(x) = 2x + 4 = 0 pour x = −2.",
+            "f(−2) = 4 − 8 − 1 = −5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel est le sens de variation de f(x) = x³ sur ℝ ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Décroissante puis croissante",
+              "whyWrong": "f'(x) = 3x² n'est jamais négative."
+            },
+            {
+              "id": "b",
+              "label": "Strictement croissante sur ℝ"
+            },
+            {
+              "id": "c",
+              "label": "Constante autour de 0",
+              "whyWrong": "f' ne s'annule qu'en un point isolé, pas sur un intervalle."
+            }
+          ],
+          "answer": "b",
+          "hint": "f'(x) = 3x² ne s'annule qu'en 0.",
+          "steps": [
+            "f'(x) = 3x² ≥ 0 et ne s'annule qu'en x = 0, point isolé.",
+            "Donc f est strictement croissante sur ℝ."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "À Ebolowa, un cultivateur clôture un champ rectangulaire avec 200 m de grillage (le périmètre vaut 200 m). Quelle aire maximale, en m², peut-il obtenir ?",
+          "answer": "2500",
+          "hint": "Si une largeur vaut x, l'autre côté vaut 100 − x. Étudie A(x) = x(100 − x).",
+          "steps": [
+            "Demi-périmètre : 100 m, donc les côtés sont x et 100 − x.",
+            "A(x) = 100x − x², A'(x) = 100 − 2x, nul pour x = 50.",
+            "A' passe de + à − en 50 : maximum.",
+            "A(50) = 50 × 50 = 2500 m²."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la fonction f(x) = 1/x est décroissante sur ]0 ; +∞[.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Calcule f'(x) et regarde son signe.",
+          "steps": [
+            "f'(x) = −1/x² < 0 pour tout x > 0.",
+            "f est donc strictement décroissante sur ]0 ; +∞[."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Soit f(x) = x³ − 12x + 5 sur l'intervalle [0 ; 3]. Quelle est la plus petite valeur prise par f sur [0 ; 3] ?",
+          "answer": "-11",
+          "hint": "Compare la valeur au point où f' s'annule avec les valeurs aux bornes.",
+          "steps": [
+            "f'(x) = 3x² − 12 = 3(x − 2)(x + 2).",
+            "Sur [0 ; 3], f' < 0 sur [0 ; 2[ et f' > 0 sur ]2 ; 3].",
+            "f(2) = 8 − 24 + 5 = −11 ; f(0) = 5 ; f(3) = 27 − 36 + 5 = −4.",
+            "La plus petite valeur est −11."
+          ]
+        }
+      ]
+    }
+  ]
+}

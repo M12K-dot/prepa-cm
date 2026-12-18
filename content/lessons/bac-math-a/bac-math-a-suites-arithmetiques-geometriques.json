@@ -1,0 +1,504 @@
+{
+  "slug": "bac-math-a-suites-arithmetiques-geometriques",
+  "locale": "fr",
+  "topicCode": "MATH.SUITES1",
+  "title": "Suites arithmétiques et suites géométriques",
+  "subject": "MATH",
+  "exams": [
+    "PROBATOIRE_A",
+    "BAC_A"
+  ],
+  "level": "Première et Terminale",
+  "series": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "ABI"
+  ],
+  "chapter": "Suites numériques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Reconnaître une suite arithmétique ou géométrique et trouver sa raison",
+    "Calculer un terme quelconque à l'aide du terme général",
+    "Calculer la somme de termes consécutifs",
+    "Modéliser une épargne, des intérêts simples ou composés par une suite"
+  ],
+  "competences": [
+    "Traduire une situation de la vie courante (épargne, tontine, placement) en suite",
+    "Choisir entre modèle arithmétique (ajout constant) et modèle géométrique (pourcentage constant)"
+  ],
+  "prerequisites": [
+    "FM.A_POURCENT"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-A.SUI.1",
+    "BAC-MATH-A.SUI.2",
+    "BAC-MATH-A.SUI.3"
+  ],
+  "sources": [
+    "bac-math-a-digischool-bac-a-abi-2024"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Moussa, conducteur de moto-taxi à Garoua, met de côté un peu plus d'argent chaque semaine. Sa cousine place ses économies à la banque à 5 % par an. Lequel des deux voit son argent grossir le plus vite ?\n\nPour répondre, on range les montants successifs dans une liste numérotée : une **suite**. Les deux modèles les plus utiles sont la suite **arithmétique** (on ajoute toujours la même somme) et la suite **géométrique** (on multiplie toujours par le même nombre)."
+    },
+    {
+      "type": "explain",
+      "title": "Qu'est-ce qu'une suite ?",
+      "md": "Une suite est une liste de nombres rangés dans un ordre : u₀, u₁, u₂, u₃… Le nombre uₙ est le **terme de rang n**.\n\n- On peut donner une suite par une **formule** : uₙ = 7 + 3n donne u₀ = 7, u₁ = 10, u₂ = 13.\n- On peut aussi la donner **de proche en proche** : u₀ = 7 et uₙ₊₁ = uₙ + 3.",
+      "simpler": "Une suite, c'est comme le relevé de ton épargne semaine après semaine : 1re semaine, 2e semaine, 3e semaine… Chaque rang a sa valeur.",
+      "more": "Attention au premier rang : certaines suites commencent à u₀, d'autres à u₁. Lis toujours bien l'énoncé, car les formules changent légèrement."
+    },
+    {
+      "type": "lab",
+      "title": "Suite arithmétique ou géométrique",
+      "md": "n va de 0 à 10. La suite arithmétique ajoute r à chaque pas ; la géométrique multiplie par q. Compare leurs croissances.",
+      "params": [
+        {
+          "name": "u0",
+          "label": "u₀",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "value": 2
+        },
+        {
+          "name": "r",
+          "label": "raison r (+)",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "q",
+          "label": "raison q (×)",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.1,
+          "value": 1.2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 30,
+        "xLabel": "n",
+        "yLabel": "uₙ",
+        "curves": [
+          {
+            "expr": "u0+r*x",
+            "label": "arithmétique u₀ + rn"
+          },
+          {
+            "expr": "u0*q^x",
+            "label": "géométrique u₀·qⁿ"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "arithmétique à n = 10",
+          "expr": "u0+r*10",
+          "digits": 2
+        },
+        {
+          "label": "géométrique à n = 10",
+          "expr": "u0*q^10",
+          "digits": 2
+        }
+      ],
+      "caption": "La géométrique finit toujours par dépasser l'arithmétique si q > 1."
+    },
+    {
+      "type": "definition",
+      "term": "Suite arithmétique",
+      "md": "Une suite est **arithmétique de raison r** si on passe d'un terme au suivant en **ajoutant** toujours le même nombre r : uₙ₊₁ = uₙ + r.\n\nPour la reconnaître, on vérifie que la différence uₙ₊₁ − uₙ est constante."
+    },
+    {
+      "type": "formula",
+      "label": "Terme général d'une suite arithmétique",
+      "expr": "uₙ = u₀ + n r     ou     uₙ = u₁ + (n − 1) r",
+      "md": "Somme de termes consécutifs : S = (nombre de termes) × (premier terme + dernier terme) / 2."
+    },
+    {
+      "type": "example",
+      "title": "L'épargne de Moussa",
+      "statement": "Moussa épargne 2 000 FCFA la 1re semaine, puis 500 FCFA de plus chaque semaine. Combien épargne-t-il la 10e semaine ? Combien a-t-il épargné en tout après 10 semaines ?",
+      "steps": [
+        "Montant de la semaine n : u₁ = 2 000, raison r = 500. C'est une suite arithmétique.",
+        "u₁₀ = u₁ + 9r = 2 000 + 9 × 500 = 6 500 FCFA.",
+        "Somme des 10 premiers termes : S = 10 × (2 000 + 6 500) / 2 = 10 × 4 250 = 42 500 FCFA."
+      ],
+      "result": "La 10e semaine, il épargne 6 500 FCFA ; au total il a 42 500 FCFA."
+    },
+    {
+      "type": "explain",
+      "title": "Les suites géométriques",
+      "md": "Une suite est **géométrique de raison q** si on passe d'un terme au suivant en **multipliant** toujours par le même nombre q : vₙ₊₁ = vₙ × q.\n\nPour la reconnaître (termes non nuls), on vérifie que le quotient vₙ₊₁ / vₙ est constant.\n\nLien avec les pourcentages : une hausse de t % chaque année donne une suite géométrique de raison q = 1 + t/100.",
+      "simpler": "Arithmétique : on ajoute toujours la même somme. Géométrique : on multiplie toujours par le même nombre, comme quand un prix augmente du même pourcentage chaque année.",
+      "more": "Si q > 1 et v₀ > 0, la suite géométrique augmente de plus en plus vite. Si 0 < q < 1, elle diminue et se rapproche de 0, comme la valeur d'une moto qui perd 20 % par an."
+    },
+    {
+      "type": "formula",
+      "label": "Terme général d'une suite géométrique",
+      "expr": "vₙ = v₀ × qⁿ     ou     vₙ = v₁ × qⁿ⁻¹",
+      "md": "Somme de n termes consécutifs (q ≠ 1) : S = premier terme × (1 − qⁿ) / (1 − q)."
+    },
+    {
+      "type": "proof",
+      "title": "D'où vient la somme d'une suite arithmétique",
+      "md": "Prenons S = 1 + 2 + … + 100. Écrivons la même somme à l'envers : S = 100 + 99 + … + 1. En additionnant les deux lignes terme à terme, chaque colonne vaut 101, et il y a 100 colonnes : 2S = 100 × 101, donc S = 5 050. C'est exactement : nombre de termes × (premier + dernier) / 2."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Intérêts simples et intérêts composés",
+      "md": "Un capital C₀ est placé au taux annuel t.\n\n- **Intérêts simples** : chaque année, on gagne toujours C₀ × t. Le capital forme une suite **arithmétique** : Cₙ = C₀ (1 + n t).\n- **Intérêts composés** : chaque année, les intérêts s'ajoutent au capital et rapportent à leur tour. Le capital forme une suite **géométrique** : Cₙ = C₀ (1 + t)ⁿ."
+    },
+    {
+      "type": "example",
+      "title": "Placement à 5 % par an",
+      "statement": "La cousine de Moussa place 100 000 FCFA à intérêts composés au taux de 5 % par an. Quel est son capital au bout de 3 ans ?",
+      "steps": [
+        "Cₙ = 100 000 × 1,05ⁿ : suite géométrique de raison 1,05.",
+        "1,05³ = 1,05 × 1,05 × 1,05 = 1,1025 × 1,05 = 1,157625.",
+        "C₃ = 100 000 × 1,157625 = 115 762,5 FCFA."
+      ],
+      "result": "Au bout de 3 ans, le capital vaut environ 115 763 FCFA."
+    },
+    {
+      "type": "method",
+      "title": "Arithmétique ou géométrique ?",
+      "steps": [
+        "Calcule les différences entre termes consécutifs : si elles sont égales, la suite est arithmétique.",
+        "Sinon, calcule les quotients entre termes consécutifs : s'ils sont égaux, la suite est géométrique.",
+        "Note la raison et le premier terme (u₀ ou u₁).",
+        "Applique la formule du terme général ou de la somme qui correspond."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une tontine qui double",
+      "statement": "Dans une tontine de quartier à Bafoussam, un membre verse 1 000 FCFA le 1er mois, puis double sa cotisation chaque mois. Combien a-t-il versé en tout après 6 mois ?",
+      "steps": [
+        "Cotisations : 1 000 ; 2 000 ; 4 000 ; … : suite géométrique de premier terme 1 000 et de raison 2.",
+        "S = 1 000 × (1 − 2⁶) / (1 − 2) = 1 000 × (1 − 64) / (−1).",
+        "S = 1 000 × 63 = 63 000 FCFA.",
+        "Vérification : 1 000 + 2 000 + 4 000 + 8 000 + 16 000 + 32 000 = 63 000."
+      ],
+      "result": "Il a versé 63 000 FCFA en 6 mois.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La suite 3 ; 7 ; 11 ; 15 ; … est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "arithmétique de raison 4"
+          },
+          {
+            "id": "b",
+            "label": "géométrique de raison 4",
+            "whyWrong": "3 × 4 = 12, pas 7 : on n'obtient pas les termes en multipliant."
+          },
+          {
+            "id": "c",
+            "label": "arithmétique de raison 3",
+            "whyWrong": "3 est le premier terme, pas la raison."
+          }
+        ],
+        "answer": "a",
+        "hint": "Calcule 7 − 3, 11 − 7, 15 − 11.",
+        "steps": [
+          "Les différences valent toutes 4.",
+          "La suite est arithmétique de raison 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "(uₙ) est arithmétique, u₀ = 12 et de raison 5. Calcule u₂₀.",
+        "answer": "112",
+        "hint": "uₙ = u₀ + n r.",
+        "steps": [
+          "u₂₀ = 12 + 20 × 5 = 12 + 100 = 112."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "(vₙ) est géométrique, v₀ = 3 et de raison 2. Calcule v₅.",
+        "answer": "96",
+        "hint": "vₙ = v₀ × qⁿ.",
+        "steps": [
+          "2⁵ = 32.",
+          "v₅ = 3 × 32 = 96."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Avec u₁ comme premier terme, écrire u₁₀ = u₁ + 10r.",
+      "why": "De u₁ à u₁₀, il n'y a que 9 « pas ». La formule uₙ = u₀ + nr ne marche que si la suite commence à u₀.",
+      "right": "Si la suite commence à u₁ : uₙ = u₁ + (n − 1) r, donc u₁₀ = u₁ + 9r."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un capital placé à 5 % par an en intérêts composés augmente de 15 % en 3 ans.",
+      "why": "En intérêts composés, les intérêts produisent eux-mêmes des intérêts : on multiplie par 1,05 trois fois, on n'additionne pas 5 % trois fois.",
+      "right": "1,05³ ≈ 1,1576 : le capital augmente d'environ 15,76 % en 3 ans."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "(uₙ) est arithmétique avec u₁ = 4 et de raison 3. Calcule la somme S = u₁ + u₂ + … + u₂₀.",
+        "answer": "650",
+        "hint": "Calcule d'abord le dernier terme u₂₀, puis S = nombre de termes × (premier + dernier) / 2.",
+        "steps": [
+          "u₂₀ = 4 + 19 × 3 = 61.",
+          "Il y a 20 termes.",
+          "S = 20 × (4 + 61) / 2 = 10 × 65 = 650."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "On place 200 000 FCFA au taux annuel de 6 % pendant 5 ans. Avec des intérêts simples, le capital final est [1] FCFA. Avec des intérêts composés, il vaut environ [2] FCFA (arrondi à l'unité).",
+        "answer": "[\"260000\",\"267645\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "260000"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "267645"
+              ],
+              "numeric": true,
+              "tolerance": 0.0001
+            }
+          ]
+        },
+        "hint": "Simples : C₀(1 + nt). Composés : C₀(1 + t)ⁿ.",
+        "steps": [
+          "Simples : 200 000 × (1 + 5 × 0,06) = 200 000 × 1,3 = 260 000 FCFA.",
+          "Composés : 1,06⁵ ≈ 1,338226.",
+          "200 000 × 1,338226 ≈ 267 645 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la suite 2 ; 6 ; 18 ; 54 ; … est arithmétique.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compare les différences, puis les quotients.",
+        "steps": [
+          "Différences : 4, 12, 36 : elles ne sont pas égales.",
+          "Quotients : 6/2 = 18/6 = 54/18 = 3.",
+          "La suite est géométrique de raison 3, pas arithmétique."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Arithmétique : on ajoute r ; uₙ = u₀ + nr.",
+        "Géométrique : on multiplie par q ; vₙ = v₀ × qⁿ.",
+        "Somme arithmétique : nombre de termes × (premier + dernier) / 2.",
+        "Somme géométrique : premier terme × (1 − qⁿ) / (1 − q).",
+        "Intérêts simples : modèle arithmétique ; intérêts composés : modèle géométrique de raison 1 + t.",
+        "Attention au premier rang : u₀ ou u₁."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Comment reconnaître une suite arithmétique ?",
+          "back": "La différence uₙ₊₁ − uₙ est constante (c'est la raison r)."
+        },
+        {
+          "front": "Terme général arithmétique (début u₀)",
+          "back": "uₙ = u₀ + n r"
+        },
+        {
+          "front": "Terme général géométrique (début v₀)",
+          "back": "vₙ = v₀ × qⁿ"
+        },
+        {
+          "front": "Somme de termes d'une suite arithmétique",
+          "back": "Nombre de termes × (premier + dernier) / 2"
+        },
+        {
+          "front": "Somme de n termes d'une suite géométrique",
+          "back": "Premier terme × (1 − qⁿ) / (1 − q)"
+        },
+        {
+          "front": "Capital après n ans à intérêts composés au taux t",
+          "back": "Cₙ = C₀ (1 + t)ⁿ"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "La suite est définie par uₙ = 7 + 3n. Calcule u₁₀.",
+          "answer": "37",
+          "hint": "Remplace n par 10.",
+          "steps": [
+            "u₁₀ = 7 + 3 × 10 = 37."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la raison de la suite géométrique 5 ; 15 ; 45 ; … ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "10",
+              "whyWrong": "10 est la différence entre les deux premiers termes ; une suite géométrique se reconnaît au quotient."
+            },
+            {
+              "id": "b",
+              "label": "3"
+            },
+            {
+              "id": "c",
+              "label": "5",
+              "whyWrong": "5 est le premier terme, pas la raison."
+            }
+          ],
+          "answer": "b",
+          "hint": "Divise un terme par le précédent.",
+          "steps": [
+            "15 / 5 = 3 et 45 / 15 = 3.",
+            "La raison est 3."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "(uₙ) est arithmétique avec u₃ = 11 et u₈ = 26. Quelle est sa raison ?",
+          "answer": "3",
+          "hint": "De u₃ à u₈, on ajoute 5 fois la raison.",
+          "steps": [
+            "u₈ = u₃ + 5r, donc 26 = 11 + 5r.",
+            "5r = 15, donc r = 3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque situation au bon modèle.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Un loyer augmente de 5 000 FCFA chaque année"
+              },
+              {
+                "id": "2",
+                "label": "Une population augmente de 3 % par an"
+              },
+              {
+                "id": "3",
+                "label": "Une moto perd 20 % de sa valeur chaque année"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Suite géométrique de raison 0,8"
+              },
+              {
+                "id": "b",
+                "label": "Suite arithmétique de raison 5 000"
+              },
+              {
+                "id": "c",
+                "label": "Suite géométrique de raison 1,03"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Ajout constant : arithmétique ; pourcentage constant : géométrique de raison 1 ± t/100.",
+          "steps": [
+            "+5 000 chaque année : on ajoute, suite arithmétique de raison 5 000.",
+            "+3 % par an : on multiplie par 1,03.",
+            "−20 % par an : on multiplie par 0,8."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un commerçant vend 40 sacs de ciment la 1re semaine, puis 5 sacs de plus chaque semaine. Combien de sacs a-t-il vendus en tout sur les 12 premières semaines ?",
+          "answer": "810",
+          "hint": "Suite arithmétique u₁ = 40, r = 5 ; calcule u₁₂, puis la somme.",
+          "steps": [
+            "u₁₂ = 40 + 11 × 5 = 95.",
+            "S = 12 × (40 + 95) / 2 = 6 × 135 = 810 sacs."
+          ]
+        }
+      ]
+    }
+  ]
+}

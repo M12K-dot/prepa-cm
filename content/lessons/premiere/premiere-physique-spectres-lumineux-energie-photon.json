@@ -1,0 +1,396 @@
+{
+  "slug": "premiere-physique-spectres-lumineux-energie-photon",
+  "locale": "fr",
+  "topicCode": "PF.PHY.SPECTRES",
+  "title": "Spectres lumineux et énergie du photon",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Physique : électricité et optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguer spectre continu, spectre de raies d'émission et d'absorption",
+    "Calculer l'énergie d'un photon à partir de la longueur d'onde",
+    "Interpréter une raie par une transition entre niveaux d'énergie"
+  ],
+  "competences": [
+    "Relier longueur d'onde, énergie du photon et niveaux d'énergie d'un atome"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.1.OPTIQUE"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Avec un prisme, la lumière du Soleil s'étale en un arc-en-ciel. Celle d'une lampe à vapeur de sodium (éclairage de rue) ne donne que **quelques raies** jaunes. Ces « empreintes » permettent à l'astronome de savoir de quoi est faite une étoile."
+    },
+    {
+      "type": "definition",
+      "term": "Spectre de la lumière",
+      "md": "Un **spectre** est la décomposition d'une lumière en ses radiations (par un prisme ou un réseau). La lumière **visible** s'étend d'environ **400 nm (violet) à 800 nm (rouge)**."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois types de spectres",
+      "md": "- **Spectre continu d'émission** : tous les domaines de longueurs d'onde ; émis par un solide ou un liquide chaud (lampe à incandescence, Soleil). Sa composition dépend de la température.\n- **Spectre de raies d'émission** : quelques raies colorées sur fond noir ; émis par un gaz sous faible pression excité. Les raies sont **caractéristiques de l'élément**.\n- **Spectre de raies d'absorption** : raies noires sur fond coloré ; obtenu quand la lumière blanche traverse un gaz froid. Les raies noires sont aux mêmes longueurs d'onde que les raies d'émission du même élément.",
+      "simpler": "Chaque élément chimique a sa propre « signature » de raies."
+    },
+    {
+      "type": "formula",
+      "label": "Énergie d'un photon",
+      "expr": "E = h ν = h c / λ",
+      "md": "h = 6,63 × 10⁻³⁴ J·s ; c = 3,00 × 10⁸ m/s ; λ en mètres ; E en joules. **1 eV = 1,60 × 10⁻¹⁹ J**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Quantification de l'énergie de l'atome",
+      "md": "L'énergie d'un atome ne peut prendre que certaines valeurs : les **niveaux d'énergie**. Pour l'atome d'hydrogène : **Eₙ = −13,6 / n² (en eV)**, n = 1, 2, 3... Le niveau **n = 1** est le niveau **fondamental** (−13,6 eV) ; les autres sont des niveaux **excités**. L'énergie d'**ionisation** de l'hydrogène (à partir de l'état fondamental) vaut 13,6 eV."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Émission et absorption d'un photon",
+      "md": "Une transition entre un niveau Eₚ et un niveau Eₙ s'accompagne de l'émission (de Eₚ vers Eₙ avec Eₚ > Eₙ) ou de l'absorption (de Eₙ vers Eₚ) d'un photon d'énergie **hν = |Eₚ − Eₙ|**. Cela explique que les raies d'émission et d'absorption d'un élément coïncident."
+    },
+    {
+      "type": "example",
+      "title": "Énergie d'un photon rouge",
+      "statement": "Calcule l'énergie d'un photon de longueur d'onde 600 nm, en J puis en eV.",
+      "steps": [
+        "λ = 6,00 × 10⁻⁷ m.",
+        "E = h c/λ = 6,63 × 10⁻³⁴ × 3,00 × 10⁸/6,00 × 10⁻⁷ = 3,32 × 10⁻¹⁹ J.",
+        "En eV : 3,32 × 10⁻¹⁹/1,60 × 10⁻¹⁹ = 2,07 eV."
+      ],
+      "result": "E ≈ 3,3 × 10⁻¹⁹ J ≈ 2,07 eV."
+    },
+    {
+      "type": "example",
+      "title": "Raie de l'hydrogène",
+      "statement": "Calcule la longueur d'onde du photon émis lors de la transition n = 3 → n = 2 de l'hydrogène.",
+      "steps": [
+        "E₃ = −13,6/9 = −1,51 eV ; E₂ = −13,6/4 = −3,40 eV.",
+        "ΔE = 1,89 eV = 1,89 × 1,60 × 10⁻¹⁹ = 3,02 × 10⁻¹⁹ J.",
+        "λ = h c/ΔE = 1,99 × 10⁻²⁵/3,02 × 10⁻¹⁹ = 6,58 × 10⁻⁷ m."
+      ],
+      "result": "λ ≈ 658 nm : raie rouge de l'hydrogène (Hα, ≈ 656 nm)."
+    },
+    {
+      "type": "explain",
+      "title": "De la lumière aux photons",
+      "md": "La lumière peut être décrite comme une onde de longueur d'onde λ ou comme un flux de **photons**, particules sans masse transportant chacune une énergie E = h c/λ. Un photon bleu (λ plus courte) transporte plus d'énergie qu'un photon rouge. Ce modèle explique pourquoi un atome n'absorbe ou n'émet que des photons d'énergie précise : l'énergie échangée est exactement l'écart entre deux niveaux. C'est ce qui rend les spectres de raies caractéristiques."
+    },
+    {
+      "type": "method",
+      "title": "Interpréter une raie",
+      "steps": [
+        "Identifier émission ou absorption d'après le sens de la transition.",
+        "Calculer ΔE = |Eₚ − Eₙ| en eV puis en J.",
+        "Appliquer λ = h c/ΔE.",
+        "Comparer avec 400–800 nm pour dire si la raie est visible."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un gaz froid traversé par de la lumière blanche donne :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Un spectre de raies d'absorption"
+          },
+          {
+            "id": "b",
+            "label": "Un spectre continu",
+            "whyWrong": "Il manque des radiations absorbées."
+          },
+          {
+            "id": "c",
+            "label": "Un spectre de raies d'émission",
+            "whyWrong": "L'émission est celle d'un gaz excité."
+          }
+        ],
+        "answer": "a",
+        "hint": "Raies noires sur fond coloré.",
+        "steps": [
+          "Absorption."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : les raies d'émission d'un élément sont caractéristiques de cet élément.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Signature de l'élément.",
+        "steps": [
+          "Chaque atome a ses propres niveaux d'énergie."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie d'un photon de 500 nm en eV ?",
+        "answer": "2.48",
+        "tolerance": 0.01,
+        "hint": "E = h c/λ.",
+        "steps": [
+          "3,98 × 10⁻¹⁹ J = 2,48 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Énergie du niveau n = 4 de l'hydrogène en eV ?",
+        "answer": "-0.85",
+        "hint": "−13,6/n².",
+        "steps": [
+          "−13,6/16 = −0,85 eV."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir les nanomètres en mètres.",
+      "why": "Le résultat est faux d'un facteur 10⁹.",
+      "right": "λ (m) = λ (nm) × 10⁻⁹."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire E = −13,6 n².",
+      "why": "L'énergie est inversement proportionnelle à n².",
+      "right": "Eₙ = −13,6/n²."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie d'ionisation de l'hydrogène (13,6 eV) en 10⁻¹⁸ J ?",
+        "answer": "2.18",
+        "tolerance": 0.01,
+        "hint": "13,6 × 1,60 × 10⁻¹⁹.",
+        "steps": [
+          "2,18 × 10⁻¹⁸ J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Longueur d'onde (nm) d'un photon d'énergie 3,10 eV ?",
+        "answer": "400",
+        "tolerance": 0.01,
+        "hint": "λ = h c/E.",
+        "steps": [
+          "1,99 × 10⁻²⁵/(3,10 × 1,60 × 10⁻¹⁹) = 4,0 × 10⁻⁷ m = 400 nm : violet."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi les raies d'absorption et d'émission d'un même élément sont aux mêmes longueurs d'onde.",
+      "model": "L'atome a des niveaux d'énergie bien définis. Pour monter d'un niveau, il absorbe un photon d'énergie égale à l'écart entre les niveaux. En redescendant, il émet un photon de la même énergie. La longueur d'onde dépend seulement de l'écart d'énergie : elle est donc la même dans les deux cas.",
+      "checklist": [
+        "J'ai parlé des niveaux d'énergie",
+        "J'ai dit que l'énergie du photon est égale à l'écart entre niveaux",
+        "J'ai conclu que la longueur d'onde est la même"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La lampe à vapeur",
+      "situation": "Une lampe émet un photon de longueur d'onde 589 nm (raie du sodium). h = 6,63 × 10⁻³⁴ J·s ; c = 3,00 × 10⁸ m/s ; 1 eV = 1,60 × 10⁻¹⁹ J.",
+      "tasks": [
+        {
+          "prompt": "Cette radiation est-elle visible ? Quelle est sa couleur approximative ?",
+          "points": 1,
+          "answer": "589 nm est entre 400 et 800 nm : **visible**, **jaune-orangé**."
+        },
+        {
+          "prompt": "Calcule l'énergie du photon en J.",
+          "points": 2,
+          "answer": "E = 6,63 × 10⁻³⁴ × 3,00 × 10⁸/5,89 × 10⁻⁷ = **3,38 × 10⁻¹⁹ J**."
+        },
+        {
+          "prompt": "Exprime-la en eV.",
+          "points": 1,
+          "answer": "E = 3,38 × 10⁻¹⁹/1,60 × 10⁻¹⁹ = **2,11 eV**."
+        },
+        {
+          "prompt": "Cette raie correspond-elle à une émission ou à une absorption si l'atome passe d'un niveau excité à un niveau d'énergie plus faible ?",
+          "points": 1,
+          "answer": "C'est une **émission** : l'atome perd 2,11 eV sous forme de photon."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Visible : 400 à 800 nm.",
+        "Continu (solide chaud), raies d'émission (gaz excité), raies d'absorption (gaz froid).",
+        "E = h c/λ ; 1 eV = 1,60 × 10⁻¹⁹ J.",
+        "Hydrogène : Eₙ = −13,6/n² eV.",
+        "Transition : hν = |Eₚ − Eₙ|."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Spectre de raies d'émission",
+          "back": "Gaz excité : raies colorées sur fond noir."
+        },
+        {
+          "front": "Énergie du photon",
+          "back": "E = h c/λ."
+        },
+        {
+          "front": "Niveau fondamental de H",
+          "back": "n = 1 : −13,6 eV."
+        },
+        {
+          "front": "1 eV",
+          "back": "1,60 × 10⁻¹⁹ J."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La lumière d'une lampe à incandescence donne :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un spectre continu"
+            },
+            {
+              "id": "b",
+              "label": "Un spectre de raies d'émission",
+              "whyWrong": "C'est celui d'un gaz excité."
+            },
+            {
+              "id": "c",
+              "label": "Un spectre d'absorption",
+              "whyWrong": "Il faut un gaz froid sur le trajet."
+            }
+          ],
+          "answer": "a",
+          "hint": "Solide chaud.",
+          "steps": [
+            "Continu."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Énergie du niveau n = 2 de H en eV ?",
+          "answer": "-3.4",
+          "hint": "−13,6/4.",
+          "steps": [
+            "−3,4 eV."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Transition de n = 2 à n = 1 : énergie du photon émis en eV ?",
+          "answer": "10.2",
+          "hint": "|E₂ − E₁|.",
+          "steps": [
+            "−3,4 + 13,6 = 10,2 eV."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : un photon de plus grande longueur d'onde a plus d'énergie.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "E = h c/λ.",
+          "steps": [
+            "E diminue quand λ augmente."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "λ du photon de la transition 2 → 1 de H, en nm ?",
+          "answer": "122",
+          "tolerance": 0.01,
+          "hint": "λ = h c/ΔE.",
+          "steps": [
+            "1,99 × 10⁻²⁵/(10,2 × 1,6 × 10⁻¹⁹) = 1,22 × 10⁻⁷ m : ultraviolet."
+          ]
+        }
+      ]
+    }
+  ]
+}

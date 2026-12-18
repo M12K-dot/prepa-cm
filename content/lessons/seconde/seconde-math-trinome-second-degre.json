@@ -1,0 +1,541 @@
+{
+  "slug": "seconde-math-trinome-second-degre",
+  "locale": "fr",
+  "topicCode": "MATH.SECOND_DEGRE",
+  "title": "Le trinôme du second degré : forme canonique, discriminant et signe",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Activités numériques et algébriques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire un trinôme sous forme canonique",
+    "Calculer le discriminant et résoudre une équation du second degré",
+    "Étudier le signe d'un trinôme et résoudre une inéquation simple"
+  ],
+  "competences": [
+    "Choisir la méthode adaptée (factorisation directe, forme canonique ou discriminant)",
+    "Mettre en équation un problème concret conduisant à une équation du second degré"
+  ],
+  "prerequisites": [
+    "MATH.CALC_LITT",
+    "MATH.EQUATIONS"
+  ],
+  "syllabusRefs": [
+    "CL2.MATH.ALG.3"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un menuisier de Garoua veut fabriquer un cadre rectangulaire de périmètre 46 cm et d'aire 120 cm². En appelant x la longueur d'un côté, il obtient l'équation x² − 23x + 120 = 0. Ni les identités remarquables seules ni les équations du premier degré ne suffisent à la résoudre rapidement.\n\nDans cette leçon, tu apprends une méthode qui marche pour **toutes** les équations du type ax² + bx + c = 0 : la forme canonique et le **discriminant**."
+    },
+    {
+      "type": "definition",
+      "term": "Trinôme du second degré",
+      "md": "On appelle **trinôme du second degré** toute expression P(x) = ax² + bx + c où a, b, c sont des réels et **a ≠ 0**. Les solutions de l'équation P(x) = 0 sont les **racines** du trinôme."
+    },
+    {
+      "type": "explain",
+      "title": "La forme canonique",
+      "md": "L'idée est de faire apparaître une identité remarquable. On met a en facteur, puis on complète le carré :\n\n- x² + 2kx = (x + k)² − k².\n\nExemple avec x² − 6x + 5 : x² − 6x = (x − 3)² − 9, donc x² − 6x + 5 = (x − 3)² − 9 + 5 = (x − 3)² − 4.\n\nDans le cas général, on obtient la **forme canonique** :\n\n- ax² + bx + c = a[(x + b/(2a))² − Δ/(4a²)], avec Δ = b² − 4ac.",
+      "simpler": "On transforme « x² + quelque chose × x » en « un carré moins un nombre ». Le carré ne peut pas être négatif, ce qui permet de tout savoir sur le trinôme.",
+      "more": "La forme canonique donne aussi le sommet de la parabole : pour a(x − α)² + β, le sommet est le point S(α ; β). C'est utile pour trouver un maximum ou un minimum."
+    },
+    {
+      "type": "example",
+      "title": "Forme canonique et racines",
+      "statement": "Écris P(x) = 2x² − 12x + 10 sous forme canonique, puis résous P(x) = 0.",
+      "steps": [
+        "On met 2 en facteur : P(x) = 2(x² − 6x + 5).",
+        "x² − 6x = (x − 3)² − 9, donc x² − 6x + 5 = (x − 3)² − 4.",
+        "Forme canonique : P(x) = 2[(x − 3)² − 4] = 2(x − 3)² − 8.",
+        "P(x) = 0 équivaut à (x − 3)² = 4, soit x − 3 = 2 ou x − 3 = −2.",
+        "x = 5 ou x = 1."
+      ],
+      "result": "P(x) = 2(x − 3)² − 8 ; les solutions sont 1 et 5."
+    },
+    {
+      "type": "formula",
+      "label": "Discriminant",
+      "expr": "Δ = b² − 4ac",
+      "md": "Le signe de Δ décide du nombre de solutions de ax² + bx + c = 0."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Résolution de ax² + bx + c = 0 (a ≠ 0)",
+      "md": "- Si **Δ > 0** : deux solutions distinctes x₁ = (−b − √Δ) / (2a) et x₂ = (−b + √Δ) / (2a) ; alors ax² + bx + c = a(x − x₁)(x − x₂).\n- Si **Δ = 0** : une solution (double) x₀ = −b / (2a) ; alors ax² + bx + c = a(x − x₀)².\n- Si **Δ < 0** : aucune solution réelle ; le trinôme ne se factorise pas."
+    },
+    {
+      "type": "proof",
+      "title": "D'où viennent ces formules",
+      "md": "D'après la forme canonique, ax² + bx + c = 0 équivaut (car a ≠ 0) à (x + b/(2a))² = Δ/(4a²). Si Δ < 0, le membre de droite est négatif alors qu'un carré est positif : pas de solution. Si Δ = 0, on obtient x + b/(2a) = 0. Si Δ > 0, x + b/(2a) = √Δ/(2a) ou −√Δ/(2a), ce qui donne les deux formules."
+    },
+    {
+      "type": "example",
+      "title": "Le cadre du menuisier",
+      "statement": "Résous x² − 23x + 120 = 0 et donne les dimensions du cadre (périmètre 46 cm, aire 120 cm²).",
+      "steps": [
+        "a = 1, b = −23, c = 120.",
+        "Δ = (−23)² − 4 × 1 × 120 = 529 − 480 = 49, et √49 = 7.",
+        "x₁ = (23 − 7) / 2 = 8 et x₂ = (23 + 7) / 2 = 15.",
+        "Vérification : 2 × (8 + 15) = 46 et 8 × 15 = 120."
+      ],
+      "result": "Le cadre mesure 15 cm sur 8 cm."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi le signe dépend de a et des racines",
+      "md": "La courbe de x ↦ ax² + bx + c est une **parabole**. Si a > 0, elle est tournée vers le haut ; si a < 0, vers le bas. Les racines sont les abscisses des points où la parabole coupe l'axe des abscisses.\n\nQuand Δ > 0, on peut écrire ax² + bx + c = a(x − x₁)(x − x₂). Entre x₁ et x₂, les facteurs (x − x₁) et (x − x₂) sont de signes contraires, donc leur produit est négatif : le trinôme a alors le signe **contraire** de a. À l'extérieur, le produit est positif : le trinôme a le signe **de a**.",
+      "simpler": "Parabole « sourire » (a > 0) : elle passe sous l'axe seulement entre ses deux racines. Parabole « grimace » (a < 0) : c'est l'inverse."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Signe du trinôme",
+      "md": "- Si Δ > 0 : le trinôme est **du signe de a à l'extérieur** des racines et **du signe contraire de a entre** les racines.\n- Si Δ = 0 : le trinôme est du signe de a, et s'annule en x₀.\n- Si Δ < 0 : le trinôme est toujours du signe de a."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 180'><line x1='20' y1='110' x2='245' y2='110' stroke='#475569'/><path d='M60 71.6 Q130 228.4 200 71.6' fill='none' stroke='#047857' stroke-width='2.5'/><circle cx='80' cy='110' r='4' fill='#0f172a'/><circle cx='180' cy='110' r='4' fill='#0f172a'/><text x='72' y='100' font-size='12' fill='#0f172a'>x₁</text><text x='184' y='100' font-size='12' fill='#0f172a'>x₂</text><text x='40' y='90' font-size='16' fill='#047857'>+</text><text x='212' y='90' font-size='16' fill='#047857'>+</text><text x='124' y='135' font-size='16' fill='#b91c1c'>−</text><text x='100' y='172' font-size='11' fill='#0f172a'>cas a &gt; 0 et Δ &gt; 0</text></svg>",
+      "alt": "Parabole verte tournée vers le haut qui coupe l'axe horizontal en x₁ et x₂. Elle est au-dessus de l'axe (signe +) à gauche de x₁ et à droite de x₂, et en dessous (signe −) entre x₁ et x₂.",
+      "caption": "Pour a > 0 et Δ > 0 : signe + à l'extérieur des racines, signe − entre les racines."
+    },
+    {
+      "type": "lab",
+      "title": "La parabole y = ax² + bx + c",
+      "md": "Change a, b et c. Regarde le discriminant Δ : la parabole coupe l'axe des x deux fois si Δ > 0, une fois si Δ = 0, jamais si Δ < 0.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "value": -2
+        },
+        {
+          "name": "c",
+          "label": "c",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "value": -3
+        }
+      ],
+      "plot": {
+        "xMin": -6,
+        "xMax": 6,
+        "yMin": -8,
+        "yMax": 8,
+        "xLabel": "x",
+        "yLabel": "y",
+        "curves": [
+          {
+            "expr": "a*x^2+b*x+c",
+            "label": "f(x) = ax² + bx + c"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Δ = b² − 4ac",
+          "expr": "b^2-4*a*c"
+        },
+        {
+          "label": "Abscisse du sommet −b/(2a)",
+          "expr": "-b/(2*a)",
+          "digits": 2
+        }
+      ],
+      "caption": "Si a = 0, ce n'est plus un trinôme : le sommet n'existe pas (affiché « — »)."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Exercice type : le champ de maïs",
+      "source": "Format épreuve de mathématiques, classe de 2nde C",
+      "situation": "Un agriculteur de Foumbot dispose de **40 m** de grillage pour clôturer un champ rectangulaire adossé à un mur (le côté le long du mur n'a pas besoin de grillage). On note **x** la largeur du champ (en m), perpendiculaire au mur.",
+      "tasks": [
+        {
+          "prompt": "Exprime la longueur L du champ, parallèle au mur, en fonction de x.",
+          "points": 1,
+          "answer": "Le grillage couvre deux largeurs et une longueur : 2x + L = 40, donc **L = 40 − 2x**."
+        },
+        {
+          "prompt": "Montre que l'aire du champ s'écrit A(x) = −2x² + 40x.",
+          "points": 1,
+          "answer": "A(x) = x × L = x(40 − 2x) = **−2x² + 40x**."
+        },
+        {
+          "prompt": "Pour quelle valeur de x l'aire est-elle maximale ? Donne cette aire maximale.",
+          "points": 2,
+          "hint": "Le sommet d'une parabole y = ax² + bx + c a pour abscisse −b / (2a).",
+          "answer": "a = −2 < 0 : la parabole a un maximum en x = −40 / (2 × (−2)) = **10 m**. A(10) = −2 × 100 + 400 = **200 m²** (champ de 10 m sur 20 m)."
+        },
+        {
+          "prompt": "Résous A(x) = 150 et interprète.",
+          "points": 2,
+          "answer": "−2x² + 40x − 150 = 0 ⇔ x² − 20x + 75 = 0. Δ = 400 − 300 = 100, x = (20 − 10)/2 = **5** ou x = (20 + 10)/2 = **15**. Deux champs possibles ont une aire de 150 m² : 5 m × 30 m ou 15 m × 10 m."
+        }
+      ]
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une inéquation du second degré",
+      "steps": [
+        "Ramène tout dans un membre : ax² + bx + c > 0 (ou <, ≥, ≤).",
+        "Calcule Δ et les racines éventuelles.",
+        "Dresse le tableau de signe en utilisant le signe de a.",
+        "Lis les intervalles qui conviennent ; attention aux crochets (racines incluses seulement pour ≥ ou ≤)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une inéquation",
+      "statement": "Résous x² − x − 6 < 0.",
+      "steps": [
+        "Δ = (−1)² − 4 × 1 × (−6) = 1 + 24 = 25, √25 = 5.",
+        "x₁ = (1 − 5) / 2 = −2 et x₂ = (1 + 5) / 2 = 3.",
+        "a = 1 > 0 : le trinôme est négatif entre les racines.",
+        "L'inégalité est stricte : les racines sont exclues."
+      ],
+      "result": "S = ]−2 ; 3[.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est le discriminant de 2x² + 3x − 2 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "25"
+          },
+          {
+            "id": "b",
+            "label": "−7",
+            "whyWrong": "Tu as calculé 9 − 16 : avec c = −2, −4ac = −4 × 2 × (−2) = +16."
+          },
+          {
+            "id": "c",
+            "label": "1",
+            "whyWrong": "Tu as calculé 9 − 8 : il faut multiplier par 4, puis par a et c."
+          }
+        ],
+        "answer": "a",
+        "hint": "Δ = b² − 4ac avec a = 2, b = 3, c = −2.",
+        "steps": [
+          "Δ = 3² − 4 × 2 × (−2) = 9 + 16 = 25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si Δ < 0, l'équation ax² + bx + c = 0 a deux solutions opposées.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Que peut-on dire de √Δ si Δ est négatif ?",
+        "steps": [
+          "Si Δ < 0, √Δ n'existe pas dans ℝ.",
+          "L'équation n'a aucune solution réelle."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Résous x² − 7x + 10 = 0. Donne la plus grande solution.",
+        "answer": "5",
+        "hint": "Calcule Δ puis applique les formules.",
+        "steps": [
+          "Δ = 49 − 40 = 9, √9 = 3.",
+          "x₁ = (7 − 3) / 2 = 2 et x₂ = (7 + 3) / 2 = 5.",
+          "La plus grande solution est 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Forme canonique : x² + 6x + 1 = (x + [1])² − [2].",
+        "answer": "[\"3\",\"8\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "8"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "x² + 6x = (x + 3)² − 9.",
+        "steps": [
+          "x² + 6x = (x + 3)² − 9.",
+          "x² + 6x + 1 = (x + 3)² − 9 + 1 = (x + 3)² − 8."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour x² − 5x + 6, écrire Δ = −5² − 24 = −25 − 24 = −49.",
+      "why": "b vaut −5 et son carré est (−5)² = 25, toujours positif. Sans parenthèses, on calcule −(5²).",
+      "right": "Δ = (−5)² − 4 × 1 × 6 = 25 − 24 = 1."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Diviser par 2 au lieu de 2a : pour 3x² − 5x + 2 = 0, écrire x = (5 ± 1) / 2.",
+      "why": "Le dénominateur est 2a = 6, pas 2. Ici Δ = 25 − 24 = 1.",
+      "right": "x = (5 − 1) / 6 = 2/3 ou x = (5 + 1) / 6 = 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Résous 4x² − 12x + 9 = 0. Donne la solution sous forme décimale.",
+        "answer": "1.5",
+        "tolerance": 0.001,
+        "hint": "Calcule Δ : que se passe-t-il s'il est nul ?",
+        "steps": [
+          "Δ = (−12)² − 4 × 4 × 9 = 144 − 144 = 0.",
+          "Une solution double : x₀ = 12 / (2 × 4) = 12 / 8 = 1,5.",
+          "Contrôle : 4x² − 12x + 9 = (2x − 3)², qui s'annule pour x = 1,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Résous −x² + 4x − 3 > 0. Racines : x₁ = [1] et x₂ = [2] (la plus petite d'abord). Ensemble des solutions : S = ]x₁ ; x₂[.",
+        "answer": "[\"1\", \"3\"]",
+        "hint": "Trouve les racines, puis utilise le signe de a = −1.",
+        "steps": [
+          "Δ = 16 − 4 × (−1) × (−3) = 16 − 12 = 4, √4 = 2.",
+          "x₁ = (−4 + 2) / (−2) = 1 et x₂ = (−4 − 2) / (−2) = 3.",
+          "a < 0 : le trinôme est positif entre les racines.",
+          "S = ]1 ; 3[."
+        ],
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "1"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Trinôme : ax² + bx + c avec a ≠ 0.",
+        "Forme canonique : a[(x + b/(2a))² − Δ/(4a²)], obtenue en complétant le carré.",
+        "Δ = b² − 4ac : Δ > 0 deux racines, Δ = 0 une racine double −b/(2a), Δ < 0 aucune racine.",
+        "Racines : (−b ± √Δ) / (2a).",
+        "Signe : du signe de a sauf entre les racines (quand Δ > 0)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule du discriminant",
+          "back": "Δ = b² − 4ac"
+        },
+        {
+          "front": "Racines quand Δ > 0",
+          "back": "x₁ = (−b − √Δ)/(2a) et x₂ = (−b + √Δ)/(2a)"
+        },
+        {
+          "front": "Racine quand Δ = 0",
+          "back": "x₀ = −b/(2a), racine double"
+        },
+        {
+          "front": "Que se passe-t-il si Δ < 0 ?",
+          "back": "Aucune racine réelle ; le trinôme garde le signe de a."
+        },
+        {
+          "front": "Factorisation quand Δ > 0",
+          "back": "ax² + bx + c = a(x − x₁)(x − x₂)"
+        },
+        {
+          "front": "Compléter le carré : x² + 2kx",
+          "back": "(x + k)² − k²"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule le discriminant de x² + 4x + 4.",
+          "answer": "0",
+          "hint": "a = 1, b = 4, c = 4.",
+          "steps": [
+            "Δ = 16 − 16 = 0.",
+            "D'ailleurs x² + 4x + 4 = (x + 2)²."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelles sont les solutions de 3x² − 12 = 0 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x = 4 seulement",
+              "whyWrong": "3x² = 12 donne x² = 4, pas x = 4."
+            },
+            {
+              "id": "b",
+              "label": "x = 2 ou x = −2"
+            },
+            {
+              "id": "c",
+              "label": "Aucune solution",
+              "whyWrong": "Δ = 0 − 4 × 3 × (−12) = 144 > 0 : il y a deux solutions."
+            }
+          ],
+          "answer": "b",
+          "hint": "Isole x² ; pas besoin de Δ.",
+          "steps": [
+            "3x² = 12, donc x² = 4.",
+            "x = 2 ou x = −2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Résous 2x² − 10x + 8 = 0 et donne la plus petite solution.",
+          "answer": "1",
+          "hint": "Δ = b² − 4ac, puis divise par 2a = 4.",
+          "steps": [
+            "Δ = 100 − 64 = 36, √36 = 6.",
+            "x₁ = (10 − 6) / 4 = 1 et x₂ = (10 + 6) / 4 = 4.",
+            "La plus petite solution est 1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les équations qui n'ont **aucune** solution réelle.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x² + x + 1 = 0"
+            },
+            {
+              "id": "b",
+              "label": "x² − 2x + 1 = 0",
+              "whyWrong": "Δ = 4 − 4 = 0 : une solution double, x = 1."
+            },
+            {
+              "id": "c",
+              "label": "2x² + 3 = 0"
+            },
+            {
+              "id": "d",
+              "label": "x² − 3x − 4 = 0",
+              "whyWrong": "Δ = 9 + 16 = 25 > 0 : deux solutions, −1 et 4."
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Calcule Δ pour chacune.",
+          "steps": [
+            "a : Δ = 1 − 4 = −3 < 0, aucune solution.",
+            "b : Δ = 0.",
+            "c : Δ = 0 − 4 × 2 × 3 = −24 < 0, aucune solution.",
+            "d : Δ = 25 > 0."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "À Bafoussam, un jardin rectangulaire a une longueur qui dépasse sa largeur de 4 m et une aire de 96 m². Quelle est sa largeur, en mètres ?",
+          "answer": "8",
+          "hint": "Si x est la largeur, la longueur est x + 4 ; écris x(x + 4) = 96.",
+          "steps": [
+            "x(x + 4) = 96 donne x² + 4x − 96 = 0.",
+            "Δ = 16 + 384 = 400, √400 = 20.",
+            "x = (−4 + 20) / 2 = 8 ou x = (−4 − 20) / 2 = −12, impossible pour une longueur.",
+            "Largeur 8 m, longueur 12 m ; vérification : 8 × 12 = 96."
+          ]
+        }
+      ]
+    }
+  ]
+}

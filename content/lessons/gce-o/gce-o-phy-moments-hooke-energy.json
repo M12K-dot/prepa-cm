@@ -1,0 +1,376 @@
+{
+  "slug": "gce-o-phy-moments-hooke-energy",
+  "locale": "en",
+  "topicCode": "GO.PHY.FORCES_ENERGY",
+  "title": "Moments, Hooke's law, work, energy, power and efficiency",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Measurement and mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculate moments and apply the principle of moments",
+    "State and use Hooke's law",
+    "Calculate work, kinetic energy, potential energy and power",
+    "Calculate efficiency"
+  ],
+  "competences": [
+    "Solve a balanced-beam problem",
+    "Track energy transfers in a machine"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.PHY.MEC.3"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A porter at Mokolo market balances loads on a carrying pole, and a pump lifts water to a rooftop tank. Turning effects, springs and energy explain both."
+    },
+    {
+      "type": "definition",
+      "term": "Moment of a force",
+      "md": "The **moment** is the turning effect: moment = force × perpendicular distance from the pivot to the line of action of the force. Unit: N m."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principle of moments",
+      "md": "For a body in equilibrium, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that point. The resultant force is also zero. The **centre of gravity** is the point through which the whole weight seems to act."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Hooke's law",
+      "md": "The extension of a spring is proportional to the load, **provided the limit of proportionality is not exceeded**: F = ke, where k is the spring constant (N/m or N/cm) and e = stretched length − original length."
+    },
+    {
+      "type": "definition",
+      "term": "Work, energy, power",
+      "md": "- **Work** W = force × distance moved in the direction of the force (joule, J).\n- **Energy** is the capacity to do work.\n- **Power** = work done / time = energy transferred / time (watt, W = J/s)."
+    },
+    {
+      "type": "formula",
+      "label": "Kinetic and gravitational potential energy",
+      "expr": "Ek = ½mv² ; Ep = mgh",
+      "md": "g ≈ 10 N/kg."
+    },
+    {
+      "type": "explain",
+      "title": "Conservation of energy",
+      "md": "Energy is neither created nor destroyed; it changes from one form to another. A falling mango changes potential energy into kinetic energy. Without air resistance, mgh lost = ½mv² gained. In real machines some energy becomes heat and sound."
+    },
+    {
+      "type": "explain",
+      "title": "Efficiency",
+      "md": "Efficiency = (useful energy output / total energy input) × 100 %. The same ratio works with powers. It is always less than 100 % in a real machine because of friction and the weight of moving parts.",
+      "simpler": "Out of everything you pay for, how much does the useful job?"
+    },
+    {
+      "type": "method",
+      "title": "Solving a balanced-beam problem",
+      "steps": [
+        "Draw the beam and mark the pivot and every force, including the beam's weight at its centre of gravity.",
+        "Find each force's perpendicular distance from the pivot.",
+        "Sort moments into clockwise and anticlockwise.",
+        "Set the two sums equal.",
+        "Solve and check units."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Seesaw",
+      "statement": "A child weighing 300 N sits 2 m from the pivot. Where must a 400 N child sit to balance, ignoring the plank's weight?",
+      "steps": [
+        "Anticlockwise moment = 300 × 2 = 600 N m.",
+        "Clockwise moment = 400 × d.",
+        "400d = 600, so d = 1.5 m."
+      ],
+      "result": "1.5 m from the pivot on the other side."
+    },
+    {
+      "type": "example",
+      "title": "Pump efficiency",
+      "statement": "A pump lifts 200 kg of water through 12 m in 60 s. Its electrical input is 600 W. Take g = 10 N/kg. Find the useful power and the efficiency.",
+      "steps": [
+        "Useful energy = mgh = 200 × 10 × 12 = 24 000 J.",
+        "Useful power = 24 000/60 = 400 W.",
+        "Efficiency = 400/600 × 100 = 66.7 %."
+      ],
+      "result": "400 W; about 67 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the unit of the moment of a force?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "N m"
+          },
+          {
+            "id": "b",
+            "label": "N/m",
+            "whyWrong": "That is a unit of spring constant."
+          },
+          {
+            "id": "c",
+            "label": "W",
+            "whyWrong": "The watt is the unit of power."
+          }
+        ],
+        "answer": "a",
+        "hint": "Force × distance.",
+        "steps": [
+          "newton × metre = N m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a force does no work on an object that does not move.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "W = F × d.",
+        "steps": [
+          "d = 0, so W = 0: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A spring extends 4 cm under a 10 N load. Within the limit, find the extension in cm under 25 N.",
+        "answer": "10",
+        "hint": "Extension is proportional to load.",
+        "steps": [
+          "k = 10/4 = 2.5 N/cm.",
+          "e = 25/2.5 = 10 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the kinetic energy, in J, of a 2 kg ball moving at 5 m/s.",
+        "answer": "25",
+        "hint": "½mv².",
+        "steps": [
+          "½ × 2 × 25 = 25 J."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the stretched length of the spring as the extension.",
+      "why": "Hooke's law uses the increase in length only.",
+      "right": "Extension = new length − original length."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Doubling the speed doubles the kinetic energy.",
+      "why": "Kinetic energy depends on the square of the speed.",
+      "right": "Doubling v multiplies Ek by 4."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A uniform metre rule is pivoted at the 50 cm mark. A 2 N weight hangs at the 10 cm mark. Where, as a cm mark, must a 4 N weight hang to balance it?",
+        "answer": "70",
+        "hint": "The rule's weight acts at the pivot.",
+        "steps": [
+          "2 × 40 = 4 × d, so d = 20 cm.",
+          "Position = 50 + 20 = 70 cm mark."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A stone falls from rest through 5 m. Take g = 10 N/kg and ignore air resistance. Find its speed in m/s.",
+        "answer": "10",
+        "hint": "mgh = ½mv².",
+        "steps": [
+          "v² = 2gh = 100.",
+          "v = 10 m/s."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a door handle is placed far from the hinges.",
+      "model": "The turning effect is force times perpendicular distance from the pivot. The hinges are the pivot. Far from them the distance is large, so a small force gives the moment needed to open the door.",
+      "checklist": [
+        "Names the hinge as pivot",
+        "States moment = force × distance",
+        "Concludes smaller force needed"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A crane motor",
+      "situation": "A motor lifts a 500 kg load through 6 m in 15 s. The motor takes 2 500 W from the supply. Take g = 10 N/kg.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the work done on the load.",
+          "answer": "W = 500 × 10 × 6 = **30 000 J**."
+        },
+        {
+          "prompt": "(b) Find the useful output power.",
+          "answer": "30 000/15 = **2 000 W**."
+        },
+        {
+          "prompt": "(c) Find the efficiency and say where the rest of the energy goes.",
+          "answer": "2 000/2 500 × 100 = **80 %**; the rest becomes heat and sound through friction and electrical resistance."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Moment = force × perpendicular distance from pivot.",
+        "Equilibrium: clockwise moments = anticlockwise moments and no resultant force.",
+        "Hooke's law: F = ke below the limit of proportionality.",
+        "Work = force × distance along the force; power = work/time.",
+        "Ek = ½mv², Ep = mgh; energy is conserved.",
+        "Efficiency = useful output / total input × 100 %."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Principle of moments",
+          "back": "In equilibrium, clockwise moments = anticlockwise moments"
+        },
+        {
+          "front": "Hooke's law",
+          "back": "F = ke, up to the limit of proportionality"
+        },
+        {
+          "front": "Work done",
+          "back": "Force × distance in the direction of the force"
+        },
+        {
+          "front": "Power",
+          "back": "Energy transferred / time, in watts"
+        },
+        {
+          "front": "Kinetic energy",
+          "back": "½mv²"
+        },
+        {
+          "front": "Efficiency",
+          "back": "Useful output ÷ total input × 100 %"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A 20 N force acts 0.5 m from a pivot, at right angles. Find the moment in N m.",
+          "answer": "10",
+          "hint": "F × d.",
+          "steps": [
+            "20 × 0.5 = 10 N m."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A force of 50 N moves a box 4 m in its direction. Find the work done in J.",
+          "answer": "200",
+          "hint": "W = Fd.",
+          "steps": [
+            "50 × 4 = 200 J."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the potential energy, in J, gained by a 3 kg bag raised 2 m. Take g = 10 N/kg.",
+          "answer": "60",
+          "hint": "mgh.",
+          "steps": [
+            "3 × 10 × 2 = 60 J."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A spring 12 cm long becomes 15 cm long under 6 N. Find the spring constant in N/cm.",
+          "answer": "2",
+          "hint": "Use the extension.",
+          "steps": [
+            "e = 3 cm.",
+            "k = 6/3 = 2 N/cm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A machine is 75 % efficient and delivers 900 J of useful energy. Find the energy input in J.",
+          "answer": "1200",
+          "hint": "Input = output ÷ efficiency.",
+          "steps": [
+            "900/0.75 = 1 200 J."
+          ]
+        }
+      ]
+    }
+  ]
+}

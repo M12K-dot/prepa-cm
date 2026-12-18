@@ -1,0 +1,405 @@
+{
+  "slug": "gce-a-phy-ideal-gases-kinetic-theory",
+  "locale": "en",
+  "topicCode": "GA.PHY.GASES",
+  "title": "Ideal gases and kinetic theory",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Measurement and thermal physics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use pV = nRT and pV = NkT with absolute temperature",
+    "State the assumptions of the kinetic theory",
+    "Relate pressure and temperature to molecular speeds"
+  ],
+  "competences": [
+    "Convert units to SI before calculating",
+    "Explain a macroscopic property with a molecular model"
+  ],
+  "prerequisites": [
+    "GA.PHY.DIMENSIONS"
+  ],
+  "syllabusRefs": [
+    "GCE-A.PHY.THE.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A tyre inflated in the cool morning of Ngaoundéré is harder after hours of driving. Gas pressure comes from billions of molecules hitting the walls. Data: R = 8.31 J mol⁻¹ K⁻¹, k = 1.38 × 10⁻²³ J K⁻¹."
+    },
+    {
+      "type": "explain",
+      "title": "The ideal gas",
+      "md": "An ideal gas obeys pV = nRT at all pressures and temperatures. Real gases behave nearly ideally at low pressure and high temperature. T must be in **kelvin**: T = θ + 273.15.",
+      "simpler": "More gas, hotter, or squeezed into less space means more pressure."
+    },
+    {
+      "type": "explain",
+      "title": "The kinetic model",
+      "md": "Assumptions: very many molecules in random motion; their volume is negligible compared with the container; no intermolecular forces except during collisions; collisions are perfectly elastic and of negligible duration.",
+      "simpler": "Tiny hard balls flying about and bouncing, ignoring each other between hits."
+    },
+    {
+      "type": "definition",
+      "term": "Root-mean-square speed",
+      "md": "c_rms = √<c²>, the square root of the mean of the squares of the molecular speeds."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Gas laws",
+      "md": "For a fixed mass: pV constant at constant T (Boyle); V ∝ T at constant p (Charles); p ∝ T at constant V."
+    },
+    {
+      "type": "formula",
+      "label": "Equation of state",
+      "expr": "pV = nRT = NkT"
+    },
+    {
+      "type": "formula",
+      "label": "Kinetic theory",
+      "expr": "pV = ⅓ N m <c²>"
+    },
+    {
+      "type": "formula",
+      "label": "Mean translational kinetic energy",
+      "expr": "½ m <c²> = (3/2) kT"
+    },
+    {
+      "type": "formula",
+      "label": "rms speed from molar mass M (kg mol⁻¹)",
+      "expr": "c_rms = √(3RT/M)"
+    },
+    {
+      "type": "method",
+      "title": "Solving a gas problem",
+      "steps": [
+        "Convert: T in K, p in Pa, V in m³ (1 L = 10⁻³ m³).",
+        "Decide what is constant.",
+        "Use pV = nRT, or p₁V₁/T₁ = p₂V₂/T₂ for a fixed mass.",
+        "For molecular speeds use (3/2)kT, with m the mass of one molecule."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Pressure of a gas",
+      "statement": "Find the pressure of 0.50 mol of gas at 300 K in 0.0125 m³.",
+      "steps": [
+        "p = nRT/V.",
+        "p = 0.50×8.31×300/0.0125."
+      ],
+      "result": "p ≈ 9.97 × 10⁴ Pa"
+    },
+    {
+      "type": "example",
+      "title": "Tyre warming",
+      "statement": "A tyre is at 200 kPa (absolute) at 27 °C. Find the pressure at 57 °C, volume constant.",
+      "steps": [
+        "T₁ = 300 K, T₂ = 330 K.",
+        "p₂ = 200 × 330/300."
+      ],
+      "result": "220 kPa"
+    },
+    {
+      "type": "example",
+      "title": "rms speed of nitrogen",
+      "statement": "Find c_rms for N₂ (M = 0.028 kg mol⁻¹) at 300 K.",
+      "steps": [
+        "c_rms = √(3×8.31×300/0.028)."
+      ],
+      "result": "≈ 517 m s⁻¹"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The mean translational kinetic energy of ideal gas molecules depends only on:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "the pressure",
+            "whyWrong": "Pressure can change at fixed temperature."
+          },
+          {
+            "id": "b",
+            "label": "the absolute temperature"
+          },
+          {
+            "id": "c",
+            "label": "the molar mass",
+            "whyWrong": "Heavier molecules move more slowly but have the same mean energy."
+          }
+        ],
+        "answer": "b",
+        "hint": "(3/2)kT.",
+        "steps": [
+          "It depends on T only."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: at constant volume, heating a gas from 20 °C to 40 °C doubles its pressure.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Convert to kelvin.",
+        "steps": [
+          "313/293 ≈ 1.07, not 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "2.0 L of gas at 100 kPa is compressed to 0.50 L at constant temperature. Find the new pressure in kPa.",
+        "answer": "400",
+        "hint": "Boyle's law.",
+        "steps": [
+          "100×2.0/0.50 = 400 kPa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the number of moles in 0.0224 m³ of gas at 1.01 × 10⁵ Pa and 273 K (2 decimal places).",
+        "tolerance": 0.01,
+        "answer": "1",
+        "hint": "n = pV/RT.",
+        "steps": [
+          "n = 2262/2269 = 1.00 mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the mean translational kinetic energy of a molecule at 300 K, in units of 10⁻²¹ J.",
+        "tolerance": 0.005,
+        "answer": "6.21",
+        "hint": "(3/2)kT.",
+        "steps": [
+          "1.5×1.38×10⁻²³×300 = 6.21×10⁻²¹ J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A gas is at 300 K. At what temperature in kelvin is the rms speed doubled?",
+        "answer": "1200",
+        "hint": "c_rms ∝ √T.",
+        "steps": [
+          "T must be 4 times larger."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Putting temperatures in °C into pV = nRT.",
+      "why": "The proportionality holds only on the absolute scale.",
+      "right": "Always convert to kelvin."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the molar mass as m in ½m<c²> = (3/2)kT.",
+      "why": "m is the mass of one molecule.",
+      "right": "m = M / N_A, or use √(3RT/M)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain with molecules why pressure rises when a gas is heated at constant volume.",
+      "model": "Hotter molecules move faster. They hit the walls more often and with a greater change of momentum at each hit, so the force per unit area rises.",
+      "checklist": [
+        "I mentioned faster molecules",
+        "I mentioned more frequent collisions",
+        "I mentioned greater momentum change"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Gas cylinder",
+      "situation": "A rigid 0.030 m³ cylinder contains propane (M = 0.044 kg mol⁻¹), treated as an ideal gas, at 1.5 MPa and 300 K.",
+      "tasks": [
+        {
+          "prompt": "Find the number of moles.",
+          "points": 2,
+          "hint": "pV = nRT.",
+          "answer": "n = 1.5×10⁶×0.030/(8.31×300) ≈ 18.1 mol."
+        },
+        {
+          "prompt": "Find the mass of gas.",
+          "points": 1,
+          "hint": "mass = nM.",
+          "answer": "18.05 × 0.044 ≈ 0.79 kg."
+        },
+        {
+          "prompt": "Half the molecules are used at the same temperature. Find the new pressure.",
+          "points": 2,
+          "hint": "V and T are constant.",
+          "answer": "p ∝ n, so 0.75 MPa."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ideal gas equation",
+          "back": "pV = nRT = NkT"
+        },
+        {
+          "front": "Kinetic theory pressure",
+          "back": "pV = ⅓Nm<c²>"
+        },
+        {
+          "front": "Mean KE per molecule",
+          "back": "(3/2)kT"
+        },
+        {
+          "front": "Celsius to kelvin",
+          "back": "T = θ + 273.15"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Use kelvin and SI units.",
+        "pV = nRT links the macroscopic quantities.",
+        "Kinetic theory assumes negligible molecular volume and forces.",
+        "Mean kinetic energy is proportional to T."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is an assumption of the kinetic theory?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Molecules attract each other strongly",
+              "whyWrong": "Forces are neglected except in collisions."
+            },
+            {
+              "id": "b",
+              "label": "Intermolecular forces are negligible except during collisions"
+            },
+            {
+              "id": "c",
+              "label": "Collisions lose kinetic energy",
+              "whyWrong": "Collisions are assumed elastic."
+            }
+          ],
+          "answer": "b",
+          "hint": "Ideal means simple.",
+          "steps": [
+            "No forces between collisions."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Express 27 °C in kelvin, to the nearest kelvin.",
+          "answer": "300",
+          "hint": "Add 273.",
+          "steps": [
+            "27 + 273 = 300 K."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A balloon holds 3.0 L at 300 K. Find its volume in litres at 330 K, at constant pressure.",
+          "answer": "3.3",
+          "hint": "V ∝ T.",
+          "steps": [
+            "3.0×330/300 = 3.3 L."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: at the same temperature, molecules of all ideal gases have the same rms speed.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Same energy, different masses.",
+          "steps": [
+            "Lighter molecules move faster."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A gas of density 1.2 kg m⁻³ has rms speed 500 m s⁻¹. Find its pressure in pascals.",
+          "answer": "100000",
+          "hint": "p = ⅓ρ<c²>.",
+          "steps": [
+            "⅓×1.2×250000 = 100 000 Pa."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "slug": "gce-o-math-logarithms",
+  "locale": "en",
+  "topicCode": "PG.MATH.LOGS",
+  "title": "Logarithms and their laws",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Number and arithmetic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Link logarithms and indices: log_a b = c means aᶜ = b",
+    "State and apply the laws of logarithms",
+    "Solve simple logarithmic and exponential equations"
+  ],
+  "competences": [
+    "Rewrite an index equation as a logarithm",
+    "Simplify a sum of logarithms into one logarithm"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.MATH.NUM.5"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Earthquake strength, sound loudness and the acidity of a solution are all measured on logarithmic scales, because they cover huge ranges. A **logarithm** simply answers: *to what power must I raise this base?*"
+    },
+    {
+      "type": "definition",
+      "term": "Logarithm",
+      "md": "If a > 0 and a ≠ 1, then **log_a b = c** means **aᶜ = b**. Log to base 10 is written log. Example: log₁₀ 1 000 = 3 because 10³ = 1 000."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Special values",
+      "md": "log_a 1 = 0 (a⁰ = 1) and log_a a = 1 (a¹ = a). Logarithms are defined only for **positive** numbers."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Laws of logarithms",
+      "md": "1. log(xy) = log x + log y.\n2. log(x/y) = log x − log y.\n3. log(xⁿ) = n log x.\n\nThe laws apply to logs with the **same base**."
+    },
+    {
+      "type": "explain",
+      "title": "Solving index equations with logarithms",
+      "md": "To solve an equation where the unknown is an index, take logarithms of both sides and use log(xⁿ) = n log x. For 2ˣ = 7: x log 2 = log 7, so x = log 7 ÷ log 2 = 0.845 ÷ 0.301 ≈ 2.81. In reverse, if log x = 2.5 then x = 10².⁵ ≈ 316."
+    },
+    {
+      "type": "method",
+      "title": "Solving log equations",
+      "steps": [
+        "Use the laws to combine all logs into one: log(…) = number.",
+        "Rewrite in index form: aᶜ = b.",
+        "Solve the resulting equation.",
+        "Reject any answer that makes a logarithm of zero or a negative number."
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Why the laws work",
+      "md": "Logarithms are indices, and indices add when we multiply: 10² × 10³ = 10⁵, so log 100 + log 1 000 = log 100 000. In the same way division subtracts and powers multiply.",
+      "simpler": "Multiplying numbers adds their logs."
+    },
+    {
+      "type": "example",
+      "title": "Using the laws",
+      "statement": "Evaluate log 2 + log 50.",
+      "steps": [
+        "log 2 + log 50 = log (2 × 50).",
+        "= log 100.",
+        "= 2."
+      ],
+      "result": "2."
+    },
+    {
+      "type": "example",
+      "title": "Given log 2",
+      "statement": "Given log 2 = 0.301, find log 8 and log 5.",
+      "steps": [
+        "log 8 = log 2³ = 3 × 0.301 = 0.903.",
+        "log 5 = log (10/2) = log 10 − log 2 = 1 − 0.301 = 0.699."
+      ],
+      "result": "log 8 = 0.903 and log 5 = 0.699."
+    },
+    {
+      "type": "example",
+      "title": "An equation",
+      "statement": "Solve log x + log (x − 3) = 1.",
+      "steps": [
+        "log [x(x − 3)] = 1, so x(x − 3) = 10.",
+        "x² − 3x − 10 = 0, so (x − 5)(x + 2) = 0.",
+        "x = 5 or x = −2.",
+        "x = −2 gives log of a negative number: reject."
+      ],
+      "result": "x = 5."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is log₂ 8?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3"
+          },
+          {
+            "id": "b",
+            "label": "4",
+            "whyWrong": "2⁴ = 16."
+          },
+          {
+            "id": "c",
+            "label": "16",
+            "whyWrong": "This is 2⁴."
+          }
+        ],
+        "answer": "a",
+        "hint": "2 to which power gives 8?",
+        "steps": [
+          "2³ = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: log (x + y) = log x + log y.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "The law is about a product.",
+        "steps": [
+          "The law is log(xy) = log x + log y, not log(x + y): false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate log₁₀ 1 000.",
+        "answer": "3",
+        "hint": "10 to which power gives 1 000?",
+        "steps": [
+          "10³ = 1 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate log 4 + log 25.",
+        "answer": "2",
+        "hint": "Combine as log (4 × 25).",
+        "steps": [
+          "log 100 = 2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "log 6 − log 2 = log 4.",
+      "why": "Subtracting logs divides the numbers; it does not subtract them.",
+      "right": "log 6 − log 2 = log (6/2) = log 3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "log (x²) = (log x)².",
+      "why": "The power comes out as a multiplier.",
+      "right": "log (x²) = 2 log x."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Evaluate log₃ 81.",
+        "answer": "4",
+        "hint": "3⁴ = 81.",
+        "steps": [
+          "3 × 3 × 3 × 3 = 81, so the logarithm is 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Solve log₂ x = 5. Find x.",
+        "answer": "32",
+        "hint": "Write in index form.",
+        "steps": [
+          "x = 2⁵ = 32."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain to a classmate why the logarithm of a product is the sum of the logarithms.",
+      "model": "A logarithm is an index. When we multiply powers of the same base we add the indices, for example 10² × 10³ = 10⁵. So the log of the product is the sum of the logs. Division subtracts indices and a power multiplies them.",
+      "checklist": [
+        "Says a log is an index",
+        "Links multiplying to adding indices",
+        "Gives an example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Simplify and solve",
+      "situation": "Use the laws of logarithms.",
+      "tasks": [
+        {
+          "prompt": "(a) Express 2 log 3 + log 4 as a single logarithm.",
+          "answer": "log 9 + log 4 = **log 36**."
+        },
+        {
+          "prompt": "(b) Evaluate log 200 − log 2.",
+          "answer": "log (200/2) = log 100 = **2**."
+        },
+        {
+          "prompt": "(c) Solve log (x + 2) = 2 log 3.",
+          "answer": "log (x + 2) = log 9, so x + 2 = 9 and **x = 7**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "log_a b = c means aᶜ = b.",
+        "log_a 1 = 0 and log_a a = 1.",
+        "log(xy) = log x + log y.",
+        "log(x/y) = log x − log y.",
+        "log(xⁿ) = n log x.",
+        "Logs of zero or negative numbers do not exist."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "log_a b = c",
+          "back": "aᶜ = b"
+        },
+        {
+          "front": "log 1",
+          "back": "0"
+        },
+        {
+          "front": "Log of a product",
+          "back": "Sum of the logs"
+        },
+        {
+          "front": "Log of a quotient",
+          "back": "Difference of the logs"
+        },
+        {
+          "front": "log (xⁿ)",
+          "back": "n log x"
+        },
+        {
+          "front": "log₁₀ 1 000",
+          "back": "3"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Evaluate log₁₀ 100.",
+          "answer": "2",
+          "hint": "10².",
+          "steps": [
+            "10² = 100."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "log 3 + log 4 equals",
+          "choices": [
+            {
+              "id": "a",
+              "label": "log 12"
+            },
+            {
+              "id": "b",
+              "label": "log 7",
+              "whyWrong": "Adding logs multiplies the numbers."
+            },
+            {
+              "id": "c",
+              "label": "log 1",
+              "whyWrong": "That is log 3 − log 3."
+            }
+          ],
+          "answer": "a",
+          "hint": "Product law.",
+          "steps": [
+            "log 3 + log 4 = log (3 × 4) = log 12."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Evaluate log₅ 125.",
+          "answer": "3",
+          "hint": "5³ = 125.",
+          "steps": [
+            "5³ = 125."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Given log 2 = 0.301, find log 20.",
+          "answer": "1.301",
+          "hint": "log 20 = log 2 + log 10.",
+          "steps": [
+            "0.301 + 1 = 1.301."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Solve log₂ (x − 1) = 3.",
+          "answer": "9",
+          "hint": "x − 1 = 2³.",
+          "steps": [
+            "x − 1 = 8.",
+            "x = 9."
+          ]
+        }
+      ]
+    }
+  ]
+}

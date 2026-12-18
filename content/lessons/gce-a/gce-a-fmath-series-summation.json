@@ -1,0 +1,259 @@
+{
+  "slug": "gce-a-fmath-series-summation",
+  "locale": "en",
+  "topicCode": "GA.MATH.FM_SERIES",
+  "title": "Summation of finite series: standard results and the method of differences",
+  "subject": "FMATH",
+  "exams": ["GCE_A"],
+  "level": "Upper Sixth",
+  "series": [],
+  "chapter": "Pure further mathematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use the standard results for the sums of r, r squared and r cubed",
+    "Evaluate sums of polynomial series by splitting into standard results",
+    "Apply the method of differences to telescoping series"
+  ],
+  "competences": [
+    "Manipulate sigma notation and shift limits of summation",
+    "Prove a summation formula and use it to find a numerical sum"
+  ],
+  "prerequisites": ["GA.MATH.SERIES_NUM"],
+  "syllabusRefs": ["GCE-A.FM.PUR.1"],
+  "sources": ["gce-a-775-further-maths-aims", "gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Adding 1 + 2 + 3 + … + 100 by hand would take all day, yet Gauss did it in seconds as a child by spotting a pattern. Further Mathematics turns such patterns into **standard results** that evaluate long sums instantly, and into the **method of differences** for sums that collapse ('telescope').\n\nExaminers note that marks are lost when candidates forget to split a polynomial sum into the standard pieces, or mishandle the limits of the sigma. This lesson drills both."
+    },
+    {
+      "type": "formula",
+      "label": "Standard summation results",
+      "expr": "Σr = n(n+1)/2 ; Σr² = n(n+1)(2n+1)/6 ; Σr³ = [n(n+1)/2]²",
+      "md": "Each sum runs from r = 1 to r = n. Also Σc = cn for a constant c. Note that Σr³ = (Σr)²."
+    },
+    {
+      "type": "explain",
+      "title": "Splitting a polynomial sum",
+      "md": "Sigma notation is **linear**: you may split a sum over a sum and pull out constants.\n\nΣ(ar² + br + c) = a Σr² + b Σr + c Σ1.\n\nSo to sum a polynomial in r, write it as a combination of the standard results and substitute the formulas. This is faster and less error-prone than adding term by term.",
+      "simpler": "Break the sum into separate sums for each power of r, use the ready-made formula for each, then add.",
+      "more": "Σ1 from r = 1 to n is just n (adding 1 a total of n times)."
+    },
+    {
+      "type": "lab",
+      "title": "Partial sums of the standard series",
+      "md": "Choose an upper limit n. The outputs give the three standard sums at that n; the curve shows the triangular numbers Σr as n grows.",
+      "params": [
+        { "name": "n", "label": "upper limit n", "min": 1, "max": 20, "step": 1, "value": 10 }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 220,
+        "xLabel": "n",
+        "yLabel": "sum of r",
+        "curves": [
+          { "expr": "x*(x+1)/2", "label": "Σr = n(n+1)/2" }
+        ]
+      },
+      "outputs": [
+        { "label": "Σr", "expr": "n*(n+1)/2", "digits": 0 },
+        { "label": "Σr²", "expr": "n*(n+1)*(2*n+1)/6", "digits": 0 },
+        { "label": "Σr³", "expr": "(n*(n+1)/2)^2", "digits": 0 }
+      ],
+      "caption": "Σr grows as a quadratic in n; the outputs confirm Σr³ equals (Σr)² for every n."
+    },
+    {
+      "type": "explain",
+      "title": "The method of differences",
+      "md": "Some series are not polynomials but **telescope**: when each term is written as f(r) − f(r+1), almost everything cancels.\n\nIf uᵣ = f(r) − f(r+1), then\n\nΣ (from r=1 to n) uᵣ = f(1) − f(n+1).\n\nThe trick is to express the general term using **partial fractions** so it splits into a difference. For example, 1/[r(r+1)] = 1/r − 1/(r+1).",
+      "simpler": "Write each term as 'this minus the next'. When you add them up, the middle all cancels and only the first and last pieces survive."
+    },
+    {
+      "type": "example",
+      "title": "A polynomial sum",
+      "statement": "Evaluate Σ (from r = 1 to n) of (6r² + 2) in terms of n, then find its value for n = 5.",
+      "steps": [
+        "Split: Σ(6r² + 2) = 6 Σr² + 2 Σ1.",
+        "Σr² = n(n+1)(2n+1)/6, so 6 Σr² = n(n+1)(2n+1).",
+        "2 Σ1 = 2n.",
+        "Total = n(n+1)(2n+1) + 2n = n[(n+1)(2n+1) + 2].",
+        "For n = 5: 5 × 6 × 11 = 330, plus 2 × 5 = 10, giving 340."
+      ],
+      "result": "Σ(6r² + 2) = n(n+1)(2n+1) + 2n; for n = 5 it is 340."
+    },
+    {
+      "type": "example",
+      "title": "A telescoping sum",
+      "statement": "Using 1/[r(r+1)] = 1/r − 1/(r+1), find Σ (from r = 1 to n) of 1/[r(r+1)].",
+      "steps": [
+        "Write the terms: (1/1 − 1/2) + (1/2 − 1/3) + … + (1/n − 1/(n+1)).",
+        "All the inner terms cancel in pairs.",
+        "Only the first 1/1 and the last −1/(n+1) remain.",
+        "Sum = 1 − 1/(n+1) = n/(n+1)."
+      ],
+      "result": "Σ 1/[r(r+1)] = n/(n+1).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the standard result for Σ (from r = 1 to n) of r?",
+        "choices": [
+          { "id": "a", "label": "n(n+1)/2" },
+          { "id": "b", "label": "n(n+1)(2n+1)/6", "whyWrong": "That is the result for the sum of r squared." },
+          { "id": "c", "label": "n²", "whyWrong": "That is not the sum of the first n integers." }
+        ],
+        "answer": "a",
+        "hint": "The triangular numbers.",
+        "steps": ["Σr = n(n+1)/2."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: Σr³ equals (Σr)² for sums from r = 1 to n.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "v",
+        "hint": "Compare the two standard formulas.",
+        "steps": ["Σr³ = [n(n+1)/2]² = (Σr)²."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find Σ (from r = 1 to 10) of r.",
+        "answer": "55",
+        "hint": "n(n+1)/2 with n = 10.",
+        "steps": ["10 × 11 / 2 = 55."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find Σ (from r = 1 to 6) of r².",
+        "answer": "91",
+        "hint": "n(n+1)(2n+1)/6 with n = 6.",
+        "steps": ["6 × 7 × 13 / 6 = 91."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Claiming Σ (from r = 1 to n) of (r² + r) = n(n+1)(2n+1)/6 only.",
+      "why": "The sum was split into Σr² but the Σr piece was dropped. Sigma is linear: every term of the bracket must be summed.",
+      "right": "Σ(r² + r) = Σr² + Σr = n(n+1)(2n+1)/6 + n(n+1)/2."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Using the method of differences result Σ 1/[r(r+1)] = n/(n+1), evaluate the sum for n = 4. Give your answer as a decimal.",
+        "answer": "0.8",
+        "tolerance": 0.001,
+        "hint": "n/(n+1) with n = 4.",
+        "steps": ["4/5 = 0.8."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Σr = n(n+1)/2; Σr² = n(n+1)(2n+1)/6; Σr³ = [n(n+1)/2]²; Σc = cn.",
+        "Sigma is linear: split the sum and pull out constants before substituting the standard results.",
+        "Method of differences: write uᵣ = f(r) − f(r+1) so the series telescopes.",
+        "Then Σ (r=1 to n) uᵣ = f(1) − f(n+1); partial fractions often create the needed difference.",
+        "Example: Σ 1/[r(r+1)] = 1 − 1/(n+1) = n/(n+1)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Σ (r=1 to n) of r = ?", "back": "n(n+1)/2" },
+        { "front": "Σ (r=1 to n) of r² = ?", "back": "n(n+1)(2n+1)/6" },
+        { "front": "Σ (r=1 to n) of r³ = ?", "back": "[n(n+1)/2]², which equals (Σr)²" },
+        { "front": "What is the method of differences?", "back": "Write each term as f(r) − f(r+1) so the series telescopes to f(1) − f(n+1)." },
+        { "front": "Partial fraction of 1/[r(r+1)]", "back": "1/r − 1/(r+1)" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find Σ (from r = 1 to 5) of r.",
+          "answer": "15",
+          "hint": "5 × 6 / 2.",
+          "steps": ["5 × 6 / 2 = 15."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find Σ (from r = 1 to 4) of r³.",
+          "answer": "100",
+          "hint": "[n(n+1)/2]² with n = 4.",
+          "steps": ["[4 × 5 / 2]² = 10² = 100."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Evaluate Σ (from r = 1 to 10) of (2r + 1).",
+          "answer": "120",
+          "hint": "2 Σr + Σ1, with n = 10.",
+          "steps": ["2 × 55 + 10 = 110 + 10 = 120."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Which partial fraction form lets 1/[r(r+2)] telescope?",
+          "choices": [
+            { "id": "a", "label": "½[1/r − 1/(r+2)]" },
+            { "id": "b", "label": "1/r − 1/(r+2)", "whyWrong": "The constant is wrong: 1/r − 1/(r+2) = 2/[r(r+2)], so you need a factor of ½." },
+            { "id": "c", "label": "1/r + 1/(r+2)", "whyWrong": "A sum does not telescope; a difference is needed." }
+          ],
+          "answer": "a",
+          "hint": "Combine and compare to 1/[r(r+2)].",
+          "steps": ["1/r − 1/(r+2) = 2/[r(r+2)], so 1/[r(r+2)] = ½[1/r − 1/(r+2)]."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Evaluate Σ (from r = 1 to 20) of 1/[r(r+1)] as a decimal, using the telescoping result n/(n+1).",
+          "answer": "0.952",
+          "tolerance": 0.005,
+          "hint": "20/21.",
+          "steps": ["Σ = 20/21 ≈ 0.952."]
+        }
+      ]
+    }
+  ]
+}

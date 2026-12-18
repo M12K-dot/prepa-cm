@@ -1,0 +1,408 @@
+{
+  "slug": "gce-a-geo-map-work-statistics",
+  "locale": "en",
+  "topicCode": "GA.GEO.MAPWORK",
+  "title": "Map work and statistical techniques",
+  "subject": "GEO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Geographical techniques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use map scale, distance, gradient and bearing",
+    "Interpret contours and relief features",
+    "Calculate and interpret mean, median, mode, range and Spearman's rank correlation"
+  ],
+  "competences": [
+    "Convert a map distance to ground distance",
+    "Calculate a gradient",
+    "Compute rs for a small data set"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.GEO.TEC.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Geographers measure distance on maps, describe slopes and test relationships between variables with numbers. Map and statistical skills are marked in every geography paper."
+    },
+    {
+      "type": "explain",
+      "title": "Scale, distance, gradient and bearing",
+      "md": "**Scale** links map distance and ground distance. A **representative fraction (RF)** such as 1 : 50 000 means 1 cm on the map is 50 000 cm = 500 m on the ground. Measure distances with a ruler or a strip of paper (use string for curved routes). **Gradient** = vertical interval ÷ horizontal distance, in the same units, expressed as 1 in n. A **bearing** is an angle measured clockwise from north, from 000° to 360°. **Contours** join points of equal height: closely spaced contours show steep slopes, widely spaced contours gentle slopes, and V-shaped contours pointing uphill show valleys while V-shapes pointing downhill show spurs. **Intervisibility** is checked by drawing a cross-section between two points.",
+      "simpler": "Convert centimetres on the map to metres on the ground."
+    },
+    {
+      "type": "explain",
+      "title": "Statistical techniques",
+      "md": "The **mean** is the sum divided by the number of values; the **median** is the middle value of the ordered data; the **mode** is the most frequent value; the **range** is the largest value minus the smallest. **Spearman's rank correlation coefficient** tests the strength of a relationship between two ranked variables: rs = 1 − (6 Σd²) ÷ (n(n² − 1)), where d is the difference in ranks and n the number of pairs. rs lies between −1 (perfect negative) and +1 (perfect positive); 0 means no relationship. Data are shown with bar graphs, histograms, scatter graphs, pie charts and choropleth maps.",
+      "simpler": "Spearman's rs gives a number from −1 to +1 for how two ranked sets are related."
+    },
+    {
+      "type": "definition",
+      "term": "Representative fraction",
+      "md": "A scale shown as a ratio such as 1 : 50 000, in which both numbers use the same unit."
+    },
+    {
+      "type": "definition",
+      "term": "Gradient",
+      "md": "The steepness of a slope, found by dividing the vertical rise by the horizontal distance."
+    },
+    {
+      "type": "definition",
+      "term": "Contour line",
+      "md": "A line on a map joining points of equal height above sea level."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Reading contours",
+      "md": "Closely spaced contours mean a steep slope; widely spaced contours mean a gentle slope."
+    },
+    {
+      "type": "formula",
+      "label": "Gradient",
+      "expr": "gradient = vertical interval ÷ horizontal distance"
+    },
+    {
+      "type": "formula",
+      "label": "Spearman's rank correlation",
+      "expr": "rs = 1 − (6 Σd²) ÷ (n(n² − 1))"
+    },
+    {
+      "type": "formula",
+      "label": "Mean",
+      "expr": "mean = Σx ÷ n"
+    },
+    {
+      "type": "method",
+      "title": "Calculating a ground distance and a gradient",
+      "steps": [
+        "Measure the map distance in centimetres.",
+        "Multiply by the scale to get the ground distance, and convert to metres or kilometres.",
+        "Read the heights of the two points from the contours and subtract to get the vertical interval.",
+        "Divide the vertical interval by the horizontal distance, both in metres.",
+        "Express the answer as 1 in n."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Distance",
+      "statement": "On a 1 : 50 000 map, two villages are 6.4 cm apart. Find the ground distance.",
+      "steps": [
+        "1 cm = 500 m.",
+        "6.4 × 500 = 3 200 m."
+      ],
+      "result": "3.2 km"
+    },
+    {
+      "type": "example",
+      "title": "Gradient",
+      "statement": "A road climbs 60 m over a horizontal distance of 1 500 m. Find the gradient.",
+      "steps": [
+        "1 500 ÷ 60 = 25."
+      ],
+      "result": "1 in 25"
+    },
+    {
+      "type": "example",
+      "title": "Spearman's rank",
+      "statement": "For 5 pairs, Σd² = 4. Find rs.",
+      "steps": [
+        "rs = 1 − (6 × 4) ÷ (5 × 24).",
+        "= 1 − 24 ÷ 120."
+      ],
+      "result": "rs = 0.8, a strong positive correlation"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Closely spaced contour lines show:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a gentle slope",
+            "whyWrong": "Gentle slopes have widely spaced contours."
+          },
+          {
+            "id": "b",
+            "label": "a steep slope"
+          },
+          {
+            "id": "c",
+            "label": "flat land",
+            "whyWrong": "Flat land has few or no contours."
+          }
+        ],
+        "answer": "b",
+        "hint": "Think of height changing quickly.",
+        "steps": [
+          "Steep slope."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the median is the most frequent value.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "That is the mode.",
+        "steps": [
+          "The median is the middle value."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On a 1 : 25 000 map two points are 8 cm apart. Find the ground distance in metres.",
+        "answer": "2000",
+        "hint": "1 cm = 250 m.",
+        "steps": [
+          "8 × 250 = 2 000 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the mean of 12, 15, 9, 14 and 10.",
+        "answer": "12",
+        "hint": "Sum ÷ n.",
+        "steps": [
+          "60 ÷ 5 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Ten pairs of ranks give Σd² = 10. Find rs, correct to 2 decimal places.",
+        "tolerance": 0.01,
+        "answer": "0.94",
+        "hint": "rs = 1 − 60 ÷ 990.",
+        "steps": [
+          "1 − 60 ÷ 990 = 0.9394 ≈ 0.94."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A slope rises 80 m over a horizontal distance of 2 km. Find n in the gradient 1 in n.",
+        "answer": "25",
+        "hint": "Convert 2 km to metres.",
+        "steps": [
+          "2 000 ÷ 80 = 25."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using centimetres for the map distance and metres for the vertical interval in a gradient.",
+      "why": "The vertical interval and the horizontal distance must use the same unit.",
+      "right": "Convert both to metres before dividing."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how to find the gradient between two points on a map.",
+      "model": "Read the two heights from the contours and subtract to get the vertical interval. Measure the map distance, convert to ground distance with the scale, use the same unit, and divide the vertical interval into the horizontal distance to get 1 in n.",
+      "checklist": [
+        "I mentioned height difference",
+        "I converted with the scale",
+        "I used the same units"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fieldwork data",
+      "situation": "Pupils rank 5 villages by distance from a town and by number of shops. Σd² = 6 and n = 5.",
+      "tasks": [
+        {
+          "prompt": "Calculate rs.",
+          "points": 3,
+          "hint": "Use the formula.",
+          "answer": "rs = 1 − (6 × 6) ÷ (5 × 24) = 1 − 0.3 = 0.7."
+        },
+        {
+          "prompt": "Interpret the result.",
+          "points": 1,
+          "hint": "0.7 is near +1.",
+          "answer": "A fairly strong positive correlation between the two rankings."
+        },
+        {
+          "prompt": "State the median of the shops 4, 9, 6, 12, 5.",
+          "points": 1,
+          "hint": "Sort first.",
+          "answer": "Order: 4, 5, 6, 9, 12; median 6."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "RF 1 : 50 000",
+          "back": "1 cm = 500 m"
+        },
+        {
+          "front": "Gradient",
+          "back": "Vertical interval ÷ horizontal distance"
+        },
+        {
+          "front": "Spearman's rs",
+          "back": "1 − 6Σd² ÷ n(n² − 1)"
+        },
+        {
+          "front": "Median",
+          "back": "Middle value of the ordered data"
+        },
+        {
+          "front": "Contours",
+          "back": "Lines of equal height"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Scale converts map distance to ground distance.",
+        "Gradient uses the same unit for rise and run.",
+        "Contours show relief; spacing shows steepness.",
+        "Mean, median, mode and range summarise data.",
+        "Spearman's rs measures correlation between −1 and +1."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "On a 1 : 100 000 map, 3 cm represents how many kilometres?",
+          "answer": "3",
+          "hint": "1 cm = 1 km.",
+          "steps": [
+            "3 km."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A V-shaped contour pointing uphill shows a:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "valley"
+            },
+            {
+              "id": "b",
+              "label": "spur",
+              "whyWrong": "A spur points downhill."
+            },
+            {
+              "id": "c",
+              "label": "summit",
+              "whyWrong": "A summit is closed rings."
+            }
+          ],
+          "answer": "a",
+          "hint": "Rivers flow down the V.",
+          "steps": [
+            "Valley."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: an rs value of −0.9 shows a strong negative relationship.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Near −1.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the range of 8, 3, 15, 9.",
+          "answer": "12",
+          "hint": "Largest minus smallest.",
+          "steps": [
+            "15 − 3 = 12."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A slope rises 40 m over 1 000 m. Find n in 1 in n.",
+          "answer": "25",
+          "hint": "1 000 ÷ 40.",
+          "steps": [
+            "25."
+          ]
+        }
+      ]
+    }
+  ]
+}

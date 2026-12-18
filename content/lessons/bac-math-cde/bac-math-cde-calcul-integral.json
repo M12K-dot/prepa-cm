@@ -1,0 +1,479 @@
+{
+  "slug": "bac-math-cde-calcul-integral",
+  "locale": "fr",
+  "topicCode": "MATH.INTEGRALES",
+  "title": "Primitives, intégrales et calcul d'aires",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Calcul intégral",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Déterminer des primitives à l'aide du tableau des primitives usuelles",
+    "Calculer une intégrale et utiliser ses propriétés",
+    "Utiliser l'intégration par parties et calculer une aire plane"
+  ],
+  "competences": [
+    "Reconnaître les formes u'eᵘ, u'/u et u'uⁿ pour trouver une primitive",
+    "Interpréter une intégrale comme une aire en unités d'aire"
+  ],
+  "prerequisites": [
+    "MATH.DERIVATION",
+    "FM.LN",
+    "FM.EXP"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.INT.1",
+    "BAC-MATH-CDE.INT.2",
+    "BAC-MATH-CDE.INT.3"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un géomètre de Kribi doit mesurer un terrain limité d'un côté par une route droite et de l'autre par le bord d'une rivière qui serpente. Les formules de rectangles et de triangles ne suffisent plus : il faut mesurer l'aire sous une **courbe**. C'est le rôle de l'**intégrale**.\n\nAu BAC, le calcul intégral arrive presque toujours en fin de problème : on calcule une aire, souvent avec une intégration par parties. Tout repose sur une idée : intégrer, c'est « dériver à l'envers »."
+    },
+    {
+      "type": "explain",
+      "title": "Primitives d'une fonction",
+      "md": "F est une **primitive** de f sur un intervalle I si F est dérivable sur I et F' = f. Si F en est une, les autres sont les fonctions F + k (k constante réelle).\n\nPrimitives usuelles :\n\n- xⁿ → xⁿ⁺¹ / (n + 1) (n ≠ −1)\n- 1/x → ln x sur ]0 ; +∞[\n- eˣ → eˣ\n- cos x → sin x ; sin x → −cos x\n\nFormes composées (u dérivable) :\n\n- u' eᵘ → eᵘ\n- u' / u → ln u (si u > 0)\n- u' uⁿ → uⁿ⁺¹ / (n + 1) (n ≠ −1)",
+      "simpler": "Pour trouver une primitive, on se demande : « quelle fonction, une fois dérivée, me redonne f ? »",
+      "more": "Pour vérifier une primitive, il suffit de la dériver : on doit retrouver exactement f."
+    },
+    {
+      "type": "lab",
+      "title": "Aire sous la parabole y = x² entre 0 et b",
+      "caption": "L'intégrale de 0 à b de x² vaut b³/3 : c'est l'aire entre la courbe, l'axe des abscisses et les droites x = 0 et x = b.",
+      "params": [
+        {
+          "name": "b",
+          "label": "borne b",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 3.2,
+        "yMin": 0,
+        "yMax": 10,
+        "curves": [
+          {
+            "expr": "x^2"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "∫₀ᵇ x² dx = b³/3",
+          "expr": "b^3/3",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Intégrale de a à b",
+      "md": "Si f est continue sur un intervalle contenant a et b, et si F est une primitive de f, l'**intégrale** de f de a à b est le nombre ∫ₐᵇ f(x) dx = F(b) − F(a), que l'on note aussi [F(x)]ₐᵇ. Ce nombre ne dépend pas de la primitive choisie."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Propriétés de l'intégrale",
+      "md": "- **Linéarité** : ∫ₐᵇ (αf + βg) = α∫ₐᵇ f + β∫ₐᵇ g.\n- **Chasles** : (intégrale de a à b de f) + (intégrale de b à c de f) = (intégrale de a à c de f).\n- **Positivité** : si a ≤ b et f ≥ 0 sur [a ; b], alors ∫ₐᵇ f ≥ 0.\n- **Aire** : si f est continue et positive sur [a ; b], l'aire du domaine compris entre la courbe, l'axe des abscisses et les droites x = a et x = b vaut ∫ₐᵇ f(x) dx unités d'aire.\n- **Valeur moyenne** de f sur [a ; b] : μ = (1 / (b − a)) ∫ₐᵇ f(x) dx."
+    },
+    {
+      "type": "example",
+      "title": "Intégrale d'un polynôme",
+      "statement": "Calcule I = ∫₀² (3x² − 2x + 1) dx.",
+      "steps": [
+        "Une primitive est F(x) = x³ − x² + x.",
+        "F(2) = 8 − 4 + 2 = 6 et F(0) = 0.",
+        "I = F(2) − F(0)."
+      ],
+      "result": "I = 6."
+    },
+    {
+      "type": "formula",
+      "label": "Intégration par parties",
+      "expr": "∫ₐᵇ u(x) v'(x) dx = [u(x) v(x)]ₐᵇ − ∫ₐᵇ u'(x) v(x) dx",
+      "md": "u et v sont dérivables, à dérivées continues sur [a ; b]."
+    },
+    {
+      "type": "proof",
+      "title": "D'où vient l'intégration par parties",
+      "md": "On sait que (uv)' = u'v + uv'. Donc uv' = (uv)' − u'v. On intègre de a à b : ∫ₐᵇ uv' = ∫ₐᵇ (uv)' − ∫ₐᵇ u'v. Comme uv est une primitive de (uv)', ∫ₐᵇ (uv)' = [uv]ₐᵇ, ce qui donne la formule."
+    },
+    {
+      "type": "method",
+      "title": "Réussir une intégration par parties",
+      "steps": [
+        "Repérer un produit : en général un polynôme ou ln x multiplié par eˣ, sin x, cos x ou 1.",
+        "Choisir u = la partie qui se simplifie en dérivant (polynôme, ln x) et v' = la partie facile à primitiver.",
+        "Calculer u' et v, puis appliquer la formule.",
+        "Calculer le crochet et la nouvelle intégrale, qui doit être plus simple."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Intégrer ln x par parties",
+      "statement": "Calcule J = ∫₁ᵉ ln x dx.",
+      "steps": [
+        "On écrit ln x = ln x × 1 : u(x) = ln x, v'(x) = 1.",
+        "u'(x) = 1/x et v(x) = x.",
+        "J = [x ln x]₁ᵉ − ∫₁ᵉ (1/x) × x dx = (e × 1 − 1 × 0) − ∫₁ᵉ 1 dx.",
+        "∫₁ᵉ 1 dx = e − 1, donc J = e − (e − 1)."
+      ],
+      "result": "J = 1."
+    },
+    {
+      "type": "explain",
+      "title": "Aire entre deux courbes",
+      "md": "Si f et g sont continues sur [a ; b] et si **f ≥ g** sur cet intervalle, l'aire du domaine compris entre les deux courbes et les droites x = a et x = b est :\n\n- A = ∫ₐᵇ [f(x) − g(x)] dx (en unités d'aire).\n\nPour convertir en cm², on multiplie par l'aire d'une unité : si 1 unité vaut 2 cm sur chaque axe, 1 u.a. = 4 cm².",
+      "simpler": "On soustrait toujours « la courbe du dessus moins celle du dessous ». Il faut donc d'abord savoir laquelle est au-dessus.",
+      "more": "Si f change de signe sur [a ; b], ∫ₐᵇ f n'est pas l'aire : les parties sous l'axe comptent négativement. On découpe alors l'intervalle avec la relation de Chasles."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'><line x1='20' y1='160' x2='230' y2='160' stroke='#475569'/><line x1='40' y1='170' x2='40' y2='10' stroke='#475569'/><path d='M40 160 L200 20 Q 120 160 40 160 Z' fill='#bbf7d0'/><line x1='40' y1='160' x2='200' y2='20' stroke='#d97706' stroke-width='2'/><path d='M40 160 Q 120 160 200 20' fill='none' stroke='#047857' stroke-width='2.5'/><text x='150' y='50' font-size='12' fill='#d97706'>y = x</text><text x='150' y='110' font-size='12' fill='#047857'>y = x²</text><text x='196' y='175' font-size='11' fill='#0f172a'>1</text></svg>",
+      "alt": "Sur [0 ; 1], la droite y = x en orange est au-dessus de la parabole y = x² en vert ; la zone entre les deux est coloriée.",
+      "caption": "Aire entre y = x et y = x² sur [0 ; 1] : ∫₀¹ (x − x²) dx."
+    },
+    {
+      "type": "example",
+      "title": "Aire entre une droite et une parabole",
+      "statement": "Calcule l'aire du domaine compris entre y = x et y = x² pour 0 ≤ x ≤ 1.",
+      "steps": [
+        "Sur [0 ; 1], x² ≤ x, donc la droite est au-dessus.",
+        "A = ∫₀¹ (x − x²) dx = [x²/2 − x³/3]₀¹.",
+        "A = 1/2 − 1/3 = 1/6."
+      ],
+      "result": "A = 1/6 u.a.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est une primitive de f(x) = 2x e^(x²) sur ℝ ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "e^(x²)"
+          },
+          {
+            "id": "b",
+            "label": "x² e^(x²)",
+            "whyWrong": "Sa dérivée est 2x e^(x²) + 2x³ e^(x²), pas f."
+          },
+          {
+            "id": "c",
+            "label": "2 e^(x²)",
+            "whyWrong": "Sa dérivée est 4x e^(x²)."
+          }
+        ],
+        "answer": "a",
+        "hint": "Forme u' eᵘ avec u(x) = x².",
+        "steps": [
+          "u(x) = x², u'(x) = 2x : f = u' eᵘ.",
+          "Une primitive est eᵘ = e^(x²) ; vérification : (e^(x²))' = 2x e^(x²)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule ∫₁ᵉ (1/x) dx.",
+        "answer": "1",
+        "hint": "Une primitive de 1/x sur ]0 ; +∞[ est ln x.",
+        "steps": [
+          "[ln x]₁ᵉ = ln e − ln 1 = 1 − 0 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule ∫₀¹ eˣ dx à 10⁻³ près.",
+        "answer": "1.718",
+        "tolerance": 0.001,
+        "hint": "Une primitive de eˣ est eˣ.",
+        "steps": [
+          "[eˣ]₀¹ = e − 1 ≈ 1,718."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule ∫₀¹ x eˣ dx par une intégration par parties.",
+        "answer": "1",
+        "hint": "u(x) = x et v'(x) = eˣ.",
+        "steps": [
+          "u' = 1 et v = eˣ.",
+          "∫₀¹ x eˣ dx = [x eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1).",
+          "Le résultat vaut 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Calcule la valeur moyenne de f(x) = x² sur [0 ; 3].",
+        "answer": "3",
+        "hint": "μ = (1/(b − a)) ∫ₐᵇ f(x) dx.",
+        "steps": [
+          "∫₀³ x² dx = [x³/3]₀³ = 27/3 = 9.",
+          "μ = 9 / 3 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si a < b et f(x) ≥ 0 pour tout x de [a ; b], alors ∫ₐᵇ f(x) dx ≥ 0.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pense à l'interprétation en aire.",
+        "steps": [
+          "C'est la propriété de positivité : l'intégrale est alors une aire, donc positive."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "∫₀² x² dx = [2x]₀² = 4",
+      "why": "On a dérivé x² au lieu de chercher une primitive.",
+      "right": "Une primitive de x² est x³/3 : ∫₀² x² dx = 8/3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer l'aire entre deux courbes avec ∫ (g − f) sans vérifier laquelle est au-dessus",
+      "why": "Si on soustrait dans le mauvais sens, on obtient l'opposé de l'aire, donc un nombre négatif.",
+      "right": "Étudier d'abord le signe de f − g sur l'intervalle, puis intégrer « dessus moins dessous »."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "F primitive de f : F' = f ; les autres primitives sont F + k.",
+        "u'eᵘ → eᵘ ; u'/u → ln u (u > 0) ; u'uⁿ → uⁿ⁺¹/(n + 1).",
+        "∫ₐᵇ f(x) dx = F(b) − F(a).",
+        "Linéarité, Chasles, positivité.",
+        "Intégration par parties : ∫ uv' = [uv] − ∫ u'v.",
+        "Aire entre deux courbes : ∫ₐᵇ (f − g) avec f ≥ g, en unités d'aire."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Primitive de xⁿ (n ≠ −1)",
+          "back": "xⁿ⁺¹ / (n + 1)"
+        },
+        {
+          "front": "Primitive de u'/u (u > 0)",
+          "back": "ln u"
+        },
+        {
+          "front": "Primitive de u' eᵘ",
+          "back": "eᵘ"
+        },
+        {
+          "front": "Formule d'intégration par parties",
+          "back": "∫ₐᵇ uv' = [uv]ₐᵇ − ∫ₐᵇ u'v"
+        },
+        {
+          "front": "Valeur moyenne de f sur [a ; b]",
+          "back": "(1/(b − a)) ∫ₐᵇ f(x) dx"
+        },
+        {
+          "front": "Relation de Chasles",
+          "back": "Intégrale de a à b de f + intégrale de b à c de f = intégrale de a à c de f"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule ∫₋₁¹ x³ dx.",
+          "answer": "0",
+          "hint": "Une primitive de x³ est x⁴/4.",
+          "steps": [
+            "[x⁴/4]₋₁¹ = 1/4 − 1/4 = 0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est une primitive de f(x) = 1 / (2x + 1) sur ]−1/2 ; +∞[ ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ln(2x + 1)",
+              "whyWrong": "Sa dérivée est 2/(2x + 1), soit le double de f."
+            },
+            {
+              "id": "b",
+              "label": "(1/2) ln(2x + 1)"
+            },
+            {
+              "id": "c",
+              "label": "−1 / (2x + 1)²",
+              "whyWrong": "C'est une dérivée, pas une primitive, et le coefficient est faux."
+            }
+          ],
+          "answer": "b",
+          "hint": "Fais apparaître u'/u avec u(x) = 2x + 1.",
+          "steps": [
+            "f(x) = (1/2) × 2/(2x + 1) = (1/2) × u'/u.",
+            "Une primitive est (1/2) ln(2x + 1)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule ∫₀^(π/2) cos x dx.",
+          "answer": "1",
+          "hint": "Une primitive de cos x est sin x.",
+          "steps": [
+            "[sin x]₀^(π/2) = sin(π/2) − sin 0 = 1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Calcule l'aire, en unités d'aire, du domaine compris entre la parabole y = 4 − x² et l'axe des abscisses. Donne une valeur à 10⁻³ près (une fraction est aussi acceptée).",
+          "answer": "10.667",
+          "tolerance": 0.001,
+          "hint": "La parabole coupe l'axe en x = −2 et x = 2 et elle est positive entre ces valeurs.",
+          "steps": [
+            "4 − x² ≥ 0 sur [−2 ; 2].",
+            "A = ∫₋₂² (4 − x²) dx = [4x − x³/3]₋₂².",
+            "= (8 − 8/3) − (−8 + 8/3) = 16 − 16/3 = 32/3 ≈ 10,667."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque fonction à une de ses primitives.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "sin x"
+              },
+              {
+                "id": "2",
+                "label": "e^(3x)"
+              },
+              {
+                "id": "3",
+                "label": "2x / (x² + 1)"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "ln(x² + 1)"
+              },
+              {
+                "id": "b",
+                "label": "−cos x"
+              },
+              {
+                "id": "c",
+                "label": "(1/3) e^(3x)"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Dérive chaque proposition de droite pour vérifier.",
+          "steps": [
+            "(−cos x)' = sin x.",
+            "((1/3)e^(3x))' = e^(3x).",
+            "(ln(x² + 1))' = 2x/(x² + 1)."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Vrai ou faux : ∫₁² ln x dx = 2 ln 2 − 1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Par parties, une primitive de ln x est x ln x − x.",
+          "steps": [
+            "Vérification : (x ln x − x)' = ln x + 1 − 1 = ln x.",
+            "[x ln x − x]₁² = (2 ln 2 − 2) − (0 − 1) = 2 ln 2 − 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "slug": "concours-sci-reseaux-et-bases-de-donnees",
+  "locale": "fr",
+  "topicCode": "CS.INFO.RESEAUX_BD",
+  "title": "Réseaux et bases de données",
+  "subject": "INFO",
+  "exams": [
+    "ENSP",
+    "IUT",
+    "ENSPT",
+    "ENSET"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Informatique : réseaux et BD",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer LAN, WAN et Internet",
+    "Lire une adresse IPv4",
+    "Écrire et lire une requête SQL simple"
+  ],
+  "competences": [
+    "Maîtriser : Réseaux et bases de données"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.INFO.RESEAUX_BD"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un cybercafé relie des ordinateurs en **réseau** ; une école garde les notes dans une **base de données**. Deux sujets de concours, deux vocabulaires. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Réseaux",
+      "md": "Un **LAN** est un réseau local (salle, bâtiment) ; un **WAN** relie des sites éloignés ; **Internet** est le réseau mondial de réseaux. Une **adresse IPv4** compte **4 octets** (32 bits), chacun de 0 à 255, par exemple 192.168.1.10. Le **DNS** traduit un nom de site en adresse IP. Un **routeur** relie des réseaux ; un **commutateur (switch)** relie les machines d'un LAN. Dans un masque /24, les 24 premiers bits désignent le réseau : il reste 8 bits, soit 256 − 2 = **254 machines**."
+    },
+    {
+      "type": "explain",
+      "title": "Bases de données",
+      "md": "Une **base de données** organise les informations en **tables** (lignes = enregistrements, colonnes = champs). La **clé primaire** identifie chaque ligne de façon **unique** (numéro d'élève). Une **clé étrangère** renvoie à la clé primaire d'une autre table. Requête SQL : **SELECT nom FROM eleves WHERE age > 15 ;** affiche les noms des élèves de plus de 15 ans. **COUNT(*)** compte les lignes ; **ORDER BY** trie."
+    },
+    {
+      "type": "example",
+      "title": "Adresse IP",
+      "statement": "192.168.1.10 est-elle valide en IPv4 ?",
+      "steps": [
+        "4 nombres de 0 à 255."
+      ],
+      "result": "Oui."
+    },
+    {
+      "type": "example",
+      "title": "Requête SQL",
+      "statement": "Table ELEVES : 5 lignes ; 2 élèves ont un âge supérieur à 15. SELECT nom FROM eleves WHERE age > 15.",
+      "steps": [
+        "Seules les lignes qui vérifient la condition sont retournées."
+      ],
+      "result": "2 lignes."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Bits d'une adresse IPv4 :",
+        "answer": "32",
+        "tolerance": 0,
+        "hint": "4 × 8.",
+        "steps": [
+          "4 × 8. Résultat : 32."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Valeur maximale d'un octet d'une adresse IPv4 :",
+        "answer": "255",
+        "tolerance": 0,
+        "hint": "2⁸ − 1.",
+        "steps": [
+          "2⁸ − 1. Résultat : 255."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Machines utilisables dans un réseau /24 :",
+        "answer": "254",
+        "tolerance": 0,
+        "hint": "256 − 2.",
+        "steps": [
+          "256 − 2. Résultat : 254."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Lignes retournées : 5 lignes dont 2 vérifient age > 15.",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "Filtre WHERE.",
+        "steps": [
+          "Filtre WHERE. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Lignes retournées par SELECT COUNT(*) sur une table de 5 lignes (nombre affiché) :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Compte.",
+        "steps": [
+          "Compte. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mettre la même valeur de clé primaire sur deux lignes.",
+      "why": "La clé primaire doit être unique.",
+      "right": "Utiliser un numéro différent pour chaque ligne."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une base d'élèves",
+      "situation": "Table ELEVES(id, nom, age, classe) : 30 lignes, dont 12 en classe « Tle ».",
+      "tasks": [
+        {
+          "prompt": "Quelle est la clé primaire logique ?",
+          "points": 1,
+          "hint": "Unique.",
+          "answer": "id."
+        },
+        {
+          "prompt": "Écris la requête qui liste les noms de la classe Tle.",
+          "points": 3,
+          "hint": "WHERE.",
+          "answer": "SELECT nom FROM eleves WHERE classe = 'Tle' ;"
+        },
+        {
+          "prompt": "Combien de lignes retourne-t-elle ?",
+          "points": 1,
+          "hint": "Filtre.",
+          "answer": "12."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "LAN, WAN, Internet.",
+        "IPv4 : 4 octets.",
+        "DNS : nom vers IP.",
+        "Clé primaire unique.",
+        "SELECT … FROM … WHERE."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "LAN",
+          "back": "Réseau local."
+        },
+        {
+          "front": "IPv4",
+          "back": "4 octets de 0 à 255."
+        },
+        {
+          "front": "DNS",
+          "back": "Nom → adresse IP."
+        },
+        {
+          "front": "Clé primaire",
+          "back": "Identifiant unique."
+        },
+        {
+          "front": "SELECT",
+          "back": "Lire des données."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le DNS sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "chiffrer les mots de passe",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "envoyer des e-mails",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "traduire un nom de site en adresse IP"
+            }
+          ],
+          "answer": "c",
+          "hint": "Annuaire.",
+          "steps": [
+            "La bonne réponse est : traduire un nom de site en adresse IP."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un réseau local est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un LAN"
+            },
+            {
+              "id": "b",
+              "label": "un WAN",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "Internet",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Local.",
+          "steps": [
+            "La bonne réponse est : un LAN."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La clé primaire est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "identique pour toutes les lignes",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "unique pour chaque ligne"
+            },
+            {
+              "id": "c",
+              "label": "optionnelle et vide",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Identification.",
+          "steps": [
+            "La bonne réponse est : unique pour chaque ligne."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'adresse 300.1.1.1 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "valide",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "une adresse IPv6",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "invalide"
+            }
+          ],
+          "answer": "c",
+          "hint": "300 > 255.",
+          "steps": [
+            "La bonne réponse est : invalide."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "SELECT sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "lire des données"
+            },
+            {
+              "id": "b",
+              "label": "supprimer la base",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "éteindre le serveur",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Requête de lecture.",
+          "steps": [
+            "La bonne réponse est : lire des données."
+          ]
+        }
+      ]
+    }
+  ]
+}

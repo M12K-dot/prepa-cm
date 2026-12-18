@@ -1,0 +1,413 @@
+{
+  "slug": "seconde-physique-transistor-amplification-commutation",
+  "locale": "fr",
+  "topicCode": "PF.PHY.TRANSISTOR",
+  "title": "Le transistor : amplification et commutation",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Électronique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Identifier émetteur, base, collecteur d'un transistor NPN",
+    "Utiliser la relation IC = β·IB",
+    "Expliquer le fonctionnement en commutation (bloqué, saturé)"
+  ],
+  "competences": [
+    "Calculer une résistance de base",
+    "Exploiter un montage en commutateur"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.ELECTRONIQUE"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans une radio, un téléphone ou un ordinateur, un minuscule composant commande de gros courants avec de très petits courants : le transistor. Il sert à amplifier et à commuter."
+    },
+    {
+      "type": "definition",
+      "term": "Transistor bipolaire",
+      "md": "Un **transistor bipolaire** est un composant à trois bornes : **émetteur (E)**, **base (B)** et **collecteur (C)**. Dans un transistor **NPN**, le courant principal entre par le collecteur et sort par l'émetteur ; il est commandé par un petit courant de base."
+    },
+    {
+      "type": "explain",
+      "title": "Courants et tensions",
+      "md": "On a toujours **IE = IC + IB**. Le courant de base IB est **très petit** devant IC. La jonction base-émetteur se comporte comme une diode : en régime normal, **VBE ≈ 0,6 V** (silicium). La tension collecteur-émetteur est VCE."
+    },
+    {
+      "type": "formula",
+      "label": "Amplification",
+      "expr": "IC = β × IB",
+      "md": "β est le gain en courant du transistor (par exemple 100). IB et IC dans la même unité."
+    },
+    {
+      "type": "explain",
+      "title": "Fonctionnement en commutation",
+      "md": "- **Bloqué** : IB = 0, donc IC ≈ 0 : le transistor est un **interrupteur ouvert**.\n- **Saturé** : IB suffisant, VCE ≈ 0 : le transistor est un **interrupteur fermé**, et IC est limité par le circuit extérieur (la résistance de charge).\nOn l'utilise pour allumer une lampe, une DEL ou un relais avec un faible signal."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Résistance de base",
+      "md": "Pour fixer le courant de base : **RB = (VE − VBE) / IB**, où VE est la tension d'entrée appliquée à la base à travers RB et VBE ≈ 0,6 V. En commutation, on choisit IB **assez grand** pour saturer le transistor."
+    },
+    {
+      "type": "example",
+      "title": "Amplification",
+      "statement": "β = 100 et IB = 20 µA. Calcule IC.",
+      "steps": [
+        "IC = 100 × 20 µA = 2 000 µA.",
+        "2 000 µA = 2 mA."
+      ],
+      "result": "IC = 2 mA."
+    },
+    {
+      "type": "example",
+      "title": "Résistance de base",
+      "statement": "VE = 5,6 V, VBE = 0,6 V, IB = 0,5 mA. Calcule RB.",
+      "steps": [
+        "VE − VBE = 5,0 V.",
+        "RB = 5,0 / 0,5 mA = 10 kΩ."
+      ],
+      "result": "RB = 10 kΩ."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un montage à transistor",
+      "steps": [
+        "Repérer E, B, C.",
+        "Calculer IB avec la loi des mailles (VBE ≈ 0,6 V).",
+        "En déduire IC = β IB (si non saturé).",
+        "Vérifier : saturé ou non."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle borne commande le transistor ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La base"
+          },
+          {
+            "id": "b",
+            "label": "Le collecteur",
+            "whyWrong": "Courant principal."
+          },
+          {
+            "id": "c",
+            "label": "L'émetteur",
+            "whyWrong": "Sortie du courant."
+          }
+        ],
+        "answer": "a",
+        "hint": "Petit courant de commande.",
+        "steps": [
+          "La base."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un transistor bloqué se comporte comme un interrupteur ouvert.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "IC ≈ 0.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "β = 200 et IB = 10 µA : IC en mA ?",
+        "answer": "2",
+        "hint": "200 × 10 µA = 2 000 µA.",
+        "steps": [
+          "2 mA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "IC = 5 mA et IB = 50 µA : β ?",
+        "answer": "100",
+        "hint": "5000 µA / 50 µA.",
+        "steps": [
+          "100."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que VBE est nul.",
+      "why": "VBE ≈ 0,6 V pour un transistor au silicium.",
+      "right": "Utiliser VBE ≈ 0,6 V dans les calculs."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Négliger IB dans IE = IC + IB sans le dire.",
+      "why": "IB est petit mais non nul.",
+      "right": "IE = IC + IB."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "VE = 5,6 V, VBE = 0,6 V, IB = 0,25 mA : RB en kΩ ?",
+        "answer": "20",
+        "hint": "5,0 / 0,25.",
+        "steps": [
+          "20 kΩ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "IC = 3 mA et IB = 30 µA : IE en mA (arrondi au centième) ?",
+        "answer": "3.03",
+        "tolerance": 0.01,
+        "hint": "3 mA + 0,03 mA.",
+        "steps": [
+          "3,03 mA."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi le transistor peut amplifier un signal.",
+      "model": "Un petit courant de base commande un courant de collecteur beaucoup plus grand, dans un rapport β. Le courant de collecteur est donc une copie amplifiée du courant de base.",
+      "checklist": [
+        "J'ai parlé du petit courant de base",
+        "J'ai parlé du grand courant de collecteur",
+        "J'ai cité IC = β IB"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Allumer une DEL",
+      "situation": "Un transistor NPN (β = 100, VBE = 0,6 V) commande une DEL. La base reçoit VE = 5,6 V à travers RB = 50 kΩ.",
+      "tasks": [
+        {
+          "prompt": "Calcule IB.",
+          "points": 2,
+          "answer": "IB = (5,6 − 0,6)/50 kΩ = **0,1 mA**."
+        },
+        {
+          "prompt": "Calcule IC si le transistor n'est pas saturé.",
+          "points": 2,
+          "answer": "IC = 100 × 0,1 mA = **10 mA**."
+        },
+        {
+          "prompt": "Le transistor est-il bloqué si VE = 0 V ?",
+          "points": 2,
+          "answer": "Oui : **IB = 0**, donc IC ≈ 0."
+        },
+        {
+          "prompt": "Quel rôle joue-t-il ?",
+          "points": 1,
+          "answer": "**Interrupteur commandé** par la base."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Transistor NPN : E, B, C.",
+        "IE = IC + IB ; VBE ≈ 0,6 V.",
+        "IC = β IB (amplification).",
+        "Bloqué : ouvert ; saturé : fermé.",
+        "RB = (VE − VBE) / IB."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "β",
+          "back": "Gain en courant : IC/IB."
+        },
+        {
+          "front": "VBE",
+          "back": "Environ 0,6 V."
+        },
+        {
+          "front": "Transistor bloqué",
+          "back": "IB = 0, interrupteur ouvert."
+        },
+        {
+          "front": "Transistor saturé",
+          "back": "VCE ≈ 0, interrupteur fermé."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La relation d'amplification est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "IC = β IB"
+            },
+            {
+              "id": "b",
+              "label": "IB = β IC",
+              "whyWrong": "Faux."
+            },
+            {
+              "id": "c",
+              "label": "IC = IB",
+              "whyWrong": "Faux."
+            }
+          ],
+          "answer": "a",
+          "hint": "Gain.",
+          "steps": [
+            "IC = β IB."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : IB est très petit devant IC.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "β grand.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "β = 150, IB = 20 µA : IC en µA ?",
+          "answer": "3000",
+          "hint": "150 × 20.",
+          "steps": [
+            "3 000 µA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un transistor saturé est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un interrupteur ouvert",
+              "whyWrong": "Bloqué."
+            },
+            {
+              "id": "b",
+              "label": "Une pile",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Un interrupteur fermé"
+            }
+          ],
+          "answer": "c",
+          "hint": "VCE ≈ 0.",
+          "steps": [
+            "Fermé."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "VBE d'un transistor au silicium vaut environ :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "6 V",
+              "whyWrong": "Trop grand."
+            },
+            {
+              "id": "b",
+              "label": "0,6 V"
+            },
+            {
+              "id": "c",
+              "label": "0 V",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Jonction.",
+          "steps": [
+            "0,6 V."
+          ]
+        }
+      ]
+    }
+  ]
+}

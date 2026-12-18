@@ -1,0 +1,394 @@
+{
+  "slug": "gce-o-phy-radioactivity-half-life",
+  "locale": "en",
+  "topicCode": "GO.PHY.ATOMIC",
+  "title": "Radioactivity, half-life and semiconductors",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Atomic physics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe the structure of the atom and isotopes",
+    "Compare alpha, beta and gamma radiation",
+    "Write decay equations and use half-life",
+    "Describe conductors, insulators and semiconductors"
+  ],
+  "competences": [
+    "Balance mass number and atomic number in a nuclear equation",
+    "Calculate the remaining quantity after several half-lives"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.PHY.ATO.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Hospitals in Cameroon use X-rays and sometimes radioactive tracers; smoke detectors use a tiny radioactive source. All of these rely on **unstable nuclei** that emit radiation."
+    },
+    {
+      "type": "definition",
+      "term": "Atom and isotope",
+      "md": "An atom has a nucleus of **protons** and **neutrons** surrounded by electrons. The **atomic number Z** is the number of protons; the **mass number A** is protons + neutrons. **Isotopes** are atoms of the same element with the same Z but different A."
+    },
+    {
+      "type": "explain",
+      "title": "Three types of radiation",
+      "md": "- **Alpha (α)**: a helium nucleus (2 protons + 2 neutrons); strongly ionising, stopped by paper.\n- **Beta (β⁻)**: a fast electron from the nucleus; stopped by a few millimetres of aluminium.\n- **Gamma (γ)**: electromagnetic radiation; weakly ionising, only reduced by thick lead or concrete.\n\nAlpha and beta are deflected by electric and magnetic fields; gamma is not.",
+      "simpler": "More ionising means less penetrating."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Nuclear equations",
+      "md": "In every decay, the total **mass number** and the total **atomic number** are conserved. Alpha emission: A falls by 4 and Z falls by 2. Beta emission: A is unchanged and Z rises by 1."
+    },
+    {
+      "type": "definition",
+      "term": "Half-life",
+      "md": "The **half-life** is the time taken for **half** of the radioactive nuclei in a sample to decay (or for the activity to fall by half). It is not changed by temperature or chemical state."
+    },
+    {
+      "type": "explain",
+      "title": "Uses and dangers",
+      "md": "Uses: tracers in medicine, sterilising equipment, treating cancer, thickness gauges, dating old objects with carbon-14. Dangers: radiation can damage cells and cause cancer. Sources are stored in lead containers, and people limit time, keep distance and use shielding.",
+      "simpler": "Time, distance, shielding."
+    },
+    {
+      "type": "explain",
+      "title": "Conductors and semiconductors",
+      "md": "Metals are **conductors**. **Semiconductors** such as silicon and germanium conduct poorly when pure, but **doping** improves conduction: adding phosphorus gives **n-type** (extra electrons), adding boron gives **p-type** (holes). A p–n junction forms a **diode**, which lets current pass in one direction only.",
+      "simpler": "A diode is a one-way valve for current."
+    },
+    {
+      "type": "method",
+      "title": "Half-life calculations",
+      "steps": [
+        "Find the number of half-lives: n = total time ÷ half-life.",
+        "Multiply the starting amount by (½)ⁿ.",
+        "For a graph, read the time for the quantity to fall by half."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Alpha decay",
+      "statement": "Write the equation for alpha decay of uranium-238 (Z = 92).",
+      "steps": [
+        "Alpha removes 4 from A and 2 from Z.",
+        "New A = 234 and Z = 90, which is thorium."
+      ],
+      "result": "²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He."
+    },
+    {
+      "type": "example",
+      "title": "Half-life",
+      "statement": "A sample has a mass of 80 g of a radioactive isotope with a half-life of 3 days. Find the mass left after 12 days.",
+      "steps": [
+        "12 ÷ 3 = 4 half-lives.",
+        "80 → 40 → 20 → 10 → 5."
+      ],
+      "result": "5 g."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which radiation is most penetrating?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Gamma"
+          },
+          {
+            "id": "b",
+            "label": "Alpha",
+            "whyWrong": "Stopped by paper."
+          },
+          {
+            "id": "c",
+            "label": "Beta",
+            "whyWrong": "Stopped by thin aluminium."
+          }
+        ],
+        "answer": "a",
+        "hint": "Needs lead.",
+        "steps": [
+          "Gamma."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: isotopes of an element have different numbers of protons.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "They differ in neutrons.",
+        "steps": [
+          "Same Z: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many neutrons are in carbon-14 (Z = 6)?",
+        "answer": "8",
+        "hint": "A − Z.",
+        "steps": [
+          "14 − 6 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A source has activity 800 Bq and half-life 2 hours. Find the activity after 6 hours in Bq.",
+        "answer": "100",
+        "hint": "3 half-lives.",
+        "steps": [
+          "800 → 400 → 200 → 100."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Half-life means all the atoms are gone after two half-lives.",
+      "why": "After each half-life half of the remaining nuclei decay; a quarter remain after two.",
+      "right": "Fraction left = (½)ⁿ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Beta decay changes the mass number.",
+      "why": "A beta particle has negligible mass, so A stays the same while Z rises by 1.",
+      "right": "Beta: A unchanged, Z + 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Carbon-14 (Z = 6) undergoes beta decay. What is the atomic number of the new nucleus?",
+        "answer": "7",
+        "hint": "Z + 1.",
+        "steps": [
+          "The product is nitrogen-14, Z = 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A radioactive sample falls from 160 g to 10 g in 12 days. Find the half-life in days.",
+        "answer": "3",
+        "hint": "How many halvings?",
+        "steps": [
+          "160 → 80 → 40 → 20 → 10 is 4 half-lives.",
+          "12 ÷ 4 = 3 days."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain what half-life means to someone who thinks the sample disappears completely after two half-lives.",
+      "model": "Half-life is the time for half of the nuclei to decay. After the first half-life half remain; during the next half-life half of those decay, leaving a quarter. Each time the amount is halved, so it gets smaller and smaller but never reaches zero in a finite number of steps.",
+      "checklist": [
+        "Half decays each period",
+        "Quarter after two",
+        "Never reaches zero"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A medical tracer",
+      "situation": "A tracer has a half-life of 6 hours. A patient receives a dose of activity 640 kBq.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the activity after 12 hours.",
+          "answer": "12 ÷ 6 = 2 half-lives: 640 → 320 → **160 kBq**."
+        },
+        {
+          "prompt": "(b) Find the activity after 24 hours.",
+          "answer": "4 half-lives: 640 → 320 → 160 → 80 → **40 kBq**."
+        },
+        {
+          "prompt": "(c) Why is a short half-life good for a medical tracer?",
+          "answer": "The radiation **decays quickly**, so the patient is exposed for a shorter time."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A = protons + neutrons; Z = protons.",
+        "Isotopes have the same Z and different A.",
+        "Alpha is stopped by paper, beta by aluminium, gamma by lead.",
+        "In decay, A and Z totals are conserved.",
+        "After n half-lives the fraction left is (½)ⁿ.",
+        "n-type and p-type semiconductors form a diode."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Alpha particle",
+          "back": "Helium nucleus: 2 protons + 2 neutrons"
+        },
+        {
+          "front": "Beta particle",
+          "back": "Fast electron from the nucleus"
+        },
+        {
+          "front": "Gamma",
+          "back": "Electromagnetic radiation"
+        },
+        {
+          "front": "Half-life",
+          "back": "Time for half the nuclei to decay"
+        },
+        {
+          "front": "Alpha decay effect",
+          "back": "A − 4, Z − 2"
+        },
+        {
+          "front": "Diode",
+          "back": "Allows current in one direction only"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which radiation is a helium nucleus?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Alpha"
+            },
+            {
+              "id": "b",
+              "label": "Beta",
+              "whyWrong": "An electron."
+            },
+            {
+              "id": "c",
+              "label": "Gamma",
+              "whyWrong": "A wave."
+            }
+          ],
+          "answer": "a",
+          "hint": "2p + 2n.",
+          "steps": [
+            "Alpha."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "How many neutrons has an atom with Z = 11 and A = 23?",
+          "answer": "12",
+          "hint": "A − Z.",
+          "steps": [
+            "23 − 11 = 12 neutrons."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "What fraction of a sample remains after 3 half-lives (as a decimal)?",
+          "answer": "0.125",
+          "hint": "(½)³.",
+          "steps": [
+            "1/8 = 0.125."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Phosphorus doping of silicon gives",
+          "choices": [
+            {
+              "id": "a",
+              "label": "p-type",
+              "whyWrong": "That is boron."
+            },
+            {
+              "id": "b",
+              "label": "n-type"
+            },
+            {
+              "id": "c",
+              "label": "an insulator",
+              "whyWrong": "Doping improves conduction."
+            }
+          ],
+          "answer": "b",
+          "hint": "Extra electrons.",
+          "steps": [
+            "n-type."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "After alpha emission from radium-226 (Z = 88), find the mass number of the product.",
+          "answer": "222",
+          "hint": "A − 4.",
+          "steps": [
+            "226 − 4 = 222."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "slug": "gce-o-logic-categorical-propositions",
+  "locale": "en",
+  "topicCode": "GO.LOGIC.PROPOSITIONS",
+  "title": "Categorical propositions A, E, I, O and the square of opposition",
+  "subject": "LOGIC",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Terms and propositions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "State the four standard forms A, E, I and O",
+    "Identify quantity, quality and distribution",
+    "Use the square of opposition"
+  ],
+  "competences": [
+    "Put a sentence into standard form",
+    "Say which opposed propositions can be true or false together"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.LOG.PRP.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "'All students passed' and 'Some students failed' look like ordinary sentences, but logic reads them as precise claims. The four standard forms help us decide what follows from what."
+    },
+    {
+      "type": "definition",
+      "term": "Categorical proposition",
+      "md": "A **categorical proposition** asserts or denies that a **subject** (S) class is included in a **predicate** (P) class. It has **quantity** (universal or particular) and **quality** (affirmative or negative). The four standard forms are **A** (*All S are P*), **E** (*No S is P*), **I** (*Some S is P*) and **O** (*Some S is not P*)."
+    },
+    {
+      "type": "explain",
+      "title": "Distribution",
+      "md": "A term is **distributed** when the proposition refers to **every member** of its class. **A**: subject distributed, predicate undistributed. **E**: both distributed. **I**: neither distributed. **O**: only the predicate distributed. Quick memory: universal propositions distribute the subject; negative propositions distribute the predicate.",
+      "simpler": "A: S. E: S and P. I: none. O: P."
+    },
+    {
+      "type": "explain",
+      "title": "The square of opposition",
+      "md": "**Contradictories** (A–O and E–I): they cannot both be true and cannot both be false; one is true and the other false. **Contraries** (A–E): they cannot both be true but can both be false. **Subcontraries** (I–O): they cannot both be false but can both be true. **Subalternation**: A to I, and E to O. If the universal is true, the particular is true (on the traditional view); if the particular is false, the universal is false.",
+      "simpler": "Contradictories: opposite truth values."
+    },
+    {
+      "type": "method",
+      "title": "Using the square",
+      "steps": [
+        "Put the statement into A, E, I or O form.",
+        "Find the proposition you are comparing it with and the relation (contradictory, contrary, subcontrary, subaltern).",
+        "Apply the truth rule for that relation.",
+        "State what follows (true, false or undetermined)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contradictory",
+      "statement": "If 'All students passed' (A) is false, what is the truth value of 'Some students did not pass' (O)?",
+      "steps": [
+        "A and O are contradictories.",
+        "They always differ in truth value."
+      ],
+      "result": "True."
+    },
+    {
+      "type": "example",
+      "title": "Contrary",
+      "statement": "'No cats are black' (E) is true. What about 'All cats are black' (A)?",
+      "steps": [
+        "A and E are contraries; they cannot both be true.",
+        "So A is false."
+      ],
+      "result": "False."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The O proposition is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Some S is not P"
+          },
+          {
+            "id": "b",
+            "label": "All S is P",
+            "whyWrong": "A."
+          },
+          {
+            "id": "c",
+            "label": "No S is P",
+            "whyWrong": "E."
+          }
+        ],
+        "answer": "a",
+        "hint": "Particular negative.",
+        "steps": [
+          "Some S is not P."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: A and O are contradictories.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Opposite truth values.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which proposition distributes both terms?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "E"
+          },
+          {
+            "id": "b",
+            "label": "A",
+            "whyWrong": "Subject only."
+          },
+          {
+            "id": "c",
+            "label": "I",
+            "whyWrong": "Neither."
+          }
+        ],
+        "answer": "a",
+        "hint": "No S is P.",
+        "steps": [
+          "E."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Contraries are",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A and E"
+          },
+          {
+            "id": "b",
+            "label": "I and O",
+            "whyWrong": "Subcontraries."
+          },
+          {
+            "id": "c",
+            "label": "A and O",
+            "whyWrong": "Contradictories."
+          }
+        ],
+        "answer": "a",
+        "hint": "Universals.",
+        "steps": [
+          "A and E."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "If A is false then E must be true.",
+      "why": "A and E are contraries: both can be false.",
+      "right": "False A does not make E true."
+    },
+    {
+      "type": "mistake",
+      "wrong": "'Some S is P' means 'Some S is not P' must be false.",
+      "why": "I and O are subcontraries; both can be true.",
+      "right": "Both may be true."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "'All S is P' is true. Then 'Some S is P' is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "true"
+          },
+          {
+            "id": "b",
+            "label": "false",
+            "whyWrong": "Subalternation."
+          },
+          {
+            "id": "c",
+            "label": "undetermined",
+            "whyWrong": "Not for A to I."
+          }
+        ],
+        "answer": "a",
+        "hint": "Subalternation.",
+        "steps": [
+          "true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "'Some S is P' is false. Then 'No S is P' is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "false",
+            "whyWrong": "Contradictory."
+          },
+          {
+            "id": "b",
+            "label": "true"
+          },
+          {
+            "id": "c",
+            "label": "undetermined",
+            "whyWrong": "No."
+          }
+        ],
+        "answer": "b",
+        "hint": "I and E are contradictories.",
+        "steps": [
+          "true."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between contraries and subcontraries.",
+      "model": "Contraries are two universal propositions of different quality, A and E. They cannot both be true but can both be false. Subcontraries are two particular propositions, I and O. They cannot both be false but can both be true.",
+      "checklist": [
+        "Contraries: A, E",
+        "Subcontraries: I, O",
+        "Truth rules"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "The square",
+      "situation": "Take the statement: 'All birds can fly' (A), and assume it is FALSE.",
+      "tasks": [
+        {
+          "prompt": "(a) What is the truth value of O ('Some birds cannot fly')?",
+          "answer": "**True** (contradictory)."
+        },
+        {
+          "prompt": "(b) What is the truth value of E ('No birds can fly')?",
+          "answer": "**Undetermined** (contrary: both can be false)."
+        },
+        {
+          "prompt": "(c) What is the truth value of I ('Some birds can fly')?",
+          "answer": "**Undetermined** (A false does not determine I)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Forms: A, E, I, O.",
+        "Quantity: universal or particular; quality: affirmative or negative.",
+        "Distribution: A S; E S and P; I none; O P.",
+        "Contradictories: A–O, E–I.",
+        "Contraries: A–E. Subcontraries: I–O.",
+        "Subalternation: A→I, E→O."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "A",
+          "back": "All S is P"
+        },
+        {
+          "front": "E",
+          "back": "No S is P"
+        },
+        {
+          "front": "I",
+          "back": "Some S is P"
+        },
+        {
+          "front": "O",
+          "back": "Some S is not P"
+        },
+        {
+          "front": "Contradictories",
+          "back": "A–O and E–I"
+        },
+        {
+          "front": "Subcontraries",
+          "back": "I and O"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The E proposition is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "No S is P"
+            },
+            {
+              "id": "b",
+              "label": "All S is P",
+              "whyWrong": "A."
+            },
+            {
+              "id": "c",
+              "label": "Some S is P",
+              "whyWrong": "I."
+            }
+          ],
+          "answer": "a",
+          "hint": "Universal negative.",
+          "steps": [
+            "No S is P."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "How many standard forms are there?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "4"
+            },
+            {
+              "id": "b",
+              "label": "3",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "6",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "A, E, I, O.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in the O proposition the subject is distributed.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Only the predicate.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "If E is true, then I is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "false"
+            },
+            {
+              "id": "b",
+              "label": "true",
+              "whyWrong": "Contradictory."
+            },
+            {
+              "id": "c",
+              "label": "undetermined",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "E and I contradict.",
+          "steps": [
+            "false."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "If O is false, then A is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "false",
+              "whyWrong": "Contradictory."
+            },
+            {
+              "id": "b",
+              "label": "undetermined",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "true"
+            }
+          ],
+          "answer": "c",
+          "hint": "A and O contradict.",
+          "steps": [
+            "true."
+          ]
+        }
+      ]
+    }
+  ]
+}

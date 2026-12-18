@@ -1,0 +1,426 @@
+{
+  "slug": "form3-4-cs-data-capture-multimedia",
+  "locale": "en",
+  "topicCode": "PG.CS.DATA_MULTIMEDIA",
+  "title": "Data capture and multimedia",
+  "subject": "INFO",
+  "exams": [
+    "FORM_3",
+    "FORM_4"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Data",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe methods of capturing data",
+    "Distinguish validation from verification",
+    "Describe multimedia elements, formats and compression"
+  ],
+  "competences": [
+    "Calculate the size of an image file",
+    "Choose a format for a purpose"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "F34.CS.DAT.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Scanning a barcode at a supermarket till, taking a phone photo or recording a voice message: each captures data and turns it into digital form."
+    },
+    {
+      "type": "definition",
+      "term": "Data capture",
+      "md": "**Data capture** is collecting data and converting it into a form a computer can process. Methods: **keyboard** entry, **forms** and questionnaires, **scanners** and **OCR** (reading printed text), **barcode and QR readers**, **sensors** (temperature, motion), **cameras and microphones**, **card readers**, and mobile apps."
+    },
+    {
+      "type": "explain",
+      "title": "Accuracy: validation and verification",
+      "md": "**Validation** is an automatic check that data is reasonable: **range** check (age 0–120), **type** check (numbers only), **presence** check (not left blank), **length** check. **Verification** checks that data was entered **correctly**, for example **double entry** or visual checking against the source. Validation cannot prove data is true: an age of 25 could still be wrong.",
+      "simpler": "Validation: sensible. Verification: copied right."
+    },
+    {
+      "type": "explain",
+      "title": "Multimedia",
+      "md": "**Multimedia** combines **text, images, audio, video and animation**. **Raster images** are grids of pixels (JPEG, PNG); **vector images** are made of shapes and scale without loss (SVG). **Audio** formats: MP3, WAV. **Video**: MP4. A **pixel** stores colour using a number of **bits** (24 bits gives millions of colours). **Resolution** is the pixel count.",
+      "simpler": "Pixels and bits."
+    },
+    {
+      "type": "explain",
+      "title": "File size and compression",
+      "md": "**Image size (bits) = width × height × bits per pixel**; divide by 8 for bytes. **Compression** reduces file size: **lossless** (PNG, ZIP) loses nothing; **lossy** (JPEG, MP3) removes detail to save space. Smaller files upload and download faster and save storage.",
+      "simpler": "Lossy: smaller but with loss."
+    },
+    {
+      "type": "method",
+      "title": "Calculating image file size",
+      "steps": [
+        "Multiply width by height to get pixels.",
+        "Multiply by bits per pixel to get bits.",
+        "Divide by 8 for bytes.",
+        "Divide by 1 024 for KB if asked."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Image size",
+      "statement": "An image is 800 × 600 pixels at 24 bits per pixel. Find the size in bytes.",
+      "steps": [
+        "800 × 600 = 480 000 pixels.",
+        "× 24 = 11 520 000 bits.",
+        "÷ 8 = 1 440 000 bytes."
+      ],
+      "result": "1 440 000 bytes."
+    },
+    {
+      "type": "example",
+      "title": "Validation",
+      "statement": "A form field for month of birth accepts 1 to 12. Which check is it?",
+      "steps": [
+        "It checks the value lies within limits."
+      ],
+      "result": "Range check."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which device reads a printed product code?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Barcode reader"
+          },
+          {
+            "id": "b",
+            "label": "Microphone",
+            "whyWrong": "Sound."
+          },
+          {
+            "id": "c",
+            "label": "Speaker",
+            "whyWrong": "Output."
+          }
+        ],
+        "answer": "a",
+        "hint": "Shop tills.",
+        "steps": [
+          "Barcode reader."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: JPEG uses lossy compression.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Detail is removed.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An image has 100 × 100 pixels at 8 bits per pixel. Find its size in bytes.",
+        "answer": "10000",
+        "hint": "Pixels × bits ÷ 8.",
+        "steps": [
+          "10 000 × 8 ÷ 8 = 10 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "A form rejects the entry 'abc' in an age field. This is a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "type check"
+          },
+          {
+            "id": "b",
+            "label": "range check",
+            "whyWrong": "That tests limits."
+          },
+          {
+            "id": "c",
+            "label": "verification",
+            "whyWrong": "That checks accuracy."
+          }
+        ],
+        "answer": "a",
+        "hint": "Wrong kind.",
+        "steps": [
+          "Type check."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Validation proves data is correct.",
+      "why": "It only checks that data is reasonable. Correct but wrong data (a wrong but valid age) can pass.",
+      "right": "Validation ≠ truth."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lossy compression can be reversed perfectly.",
+      "why": "Lossy compression permanently discards detail.",
+      "right": "Use lossless to keep all data."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "An image of 1 000 × 500 pixels uses 16 bits per pixel. Find its size in bytes.",
+        "answer": "1000000",
+        "hint": "Pixels × 16 ÷ 8.",
+        "steps": [
+          "500 000 pixels × 2 bytes = 1 000 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A 24-bit image is 640 × 480 pixels. Find its size in kilobytes (1 KB = 1 024 bytes), giving the nearest whole number.",
+        "answer": "900",
+        "hint": "921 600 bytes ÷ 1 024.",
+        "steps": [
+          "640 × 480 = 307 200 pixels.",
+          "× 3 bytes = 921 600 bytes.",
+          "÷ 1 024 = 900."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between validation and verification.",
+      "model": "Validation is an automatic check that data fits rules, such as being within a range. Verification checks that the data entered matches the original, for example by typing it twice. One checks sense, the other accuracy.",
+      "checklist": [
+        "Validation: rules",
+        "Verification: matches source",
+        "Both reduce errors"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A school photo database",
+      "situation": "A school scans student photos and records their ages.",
+      "tasks": [
+        {
+          "prompt": "(a) Name a device for capturing the photos.",
+          "answer": "**Scanner** or **camera**."
+        },
+        {
+          "prompt": "(b) Suggest a validation check for the age field.",
+          "answer": "**Range check** (e.g. 10 to 25)."
+        },
+        {
+          "prompt": "(c) State why JPEG saves storage.",
+          "answer": "It uses **lossy compression** to make files smaller."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Capture: keyboard, scanner, barcode, sensors, camera, microphone.",
+        "Validation checks sense; verification checks accuracy.",
+        "Multimedia: text, image, audio, video, animation.",
+        "Raster images use pixels; vector images use shapes.",
+        "Size = width × height × bits ÷ 8.",
+        "Lossy loses detail; lossless does not."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "OCR",
+          "back": "Turns images of text into editable text"
+        },
+        {
+          "front": "Validation",
+          "back": "Checks data is sensible"
+        },
+        {
+          "front": "Verification",
+          "back": "Checks data matches the source"
+        },
+        {
+          "front": "Pixel",
+          "back": "Smallest picture element"
+        },
+        {
+          "front": "Lossless",
+          "back": "Compression without loss (PNG, ZIP)"
+        },
+        {
+          "front": "Lossy",
+          "back": "Compression with loss (JPEG, MP3)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A check that a mark lies between 0 and 20 is a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "range check"
+            },
+            {
+              "id": "b",
+              "label": "presence check",
+              "whyWrong": "Not blank."
+            },
+            {
+              "id": "c",
+              "label": "length check",
+              "whyWrong": "Number of characters."
+            }
+          ],
+          "answer": "a",
+          "hint": "Limits.",
+          "steps": [
+            "Range."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "MP3 is a format for",
+          "choices": [
+            {
+              "id": "a",
+              "label": "audio"
+            },
+            {
+              "id": "b",
+              "label": "images",
+              "whyWrong": "JPEG."
+            },
+            {
+              "id": "c",
+              "label": "video",
+              "whyWrong": "MP4."
+            }
+          ],
+          "answer": "a",
+          "hint": "Sound.",
+          "steps": [
+            "Audio."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: vector images lose quality when enlarged.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "They scale cleanly.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "An image has 200 × 200 pixels at 8 bits per pixel. Find its size in bytes.",
+          "answer": "40000",
+          "hint": "40 000 pixels × 1 byte.",
+          "steps": [
+            "40 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Compression is used mainly to",
+          "choices": [
+            {
+              "id": "a",
+              "label": "reduce file size"
+            },
+            {
+              "id": "b",
+              "label": "increase colours",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "add sound",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Save space.",
+          "steps": [
+            "Reduce size."
+          ]
+        }
+      ]
+    }
+  ]
+}

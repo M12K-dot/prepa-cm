@@ -1,0 +1,445 @@
+{
+  "slug": "premiere-info-pages-web-html-javascript",
+  "locale": "fr",
+  "topicCode": "FS.INFO.WEB",
+  "title": "Pages web : HTML et JavaScript (reconstitué à vérifier)",
+  "subject": "INFO",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Informatique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire la structure d'une page HTML",
+    "Utiliser les balises de texte, liens, images, listes, tableaux et formulaires",
+    "Écrire un script JavaScript simple réagissant à un événement"
+  ],
+  "competences": [
+    "Produire une page web simple et la tester dans un navigateur"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.INFO.2"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Chaque site que tu visites est une page écrite dans un langage de description : le HTML. Pour qu'elle réagisse à un clic, on y ajoute du JavaScript."
+    },
+    {
+      "type": "definition",
+      "term": "HTML",
+      "md": "Le **HTML** est le langage de **balisage** qui décrit la structure d'une page web : titres, paragraphes, liens, images. Une page est un fichier texte (extension `.html`) lu par un **navigateur**."
+    },
+    {
+      "type": "explain",
+      "title": "Structure d'une page",
+      "md": "```\n<!DOCTYPE html>\n<html>\n  <head><title>Ma page</title></head>\n  <body>\n    <h1>Titre</h1>\n    <p>Un paragraphe.</p>\n  </body>\n</html>\n```\nLe **head** contient les informations (titre de l'onglet) ; le **body** contient ce qui s'affiche."
+    },
+    {
+      "type": "explain",
+      "title": "Balises usuelles",
+      "md": "- Texte : `<h1>`…`<h6>`, `<p>`, `<b>`, `<br>`.\n- Lien : `<a href=\"page2.html\">texte</a>`.\n- Image : `<img src=\"photo.jpg\" alt=\"description\">`.\n- Liste : `<ul><li>…</li></ul>` (non ordonnée), `<ol>` (ordonnée).\n- Tableau : `<table><tr><td>…</td></tr></table>`.\n- Formulaire : `<form><input type=\"text\"><button>Envoyer</button></form>`."
+    },
+    {
+      "type": "explain",
+      "title": "CSS et JavaScript",
+      "md": "- Le **CSS** met en forme (couleurs, polices) : `p { color: blue; }`.\n- Le **JavaScript** rend la page **dynamique** : il réagit aux événements (clic, saisie) et modifie la page.\nExemple : `<button onclick=\"alert('Bonjour')\">Cliquer</button>`. Variables : `let x = 5;`. Fonction : `function carre(n) { return n * n; }`."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Règles d'écriture",
+      "md": "Chaque balise ouvrante `<p>` a sa balise fermante `</p>` (sauf quelques balises vides comme `<br>` et `<img>`). Les balises sont **imbriquées** correctement. Les attributs s'écrivent entre guillemets. Toujours tester la page dans un navigateur."
+    },
+    {
+      "type": "example",
+      "title": "Créer un lien",
+      "statement": "Écris un lien vers « accueil.html » avec le texte « Retour ».",
+      "steps": [
+        "<a href=\"accueil.html\">Retour</a>"
+      ],
+      "result": "<a href=\"accueil.html\">Retour</a>"
+    },
+    {
+      "type": "example",
+      "title": "Carré en JavaScript",
+      "statement": "Écris une fonction carre qui renvoie le carré de n.",
+      "steps": [
+        "function carre(n) { return n * n; }",
+        "carre(4) renvoie 16."
+      ],
+      "result": "carre(4) = 16."
+    },
+    {
+      "type": "method",
+      "title": "Construire une page",
+      "steps": [
+        "Écrire la structure html, head, body.",
+        "Ajouter titres, texte, images, liens.",
+        "Ajouter style (CSS) et script (JavaScript).",
+        "Tester et corriger."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle balise crée un lien ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "<a>"
+          },
+          {
+            "id": "b",
+            "label": "<p>",
+            "whyWrong": "Paragraphe."
+          },
+          {
+            "id": "c",
+            "label": "<img>",
+            "whyWrong": "Image."
+          }
+        ],
+        "answer": "a",
+        "hint": "Attribut href.",
+        "steps": [
+          "<a>."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le contenu visible d'une page est dans le body.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Affichage.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel attribut donne l'adresse d'une image ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "href",
+            "whyWrong": "Lien."
+          },
+          {
+            "id": "b",
+            "label": "src"
+          },
+          {
+            "id": "c",
+            "label": "alt",
+            "whyWrong": "Texte alternatif."
+          }
+        ],
+        "answer": "b",
+        "hint": "Source.",
+        "steps": [
+          "src."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "En JavaScript, let x = 3; let y = x * 4; : valeur de y ?",
+        "answer": "12",
+        "hint": "3 × 4.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la balise fermante.",
+      "why": "La mise en page est faussée.",
+      "right": "Fermer chaque balise."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre HTML et JavaScript.",
+      "why": "HTML décrit la structure ; JavaScript ajoute le comportement.",
+      "right": "Structure : HTML ; comportement : JavaScript."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Quelle balise crée une liste à puces ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "<ol>",
+            "whyWrong": "Liste numérotée."
+          },
+          {
+            "id": "b",
+            "label": "<table>",
+            "whyWrong": "Tableau."
+          },
+          {
+            "id": "c",
+            "label": "<ul>"
+          }
+        ],
+        "answer": "c",
+        "hint": "Non ordonnée.",
+        "steps": [
+          "<ul>."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "function carre(n) { return n * n; } : carre(7) ?",
+        "answer": "49",
+        "hint": "7 × 7.",
+        "steps": [
+          "49."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique le rôle de HTML, de CSS et de JavaScript dans une page web.",
+      "model": "HTML donne la structure et le contenu, CSS s'occupe de la présentation (couleurs, mise en page), JavaScript ajoute l'interactivité : il réagit aux clics et modifie la page.",
+      "checklist": [
+        "J'ai décrit HTML",
+        "J'ai décrit CSS",
+        "J'ai décrit JavaScript"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une petite page",
+      "situation": "On veut une page avec un titre « Mon lycée », un paragraphe, et un bouton qui affiche « Bienvenue ».",
+      "tasks": [
+        {
+          "prompt": "Quelle balise pour le titre ?",
+          "points": 1,
+          "answer": "`<h1>Mon lycée</h1>`."
+        },
+        {
+          "prompt": "Quelle balise pour le paragraphe ?",
+          "points": 1,
+          "answer": "`<p>...</p>`."
+        },
+        {
+          "prompt": "Écris le bouton.",
+          "points": 3,
+          "answer": "`<button onclick=\"alert('Bienvenue')\">Cliquer</button>`."
+        },
+        {
+          "prompt": "Où placer ce code ?",
+          "points": 1,
+          "answer": "Dans le **body**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "HTML : structure ; CSS : style ; JavaScript : comportement.",
+        "Page : html, head, body.",
+        "Balises : h1, p, a, img, ul, table, form.",
+        "Toujours fermer les balises et tester."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "HTML",
+          "back": "Langage de structure d'une page web."
+        },
+        {
+          "front": "<a href>",
+          "back": "Crée un lien."
+        },
+        {
+          "front": "CSS",
+          "back": "Mise en forme."
+        },
+        {
+          "front": "JavaScript",
+          "back": "Rend la page dynamique."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le titre de l'onglet est dans :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "head"
+            },
+            {
+              "id": "b",
+              "label": "body",
+              "whyWrong": "Contenu visible."
+            },
+            {
+              "id": "c",
+              "label": "footer",
+              "whyWrong": "Pied de page."
+            }
+          ],
+          "answer": "a",
+          "hint": "Balise title.",
+          "steps": [
+            "head."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : <ul> crée une liste non ordonnée.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Puces.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "let a = 5; let b = a + 2; : b ?",
+          "answer": "7",
+          "hint": "5 + 2.",
+          "steps": [
+            "7."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "JavaScript sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Créer des câbles",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Imprimer",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Rendre la page interactive"
+            }
+          ],
+          "answer": "c",
+          "hint": "Événements.",
+          "steps": [
+            "Interactivité."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle balise insère une image ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "<a>",
+              "whyWrong": "Lien."
+            },
+            {
+              "id": "b",
+              "label": "<img>"
+            },
+            {
+              "id": "c",
+              "label": "<h1>",
+              "whyWrong": "Titre."
+            }
+          ],
+          "answer": "b",
+          "hint": "Attribut src.",
+          "steps": [
+            "<img>."
+          ]
+        }
+      ]
+    }
+  ]
+}

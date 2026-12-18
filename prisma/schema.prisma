@@ -1,0 +1,696 @@
+// Prepa CM — schéma complet (toutes phases). Montants en XAF entiers.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ───────────── Utilisateurs & Auth.js ─────────────
+
+enum Role {
+  STUDENT
+  PARENT
+  ADMIN
+}
+
+model User {
+  id                String    @id @default(cuid())
+  email             String    @unique
+  emailVerified     DateTime?
+  name              String?
+  image             String?
+  passwordHash      String?
+  role              Role      @default(STUDENT)
+  locale            String    @default("fr")
+  phoneEnc          String? // E.164 chiffré AES-256-GCM (lib/crypto.ts)
+  consentAt         DateTime? // consentement explicite au traitement des données
+  marketingOptIn    Boolean   @default(false)
+  remindersOptIn    Boolean   @default(false) // rappels WhatsApp/SMS acceptés explicitement (page Mon compte)
+  deviceOptIn       Boolean   @default(false) // accord facultatif : appareil et position pour la page Audience de l'admin
+  deletedAt         DateTime? // compte supprimé à la demande : données personnelles effacées
+  suspendedAt       DateTime? // accès coupé par un admin : plus de connexion ni de page, données conservées
+  lastSeenAt        DateTime? // dernière présence en ligne de l'élève, pour le voyant « en ligne » du parent
+  // Numéro en attente de confirmation par code SMS : rien n'est envoyé à un numéro non vérifié.
+  phonePendingEnc   String?
+  phoneOtpHash      String? // HMAC-SHA256 du code, jamais le code en clair
+  phoneOtpExpiresAt DateTime?
+  phoneOtpTries     Int       @default(0)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  accounts      Account[]
+  sessions      Session[]
+  profile       StudentProfile?
+  childrenLinks ParentLink[]        @relation("parent")
+  parentLinks   ParentLink[]        @relation("child")
+  diagnostics   DiagnosticSession[]
+  attempts      Attempt[]
+  masteries     Mastery[]
+  plans         StudyPlan[]
+  mockAttempts  MockAttempt[]
+  subscriptions Subscription[]
+  payments      Payment[]
+  notifications Notification[]
+  auditLogs     AuditLog[]
+  events        StudentEvent[]
+  devices       DeviceSnapshot[]
+  lessonProgress LessonProgress[]
+  cardReviews   CardReview[]
+}
+
+model Account {
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([provider, providerAccountId])
+}
+
+model Session {
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@id([identifier, token])
+}
+
+// ───────────── Profil élève & parents ─────────────
+
+enum ExamTrack {
+  PRIMAIRE // CEP
+  CLASSE // classes intermédiaires (6e → 1ère, Form 1 → Lower Sixth)
+  BEPC
+  PROBATOIRE
+  BAC
+  GCE_O
+  GCE_A
+  TECHNIQUE // CAP, Probatoire et BAC techniques, BTS, HND, GCE TVEE
+  CONCOURS
+}
+
+model StudentProfile {
+  userId     String    @id
+  track      ExamTrack
+  series     String? // "C", "D", "A4", "TI"…
+  className  String? // "Tle", "1ère", "3e"
+  targetExam String? // Exam.code, ex. "ENSP"
+  city       String?
+  examDate   DateTime?
+  pseudonym  String    @unique // alias public pour le classement anonyme
+  parentCode String    @unique // code à donner au parent pour lier son compte
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ParentLink {
+  parentId  String
+  childId   String
+  createdAt DateTime @default(now())
+  parent    User     @relation("parent", fields: [parentId], references: [id], onDelete: Cascade)
+  child     User     @relation("child", fields: [childId], references: [id], onDelete: Cascade)
+
+  @@id([parentId, childId])
+}
+
+// ───────────── Contenus ─────────────
+
+model Exam {
+  code      String     @id // "BEPC", "BAC_C", "ENSP", "FMSB"…
+  nameFr    String
+  nameEn    String
+  track     ExamTrack
+  series    String?
+  date      DateTime?
+  sortOrder Int        @default(0) // ordre d'affichage dans la liste d'inscription
+  mockExams MockExam[]
+}
+
+model Subject {
+  code   String  @id // "MATH", "PHY", "CHI"…
+  nameFr String
+  nameEn String
+  topics Topic[]
+}
+
+model Topic {
+  id          String     @id @default(cuid())
+  code        String     @unique // "MATH.INTEGRALES"
+  subjectCode String
+  nameFr      String
+  nameEn      String
+  examCodes   String[]   @default([]) // examens où la notion est au programme (Exam.code)
+  weight      Int        @default(1) // importance dans l'examen (fréquence aux annales)
+  prereqCodes String[]   @default([]) // notions à maîtriser avant (déduites des cours)
+  subject     Subject    @relation(fields: [subjectCode], references: [code])
+  lessons     Lesson[]
+  exercises   Exercise[]
+  masteries   Mastery[]
+  planTasks   PlanTask[]
+}
+
+// Cycle de vie d'un contenu : seul PUBLISHED est montré aux élèves.
+enum ContentStatus {
+  DRAFT // en préparation
+  TO_CHECK // à vérifier
+  IN_REVIEW // en validation pédagogique
+  VALIDATED
+  PUBLISHED
+  NEEDS_UPDATE // à mettre à jour
+}
+
+// Cours préparé en amont (content/lessons/**, format src/lib/lesson-content.ts), chargé par prisma/seed/lessons.mts.
+model Lesson {
+  id            String         @id @default(cuid())
+  topicId       String
+  slug          String         @unique
+  locale        String         @default("fr") // programme francophone ou anglophone
+  title         String
+  chapter       String
+  order         Int            @default(1) // rang dans la notion
+  level         String
+  series        String[]       @default([])
+  examCodes     String[]       @default([])
+  status        ContentStatus  @default(DRAFT)
+  durationMin   Int            @default(30)
+  objectives    Json // string[]
+  competences   Json // string[]
+  prerequisites String[]       @default([]) // codes de notions
+  syllabusRefs  String[]       @default([]) // SyllabusItem.code
+  sourceIds     String[]       @default([]) // Source.id
+  blocks        Json // Block[] (texte, exemples, activités sans réponses côté élève)
+  contentHash   String // détecte une modification du fichier source
+  reviewNote    String? // remarque de l'enseignant validateur
+  publishedAt   DateTime?
+  updatedAt     DateTime       @updatedAt
+  topic         Topic          @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  activities    Exercise[]
+  progresses    LessonProgress[]
+
+  @@index([topicId, status, order])
+}
+
+// Référence consultée pour préparer un cours (jamais affichée comme lien dans l'application élève).
+model Source {
+  id          String   @id
+  title       String
+  author      String
+  url         String
+  subject     String
+  level       String
+  chapter     String?
+  type        String // programme_officiel, institutionnel, manuel, ressource, scientifique
+  consultedAt DateTime
+  reliability String
+  terms       String
+}
+
+// Élément du programme officiel : sert à mesurer la couverture.
+model SyllabusItem {
+  code        String   @id
+  syllabusId  String
+  locale      String
+  examCodes   String[]
+  subjectCode String
+  level       String
+  chapter     String
+  text        String
+  topicCodes  String[]
+  official    Boolean // false : programme reconstitué, à vérifier
+  sourceIds   String[]
+}
+
+enum ExerciseKind {
+  MCQ
+  NUMERIC
+  TRUE_FALSE // answer "true" | "false"
+  MULTI // plusieurs bonnes réponses : answer "a,c"
+  CLOZE // texte à trous : data.blanks, answer = JSON des réponses attendues
+  MATCH // appariement : data.left/right, answer = JSON { gauche: droite }
+  ORDER // remise en ordre : data.items, answer "c,a,b"
+  ESSAY // rédaction : data.rubric (grille), corrigé type dans steps ; auto-évaluée
+}
+
+enum ExerciseSource {
+  ANNALE
+  ORIGINAL
+  PAPER // question d'un sujet type examen ou d'une séquence : hors banque d'entraînement
+}
+
+model Exercise {
+  id           String         @id @default(cuid())
+  topicId      String
+  kind         ExerciseKind
+  source       ExerciseSource @default(ORIGINAL)
+  examCode     String? // annale : examen d'origine
+  year         Int?
+  difficulty   Int            @default(2) // 1..5
+  isDiagnostic Boolean        @default(false)
+  promptFr     String
+  promptEn     String
+  choices      Json? // MCQ : [{ id:"a", fr:"…", en:"…", whyWrongFr?, whyWrongEn? }]
+  answer       String // id du bon choix, ou valeur numérique en texte
+  tolerance    Float? // NUMERIC : écart relatif accepté
+  points       Float          @default(1) // barème de la question dans une épreuve
+  data         Json? // données propres au type (trous, paires, éléments, grille)
+  figure       Json? // { svg, altFr, altEn } : figure SVG affichée en image (aucun script exécuté)
+  stepsFr      Json // ["Étape 1…", "Étape 2…"]
+  stepsEn      Json
+  hint         String? // indice préparé (activités de cours)
+  lessonId     String? // activité d'un cours : hors banque d'entraînement
+  lessonRole   String? // apply, practice, check, quiz
+  topic        Topic          @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  lesson       Lesson?        @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  attempts     Attempt[]
+  planTasks    PlanTask[]
+
+  @@index([topicId, difficulty])
+  @@index([lessonId])
+}
+
+// ───────────── Apprentissage ─────────────
+
+enum DiagnosticStatus {
+  IN_PROGRESS
+  COMPLETED
+}
+
+model DiagnosticSession {
+  id          String           @id @default(cuid())
+  userId      String
+  status      DiagnosticStatus @default(IN_PROGRESS)
+  examCode    String? // examen visé au lancement (null : sessions d'avant le diagnostic par matière)
+  subjectCode String? // un diagnostic par matière
+  exerciseIds String[]
+  result      Json? // { topicId: juste ou non }
+  startedAt   DateTime         @default(now())
+  completedAt DateTime?
+  user        User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+enum AttemptContext {
+  DIAGNOSTIC
+  PLAN
+  PRACTICE
+  MOCK
+  LESSON // activité d'un cours : hors quota d'exercices
+}
+
+model Attempt {
+  id           String         @id @default(cuid())
+  clientId     String         @unique // UUID généré côté client : idempotence de la synchro hors ligne
+  userId       String
+  exerciseId   String
+  context      AttemptContext
+  answer       String
+  isCorrect    Boolean
+  points       Float? // points obtenus (épreuve blanche), null hors épreuve
+  timeSpentSec Int
+  answeredAt   DateTime // heure côté client (hors ligne)
+  createdAt    DateTime       @default(now())
+  user         User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exercise     Exercise       @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@index([userId, answeredAt])
+}
+
+// Répétition espacée (SM-2 simplifié) par notion
+model Mastery {
+  userId       String
+  topicId      String
+  score        Float    @default(0) // 0..1, moyenne mobile des réussites
+  reps         Int      @default(0)
+  ease         Float    @default(2.5)
+  intervalDays Int      @default(0)
+  dueAt        DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic        Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@id([userId, topicId])
+  @@index([userId, dueAt])
+}
+
+// Suivi d'un cours par l'élève : reprise, notes, surlignages, favori.
+model LessonProgress {
+  userId      String
+  lessonId    String
+  lastBlock   Int       @default(0) // dernier bloc atteint : reprise au bon endroit
+  completedAt DateTime?
+  quizScore   Float? // meilleure réussite à l'évaluation finale (0..1)
+  favorite    Boolean   @default(false)
+  notes       String    @default("")
+  highlights  Json      @default("[]") // [{ block, text }]
+  startedAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson      Lesson    @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@id([userId, lessonId])
+  @@index([userId, updatedAt])
+}
+
+// Répétition espacée d'une flashcard de cours (clé : lessonId + rang de la carte).
+model CardReview {
+  userId       String
+  cardKey      String // "<lessonId>:<n>"
+  lessonId     String
+  reps         Int      @default(0)
+  ease         Float    @default(2.5)
+  intervalDays Int      @default(0)
+  dueAt        DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, cardKey])
+  @@index([userId, dueAt])
+}
+
+model StudyPlan {
+  id        String     @id @default(cuid())
+  userId    String
+  startDate DateTime
+  examDate  DateTime
+  perDay    Int        @default(3)
+  active    Boolean    @default(true)
+  createdAt DateTime   @default(now())
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tasks     PlanTask[]
+
+  @@index([userId, active])
+}
+
+enum TaskStatus {
+  TODO
+  DONE
+  SKIPPED
+}
+
+model PlanTask {
+  id         String     @id @default(cuid())
+  planId     String
+  day        DateTime   @db.Date
+  topicId    String
+  exerciseId String?
+  status     TaskStatus @default(TODO)
+  plan       StudyPlan  @relation(fields: [planId], references: [id], onDelete: Cascade)
+  topic      Topic      @relation(fields: [topicId], references: [id])
+  exercise   Exercise?  @relation(fields: [exerciseId], references: [id])
+
+  @@index([planId, day])
+}
+
+model MockExam {
+  id          String        @id @default(cuid())
+  examCode    String
+  titleFr     String
+  titleEn     String
+  durationMin Int
+  subjectCode String? // null : épreuve multi-matières (démonstration)
+  kind        String        @default("SUBJECT") // SUBJECT (entraînement par matière), PAPER (sujet type examen), SEQUENCE
+  sequence    Int? // 1 à 6 pour une épreuve de séquence
+  sections    Json? // [{ titleFr, titleEn, blocks: [{ titleFr, titleEn, stemFr, stemEn, figure, exerciseIds }] }]
+  exerciseIds String[]
+  exam        Exam          @relation(fields: [examCode], references: [code])
+  attempts    MockAttempt[]
+}
+
+model MockAttempt {
+  id          String    @id @default(cuid())
+  userId      String
+  mockExamId  String
+  score       Float? // sur 20
+  draft       Json? // copie en cours : { answers, flags, savedAt }, sauvegardée automatiquement
+  details     Json? // après envoi : points par question et auto-évaluation des rédactions
+  exerciseIds String[]  @default([]) // questions tirées pour cette copie (vide : celles de l'épreuve)
+  pausedAt    DateTime? // pause en cours : chrono arrêté, sujet masqué
+  pausedSec   Int       @default(0) // durée des pauses terminées
+  integrity   Json? // incidents pendant l'épreuve, pour l'admin : { paste, copy, away, printScreen, last }
+  startedAt   DateTime  @default(now())
+  submittedAt DateTime?
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  mockExam    MockExam  @relation(fields: [mockExamId], references: [id], onDelete: Cascade)
+  audio       MockAudio[]
+
+  @@index([mockExamId, score])
+}
+
+// Enregistrement micro pendant une épreuve blanche : une tranche ≈ 1 min (fichier audio complet).
+// Supprimé par l'admin ou automatiquement après 30 jours (cron/reconcile).
+model MockAudio {
+  id        String      @id @default(cuid())
+  attemptId String
+  seq       Int
+  mime      String
+  data      Bytes
+  bytes     Int
+  createdAt DateTime    @default(now())
+  attempt   MockAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@unique([attemptId, seq])
+  @@index([createdAt])
+}
+
+// ───────────── Monétisation ─────────────
+
+model Plan {
+  code             String         @id // "FREE", "ESSENTIEL", "PREMIUM"
+  nameFr           String
+  nameEn           String
+  priceXaf         Int // entier, 0 = gratuit
+  periodDays       Int            @default(30)
+  dailyExerciseCap Int? // null = illimité
+  monthlyMockCap   Int? // null = illimité
+  offlineEnabled   Boolean        @default(false)
+  parentDashboard  Boolean        @default(false)
+  pitchFr          String? // phrase d'accroche sur la page des formules, réglée par l'admin
+  pitchEn          String?
+  extrasFr         String[]       @default([]) // avantages en plus, une ligne chacun
+  extrasEn         String[]       @default([])
+  recommended      Boolean        @default(false) // badge « Recommandé »
+  active           Boolean        @default(true)
+  sortOrder        Int            @default(0)
+  subscriptions    Subscription[]
+  payments         Payment[]
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  EXPIRED
+  CANCELLED
+}
+
+model Subscription {
+  id        String             @id @default(cuid())
+  userId    String
+  planCode  String
+  status    SubscriptionStatus @default(ACTIVE)
+  startsAt  DateTime
+  endsAt    DateTime
+  paymentId String?            @unique
+  createdAt DateTime           @default(now())
+  user      User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan      Plan               @relation(fields: [planCode], references: [code])
+  payment   Payment?           @relation(fields: [paymentId], references: [id])
+
+  @@index([userId, status, endsAt])
+}
+
+enum PaymentStatus {
+  PENDING
+  SUCCESS
+  FAILED
+}
+
+model Payment {
+  id                String        @id @default(cuid())
+  reference         String        @unique // notre référence idempotente
+  userId            String
+  planCode          String
+  provider          String        @default("SASPAY")
+  providerPaymentId String?       @unique
+  network           String? // ORANGE_MONEY, MTN_MOMO, WAVE, MOOV, CARD
+  amountRequested   Int // XAF
+  amountPaid        Int? // XAF, montant renvoyé par l'API (fait foi)
+  status            PaymentStatus @default(PENDING)
+  needsOtp          Boolean       @default(false)
+  lastResponse      Json?
+  createdAt         DateTime      @default(now())
+  verifiedAt        DateTime?
+  user              User          @relation(fields: [userId], references: [id], onDelete: Restrict)
+  plan              Plan          @relation(fields: [planCode], references: [code])
+  subscription      Subscription?
+
+  @@index([status, createdAt])
+}
+
+model WebhookEvent {
+  id          String    @id @default(cuid())
+  provider    String
+  eventId     String
+  payload     Json
+  receivedAt  DateTime  @default(now())
+  processedAt DateTime?
+
+  @@unique([provider, eventId])
+}
+
+// ───────────── Plateforme ─────────────
+
+enum Channel {
+  WHATSAPP
+  SMS
+  EMAIL
+}
+
+enum NotificationStatus {
+  QUEUED
+  SENT
+  FAILED
+}
+
+model Notification {
+  id        String             @id @default(cuid())
+  userId    String
+  channel   Channel
+  template  String
+  payload   Json
+  status    NotificationStatus @default(QUEUED)
+  error     String?
+  createdAt DateTime           @default(now())
+  sentAt    DateTime?
+  user      User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// Réglages saisis par l'admin (clés de paiement…). value est chiffrée (AES-GCM, ENCRYPTION_KEY).
+model AppSetting {
+  key       String   @id
+  value     String
+  updatedBy String?
+  updatedAt DateTime @updatedAt
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actorId   String?
+  action    String
+  target    String?
+  meta      Json?
+  createdAt DateTime @default(now())
+  actor     User?    @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([action, createdAt])
+}
+
+// ───────────── File de tâches ─────────────
+// File en base (verrou par ligne, nouvel essai avec délai croissant) : marche sur Vercel sans worker permanent.
+
+enum JobStatus {
+  QUEUED
+  DONE
+  DEAD
+}
+
+model Job {
+  id          String    @id @default(cuid())
+  name        String // "notification.send", "maintenance.cleanup"
+  payload     Json
+  status      JobStatus @default(QUEUED)
+  runAt       DateTime  @default(now())
+  attempts    Int       @default(0)
+  maxAttempts Int       @default(3)
+  lockedUntil DateTime?
+  lastError   String?
+  createdAt   DateTime  @default(now())
+  finishedAt  DateTime?
+
+  @@index([status, runAt])
+}
+
+// Limite de débit en base : fonctionne sur Vercel sans Redis
+model RateLimit {
+  key     String   @id // "login:ip:1.2.3.4"
+  count   Int
+  resetAt DateTime
+}
+
+// Calendrier de l'élève : ses dates d'examen, de séquence ou autres (saisies par lui).
+enum EventKind {
+  EXAM
+  SEQUENCE
+  OTHER
+}
+
+model StudentEvent {
+  id        String    @id @default(cuid())
+  userId    String
+  kind      EventKind
+  title     String
+  date      DateTime // jour, minuit UTC
+  createdAt DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, date])
+}
+
+// Relevé d'appareil, seulement si l'utilisateur a coché l'accord (User.deviceOptIn). Au plus un par jour et par appareil.
+model DeviceSnapshot {
+  id         String   @id @default(cuid())
+  userId     String
+  createdAt  DateTime @default(now())
+  brand      String? // Samsung, Tecno, Infinix, itel, Apple...
+  model      String?
+  os         String?
+  browser    String?
+  deviceType String? // mobile, tablet, desktop
+  screen     String? // 720x1600
+  language   String?
+  timezone   String?
+  connection String? // 2g, 3g, 4g
+  country    String? // déduits de l'adresse IP (en-têtes Vercel)
+  region     String?
+  city       String?
+  lat        Float? // GPS arrondi à ~1 km, seulement si le navigateur l'autorise
+  lng        Float?
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([createdAt])
+}
+
+// Tentatives d'intrusion : mots de passe faux, blocages, comptes suspendus, accès admin refusés. Visible par l'admin seul.
+model SecurityEvent {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  kind      String // LOGIN_FAILED, LOGIN_RATE_LIMITED, SUSPENDED_LOGIN, ADMIN_DENIED
+  email     String? // compte visé, tel que saisi
+  userId    String? // compte visé s'il existe (sans lien : l'historique survit à la suppression)
+  ip        String?
+  country   String?
+  region    String?
+  city      String?
+  userAgent String?
+  device    String? // marque · système · navigateur, déduits de l'agent
+
+  @@index([createdAt])
+  @@index([ip, createdAt])
+  @@index([email, createdAt])
+}

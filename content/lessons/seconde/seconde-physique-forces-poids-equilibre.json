@@ -1,0 +1,391 @@
+{
+  "slug": "seconde-physique-forces-poids-equilibre",
+  "locale": "fr",
+  "topicCode": "FX.PHY.FORCES",
+  "title": "Forces, poids et équilibre d'un solide",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Physique : mécanique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Représenter une force par un vecteur",
+    "Calculer un poids",
+    "Appliquer les conditions d'équilibre à deux ou trois forces"
+  ],
+  "competences": [
+    "Isoler un système, faire le bilan des forces et exploiter l'équilibre"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.PC.MEC.2"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un régime de plantain est suspendu à un crochet au marché de Sangmélima. Il ne bouge pas, pourtant la Terre l'attire. Une autre force compense donc cette attraction. Laquelle, et de quelle valeur ?"
+    },
+    {
+      "type": "definition",
+      "term": "Force",
+      "md": "Une **force** modélise une action mécanique capable de mettre en mouvement un corps, de modifier son mouvement ou de le déformer. Elle a un **point d'application**, une **direction**, un **sens** et une **intensité** en newtons (N), mesurée au dynamomètre."
+    },
+    {
+      "type": "formula",
+      "label": "Poids d'un corps",
+      "expr": "P = m × g",
+      "md": "m en kg, g en N/kg. Près de la Terre, g ≈ 9,8 N/kg (souvent arrondi à 10 dans les exercices). Le poids est vertical, dirigé vers le bas, appliqué au centre de gravité."
+    },
+    {
+      "type": "explain",
+      "title": "Masse et poids",
+      "md": "La **masse** (kg) mesure la quantité de matière ; elle ne change pas d'un lieu à l'autre. Le **poids** (N) est la force d'attraction ; il dépend de la valeur de g du lieu.",
+      "simpler": "Sur la Lune, tu aurais la même masse mais tu pèserais environ six fois moins."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principe de l'inertie",
+      "md": "Dans un référentiel galiléen (le sol, en bonne approximation), un corps soumis à des forces qui se compensent, ou à aucune force, reste **au repos** ou garde un mouvement **rectiligne uniforme**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Équilibre sous deux ou trois forces",
+      "md": "Pour un solide au repos :\n\n- **deux forces** : même droite d'action, sens opposés, même intensité ;\n- **trois forces non parallèles** : droites d'action **dans un même plan** et **concourantes**, et somme vectorielle nulle F₁ + F₂ + F₃ = 0."
+    },
+    {
+      "type": "example",
+      "title": "Équilibre à deux forces",
+      "statement": "Un régime de plantain de 12 kg est suspendu à un fil. Quelle est la tension du fil ? (g = 10 N/kg)",
+      "steps": [
+        "Système : le régime.",
+        "Forces : poids P vers le bas, tension T vers le haut.",
+        "Équilibre : T = P = 12 × 10 = 120 N."
+      ],
+      "result": "La tension vaut 120 N."
+    },
+    {
+      "type": "explain",
+      "title": "Résoudre un équilibre à trois forces",
+      "md": "On peut :\n\n- tracer le **triangle des forces** : les vecteurs mis bout à bout se referment ;\n- ou **projeter** la relation vectorielle sur deux axes perpendiculaires bien choisis : la somme des projections est nulle sur chacun."
+    },
+    {
+      "type": "example",
+      "title": "Solide sur un plan incliné sans frottement",
+      "statement": "Un solide de 2 kg est retenu par un fil parallèle à un plan incliné de 30°. g = 10 N/kg. Calcule la tension T et la réaction R.",
+      "steps": [
+        "Forces : poids P = 20 N, tension T le long du plan, réaction R perpendiculaire au plan.",
+        "Axe parallèle au plan : T = P sin 30° = 10 N.",
+        "Axe perpendiculaire : R = P cos 30° ≈ 17,3 N."
+      ],
+      "result": "T = 10 N et R ≈ 17,3 N."
+    },
+    {
+      "type": "method",
+      "title": "Étudier l'équilibre d'un solide",
+      "steps": [
+        "Choisir le système et le référentiel.",
+        "Faire le bilan des forces extérieures : à distance (poids) puis de contact.",
+        "Représenter les forces sur un schéma.",
+        "Écrire la somme vectorielle nulle.",
+        "Projeter sur des axes et résoudre."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité du poids ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le kilogramme",
+            "whyWrong": "Le kilogramme est l'unité de masse."
+          },
+          {
+            "id": "b",
+            "label": "Le newton"
+          },
+          {
+            "id": "c",
+            "label": "Le joule",
+            "whyWrong": "Le joule mesure une énergie."
+          }
+        ],
+        "answer": "b",
+        "hint": "Le poids est une force.",
+        "steps": [
+          "Une force s'exprime en newtons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un camion qui roule en ligne droite à vitesse constante est soumis à des forces qui se compensent.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Principe de l'inertie.",
+        "steps": [
+          "Mouvement rectiligne uniforme : la somme des forces est nulle."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Poids d'un sac de ciment de 50 kg avec g = 9,8 N/kg, en N ?",
+        "answer": "490",
+        "hint": "P = m g.",
+        "steps": [
+          "50 × 9,8 = 490 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un objet pèse 196 N avec g = 9,8 N/kg. Quelle est sa masse en kg ?",
+        "answer": "20",
+        "hint": "m = P/g.",
+        "steps": [
+          "196/9,8 = 20 kg."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire « je pèse 60 kg » dans un exercice de physique.",
+      "why": "60 kg est une masse, pas un poids.",
+      "right": "Ma masse est 60 kg et mon poids vaut environ 600 N."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Sur un plan incliné, écrire R = P.",
+      "why": "La réaction est perpendiculaire au plan, le poids est vertical.",
+      "right": "Sans frottement et fil parallèle au plan : R = P cos α."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un solide de 8 kg est maintenu sans frottement sur un plan incliné à 30° par un fil parallèle au plan (g = 10 N/kg). Tension en N ?",
+        "answer": "40",
+        "hint": "T = P sin α.",
+        "steps": [
+          "P = 80 N, T = 80 × 0,5 = 40 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une lampe de 40 N est suspendue par deux câbles symétriques faisant chacun 30° avec l'horizontale. Tension de chaque câble en N ?",
+        "answer": "40",
+        "hint": "Projette sur la verticale.",
+        "steps": [
+          "2 T sin 30° = P.",
+          "2 T × 0,5 = 40, donc T = 40 N."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi un objet posé sur une table ne tombe pas, alors que la Terre l'attire.",
+      "model": "La Terre exerce sur l'objet son poids, vers le bas. La table exerce sur lui une réaction vers le haut. Ces deux forces ont la même droite d'action, des sens opposés et la même intensité : elles se compensent, donc l'objet reste au repos.",
+      "checklist": [
+        "J'ai cité le poids et la réaction",
+        "J'ai donné les sens des deux forces",
+        "J'ai dit qu'elles se compensent"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Charger le camion",
+      "situation": "Un docker retient au repos un sac de 40 kg sur une planche lisse inclinée de 30°, avec une corde parallèle à la planche. g = 10 N/kg. La corde supporte au maximum 250 N.",
+      "tasks": [
+        {
+          "prompt": "Fais le bilan des forces sur le sac.",
+          "points": 2,
+          "answer": "**Poids** (vertical vers le bas), **tension** de la corde (le long de la planche, vers le haut), **réaction** de la planche (perpendiculaire à la planche)."
+        },
+        {
+          "prompt": "Calcule la tension.",
+          "points": 2,
+          "answer": "P = 400 N ; T = 400 × sin 30° = **200 N**."
+        },
+        {
+          "prompt": "Calcule la réaction de la planche.",
+          "points": 1,
+          "answer": "R = 400 × cos 30° ≈ **346 N**."
+        },
+        {
+          "prompt": "La corde convient-elle ? Et pour soulever le sac à la verticale ?",
+          "points": 1,
+          "answer": "200 N < 250 N : **oui** sur la planche. À la verticale il faudrait 400 N > 250 N : **non**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Une force : point d'application, direction, sens, intensité (N).",
+        "P = mg, vertical vers le bas.",
+        "La masse est invariable ; le poids dépend du lieu.",
+        "Deux forces en équilibre : directement opposées.",
+        "Trois forces non parallèles : coplanaires, concourantes, somme nulle."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Instrument de mesure d'une force",
+          "back": "Le dynamomètre."
+        },
+        {
+          "front": "Relation poids-masse",
+          "back": "P = m g."
+        },
+        {
+          "front": "Équilibre à deux forces",
+          "back": "Même droite, sens opposés, même intensité."
+        },
+        {
+          "front": "Principe de l'inertie",
+          "back": "Forces compensées : repos ou mouvement rectiligne uniforme."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Poids d'une masse de 3 kg avec g = 10 N/kg, en N ?",
+          "answer": "30",
+          "hint": "P = m g.",
+          "steps": [
+            "30 N."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un livre est au repos sur une table. La réaction de la table est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Verticale vers le haut, égale au poids en intensité"
+            },
+            {
+              "id": "b",
+              "label": "Verticale vers le bas",
+              "whyWrong": "Elle doit compenser le poids."
+            },
+            {
+              "id": "c",
+              "label": "Nulle",
+              "whyWrong": "Le livre tomberait."
+            }
+          ],
+          "answer": "a",
+          "hint": "Deux forces seulement.",
+          "steps": [
+            "Équilibre : R et P directement opposées."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la masse d'un objet change quand on le transporte sur la Lune.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Distingue masse et poids.",
+          "steps": [
+            "Seul le poids change."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Sur la Lune, g ≈ 1,6 N/kg. Poids d'un astronaute de 80 kg, en N ?",
+          "answer": "128",
+          "hint": "P = m g.",
+          "steps": [
+            "80 × 1,6 = 128 N."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Deux forces perpendiculaires de 3 N et 4 N sont équilibrées par une troisième. Son intensité en N ?",
+          "answer": "5",
+          "hint": "Pythagore.",
+          "steps": [
+            "La résultante vaut √(9 + 16) = 5 N ; la troisième force lui est opposée."
+          ]
+        }
+      ]
+    }
+  ]
+}

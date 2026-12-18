@@ -1,0 +1,411 @@
+{
+  "slug": "bepc-math-propriete-thales",
+  "locale": "fr",
+  "topicCode": "MATH.THALES_TRIGO",
+  "title": "Propriété de Thalès dans le triangle et sa réciproque",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Propriété de Thalès",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une longueur avec la propriété de Thalès",
+    "Démontrer que deux droites sont parallèles, ou ne le sont pas, avec la réciproque de Thalès"
+  ],
+  "competences": [
+    "Reconnaître une configuration de Thalès dans une figure complexe",
+    "Mesurer une hauteur inaccessible (arbre, poteau) par un calcul de proportionnalité"
+  ],
+  "prerequisites": [
+    "PF.MATH.RELATIFS_4E",
+    "FM.TRIANGLE_4E"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.2"
+  ],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans la cour d'un collège de Bertoua, un grand fromager projette une ombre de 20 m. Au même moment, un bâton de 1,2 m planté verticalement fait une ombre de 1,5 m. Sans grimper, peut-on connaître la hauteur de l'arbre ? Oui : les rayons du soleil sont parallèles, et la **propriété de Thalès** relie les longueurs.\n\nAu BEPC, Thalès sert à calculer une longueur et, avec sa réciproque, à prouver un parallélisme."
+    },
+    {
+      "type": "explain",
+      "title": "La configuration de Thalès",
+      "md": "On considère un triangle ABC, un point M de la droite (AB) et un point N de la droite (AC). Si les droites (MN) et (BC) sont **parallèles**, le petit triangle AMN est une **réduction** du grand triangle ABC : toutes les longueurs sont multipliées par le même nombre.",
+      "simpler": "AMN est une photo réduite de ABC. Si un côté est deux fois plus petit, tous les côtés sont deux fois plus petits.",
+      "more": "Il existe une deuxième configuration, dite « papillon » : M et N sont de l'autre côté de A, sur les droites (AB) et (AC) prolongées. La propriété s'écrit de la même façon."
+    },
+    {
+      "type": "hotspots",
+      "title": "La configuration de Thalès",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><path d=\"M200 30 L60 270 L340 270 Z\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"3\"/><path d=\"M130 150 L270 150\" stroke=\"#dc2626\" stroke-width=\"3\"/><g fill=\"#0f172a\"><circle cx=\"200\" cy=\"30\" r=\"5\"/><circle cx=\"60\" cy=\"270\" r=\"5\"/><circle cx=\"340\" cy=\"270\" r=\"5\"/><circle cx=\"130\" cy=\"150\" r=\"5\"/><circle cx=\"270\" cy=\"150\" r=\"5\"/></g><path d=\"M196 146 L204 154 M196 266 L204 274\" stroke=\"#dc2626\" stroke-width=\"2\"/></svg>",
+      "alt": "Triangle ABC coupé par une droite (MN) parallèle au côté (BC), M sur [AB] et N sur [AC].",
+      "points": [
+        {
+          "x": 50.0,
+          "y": 10.0,
+          "label": "Sommet commun A",
+          "md": "Point de départ des deux côtés coupés. Les rapports s'écrivent toujours à partir de A : AM/AB = AN/AC = MN/BC."
+        },
+        {
+          "x": 32.5,
+          "y": 50.0,
+          "label": "Point M sur [AB]",
+          "md": "M, A, B sont alignés. On compare AM (petit triangle) à AB (grand triangle)."
+        },
+        {
+          "x": 67.5,
+          "y": 50.0,
+          "label": "Point N sur [AC]",
+          "md": "N, A, C sont alignés, dans le même ordre que M, A, B."
+        },
+        {
+          "x": 50.0,
+          "y": 50.0,
+          "label": "(MN) parallèle à (BC)",
+          "md": "Condition indispensable pour appliquer le théorème de Thalès. Pour la **prouver**, on utilise la réciproque : si AM/AB = AN/AC, alors (MN) // (BC)."
+        },
+        {
+          "x": 50.0,
+          "y": 90.0,
+          "label": "Côté [BC]",
+          "md": "Côté du grand triangle qui correspond à [MN] : MN/BC est le coefficient de réduction."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Propriété de Thalès",
+      "md": "Soit ABC un triangle, M un point de (AB) et N un point de (AC). Si (MN) est parallèle à (BC), alors :\n\n- AM/AB = AN/AC = MN/BC"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'><polygon points='120,20 30,160 210,160' fill='none' stroke='#047857' stroke-width='2'/><line x1='84' y1='76' x2='156' y2='76' stroke='#b45309' stroke-width='2'/><circle cx='84' cy='76' r='3' fill='#0f172a'/><circle cx='156' cy='76' r='3' fill='#0f172a'/><text x='114' y='14' font-size='14' fill='#0f172a'>A</text><text x='16' y='172' font-size='14' fill='#0f172a'>B</text><text x='212' y='172' font-size='14' fill='#0f172a'>C</text><text x='66' y='76' font-size='14' fill='#0f172a'>M</text><text x='162' y='76' font-size='14' fill='#0f172a'>N</text><text x='96' y='112' font-size='11' fill='#b45309'>(MN) // (BC)</text></svg>",
+      "alt": "Triangle ABC avec un point M sur [AB] et un point N sur [AC] ; le segment [MN] en orange est parallèle à [BC].",
+      "caption": "Si (MN) // (BC), alors AM/AB = AN/AC = MN/BC."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une longueur avec Thalès",
+      "steps": [
+        "Cite les données : les points alignés et les droites parallèles.",
+        "Écris l'égalité des trois rapports, petit triangle en haut, grand triangle en bas.",
+        "Remplace par les longueurs connues et garde les deux rapports utiles.",
+        "Calcule par produit en croix et donne l'unité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Calculer deux longueurs",
+      "statement": "ABC est un triangle avec AB = 5 cm, AC = 10 cm et BC = 7,5 cm. M est sur [AB] avec AM = 3 cm, N est sur [AC] et (MN) // (BC). Calcule AN et MN.",
+      "steps": [
+        "M ∈ (AB), N ∈ (AC) et (MN) // (BC) : d'après la propriété de Thalès, AM/AB = AN/AC = MN/BC.",
+        "3/5 = AN/10 donne AN = 3 × 10 / 5 = 6.",
+        "3/5 = MN/7,5 donne MN = 3 × 7,5 / 5 = 4,5."
+      ],
+      "result": "AN = 6 cm et MN = 4,5 cm."
+    },
+    {
+      "type": "explain",
+      "title": "La réciproque : prouver que deux droites sont parallèles",
+      "md": "**Réciproque** : si les points A, M, B d'une part et A, N, C d'autre part sont alignés **dans le même ordre** et si AM/AB = AN/AC, alors (MN) et (BC) sont parallèles.\n\n**Contraposée** : si AM/AB ≠ AN/AC, alors (MN) et (BC) ne sont pas parallèles.\n\nPour comparer deux fractions, on calcule chacune séparément (en valeur exacte ou décimale) ou on compare les produits en croix.",
+      "simpler": "On vérifie si les deux côtés ont été « réduits » du même coefficient. Si oui, les droites sont parallèles ; sinon, elles ne le sont pas.",
+      "more": "On n'utilise pas le rapport MN/BC dans la réciproque : c'est justement le parallélisme qu'on cherche à prouver."
+    },
+    {
+      "type": "example",
+      "title": "Parallèles ou pas ?",
+      "statement": "M ∈ [AB] et N ∈ [AC]. Cas 1 : AM = 4, AB = 10, AN = 6, AC = 15. Cas 2 : AM = 3, AB = 7, AN = 4, AC = 9.",
+      "steps": [
+        "Cas 1 : AM/AB = 4/10 = 0,4 et AN/AC = 6/15 = 0,4. Les rapports sont égaux et les points sont dans le même ordre : (MN) // (BC) par la réciproque.",
+        "Cas 2 : produits en croix 3 × 9 = 27 et 7 × 4 = 28.",
+        "27 ≠ 28, donc AM/AB ≠ AN/AC : par la contraposée, (MN) et (BC) ne sont pas parallèles."
+      ],
+      "result": "Cas 1 : parallèles. Cas 2 : non parallèles.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "M ∈ [AB], N ∈ [AC] et (MN) // (BC). Quelle égalité est vraie ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "AM/AB = AN/AC"
+          },
+          {
+            "id": "b",
+            "label": "AM/MB = MN/BC",
+            "whyWrong": "MB n'est pas un côté du grand triangle ABC : il faut AB."
+          },
+          {
+            "id": "c",
+            "label": "AB/AM = AN/AC",
+            "whyWrong": "Les rapports doivent être écrits dans le même sens (petit sur grand)."
+          }
+        ],
+        "answer": "a",
+        "hint": "Petit triangle AMN sur grand triangle ABC, côté par côté.",
+        "steps": [
+          "AM/AB = AN/AC = MN/BC."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : pour appliquer la propriété de Thalès, il faut savoir que deux droites sont parallèles.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Relis l'hypothèse de la propriété.",
+        "steps": [
+          "La propriété de Thalès suppose (MN) // (BC).",
+          "Sans parallélisme, les rapports ne sont pas égaux en général."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "(MN) // (BC), M ∈ [AB], N ∈ [AC], AM = 2 cm, AB = 6 cm, BC = 9 cm. Calcule MN en cm.",
+        "answer": "3",
+        "hint": "AM/AB = MN/BC.",
+        "steps": [
+          "2/6 = MN/9.",
+          "MN = 2 × 9 / 6 = 3 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "(MN) // (BC), M ∈ [AB], N ∈ [AC], AM = 4 cm, AB = 10 cm, AC = 12 cm. Calcule AN en cm.",
+        "answer": "4.8",
+        "hint": "AM/AB = AN/AC.",
+        "steps": [
+          "4/10 = AN/12.",
+          "AN = 4 × 12 / 10 = 4,8 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "AM/MB = MN/BC",
+      "why": "MB est un morceau de côté, pas un côté du grand triangle. Les rapports comparent le triangle AMN au triangle ABC.",
+      "right": "AM/AB = AN/AC = MN/BC"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Conclure au parallélisme parce que 0,43 ≈ 0,44",
+      "why": "La réciproque exige une égalité exacte. Des valeurs arrondies proches ne suffisent pas : compare les produits en croix.",
+      "right": "3/7 ≠ 4/9 car 27 ≠ 28, donc les droites ne sont pas parallèles"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "A, M, B et A, N, C sont alignés dans cet ordre. AM = 5, AB = 8, AN = 7,5, AC = 12. Que peut-on dire des droites (MN) et (BC) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Elles sont sécantes",
+            "whyWrong": "Calcule les deux rapports : ils sont égaux."
+          },
+          {
+            "id": "b",
+            "label": "Elles sont parallèles"
+          },
+          {
+            "id": "c",
+            "label": "On ne peut pas savoir sans MN et BC",
+            "whyWrong": "La réciproque n'utilise que AM/AB et AN/AC."
+          }
+        ],
+        "answer": "b",
+        "hint": "Compare 5/8 et 7,5/12.",
+        "steps": [
+          "5/8 = 0,625 et 7,5/12 = 0,625.",
+          "Rapports égaux, points dans le même ordre : (MN) // (BC) par la réciproque de Thalès."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un fromager fait une ombre de 20 m. Au même moment, un bâton vertical de 1,2 m fait une ombre de 1,5 m. Quelle est la hauteur de l'arbre en m ?",
+        "answer": "16",
+        "hint": "Les rayons du soleil sont parallèles : hauteur/ombre est le même rapport pour le bâton et l'arbre.",
+        "steps": [
+          "h / 20 = 1,2 / 1,5.",
+          "h = 20 × 1,2 / 1,5 = 24 / 1,5 = 16 m."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Configuration : M ∈ (AB), N ∈ (AC) et (MN) // (BC).",
+        "Thalès : AM/AB = AN/AC = MN/BC (petit triangle sur grand triangle).",
+        "On calcule une longueur par produit en croix.",
+        "Réciproque : AM/AB = AN/AC et points dans le même ordre → (MN) // (BC).",
+        "Rapports différents → droites non parallèles (contraposée)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Hypothèse de la propriété de Thalès",
+          "back": "M ∈ (AB), N ∈ (AC) et (MN) // (BC)."
+        },
+        {
+          "front": "Conclusion de Thalès",
+          "back": "AM/AB = AN/AC = MN/BC"
+        },
+        {
+          "front": "À quoi sert la réciproque de Thalès ?",
+          "back": "À démontrer que deux droites sont parallèles."
+        },
+        {
+          "front": "Condition oubliée de la réciproque",
+          "back": "Les points doivent être alignés dans le même ordre."
+        },
+        {
+          "front": "Comment comparer 3/7 et 4/9 sans arrondir ?",
+          "back": "Produits en croix : 27 et 28, donc différents."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : si (MN) // (BC) avec M ∈ [AB] et N ∈ [AC], alors AM/AB = MN/BC.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "C'est l'un des trois rapports égaux.",
+          "steps": [
+            "Thalès : AM/AB = AN/AC = MN/BC, donc AM/AB = MN/BC."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "(MN) // (BC), AM = 3 cm, AB = 12 cm, BC = 20 cm. Calcule MN en cm.",
+          "answer": "5",
+          "hint": "MN = AM × BC / AB.",
+          "steps": [
+            "3/12 = MN/20.",
+            "MN = 3 × 20 / 12 = 5 cm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "(MN) // (BC), M ∈ [AB], N ∈ [AC], AM = 6 cm, MB = 4 cm, AN = 9 cm. Calcule NC en cm.",
+          "answer": "6",
+          "hint": "Calcule d'abord AB = AM + MB, puis AC.",
+          "steps": [
+            "AB = 6 + 4 = 10 cm.",
+            "6/10 = 9/AC, donc AC = 9 × 10 / 6 = 15 cm.",
+            "NC = AC − AN = 15 − 9 = 6 cm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "M ∈ [AB], N ∈ [AC], AM = 3, AB = 7, AN = 4, AC = 9. Les droites (MN) et (BC) sont-elles parallèles ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Oui, car les rapports valent environ 0,4",
+              "whyWrong": "Des valeurs proches ne suffisent pas : il faut l'égalité exacte."
+            },
+            {
+              "id": "b",
+              "label": "Non, car 3 × 9 ≠ 7 × 4"
+            },
+            {
+              "id": "c",
+              "label": "Oui, car M et N sont sur les côtés",
+              "whyWrong": "Cela ne suffit pas à prouver le parallélisme."
+            }
+          ],
+          "answer": "b",
+          "hint": "Compare les produits en croix de 3/7 et 4/9.",
+          "steps": [
+            "3 × 9 = 27 et 7 × 4 = 28.",
+            "27 ≠ 28 : les rapports sont différents, les droites ne sont pas parallèles (contraposée)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Configuration papillon : les droites (BM) et (CN) se coupent en A, avec A entre B et M et entre C et N, et (BC) // (MN). AM = 4 cm, AB = 10 cm, AN = 3 cm. Calcule AC en cm.",
+          "answer": "7.5",
+          "hint": "La propriété s'écrit encore AM/AB = AN/AC.",
+          "steps": [
+            "4/10 = 3/AC.",
+            "AC = 3 × 10 / 4 = 7,5 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

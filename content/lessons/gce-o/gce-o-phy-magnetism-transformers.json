@@ -1,0 +1,400 @@
+{
+  "slug": "gce-o-phy-magnetism-transformers",
+  "locale": "en",
+  "topicCode": "GO.PHY.MAGNET",
+  "title": "Magnetism, electromagnets, induction and transformers",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Electricity and magnetism",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe magnetic fields and the behaviour of poles",
+    "State what affects the strength of an electromagnet",
+    "State the laws of electromagnetic induction",
+    "Use the transformer equation for ideal transformers"
+  ],
+  "competences": [
+    "Choose step-up or step-down for a given need",
+    "Calculate currents using power conservation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.PHY.ELE.3"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A phone charger in Yaoundé turns 240 V from the socket into about 5 V. The device that does this relies on a magnetic field changing inside iron: a **transformer**."
+    },
+    {
+      "type": "definition",
+      "term": "Magnetic field",
+      "md": "A **magnetic field** is the region around a magnet where a magnetic force acts. Field lines leave the **north pole** and enter the **south pole**; they are closest where the field is strongest. **Like poles repel; unlike poles attract.**"
+    },
+    {
+      "type": "explain",
+      "title": "Magnetic and non-magnetic materials",
+      "md": "Iron, steel, nickel and cobalt are magnetic. **Soft iron** is easily magnetised and demagnetised (used in electromagnets and transformer cores). **Steel** keeps its magnetism (used for permanent magnets). The test for a magnet is **repulsion**; attraction alone could be an unmagnetised iron object.",
+      "simpler": "Only repulsion proves a magnet."
+    },
+    {
+      "type": "explain",
+      "title": "Electromagnets",
+      "md": "A current in a coil makes a magnetic field like a bar magnet. The field gets stronger with **more turns**, **a larger current** and a **soft-iron core**. Reversing the current reverses the poles. Uses: electric bells, relays, cranes, loudspeakers.",
+      "simpler": "Turns, current and core."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Electromagnetic induction",
+      "md": "An e.m.f. is induced in a conductor when it **cuts magnetic field lines** or when the magnetic field through a coil changes. The e.m.f. is larger when the movement is **faster**, the magnet is **stronger** or the coil has **more turns**. Its direction opposes the change that causes it (Lenz's law)."
+    },
+    {
+      "type": "formula",
+      "label": "Transformer equation (ideal)",
+      "expr": "V_s ÷ V_p = N_s ÷ N_p, and V_p I_p = V_s I_s",
+      "md": "A transformer works only with alternating current. A step-up transformer has more turns on the secondary; a step-down has fewer."
+    },
+    {
+      "type": "method",
+      "title": "Transformer calculations",
+      "steps": [
+        "Write which quantities are known: voltages, turns, currents.",
+        "Use Vs/Vp = Ns/Np to find voltage or turns.",
+        "Use VpIp = VsIs (ideal, 100 % efficient) for current.",
+        "For real transformers efficiency = (output power ÷ input power) × 100."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Step-down",
+      "statement": "A transformer has 1 200 turns on the primary and 60 on the secondary. The primary voltage is 240 V. Find the secondary voltage.",
+      "steps": [
+        "Vs = Vp × Ns/Np.",
+        "= 240 × 60/1 200.",
+        "= 12 V."
+      ],
+      "result": "12 V."
+    },
+    {
+      "type": "example",
+      "title": "Current in a transformer",
+      "statement": "The secondary of the transformer above supplies 5 A. Find the primary current (ideal).",
+      "steps": [
+        "Output power = 12 × 5 = 60 W.",
+        "Ip = 60 ÷ 240 = 0.25 A."
+      ],
+      "result": "0.25 A."
+    },
+    {
+      "type": "example",
+      "title": "Why transmit at high voltage",
+      "statement": "Explain why electricity is transmitted at high voltage.",
+      "steps": [
+        "For the same power P = VI, high V means low I.",
+        "Power lost in cables is I²R, so it is greatly reduced."
+      ],
+      "result": "Low current means small energy loss in the cables."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a transformer works with direct current.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "A changing field is needed.",
+        "steps": [
+          "Only alternating current gives a changing field: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which material is used for the core of a transformer?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Soft iron"
+          },
+          {
+            "id": "b",
+            "label": "Steel",
+            "whyWrong": "It stays magnetised."
+          },
+          {
+            "id": "c",
+            "label": "Plastic",
+            "whyWrong": "It is not magnetic."
+          }
+        ],
+        "answer": "a",
+        "hint": "Easily magnetised and demagnetised.",
+        "steps": [
+          "Soft iron."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A transformer has 100 turns on the primary and 500 on the secondary. If Vp = 20 V, find Vs in volts.",
+        "answer": "100",
+        "hint": "Vs = Vp Ns/Np.",
+        "steps": [
+          "20 × 500/100 = 100 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An ideal transformer has Vp = 240 V and Ip = 0.5 A. Find the power in watts.",
+        "answer": "120",
+        "hint": "P = VI.",
+        "steps": [
+          "240 × 0.5 = 120 W."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "A step-up transformer gives more power at the output.",
+      "why": "An ideal transformer never increases power. Voltage rises but current falls.",
+      "right": "Power in = power out for an ideal transformer."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Attraction proves that an object is a magnet.",
+      "why": "A magnet also attracts unmagnetised iron. Only repulsion with a known pole proves magnetism.",
+      "right": "Test by repulsion."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A transformer steps 240 V down to 12 V. The secondary has 50 turns. How many turns on the primary?",
+        "answer": "1000",
+        "hint": "Np = Ns × Vp/Vs.",
+        "steps": [
+          "50 × 240/12 = 1 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A transformer is 80 % efficient. Input power 500 W. Find the output power in watts.",
+        "answer": "400",
+        "hint": "Efficiency × input.",
+        "steps": [
+          "0.80 × 500 = 400 W."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how a transformer changes voltage.",
+      "model": "An alternating current in the primary coil creates a changing magnetic field in the iron core. This changing field passes through the secondary coil and induces an e.m.f. in it. The ratio of the numbers of turns decides how large the secondary voltage is compared with the primary voltage.",
+      "checklist": [
+        "Alternating current makes a changing field",
+        "Field induces e.m.f. in the secondary",
+        "Turns ratio sets the voltage"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A phone charger",
+      "situation": "A charger transformer has 4 800 turns on the primary connected to 240 V and gives 6 V.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the number of turns on the secondary.",
+          "answer": "Ns = 4 800 × 6/240 = **120 turns**."
+        },
+        {
+          "prompt": "(b) The charger delivers 0.5 A. Find the output power.",
+          "answer": "6 × 0.5 = **3 W**."
+        },
+        {
+          "prompt": "(c) Find the primary current assuming 100 % efficiency.",
+          "answer": "Ip = 3 ÷ 240 = **0.0125 A**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Like poles repel; unlike poles attract.",
+        "Soft iron is used for temporary magnets and cores; steel for permanent magnets.",
+        "Electromagnet strength rises with turns, current and an iron core.",
+        "Induced e.m.f. needs a changing field or cutting of field lines.",
+        "Vs/Vp = Ns/Np.",
+        "VpIp = VsIs for an ideal transformer."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Test for a magnet",
+          "back": "Repulsion"
+        },
+        {
+          "front": "Soft iron use",
+          "back": "Electromagnets and transformer cores"
+        },
+        {
+          "front": "Transformer works with",
+          "back": "Alternating current only"
+        },
+        {
+          "front": "Step-up transformer",
+          "back": "More turns on the secondary"
+        },
+        {
+          "front": "Ideal transformer power",
+          "back": "Power in = power out"
+        },
+        {
+          "front": "Reason for high voltage transmission",
+          "back": "Low current, less energy loss"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Field lines outside a magnet go from",
+          "choices": [
+            {
+              "id": "a",
+              "label": "north to south"
+            },
+            {
+              "id": "b",
+              "label": "south to north",
+              "whyWrong": "Reversed."
+            },
+            {
+              "id": "c",
+              "label": "north to north",
+              "whyWrong": "They never join like poles."
+            }
+          ],
+          "answer": "a",
+          "hint": "Convention.",
+          "steps": [
+            "N to S outside."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Vp = 12 V, Np = 60, Ns = 300. Find Vs in volts.",
+          "answer": "60",
+          "hint": "Vs = Vp Ns/Np.",
+          "steps": [
+            "12 × 300/60 = 60 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which does NOT strengthen an electromagnet?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Adding a soft iron core",
+              "whyWrong": "It strengthens."
+            },
+            {
+              "id": "b",
+              "label": "Reducing the number of turns"
+            },
+            {
+              "id": "c",
+              "label": "Increasing the current",
+              "whyWrong": "It strengthens."
+            }
+          ],
+          "answer": "b",
+          "hint": "Opposite of strengthening.",
+          "steps": [
+            "Fewer turns weaken it."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Transformer 100 % efficient: Vs = 24 V, Is = 2 A, Vp = 240 V. Find Ip in amperes.",
+          "answer": "0.2",
+          "hint": "Power balance.",
+          "steps": [
+            "48 W ÷ 240 = 0.2 A."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Input power 250 W and output power 200 W. Find the efficiency in %.",
+          "answer": "80",
+          "hint": "Out ÷ in.",
+          "steps": [
+            "200 ÷ 250 × 100 = 80 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

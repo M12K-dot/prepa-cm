@@ -1,0 +1,459 @@
+{
+  "slug": "gce-o-chem-mole",
+  "locale": "en",
+  "topicCode": "GO.CHEM.MOLE",
+  "title": "The mole: masses, gas volumes and concentrations",
+  "subject": "CHI",
+  "exams": [
+    "GCE_O"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Stoichiometry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculate relative formula masses and convert between mass and amount of substance (moles)",
+    "Use the molar volume of a gas (24 dm³ at room temperature and pressure) in calculations",
+    "Use balanced equations to calculate reacting masses, gas volumes and concentrations of solutions"
+  ],
+  "competences": [
+    "Apply the relationship n = m / M and c = n / V in multi-step problems",
+    "Read mole ratios from a balanced chemical equation"
+  ],
+  "prerequisites": [
+    "GO.CHEM.ATOMS",
+    "GO.CHEM.BONDING"
+  ],
+  "syllabusRefs": [
+    "GCE-O.CHEM.MOL.1",
+    "GCE-O.CHEM.MOL.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-subject-report-2023"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Limestone from the quarries near Figuil, in the North Region, is heated to make lime for cement and for treating acidic soils. An engineer must know how much lime a given mass of limestone will produce, and how much carbon dioxide will escape. Atoms are far too small to count one by one, so chemists count them in packets called **moles**.\n\nThe mole links the mass you weigh on a balance to the number of particles that react. With it, every balanced equation becomes a recipe you can scale up or down."
+    },
+    {
+      "type": "explain",
+      "title": "Relative masses and the mole",
+      "md": "The **relative atomic mass** Ar of an element compares the mass of its atom with 1/12 of the mass of a carbon-12 atom. Useful values: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32, Cl = 35.5, Ca = 40, Fe = 56.\n\nThe **relative formula mass** Mr is the sum of the Ar of all the atoms in the formula. For CaCO₃: 40 + 12 + 3 × 16 = 100.\n\nOne **mole** is the amount of substance containing 6.02 × 10²³ particles (the **Avogadro constant**). The mass of one mole, the **molar mass** M, is Mr expressed in grams per mole: M(CaCO₃) = 100 g/mol.",
+      "simpler": "A mole is a chemist's \"dozen\", but a giant one: 6.02 × 10²³ particles. One mole of a substance weighs its Mr in grams.",
+      "more": "Because one mole of every substance contains the same number of particles, the coefficients in a balanced equation give the ratio of moles that react, not the ratio of masses."
+    },
+    {
+      "type": "lab",
+      "title": "Moles: n = m / M",
+      "md": "The number of moles n is the mass m divided by the molar mass M. Change m and M and watch n.",
+      "params": [
+        {
+          "name": "m",
+          "label": "mass m (g)",
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "value": 18
+        },
+        {
+          "name": "M",
+          "label": "molar mass M (g/mol)",
+          "min": 1,
+          "max": 300,
+          "step": 1,
+          "value": 18
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 200,
+        "yMin": 0,
+        "yMax": 20,
+        "xLabel": "m (g)",
+        "yLabel": "n (mol)",
+        "curves": [
+          {
+            "expr": "x/M",
+            "label": "n = m / M"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "n = m / M",
+          "expr": "m/M",
+          "unit": "mol",
+          "digits": 3
+        }
+      ],
+      "caption": "For water (M = 18), 18 g is exactly 1 mole."
+    },
+    {
+      "type": "definition",
+      "term": "Mole",
+      "md": "The **mole** (symbol mol) is the amount of substance that contains 6.02 × 10²³ particles (atoms, molecules or ions). This number is the **Avogadro constant**."
+    },
+    {
+      "type": "formula",
+      "label": "Mass and moles",
+      "expr": "n = m / M",
+      "md": "n = amount in mol, m = mass in g, M = molar mass in g/mol. Also: number of particles = n × 6.02 × 10²³."
+    },
+    {
+      "type": "formula",
+      "label": "Gas volume and concentration",
+      "expr": "V(gas) = n × 24 dm³ at r.t.p. ; c = n / V(solution)",
+      "md": "One mole of any gas occupies 24 dm³ (24 000 cm³) at room temperature and pressure. Concentration c is in mol/dm³, with the volume of solution in dm³ (1 dm³ = 1 000 cm³)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Mole ratio from an equation",
+      "md": "In a balanced equation, the coefficients give the ratio of the **amounts in moles** of reactants and products. Example: CaCO₃ → CaO + CO₂ means 1 mol of CaCO₃ gives 1 mol of CaO and 1 mol of CO₂."
+    },
+    {
+      "type": "explain",
+      "title": "Reading an equation as a recipe",
+      "md": "Take Mg + 2HCl → MgCl₂ + H₂. It reads: 1 mol of magnesium reacts with 2 mol of hydrogen chloride to give 1 mol of magnesium chloride and 1 mol of hydrogen.\n\nThe ratio is in **moles**, not in grams: 24 g of magnesium (1 mol) reacts with 73 g of HCl (2 × 36.5 g), not with \"2 g\" of anything. So the route of every calculation is always the same: **quantity given → moles → mole ratio → moles → quantity asked**.",
+      "simpler": "A recipe says \"1 cup of rice for 2 cups of water\". An equation says \"1 mole of this for 2 moles of that\". Always count in moles before using the recipe."
+    },
+    {
+      "type": "method",
+      "title": "Reacting-mass calculations in four steps",
+      "steps": [
+        "Write the balanced equation.",
+        "Convert the given quantity into moles (n = m/M, n = V/24 or n = c × V).",
+        "Use the mole ratio from the equation to find the moles of the required substance.",
+        "Convert these moles into the quantity asked (mass, volume or concentration) and give the unit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Moles in a mass of limestone",
+      "statement": "How many moles are there in 50 g of calcium carbonate, CaCO₃?",
+      "steps": [
+        "Mr(CaCO₃) = 40 + 12 + 3 × 16 = 100, so M = 100 g/mol.",
+        "n = m / M = 50 / 100 = 0.5 mol."
+      ],
+      "result": "50 g of CaCO₃ is 0.5 mol."
+    },
+    {
+      "type": "example",
+      "title": "Heating limestone",
+      "statement": "200 g of calcium carbonate is heated strongly: CaCO₃ → CaO + CO₂. Calculate the mass of calcium oxide formed and the volume of carbon dioxide released at r.t.p.",
+      "steps": [
+        "n(CaCO₃) = 200 / 100 = 2 mol.",
+        "Mole ratio 1 : 1 : 1, so n(CaO) = 2 mol and n(CO₂) = 2 mol.",
+        "M(CaO) = 40 + 16 = 56 g/mol, so m(CaO) = 2 × 56 = 112 g.",
+        "V(CO₂) = 2 × 24 = 48 dm³.",
+        "Check: mass is conserved, 112 g + 2 × 44 g = 112 + 88 = 200 g ✓."
+      ],
+      "result": "112 g of calcium oxide and 48 dm³ of carbon dioxide."
+    },
+    {
+      "type": "example",
+      "title": "Concentration of a solution",
+      "statement": "4.0 g of sodium hydroxide, NaOH, is dissolved in water to make 250 cm³ of solution. Calculate its concentration in mol/dm³.",
+      "steps": [
+        "M(NaOH) = 23 + 16 + 1 = 40 g/mol, so n = 4.0 / 40 = 0.1 mol.",
+        "V = 250 cm³ = 0.25 dm³.",
+        "c = n / V = 0.1 / 0.25 = 0.4 mol/dm³."
+      ],
+      "result": "The concentration is 0.4 mol/dm³.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "How many particles are there in one mole of a substance?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "6.02 × 10²³"
+          },
+          {
+            "id": "b",
+            "label": "24",
+            "whyWrong": "24 dm³ is the volume of one mole of gas at r.t.p., not a number of particles."
+          },
+          {
+            "id": "c",
+            "label": "12",
+            "whyWrong": "12 is the relative atomic mass of carbon."
+          }
+        ],
+        "answer": "a",
+        "hint": "This is the Avogadro constant.",
+        "steps": [
+          "One mole always contains 6.02 × 10²³ particles."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: at room temperature and pressure, 1 mol of hydrogen and 1 mol of carbon dioxide occupy the same volume.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "The molar volume does not depend on the gas.",
+        "steps": [
+          "One mole of any gas occupies 24 dm³ at r.t.p., whatever its molar mass."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calculate the relative formula mass of water, H₂O. (H = 1, O = 16)",
+        "answer": "18",
+        "hint": "Two hydrogen atoms and one oxygen atom.",
+        "steps": [
+          "2 × 1 + 16 = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many moles are there in 11 g of carbon dioxide, CO₂? (C = 12, O = 16)",
+        "answer": "0.25",
+        "tolerance": 0.01,
+        "hint": "Find M(CO₂) first.",
+        "steps": [
+          "M(CO₂) = 12 + 2 × 16 = 44 g/mol.",
+          "n = 11 / 44 = 0.25 mol."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mr of Ca(OH)₂ = 40 + 16 + 1 = 57.",
+      "why": "The subscript 2 after the bracket multiplies everything inside the bracket: there are 2 oxygen atoms and 2 hydrogen atoms.",
+      "right": "Mr of Ca(OH)₂ = 40 + 2 × (16 + 1) = 74."
+    },
+    {
+      "type": "mistake",
+      "wrong": "0.1 mol dissolved in 250 cm³ gives c = 0.1 / 250 = 0.0004 mol/dm³.",
+      "why": "Concentration in mol/dm³ requires the volume in dm³. 250 cm³ must first be converted: 250 ÷ 1 000 = 0.25 dm³.",
+      "right": "c = 0.1 / 0.25 = 0.4 mol/dm³."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "4.8 g of magnesium reacts with excess hydrochloric acid: Mg + 2HCl → MgCl₂ + H₂. Calculate the volume of hydrogen produced at r.t.p., in dm³. (Mg = 24)",
+        "answer": "4.8",
+        "tolerance": 0.01,
+        "hint": "Moles of Mg, then mole ratio Mg : H₂ = 1 : 1.",
+        "steps": [
+          "n(Mg) = 4.8 / 24 = 0.2 mol.",
+          "n(H₂) = 0.2 mol.",
+          "V = 0.2 × 24 = 4.8 dm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each compound with its relative formula mass. (H = 1, C = 12, O = 16, Na = 23, S = 32, Cl = 35.5, Ca = 40)",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "NaCl"
+            },
+            {
+              "id": "2",
+              "label": "CaCO₃"
+            },
+            {
+              "id": "3",
+              "label": "H₂SO₄"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "98"
+            },
+            {
+              "id": "b",
+              "label": "58.5"
+            },
+            {
+              "id": "c",
+              "label": "100"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+        "hint": "Add the relative atomic masses of all the atoms.",
+        "steps": [
+          "NaCl: 23 + 35.5 = 58.5.",
+          "CaCO₃: 40 + 12 + 48 = 100.",
+          "H₂SO₄: 2 + 32 + 64 = 98."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "One mole contains 6.02 × 10²³ particles; its mass in grams equals Mr.",
+        "n = m / M; number of particles = n × 6.02 × 10²³.",
+        "For gases at r.t.p.: V = n × 24 dm³.",
+        "For solutions: c = n / V with V in dm³ (divide cm³ by 1 000).",
+        "Balanced equations give mole ratios: convert to moles, apply the ratio, convert back."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Avogadro constant",
+          "back": "6.02 × 10²³ particles per mole"
+        },
+        {
+          "front": "Molar volume of a gas at r.t.p.",
+          "back": "24 dm³ (24 000 cm³)"
+        },
+        {
+          "front": "Formula linking mass and moles",
+          "back": "n = m / M"
+        },
+        {
+          "front": "Formula for concentration",
+          "back": "c = n / V, with V in dm³"
+        },
+        {
+          "front": "Mr of CaCO₃",
+          "back": "40 + 12 + 3 × 16 = 100"
+        },
+        {
+          "front": "Convert 500 cm³ to dm³",
+          "back": "0.5 dm³"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "What is the mass, in g, of 2 mol of sodium hydroxide, NaOH? (Na = 23, O = 16, H = 1)",
+          "answer": "80",
+          "hint": "m = n × M.",
+          "steps": [
+            "M(NaOH) = 40 g/mol.",
+            "m = 2 × 40 = 80 g."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "How many molecules are there in 0.5 mol of water?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3.01 × 10²³"
+            },
+            {
+              "id": "b",
+              "label": "6.02 × 10²³",
+              "whyWrong": "That is the number in 1 mol, not 0.5 mol."
+            },
+            {
+              "id": "c",
+              "label": "9",
+              "whyWrong": "9 g is the mass of 0.5 mol of water, not a number of molecules."
+            }
+          ],
+          "answer": "a",
+          "hint": "Number of particles = n × 6.02 × 10²³.",
+          "steps": [
+            "0.5 × 6.02 × 10²³ = 3.01 × 10²³ molecules."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "5.85 g of sodium chloride is dissolved to make 500 cm³ of solution. Calculate the concentration in mol/dm³. (Na = 23, Cl = 35.5)",
+          "answer": "0.2",
+          "tolerance": 0.01,
+          "hint": "Moles first, then divide by the volume in dm³.",
+          "steps": [
+            "M(NaCl) = 58.5 g/mol, n = 5.85 / 58.5 = 0.1 mol.",
+            "V = 0.5 dm³.",
+            "c = 0.1 / 0.5 = 0.2 mol/dm³."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "10 g of calcium carbonate reacts with excess hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Calculate the volume of CO₂ produced at r.t.p., in dm³.",
+          "answer": "2.4",
+          "tolerance": 0.01,
+          "hint": "1 mol of CaCO₃ gives 1 mol of CO₂.",
+          "steps": [
+            "n(CaCO₃) = 10 / 100 = 0.1 mol.",
+            "n(CO₂) = 0.1 mol.",
+            "V = 0.1 × 24 = 2.4 dm³."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "In a blast furnace, iron(III) oxide is reduced: Fe₂O₃ + 3CO → 2Fe + 3CO₂. What mass of iron, in g, is obtained from 80 g of Fe₂O₃? (Fe = 56, O = 16)",
+          "answer": "56",
+          "hint": "1 mol of Fe₂O₃ gives 2 mol of Fe.",
+          "steps": [
+            "M(Fe₂O₃) = 2 × 56 + 3 × 16 = 160 g/mol.",
+            "n(Fe₂O₃) = 80 / 160 = 0.5 mol.",
+            "n(Fe) = 2 × 0.5 = 1 mol.",
+            "m(Fe) = 1 × 56 = 56 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

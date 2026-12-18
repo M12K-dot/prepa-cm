@@ -1,0 +1,436 @@
+{
+  "slug": "gce-a-eco-elasticities",
+  "locale": "en",
+  "topicCode": "GA.ECO.ELASTICITY",
+  "title": "Price, income and cross elasticities",
+  "subject": "ECO",
+  "exams": [
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Demand and supply",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculate and interpret price elasticity of demand, income elasticity, cross elasticity and price elasticity of supply",
+    "Explain the relationship between price elasticity of demand and total revenue",
+    "Identify the determinants of elasticity and use elasticity to classify goods"
+  ],
+  "competences": [
+    "Compute percentage changes correctly from data in FCFA",
+    "Use the sign and size of an elasticity to advise a seller or the government"
+  ],
+  "prerequisites": [
+    "GA.ECO.SCARCITY"
+  ],
+  "syllabusRefs": [
+    "GCE-A.ECO.MIC.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A rice wholesaler at the Mokolo market in Yaoundé raises the price of a 50 kg bag from 20 000 to 22 000 FCFA. Will she sell so many fewer bags that her takings fall, or will customers keep buying because rice is a staple? A trader in Bamenda notices that when the price of kerosene goes up, more households buy cooking gas.\n\n**Elasticity** measures how strongly one variable responds to a change in another. It helps firms set prices and helps the government predict the effects of taxes."
+    },
+    {
+      "type": "explain",
+      "title": "Price elasticity of demand (PED)",
+      "md": "PED measures the responsiveness of quantity demanded to a change in the good's own price:\nPED = % change in quantity demanded ÷ % change in price.\n\nBecause demand curves slope downwards, PED is negative; economists often discuss its absolute value.\n- |PED| > 1: **elastic** demand (quantity changes proportionally more than price);\n- |PED| < 1: **inelastic** demand;\n- |PED| = 1: unit elasticity;\n- PED = 0: perfectly inelastic (vertical demand curve).",
+      "simpler": "Elastic means \"customers react a lot\" to a price change; inelastic means \"customers keep buying almost the same amount\".",
+      "more": "Main determinants: availability of close substitutes (more substitutes, more elastic), whether the good is a necessity, the share of income spent on it, habit or addiction, and time (demand becomes more elastic in the long run as people find alternatives)."
+    },
+    {
+      "type": "lab",
+      "title": "Price elasticity of demand",
+      "md": "Elasticity E = (% change in quantity) / (% change in price). If |E| > 1 demand is elastic, if |E| < 1 it is inelastic.",
+      "params": [
+        {
+          "name": "dQ",
+          "label": "% change in quantity",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "value": -20
+        },
+        {
+          "name": "dP",
+          "label": "% change in price",
+          "min": -50,
+          "max": 50,
+          "step": 1,
+          "value": 10
+        }
+      ],
+      "outputs": [
+        {
+          "label": "E = %dQ / %dP",
+          "expr": "dQ/dP",
+          "digits": 2
+        },
+        {
+          "label": "size |E|",
+          "expr": "abs(dQ/dP)",
+          "digits": 2
+        }
+      ],
+      "caption": "Demand usually falls when price rises, so E is normally negative."
+    },
+    {
+      "type": "formula",
+      "label": "The four elasticities",
+      "expr": "PED = %ΔQd / %ΔP ; YED = %ΔQd / %ΔY ; XED = %ΔQd(A) / %ΔP(B) ; PES = %ΔQs / %ΔP",
+      "md": "Percentage change = (new value − original value) ÷ original value × 100. Y is income; A and B are two different goods."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "PED and total revenue",
+      "md": "Total revenue TR = P × Q.\n- If demand is **inelastic**, a price rise increases TR and a price cut reduces it.\n- If demand is **elastic**, a price cut increases TR and a price rise reduces it.\n- At unit elasticity, TR does not change."
+    },
+    {
+      "type": "explain",
+      "title": "Income and cross elasticities: classifying goods",
+      "md": "**Income elasticity (YED)** shows how demand responds to income:\n- YED > 0: **normal** good; YED > 1: luxury (income-elastic), such as restaurant meals or air travel;\n- YED < 0: **inferior** good: people buy less of it as they become richer, replacing it with preferred goods.\n\n**Cross elasticity (XED)** links the demand for good A with the price of good B:\n- XED > 0: **substitutes** (kerosene and cooking gas);\n- XED < 0: **complements** (motorbikes and petrol);\n- XED close to 0: unrelated goods.",
+      "simpler": "Look at the sign first: it tells you the type of good. Then look at the size: it tells you how strong the link is.",
+      "more": "**Price elasticity of supply (PES)** is usually positive. Supply is more elastic when firms have spare capacity, stocks, or more time to adjust. Fresh tomatoes have inelastic supply in the very short run because a harvest cannot be increased overnight."
+    },
+    {
+      "type": "method",
+      "title": "Calculating an elasticity",
+      "steps": [
+        "Identify which variable responds (numerator) and which causes the change (denominator).",
+        "Compute each percentage change from the original values, keeping the sign.",
+        "Divide the two percentage changes.",
+        "Interpret: sign (type of relationship) and size (more or less than 1)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Rice at Mokolo market",
+      "statement": "The price of a 50 kg bag of rice rises from 20 000 to 22 000 FCFA, and weekly sales fall from 500 to 475 bags. Calculate PED and the change in total revenue.",
+      "steps": [
+        "%ΔP = (22 000 − 20 000)/20 000 × 100 = +10 %.",
+        "%ΔQ = (475 − 500)/500 × 100 = −5 %.",
+        "PED = −5 / 10 = −0.5: inelastic.",
+        "TR before: 20 000 × 500 = 10 000 000 FCFA; TR after: 22 000 × 475 = 10 450 000 FCFA."
+      ],
+      "result": "PED = −0.5; total revenue rises by 450 000 FCFA, as expected for inelastic demand."
+    },
+    {
+      "type": "example",
+      "title": "Kerosene and cooking gas",
+      "statement": "The price of kerosene rises by 25 % and the quantity of cooking gas demanded rises by 10 %. Calculate the XED and interpret it.",
+      "steps": [
+        "XED = %ΔQd(gas) / %ΔP(kerosene) = 10 / 25 = +0.4.",
+        "Positive sign: the goods are substitutes.",
+        "Size below 1: the substitution effect is fairly weak."
+      ],
+      "result": "XED = +0.4: weak substitutes."
+    },
+    {
+      "type": "example",
+      "title": "Income elasticity",
+      "statement": "A household's monthly income rises from 150 000 to 180 000 FCFA. Its purchases of beef rise from 4 kg to 5.2 kg; its purchases of a cheap staple fall from 20 kg to 18 kg. Calculate both YEDs.",
+      "steps": [
+        "%ΔY = 30 000/150 000 × 100 = +20 %.",
+        "Beef: %ΔQ = 1.2/4 × 100 = +30 %; YED = 30/20 = +1.5 (normal, luxury).",
+        "Staple: %ΔQ = −2/20 × 100 = −10 %; YED = −10/20 = −0.5 (inferior)."
+      ],
+      "result": "Beef YED = +1.5 (income-elastic normal good); staple YED = −0.5 (inferior good).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The PED of a good is −0.3. Demand for this good is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "price-inelastic"
+          },
+          {
+            "id": "b",
+            "label": "price-elastic",
+            "whyWrong": "Elastic demand requires |PED| > 1."
+          },
+          {
+            "id": "c",
+            "label": "perfectly inelastic",
+            "whyWrong": "Perfectly inelastic means PED = 0 exactly."
+          }
+        ],
+        "answer": "a",
+        "hint": "Compare |PED| with 1.",
+        "steps": [
+          "|−0.3| = 0.3 < 1, so demand is inelastic."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: if demand is price-elastic, a reduction in price increases total revenue.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Which changes proportionally more: price or quantity?",
+        "steps": [
+          "With elastic demand, the percentage rise in quantity exceeds the percentage fall in price, so P × Q increases."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A baker in Buea raises the price of a loaf from 500 to 600 FCFA, and daily sales fall from 1 000 to 900 loaves. Calculate the PED.",
+        "answer": "-0.5",
+        "tolerance": 0.01,
+        "hint": "%ΔQ = −10 %, %ΔP = +20 %.",
+        "steps": [
+          "%ΔP = 100/500 × 100 = +20 %.",
+          "%ΔQ = −100/1 000 × 100 = −10 %.",
+          "PED = −10/20 = −0.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The cross elasticity of demand between two goods is −0.8. The goods are:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "complements"
+          },
+          {
+            "id": "b",
+            "label": "substitutes",
+            "whyWrong": "Substitutes have a positive XED."
+          },
+          {
+            "id": "c",
+            "label": "inferior goods",
+            "whyWrong": "Inferior goods are identified by a negative income elasticity, not XED."
+          }
+        ],
+        "answer": "a",
+        "hint": "A rise in the price of one reduces demand for the other.",
+        "steps": [
+          "Negative XED: when B becomes dearer, less A is bought, as with goods used together."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "A price rise from 400 to 500 FCFA is a 20 % increase, since 100 ÷ 500 = 0.2.",
+      "why": "Percentage changes are calculated on the original value, not the new one.",
+      "right": "100 ÷ 400 × 100 = 25 % increase."
+    },
+    {
+      "type": "mistake",
+      "wrong": "PED = %ΔP ÷ %ΔQd.",
+      "why": "The responding variable (quantity) is always on top, the cause (price) underneath. Inverting gives a very different value.",
+      "right": "PED = %ΔQd ÷ %ΔP."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "When monthly income rises from 200 000 to 250 000 FCFA, a family's restaurant meals rise from 40 to 54 per year. Calculate the YED.",
+        "answer": "1.4",
+        "tolerance": 0.01,
+        "hint": "%ΔY = 25 %, %ΔQ = 35 %.",
+        "steps": [
+          "%ΔY = 50 000/200 000 × 100 = 25 %.",
+          "%ΔQ = 14/40 × 100 = 35 %.",
+          "YED = 35/25 = 1.4 (income-elastic normal good)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A shop sells 200 phone cases a week at 1 000 FCFA each. PED = −2. If it cuts the price by 5 %, what will its new weekly revenue be, in FCFA?",
+        "answer": "209000",
+        "tolerance": 0.01,
+        "hint": "%ΔQ = PED × %ΔP.",
+        "steps": [
+          "%ΔQ = −2 × (−5 %) = +10 %, so Q = 220.",
+          "New price = 950 FCFA.",
+          "TR = 950 × 220 = 209 000 FCFA (up from 200 000 FCFA)."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Elasticity = % change in the responding variable ÷ % change in the cause, using original values.",
+        "PED is negative; |PED| > 1 elastic, < 1 inelastic.",
+        "Inelastic demand: price rise raises revenue; elastic demand: price cut raises revenue.",
+        "YED > 0 normal (> 1 luxury), YED < 0 inferior.",
+        "XED > 0 substitutes, XED < 0 complements.",
+        "PES depends on spare capacity, stocks and time."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formula for PED",
+          "back": "% change in quantity demanded ÷ % change in price"
+        },
+        {
+          "front": "Inelastic demand",
+          "back": "|PED| < 1: quantity changes proportionally less than price"
+        },
+        {
+          "front": "Sign of XED for substitutes",
+          "back": "Positive"
+        },
+        {
+          "front": "Sign of YED for an inferior good",
+          "back": "Negative"
+        },
+        {
+          "front": "Price rise with inelastic demand",
+          "back": "Total revenue increases"
+        },
+        {
+          "front": "Shape of a perfectly inelastic demand curve",
+          "back": "Vertical (PED = 0)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "What does a perfectly inelastic demand curve look like?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A vertical line"
+            },
+            {
+              "id": "b",
+              "label": "A horizontal line",
+              "whyWrong": "A horizontal demand curve is perfectly elastic."
+            },
+            {
+              "id": "c",
+              "label": "A downward-sloping straight line through the origin",
+              "whyWrong": "Quantity would still change with price."
+            }
+          ],
+          "answer": "a",
+          "hint": "Quantity does not change at all when the price changes.",
+          "steps": [
+            "PED = 0: the same quantity at every price, so the curve is vertical."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "The price of tomatoes rises by 10 % and the quantity supplied rises by 4 %. Calculate the PES.",
+          "answer": "0.4",
+          "tolerance": 0.01,
+          "hint": "PES = %ΔQs / %ΔP.",
+          "steps": [
+            "PES = 4/10 = 0.4 (inelastic supply)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "PED for a good is −1.5. Its price rises by 8 %. By what percentage does the quantity demanded change? (Give a signed number.)",
+          "answer": "-12",
+          "tolerance": 0.01,
+          "hint": "%ΔQ = PED × %ΔP.",
+          "steps": [
+            "%ΔQ = −1.5 × 8 = −12 %."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which value of income elasticity indicates an inferior good?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "−0.6"
+            },
+            {
+              "id": "b",
+              "label": "+0.6",
+              "whyWrong": "A positive YED indicates a normal good."
+            },
+            {
+              "id": "c",
+              "label": "+1.8",
+              "whyWrong": "This indicates an income-elastic normal (luxury) good."
+            }
+          ],
+          "answer": "a",
+          "hint": "Demand falls as income rises.",
+          "steps": [
+            "An inferior good has YED < 0."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "The XED between cooking gas and kerosene is +0.5. A depot sells 2 000 gas bottles a month. If the price of kerosene rises by 30 %, how many gas bottles a month should it expect to sell?",
+          "answer": "2300",
+          "tolerance": 0.01,
+          "hint": "%ΔQ(gas) = XED × %ΔP(kerosene).",
+          "steps": [
+            "%ΔQ = 0.5 × 30 = +15 %.",
+            "2 000 × 1.15 = 2 300 bottles."
+          ]
+        }
+      ]
+    }
+  ]
+}

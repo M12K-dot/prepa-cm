@@ -1,0 +1,390 @@
+{
+  "slug": "premiere-math-rotations-isometries-plan",
+  "locale": "fr",
+  "topicCode": "FM.ROTATIONS",
+  "title": "Rotations et isométries du plan",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E",
+    "CL_2NDE"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Géométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Définir une rotation et calculer l'image d'un point",
+    "Connaître les isométries du plan et leurs propriétés",
+    "Reconnaître la composée de deux symétries axiales"
+  ],
+  "competences": [
+    "Déterminer et utiliser une rotation ou une isométrie pour résoudre un problème de géométrie"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.MATH.ROTATIONS"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une aiguille de montre, une roue de vélo, les pales d'un ventilateur : ces objets tournent autour d'un point sans se déformer. Les distances restent les mêmes. Les transformations qui conservent les distances s'appellent des **isométries** ; la **rotation** en est l'exemple le plus courant."
+    },
+    {
+      "type": "definition",
+      "term": "Rotation",
+      "md": "Soit O un point et θ un angle orienté. La **rotation de centre O et d'angle θ** associe à tout point M le point M′ tel que **OM′ = OM** et **(OM⃗ ; OM′⃗) = θ [2π]**. Le centre O est invariant."
+    },
+    {
+      "type": "formula",
+      "label": "Coordonnées de l'image (centre O)",
+      "expr": "x′ = x cos θ − y sin θ ; y′ = x sin θ + y cos θ",
+      "md": "Dans un repère orthonormé direct, pour la rotation de centre O(0 ; 0) et d'angle θ."
+    },
+    {
+      "type": "definition",
+      "term": "Isométrie",
+      "md": "Une **isométrie** est une transformation du plan qui **conserve les distances** : A′B′ = AB pour tous A, B. Elle conserve aussi l'alignement, les angles géométriques, les aires et le milieu."
+    },
+    {
+      "type": "explain",
+      "title": "Les isométries du plan",
+      "md": "- **Translation** de vecteur u⃗ ;\n- **Rotation** de centre O et d'angle θ (la symétrie centrale est la rotation d'angle π) ;\n- **Symétrie orthogonale** (axiale) d'axe d ;\n- leurs composées.\n\nLes translations et rotations **conservent les angles orientés** (ce sont des **déplacements**) ; la symétrie axiale les **change en leur opposé** (**antidéplacement**).",
+      "simpler": "Retiens : déplacement = conserve l'orientation ; antidéplacement = renverse l'orientation."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Composée de deux symétries axiales",
+      "md": "- Si les axes d et d′ sont **sécants en O** et font un angle α, la composée s_d′ ∘ s_d est la **rotation de centre O et d'angle 2α**.\n- Si d et d′ sont **parallèles**, la composée est une **translation** de vecteur 2 × (vecteur de d vers d′, perpendiculaire aux axes)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Composée de rotations",
+      "md": "La composée de deux rotations de même centre O et d'angles θ et θ′ est la rotation de centre O et d'angle θ + θ′. Sa réciproque est la rotation de même centre et d'angle −θ."
+    },
+    {
+      "type": "example",
+      "title": "Image d'un point",
+      "statement": "Détermine l'image de A(2 ; 0) par la rotation de centre O et d'angle π/2, puis celle de B(3 ; 1) par la rotation d'angle −π/2.",
+      "steps": [
+        "θ = π/2 : cos = 0, sin = 1. x′ = 2 × 0 − 0 × 1 = 0 ; y′ = 2 × 1 + 0 = 2. A′(0 ; 2).",
+        "θ = −π/2 : cos = 0, sin = −1. x′ = 3 × 0 − 1 × (−1) = 1 ; y′ = 3 × (−1) + 1 × 0 = −3. B′(1 ; −3)."
+      ],
+      "result": "A′(0 ; 2) et B′(1 ; −3)."
+    },
+    {
+      "type": "example",
+      "title": "Composée de deux symétries",
+      "statement": "Deux droites d et d′ se coupent en O avec un angle de π/6. Quelle est la composée s_d′ ∘ s_d ?",
+      "steps": [
+        "Axes sécants en O avec α = π/6.",
+        "La composée est la rotation de centre O et d'angle 2α = π/3."
+      ],
+      "result": "Rotation de centre O et d'angle π/3."
+    },
+    {
+      "type": "explain",
+      "title": "Reconnaître une transformation sur une figure",
+      "md": "Pour savoir quelle isométrie transforme une figure en une autre : si les deux figures ont la **même orientation** (le tour du polygone se fait dans le même sens), c'est un **déplacement** : translation ou rotation. Si elles sont **en miroir**, c'est un antidéplacement : symétrie axiale ou composée avec une translation. Une translation garde les droites parallèles à leurs images ; pour une rotation, le centre est à égale distance de M et M′ : il se trouve sur la médiatrice de [MM′]."
+    },
+    {
+      "type": "method",
+      "title": "Déterminer l'image d'un point par une rotation",
+      "steps": [
+        "Repérer le centre O et l'angle θ (en radians).",
+        "Si le centre n'est pas O, se ramener à O par translation : x′ − a = (x − a) cos θ − (y − b) sin θ ; y′ − b = (x − a) sin θ + (y − b) cos θ.",
+        "Vérifier OM′ = OM."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La symétrie centrale de centre O est la rotation de centre O et d'angle :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "π"
+          },
+          {
+            "id": "b",
+            "label": "π/2",
+            "whyWrong": "C'est un quart de tour."
+          },
+          {
+            "id": "c",
+            "label": "2π",
+            "whyWrong": "C'est l'identité."
+          }
+        ],
+        "answer": "a",
+        "hint": "Demi-tour.",
+        "steps": [
+          "OM′ = −OM."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : une rotation conserve les distances.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "C'est une isométrie.",
+        "steps": [
+          "A′B′ = AB."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Image de (4 ; 0) par la rotation de centre O d'angle π : abscisse ?",
+        "answer": "-4",
+        "hint": "cos π = −1.",
+        "steps": [
+          "x′ = −4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une rotation d'angle π/3 puis une rotation d'angle π/6, de même centre : angle de la composée en degrés ?",
+        "answer": "90",
+        "hint": "Somme des angles.",
+        "steps": [
+          "π/3 + π/6 = π/2 = 90°."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser qu'une symétrie axiale est un déplacement.",
+      "why": "Elle renverse l'orientation des angles.",
+      "right": "C'est un antidéplacement."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que la composée de deux symétries d'axes sécants avec un angle α est la rotation d'angle α.",
+      "why": "Il faut doubler l'angle.",
+      "right": "Rotation d'angle 2α."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Image de (1 ; 0) par la rotation d'angle π/3 : ordonnée y′ (valeur décimale) ?",
+        "answer": "0.866",
+        "tolerance": 0.01,
+        "hint": "y′ = sin(π/3).",
+        "steps": [
+          "√3/2 ≈ 0,866."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Deux axes parallèles distants de 3 cm : longueur de la translation composée, en cm ?",
+        "answer": "6",
+        "hint": "2 × distance.",
+        "steps": [
+          "6 cm."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une rotation est une isométrie.",
+      "model": "Une rotation de centre O ne change pas la distance au centre (OM′ = OM) et fait tourner tous les points du même angle. Les vecteurs OM et ON tournent ensemble : l'angle qu'ils forment ne change pas, et avec OM′ = OM et ON′ = ON, le triangle OM′N′ est identique au triangle OMN. Donc M′N′ = MN.",
+      "checklist": [
+        "J'ai dit que OM′ = OM",
+        "J'ai dit que l'angle entre OM et ON est conservé",
+        "J'ai conclu que M′N′ = MN (triangles identiques)"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Rotation d'un triangle",
+      "situation": "Dans un repère orthonormé direct, A(1 ; 0), B(3 ; 0), C(3 ; 2). Soit r la rotation de centre O et d'angle π/2.",
+      "tasks": [
+        {
+          "prompt": "Détermine A′ = r(A), B′ = r(B), C′ = r(C).",
+          "points": 3,
+          "answer": "x′ = −y et y′ = x : **A′(0 ; 1)**, **B′(0 ; 3)**, **C′(−2 ; 3)**."
+        },
+        {
+          "prompt": "Vérifie que BC = B′C′.",
+          "points": 1,
+          "answer": "BC = 2 ; B′C′ = √(4 + 0) = **2**."
+        },
+        {
+          "prompt": "Compare les aires des triangles ABC et A′B′C′.",
+          "points": 2,
+          "answer": "Aire ABC = ½ × 2 × 2 = 2 ; aire A′B′C′ = 2 : **elles sont égales** (isométrie)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Rotation (O, θ) : OM′ = OM et angle θ.",
+        "x′ = x cos θ − y sin θ ; y′ = x sin θ + y cos θ.",
+        "Isométrie : conserve les distances (translations, rotations, symétries axiales).",
+        "Symétrie centrale = rotation d'angle π.",
+        "Deux symétries axiales d'axes sécants : rotation d'angle 2α ; axes parallèles : translation."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rotation d'angle π",
+          "back": "Symétrie centrale."
+        },
+        {
+          "front": "Réciproque de r(O, θ)",
+          "back": "r(O, −θ)."
+        },
+        {
+          "front": "Déplacement",
+          "back": "Conserve les angles orientés."
+        },
+        {
+          "front": "Composée de deux symétries d'axes sécants (α)",
+          "back": "Rotation d'angle 2α."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quelle transformation n'est pas un déplacement ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La symétrie axiale"
+            },
+            {
+              "id": "b",
+              "label": "La translation",
+              "whyWrong": "Elle conserve l'orientation."
+            },
+            {
+              "id": "c",
+              "label": "La rotation",
+              "whyWrong": "Elle conserve l'orientation."
+            }
+          ],
+          "answer": "a",
+          "hint": "Elle renverse l'orientation.",
+          "steps": [
+            "Antidéplacement."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Image de (0 ; 2) par la rotation d'angle π/2 : abscisse ?",
+          "answer": "-2",
+          "hint": "x′ = −y.",
+          "steps": [
+            "−2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Rotation d'angle −π/6 composée avec celle d'angle π/2 : angle en degrés ?",
+          "answer": "60",
+          "hint": "Somme.",
+          "steps": [
+            "π/2 − π/6 = π/3 = 60°."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une rotation peut changer l'aire d'une figure.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Isométrie.",
+          "steps": [
+            "Les aires sont conservées."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Deux droites sécantes avec un angle de 25° : angle de la rotation composée en degrés ?",
+          "answer": "50",
+          "hint": "2α.",
+          "steps": [
+            "50°."
+          ]
+        }
+      ]
+    }
+  ]
+}

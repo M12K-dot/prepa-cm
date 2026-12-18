@@ -1,0 +1,402 @@
+{
+  "slug": "bac-pc-gravitation-satellites",
+  "locale": "fr",
+  "topicCode": "FS.PHY.GRAVITATION",
+  "title": "Gravitation et mouvement des satellites",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Mécanique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Appliquer la loi de la gravitation universelle",
+    "Établir la vitesse et la période d'un satellite en orbite circulaire",
+    "Utiliser la troisième loi de Kepler"
+  ],
+  "competences": [
+    "Expliquer le cas du satellite géostationnaire"
+  ],
+  "prerequisites": [
+    "PHY.MECANIQUE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.GRAVITATION"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les antennes paraboliques sur les toits de Douala restent pointées vers la même direction du ciel, jour et nuit. Le satellite visé semble **immobile** : il tourne exactement au rythme de la Terre. À quelle altitude doit-il être ?"
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Gravitation universelle (Newton)",
+      "md": "Deux corps ponctuels (ou à répartition de masse sphérique) de masses m et M, dont les centres sont distants de r, s'attirent avec des forces opposées d'intensité **F = G M m / r²**, dirigées selon la droite des centres.\n\nG = 6,67 × 10⁻¹¹ N·m²·kg⁻²."
+    },
+    {
+      "type": "formula",
+      "label": "Champ de gravitation d'un astre",
+      "expr": "g(h) = G M / (R + h)² = g₀ R² / (R + h)²",
+      "md": "R : rayon de l'astre ; g₀ = GM/R² au sol ; h : altitude. La distance se compte depuis le **centre**."
+    },
+    {
+      "type": "explain",
+      "title": "Orbite circulaire",
+      "md": "Dans le référentiel géocentrique, supposé galiléen, le satellite n'est soumis qu'à la gravitation, dirigée vers le centre : m a = G M m/r² (vers le centre).\n\nL'accélération est donc purement normale : le mouvement est **circulaire uniforme**, avec v²/r = GM/r².",
+      "simpler": "Le satellite tombe en permanence, mais il avance si vite que le sol se dérobe sous lui."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse et période",
+      "expr": "v = √(GM/r) ; T = 2πr/v = 2π √(r³/(GM))",
+      "md": "Ni v ni T ne dépendent de la masse du satellite. r = R + h."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Troisième loi de Kepler",
+      "md": "Pour tous les satellites d'un même astre : **T²/r³ = 4π²/(GM)** (r : rayon de l'orbite circulaire, ou demi-grand axe d'une ellipse)."
+    },
+    {
+      "type": "explain",
+      "title": "Satellite géostationnaire",
+      "md": "Il paraît fixe vu du sol. Il faut :\n\n- une orbite circulaire **dans le plan de l'équateur** ;\n- le même sens de rotation que la Terre ;\n- une période égale au jour sidéral, T ≈ 86 164 s.\n\nOn trouve r ≈ 42 200 km, soit une altitude d'environ **36 000 km**.",
+      "simpler": "Il fait un tour pendant que la Terre fait un tour."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un satellite",
+      "steps": [
+        "Choisir le référentiel (géocentrique) et le système.",
+        "Bilan : la seule force de gravitation.",
+        "Appliquer la deuxième loi de Newton dans la base de Frenet.",
+        "En déduire v constante et v = √(GM/r).",
+        "Calculer T = 2πr/v et vérifier les unités (r en mètres)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Masse de la Terre",
+      "statement": "La Lune décrit une orbite quasi circulaire de rayon r = 3,84 × 10⁸ m en T = 27,3 jours. Estime la masse de la Terre.",
+      "steps": [
+        "T = 27,3 × 86 400 = 2,36 × 10⁶ s.",
+        "M = 4π²r³/(GT²).",
+        "r³ = 5,66 × 10²⁵ ; T² = 5,56 × 10¹²."
+      ],
+      "result": "M ≈ 6,0 × 10²⁴ kg."
+    },
+    {
+      "type": "example",
+      "title": "Satellite en orbite basse",
+      "statement": "Altitude h = 400 km, R = 6 380 km, GM = 3,98 × 10¹⁴ m³/s². Calcule v et T.",
+      "steps": [
+        "r = 6,78 × 10⁶ m.",
+        "v = √(3,98 × 10¹⁴ / 6,78 × 10⁶) = 7,66 × 10³ m/s.",
+        "T = 2πr/v = 5,56 × 10³ s."
+      ],
+      "result": "v ≈ 7,7 km/s ; T ≈ 93 min."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Si la distance entre deux corps double, la force gravitationnelle est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "divisée par 4"
+          },
+          {
+            "id": "b",
+            "label": "divisée par 2",
+            "whyWrong": "La loi est en 1/r²."
+          },
+          {
+            "id": "c",
+            "label": "multipliée par 2",
+            "whyWrong": "Elle diminue avec la distance."
+          }
+        ],
+        "answer": "a",
+        "hint": "1/r².",
+        "steps": [
+          "(1/2)² = 1/4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "g₀ = 9,8 m/s². Que vaut g à une altitude h = R (en m/s²) ?",
+        "answer": "2.45",
+        "hint": "La distance au centre double.",
+        "steps": [
+          "9,8/4 = 2,45."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "GM = 4,0 × 10¹⁴ SI et r = 1,0 × 10⁷ m. v en m/s ?",
+        "tolerance": 0.01,
+        "answer": "6325",
+        "hint": "√(GM/r).",
+        "steps": [
+          "√(4,0 × 10⁷) ≈ 6 325 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Deux satellites : r₂ = 4 r₁. Combien vaut T₂/T₁ ?",
+        "answer": "8",
+        "hint": "Kepler.",
+        "steps": [
+          "(T₂/T₁)² = 4³ = 64, donc 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Deux satellites : r₂ = 4 r₁. Combien vaut v₂/v₁ ?",
+        "answer": "0.5",
+        "hint": "v en 1/√r.",
+        "steps": [
+          "1/√4 = 0,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : un satellite géostationnaire peut rester à la verticale de Yaoundé (latitude 3,9° N).",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Quel est le plan de l'orbite ?",
+        "steps": [
+          "Il est forcément dans le plan équatorial, à la verticale d'un point de l'équateur."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser l'altitude h à la place de r",
+      "why": "La loi fait intervenir la distance au centre de l'astre.",
+      "right": "r = R + h."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire qu'un satellite plus lourd tourne moins vite",
+      "why": "La masse m se simplifie dans l'équation du mouvement.",
+      "right": "v = √(GM/r) ne dépend que de l'astre et du rayon."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi les astronautes flottent alors que la gravité existe encore en orbite.",
+      "model": "À 400 km, g vaut encore près de 8,7 m/s². La station et les astronautes sont en chute libre ensemble, avec la même accélération : aucun appui ne les pousse, d'où l'impression de flotter.",
+      "checklist": [
+        "La gravité n'est pas nulle",
+        "Chute libre",
+        "Même accélération pour tous",
+        "Pas de force de contact"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Satellite géostationnaire",
+      "situation": "GM = 3,98 × 10¹⁴ m³/s², R = 6 380 km, T = 86 164 s.",
+      "tasks": [
+        {
+          "prompt": "Exprimer puis calculer le rayon de l'orbite.",
+          "points": 3,
+          "hint": "r³ = GMT²/(4π²).",
+          "answer": "r³ ≈ 7,48 × 10²² m³, r ≈ 4,22 × 10⁷ m."
+        },
+        {
+          "prompt": "En déduire l'altitude.",
+          "points": 1,
+          "hint": "h = r − R.",
+          "answer": "h ≈ 3,58 × 10⁷ m ≈ 35 800 km."
+        },
+        {
+          "prompt": "Calculer sa vitesse.",
+          "points": 1,
+          "hint": "v = 2πr/T.",
+          "answer": "v ≈ 3,07 × 10³ m/s."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "F = GMm/r².",
+        "g = GM/(R + h)².",
+        "Orbite circulaire : mouvement uniforme.",
+        "v = √(GM/r) ; T = 2π√(r³/GM).",
+        "Kepler : T²/r³ = 4π²/(GM).",
+        "Géostationnaire : équateur, même sens, T = 1 jour sidéral, h ≈ 36 000 km."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Gravitation universelle",
+          "back": "F = GMm/r²"
+        },
+        {
+          "front": "Vitesse orbitale",
+          "back": "v = √(GM/r)"
+        },
+        {
+          "front": "3e loi de Kepler",
+          "back": "T²/r³ = 4π²/(GM)"
+        },
+        {
+          "front": "g à l'altitude h",
+          "back": "g₀R²/(R + h)²"
+        },
+        {
+          "front": "Altitude géostationnaire",
+          "back": "environ 36 000 km"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "À une distance du centre égale à 3R, g vaut g₀ divisé par ?",
+          "answer": "9",
+          "hint": "1/r².",
+          "steps": [
+            "3² = 9."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La vitesse d'un satellite dépend :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "de la masse de l'astre et du rayon de l'orbite"
+            },
+            {
+              "id": "b",
+              "label": "de la masse du satellite",
+              "whyWrong": "Elle se simplifie."
+            },
+            {
+              "id": "c",
+              "label": "de la forme du satellite",
+              "whyWrong": "Hors atmosphère, aucun effet."
+            }
+          ],
+          "answer": "a",
+          "hint": "v = √(GM/r).",
+          "steps": [
+            "Seuls M et r interviennent."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : plus l'orbite est haute, plus la période est longue.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "T en r^(3/2).",
+          "steps": [
+            "T = 2π√(r³/GM) croît avec r."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "r₂ = 9 r₁. T₂/T₁ = ?",
+          "answer": "27",
+          "hint": "9^(3/2).",
+          "steps": [
+            "√729 = 27."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Masses 1000 kg et 1000 kg à 1 m (centres). F = ? × 10⁻⁵ N",
+          "answer": "6.67",
+          "hint": "F = Gm²/r².",
+          "steps": [
+            "6,67 × 10⁻¹¹ × 10⁶ = 6,67 × 10⁻⁵ N."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "slug": "gce-o-acc-stock-valuation",
+  "locale": "en",
+  "topicCode": "GO.COMPTA.STOCK",
+  "title": "Stock valuation: FIFO and weighted average",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Adjustments and final accounts",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Explain why stock is valued and the rule of lower of cost and net realisable value",
+    "Value issues and closing stock by FIFO",
+    "Value issues and closing stock by weighted average",
+    "Compare the effect of the methods on profit"
+  ],
+  "competences": [
+    "Use a stock card correctly",
+    "Link closing stock to cost of goods sold"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.ACC.ADJ.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A shop in Limbe bought sacks of rice in March at 50 000 FCFA and in April at 60 000 FCFA. At the end of the month some sacks remain. Which price counts for the remaining sacks? The answer depends on the **stock valuation method**."
+    },
+    {
+      "type": "definition",
+      "term": "Stock, cost of sales, NRV",
+      "md": "- **Closing stock** is the goods still unsold at the end of the period.\n- **Cost of goods sold** = opening stock + purchases − closing stock.\n- **Net realisable value (NRV)** = expected selling price − costs of selling."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Prudence: lower of cost and NRV",
+      "md": "Stock is valued at the **lower of cost and net realisable value**, item by item. This stops profit from being overstated by stock that will sell for less than it cost."
+    },
+    {
+      "type": "explain",
+      "title": "FIFO (first in, first out)",
+      "md": "Goods are assumed to be sold in the order they were bought: the **oldest** units leave first. Closing stock is therefore made of the **latest** purchases and is valued at the latest prices.",
+      "simpler": "A queue: the first customer served is the first to have arrived."
+    },
+    {
+      "type": "explain",
+      "title": "Weighted average cost (AVCO)",
+      "md": "After each purchase (or for the period), the unit cost is the **total cost of all units available ÷ total number of units**. Issues and closing stock are valued at this average cost."
+    },
+    {
+      "type": "explain",
+      "title": "Effect of rising prices",
+      "md": "When prices rise, FIFO gives a **lower cost of sales**, a **higher closing stock** and a **higher profit** than weighted average. When prices fall the opposite is true. Both methods give the same total cost (cost of sales + closing stock); they only split it differently."
+    },
+    {
+      "type": "method",
+      "title": "Valuing with a stock card",
+      "steps": [
+        "List opening stock and each purchase in date order with units and unit cost.",
+        "Record each issue.",
+        "FIFO: take units from the oldest batch first.",
+        "Weighted average: use total cost ÷ total units.",
+        "Closing stock = units left × cost.",
+        "Check: cost of sales + closing stock = total cost available."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "FIFO and weighted average",
+      "statement": "A shop has 100 units opening stock at 50 FCFA and buys 100 units at 60 FCFA. It sells 120 units at 80 FCFA each. Find cost of sales, closing stock and gross profit by both methods.",
+      "steps": [
+        "Total cost available: 5 000 + 6 000 = 11 000 for 200 units; average cost = 55.",
+        "FIFO: cost of sales = 100 × 50 + 20 × 60 = 6 200; closing stock = 80 × 60 = 4 800.",
+        "Average: cost of sales = 120 × 55 = 6 600; closing stock = 80 × 55 = 4 400.",
+        "Sales = 120 × 80 = 9 600.",
+        "Gross profit: FIFO 9 600 − 6 200 = 3 400; average 9 600 − 6 600 = 3 000."
+      ],
+      "result": "FIFO: cost of sales 6 200, closing stock 4 800, profit 3 400. Average: 6 600, 4 400, 3 000."
+    },
+    {
+      "type": "example",
+      "title": "Lower of cost and NRV",
+      "statement": "40 units cost 500 FCFA each but can now be sold for 450 FCFA each with no selling costs. At what value are they included in closing stock?",
+      "steps": [
+        "Cost = 500; NRV = 450.",
+        "The lower is 450.",
+        "40 × 450 = 18 000."
+      ],
+      "result": "18 000 FCFA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Under FIFO, closing stock consists of",
+        "choices": [
+          {
+            "id": "a",
+            "label": "the most recent purchases"
+          },
+          {
+            "id": "b",
+            "label": "the oldest purchases",
+            "whyWrong": "The oldest are sold first."
+          },
+          {
+            "id": "c",
+            "label": "average purchases",
+            "whyWrong": "That is the weighted-average method."
+          }
+        ],
+        "answer": "a",
+        "hint": "Oldest goods leave first.",
+        "steps": [
+          "The units left are from the latest batches."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: stock is valued at the higher of cost and net realisable value.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Prudence.",
+        "steps": [
+          "It is the lower of the two: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Opening stock 100 units at 50 and purchases of 100 units at 60. Find the weighted average cost per unit.",
+        "answer": "55",
+        "hint": "11 000 ÷ 200.",
+        "steps": [
+          "(5 000 + 6 000) ÷ 200 = 55."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Cost of sales 6 200 FCFA and sales revenue 9 600 FCFA. Find the gross profit in FCFA.",
+        "answer": "3400",
+        "hint": "Sales − cost of sales.",
+        "steps": [
+          "9 600 − 6 200 = 3 400."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Averaging only the unit prices: (50 + 60)/2 = 55 whatever the quantities.",
+      "why": "The average must be weighted by the number of units bought at each price.",
+      "right": "Total cost ÷ total units, e.g. (8 000 + 18 000) ÷ 500 = 52."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Closing stock under FIFO is valued at the earliest prices.",
+      "why": "FIFO sells the oldest units first, so the remaining stock is from the latest purchases.",
+      "right": "Value the units left at the latest prices."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "200 units at 40 FCFA and 300 units at 60 FCFA are available. Find the weighted average cost per unit in FCFA.",
+        "answer": "52",
+        "hint": "Total cost ÷ units.",
+        "steps": [
+          "8 000 + 18 000 = 26 000.",
+          "26 000 ÷ 500 = 52."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Same stock (200 at 40 and 300 at 60). 350 units are sold. Find the FIFO closing stock value in FCFA.",
+        "answer": "9000",
+        "hint": "150 units remain from the latest batch.",
+        "steps": [
+          "FIFO issue: 200 at 40 and 150 at 60.",
+          "Remaining 150 units at 60 = 9 000."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why FIFO shows a higher profit than weighted average when prices are rising.",
+      "model": "FIFO treats the oldest, cheaper units as sold first, so the cost of sales is lower. The expensive recent units stay in closing stock. Lower cost of sales against the same sales revenue gives a higher gross profit. Weighted average mixes old and new prices, so its cost of sales is higher.",
+      "checklist": [
+        "Oldest cheaper units are sold first",
+        "Lower cost of sales",
+        "Same revenue gives higher profit"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A stock card",
+      "situation": "A trader begins with 50 units at 100 FCFA. She buys 50 units at 120 FCFA, sells 60 units, then buys 40 units at 130 FCFA and sells 30 units.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the FIFO closing stock in units.",
+          "answer": "50 + 50 − 60 + 40 − 30 = **50 units**."
+        },
+        {
+          "prompt": "(b) Find the FIFO value of the closing stock.",
+          "answer": "First sale takes 50 at 100 and 10 at 120. Stock then: 40 at 120. Add 40 at 130. Second sale takes 30 at 120. Remaining: 10 at 120 and 40 at 130 = 1 200 + 5 200 = **6 400 FCFA**."
+        },
+        {
+          "prompt": "(c) Check that cost of sales plus closing stock equals the total cost available.",
+          "answer": "Total cost available = 5 000 + 6 000 + 5 200 = 16 200. Cost of sales = 5 000 + 1 200 + 3 600 = 9 800. 9 800 + 6 400 = **16 200**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Cost of sales = opening stock + purchases − closing stock.",
+        "Stock is valued at the lower of cost and NRV.",
+        "FIFO: oldest units sold first; closing stock at latest prices.",
+        "Weighted average: total cost ÷ total units.",
+        "With rising prices FIFO gives the higher profit.",
+        "Cost of sales + closing stock = cost of goods available."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "FIFO",
+          "back": "First in, first out"
+        },
+        {
+          "front": "Weighted average cost",
+          "back": "Total cost ÷ total units"
+        },
+        {
+          "front": "Cost of goods sold",
+          "back": "Opening stock + purchases − closing stock"
+        },
+        {
+          "front": "NRV",
+          "back": "Expected selling price − selling costs"
+        },
+        {
+          "front": "Prudence rule for stock",
+          "back": "Lower of cost and NRV"
+        },
+        {
+          "front": "Rising prices: higher profit under",
+          "back": "FIFO"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Opening stock 4 000, purchases 9 000, closing stock 3 000 (FCFA). Find the cost of goods sold in FCFA.",
+          "answer": "10000",
+          "hint": "Opening + purchases − closing.",
+          "steps": [
+            "4 000 + 9 000 − 3 000 = 10 000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Net realisable value is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "selling price less selling costs"
+            },
+            {
+              "id": "b",
+              "label": "cost price plus profit",
+              "whyWrong": "That is the selling price."
+            },
+            {
+              "id": "c",
+              "label": "the purchase price",
+              "whyWrong": "That is the cost."
+            }
+          ],
+          "answer": "a",
+          "hint": "What you would really get.",
+          "steps": [
+            "NRV = selling price − costs of sale."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "30 units cost 40 FCFA each; NRV is 35 FCFA each. Find the value to include in closing stock in FCFA.",
+          "answer": "1050",
+          "hint": "Lower of cost and NRV.",
+          "steps": [
+            "30 × 35 = 1 050."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "FIFO: 100 units at 20 FCFA then 100 at 30 FCFA. 150 units sold. Find the closing stock value in FCFA.",
+          "answer": "1500",
+          "hint": "50 units left from the later batch.",
+          "steps": [
+            "50 × 30 = 1 500."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "100 units at 20 FCFA and 100 at 30 FCFA, weighted average. 150 units sold. Find the cost of sales in FCFA.",
+          "answer": "3750",
+          "hint": "Average = 25.",
+          "steps": [
+            "Average = 5 000/200 = 25.",
+            "150 × 25 = 3 750."
+          ]
+        }
+      ]
+    }
+  ]
+}

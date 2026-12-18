@@ -1,0 +1,394 @@
+{
+  "slug": "bac-pc-effet-doppler",
+  "locale": "fr",
+  "topicCode": "PF.PHY.DOPPLER",
+  "title": "Effet Doppler",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Ondes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Expliquer le changement de fréquence perçue en cas de mouvement relatif",
+    "Appliquer les formules de l'effet Doppler pour le son",
+    "Utiliser l'effet Doppler pour mesurer une vitesse (radar)"
+  ],
+  "competences": [
+    "Calculer la fréquence perçue ou la vitesse d'une source ou d'un observateur"
+  ],
+  "prerequisites": [
+    "FS.PHY.ONDES"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.DOPPLER"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand une ambulance passe sur le boulevard du 20-Mai à Yaoundé, sa sirène semble plus **aiguë** à l'approche et plus **grave** quand elle s'éloigne. C'est l'**effet Doppler** : la fréquence perçue dépend du mouvement relatif entre la source et l'observateur."
+    },
+    {
+      "type": "definition",
+      "term": "Effet Doppler",
+      "md": "Variation de la fréquence d'une onde perçue par un récepteur lorsque la **source et le récepteur sont en mouvement relatif**. La fréquence perçue augmente quand ils se rapprochent, diminue quand ils s'éloignent."
+    },
+    {
+      "type": "explain",
+      "title": "Explication",
+      "md": "Une source émet une onde de fréquence f et de période T. Si elle avance vers l'observateur, entre deux émissions successives elle s'est rapprochée de v_s T : les crêtes arrivent plus serrées, la longueur d'onde apparente diminue et la fréquence perçue augmente.",
+      "simpler": "Les « bips » se rapprochent les uns des autres quand la source avance vers toi.",
+      "more": "La célérité v de l'onde dans le milieu ne dépend que du milieu, pas de la vitesse de la source."
+    },
+    {
+      "type": "formula",
+      "label": "Source fixe, observateur mobile (vitesse v_o)",
+      "expr": "f' = f (1 + v_o/v) en rapprochement ; f' = f (1 − v_o/v) en éloignement",
+      "md": "v : célérité de l'onde dans le milieu (son : 340 m/s dans l'air à 15 °C environ)."
+    },
+    {
+      "type": "formula",
+      "label": "Source mobile (vitesse v_s), observateur fixe",
+      "expr": "f' = f v / (v − v_s) en rapprochement ; f' = f v / (v + v_s) en éloignement",
+      "md": "On suppose v_s < v."
+    },
+    {
+      "type": "explain",
+      "title": "Application : le radar Doppler",
+      "md": "Un radar émet une onde de fréquence f vers une cible qui s'approche à la vitesse v_c. La fréquence reçue après réflexion est décalée de **Δf ≈ 2 f v_c / c** (c : célérité de l'onde). On en déduit v_c = c Δf/(2f).",
+      "simpler": "L'onde est décalée deux fois : à l'aller (cible récepteur) et au retour (cible émetteur).",
+      "more": "En médecine, l'écho-Doppler mesure la vitesse du sang."
+    },
+    {
+      "type": "method",
+      "title": "Utiliser l'effet Doppler",
+      "steps": [
+        "Identifier qui bouge (source, observateur, ou les deux) et le sens (rapprochement ou éloignement).",
+        "Écrire la formule correspondante avec v la célérité dans le milieu.",
+        "Calculer f' et comparer à f : f' > f en rapprochement.",
+        "Pour un radar, utiliser Δf = 2 f v_c/c.",
+        "Vérifier l'ordre de grandeur."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "L'ambulance",
+      "statement": "Sirène de 700 Hz, ambulance à 20 m/s, v = 340 m/s. Calcule la fréquence perçue à l'approche puis à l'éloignement par un piéton immobile.",
+      "steps": [
+        "Rapprochement : f' = 700 × 340/(340 − 20) = 700 × 340/320 = 743,75 Hz.",
+        "Éloignement : f' = 700 × 340/(340 + 20) = 700 × 340/360 ≈ 661,1 Hz."
+      ],
+      "result": "f' ≈ 744 Hz à l'approche ; f' ≈ 661 Hz à l'éloignement."
+    },
+    {
+      "type": "example",
+      "title": "Contrôle radar",
+      "statement": "Un radar de f = 10 GHz mesure un décalage Δf = 2,0 kHz sur un véhicule qui s'approche. Calcule sa vitesse. (c = 3,0 × 10⁸ m/s)",
+      "steps": [
+        "v_c = c Δf/(2f).",
+        "v_c = 3,0 × 10⁸ × 2,0 × 10³ / (2 × 10 × 10⁹) = 30 m/s."
+      ],
+      "result": "v_c = 30 m/s = 108 km/h."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une source qui s'éloigne de l'observateur fait percevoir :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un son plus grave"
+          },
+          {
+            "id": "b",
+            "label": "un son plus aigu",
+            "whyWrong": "C'est le rapprochement."
+          },
+          {
+            "id": "c",
+            "label": "le même son",
+            "whyWrong": "L'effet Doppler existe."
+          }
+        ],
+        "answer": "a",
+        "hint": "f' < f.",
+        "steps": [
+          "Fréquence plus basse."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Observateur immobile ; source à 17 m/s en rapprochement, f = 340 Hz, v = 340 m/s. f' en Hz ?",
+        "tolerance": 0.01,
+        "answer": "357.9",
+        "hint": "f v/(v − v_s).",
+        "steps": [
+          "340 × 340/323 ≈ 357,9 Hz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Observateur qui s'approche à 34 m/s d'une source fixe de 500 Hz (v = 340 m/s). f' ?",
+        "answer": "550",
+        "hint": "f(1 + v_o/v).",
+        "steps": [
+          "500 × 1,1 = 550 Hz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Radar : f = 24 GHz, v_c = 15 m/s, c = 3,0 × 10⁸ m/s. Δf en Hz ?",
+        "answer": "2400",
+        "hint": "2 f v/c.",
+        "steps": [
+          "2 × 24 × 10⁹ × 15 / 3 × 10⁸ = 2400 Hz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Source qui s'éloigne à 34 m/s, f = 500 Hz, v = 340 m/s. f' en Hz ? (arrondi à l'unité)",
+        "tolerance": 0.01,
+        "answer": "455",
+        "hint": "f v/(v + v_s).",
+        "steps": [
+          "500 × 340/374 = 454,5 ≈ 455."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : dans l'effet Doppler, la source change sa fréquence d'émission quand elle se déplace.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Qui perçoit ?",
+        "steps": [
+          "Elle émet toujours f ; c'est la fréquence perçue qui change."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ajouter la vitesse de la source à celle du son",
+      "why": "La célérité du son ne dépend que du milieu.",
+      "right": "On modifie la fréquence perçue, pas v."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le facteur 2 du radar",
+      "why": "L'onde est décalée à l'aller et au retour.",
+      "right": "Δf = 2 f v_c/c."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique avec tes mots pourquoi une sirène semble plus aiguë quand elle s'approche.",
+      "model": "À chaque instant, la source émet une crête puis avance. Elle émet la crête suivante plus près de toi que si elle était immobile : les crêtes sont plus serrées, la longueur d'onde apparente est plus courte. Comme l'onde avance toujours à la même vitesse, plus de crêtes arrivent chaque seconde : la fréquence perçue est plus grande.",
+      "checklist": [
+        "Source rattrape ses ondes",
+        "Crêtes plus serrées",
+        "Vitesse de l'onde inchangée",
+        "Fréquence plus haute"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Mesure de la vitesse du sang",
+      "situation": "Une sonde à ultrasons de fréquence f = 5,0 MHz éclaire un vaisseau où le sang s'approche. On mesure un décalage Δf = 1,3 kHz. La vitesse des ultrasons dans les tissus est c = 1 540 m/s.",
+      "tasks": [
+        {
+          "prompt": "Écrire la relation entre Δf et la vitesse v du sang.",
+          "points": 1,
+          "hint": "Radar Doppler.",
+          "answer": "Δf = 2 f v/c."
+        },
+        {
+          "prompt": "Calculer v en m/s.",
+          "points": 2,
+          "hint": "v = cΔf/(2f).",
+          "answer": "v = 1540 × 1300 / (2 × 5 × 10⁶) = 0,200 m/s."
+        },
+        {
+          "prompt": "Un décalage de 2,6 kHz correspondrait à quelle vitesse ?",
+          "points": 1,
+          "hint": "Proportionnalité.",
+          "answer": "0,400 m/s."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Mouvement relatif : fréquence perçue différente de f.",
+        "Rapprochement : f' > f ; éloignement : f' < f.",
+        "Source mobile : f' = f v/(v ∓ v_s).",
+        "Observateur mobile : f' = f(1 ± v_o/v).",
+        "Radar : Δf ≈ 2 f v_c/c.",
+        "v dépend du milieu seulement."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Source mobile qui s'approche",
+          "back": "f' = f v/(v − v_s)"
+        },
+        {
+          "front": "Observateur qui s'approche",
+          "back": "f' = f(1 + v_o/v)"
+        },
+        {
+          "front": "Décalage radar",
+          "back": "Δf = 2 f v/c"
+        },
+        {
+          "front": "Éloignement : fréquence perçue",
+          "back": "plus basse"
+        },
+        {
+          "front": "Célérité du son dans l'air (15 °C)",
+          "back": "environ 340 m/s"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f = 400 Hz ; observateur s'éloigne à 34 m/s (v = 340). f' ?",
+          "answer": "360",
+          "hint": "f(1 − v_o/v).",
+          "steps": [
+            "400 × 0,9 = 360."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Source à 68 m/s qui s'approche, f = 340 Hz, v = 340. f' ? (arrondi)",
+          "answer": "425",
+          "hint": "340 × 340/272.",
+          "steps": [
+            "425."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Si source et observateur se déplacent à la même vitesse dans le même sens :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "f' = f"
+            },
+            {
+              "id": "b",
+              "label": "f' > f",
+              "whyWrong": "Distance constante."
+            },
+            {
+              "id": "c",
+              "label": "f' < f",
+              "whyWrong": "Distance constante."
+            }
+          ],
+          "answer": "a",
+          "hint": "Pas de mouvement relatif.",
+          "steps": [
+            "Distance constante : pas de décalage."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Δf = 600 Hz, f = 6 GHz, c = 3 × 10⁸. v en m/s ?",
+          "answer": "15",
+          "hint": "cΔf/(2f).",
+          "steps": [
+            "3 × 10⁸ × 600/(1,2 × 10¹⁰) = 15."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : l'effet Doppler existe pour la lumière.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Ondes électromagnétiques.",
+          "steps": [
+            "Oui : décalage vers le rouge ou le bleu."
+          ]
+        }
+      ]
+    }
+  ]
+}

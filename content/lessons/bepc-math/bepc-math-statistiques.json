@@ -1,0 +1,335 @@
+{
+  "slug": "bepc-math-statistiques",
+  "locale": "fr",
+  "topicCode": "MATH.STATS",
+  "title": "Statistiques : effectifs, fréquences, moyenne, mode et médiane",
+  "subject": "MATH",
+  "exams": ["BEPC", "CL_4E", "CL_3E"],
+  "level": "3e",
+  "series": [],
+  "chapter": "Statistiques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer des fréquences, des effectifs cumulés et des fréquences cumulées",
+    "Calculer la moyenne, déterminer le mode et la médiane d'une série",
+    "Traiter une série regroupée en classes et la représenter graphiquement"
+  ],
+  "competences": [
+    "Lire et interpréter un tableau ou un diagramme statistique",
+    "Construire un diagramme en bâtons ou un diagramme circulaire"
+  ],
+  "prerequisites": ["PF.MATH.RELATIFS_4E", "FM.A_POURCENT"],
+  "syllabusRefs": ["BEPC-MATH.ST.1", "BEPC-MATH.ST.2", "BEPC-MATH.ST.3"],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le chef d'un quartier de Douala veut savoir combien d'enfants vivent dans les familles de sa rue pour prévoir les places à l'école publique. Il interroge 25 familles. Une longue liste de nombres ne dit rien ; un **tableau** et quelques **indicateurs** (moyenne, mode, médiane) résument tout en une ligne.\n\nAu BEPC, un exercice de statistiques demande presque toujours de compléter un tableau, de calculer une moyenne et de construire un diagramme."
+    },
+    {
+      "type": "lab",
+      "title": "Enfants par famille : la moyenne en direct",
+      "md": "Change le nombre de familles ayant 0, 1, 2, 3 ou 4 enfants. Les familles de 5 enfants restent au nombre de **2**, comme dans l'exemple du cours. Avec 2, 4, 7, 6 et 4 familles, tu retrouves N = 25 et la moyenne 2,48.",
+      "params": [
+        {
+          "name": "n0",
+          "label": "Familles avec 0 enfant",
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "value": 2
+        },
+        {
+          "name": "n1",
+          "label": "Familles avec 1 enfant",
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "value": 4
+        },
+        {
+          "name": "n2",
+          "label": "Familles avec 2 enfants",
+          "min": 1,
+          "max": 15,
+          "step": 1,
+          "value": 7
+        },
+        {
+          "name": "n3",
+          "label": "Familles avec 3 enfants",
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "value": 6
+        },
+        {
+          "name": "n4",
+          "label": "Familles avec 4 enfants",
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "value": 4
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Effectif total N (avec 2 familles de 5 enfants)",
+          "expr": "n0+n1+n2+n3+n4+2",
+          "digits": 0
+        },
+        {
+          "label": "Total d'enfants",
+          "expr": "n1+2*n2+3*n3+4*n4+10",
+          "digits": 0
+        },
+        {
+          "label": "Moyenne (arrondie au centième)",
+          "expr": "(n1+2*n2+3*n3+4*n4+10)/(n0+n1+n2+n3+n4+2)",
+          "digits": 2
+        },
+        {
+          "label": "Fréquence de la valeur 2 (arrondie au dixième)",
+          "expr": "100*n2/(n0+n1+n2+n3+n4+2)",
+          "digits": 1,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Vocabulaire : population, caractère, effectif, fréquence",
+      "md": "- La **population** est l'ensemble étudié (ici, les 25 familles) ; chaque famille est un **individu**.\n- Le **caractère** est ce qu'on observe (le nombre d'enfants). Il est **quantitatif** s'il se mesure par un nombre, **qualitatif** sinon (couleur, religion…).\n- L'**effectif** d'une valeur est le nombre d'individus qui ont cette valeur ; l'**effectif total** est N.\n- La **fréquence** d'une valeur est effectif / N. On l'écrit en fraction, en décimal ou en pourcentage (× 100).",
+      "simpler": "L'effectif répond à « combien ? », la fréquence répond à « quelle part du total ? ».",
+      "more": "La somme de toutes les fréquences vaut toujours 1, soit 100 %. C'est un bon moyen de vérifier un tableau."
+    },
+    {
+      "type": "example",
+      "title": "Le tableau du chef de quartier",
+      "statement": "Nombre d'enfants par famille (valeur : effectif) : 0 : 2 ; 1 : 4 ; 2 : 7 ; 3 : 6 ; 4 : 4 ; 5 : 2. Calcule N, la fréquence de la valeur 2 en %, les effectifs cumulés croissants et la moyenne.",
+      "steps": [
+        "N = 2 + 4 + 7 + 6 + 4 + 2 = 25.",
+        "Fréquence de 2 : 7 / 25 = 0,28, soit 28 %.",
+        "Effectifs cumulés croissants : 2 ; 6 ; 13 ; 19 ; 23 ; 25.",
+        "Moyenne : (0 × 2 + 1 × 4 + 2 × 7 + 3 × 6 + 4 × 4 + 5 × 2) / 25 = (0 + 4 + 14 + 18 + 16 + 10) / 25 = 62 / 25 = 2,48."
+      ],
+      "result": "N = 25 ; 28 % des familles ont 2 enfants ; la moyenne est de 2,48 enfants par famille."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 170'><line x1='30' y1='140' x2='250' y2='140' stroke='#475569'/><line x1='30' y1='140' x2='30' y2='10' stroke='#475569'/><line x1='50' y1='140' x2='50' y2='110' stroke='#047857' stroke-width='6'/><line x1='85' y1='140' x2='85' y2='80' stroke='#047857' stroke-width='6'/><line x1='120' y1='140' x2='120' y2='35' stroke='#047857' stroke-width='6'/><line x1='155' y1='140' x2='155' y2='50' stroke='#047857' stroke-width='6'/><line x1='190' y1='140' x2='190' y2='80' stroke='#047857' stroke-width='6'/><line x1='225' y1='140' x2='225' y2='110' stroke='#047857' stroke-width='6'/><text x='46' y='156' font-size='12'>0</text><text x='81' y='156' font-size='12'>1</text><text x='116' y='156' font-size='12'>2</text><text x='151' y='156' font-size='12'>3</text><text x='186' y='156' font-size='12'>4</text><text x='221' y='156' font-size='12'>5</text><text x='12' y='114' font-size='11'>2</text><text x='12' y='84' font-size='11'>4</text><text x='12' y='39' font-size='11'>7</text><text x='120' y='168' font-size='11'>enfants</text></svg>",
+      "alt": "Diagramme en bâtons : en abscisse le nombre d'enfants de 0 à 5, en ordonnée l'effectif ; les hauteurs sont 2, 4, 7, 6, 4 et 2, le plus haut bâton est celui de la valeur 2.",
+      "caption": "Diagramme en bâtons : la hauteur de chaque bâton est proportionnelle à l'effectif."
+    },
+    {
+      "type": "explain",
+      "title": "Mode, médiane et moyenne",
+      "md": "- **Moyenne** : somme de (valeur × effectif), divisée par N.\n- **Mode** : la valeur qui a le **plus grand effectif** (ici 2).\n- **Médiane** : la valeur qui partage la série **rangée dans l'ordre croissant** en deux groupes de même effectif.\n  - Si N est impair, c'est la valeur de rang (N + 1)/2.\n  - Si N est pair, c'est la moyenne des valeurs de rangs N/2 et N/2 + 1.\n\nPour les 25 familles : rang (25 + 1)/2 = 13. Les effectifs cumulés montrent que les rangs 7 à 13 ont la valeur 2 : la médiane est 2.",
+      "simpler": "La médiane, c'est l'élève du milieu quand on range toute la classe du plus petit au plus grand.",
+      "more": "La médiane résiste aux valeurs extrêmes : si une famille avait 15 enfants au lieu de 5, la moyenne augmenterait, mais la médiane resterait 2."
+    },
+    {
+      "type": "explain",
+      "title": "Séries regroupées en classes",
+      "md": "Quand les valeurs sont nombreuses (tailles, temps, masses), on les regroupe en **classes** comme [10 ; 20[ (10 compris, 20 non compris).\n\n- Le **centre** d'une classe [a ; b[ est (a + b)/2 ; on l'utilise pour calculer une moyenne approchée.\n- La **classe modale** est celle qui a le plus grand effectif.\n- On représente une série en classes par un **histogramme** (rectangles accolés).\n\nDans un **diagramme circulaire**, l'angle d'un secteur est fréquence × 360°.",
+      "simpler": "On range les valeurs dans des « boîtes » ; chaque boîte est représentée par son milieu.",
+      "more": "La moyenne calculée avec les centres n'est qu'une valeur approchée de la vraie moyenne, car on ne connaît plus les valeurs exactes."
+    },
+    {
+      "type": "example",
+      "title": "Temps de trajet vers le collège",
+      "statement": "40 élèves de Ngaoundéré ont donné leur temps de trajet (en minutes) : [0 ; 10[ : 6 ; [10 ; 20[ : 14 ; [20 ; 30[ : 12 ; [30 ; 40[ : 8. Calcule la moyenne, donne la classe modale et l'angle du secteur [10 ; 20[.",
+      "steps": [
+        "Centres : 5 ; 15 ; 25 ; 35.",
+        "Moyenne : (5 × 6 + 15 × 14 + 25 × 12 + 35 × 8) / 40 = (30 + 210 + 300 + 280) / 40 = 820 / 40 = 20,5.",
+        "Classe modale : [10 ; 20[ (effectif 14).",
+        "Angle : 14 / 40 × 360° = 126°."
+      ],
+      "result": "Moyenne ≈ 20,5 min ; classe modale [10 ; 20[ ; secteur de 126°.",
+      "extra": true
+    },
+    {
+      "type": "method",
+      "title": "Déterminer la médiane d'une série donnée par un tableau",
+      "steps": [
+        "Vérifie que les valeurs sont rangées dans l'ordre croissant.",
+        "Calcule N et les effectifs cumulés croissants.",
+        "Détermine le ou les rangs du milieu : (N + 1)/2 si N impair ; N/2 et N/2 + 1 si N pair.",
+        "Lis dans les effectifs cumulés la valeur correspondant à ce rang."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Qu'est-ce que le mode d'une série statistique ?",
+        "choices": [
+          { "id": "a", "label": "La valeur du milieu de la série rangée", "whyWrong": "C'est la définition de la médiane." },
+          { "id": "b", "label": "La valeur qui a le plus grand effectif" },
+          { "id": "c", "label": "La somme des valeurs divisée par l'effectif total", "whyWrong": "C'est la moyenne." }
+        ],
+        "answer": "b",
+        "hint": "Le mode, c'est ce qui est « à la mode », le plus fréquent.",
+        "steps": ["Le mode est la valeur la plus fréquente, celle de plus grand effectif."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : la médiane d'une série est toujours égale à sa moyenne.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Teste avec la série 1 ; 2 ; 9.",
+        "steps": ["Série 1 ; 2 ; 9 : médiane 2.", "Moyenne : 12 / 3 = 4.", "Les deux indicateurs sont différents."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule la moyenne des notes 12 ; 8 ; 15 ; 10 ; 5.",
+        "answer": "10",
+        "hint": "Additionne puis divise par le nombre de notes.",
+        "steps": ["12 + 8 + 15 + 10 + 5 = 50.", "50 / 5 = 10."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dans l'enquête du chef de quartier (25 familles), 6 familles ont 3 enfants. Quelle est la fréquence de la valeur 3, en pourcentage ?",
+        "answer": "24",
+        "hint": "Fréquence = effectif / N, puis × 100.",
+        "steps": ["6 / 25 = 0,24.", "0,24 × 100 = 24 %."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Moyenne = (0 + 1 + 2 + 3 + 4 + 5) / 6 = 2,5",
+      "why": "On a fait la moyenne des valeurs sans tenir compte des effectifs. Chaque valeur doit être multipliée par son effectif, et on divise par N.",
+      "right": "Moyenne = (0 × 2 + 1 × 4 + 2 × 7 + 3 × 6 + 4 × 4 + 5 × 2) / 25 = 2,48"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre comme médiane la valeur du milieu de la liste non rangée",
+      "why": "La médiane n'a de sens que si les valeurs sont rangées dans l'ordre croissant.",
+      "right": "Ranger d'abord : 3 ; 5 ; 7 ; 9 ; 10 ; 12, puis prendre le milieu"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Détermine la médiane de la série : 7 ; 3 ; 9 ; 12 ; 5 ; 10.",
+        "answer": "8",
+        "hint": "Range la série ; N = 6 est pair.",
+        "steps": ["Série rangée : 3 ; 5 ; 7 ; 9 ; 10 ; 12.", "Rangs du milieu : 3 et 4, soit 7 et 9.", "Médiane = (7 + 9) / 2 = 8."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Après 4 devoirs, la moyenne de Blaise est 11. Quelle note doit-il obtenir au 5e devoir pour que sa moyenne passe à 12 ?",
+        "answer": "16",
+        "hint": "Calcule le total des points actuel et le total nécessaire.",
+        "steps": ["Total actuel : 4 × 11 = 44.", "Total voulu : 5 × 12 = 60.", "Note nécessaire : 60 − 44 = 16."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Fréquence = effectif / effectif total ; la somme des fréquences vaut 1 (100 %).",
+        "Moyenne = somme des (valeur × effectif) / N.",
+        "Mode : valeur de plus grand effectif ; classe modale pour une série en classes.",
+        "Médiane : valeur du milieu de la série rangée ; on s'aide des effectifs cumulés.",
+        "Diagramme circulaire : angle = fréquence × 360°."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Fréquence d'une valeur", "back": "Effectif de la valeur / effectif total" },
+        { "front": "Rang de la médiane si N est impair", "back": "(N + 1) / 2" },
+        { "front": "Centre de la classe [a ; b[", "back": "(a + b) / 2" },
+        { "front": "Angle d'un secteur circulaire", "back": "fréquence × 360°" },
+        { "front": "Mode", "back": "La valeur de plus grand effectif" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Dans un tableau, les effectifs sont 3, 5, 8 et 4. Quel est l'effectif total ?",
+          "answer": "20",
+          "hint": "Additionne les effectifs.",
+          "steps": ["3 + 5 + 8 + 4 = 20."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Sur 36 élèves, 9 viennent à pied. Quel angle, en degrés, faut-il pour ce groupe dans un diagramme circulaire ?",
+          "answer": "90",
+          "hint": "Angle = fréquence × 360°.",
+          "steps": ["Fréquence : 9 / 36 = 0,25.", "Angle : 0,25 × 360° = 90°."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Notes d'une interrogation : 10 (3 élèves), 12 (5 élèves), 15 (2 élèves). Calcule la moyenne de la classe.",
+          "answer": "12",
+          "hint": "Moyenne pondérée par les effectifs.",
+          "steps": ["Somme : 10 × 3 + 12 × 5 + 15 × 2 = 30 + 60 + 30 = 120.", "N = 3 + 5 + 2 = 10.", "Moyenne : 120 / 10 = 12."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Tailles (cm) : [150 ; 155[ : 4 ; [155 ; 160[ : 9 ; [160 ; 165[ : 11 ; [165 ; 170[ : 6. Quelle est la classe modale ?",
+          "choices": [
+            { "id": "a", "label": "[155 ; 160[", "whyWrong": "Son effectif, 9, n'est pas le plus grand." },
+            { "id": "b", "label": "[165 ; 170[", "whyWrong": "C'est la classe des plus grandes tailles, pas la plus fréquente." },
+            { "id": "c", "label": "[160 ; 165[" }
+          ],
+          "answer": "c",
+          "hint": "Cherche le plus grand effectif.",
+          "steps": ["Le plus grand effectif est 11.", "La classe modale est [160 ; 165[."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Valeurs 1 ; 2 ; 3 ; 4 avec les effectifs 3 ; 5 ; 6 ; 4. Détermine la médiane.",
+          "answer": "3",
+          "hint": "N = 18 est pair : cherche les valeurs de rangs 9 et 10.",
+          "steps": ["Effectifs cumulés : 3 ; 8 ; 14 ; 18.", "Les rangs 9 à 14 ont la valeur 3.", "Les valeurs de rangs 9 et 10 valent 3 : la médiane est 3."]
+        }
+      ]
+    }
+  ]
+}

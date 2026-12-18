@@ -1,0 +1,519 @@
+{
+  "slug": "premiere-alcools-oxydation-menagee",
+  "locale": "fr",
+  "topicCode": "FS.CHI.ALCOOLS",
+  "title": "Les alcools : nomenclature, classes et oxydation ménagée",
+  "subject": "CHI",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Chimie organique : composés oxygénés",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Nommer un alcool et déterminer sa classe",
+    "Prévoir le produit de l'oxydation ménagée d'un alcool selon sa classe",
+    "Identifier aldéhydes et cétones par des tests caractéristiques et écrire l'équation d'oxydation par le dichromate"
+  ],
+  "competences": [
+    "Déterminer la formule brute d'un alcool saturé à partir de sa masse molaire",
+    "Équilibrer une équation d'oxydoréduction à l'aide des demi-équations électroniques"
+  ],
+  "prerequisites": [
+    "CHI.ORGANIQUE",
+    "CHI.REDOX",
+    "CHI.MOLE"
+  ],
+  "syllabusRefs": [
+    "CL1.CHI.ALCOOLS"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le vin de palme, laissé quelques heures au soleil, devient de plus en plus fort : des levures transforment les sucres en **éthanol**, un alcool. Laissé plusieurs jours à l'air, il devient aigre : l'éthanol s'est transformé en acide.\n\nCe passage alcool → acide est une **oxydation ménagée**. À l'inverse, certains alcools frelatés vendus illégalement contiennent du **méthanol**, très toxique (il peut rendre aveugle). Savoir reconnaître et transformer les alcools est donc une question de chimie… et de santé publique."
+    },
+    {
+      "type": "explain",
+      "title": "Qu'est-ce qu'un alcool ?",
+      "md": "Un **alcool** est un composé organique dans lequel un groupe **hydroxyle –OH** est lié à un atome de carbone **tétragonal** (lié à quatre atomes par des liaisons simples).\n\nLes alcools saturés non cycliques ont pour formule générale **CₙH₂ₙ₊₁OH**, soit CₙH₂ₙ₊₂O. Leur masse molaire vaut M = 14n + 18 (en g/mol, avec C = 12, H = 1, O = 16).\n\n**Nomenclature** : on prend le nom de l'alcane de même chaîne principale (la plus longue contenant le carbone porteur du –OH), on remplace le « e » final par « ol », et on indique par un numéro le carbone qui porte –OH, en numérotant pour que ce numéro soit le plus petit possible.",
+      "simpler": "Un alcool, c'est un alcane dont un hydrogène a été remplacé par –OH. Son nom finit par « -ol », avec un numéro qui dit où se trouve le –OH.",
+      "more": "Exemples : CH₃–CH₂–OH est l'éthanol ; CH₃–CH(OH)–CH₃ est le propan-2-ol ; (CH₃)₃C–OH est le 2-méthylpropan-2-ol."
+    },
+    {
+      "type": "definition",
+      "term": "Classe d'un alcool",
+      "md": "La classe dépend du nombre d'atomes de carbone liés au **carbone fonctionnel** (celui qui porte –OH) :\n\n- 0 ou 1 carbone voisin : alcool **primaire** (I) ;\n- 2 carbones voisins : alcool **secondaire** (II) ;\n- 3 carbones voisins : alcool **tertiaire** (III)."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 330 120'><text x='10' y='30' font-size='13' fill='#0f172a'>CH₃–CH₂–CH₂–OH</text><text x='10' y='55' font-size='12' fill='#047857'>propan-1-ol : primaire</text><text x='175' y='30' font-size='13' fill='#0f172a'>CH₃–CH–CH₃</text><text x='212' y='48' font-size='13' fill='#d97706'>|</text><text x='206' y='64' font-size='13' fill='#d97706'>OH</text><text x='175' y='84' font-size='12' fill='#047857'>propan-2-ol : secondaire</text><text x='10' y='92' font-size='13' fill='#0f172a'>(CH₃)₃C–OH</text><text x='10' y='112' font-size='12' fill='#047857'>2-méthylpropan-2-ol : tertiaire</text></svg>",
+      "alt": "Trois formules semi-développées : le propan-1-ol (primaire), le propan-2-ol avec OH sur le carbone central (secondaire) et le 2-méthylpropan-2-ol (tertiaire).",
+      "caption": "On compte les carbones liés au carbone qui porte –OH."
+    },
+    {
+      "type": "example",
+      "title": "Retrouver un alcool à partir de sa masse molaire",
+      "statement": "Un alcool saturé non cyclique a une masse molaire de 74 g/mol. Trouve sa formule brute, puis écris et classe tous les alcools correspondants.",
+      "steps": [
+        "14n + 18 = 74, donc 14n = 56 et n = 4 : formule brute C₄H₁₀O.",
+        "Butan-1-ol CH₃–CH₂–CH₂–CH₂–OH : primaire.",
+        "Butan-2-ol CH₃–CH(OH)–CH₂–CH₃ : secondaire.",
+        "2-méthylpropan-1-ol (CH₃)₂CH–CH₂–OH : primaire.",
+        "2-méthylpropan-2-ol (CH₃)₃C–OH : tertiaire."
+      ],
+      "result": "C₄H₁₀O : 4 alcools isomères (2 primaires, 1 secondaire, 1 tertiaire)."
+    },
+    {
+      "type": "explain",
+      "title": "L'oxydation ménagée",
+      "md": "Une oxydation **ménagée** modifie le groupe fonctionnel **sans casser la chaîne carbonée**. L'oxydant classique au laboratoire est l'ion dichromate Cr₂O₇²⁻ en milieu acide (solution orange qui devient verte, couleur des ions Cr³⁺) ou l'ion permanganate MnO₄⁻ (violet qui se décolore).\n\n- Alcool **primaire** → **aldéhyde** (groupe –CHO), puis, si l'oxydant est en excès, → **acide carboxylique** (–COOH).\n- Alcool **secondaire** → **cétone** (groupe C=O au milieu de la chaîne).\n- Alcool **tertiaire** → **pas d'oxydation ménagée** : le carbone fonctionnel n'a pas d'hydrogène à céder.",
+      "simpler": "Pour être oxydé en douceur, le carbone qui porte –OH doit avoir au moins un H. Le tertiaire n'en a aucun : il résiste."
+    },
+    {
+      "type": "hotspots",
+      "title": "Montage de distillation simple",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 520\"><image href=\"/dc-assets/physique-chimie/distillation-simple.svg\" width=\"392\" height=\"520\"/></svg>",
+      "alt": "Schéma d'un montage de distillation : plaque chauffante sous un bain, ballon surmonté d'une tête de distillation avec thermomètre, réfrigérant incliné où circule l'eau, allonge et récepteur placé dans un bain froid. Les éléments sont numérotés sur l'image, sans légende.",
+      "points": [
+        {
+          "x": 17.3,
+          "y": 88.8,
+          "label": "Plaque chauffante agitatrice",
+          "md": "Source de chaleur du montage, ici une plaque chauffante avec agitation magnétique. Elle chauffe le bain qui entoure le ballon."
+        },
+        {
+          "x": 23.7,
+          "y": 94.2,
+          "label": "Boutons de réglage",
+          "md": "Ils règlent **la puissance de chauffe** et la vitesse d'agitation. Un chauffage modéré évite l'ébullition trop vive."
+        },
+        {
+          "x": 11.5,
+          "y": 84.6,
+          "label": "Bain chauffant",
+          "md": "Bain d'huile ou de sable : il répartit la chaleur de façon uniforme autour du ballon."
+        },
+        {
+          "x": 23,
+          "y": 76.9,
+          "label": "Ballon (bouilleur)",
+          "md": "Il contient le mélange à distiller. On le remplit au plus aux deux tiers, avec un régulateur d'ébullition (pierre ponce) ou un barreau aimanté."
+        },
+        {
+          "x": 17.3,
+          "y": 57.7,
+          "label": "Tête de distillation",
+          "md": "Elle guide les vapeurs vers le réfrigérant et porte le thermomètre."
+        },
+        {
+          "x": 17.9,
+          "y": 46.7,
+          "label": "Thermomètre",
+          "md": "Le réservoir est placé **au niveau de la sortie vers le réfrigérant** : il mesure la température des vapeurs, donc la température d'ébullition du corps qui distille."
+        },
+        {
+          "x": 53.6,
+          "y": 57.7,
+          "label": "Réfrigérant",
+          "md": "Les vapeurs se **condensent** au contact de la paroi refroidie par l'eau qui circule autour."
+        },
+        {
+          "x": 74.7,
+          "y": 49.6,
+          "label": "Arrivée d'eau froide",
+          "md": "L'eau entre **par le bas** du réfrigérant, pour que la double enveloppe soit toujours pleine d'eau."
+        },
+        {
+          "x": 42.6,
+          "y": 40,
+          "label": "Sortie d'eau",
+          "md": "L'eau ressort **par le haut**."
+        },
+        {
+          "x": 84.9,
+          "y": 63.5,
+          "label": "Allonge",
+          "md": "Elle relie le réfrigérant au récipient de recueil."
+        },
+        {
+          "x": 96.4,
+          "y": 66.3,
+          "label": "Prise de vide ou de pression",
+          "md": "L'ouverture laisse le montage **ne pas être fermé** : un système clos chauffé risquerait d'exploser."
+        },
+        {
+          "x": 89.8,
+          "y": 83.1,
+          "label": "Récepteur (distillat)",
+          "md": "L'aldéhyde, plus volatil que l'alcool et l'acide, est **recueilli dès qu'il se forme** et ne s'oxyde pas davantage en acide carboxylique. On l'identifie ensuite avec la DNPH et le réactif de Schiff."
+        },
+        {
+          "x": 82.9,
+          "y": 88.8,
+          "label": "Bain froid",
+          "md": "Un bain d'eau glacée limite la perte des vapeurs les plus volatiles."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Tests d'identification des produits",
+      "md": "- **DNPH** (2,4-dinitrophénylhydrazine) : précipité **jaune-orangé** avec les aldéhydes **et** les cétones (groupe carbonyle).\n- **Liqueur de Fehling** chauffée : précipité **rouge brique** avec les aldéhydes seulement.\n- **Réactif de Schiff** : coloration **rose** avec les aldéhydes seulement.\n- Les cétones donnent un test DNPH positif mais des tests de Fehling et de Schiff négatifs."
+    },
+    {
+      "type": "formula",
+      "label": "Oxydation de l'éthanol en éthanal par le dichromate",
+      "expr": "Cr₂O₇²⁻ + 3 CH₃CH₂OH + 8 H⁺ → 2 Cr³⁺ + 3 CH₃CHO + 7 H₂O"
+    },
+    {
+      "type": "method",
+      "title": "Écrire l'équation d'une oxydation ménagée",
+      "steps": [
+        "Écrire la demi-équation de l'oxydant : Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O.",
+        "Écrire la demi-équation de l'alcool : par exemple CH₃CH₂OH → CH₃CHO + 2 H⁺ + 2 e⁻.",
+        "Multiplier pour que les électrons échangés soient égaux (ici 6 : alcool × 3).",
+        "Additionner et simplifier les H⁺ présents des deux côtés.",
+        "Vérifier la conservation des éléments et des charges."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Vérifier l'équation bilan de l'oxydation de l'éthanol",
+      "statement": "À partir des demi-équations de la méthode, établis l'équation bilan et vérifie-la.",
+      "steps": [
+        "Alcool × 3 : 3 CH₃CH₂OH → 3 CH₃CHO + 6 H⁺ + 6 e⁻.",
+        "Somme : Cr₂O₇²⁻ + 14 H⁺ + 3 CH₃CH₂OH → 2 Cr³⁺ + 7 H₂O + 3 CH₃CHO + 6 H⁺.",
+        "On simplifie : 14 H⁺ − 6 H⁺ = 8 H⁺ à gauche.",
+        "Hydrogène : 3 × 6 + 8 = 26 à gauche ; 3 × 4 + 7 × 2 = 26 à droite.",
+        "Oxygène : 7 + 3 = 10 à gauche ; 3 + 7 = 10 à droite. Charges : −2 + 8 = +6 ; 2 × 3 = +6."
+      ],
+      "result": "Cr₂O₇²⁻ + 3 CH₃CH₂OH + 8 H⁺ → 2 Cr³⁺ + 3 CH₃CHO + 7 H₂O est équilibrée.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le carbone qui porte le groupe –OH est lié à trois autres atomes de carbone. L'alcool est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "primaire",
+            "whyWrong": "Un alcool primaire a au plus un carbone voisin du carbone fonctionnel."
+          },
+          {
+            "id": "b",
+            "label": "secondaire",
+            "whyWrong": "Un alcool secondaire a exactement deux carbones voisins."
+          },
+          {
+            "id": "c",
+            "label": "tertiaire"
+          }
+        ],
+        "answer": "c",
+        "hint": "La classe = nombre de carbones voisins du carbone fonctionnel.",
+        "steps": [
+          "Trois carbones voisins : alcool tertiaire."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : l'oxydation ménagée d'un alcool tertiaire donne une cétone.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le carbone fonctionnel d'un alcool tertiaire porte-t-il un hydrogène ?",
+        "steps": [
+          "C'est l'alcool secondaire qui donne une cétone.",
+          "Un alcool tertiaire ne subit pas d'oxydation ménagée."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule la masse molaire de l'éthanol C₂H₆O en g/mol (C = 12, H = 1, O = 16).",
+        "answer": "46",
+        "hint": "Additionne les masses de tous les atomes.",
+        "steps": [
+          "M = 2 × 12 + 6 × 1 + 16 = 24 + 6 + 16 = 46 g/mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque alcool au produit de son oxydation ménagée par un oxydant en défaut.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "Propan-1-ol"
+            },
+            {
+              "id": "2",
+              "label": "Propan-2-ol"
+            },
+            {
+              "id": "3",
+              "label": "2-méthylpropan-2-ol"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "Propanone (cétone)"
+            },
+            {
+              "id": "b",
+              "label": "Aucune réaction"
+            },
+            {
+              "id": "c",
+              "label": "Propanal (aldéhyde)"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+        "hint": "Primaire → aldéhyde ; secondaire → cétone ; tertiaire → rien.",
+        "steps": [
+          "Propan-1-ol, primaire : propanal.",
+          "Propan-2-ol, secondaire : propanone.",
+          "2-méthylpropan-2-ol, tertiaire : pas d'oxydation ménagée."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un alcool saturé non cyclique a une masse molaire de 60 g/mol. Combien d'atomes de carbone contient-il ?",
+        "answer": "3",
+        "hint": "M = 14n + 18.",
+        "steps": [
+          "14n + 18 = 60, donc 14n = 42.",
+          "n = 3 (formule C₃H₈O)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "On oxyde 9,2 g d'éthanol en éthanal CH₃CHO (M = 44 g/mol), la réaction étant totale. Quelle masse d'éthanal (en g) obtient-on ?",
+        "answer": "8.8",
+        "tolerance": 0.01,
+        "hint": "Une mole d'éthanol donne une mole d'éthanal.",
+        "steps": [
+          "n(éthanol) = 9,2 / 46 = 0,2 mol.",
+          "n(éthanal) = 0,2 mol.",
+          "m = 0,2 × 44 = 8,8 g."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Numéroter la chaîne de façon à donner au –OH le plus grand numéro : « butan-3-ol ».",
+      "why": "On numérote la chaîne principale de façon à donner le plus petit numéro possible au carbone qui porte –OH.",
+      "right": "CH₃–CH(OH)–CH₂–CH₃ s'appelle le butan-2-ol."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un test DNPH positif prouve que le produit est un aldéhyde.",
+      "why": "La DNPH réagit avec tout groupe carbonyle : aldéhydes et cétones. Elle ne permet pas de les distinguer.",
+      "right": "DNPH positif = carbonyle ; puis Fehling ou Schiff positif = aldéhyde, négatif = cétone."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Alcool : groupe –OH sur un carbone tétragonal ; alcools saturés CₙH₂ₙ₊₂O, M = 14n + 18.",
+        "Classe : primaire, secondaire ou tertiaire selon le nombre de carbones voisins du carbone fonctionnel.",
+        "Oxydation ménagée : I → aldéhyde → acide ; II → cétone ; III → rien.",
+        "DNPH : carbonyles ; Fehling et Schiff : aldéhydes seulement.",
+        "Dichromate acidifié : orange → vert ; équilibrer avec les demi-équations."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Groupe caractéristique des alcools",
+          "back": "Hydroxyle –OH sur un carbone tétragonal"
+        },
+        {
+          "front": "Produit de l'oxydation ménagée d'un alcool secondaire",
+          "back": "Une cétone"
+        },
+        {
+          "front": "Test qui distingue un aldéhyde d'une cétone",
+          "back": "Liqueur de Fehling (rouge brique) ou réactif de Schiff (rose), positifs pour l'aldéhyde seulement"
+        },
+        {
+          "front": "Demi-équation du dichromate",
+          "back": "Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O"
+        },
+        {
+          "front": "Masse molaire d'un alcool saturé à n carbones",
+          "back": "M = 14n + 18 g/mol"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel est le nom de CH₃–CH₂–CH₂–CH₂–OH ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Butan-1-ol"
+            },
+            {
+              "id": "b",
+              "label": "Butan-4-ol",
+              "whyWrong": "On numérote pour donner le plus petit numéro au –OH."
+            },
+            {
+              "id": "c",
+              "label": "Butanal",
+              "whyWrong": "Le butanal est un aldéhyde, pas un alcool."
+            }
+          ],
+          "answer": "a",
+          "hint": "Quatre carbones, –OH en bout de chaîne.",
+          "steps": [
+            "Chaîne à 4 carbones : butane → butanol.",
+            "–OH sur le carbone 1 : butan-1-ol."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : chauffé avec la liqueur de Fehling, un aldéhyde donne un précipité rouge brique.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "C'est le test caractéristique des aldéhydes.",
+          "steps": [
+            "L'aldéhyde réduit les ions cuivre(II) de la liqueur : il se forme un précipité rouge brique d'oxyde de cuivre(I)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Combien existe-t-il d'alcools de formule brute C₄H₁₀O ?",
+          "answer": "4",
+          "hint": "Pense aux chaînes linéaire et ramifiée, et aux positions du –OH.",
+          "steps": [
+            "Chaîne linéaire : butan-1-ol, butan-2-ol.",
+            "Chaîne ramifiée : 2-méthylpropan-1-ol, 2-méthylpropan-2-ol.",
+            "Soit 4 alcools."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Lesquels de ces alcools sont primaires ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Éthanol"
+            },
+            {
+              "id": "b",
+              "label": "Propan-2-ol",
+              "whyWrong": "Le carbone fonctionnel a deux carbones voisins : alcool secondaire."
+            },
+            {
+              "id": "c",
+              "label": "2-méthylpropan-1-ol"
+            },
+            {
+              "id": "d",
+              "label": "Butan-2-ol",
+              "whyWrong": "Le carbone fonctionnel a deux carbones voisins : alcool secondaire."
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Cherche les –OH en bout de chaîne.",
+          "steps": [
+            "Éthanol : –OH sur un carbone lié à un seul carbone, primaire.",
+            "2-méthylpropan-1-ol : –OH en bout de chaîne, primaire.",
+            "Propan-2-ol et butan-2-ol : secondaires."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "D'après l'équation Cr₂O₇²⁻ + 3 CH₃CH₂OH + 8 H⁺ → 2 Cr³⁺ + 3 CH₃CHO + 7 H₂O, quelle quantité d'ions dichromate (en mol) faut-il pour oxyder 0,3 mol d'éthanol ?",
+          "answer": "0.1",
+          "tolerance": 0.01,
+          "hint": "1 ion dichromate pour 3 molécules d'éthanol.",
+          "steps": [
+            "n(Cr₂O₇²⁻) = n(éthanol) / 3.",
+            "n = 0,3 / 3 = 0,1 mol."
+          ]
+        }
+      ]
+    }
+  ]
+}

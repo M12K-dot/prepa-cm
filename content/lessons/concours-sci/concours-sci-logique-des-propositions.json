@@ -1,0 +1,401 @@
+{
+  "slug": "concours-sci-logique-des-propositions",
+  "locale": "fr",
+  "topicCode": "CS.LOGIC.PROPOSITIONS",
+  "title": "Logique des propositions",
+  "subject": "LOGIC",
+  "exams": [
+    "UCAC_ICAM",
+    "ENSTP",
+    "IUT",
+    "ENSP"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Logique : propositions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Évaluer des propositions composées",
+    "Nier une proposition",
+    "Utiliser implication et contraposée"
+  ],
+  "competences": [
+    "Maîtriser : Logique des propositions"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.LOGIC.PROPOSITIONS"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une **proposition** est une phrase vraie ou fausse. Le concours teste ta maîtrise des **connecteurs** et des **négations**."
+    },
+    {
+      "type": "explain",
+      "title": "Connecteurs",
+      "md": "**P ET Q** est vrai seulement si P et Q sont vrais. **P OU Q** est faux seulement si P et Q sont faux. **NON P** inverse la valeur. **P ⇒ Q** (implication) est **faux seulement si P est vrai et Q faux**. Une table de vérité à n propositions compte **2ⁿ lignes**."
+    },
+    {
+      "type": "explain",
+      "title": "Négations",
+      "md": "**Lois de De Morgan** : NON (P ET Q) = (NON P) OU (NON Q) ; NON (P OU Q) = (NON P) ET (NON Q). La **négation de « tout »** est « il existe au moins un contre-exemple ». La **contraposée** de P ⇒ Q est **NON Q ⇒ NON P** : elle a la même valeur de vérité. La **réciproque** Q ⇒ P est différente."
+    },
+    {
+      "type": "example",
+      "title": "Implication",
+      "statement": "« S'il pleut, la route est mouillée. » Il ne pleut pas et la route est mouillée.",
+      "steps": [
+        "P faux, Q vrai.",
+        "L'implication n'est fausse que si P vrai et Q faux."
+      ],
+      "result": "L'implication reste vraie."
+    },
+    {
+      "type": "example",
+      "title": "Négation",
+      "statement": "Nier : « Tous les élèves sont présents. »",
+      "steps": [
+        "Négation de tous : au moins un."
+      ],
+      "result": "Au moins un élève est absent."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Lignes de la table de vérité à 3 propositions :",
+        "answer": "8",
+        "tolerance": 0,
+        "hint": "2³.",
+        "steps": [
+          "2³. Résultat : 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Lignes de la table de vérité à 2 propositions :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "2².",
+        "steps": [
+          "2². Résultat : 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "P ET Q avec P vrai et Q faux est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "vrai",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "indéterminé",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "c",
+            "label": "faux"
+          }
+        ],
+        "answer": "c",
+        "hint": "Les deux doivent être vrais.",
+        "steps": [
+          "La bonne réponse est : faux."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "P OU Q avec P vrai et Q faux est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "vrai"
+          },
+          {
+            "id": "b",
+            "label": "faux",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "c",
+            "label": "indéterminé",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          }
+        ],
+        "answer": "a",
+        "hint": "Un seul suffit.",
+        "steps": [
+          "La bonne réponse est : vrai."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "P ⇒ Q avec P vrai et Q faux est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "vrai",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "faux"
+          },
+          {
+            "id": "c",
+            "label": "indéterminé",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "Seul cas faux.",
+        "steps": [
+          "La bonne réponse est : faux."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre réciproque et contraposée.",
+      "why": "La contraposée est équivalente ; la réciproque ne l'est pas.",
+      "right": "P ⇒ Q équivaut à NON Q ⇒ NON P."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Raisonner avec une implication",
+      "situation": "On sait que « si un animal est un oiseau, alors il a des plumes ».",
+      "tasks": [
+        {
+          "prompt": "Donne la contraposée.",
+          "points": 2,
+          "hint": "NON Q ⇒ NON P.",
+          "answer": "S'il n'a pas de plumes, ce n'est pas un oiseau."
+        },
+        {
+          "prompt": "Donne la réciproque.",
+          "points": 2,
+          "hint": "Q ⇒ P.",
+          "answer": "S'il a des plumes, c'est un oiseau."
+        },
+        {
+          "prompt": "La réciproque est-elle toujours vraie ?",
+          "points": 3,
+          "hint": "Cherche un contre-exemple.",
+          "answer": "Non : toute bête à plumes n'est pas forcément un oiseau dans tous les énoncés, il faut la démontrer à part."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "ET, OU, NON, ⇒.",
+        "Implication fausse : P vrai, Q faux.",
+        "De Morgan.",
+        "Contraposée équivalente.",
+        "2ⁿ lignes."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "P ET Q",
+          "back": "Vrai si les deux sont vrais."
+        },
+        {
+          "front": "P ⇒ Q",
+          "back": "Faux seulement si P vrai et Q faux."
+        },
+        {
+          "front": "De Morgan",
+          "back": "NON(P ET Q) = NON P OU NON Q."
+        },
+        {
+          "front": "Contraposée",
+          "back": "NON Q ⇒ NON P."
+        },
+        {
+          "front": "Table à n propositions",
+          "back": "2ⁿ lignes."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "NON (P ET Q) est équivalent à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "NON P ET NON Q",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "P OU Q",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "NON P OU NON Q"
+            }
+          ],
+          "answer": "c",
+          "hint": "De Morgan.",
+          "steps": [
+            "La bonne réponse est : NON P OU NON Q."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La contraposée de P ⇒ Q est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "NON Q ⇒ NON P"
+            },
+            {
+              "id": "b",
+              "label": "Q ⇒ P",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "NON P ⇒ NON Q",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Équivalente.",
+          "steps": [
+            "La bonne réponse est : NON Q ⇒ NON P."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La négation de « Tous les chats sont noirs » est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Aucun chat n'est noir",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "Au moins un chat n'est pas noir"
+            },
+            {
+              "id": "c",
+              "label": "Tous les chats sont blancs",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Contre-exemple.",
+          "steps": [
+            "La bonne réponse est : Au moins un chat n'est pas noir."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "P ⇒ Q avec P faux est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "faux",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "impossible à dire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "vrai"
+            }
+          ],
+          "answer": "c",
+          "hint": "Implication vraie par défaut.",
+          "steps": [
+            "La bonne réponse est : vrai."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "NON (NON P) est équivalent à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "P"
+            },
+            {
+              "id": "b",
+              "label": "NON P",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "toujours faux",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Double négation.",
+          "steps": [
+            "La bonne réponse est : P."
+          ]
+        }
+      ]
+    }
+  ]
+}

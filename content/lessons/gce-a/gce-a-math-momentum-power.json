@@ -1,0 +1,396 @@
+{
+  "slug": "gce-a-math-momentum-power",
+  "locale": "en",
+  "topicCode": "GA.MATH.MOMENTUM",
+  "title": "Momentum, collisions, energy and power",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Apply impulse = change of momentum",
+    "Solve direct collisions with conservation of momentum and restitution",
+    "Use work, energy and power, including P = Fv"
+  ],
+  "competences": [
+    "Choose a positive direction and keep signs",
+    "Select momentum or energy as appropriate"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.MEC.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A loaded lorry on the Douala–Yaoundé road hits a parked car; the two move off together. What speed do they have? A pile driver sinks a post a few centimetres at each blow. **Momentum** and **energy** answer both. Take g = 9.8 m s⁻²."
+    },
+    {
+      "type": "explain",
+      "title": "Momentum and impulse",
+      "md": "Momentum p = mv is a vector. The impulse of a force, Ft for a constant force, equals the change of momentum. In a collision with no external impulse, the total momentum is unchanged.",
+      "simpler": "What one body gains in momentum, the other loses."
+    },
+    {
+      "type": "explain",
+      "title": "Energy is not always kept",
+      "md": "Kinetic energy is conserved only in a perfectly elastic collision (e = 1). Otherwise some becomes heat, sound or deformation. Power is the rate of doing work; for a driving force F at speed v, P = Fv.",
+      "simpler": "Momentum survives a crash; kinetic energy usually does not."
+    },
+    {
+      "type": "definition",
+      "term": "Impulse",
+      "md": "The change of momentum produced by a force: I = mv − mu. Unit N s."
+    },
+    {
+      "type": "definition",
+      "term": "Coefficient of restitution e",
+      "md": "Speed of separation divided by speed of approach, 0 ≤ e ≤ 1."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Conservation of momentum",
+      "md": "With no external impulse: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂."
+    },
+    {
+      "type": "formula",
+      "label": "Restitution",
+      "expr": "v₂ − v₁ = e(u₁ − u₂)"
+    },
+    {
+      "type": "formula",
+      "label": "Kinetic and potential energy",
+      "expr": "KE = ½mv², PE = mgh"
+    },
+    {
+      "type": "formula",
+      "label": "Power",
+      "expr": "P = work / time = Fv"
+    },
+    {
+      "type": "method",
+      "title": "Solving a direct collision",
+      "steps": [
+        "Draw before and after, and choose a positive direction.",
+        "Write conservation of momentum with signs.",
+        "Write the restitution equation (or v₁ = v₂ if they stick).",
+        "Solve simultaneously.",
+        "Check that the bodies do not pass through each other."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Cars that lock together",
+      "statement": "A 1200 kg car at 15 m s⁻¹ hits a stationary 800 kg car and they stick. Find the common speed and the kinetic energy lost.",
+      "steps": [
+        "1200 × 15 = 2000v, so v = 9 m s⁻¹.",
+        "KE before = ½×1200×225 = 135 000 J.",
+        "KE after = ½×2000×81 = 81 000 J."
+      ],
+      "result": "9 m s⁻¹, loss 54 kJ"
+    },
+    {
+      "type": "example",
+      "title": "Maximum speed",
+      "statement": "A 1000 kg car has engine power 18 kW against a resistance of 600 N. Find its maximum speed and its acceleration at 20 m s⁻¹.",
+      "steps": [
+        "At maximum speed, driving force = 600 N: v = 18000/600 = 30 m s⁻¹.",
+        "At 20 m s⁻¹, driving force = 900 N.",
+        "900 − 600 = 1000a."
+      ],
+      "result": "30 m s⁻¹ and 0.3 m s⁻²"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which quantity is conserved in every collision with no external impulse?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Kinetic energy",
+            "whyWrong": "Only in perfectly elastic collisions."
+          },
+          {
+            "id": "b",
+            "label": "Total momentum"
+          },
+          {
+            "id": "c",
+            "label": "Speed",
+            "whyWrong": "Individual speeds usually change."
+          }
+        ],
+        "answer": "b",
+        "hint": "Think of Newton's third law.",
+        "steps": [
+          "Internal impulses cancel in pairs."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: kinetic energy is conserved in an inelastic collision.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Inelastic means e < 1.",
+        "steps": [
+          "Some kinetic energy is transformed."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 0.5 kg ball hits a wall at 8 m s⁻¹ and rebounds at 6 m s⁻¹. Find the size of the impulse in N s.",
+        "answer": "7",
+        "hint": "The velocity changes sign.",
+        "steps": [
+          "0.5 × (6 + 8) = 7 N s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A pump raises 200 kg of water through 10 m in 40 s. Find the useful power in watts.",
+        "answer": "490",
+        "hint": "mgh / t.",
+        "steps": [
+          "200×9.8×10/40 = 490 W."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A 2 kg sphere at 5 m s⁻¹ hits a 3 kg sphere at rest, with e = 0.5. Find the speed of the 3 kg sphere after impact in m s⁻¹.",
+        "answer": "3",
+        "hint": "Two equations, two unknowns.",
+        "steps": [
+          "10 = 2v₁ + 3v₂ and v₂ − v₁ = 2.5.",
+          "v₁ = 0.5, v₂ = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 4 kg gun fires a 0.02 kg bullet at 400 m s⁻¹. Find the recoil speed in m s⁻¹.",
+        "answer": "2",
+        "hint": "Total momentum starts at zero.",
+        "steps": [
+          "4V = 0.02×400 = 8, V = 2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ignoring direction and adding speeds.",
+      "why": "Momentum is a vector: a body moving the other way has negative momentum.",
+      "right": "Fix a positive direction and use signed velocities."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using conservation of energy through a sticking collision.",
+      "why": "Energy is lost at impact.",
+      "right": "Use momentum for the impact, energy before and after it separately."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a boxer moves the head back with a punch.",
+      "model": "The change of momentum of the head is fixed by the punch. Moving back makes the contact last longer, so by Ft = change of momentum the average force is smaller.",
+      "checklist": [
+        "I used impulse = change of momentum",
+        "I linked longer time to smaller force",
+        "I did not claim the momentum change disappears"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Pile driver",
+      "situation": "A 300 kg hammer falls 5 m from rest onto a 200 kg pile. They move down together and stop after 0.15 m.",
+      "tasks": [
+        {
+          "prompt": "Find the speed of the hammer just before impact.",
+          "points": 2,
+          "hint": "Energy or v² = 2gh.",
+          "answer": "v = √(2×9.8×5) = √98 ≈ 9.90 m s⁻¹."
+        },
+        {
+          "prompt": "Find the common speed just after impact.",
+          "points": 2,
+          "hint": "Momentum is conserved at impact.",
+          "answer": "300 × 9.90 = 500V, V ≈ 5.94 m s⁻¹."
+        },
+        {
+          "prompt": "Find the average resistance of the ground.",
+          "points": 3,
+          "hint": "Include the weight of 500 kg in the work-energy equation.",
+          "answer": "KE = ½×500×35.28 = 8820 J. (R − 4900)×0.15 = 8820, so R = 63 700 N."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Impulse",
+          "back": "Change of momentum, N s"
+        },
+        {
+          "front": "Restitution",
+          "back": "separation speed / approach speed"
+        },
+        {
+          "front": "Power and force",
+          "back": "P = Fv"
+        },
+        {
+          "front": "e = 0 and e = 1",
+          "back": "0: bodies coalesce in a direct impact. 1: perfectly elastic."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Momentum is conserved without external impulse.",
+        "Restitution gives the second equation.",
+        "Kinetic energy is kept only if e = 1.",
+        "At maximum speed the driving force equals resistance."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The unit of impulse is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "N s"
+            },
+            {
+              "id": "b",
+              "label": "N m",
+              "whyWrong": "That is work."
+            },
+            {
+              "id": "c",
+              "label": "W",
+              "whyWrong": "That is power."
+            }
+          ],
+          "answer": "a",
+          "hint": "Force × time.",
+          "steps": [
+            "N s, equivalent to kg m s⁻¹."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the kinetic energy in joules of a 1500 kg car at 20 m s⁻¹.",
+          "answer": "300000",
+          "hint": "½mv².",
+          "steps": [
+            "½×1500×400 = 300 000 J."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A 0.15 kg ball moving at 20 m s⁻¹ is stopped in 0.05 s. Find the average force in newtons.",
+          "answer": "60",
+          "hint": "Ft = change of momentum.",
+          "steps": [
+            "F = 0.15×20/0.05 = 60 N."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in a direct collision with e = 0, the two bodies have the same velocity afterwards.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Speed of separation.",
+          "steps": [
+            "e = 0 gives v₂ − v₁ = 0."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A train engine of power 600 kW moves against a resistance of 20 kN. Find its maximum speed on level track in m s⁻¹.",
+          "answer": "30",
+          "hint": "P = Fv.",
+          "steps": [
+            "600000/20000 = 30."
+          ]
+        }
+      ]
+    }
+  ]
+}

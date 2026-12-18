@@ -1,0 +1,391 @@
+{
+  "slug": "premiere-math-geometrie-espace-droites-plans-orthogonalite",
+  "locale": "fr",
+  "topicCode": "FM.GEO_ESPACE",
+  "title": "Droites, plans et orthogonalité dans l'espace",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI",
+    "CL_2NDE"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Géométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Déterminer les positions relatives de droites et de plans",
+    "Démontrer un parallélisme ou une orthogonalité dans l'espace",
+    "Calculer volumes et aires de solides usuels"
+  ],
+  "competences": [
+    "Raisonner et calculer dans un solide (cube, pyramide, prisme)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.MATH.ESPACE"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour concevoir la charpente d'un hangar, un maçon vérifie que des poutres sont **parallèles** et que des poteaux sont **perpendiculaires** au sol. Ces idées, familières dans le plan, se prolongent dans l'espace avec des règles propres."
+    },
+    {
+      "type": "explain",
+      "title": "Positions relatives dans l'espace",
+      "md": "- **Deux droites** : sécantes (un point commun), parallèles (même direction), ou **non coplanaires** (ni sécantes ni parallèles).\n- **Une droite et un plan** : sécants (un point), parallèles, ou droite incluse dans le plan.\n- **Deux plans** : sécants (selon une droite), parallèles, ou confondus.",
+      "simpler": "Dans l'espace, deux droites sans point commun ne sont pas forcément parallèles."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Parallélisme dans l'espace",
+      "md": "- Une droite est parallèle à un plan si elle est parallèle à une droite de ce plan.\n- Si deux plans sécants P et Q contiennent respectivement deux droites parallèles d et d′, alors leur droite d'intersection Δ est **parallèle à d et d′** (**théorème du toit**).\n- Deux plans parallèles coupés par un troisième plan donnent deux droites d'intersection parallèles."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Orthogonalité",
+      "md": "- Une droite est **orthogonale à un plan** si elle est orthogonale à **deux droites sécantes** de ce plan ; elle est alors orthogonale à **toutes** les droites du plan.\n- Deux plans sont **perpendiculaires** si l'un contient une droite orthogonale à l'autre.\n- Le **projeté orthogonal** H d'un point A sur un plan P est le pied de la perpendiculaire à P passant par A ; la **distance de A à P** est AH."
+    },
+    {
+      "type": "formula",
+      "label": "Volumes et aires usuels",
+      "expr": "Prisme ou cylindre : V = B × h ; pyramide ou cône : V = ⅓ B h ; sphère : V = 4πR³/3 et A = 4πR²",
+      "md": "B est l'aire de la base, h la hauteur. Cylindre : V = πr²h. Cône : V = ⅓πr²h."
+    },
+    {
+      "type": "example",
+      "title": "Pyramide régulière",
+      "statement": "SABCD est une pyramide dont la base ABCD est un carré de côté 6 cm et la hauteur [SH] (H centre de la base) vaut 4 cm. Calcule son volume, puis la longueur de l'arête SA.",
+      "steps": [
+        "V = ⅓ × 6² × 4 = 48 cm³.",
+        "HA = demi-diagonale = 6√2/2 = 3√2 cm.",
+        "SH ⟂ (ABCD), donc le triangle SHA est rectangle en H : SA² = SH² + HA² = 16 + 18 = 34.",
+        "SA = √34 ≈ 5,83 cm."
+      ],
+      "result": "V = 48 cm³ ; SA = √34 ≈ 5,83 cm."
+    },
+    {
+      "type": "example",
+      "title": "Droite orthogonale à un plan",
+      "statement": "ABCDEFGH est un cube. Montre que (AE) est orthogonale à (BD).",
+      "steps": [
+        "(AE) ⟂ (AB) et (AE) ⟂ (AD) car les faces sont des carrés : (AE) est orthogonale à deux droites sécantes du plan (ABD).",
+        "Donc (AE) est orthogonale au plan (ABCD), donc à toute droite de ce plan, en particulier (BD)."
+      ],
+      "result": "(AE) ⟂ (BD)."
+    },
+    {
+      "type": "explain",
+      "title": "Lire une figure dans l'espace",
+      "md": "Une figure en perspective ne conserve ni les angles droits ni les longueurs : un carré se dessine comme un parallélogramme. Il faut donc raisonner sur les **propriétés connues** du solide (faces carrées, arêtes égales) et non sur le dessin. Les traits **pointillés** représentent les arêtes cachées. Pour calculer une longueur, on isole toujours un **triangle rectangle** dans un plan bien choisi (par exemple une face ou le plan d'une diagonale), puis on applique Pythagore."
+    },
+    {
+      "type": "method",
+      "title": "Démontrer dans l'espace",
+      "steps": [
+        "Faire un schéma en perspective et repérer les plans utiles.",
+        "Pour une orthogonalité : trouver deux droites sécantes du plan orthogonales à la droite.",
+        "Pour un parallélisme : chercher deux droites parallèles ou appliquer le théorème du toit.",
+        "Pour calculer une longueur : se ramener à un triangle rectangle d'un plan et utiliser Pythagore."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Deux droites de l'espace sans point commun sont-elles toujours parallèles ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Non"
+          },
+          {
+            "id": "b",
+            "label": "Oui",
+            "whyWrong": "Elles peuvent être non coplanaires."
+          },
+          {
+            "id": "c",
+            "label": "Seulement si elles sont orthogonales",
+            "whyWrong": "Cela n'a pas de rapport."
+          }
+        ],
+        "answer": "a",
+        "hint": "Pense à deux arêtes opposées d'un cube.",
+        "steps": [
+          "Elles peuvent être non coplanaires."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : une droite orthogonale à une seule droite d'un plan est orthogonale à ce plan.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Il faut deux droites sécantes.",
+        "steps": [
+          "Une seule droite ne suffit pas."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Volume d'un prisme de base 12 cm² et de hauteur 5 cm, en cm³ ?",
+        "answer": "60",
+        "hint": "V = B h.",
+        "steps": [
+          "60."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Volume d'un cône de rayon 3 cm et de hauteur 5 cm, en cm³ (π ≈ 3,14, arrondi à l'unité) ?",
+        "answer": "47",
+        "tolerance": 0.01,
+        "hint": "V = ⅓ π r² h.",
+        "steps": [
+          "⅓ × 3,14 × 9 × 5 = 47,1."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Conclure qu'une droite est perpendiculaire à un plan parce qu'elle est orthogonale à une droite du plan.",
+      "why": "Il en faut deux, sécantes.",
+      "right": "Chercher deux droites sécantes du plan."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le facteur ⅓ pour une pyramide ou un cône.",
+      "why": "On obtient 3 fois le volume.",
+      "right": "V = ⅓ B h."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Diagonale d'un cube d'arête 4 cm, en cm (arrondi au centième) ?",
+        "answer": "6.93",
+        "tolerance": 0.005,
+        "hint": "d = a√3.",
+        "steps": [
+          "4√3 ≈ 6,93."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Aire d'une sphère de rayon 5 cm, en cm² (π ≈ 3,14) ?",
+        "answer": "314",
+        "tolerance": 0.01,
+        "hint": "A = 4πR².",
+        "steps": [
+          "4 × 3,14 × 25 = 314."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi il faut deux droites sécantes pour affirmer qu'une droite est orthogonale à un plan.",
+      "model": "Si la droite est orthogonale à une seule droite du plan, elle peut encore pivoter autour de cette droite en restant orthogonale à elle, sans être perpendiculaire au plan. Avec deux droites sécantes du plan, la direction de la droite est entièrement fixée : elle est alors orthogonale à tout le plan.",
+      "checklist": [
+        "J'ai dit qu'une seule droite permet un pivotement",
+        "J'ai dit que deux droites sécantes fixent la direction",
+        "J'ai conclu à l'orthogonalité avec tout le plan"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le cube ABCDEFGH",
+      "situation": "ABCDEFGH est un cube d'arête a = 6 cm.",
+      "tasks": [
+        {
+          "prompt": "Démontre que (BD) est orthogonale au plan (ACE).",
+          "points": 3,
+          "answer": "(BD) ⟂ (AC) car les diagonales d'un carré sont perpendiculaires ; (AE) est orthogonale au plan (ABCD), donc à (BD). (BD) est orthogonale à deux droites sécantes (AC) et (AE) du plan (ACE) : **(BD) ⟂ (ACE)**."
+        },
+        {
+          "prompt": "Calcule la longueur de la diagonale AG du cube.",
+          "points": 2,
+          "answer": "AG = a√3 = **6√3 ≈ 10,39 cm**."
+        },
+        {
+          "prompt": "Calcule le volume de la pyramide ABCDE (sommet E, base ABCD).",
+          "points": 2,
+          "answer": "V = ⅓ × 6² × 6 = **72 cm³**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Droites : sécantes, parallèles ou non coplanaires.",
+        "Droite ⟂ plan : orthogonale à deux droites sécantes du plan.",
+        "Théorème du toit pour le parallélisme.",
+        "V = B h (prisme, cylindre) ; V = ⅓ B h (pyramide, cône).",
+        "Sphère : A = 4πR², V = 4πR³/3."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Diagonale d'un cube d'arête a",
+          "back": "a√3."
+        },
+        {
+          "front": "Volume d'une pyramide",
+          "back": "⅓ × B × h."
+        },
+        {
+          "front": "Droite orthogonale à un plan",
+          "back": "Orthogonale à deux droites sécantes du plan."
+        },
+        {
+          "front": "Théorème du toit",
+          "back": "Intersection de deux plans contenant deux droites parallèles : parallèle à ces droites."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Diagonale d'un cube d'arête 1 : valeur décimale (arrondie au centième) ?",
+          "answer": "1.73",
+          "tolerance": 0.005,
+          "hint": "√3.",
+          "steps": [
+            "1,73."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Deux plans parallèles coupés par un troisième plan donnent :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Deux droites parallèles"
+            },
+            {
+              "id": "b",
+              "label": "Deux droites sécantes",
+              "whyWrong": "Elles sont dans des plans parallèles, sans point commun."
+            },
+            {
+              "id": "c",
+              "label": "Un point",
+              "whyWrong": "L'intersection est une droite par plan."
+            }
+          ],
+          "answer": "a",
+          "hint": "Propriété du parallélisme.",
+          "steps": [
+            "Droites d'intersection parallèles."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Volume d'une pyramide de base 15 cm² et de hauteur 6 cm, en cm³ ?",
+          "answer": "30",
+          "hint": "⅓ B h.",
+          "steps": [
+            "30."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : si une droite est orthogonale à un plan, elle est orthogonale à toutes les droites de ce plan.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Définition.",
+          "steps": [
+            "Vrai."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Volume d'une sphère de rayon 3 cm en cm³ (π ≈ 3,14, arrondi à l'unité) ?",
+          "answer": "113",
+          "tolerance": 0.01,
+          "hint": "4πR³/3.",
+          "steps": [
+            "4 × 3,14 × 27/3 = 113,04."
+          ]
+        }
+      ]
+    }
+  ]
+}

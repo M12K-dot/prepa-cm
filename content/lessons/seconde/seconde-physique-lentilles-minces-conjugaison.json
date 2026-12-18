@@ -1,0 +1,465 @@
+{
+  "slug": "seconde-physique-lentilles-minces-conjugaison",
+  "locale": "fr",
+  "topicCode": "FX.PHY.LENTILLES",
+  "title": "Lentilles minces : images et relation de conjugaison",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE",
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Physique : optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Construire l'image d'un objet par une lentille convergente",
+    "Appliquer la relation de conjugaison et le grandissement",
+    "Caractériser une image : réelle ou virtuelle, droite ou renversée"
+  ],
+  "competences": [
+    "Prévoir la position et la taille d'une image par le calcul et par la construction"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.PC.OPT.1"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une loupe de bijoutier à Foumban agrandit un détail minuscule d'une bague. Un projecteur de la salle de cours forme sur l'écran une image **renversée** et très agrandie. Dans les deux cas, c'est une **lentille convergente**, mais l'objet n'est pas placé au même endroit."
+    },
+    {
+      "type": "definition",
+      "term": "Lentille mince convergente",
+      "md": "Une **lentille mince convergente** est plus épaisse au centre que sur les bords. Elle possède un **centre optique O**, un **foyer objet F** et un **foyer image F′**, symétriques par rapport à O, à la distance **f′** (distance focale). Sa vergence est **C = 1/f′** en dioptries (δ), avec f′ en mètres."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Trois rayons particuliers",
+      "md": "- Un rayon parallèle à l'axe optique émerge **en passant par F′**.\n- Un rayon passant par le centre optique O **n'est pas dévié**.\n- Un rayon passant par le foyer objet F émerge **parallèle à l'axe**.\n\nL'image d'un point est à l'intersection de deux de ces rayons émergents."
+    },
+    {
+      "type": "explain",
+      "title": "Où se forme l'image, selon la position de l'objet",
+      "md": "- Objet **au-delà de 2f′** : image réelle, renversée, réduite, entre F′ et 2F′.\n- Objet **entre F et 2F** (en avant de F) : image réelle, renversée, agrandie, au-delà de 2F′.\n- Objet **en F** : l'image est rejetée à l'infini.\n- Objet **entre O et F** : image virtuelle, droite, agrandie.\n\nLa relation de conjugaison permet de retrouver chacun de ces cas par le calcul.",
+      "simpler": "Plus l'objet s'approche du foyer, plus l'image s'éloigne et grossit. Passé le foyer, l'image devient virtuelle."
+    },
+    {
+      "type": "hotspots",
+      "title": "Lentille convergente : l'image virtuelle (objet entre F et O)",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 361.995 258\"><image href=\"/dc-assets/physique-chimie/lentille-convergente-image-virtuelle.svg\" width=\"361.995\" height=\"258\"/></svg>",
+      "alt": "Schéma d'une lentille convergente. L'objet (flèche verte) est placé entre le foyer F et la lentille. Les deux rayons émergents divergent ; leurs prolongements en pointillés se coupent du côté de l'objet, où se forme une image virtuelle, droite et agrandie. Les légendes de l'image sont en anglais : Object = objet, Virtual image = image virtuelle, f = distance focale.",
+      "points": [
+        {
+          "x": 31.9,
+          "y": 39.2,
+          "label": "Objet (Object)",
+          "md": "Il est placé **entre le foyer objet F et la lentille** : OA < 0 et |OA| < f′. C'est la situation de la loupe."
+        },
+        {
+          "x": 11.7,
+          "y": 16.7,
+          "label": "Image virtuelle (Virtual image)",
+          "md": "Elle se forme du même côté que l'objet : **droite et agrandie**. On ne peut pas la recueillir sur un écran. OA′ < 0 avec la convention d'orientation."
+        },
+        {
+          "x": 18.3,
+          "y": 48.2,
+          "label": "Foyer objet F",
+          "md": "À la distance f′ de la lentille, **du côté de l'objet**. L'objet est situé entre F et O."
+        },
+        {
+          "x": 48.1,
+          "y": 48.2,
+          "label": "Lentille, centre optique O",
+          "md": "Lentille mince convergente, plus épaisse au centre. Le centre optique O est sur l'axe, au milieu de la lentille."
+        },
+        {
+          "x": 78.1,
+          "y": 48.2,
+          "label": "Foyer image F′",
+          "md": "À la distance f′ de la lentille, **de l'autre côté**, symétrique de F par rapport à O. Le rayon parallèle à l'axe passe par F′ après la lentille."
+        },
+        {
+          "x": 65.2,
+          "y": 38.3,
+          "label": "Rayon parallèle à l'axe",
+          "md": "Parallèle à l'axe avant la lentille, il **émerge en passant par F′**."
+        },
+        {
+          "x": 67.3,
+          "y": 71.6,
+          "label": "Rayon passant par O",
+          "md": "Un rayon qui passe par le centre optique **n'est pas dévié**."
+        },
+        {
+          "x": 30.8,
+          "y": 18.1,
+          "label": "Prolongements en pointillés",
+          "md": "Les deux rayons émergents **divergent** : aucune lumière ne se croise réellement. Ce sont leurs **prolongements** (pointillés), tracés à l'envers, qui se coupent et donnent l'image : elle est **virtuelle**."
+        },
+        {
+          "x": 40.2,
+          "y": 84.5,
+          "label": "Distance objet–lentille (S₁)",
+          "md": "Distance entre l'objet et la lentille. Elle est ici **inférieure** à la distance focale f."
+        },
+        {
+          "x": 22.5,
+          "y": 90.3,
+          "label": "Distance image–lentille (S₂)",
+          "md": "Distance entre l'image virtuelle et la lentille. Elle est plus grande que S₁, d'où l'agrandissement. Côté objet, la grandeur algébrique OA′ est négative."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Convention de signe",
+      "md": "On oriente l'axe optique **dans le sens de la lumière** (de gauche à droite). Les grandeurs sont **algébriques** à partir de O.\n\n- Objet réel, à gauche de la lentille : OA < 0.\n- Image réelle, à droite : OA′ > 0.\n- Image virtuelle, à gauche : OA′ < 0.\n- Lentille convergente : f′ > 0."
+    },
+    {
+      "type": "formula",
+      "label": "Relation de conjugaison",
+      "expr": "1/OA′ − 1/OA = 1/f′",
+      "md": "Toutes les distances sont algébriques, mesurées à partir du centre optique."
+    },
+    {
+      "type": "formula",
+      "label": "Grandissement",
+      "expr": "γ = OA′/OA = A′B′/AB",
+      "md": "γ > 0 : image droite ; γ < 0 : image renversée ; |γ| > 1 : image agrandie."
+    },
+    {
+      "type": "example",
+      "title": "Objet loin de la lentille",
+      "statement": "Lentille convergente de focale 10 cm. Objet à 30 cm devant la lentille (OA = −30 cm). Caractérise l'image.",
+      "steps": [
+        "1/OA′ = 1/f′ + 1/OA = 1/10 − 1/30 = 2/30.",
+        "OA′ = +15 cm : image réelle, à droite de la lentille.",
+        "γ = 15/(−30) = −0,5.",
+        "Image renversée et deux fois plus petite."
+      ],
+      "result": "Image réelle, renversée, réduite de moitié, à 15 cm de la lentille."
+    },
+    {
+      "type": "example",
+      "title": "La loupe",
+      "statement": "Même lentille, objet à 5 cm (OA = −5 cm). Caractérise l'image.",
+      "steps": [
+        "1/OA′ = 1/10 − 1/5 = −1/10.",
+        "OA′ = −10 cm : image virtuelle, du même côté que l'objet.",
+        "γ = (−10)/(−5) = +2.",
+        "Image droite et deux fois plus grande."
+      ],
+      "result": "Image virtuelle, droite, agrandie deux fois."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une image",
+      "steps": [
+        "Faire un schéma avec l'axe orienté et les foyers.",
+        "Écrire OA avec son signe, puis résoudre la relation de conjugaison.",
+        "Lire le signe de OA′ : réelle ou virtuelle.",
+        "Calculer γ pour la taille et le sens.",
+        "Contrôler par la construction des rayons."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un rayon passant par le centre optique d'une lentille mince :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Passe par F′",
+            "whyWrong": "Cela vaut pour le rayon parallèle à l'axe."
+          },
+          {
+            "id": "b",
+            "label": "N'est pas dévié"
+          },
+          {
+            "id": "c",
+            "label": "Ressort parallèle à l'axe",
+            "whyWrong": "Cela vaut pour le rayon passant par F."
+          }
+        ],
+        "answer": "b",
+        "hint": "Le centre est le milieu de la lentille.",
+        "steps": [
+          "Il traverse la lentille sans changer de direction."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : une image virtuelle peut être projetée sur un écran.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Les rayons émergents ne se croisent pas vraiment.",
+        "steps": [
+          "Seule une image réelle se forme sur un écran."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quelle est la vergence, en dioptries, d'une lentille de focale 25 cm ?",
+        "answer": "4",
+        "hint": "C = 1/f′ avec f′ en mètres.",
+        "steps": [
+          "f′ = 0,25 m, C = 4 δ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f′ = 20 cm, OA = −60 cm. Position de l'image OA′ en cm ?",
+        "answer": "30",
+        "hint": "1/OA′ = 1/f′ + 1/OA.",
+        "steps": [
+          "1/20 − 1/60 = 2/60, OA′ = 30 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire OA = +30 cm pour un objet réel placé devant la lentille.",
+      "why": "Avec l'axe orienté dans le sens de la lumière, l'objet réel est avant O.",
+      "right": "OA = −30 cm."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire 1/OA′ + 1/OA = 1/f′.",
+      "why": "Le signe de OA est faux : la relation est avec une différence.",
+      "right": "1/OA′ − 1/OA = 1/f′."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "f′ = 10 cm, OA = −20 cm. Grandissement γ ?",
+        "answer": "-1",
+        "hint": "Calcule OA′ puis γ.",
+        "steps": [
+          "1/OA′ = 1/10 − 1/20 = 1/20, OA′ = 20 cm.",
+          "γ = 20/(−20) = −1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "f′ = 12 cm. Où placer un objet pour que l'image réelle soit à 36 cm de la lentille ? (valeur de OA en cm)",
+        "answer": "-18",
+        "hint": "1/OA = 1/OA′ − 1/f′.",
+        "steps": [
+          "1/OA = 1/36 − 1/12 = −2/36 = −1/18.",
+          "OA = −18 cm."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment une même lentille peut servir de loupe ou de projecteur.",
+      "model": "Avec l'objet entre O et F, l'image est virtuelle, droite et agrandie : c'est la loupe. Avec l'objet juste au-delà de F, l'image est réelle, renversée, très agrandie et loin de la lentille : c'est le projecteur.",
+      "checklist": [
+        "J'ai donné la position de l'objet pour la loupe",
+        "J'ai donné la position de l'objet pour le projecteur",
+        "J'ai précisé la nature des deux images"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le projecteur de la salle",
+      "situation": "Un projecteur utilise une lentille de focale 10 cm. La diapositive mesure 24 mm de haut. L'écran est à 2,0 m de la lentille.",
+      "tasks": [
+        {
+          "prompt": "Écris OA′ avec son signe.",
+          "points": 1,
+          "answer": "L'image est réelle, à droite : **OA′ = +200 cm**."
+        },
+        {
+          "prompt": "Calcule la position OA de la diapositive.",
+          "points": 2,
+          "answer": "1/OA = 1/OA′ − 1/f′ = 1/200 − 1/10 = −19/200, donc **OA = −200/19 ≈ −10,5 cm**."
+        },
+        {
+          "prompt": "Calcule le grandissement.",
+          "points": 1,
+          "answer": "γ = OA′/OA = 200/(−10,5) = **−19**."
+        },
+        {
+          "prompt": "Quelle est la hauteur de l'image sur l'écran ? L'image est-elle droite ?",
+          "points": 2,
+          "answer": "24 × 19 = **456 mm ≈ 46 cm**, image **renversée** (γ < 0) : on place la diapositive à l'envers."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Convergente : f′ > 0, C = 1/f′.",
+        "Trois rayons : parallèle → F′ ; par O → non dévié ; par F → parallèle.",
+        "Relation de conjugaison : 1/OA′ − 1/OA = 1/f′.",
+        "γ = OA′/OA ; γ < 0 : image renversée.",
+        "OA′ > 0 : image réelle ; OA′ < 0 : image virtuelle."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vergence",
+          "back": "C = 1/f′, en dioptries."
+        },
+        {
+          "front": "Relation de conjugaison",
+          "back": "1/OA′ − 1/OA = 1/f′."
+        },
+        {
+          "front": "Objet entre O et F",
+          "back": "Image virtuelle, droite, agrandie (loupe)."
+        },
+        {
+          "front": "γ négatif",
+          "back": "Image renversée."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f′ = 5 cm. Vergence en δ ?",
+          "answer": "20",
+          "hint": "C = 1/0,05.",
+          "steps": [
+            "20 δ."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour une image réelle, OA′ est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Négatif",
+              "whyWrong": "Négatif signale une image virtuelle."
+            },
+            {
+              "id": "b",
+              "label": "Positif"
+            },
+            {
+              "id": "c",
+              "label": "Nul",
+              "whyWrong": "L'image serait au centre optique."
+            }
+          ],
+          "answer": "b",
+          "hint": "Image à droite de la lentille.",
+          "steps": [
+            "Réelle donne OA′ > 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f′ = 10 cm, OA = −15 cm. Position de l'image OA′ en cm ?",
+          "answer": "30",
+          "hint": "1/10 − 1/15.",
+          "steps": [
+            "1/OA′ = 1/30, OA′ = 30 cm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Même lentille, même objet : grandissement γ ?",
+          "answer": "-2",
+          "hint": "γ = OA′/OA.",
+          "steps": [
+            "30/(−15) = −2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : l'image d'un objet placé à 5 cm d'une lentille convergente de focale 10 cm est droite.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Objet entre O et F.",
+          "steps": [
+            "OA′ = −10 cm, γ = +2 : droite et agrandie."
+          ]
+        }
+      ]
+    }
+  ]
+}

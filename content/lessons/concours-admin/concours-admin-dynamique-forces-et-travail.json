@@ -1,0 +1,309 @@
+{
+  "slug": "concours-admin-dynamique-forces-et-travail",
+  "locale": "fr",
+  "topicCode": "CG.PHY.DYNAMIQUE",
+  "title": "Forces, travail et énergie",
+  "subject": "PHY",
+  "exams": [
+    "EAMAC",
+    "EAMAU",
+    "EMIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Physique : dynamique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Appliquer la deuxième loi de Newton",
+    "Calculer travail et énergie",
+    "Calculer une puissance"
+  ],
+  "competences": [
+    "Maîtriser : Forces, travail et énergie"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.PHY.DYNAMIQUE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pourquoi un objet accélère-t-il ? À cause des **forces**. La **dynamique** relie forces et mouvement. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Lois de Newton",
+      "md": "**1ʳᵉ loi (inertie)** : sans force, ou si les forces se compensent, un objet garde sa vitesse. **2ᵉ loi** : **ΣF = m a** (force en newtons, masse en kg, accélération en m/s²). **3ᵉ loi (action-réaction)** : si A pousse B, B pousse A avec la même force opposée. **Poids P = m g** (g ≈ 10 N/kg). Exemple : une force de 100 N sur une masse de 20 kg donne a = 5 m/s². Les **frottements** s'opposent au mouvement : ΣF = F − f."
+    },
+    {
+      "type": "explain",
+      "title": "Travail, énergie, puissance",
+      "md": "**Travail W = F × d × cos α** (en joules) ; pour une force dans le sens du déplacement, **W = F d**. **Énergie cinétique Ec = ½ m v²** : pour m = 10 kg et v = 4 m/s, Ec = 80 J. **Théorème de l'énergie cinétique** : ΔEc = W des forces. **Énergie potentielle de pesanteur Ep = m g h**. **Puissance P = W / t** (watts). Exemple : soulever 50 kg de 2 m (g = 10) demande W = 1 000 J ; en 10 s, P = 100 W."
+    },
+    {
+      "type": "example",
+      "title": "Deuxième loi",
+      "statement": "F = 100 N sur m = 20 kg.",
+      "steps": [
+        "a = F/m."
+      ],
+      "result": "a = 5 m/s²."
+    },
+    {
+      "type": "example",
+      "title": "Énergie cinétique",
+      "statement": "m = 10 kg ; v = 4 m/s.",
+      "steps": [
+        "½ × 10 × 16."
+      ],
+      "result": "Ec = 80 J."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Accélération (m/s²) : F = 100 N, m = 20 kg.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "F/m.",
+        "steps": [
+          "F/m. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Force (N) : m = 5 kg, a = 3 m/s².",
+        "answer": "15",
+        "tolerance": 0,
+        "hint": "m a.",
+        "steps": [
+          "m a. Résultat : 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Poids (N) d'une masse de 50 kg (g = 10) :",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "m g.",
+        "steps": [
+          "m g. Résultat : 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Travail (J) : F = 50 N sur 4 m dans le sens du déplacement.",
+        "answer": "200",
+        "tolerance": 0,
+        "hint": "F d.",
+        "steps": [
+          "F d. Résultat : 200."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie cinétique (J) : m = 10 kg, v = 4 m/s.",
+        "answer": "80",
+        "tolerance": 0,
+        "hint": "½ m v².",
+        "steps": [
+          "½ m v². Résultat : 80."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre masse et poids.",
+      "why": "La masse (kg) ne change pas ; le poids (N) dépend de g.",
+      "right": "P = m g."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Pousser une caisse",
+      "situation": "Un ouvrier pousse une caisse de 40 kg avec 200 N ; les frottements valent 80 N ; la caisse parcourt 5 m.",
+      "tasks": [
+        {
+          "prompt": "Calcule la force résultante.",
+          "points": 2,
+          "hint": "200 − 80.",
+          "answer": "120 N."
+        },
+        {
+          "prompt": "Calcule l'accélération.",
+          "points": 2,
+          "hint": "120/40.",
+          "answer": "3 m/s²."
+        },
+        {
+          "prompt": "Calcule le travail de l'ouvrier.",
+          "points": 2,
+          "hint": "200 × 5.",
+          "answer": "1 000 J."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Inertie, ΣF = ma, action-réaction.",
+        "Poids = mg.",
+        "Travail = F d.",
+        "Ec = ½ mv².",
+        "P = W/t."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "ΣF = m a",
+          "back": "Deuxième loi."
+        },
+        {
+          "front": "P = m g",
+          "back": "Poids."
+        },
+        {
+          "front": "W = F d",
+          "back": "Travail."
+        },
+        {
+          "front": "Ec",
+          "back": "½ m v²."
+        },
+        {
+          "front": "Puissance",
+          "back": "W/t."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Énergie potentielle (J) : m = 50 kg, h = 2 m, g = 10.",
+          "answer": "1000",
+          "tolerance": 0,
+          "hint": "m g h.",
+          "steps": [
+            "m g h. Résultat : 1000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Puissance (W) : 1 000 J en 10 s.",
+          "answer": "100",
+          "tolerance": 0,
+          "hint": "W/t.",
+          "steps": [
+            "W/t. Résultat : 100."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Accélération (m/s²) : F = 60 N, frottement 10 N, m = 10 kg.",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "(60 − 10)/10.",
+          "steps": [
+            "(60 − 10)/10. Résultat : 5."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La 3ᵉ loi de Newton affirme :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "action et réaction sont égales et opposées"
+            },
+            {
+              "id": "b",
+              "label": "la force est nulle",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la masse change",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Interactions.",
+          "steps": [
+            "La bonne réponse est : action et réaction sont égales et opposées."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Si les forces se compensent, la vitesse :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "augmente toujours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "reste constante"
+            },
+            {
+              "id": "c",
+              "label": "devient nulle",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "1ʳᵉ loi.",
+          "steps": [
+            "La bonne réponse est : reste constante."
+          ]
+        }
+      ]
+    }
+  ]
+}

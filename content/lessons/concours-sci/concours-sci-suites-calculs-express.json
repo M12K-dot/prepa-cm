@@ -1,0 +1,423 @@
+{
+  "slug": "concours-sci-suites-calculs-express",
+  "locale": "fr",
+  "topicCode": "CS.MATH.SUITES_RAPIDES",
+  "title": "Suites arithmétiques, géométriques et récurrentes : calculs express",
+  "subject": "MATH",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Analyse : suites",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire le terme général d'une suite arithmétique ou géométrique",
+    "Calculer rapidement une somme de termes consécutifs",
+    "Étudier une suite récurrente u(n+1) = a·u(n) + b par une suite auxiliaire"
+  ],
+  "competences": [
+    "Résoudre en temps limité un QCM de suites avec le terme général, la somme et la limite"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.MATH.SUITES"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-ens-yde-2022",
+    "concours-sci-minesup-enset-ebolowa-2021"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au concours, un QCM de suites doit se résoudre en une minute. Pas le temps de recalculer terme après terme : il faut **reconnaître le type de suite** et appliquer la bonne formule d'un trait. Trois familles suffisent : arithmétique, géométrique, et récurrente du type u(n+1) = a·u(n) + b."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Suite arithmétique",
+      "md": "Une suite est **arithmétique** de raison r si u(n+1) = u(n) + r pour tout n. Son terme général est u(n) = u(0) + n·r, et plus généralement u(n) = u(p) + (n − p)·r."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Suite géométrique",
+      "md": "Une suite est **géométrique** de raison q si u(n+1) = q·u(n) pour tout n. Son terme général est u(n) = u(0)·q^n, et plus généralement u(n) = u(p)·q^(n−p). Si |q| < 1, u(n) tend vers 0."
+    },
+    {
+      "type": "formula",
+      "label": "Somme arithmétique",
+      "expr": "S = (nombre de termes) × (premier terme + dernier terme) / 2",
+      "md": "De u(0) à u(n), il y a n + 1 termes. En particulier 1 + 2 + … + n = n(n+1)/2."
+    },
+    {
+      "type": "formula",
+      "label": "Somme géométrique",
+      "expr": "S = premier terme × (1 - q^N) / (1 - q), avec N le nombre de termes et q ≠ 1",
+      "md": "Si |q| < 1 et N tend vers l'infini, la somme tend vers premier terme / (1 − q)."
+    },
+    {
+      "type": "explain",
+      "title": "Reconnaître le type de suite",
+      "md": "Calcule d'abord u(1) − u(0) et u(2) − u(1). Si les différences sont égales, la suite est arithmétique. Calcule ensuite u(1)/u(0) et u(2)/u(1). Si les rapports sont égaux, elle est géométrique. Sinon, regarde si la relation est du type u(n+1) = a·u(n) + b.",
+      "simpler": "Différences égales : arithmétique. Rapports égaux : géométrique."
+    },
+    {
+      "type": "explain",
+      "title": "La suite récurrente u(n+1) = a·u(n) + b",
+      "md": "On cherche le **point fixe** l tel que l = a·l + b, donc l = b / (1 − a) (si a ≠ 1). On pose v(n) = u(n) − l. Alors v(n+1) = a·v(n) : v est **géométrique** de raison a. On en déduit u(n) = l + (u(0) − l)·a^n. Si |a| < 1, u(n) tend vers l.",
+      "more": "Si a = 1, la suite est arithmétique de raison b."
+    },
+    {
+      "type": "method",
+      "title": "Traiter une suite récurrente en concours",
+      "steps": [
+        "Résoudre l = a·l + b pour trouver le point fixe.",
+        "Poser v(n) = u(n) − l : c'est une suite géométrique de raison a.",
+        "Écrire v(n) = v(0)·a^n puis u(n) = v(n) + l.",
+        "Vérifier avec u(1) calculé directement."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Arithmétique",
+      "statement": "u(0) = 5 et r = 3. Calcule u(10), puis la somme de u(0) à u(10).",
+      "steps": [
+        "u(10) = 5 + 10 × 3 = 35.",
+        "Nombre de termes : 11.",
+        "S = 11 × (5 + 35) / 2 = 220."
+      ],
+      "result": "u(10) = 35 ; somme = 220."
+    },
+    {
+      "type": "example",
+      "title": "Géométrique",
+      "statement": "u(0) = 3 et q = 2. Calcule u(5), puis la somme de u(0) à u(5).",
+      "steps": [
+        "u(5) = 3 × 2^5 = 96.",
+        "Nombre de termes : 6.",
+        "S = 3 × (1 − 2^6)/(1 − 2) = 3 × 63 = 189."
+      ],
+      "result": "u(5) = 96 ; somme = 189."
+    },
+    {
+      "type": "example",
+      "title": "Suite récurrente",
+      "statement": "u(0) = 1 et u(n+1) = 2u(n) + 3. Donne u(n) puis u(4).",
+      "steps": [
+        "Point fixe : l = 2l + 3, donc l = −3.",
+        "v(n) = u(n) + 3 est géométrique de raison 2, avec v(0) = 4.",
+        "v(n) = 4·2^n donc u(n) = 4·2^n − 3.",
+        "u(4) = 4 × 16 − 3 = 61.",
+        "Contrôle : u(1) = 5, u(2) = 13, u(3) = 29, u(4) = 61."
+      ],
+      "result": "u(n) = 4·2^n − 3 ; u(4) = 61."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une suite géométrique de raison q vérifie :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "u(n+1) = q·u(n)"
+          },
+          {
+            "id": "b",
+            "label": "u(n+1) = u(n) + q",
+            "whyWrong": "C'est la suite arithmétique."
+          },
+          {
+            "id": "c",
+            "label": "u(n+1) = u(n)·n",
+            "whyWrong": "Ce n'est pas une suite de raison constante."
+          }
+        ],
+        "answer": "a",
+        "hint": "On multiplie.",
+        "steps": [
+          "Géométrique : multiplication par q.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Suite arithmétique : u(0) = 2 et r = 5. Valeur de u(4) ?",
+        "answer": "22",
+        "tolerance": 0,
+        "hint": "u(0) + 4r.",
+        "steps": [
+          "u(4) = 2 + 4 × 5 = 22."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Suite géométrique : u(0) = 5 et q = 3. Valeur de u(3) ?",
+        "answer": "135",
+        "tolerance": 0,
+        "hint": "u(0)·q³.",
+        "steps": [
+          "u(3) = 5 × 27 = 135."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Suite arithmétique avec u(3) = 11 et u(7) = 27. Valeur de u(10) ?",
+        "answer": "39",
+        "tolerance": 0,
+        "hint": "Raison = (27 − 11)/4.",
+        "steps": [
+          "r = (27 − 11)/(7 − 3) = 4.",
+          "u(10) = u(7) + 3 × 4 = 39."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Somme 1 + 2 + 3 + … + 50 ?",
+        "answer": "1275",
+        "tolerance": 0,
+        "hint": "n(n+1)/2.",
+        "steps": [
+          "50 × 51 / 2 = 1 275."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Somme 1 + 2 + 4 + … + 2^7 (8 termes) ?",
+        "answer": "255",
+        "tolerance": 0,
+        "hint": "Géométrique de raison 2.",
+        "steps": [
+          "S = 1 × (2^8 − 1)/(2 − 1) = 255."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "u(0) = 2 et u(n+1) = 3u(n) − 2. Valeur de u(4) ?",
+        "answer": "82",
+        "tolerance": 0,
+        "hint": "Point fixe l = 1.",
+        "steps": [
+          "l = 3l − 2 donc l = 1.",
+          "v(n) = u(n) − 1 est géométrique de raison 3, v(0) = 1.",
+          "u(n) = 3^n + 1 donc u(4) = 81 + 1 = 82.",
+          "Contrôle : u(1) = 4, u(2) = 10, u(3) = 28, u(4) = 82."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour la somme de u(0) à u(n), compter n termes au lieu de n + 1.",
+      "why": "En partant de l'indice 0, il y a n + 1 termes. Compter n fait perdre un terme et donne une somme fausse.",
+      "right": "Nombre de termes = dernier indice − premier indice + 1."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment ramener la suite u(n+1) = 2u(n) + 3 à une suite géométrique.",
+      "model": "On cherche d'abord le point fixe, c'est-à-dire le nombre l qui vérifie l = 2l + 3. On trouve l = −3. On pose ensuite v(n) = u(n) − l, soit u(n) + 3. En remplaçant dans la relation, on obtient v(n+1) = 2v(n) : la suite v est géométrique de raison 2. On calcule v(n) = v(0)·2^n, puis on revient à u(n) = v(n) − 3.",
+      "checklist": [
+        "Cherche le point fixe l = a·l + b",
+        "Pose v(n) = u(n) − l",
+        "Montre que v est géométrique de raison a",
+        "Revient à u(n)"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Entraînement progressif",
+      "situation": "Un coureur prépare un concours. Il court 5 km le premier jour et augmente sa distance de 2 km chaque jour. Par ailleurs, une suite (u) est définie par u(0) = 1 et u(n+1) = 2u(n) + 3.",
+      "tasks": [
+        {
+          "prompt": "Quelle distance court-il le 10e jour ?",
+          "points": 2,
+          "hint": "Suite arithmétique de premier terme 5 et de raison 2.",
+          "answer": "Distance du 10e jour = 5 + 9 × 2 = 23 km."
+        },
+        {
+          "prompt": "Quelle distance totale a-t-il parcourue en 10 jours ?",
+          "points": 3,
+          "hint": "Somme arithmétique : nombre de termes × (premier + dernier)/2.",
+          "answer": "S = 10 × (5 + 23) / 2 = 140 km."
+        },
+        {
+          "prompt": "Montre que v(n) = u(n) + 3 est géométrique et donne u(n).",
+          "points": 3,
+          "hint": "Point fixe l = −3.",
+          "answer": "v(n+1) = u(n+1) + 3 = 2u(n) + 6 = 2v(n). Raison 2, v(0) = 4. Donc v(n) = 4·2^n et u(n) = 4·2^n − 3."
+        },
+        {
+          "prompt": "Calcule u(3).",
+          "points": 2,
+          "hint": "u(3) = 4 × 8 − 3.",
+          "answer": "u(3) = 32 − 3 = 29."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Arithmétique : u(n) = u(0) + n·r. Géométrique : u(n) = u(0)·q^n.",
+        "Somme arithmétique = nombre de termes × (premier + dernier)/2.",
+        "Somme géométrique = premier × (1 − q^N)/(1 − q).",
+        "u(n+1) = a·u(n) + b : point fixe l = b/(1 − a), puis u(n) − l est géométrique de raison a.",
+        "Compter les termes : dernier indice − premier indice + 1."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Terme général arithmétique",
+          "back": "u(n) = u(0) + n·r."
+        },
+        {
+          "front": "Terme général géométrique",
+          "back": "u(n) = u(0)·q^n."
+        },
+        {
+          "front": "1 + 2 + … + n",
+          "back": "n(n+1)/2."
+        },
+        {
+          "front": "Point fixe de u(n+1) = a·u(n) + b",
+          "back": "l = b/(1 − a)."
+        },
+        {
+          "front": "Limite d'une suite géométrique avec |q| < 1",
+          "back": "0."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Suite arithmétique : u(0) = 4 et r = 3. Valeur de u(5) ?",
+          "answer": "19",
+          "tolerance": 0,
+          "hint": "u(0) + 5r.",
+          "steps": [
+            "4 + 15 = 19."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Suite géométrique : u(1) = 6 et q = 2. Valeur de u(4) ?",
+          "answer": "48",
+          "tolerance": 0,
+          "hint": "u(4) = u(1)·q^3.",
+          "steps": [
+            "u(4) = 6 × 2^3 = 48."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Somme 3 + 7 + 11 + … + 43 (raison 4) ?",
+          "answer": "253",
+          "tolerance": 0,
+          "hint": "Compte les termes.",
+          "steps": [
+            "Nombre de termes = (43 − 3)/4 + 1 = 11.",
+            "S = 11 × (3 + 43)/2 = 253."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une suite géométrique de raison 1/2 :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "tend vers 0"
+            },
+            {
+              "id": "b",
+              "label": "tend vers l'infini",
+              "whyWrong": "Il faudrait |q| > 1."
+            }
+          ],
+          "answer": "a",
+          "hint": "|q| < 1.",
+          "steps": [
+            "Les termes sont divisés par 2 à chaque étape.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "u(n+1) = u(n)/2 + 4 : vers quelle valeur tend u(n) ?",
+          "answer": "8",
+          "tolerance": 0,
+          "hint": "Point fixe.",
+          "steps": [
+            "l = l/2 + 4 donc l/2 = 4 donc l = 8.",
+            "Raison 1/2 de module < 1 : u(n) tend vers 8."
+          ]
+        }
+      ]
+    }
+  ]
+}

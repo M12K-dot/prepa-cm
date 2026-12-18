@@ -1,0 +1,393 @@
+{
+  "slug": "premiere-physique-quantite-mouvement-chocs",
+  "locale": "fr",
+  "topicCode": "PF.PHY.QDM_CHOCS",
+  "title": "Quantité de mouvement, interactions et chocs",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Physique : énergie, champs et électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer la quantité de mouvement d'un point matériel",
+    "Appliquer la conservation de la quantité de mouvement à un système isolé",
+    "Distinguer choc élastique et choc mou"
+  ],
+  "competences": [
+    "Étudier un choc ou un recul à une dimension"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.1.QDM"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand un fusil de chasse tire, l'épaule est repoussée vers l'arrière. Quand un camion heurte un mur, les dégâts dépendent de sa masse **et** de sa vitesse. La grandeur qui traduit les deux est la **quantité de mouvement**."
+    },
+    {
+      "type": "definition",
+      "term": "Quantité de mouvement",
+      "md": "La quantité de mouvement d'un point matériel de masse m et de vitesse v⃗ est le vecteur **p⃗ = m v⃗**. Unité : kg·m/s. Pour un système, p⃗ = Σ mᵢ v⃗ᵢ."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Deuxième loi de Newton",
+      "md": "**ΣF⃗ext = Δp⃗/Δt** : la somme des forces extérieures est égale à la variation de la quantité de mouvement par unité de temps. Pour une force moyenne constante, **F × Δt = Δp**."
+    },
+    {
+      "type": "definition",
+      "term": "Système isolé et pseudo-isolé",
+      "md": "Un système est **isolé** s'il n'est soumis à aucune force extérieure, **pseudo-isolé** si les forces extérieures se compensent (ou sont négligeables pendant la durée d'un choc bref)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Conservation de la quantité de mouvement",
+      "md": "Pour un système isolé ou pseudo-isolé : **p⃗ total avant = p⃗ total après**. C'est une relation **vectorielle** : à une dimension, on choisit un axe orienté et les vitesses sont **algébriques** (signe + ou −)."
+    },
+    {
+      "type": "explain",
+      "title": "Les chocs : conservation de p et de Ec",
+      "md": "- Dans tout choc d'un système pseudo-isolé, **p se conserve**.\n- **Choc élastique** : l'énergie cinétique totale se conserve aussi.\n- **Choc mou** (inélastique) : l'énergie cinétique diminue (déformation, chaleur) ; si les corps restent accrochés, le choc est **parfaitement mou**.",
+      "simpler": "p est toujours conservée dans un choc isolé ; l'énergie cinétique, seulement si les corps rebondissent « parfaitement »."
+    },
+    {
+      "type": "explain",
+      "title": "Choc élastique frontal : corps cible au repos",
+      "md": "Pour un corps de masse m₁ et de vitesse v₁ qui heurte un corps m₂ au repos :\n\n- v₁′ = (m₁ − m₂)/(m₁ + m₂) × v₁\n- v₂′ = 2m₁/(m₁ + m₂) × v₁\n\nSi m₁ = m₂, le premier s'arrête et le second repart avec la vitesse v₁."
+    },
+    {
+      "type": "example",
+      "title": "Choc mou de deux wagons",
+      "statement": "Un wagon de 2 000 kg roulant à 3 m/s heurte un wagon de 1 000 kg immobile ; ils s'accrochent. Calcule leur vitesse et la perte d'énergie cinétique.",
+      "steps": [
+        "Conservation : 2 000 × 3 = (2 000 + 1 000) v, donc v = 2 m/s.",
+        "Ec avant : ½ × 2 000 × 3² = 9 000 J.",
+        "Ec après : ½ × 3 000 × 2² = 6 000 J.",
+        "Perte : 3 000 J."
+      ],
+      "result": "v = 2 m/s ; 3 000 J dissipés."
+    },
+    {
+      "type": "example",
+      "title": "Le recul d'un fusil",
+      "statement": "Un fusil de 4,0 kg tire une balle de 10 g à 400 m/s. Calcule la vitesse de recul. (Système initialement au repos.)",
+      "steps": [
+        "Avant : p = 0.",
+        "Après : 0,010 × 400 + 4,0 × v = 0.",
+        "v = −4,0/4,0 = −1,0 m/s."
+      ],
+      "result": "Recul de 1,0 m/s, en sens opposé à la balle."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème de choc",
+      "steps": [
+        "Définir le système et vérifier qu'il est pseudo-isolé.",
+        "Choisir un axe orienté ; vitesses algébriques.",
+        "Écrire Σ m v avant = Σ m v après.",
+        "Si le choc est élastique, ajouter la conservation de Ec ; sinon calculer la perte de Ec."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité de la quantité de mouvement ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "kg·m/s"
+          },
+          {
+            "id": "b",
+            "label": "N·m",
+            "whyWrong": "C'est l'unité d'un moment ou d'un travail."
+          },
+          {
+            "id": "c",
+            "label": "kg·m/s²",
+            "whyWrong": "C'est l'unité d'une force."
+          }
+        ],
+        "answer": "a",
+        "hint": "Masse multipliée par vitesse.",
+        "steps": [
+          "kg × m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans un choc mou, la quantité de mouvement totale n'est pas conservée.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Système pseudo-isolé.",
+        "steps": [
+          "Elle se conserve ; c'est l'énergie cinétique qui diminue."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quantité de mouvement d'une voiture de 1 200 kg à 15 m/s, en kg·m/s ?",
+        "answer": "18000",
+        "hint": "p = m v.",
+        "steps": [
+          "1 200 × 15 = 18 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un ballon de 0,45 kg passe de 0 à 20 m/s en 0,02 s. Force moyenne en N ?",
+        "answer": "450",
+        "hint": "F = Δp/Δt.",
+        "steps": [
+          "Δp = 9 kg·m/s ; F = 9/0,02 = 450 N."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le signe des vitesses dans un choc frontal.",
+      "why": "Deux mobiles qui viennent en sens contraires ont des vitesses de signes opposés.",
+      "right": "Choisir un axe et écrire les vitesses algébriques."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Affirmer que l'énergie cinétique se conserve dans tous les chocs.",
+      "why": "Dans un choc mou, une partie sert à déformer et à chauffer.",
+      "right": "Seul un choc élastique conserve Ec."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un patineur de 60 kg lance un sac de 3 kg à 4 m/s vers l'avant. Vitesse de recul du patineur en m/s (valeur absolue, glace sans frottement, au repos initialement) ?",
+        "answer": "0.2",
+        "hint": "p total nul.",
+        "steps": [
+          "60 v + 3 × 4 = 0.",
+          "|v| = 12/60 = 0,2 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "m₁ = 2 kg à 3 m/s heurte m₂ = 1 kg immobile (choc élastique frontal). Vitesse de m₂ après le choc en m/s ?",
+        "answer": "4",
+        "hint": "v₂′ = 2m₁/(m₁ + m₂) × v₁.",
+        "steps": [
+          "4/3 × 3 = 4 m/s (et v₁′ = 1 m/s)."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi un fusil recule quand la balle part.",
+      "model": "Avant le tir, la quantité de mouvement totale du fusil et de la balle est nulle. Elle doit rester nulle après le tir : la balle part vers l'avant avec une quantité de mouvement positive, donc le fusil prend une quantité de mouvement de même valeur vers l'arrière. Il recule, plus lentement car sa masse est plus grande.",
+      "checklist": [
+        "J'ai dit que p total vaut zéro avant le tir",
+        "J'ai dit que p total se conserve",
+        "J'ai expliqué pourquoi le fusil va moins vite que la balle"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La pirogue",
+      "situation": "Un garçon de 40 kg, debout dans une pirogue de 80 kg initialement immobile sur un lac, saute vers l'avant avec une vitesse de 3,0 m/s par rapport à l'eau. On néglige la résistance de l'eau.",
+      "tasks": [
+        {
+          "prompt": "Justifie que la quantité de mouvement du système garçon + pirogue se conserve.",
+          "points": 1,
+          "answer": "Les forces extérieures (poids, poussée d'Archimède) se compensent et la résistance est négligée : le système est **pseudo-isolé**."
+        },
+        {
+          "prompt": "Calcule la vitesse de la pirogue.",
+          "points": 2,
+          "answer": "0 = 40 × 3,0 + 80 × v, donc **v = −1,5 m/s** : elle recule."
+        },
+        {
+          "prompt": "Calcule l'énergie cinétique totale après le saut.",
+          "points": 2,
+          "answer": "½ × 40 × 3,0² + ½ × 80 × 1,5² = 180 + 90 = **270 J**."
+        },
+        {
+          "prompt": "D'où vient cette énergie ?",
+          "points": 1,
+          "answer": "De l'énergie chimique des muscles du garçon : le saut n'est pas un choc, l'énergie cinétique n'était pas conservée."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "p⃗ = m v⃗ (kg·m/s), vectorielle.",
+        "Système pseudo-isolé : p total conservée.",
+        "Choc élastique : Ec aussi ; choc mou : Ec diminue.",
+        "F Δt = Δp.",
+        "À une dimension : vitesses algébriques."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Quantité de mouvement",
+          "back": "p⃗ = m v⃗."
+        },
+        {
+          "front": "Conservation de p",
+          "back": "Valable pour un système isolé ou pseudo-isolé."
+        },
+        {
+          "front": "Choc élastique",
+          "back": "p et Ec conservées."
+        },
+        {
+          "front": "Recul",
+          "back": "Les quantités de mouvement sont opposées."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Masse 5 kg, vitesse 4 m/s. p en kg·m/s ?",
+          "answer": "20",
+          "hint": "m v.",
+          "steps": [
+            "20."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un chariot de 3 kg à 2 m/s s'accroche à un chariot de 1 kg immobile. Vitesse commune en m/s ?",
+          "answer": "1.5",
+          "hint": "3 × 2 = 4 v.",
+          "steps": [
+            "6/4 = 1,5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Deux billes identiques, l'une à 1 m/s, l'autre immobile, choc élastique frontal. Après le choc :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Les deux repartent à 0,5 m/s",
+              "whyWrong": "Ce serait un choc mou."
+            },
+            {
+              "id": "b",
+              "label": "La première s'arrête, la seconde part à 1 m/s"
+            },
+            {
+              "id": "c",
+              "label": "La première rebondit à 1 m/s",
+              "whyWrong": "p ne serait pas conservée."
+            }
+          ],
+          "answer": "b",
+          "hint": "Masses égales.",
+          "steps": [
+            "Elles échangent leurs vitesses."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un obus de 2 kg part à 100 m/s d'un canon de 500 kg. Vitesse de recul (valeur absolue) en m/s ?",
+          "answer": "0.4",
+          "hint": "2 × 100 = 500 v.",
+          "steps": [
+            "0,4 m/s."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : dans un choc parfaitement mou, la perte d'énergie cinétique peut être calculée par Ec avant − Ec après.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Après le choc, les corps ont la même vitesse.",
+          "steps": [
+            "C'est le calcul utilisé pour les wagons."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "slug": "concours-admin-probabilites-et-denombrement",
+  "locale": "fr",
+  "topicCode": "CG.MATH.PROBA",
+  "title": "Dénombrement et probabilités",
+  "subject": "MATH",
+  "exams": [
+    "ESSEC",
+    "ISSEA",
+    "IFORD",
+    "IIA",
+    "EMIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Maths : probabilités",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Dénombrer les cas",
+    "Calculer une probabilité",
+    "Utiliser événements contraires et indépendants"
+  ],
+  "competences": [
+    "Maîtriser : Dénombrement et probabilités"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.MATH.PROBA"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Lancer un dé, tirer une boule : la **probabilité** mesure les chances. Le calcul se ramène à un **dénombrement**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Dénombrement et probabilité",
+      "md": "**Principe multiplicatif** : 3 chemises et 4 pantalons donnent 12 tenues. **Permutations** de n objets : n! (3! = 6). **Arrangements** : A(n, p) = n!/(n − p)!. **Combinaisons** : C(n, p) = n!/(p!(n − p)!) (C(5, 2) = 10). **Probabilité = nombre de cas favorables / nombre de cas possibles**. Un dé non truqué : P(obtenir 6) = 1/6. P est entre 0 et 1 ; **P(A) + P(non A) = 1**."
+    },
+    {
+      "type": "explain",
+      "title": "Règles",
+      "md": "**P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**. Si A et B sont **incompatibles**, P(A ∪ B) = P(A) + P(B). Si A et B sont **indépendants**, **P(A ∩ B) = P(A) × P(B)** : deux lancers de pièce donnent P(pile, pile) = 1/4. **Probabilité conditionnelle** : **P(A|B) = P(A ∩ B)/P(B)**. Exemple : urne de 3 boules rouges et 2 vertes ; tirage sans remise de 2 boules ; P(rouge puis rouge) = 3/5 × 2/4 = 3/10."
+    },
+    {
+      "type": "example",
+      "title": "Tirage",
+      "statement": "Urne de 3 rouges et 2 vertes ; une boule tirée.",
+      "steps": [
+        "3 cas favorables sur 5."
+      ],
+      "result": "P(rouge) = 3/5."
+    },
+    {
+      "type": "example",
+      "title": "Indépendance",
+      "statement": "Deux lancers d'une pièce.",
+      "steps": [
+        "1/2 × 1/2."
+      ],
+      "result": "P(pile, pile) = 1/4."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre de tenues : 3 chemises et 4 pantalons.",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "3 × 4.",
+        "steps": [
+          "3 × 4. Résultat : 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "3! :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "3 × 2 × 1.",
+        "steps": [
+          "3 × 2 × 1. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "C(5, 2) :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "5×4/2.",
+        "steps": [
+          "5×4/2. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Probabilité (en %) d'obtenir 6 avec un dé :",
+        "answer": "16.7",
+        "tolerance": 0.01,
+        "hint": "100/6.",
+        "steps": [
+          "100/6. Résultat : 16.7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "P(non A) si P(A) = 0,3 :",
+        "answer": "0.7",
+        "tolerance": 0.001,
+        "hint": "1 − 0,3.",
+        "steps": [
+          "1 − 0,3. Résultat : 0.7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner des probabilités d'événements non incompatibles sans retrancher l'intersection.",
+      "why": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+      "right": "Penser à P(A ∩ B)."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Tirages dans une urne",
+      "situation": "Une urne contient 4 boules rouges et 6 boules noires. On tire une boule.",
+      "tasks": [
+        {
+          "prompt": "Calcule P(rouge).",
+          "points": 2,
+          "hint": "4/10.",
+          "answer": "0,4."
+        },
+        {
+          "prompt": "Calcule P(noire).",
+          "points": 1,
+          "hint": "1 − 0,4.",
+          "answer": "0,6."
+        },
+        {
+          "prompt": "On tire deux boules avec remise : calcule P(rouge puis rouge).",
+          "points": 3,
+          "hint": "0,4 × 0,4.",
+          "answer": "0,16."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Dénombrer.",
+        "Favorables sur possibles.",
+        "Contraire : 1 − P.",
+        "Indépendance : produit.",
+        "Union : retrancher l'intersection."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Probabilité",
+          "back": "Favorables/possibles."
+        },
+        {
+          "front": "P(A) + P(non A)",
+          "back": "1."
+        },
+        {
+          "front": "Indépendants",
+          "back": "P(A ∩ B) = P(A)P(B)."
+        },
+        {
+          "front": "C(n, p)",
+          "back": "n!/(p!(n−p)!)."
+        },
+        {
+          "front": "Conditionnelle",
+          "back": "P(A ∩ B)/P(B)."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "P(pile, pile) pour deux lancers :",
+          "answer": "0.25",
+          "tolerance": 0.001,
+          "hint": "1/4.",
+          "steps": [
+            "1/4. Résultat : 0.25."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "P(rouge) : 3 rouges et 2 vertes :",
+          "answer": "0.6",
+          "tolerance": 0.001,
+          "hint": "3/5.",
+          "steps": [
+            "3/5. Résultat : 0.6."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "P(rouge puis rouge) sans remise : 3 rouges et 2 vertes :",
+          "answer": "0.3",
+          "tolerance": 0.001,
+          "hint": "3/5 × 2/4.",
+          "steps": [
+            "3/5 × 2/4. Résultat : 0.3."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "P(A ∪ B) = 0,5 + 0,4 − 0,2 :",
+          "answer": "0.7",
+          "tolerance": 0.001,
+          "hint": "Formule.",
+          "steps": [
+            "Formule. Résultat : 0.7."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Deux événements incompatibles :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "sont indépendants",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "ne peuvent pas se produire ensemble"
+            },
+            {
+              "id": "c",
+              "label": "ont la même probabilité",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Intersection vide.",
+          "steps": [
+            "La bonne réponse est : ne peuvent pas se produire ensemble."
+          ]
+        }
+      ]
+    }
+  ]
+}

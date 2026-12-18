@@ -1,0 +1,417 @@
+{
+  "slug": "gce-o-phy-sound",
+  "locale": "en",
+  "topicCode": "PG.PHY.SOUND",
+  "title": "Sound: speed, echoes, pitch and loudness",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Waves, light and sound",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe how sound is produced and travels",
+    "Calculate distance using the speed of sound and echoes",
+    "Relate pitch to frequency and loudness to amplitude"
+  ],
+  "competences": [
+    "Use v = fλ for sound",
+    "Explain why sound cannot travel in a vacuum"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "F34.PHY.SOU.1",
+    "GCE-O.PHY.WAV.3"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In a thunderstorm over Douala you see the flash first and hear the thunder a few seconds later. Light is nearly instant, while sound is slower, and that delay can tell you how far away the storm is."
+    },
+    {
+      "type": "definition",
+      "term": "Sound",
+      "md": "Sound is a **longitudinal wave** produced by a vibrating object. It travels by compressions and rarefactions of a **material medium** (solid, liquid or gas). It cannot travel through a **vacuum**."
+    },
+    {
+      "type": "formula",
+      "label": "Speed of a wave",
+      "expr": "v = f × λ   and   v = distance ÷ time",
+      "md": "v is the speed in m/s, f the frequency in hertz and λ the wavelength in metres."
+    },
+    {
+      "type": "explain",
+      "title": "Speed of sound in different media",
+      "md": "Sound travels fastest in **solids**, slower in **liquids** and slowest in **gases**, because the particles are closer together in solids. In air at room temperature the speed is about **340 m/s** (some books use 330 m/s; use the value given in the question). Sound travels faster in warm air than in cold air.",
+      "simpler": "Closer particles, faster sound."
+    },
+    {
+      "type": "explain",
+      "title": "Echoes",
+      "md": "An echo is sound reflected from a hard surface. The sound travels to the surface and back, so the distance travelled is **twice** the distance to the surface: **d = v × t ÷ 2**. Echoes are used in sonar to measure the depth of the sea. Echoes are heard separately only if the delay is more than about 0.1 s.",
+      "simpler": "Halve it for the one-way distance."
+    },
+    {
+      "type": "explain",
+      "title": "Pitch and loudness",
+      "md": "**Pitch** depends on the **frequency**: a higher frequency gives a higher pitch. **Loudness** depends on the **amplitude**: a bigger amplitude gives a louder sound. Humans hear frequencies from about **20 Hz to 20 000 Hz**. Sounds above 20 000 Hz are **ultrasound**, used in medical scans.",
+      "simpler": "Frequency = pitch, amplitude = loudness."
+    },
+    {
+      "type": "method",
+      "title": "Solving an echo problem",
+      "steps": [
+        "Write down the speed of sound and the time between sound and echo.",
+        "Find the total distance: d = v × t.",
+        "Divide by 2 to get the distance to the reflecting surface.",
+        "State the unit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Echo from a cliff",
+      "statement": "A shout is heard back after 2 s. Find the distance to the cliff (v = 340 m/s).",
+      "steps": [
+        "Total distance = 340 × 2 = 680 m.",
+        "One-way = 680 ÷ 2 = 340 m."
+      ],
+      "result": "340 m."
+    },
+    {
+      "type": "example",
+      "title": "Wave equation",
+      "statement": "A sound has frequency 500 Hz and wavelength 0.68 m. Find its speed.",
+      "steps": [
+        "v = f × λ.",
+        "v = 500 × 0.68 = 340."
+      ],
+      "result": "340 m/s."
+    },
+    {
+      "type": "example",
+      "title": "Thunder",
+      "statement": "Thunder is heard 3 s after lightning. How far is the storm (v = 340 m/s)?",
+      "steps": [
+        "Light is nearly instant.",
+        "d = 340 × 3 = 1 020 m."
+      ],
+      "result": "About 1 020 m."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Sound cannot travel through",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a vacuum"
+          },
+          {
+            "id": "b",
+            "label": "water",
+            "whyWrong": "It travels well in water."
+          },
+          {
+            "id": "c",
+            "label": "steel",
+            "whyWrong": "It travels fastest in steel."
+          }
+        ],
+        "answer": "a",
+        "hint": "It needs particles.",
+        "steps": [
+          "No medium, no sound."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a louder sound has a larger amplitude.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Loudness ↔ amplitude.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the distance in metres travelled by sound in 4 s at 340 m/s.",
+        "answer": "1360",
+        "hint": "d = vt.",
+        "steps": [
+          "340 × 4 = 1 360."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A note of frequency 400 Hz has a wavelength of 0.85 m. Find its speed in m/s.",
+        "answer": "340",
+        "hint": "v = fλ.",
+        "steps": [
+          "400 × 0.85 = 340."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The distance to a cliff is v × t.",
+      "why": "In an echo the sound goes to the cliff and back, so v × t is the total distance.",
+      "right": "Distance to the cliff = v × t ÷ 2."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Higher amplitude means higher pitch.",
+      "why": "Amplitude controls loudness; frequency controls pitch.",
+      "right": "Pitch: frequency. Loudness: amplitude."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A ship sends a pulse to the sea bed and receives the echo after 0.4 s. The speed in water is 1 500 m/s. Find the depth in metres.",
+        "answer": "300",
+        "hint": "Halve the total distance.",
+        "steps": [
+          "Total = 1 500 × 0.4 = 600 m.",
+          "Depth = 300 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Find the wavelength in metres of a 170 Hz sound travelling at 340 m/s.",
+        "answer": "2",
+        "hint": "λ = v ÷ f.",
+        "steps": [
+          "340 ÷ 170 = 2."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why you hear thunder after you see lightning.",
+      "model": "Light travels at about 300 million m/s and reaches you almost instantly. Sound travels at only about 340 m/s, so it takes longer to arrive. The time delay is longer when the storm is further away.",
+      "checklist": [
+        "Light is much faster",
+        "Sound is slower",
+        "Delay grows with distance"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A mountain echo",
+      "situation": "A hiker shouts towards a mountain and hears the echo 3 s later. Take the speed of sound as 340 m/s.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the total distance travelled by the sound.",
+          "answer": "340 × 3 = **1 020 m**."
+        },
+        {
+          "prompt": "(b) Find the distance to the mountain.",
+          "answer": "1 020 ÷ 2 = **510 m**."
+        },
+        {
+          "prompt": "(c) State what would happen to the delay if the hiker stood closer.",
+          "answer": "The delay would be **shorter**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sound is a longitudinal wave that needs a medium.",
+        "Speed: solids > liquids > gases; about 340 m/s in air.",
+        "v = fλ.",
+        "Echo distance = vt ÷ 2.",
+        "Pitch: frequency. Loudness: amplitude.",
+        "Audible range: 20 Hz to 20 000 Hz."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Wave equation",
+          "back": "v = fλ"
+        },
+        {
+          "front": "Echo distance",
+          "back": "d = vt ÷ 2"
+        },
+        {
+          "front": "Pitch depends on",
+          "back": "Frequency"
+        },
+        {
+          "front": "Loudness depends on",
+          "back": "Amplitude"
+        },
+        {
+          "front": "Audible range",
+          "back": "20 Hz to 20 000 Hz"
+        },
+        {
+          "front": "Ultrasound",
+          "back": "Above 20 000 Hz"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Sound is a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "longitudinal wave"
+            },
+            {
+              "id": "b",
+              "label": "transverse wave",
+              "whyWrong": "That describes light."
+            },
+            {
+              "id": "c",
+              "label": "particle",
+              "whyWrong": "It is a wave."
+            }
+          ],
+          "answer": "a",
+          "hint": "Compressions and rarefactions.",
+          "steps": [
+            "Longitudinal."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Sound travels fastest in",
+          "choices": [
+            {
+              "id": "a",
+              "label": "steel"
+            },
+            {
+              "id": "b",
+              "label": "air",
+              "whyWrong": "It is slowest there."
+            },
+            {
+              "id": "c",
+              "label": "water",
+              "whyWrong": "Faster than air but slower than steel."
+            }
+          ],
+          "answer": "a",
+          "hint": "Solids.",
+          "steps": [
+            "Steel."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the speed of a wave with frequency 20 Hz and wavelength 17 m.",
+          "answer": "340",
+          "hint": "v = fλ.",
+          "steps": [
+            "20 × 17 = 340."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Thunder is heard 5 s after lightning. Find the distance in metres (v = 340 m/s).",
+          "answer": "1700",
+          "hint": "d = vt.",
+          "steps": [
+            "340 × 5 = 1 700."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "A sound gets higher in pitch while its loudness stays the same. Which changes?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Frequency increases"
+            },
+            {
+              "id": "b",
+              "label": "Amplitude increases",
+              "whyWrong": "That makes it louder."
+            },
+            {
+              "id": "c",
+              "label": "Speed decreases",
+              "whyWrong": "Speed is set by the medium."
+            }
+          ],
+          "answer": "a",
+          "hint": "Pitch.",
+          "steps": [
+            "Frequency."
+          ]
+        }
+      ]
+    }
+  ]
+}

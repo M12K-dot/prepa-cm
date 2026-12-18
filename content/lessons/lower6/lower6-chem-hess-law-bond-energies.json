@@ -1,0 +1,490 @@
+{
+  "slug": "lower6-chem-hess-law-bond-energies",
+  "locale": "en",
+  "topicCode": "GA.CHI.ENERGETICS",
+  "title": "Enthalpy changes, Hess's law and bond energies",
+  "subject": "CHI",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Chemical energetics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Define standard enthalpy changes of formation and combustion",
+    "State Hess's law and use enthalpy cycles to calculate enthalpy changes",
+    "Estimate an enthalpy change of reaction from average bond energies"
+  ],
+  "competences": [
+    "Build and read an enthalpy cycle with correct arrow directions and signs",
+    "Explain why bond-energy values give only approximate results"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "L6.CHI.ENE.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In many homes in Yaoundé, meals are cooked with a bottle of domestic gas (mainly butane). How much heat does burning the gas release, and where does that energy come from? It comes from **breaking and making chemical bonds**.\n\nMany enthalpy changes cannot be measured directly. Hess's law lets you calculate them from values that are easy to measure, such as enthalpies of combustion."
+    },
+    {
+      "type": "definition",
+      "term": "Enthalpy change ΔH",
+      "md": "The **enthalpy change** ΔH of a reaction is the heat energy exchanged with the surroundings at constant pressure. **Exothermic**: heat released, ΔH < 0. **Endothermic**: heat absorbed, ΔH > 0.\n\nStandard values (symbol ΔH⦵) refer to 298 K, 100 kPa, and substances in their standard states."
+    },
+    {
+      "type": "explain",
+      "title": "Two important standard enthalpy changes",
+      "md": "- **Standard enthalpy change of formation** ΔHf⦵: the enthalpy change when **one mole** of a compound is formed from its elements in their standard states. Example: C(s) + 2H₂(g) → CH₄(g). For an element in its standard state, ΔHf⦵ = 0.\n- **Standard enthalpy change of combustion** ΔHc⦵: the enthalpy change when **one mole** of a substance is burned completely in oxygen. Example: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). It is always negative.",
+      "simpler": "Formation: build one mole of the compound from elements. Combustion: burn one mole of the substance.",
+      "more": "The formation of methane from carbon and hydrogen does not happen cleanly in the laboratory, so its ΔHf⦵ cannot be measured directly. Combustions are easy to measure with a calorimeter. Hess's law links the two."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Hess's law",
+      "md": "The total enthalpy change of a reaction is **independent of the route** taken, provided the initial and final conditions are the same. It is a consequence of the conservation of energy."
+    },
+    {
+      "type": "formula",
+      "label": "Using formation and combustion data",
+      "expr": "ΔHr = Σ ΔHf(products) − Σ ΔHf(reactants) ;  ΔHr = Σ ΔHc(reactants) − Σ ΔHc(products)"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 190'><text x='10' y='30' font-size='13' fill='#0f172a'>C(s) + 2H₂(g) + 2O₂</text><text x='200' y='30' font-size='13' fill='#0f172a'>CH₄(g) + 2O₂</text><text x='95' y='175' font-size='13' fill='#0f172a'>CO₂(g) + 2H₂O(l)</text><line x1='140' y1='25' x2='195' y2='25' stroke='#047857' stroke-width='2'/><polygon points='195,20 205,25 195,30' fill='#047857'/><text x='150' y='15' font-size='12' fill='#047857'>ΔHf (CH₄) ?</text><line x1='60' y1='38' x2='115' y2='155' stroke='#b45309' stroke-width='2'/><polygon points='109,152 118,160 119,148' fill='#b45309'/><text x='10' y='100' font-size='11' fill='#b45309'>ΔHc(C) + 2ΔHc(H₂)</text><line x1='240' y1='38' x2='185' y2='155' stroke='#b45309' stroke-width='2'/><polygon points='181,148 182,160 191,152' fill='#b45309'/><text x='220' y='100' font-size='11' fill='#b45309'>ΔHc(CH₄)</text></svg>",
+      "alt": "Enthalpy cycle: the top arrow goes from carbon and hydrogen to methane (unknown ΔHf). Two arrows go down to carbon dioxide and water: one from the elements, labelled ΔHc(C) + 2ΔHc(H₂), one from methane, labelled ΔHc(CH₄).",
+      "caption": "Both routes from the elements to CO₂ + 2H₂O have the same total enthalpy change."
+    },
+    {
+      "type": "example",
+      "title": "ΔHf of methane from combustion data",
+      "statement": "Given ΔHc⦵: C(s) = −393.5 kJ mol⁻¹, H₂(g) = −285.8 kJ mol⁻¹, CH₄(g) = −890.3 kJ mol⁻¹. Calculate ΔHf⦵ of CH₄.",
+      "steps": [
+        "Route 1 (direct down): ΔHc(C) + 2ΔHc(H₂) = −393.5 + 2(−285.8) = −965.1 kJ.",
+        "Route 2: ΔHf(CH₄) + ΔHc(CH₄).",
+        "Hess: ΔHf(CH₄) − 890.3 = −965.1, so ΔHf(CH₄) = −965.1 + 890.3."
+      ],
+      "result": "ΔHf⦵(CH₄) = −74.8 kJ mol⁻¹."
+    },
+    {
+      "type": "explain",
+      "title": "Bond energies",
+      "md": "The **bond energy** (bond enthalpy) is the energy needed to break one mole of a given covalent bond in the gaseous state. Breaking bonds is **endothermic**, making bonds is **exothermic**:\n\n- ΔH ≈ Σ(bonds broken) − Σ(bonds formed)\n\nThe values in data tables are **averages** over many compounds, and they apply to gases only. So a ΔH calculated from bond energies is an approximation.",
+      "simpler": "Pay energy to break the old bonds, receive energy when new bonds form. If you receive more than you pay, the reaction is exothermic.",
+      "more": "For methane combustion, bond energies give about −818 kJ mol⁻¹, while the measured ΔHc is −890 kJ mol⁻¹. The difference comes from average values and from water being liquid in the standard combustion (condensation releases extra energy)."
+    },
+    {
+      "type": "lab",
+      "title": "Methane combustion: how the bond energies change ΔH",
+      "md": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g). Break 4 C–H and 2 O=O; form 2 C=O and 4 O–H. Default values (kJ mol⁻¹) are those of the worked example. The graph shows ΔH against the C=O bond energy, with the measured ΔHc = −890 kJ mol⁻¹ for comparison.",
+      "params": [
+        {
+          "name": "eCH",
+          "label": "C–H",
+          "unit": "kJ mol⁻¹",
+          "min": 350,
+          "max": 450,
+          "step": 1,
+          "value": 413
+        },
+        {
+          "name": "eOO",
+          "label": "O=O",
+          "unit": "kJ mol⁻¹",
+          "min": 450,
+          "max": 550,
+          "step": 1,
+          "value": 498
+        },
+        {
+          "name": "eCO",
+          "label": "C=O",
+          "unit": "kJ mol⁻¹",
+          "min": 700,
+          "max": 900,
+          "step": 1,
+          "value": 805
+        },
+        {
+          "name": "eOH",
+          "label": "O–H",
+          "unit": "kJ mol⁻¹",
+          "min": 400,
+          "max": 520,
+          "step": 1,
+          "value": 464
+        }
+      ],
+      "plot": {
+        "xMin": 700,
+        "xMax": 900,
+        "yMin": -1100,
+        "yMax": -500,
+        "xLabel": "C=O bond energy (kJ/mol)",
+        "yLabel": "ΔH (kJ/mol)",
+        "curves": [
+          {
+            "expr": "4*eCH+2*eOO-2*x-4*eOH",
+            "label": "ΔH from bond energies"
+          },
+          {
+            "expr": "-890",
+            "label": "measured ΔHc"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Energy to break bonds",
+          "expr": "4*eCH+2*eOO",
+          "unit": "kJ mol⁻¹",
+          "digits": 0
+        },
+        {
+          "label": "Energy released forming bonds",
+          "expr": "2*eCO+4*eOH",
+          "unit": "kJ mol⁻¹",
+          "digits": 0
+        },
+        {
+          "label": "ΔH (estimate)",
+          "expr": "4*eCH+2*eOO-2*eCO-4*eOH",
+          "unit": "kJ mol⁻¹",
+          "digits": 0
+        }
+      ],
+      "caption": "Tabulated bond energies are averages for gases, so the result is only an approximation: it differs from the measured value (−890 kJ mol⁻¹)."
+    },
+    {
+      "type": "method",
+      "title": "Calculating ΔH from bond energies",
+      "steps": [
+        "Write the balanced equation with displayed formulae (all bonds shown).",
+        "Count and add the energies of all bonds broken in the reactants.",
+        "Count and add the energies of all bonds formed in the products.",
+        "ΔH = (bonds broken) − (bonds formed), with the correct sign."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Burning methane, from bond energies",
+      "statement": "Use the bond energies (kJ mol⁻¹) C–H 413, O=O 498, C=O 805, O–H 464 to estimate ΔH for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g).",
+      "steps": [
+        "Broken: 4 C–H + 2 O=O = 4(413) + 2(498) = 1652 + 996 = 2648 kJ.",
+        "Formed: 2 C=O + 4 O–H = 2(805) + 4(464) = 1610 + 1856 = 3466 kJ.",
+        "ΔH = 2648 − 3466 = −818 kJ."
+      ],
+      "result": "ΔH ≈ −818 kJ mol⁻¹ (exothermic)."
+    },
+    {
+      "type": "example",
+      "title": "Cooking gas",
+      "statement": "ΔHc⦵ of butane C₄H₁₀ is −2877 kJ mol⁻¹. How much heat is released by burning 29 g of butane? (C = 12, H = 1)",
+      "steps": [
+        "M(C₄H₁₀) = 4(12) + 10(1) = 58 g mol⁻¹.",
+        "n = 29 / 58 = 0.50 mol.",
+        "Heat released = 0.50 × 2877 = 1438.5 kJ."
+      ],
+      "result": "About 1440 kJ of heat is released.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the sign of ΔH for an exothermic reaction?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Negative"
+          },
+          {
+            "id": "b",
+            "label": "Positive",
+            "whyWrong": "Positive ΔH means heat is absorbed: endothermic."
+          },
+          {
+            "id": "c",
+            "label": "Zero",
+            "whyWrong": "Zero would mean no heat exchange at all."
+          }
+        ],
+        "answer": "a",
+        "hint": "The system loses enthalpy to the surroundings.",
+        "steps": [
+          "Heat leaves the system, so its enthalpy decreases: ΔH < 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the standard enthalpy change of formation of O₂(g) is zero.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "O₂(g) is an element in its standard state.",
+        "steps": [
+          "Forming O₂(g) from O₂(g) involves no change, so ΔHf⦵ = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Given ΔHf⦵: C₂H₄(g) = +52.3 kJ mol⁻¹ and C₂H₆(g) = −84.7 kJ mol⁻¹, calculate ΔH⦵ in kJ mol⁻¹ for C₂H₄(g) + H₂(g) → C₂H₆(g).",
+        "answer": "-137",
+        "hint": "Products minus reactants; ΔHf of H₂ is zero.",
+        "steps": [
+          "ΔH = ΔHf(C₂H₆) − [ΔHf(C₂H₄) + 0].",
+          "ΔH = −84.7 − 52.3 = −137.0 kJ mol⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Use bond energies H–H 436, Cl–Cl 242 and H–Cl 431 kJ mol⁻¹ to estimate ΔH, in kJ, for H₂(g) + Cl₂(g) → 2HCl(g).",
+        "answer": "-184",
+        "hint": "Two H–Cl bonds are formed.",
+        "steps": [
+          "Broken: 436 + 242 = 678 kJ.",
+          "Formed: 2 × 431 = 862 kJ.",
+          "ΔH = 678 − 862 = −184 kJ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Put in order the steps to estimate ΔH from bond energies.",
+        "data": {
+          "items": [
+            {
+              "id": "s",
+              "label": "Calculate (bonds broken) − (bonds formed)"
+            },
+            {
+              "id": "e",
+              "label": "Write the balanced equation with displayed formulae"
+            },
+            {
+              "id": "f",
+              "label": "Add the energies of the bonds formed"
+            },
+            {
+              "id": "b",
+              "label": "Add the energies of the bonds broken"
+            }
+          ]
+        },
+        "answer": "e,b,f,s",
+        "hint": "You need to see every bond before counting.",
+        "steps": [
+          "Displayed formulae.",
+          "Bonds broken.",
+          "Bonds formed.",
+          "Subtract."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Given ΔHc⦵ (kJ mol⁻¹): C(s) = −393.5, H₂(g) = −285.8, C₂H₅OH(l) = −1367.3. Calculate ΔHf⦵ of ethanol, 2C(s) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l), in kJ mol⁻¹.",
+        "answer": "-277.1",
+        "tolerance": 0.001,
+        "hint": "ΔHf = Σ ΔHc(reactants) − ΔHc(ethanol). Oxygen has no enthalpy of combustion.",
+        "steps": [
+          "Σ ΔHc(reactants) = 2(−393.5) + 3(−285.8) = −787.0 − 857.4 = −1644.4 kJ.",
+          "ΔHf = −1644.4 − (−1367.3) = −277.1 kJ mol⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "ΔH = Σ(bonds formed) − Σ(bonds broken)",
+      "why": "Breaking bonds absorbs energy (positive contribution), forming bonds releases energy (negative contribution). Reversing the order gives the wrong sign.",
+      "right": "ΔH = Σ(bonds broken) − Σ(bonds formed)"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Forgetting to multiply by the number of moles in the equation, e.g. using ΔHc(H₂) once for 2H₂.",
+      "why": "Enthalpy changes are per mole of reaction as written. Two moles of H₂ release twice as much heat as one.",
+      "right": "Multiply each ΔH by its stoichiometric coefficient: 2 × (−285.8) for 2H₂."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Exothermic: ΔH < 0 ; endothermic: ΔH > 0.",
+        "ΔHf⦵: one mole of compound from its elements in standard states; zero for elements.",
+        "ΔHc⦵: one mole of substance burned completely in oxygen; always negative.",
+        "Hess's law: ΔH is independent of the route.",
+        "ΔH ≈ Σ(bonds broken) − Σ(bonds formed), an approximation based on average values."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Hess's law",
+          "back": "The enthalpy change of a reaction is independent of the route, for the same initial and final conditions."
+        },
+        {
+          "front": "Standard conditions",
+          "back": "298 K, 100 kPa, substances in their standard states"
+        },
+        {
+          "front": "ΔHr from formation data",
+          "back": "Σ ΔHf(products) − Σ ΔHf(reactants)"
+        },
+        {
+          "front": "ΔHr from combustion data",
+          "back": "Σ ΔHc(reactants) − Σ ΔHc(products)"
+        },
+        {
+          "front": "ΔH from bond energies",
+          "back": "Σ(bonds broken) − Σ(bonds formed)"
+        },
+        {
+          "front": "Why bond-energy results are approximate",
+          "back": "Tabulated values are averages over many compounds and apply to gases only."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which statement is Hess's law?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Energy is released when bonds are broken",
+              "whyWrong": "Breaking bonds absorbs energy, and this is not Hess's law."
+            },
+            {
+              "id": "b",
+              "label": "The enthalpy change of a reaction is independent of the route taken"
+            },
+            {
+              "id": "c",
+              "label": "All combustion reactions are endothermic",
+              "whyWrong": "Combustions are exothermic."
+            }
+          ],
+          "answer": "b",
+          "hint": "Think about different paths between the same start and end.",
+          "steps": [
+            "Hess's law: same initial and final states give the same ΔH, whatever the route."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Given ΔHf⦵ (kJ mol⁻¹): CH₄(g) = −74.8, CO₂(g) = −393.5, H₂O(l) = −285.8. Calculate ΔHc⦵ of methane in kJ mol⁻¹.",
+          "answer": "-890.3",
+          "tolerance": 0.001,
+          "hint": "CH₄ + 2O₂ → CO₂ + 2H₂O ; products minus reactants.",
+          "steps": [
+            "Products: −393.5 + 2(−285.8) = −965.1 kJ.",
+            "Reactants: −74.8 + 0 = −74.8 kJ.",
+            "ΔHc = −965.1 − (−74.8) = −890.3 kJ mol⁻¹."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Bond energies (kJ mol⁻¹): N≡N 945, H–H 436, N–H 391. Estimate ΔH, in kJ, for N₂(g) + 3H₂(g) → 2NH₃(g).",
+          "answer": "-93",
+          "hint": "Each NH₃ has three N–H bonds.",
+          "steps": [
+            "Broken: 945 + 3(436) = 945 + 1308 = 2253 kJ.",
+            "Formed: 6 N–H = 6(391) = 2346 kJ.",
+            "ΔH = 2253 − 2346 = −93 kJ."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "ΔHc⦵ of butane (M = 58 g mol⁻¹) is −2877 kJ mol⁻¹. How many kJ of heat are released by burning 116 g of butane?",
+          "answer": "5754",
+          "hint": "Find the number of moles first.",
+          "steps": [
+            "n = 116 / 58 = 2.0 mol.",
+            "Heat = 2.0 × 2877 = 5754 kJ."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "True or false: the ΔHc of methane calculated from average bond energies is exactly equal to the measured standard value.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Compare −818 and −890 kJ mol⁻¹.",
+          "steps": [
+            "Bond energies are averages for gases.",
+            "In the standard combustion, water is liquid; condensation releases extra energy.",
+            "So the bond-energy value (≈ −818) differs from the measured value (−890.3)."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "slug": "gce-o-acc-double-entry",
+  "locale": "en",
+  "topicCode": "GO.COMPTA.DOUBLE_ENTRY",
+  "title": "Double entry and the accounting equation",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Recording transactions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "State the accounting equation and show how transactions affect it",
+    "Apply the debit and credit rules to ledger accounts",
+    "Prepare a trial balance and say what it does and does not prove"
+  ],
+  "competences": [
+    "Record a transaction in two accounts",
+    "Locate a trial balance difference by its type"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.ACC.REC.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A trader in Mokolo market starts with 500 000 FCFA in cash, buys goods on credit and sells some for cash. To know at any time how well she is doing, she records **every transaction twice**, in two accounts. This is **double entry**."
+    },
+    {
+      "type": "definition",
+      "term": "Asset, liability, capital",
+      "md": "- **Asset**: something the business owns (cash, stock, equipment, money owed by customers).\n- **Liability**: something the business owes (creditors, loans).\n- **Capital**: the owner's investment in the business; it is what the business owes the owner."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "The accounting equation",
+      "md": "**Assets = Capital + Liabilities**, or Capital = Assets − Liabilities. Every transaction keeps the equation in balance."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Debit and credit rules",
+      "md": "Every transaction has a **debit** entry in one account and an equal **credit** entry in another.\n\n- **Debit** to increase assets and expenses (and to decrease liabilities, capital and income).\n- **Credit** to increase liabilities, capital and income (and to decrease assets and expenses).\n\nTo choose the accounts, ask: which account **receives** the value (debit) and which **gives** it (credit)?"
+    },
+    {
+      "type": "explain",
+      "title": "Recording transactions",
+      "md": "- Owner brings 500 000 FCFA cash: debit Cash, credit Capital.\n- Buys goods on credit from Ngu for 120 000: debit Purchases, credit Ngu (creditor).\n- Sells goods for cash 150 000: debit Cash, credit Sales.\n- Pays rent 30 000 in cash: debit Rent, credit Cash.\n- Buys a table for 40 000 cash: debit Furniture (an asset), credit Cash.",
+      "simpler": "Receiver debited, giver credited."
+    },
+    {
+      "type": "explain",
+      "title": "The trial balance",
+      "md": "After posting, the balance of each ledger account is listed in a **trial balance**: debit balances in one column, credit balances in the other. If double entry has been done correctly, the two totals are equal. The trial balance does **not** prove the accounts are free of error. It does not show errors of **omission** (a transaction not recorded), **commission** (wrong account of the same type), **principle** (wrong class of account), **original entry** (wrong amount in both entries), **compensating** errors (two errors cancelling) or **reversal** of entries."
+    },
+    {
+      "type": "method",
+      "title": "Recording a transaction",
+      "steps": [
+        "Identify the two accounts affected.",
+        "Decide whether each is an asset, liability, capital, expense or income.",
+        "Apply the rules: which is increased or decreased?",
+        "Write: Dr account A, Cr account B, same amount.",
+        "After posting, balance each account and extract the trial balance."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Accounting equation",
+      "statement": "A business has assets of 800 000 FCFA and liabilities of 300 000 FCFA. Find the capital. Then it pays 100 000 of a creditor from cash. What are the new assets, liabilities and capital?",
+      "steps": [
+        "Capital = 800 000 − 300 000 = 500 000.",
+        "Paying a creditor reduces cash (an asset) and the liability by 100 000.",
+        "Assets 700 000, liabilities 200 000.",
+        "Capital = 700 000 − 200 000 = 500 000, unchanged."
+      ],
+      "result": "Capital 500 000; after payment assets 700 000 and liabilities 200 000."
+    },
+    {
+      "type": "example",
+      "title": "A trial balance",
+      "statement": "Using the five transactions above (without the table purchase), prepare the trial balance.",
+      "steps": [
+        "Cash: 500 000 + 150 000 − 30 000 = 620 000 (debit).",
+        "Capital 500 000 (credit); Ngu 120 000 (credit); Sales 150 000 (credit).",
+        "Purchases 120 000 and Rent 30 000 (debit).",
+        "Debits: 620 000 + 120 000 + 30 000 = 770 000.",
+        "Credits: 500 000 + 120 000 + 150 000 = 770 000."
+      ],
+      "result": "Both totals are 770 000 FCFA, so the trial balance agrees."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The business buys a machine and pays by cheque. Which account is debited?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Machinery"
+          },
+          {
+            "id": "b",
+            "label": "Bank",
+            "whyWrong": "The bank account gives value and is credited."
+          },
+          {
+            "id": "c",
+            "label": "Capital",
+            "whyWrong": "The owner's capital is not affected."
+          }
+        ],
+        "answer": "a",
+        "hint": "The asset received.",
+        "steps": [
+          "Debit the asset received (Machinery), credit Bank."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a trial balance that agrees proves there are no errors in the books.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Think of an omitted transaction.",
+        "steps": [
+          "Some errors do not change the totals: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Assets are 900 000 FCFA and liabilities 350 000 FCFA. Find the capital in FCFA.",
+        "answer": "550000",
+        "hint": "Assets − liabilities.",
+        "steps": [
+          "900 000 − 350 000 = 550 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Goods sold for cash. Which pair is correct?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Debit Sales, credit Cash",
+            "whyWrong": "This reverses the entry."
+          },
+          {
+            "id": "b",
+            "label": "Debit Cash, credit Sales"
+          },
+          {
+            "id": "c",
+            "label": "Debit Purchases, credit Cash",
+            "whyWrong": "That records buying goods."
+          }
+        ],
+        "answer": "b",
+        "hint": "Cash receives value; sales is income.",
+        "steps": [
+          "Cash (asset) increases: debit; Sales (income) increases: credit."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Debiting a creditor's account when goods are bought on credit.",
+      "why": "The creditor gives value (goods on credit) and the business now owes more, so the creditor's account is credited.",
+      "right": "Debit Purchases, credit the creditor."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Because debit means decrease, debiting cash makes it lower.",
+      "why": "Debit increases assets, including cash.",
+      "right": "Debit cash when cash is received; credit cash when cash is paid."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A trial balance has debits of 645 000 FCFA. The credit total is 600 000 FCFA. Find the difference in FCFA.",
+        "answer": "45000",
+        "hint": "Subtract.",
+        "steps": [
+          "645 000 − 600 000 = 45 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Capital is 400 000 FCFA at the start. During the year profit is 150 000 FCFA and drawings are 50 000 FCFA. Find the closing capital in FCFA.",
+        "answer": "500000",
+        "hint": "Capital + profit − drawings.",
+        "steps": [
+          "400 000 + 150 000 − 50 000 = 500 000."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why every transaction is recorded in two accounts.",
+      "model": "Each transaction has two sides: something is received and something is given. Cash comes in because goods go out, or an asset is gained because a liability is created. Recording both sides keeps the accounting equation in balance and means total debits always equal total credits.",
+      "checklist": [
+        "Mentions two sides",
+        "Links to the accounting equation",
+        "States debits equal credits"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Starting a business",
+      "situation": "Mrs Tabi started a shop on 1 March with 400 000 FCFA in cash. She bought goods for 150 000 FCFA cash, sold goods for 90 000 FCFA cash, and paid wages of 20 000 FCFA.",
+      "tasks": [
+        {
+          "prompt": "(a) Write the double entry for each transaction.",
+          "answer": "Capital: Dr Cash, Cr Capital 400 000. Goods: Dr Purchases, Cr Cash 150 000. Sales: Dr Cash, Cr Sales 90 000. Wages: Dr Wages, Cr Cash 20 000."
+        },
+        {
+          "prompt": "(b) Find the cash balance.",
+          "answer": "400 000 − 150 000 + 90 000 − 20 000 = **320 000 FCFA** (debit)."
+        },
+        {
+          "prompt": "(c) Show that the trial balance agrees.",
+          "answer": "Debits: Cash 320 000 + Purchases 150 000 + Wages 20 000 = 490 000. Credits: Capital 400 000 + Sales 90 000 = **490 000**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Assets = Capital + Liabilities.",
+        "Every transaction is a debit in one account and a credit in another.",
+        "Debit increases assets and expenses; credit increases liabilities, capital and income.",
+        "Goods bought on credit: debit Purchases, credit the creditor.",
+        "A trial balance lists balances; debits must equal credits.",
+        "Some errors do not affect the trial balance totals."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Accounting equation",
+          "back": "Assets = Capital + Liabilities"
+        },
+        {
+          "front": "Debit increases",
+          "back": "Assets and expenses"
+        },
+        {
+          "front": "Credit increases",
+          "back": "Liabilities, capital and income"
+        },
+        {
+          "front": "Goods sold for cash",
+          "back": "Dr Cash, Cr Sales"
+        },
+        {
+          "front": "Error of omission",
+          "back": "A transaction not recorded at all"
+        },
+        {
+          "front": "Trial balance proves",
+          "back": "Only that debits equal credits"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is an asset?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Money owed by customers"
+            },
+            {
+              "id": "b",
+              "label": "Money owed to suppliers",
+              "whyWrong": "A liability."
+            },
+            {
+              "id": "c",
+              "label": "The owner's capital",
+              "whyWrong": "Capital is not an asset."
+            }
+          ],
+          "answer": "a",
+          "hint": "Something the business owns.",
+          "steps": [
+            "Debtors are assets."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Assets 650 000 FCFA, capital 400 000 FCFA. Find the liabilities in FCFA.",
+          "answer": "250000",
+          "hint": "Assets − capital.",
+          "steps": [
+            "650 000 − 400 000 = 250 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The owner pays rent of 30 000 FCFA by cash. Which accounts change?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Debit Cash, credit Rent",
+              "whyWrong": "Reversed."
+            },
+            {
+              "id": "b",
+              "label": "Debit Rent, credit Cash"
+            },
+            {
+              "id": "c",
+              "label": "Debit Capital, credit Rent",
+              "whyWrong": "Capital is not involved."
+            }
+          ],
+          "answer": "b",
+          "hint": "Expense up, cash down.",
+          "steps": [
+            "Rent is an expense (debit); cash decreases (credit)."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Which error does NOT affect the agreement of the trial balance?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Debiting Cash 15 000 and crediting Sales 10 000",
+              "whyWrong": "The totals differ."
+            },
+            {
+              "id": "b",
+              "label": "Posting a debit but forgetting the credit",
+              "whyWrong": "The totals differ."
+            },
+            {
+              "id": "c",
+              "label": "Failing to record a sale at all"
+            }
+          ],
+          "answer": "c",
+          "hint": "Both sides missing.",
+          "steps": [
+            "An omitted transaction leaves debits equal to credits."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Opening capital 600 000 FCFA, profit 250 000, drawings 100 000, additional capital 50 000. Find closing capital in FCFA.",
+          "answer": "800000",
+          "hint": "Add and subtract.",
+          "steps": [
+            "600 000 + 250 000 + 50 000 − 100 000 = 800 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

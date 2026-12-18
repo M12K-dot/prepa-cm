@@ -1,0 +1,295 @@
+{
+  "slug": "concours-admin-interets-composes-annuites",
+  "locale": "fr",
+  "topicCode": "CG.MATH.FIN_COMPOSE",
+  "title": "Intérêts composés et annuités",
+  "subject": "MATH",
+  "exams": [
+    "ESSEC",
+    "IIA",
+    "ISSEA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Mathématiques financières",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer la valeur acquise à intérêts composés",
+    "Actualiser un capital",
+    "Calculer une annuité constante"
+  ],
+  "competences": [
+    "Maîtriser : Intérêts composés et annuités"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.MATH.FIN_COMPOSE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À intérêts composés, les intérêts rapportent eux-mêmes des intérêts. Un placement de 100 000 F à 10 % ne donne pas 120 000 F au bout de deux ans, mais **121 000 F**."
+    },
+    {
+      "type": "explain",
+      "title": "Valeur acquise et actualisation",
+      "md": "**A = C × (1 + i)ⁿ** où i est le taux par période (en décimal) et n le nombre de périodes. Pour trouver le capital d'aujourd'hui qui vaudra A dans n périodes : **C = A × (1 + i)⁻ⁿ** (actualisation). Exemple : 100 000 F à 10 % pendant 3 ans : A = 100 000 × 1,1³ = 133 100 F."
+    },
+    {
+      "type": "explain",
+      "title": "Les annuités constantes",
+      "md": "Pour rembourser une dette V par n annuités constantes, la première étant payée un an après : **a = V × i / (1 − (1 + i)⁻ⁿ)**. La **valeur acquise** de n annuités a versées en fin de période est **A = a × ((1 + i)ⁿ − 1) / i**. Exemple : V = 100 000 F, i = 10 %, n = 2 : a = 10 000 / (1 − 1/1,21) ≈ 57 619 F."
+    },
+    {
+      "type": "example",
+      "title": "Capitalisation",
+      "statement": "100 000 F placés 2 ans à 10 % composés.",
+      "steps": [
+        "1,1² = 1,21.",
+        "A = 100 000 × 1,21."
+      ],
+      "result": "121 000 F (contre 120 000 F à intérêts simples)."
+    },
+    {
+      "type": "example",
+      "title": "Actualisation",
+      "statement": "Quel capital aujourd'hui vaut 121 000 F dans 2 ans à 10 % ?",
+      "steps": [
+        "C = 121 000/1,21."
+      ],
+      "result": "100 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "1,1² = ",
+        "answer": "1.21",
+        "tolerance": 0.001,
+        "hint": "1,1 × 1,1.",
+        "steps": [
+          "1,1 × 1,1. Résultat : 1.21."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A (F) : 100 000 F à 10 % pendant 2 ans.",
+        "answer": "121000",
+        "tolerance": 0,
+        "hint": "× 1,21.",
+        "steps": [
+          "× 1,21. Résultat : 121000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A (F) : 100 000 F à 10 % pendant 3 ans.",
+        "answer": "133100",
+        "tolerance": 0,
+        "hint": "× 1,331.",
+        "steps": [
+          "× 1,331. Résultat : 133100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Capital (F) valant 121 000 F dans 2 ans à 10 % :",
+        "answer": "100000",
+        "tolerance": 0,
+        "hint": "121 000/1,21.",
+        "steps": [
+          "121 000/1,21. Résultat : 100000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Annuité constante (F) : V = 100 000, i = 10 %, n = 2 (arrondi à l'unité).",
+        "answer": "57619",
+        "tolerance": 0.001,
+        "hint": "V × i/(1 − 1,1⁻²).",
+        "steps": [
+          "V × i/(1 − 1,1⁻²). Résultat : 57619."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la formule d'intérêts simples pour des intérêts composés.",
+      "why": "Les intérêts composés se calculent sur le capital augmenté des intérêts précédents.",
+      "right": "A = C(1 + i)ⁿ et non C(1 + i × n)."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un placement",
+      "situation": "Awa place 500 000 F à 6 % composés pendant 2 ans.",
+      "tasks": [
+        {
+          "prompt": "Calcule 1,06².",
+          "points": 1,
+          "hint": "Multiplie.",
+          "answer": "1,1236."
+        },
+        {
+          "prompt": "Calcule la valeur acquise.",
+          "points": 2,
+          "hint": "× 500 000.",
+          "answer": "561 800 F."
+        },
+        {
+          "prompt": "Calcule les intérêts.",
+          "points": 2,
+          "hint": "A − C.",
+          "answer": "61 800 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A = C(1 + i)ⁿ.",
+        "C = A(1 + i)⁻ⁿ.",
+        "Annuité a = V i / (1 − (1+i)⁻ⁿ).",
+        "Composés > simples dès n = 2.",
+        "Taux et période dans la même unité."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Valeur acquise",
+          "back": "C(1 + i)ⁿ."
+        },
+        {
+          "front": "Actualisation",
+          "back": "A(1 + i)⁻ⁿ."
+        },
+        {
+          "front": "Annuité constante",
+          "back": "V·i/(1 − (1+i)⁻ⁿ)."
+        },
+        {
+          "front": "Intérêts composés",
+          "back": "Intérêts sur les intérêts."
+        },
+        {
+          "front": "Simples vs composés",
+          "back": "Linéaire contre exponentiel."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Intérêts composés (F) sur 100 000 F à 10 % en 2 ans :",
+          "answer": "21000",
+          "tolerance": 0,
+          "hint": "121 000 − 100 000.",
+          "steps": [
+            "121 000 − 100 000. Résultat : 21000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A (F) : 200 000 F à 5 % pendant 2 ans.",
+          "answer": "220500",
+          "tolerance": 0,
+          "hint": "× 1,1025.",
+          "steps": [
+            "× 1,1025. Résultat : 220500."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "1,05² = ",
+          "answer": "1.1025",
+          "tolerance": 0.001,
+          "hint": "1,05 × 1,05.",
+          "steps": [
+            "1,05 × 1,05. Résultat : 1.1025."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A = C(1 + i)ⁿ correspond à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la capitalisation à intérêts composés"
+            },
+            {
+              "id": "b",
+              "label": "les intérêts simples",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'escompte commercial",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Puissance n.",
+          "steps": [
+            "La bonne réponse est : la capitalisation à intérêts composés."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Annuité (F) : trois annuités de 10 000 F ; somme versée au total.",
+          "answer": "30000",
+          "tolerance": 0,
+          "hint": "3 × 10 000.",
+          "steps": [
+            "3 × 10 000. Résultat : 30000."
+          ]
+        }
+      ]
+    }
+  ]
+}

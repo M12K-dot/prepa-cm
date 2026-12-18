@@ -1,0 +1,402 @@
+{
+  "slug": "gce-o-cs-hardware-memory-storage",
+  "locale": "en",
+  "topicCode": "GO.CS.HARDWARE",
+  "title": "Computer hardware: CPU, memory, storage and devices",
+  "subject": "INFO",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Computer systems",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe the parts and functions of the CPU",
+    "Distinguish RAM, ROM and secondary storage",
+    "Classify input, output and storage devices",
+    "Convert between units of data storage"
+  ],
+  "competences": [
+    "Choose a device for a described task",
+    "Calculate how many files fit in a storage device"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.CS.HW.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "When a student in Garoua types an essay, the keyboard sends data to the processor, memory holds the document while it is edited, a disk keeps it for later and the screen shows the result. Each part is a piece of **hardware**."
+    },
+    {
+      "type": "definition",
+      "term": "Hardware and the IPO cycle",
+      "md": "**Hardware** is the physical part of a computer. Computers follow the **input → processing → output** cycle with **storage** to keep data."
+    },
+    {
+      "type": "explain",
+      "title": "The CPU",
+      "md": "The **central processing unit** contains:\n- the **ALU** (arithmetic logic unit), which does calculations and comparisons;\n- the **control unit**, which fetches, decodes and runs instructions;\n- **registers**, tiny, very fast stores.\n\nSpeed is measured in **GHz** (clock cycles per second); more cores means more tasks in parallel. **Cache** is a small fast memory between CPU and RAM.",
+      "simpler": "ALU calculates, control unit directs."
+    },
+    {
+      "type": "explain",
+      "title": "Memory",
+      "md": "**RAM** (random access memory) is **volatile**: it loses its contents when power is off; it holds programs and data in use. **ROM** (read-only memory) is **non-volatile**: it holds start-up instructions (BIOS). **Secondary storage** keeps data permanently: **hard disk** (HDD, magnetic), **solid-state drive** (SSD, flash, faster, no moving parts), **flash drive**, memory card, and **optical disc** (CD, DVD). **Cloud storage** keeps files on remote servers.",
+      "simpler": "RAM forgets; storage remembers."
+    },
+    {
+      "type": "explain",
+      "title": "Input and output devices",
+      "md": "- **Input**: keyboard, mouse, scanner, microphone, webcam, touch screen, barcode reader, sensors.\n- **Output**: monitor, printer, speakers, projector.\n- **Both**: touch screen, modem.\n\nLaser printers are fast and good for volume; inkjet printers are cheaper for photos; dot-matrix printers can make carbon copies.",
+      "simpler": "Input sends data in; output presents results."
+    },
+    {
+      "type": "formula",
+      "label": "Storage units",
+      "expr": "8 bits = 1 byte; 1 KB = 1 024 bytes; 1 MB = 1 024 KB; 1 GB = 1 024 MB; 1 TB = 1 024 GB",
+      "md": "In some syllabi 1 000 is used for approximate work; use 1 024 unless told otherwise."
+    },
+    {
+      "type": "method",
+      "title": "Choosing hardware",
+      "steps": [
+        "Identify the task.",
+        "Decide whether it is input, output, processing or storage.",
+        "Compare speed, capacity, portability and cost.",
+        "Pick the device that meets the need at reasonable cost."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Unit conversion",
+      "statement": "Convert 2 GB to MB.",
+      "steps": [
+        "1 GB = 1 024 MB.",
+        "2 × 1 024 = 2 048."
+      ],
+      "result": "2 048 MB."
+    },
+    {
+      "type": "example",
+      "title": "Files on a drive",
+      "statement": "How many 5 MB photos fit on a 1 GB flash drive?",
+      "steps": [
+        "1 GB = 1 024 MB.",
+        "1 024 ÷ 5 = 204.8, so 204 whole photos."
+      ],
+      "result": "204 photos."
+    },
+    {
+      "type": "example",
+      "title": "Choice of device",
+      "statement": "A shop wants to read prices quickly at the till. Name a suitable input device.",
+      "steps": [
+        "Items carry barcodes.",
+        "A barcode reader scans them accurately."
+      ],
+      "result": "A barcode reader."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which memory loses its contents when the power is switched off?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "RAM"
+          },
+          {
+            "id": "b",
+            "label": "ROM",
+            "whyWrong": "Non-volatile."
+          },
+          {
+            "id": "c",
+            "label": "SSD",
+            "whyWrong": "Stores permanently."
+          }
+        ],
+        "answer": "a",
+        "hint": "Volatile.",
+        "steps": [
+          "RAM."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the ALU performs arithmetic and logic operations.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "A in ALU.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convert 3 MB to KB.",
+        "answer": "3072",
+        "hint": "× 1 024.",
+        "steps": [
+          "3 × 1 024 = 3 072."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many bits are in 4 bytes?",
+        "answer": "32",
+        "hint": "× 8.",
+        "steps": [
+          "32."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "RAM and a hard disk are the same, because both store data.",
+      "why": "RAM is fast and temporary, used while the computer runs; a hard disk stores data permanently but is slower.",
+      "right": "Use RAM for working data, storage for keeping files."
+    },
+    {
+      "type": "mistake",
+      "wrong": "A touch screen is only an output device.",
+      "why": "It both displays information and accepts touch input.",
+      "right": "It is both an input and output device."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many 2 MB files fit on a 4 GB card? (1 GB = 1 024 MB)",
+        "answer": "2048",
+        "hint": "4 096 ÷ 2.",
+        "steps": [
+          "4 × 1 024 = 4 096 MB.",
+          "÷ 2 = 2 048."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A file of 3 072 KB is how many MB?",
+        "answer": "3",
+        "hint": "÷ 1 024.",
+        "steps": [
+          "3 MB."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between RAM and secondary storage using a document.",
+      "model": "While I am typing a document, the program and the text are held in RAM because RAM is fast, but RAM is cleared when power goes off. When I save, the document is copied to secondary storage such as a hard disk or flash drive, which keeps data without power. Next time I open it, it is copied back into RAM.",
+      "checklist": [
+        "RAM is fast and volatile",
+        "Storage is permanent",
+        "Saving copies from RAM to storage"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A student's computer",
+      "situation": "A student buys a laptop with an SSD of 256 GB and 8 GB of RAM.",
+      "tasks": [
+        {
+          "prompt": "(a) Which of these loses data when switched off?",
+          "answer": "The **RAM**."
+        },
+        {
+          "prompt": "(b) How many MB are in the 256 GB SSD?",
+          "answer": "256 × 1 024 = **262 144 MB**."
+        },
+        {
+          "prompt": "(c) Give one advantage of an SSD over a hard disk.",
+          "answer": "It is **faster** and has **no moving parts**, so it is more robust."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The CPU has an ALU, a control unit and registers.",
+        "RAM is volatile; ROM is non-volatile.",
+        "Secondary storage keeps data permanently.",
+        "Input: keyboard, mouse, scanner; output: monitor, printer.",
+        "8 bits = 1 byte and 1 KB = 1 024 bytes.",
+        "Choose a device by the task."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "ALU",
+          "back": "Does arithmetic and logic"
+        },
+        {
+          "front": "RAM",
+          "back": "Volatile working memory"
+        },
+        {
+          "front": "ROM",
+          "back": "Non-volatile; holds start-up instructions"
+        },
+        {
+          "front": "SSD",
+          "back": "Fast flash storage with no moving parts"
+        },
+        {
+          "front": "1 byte",
+          "back": "8 bits"
+        },
+        {
+          "front": "1 GB",
+          "back": "1 024 MB"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is an input device?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Scanner"
+            },
+            {
+              "id": "b",
+              "label": "Printer",
+              "whyWrong": "Output."
+            },
+            {
+              "id": "c",
+              "label": "Speaker",
+              "whyWrong": "Output."
+            }
+          ],
+          "answer": "a",
+          "hint": "Sends data in.",
+          "steps": [
+            "Scanner."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convert 5 GB to MB.",
+          "answer": "5120",
+          "hint": "× 1 024.",
+          "steps": [
+            "5 120."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which unit measures CPU clock speed?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "GB",
+              "whyWrong": "Storage."
+            },
+            {
+              "id": "b",
+              "label": "GHz"
+            },
+            {
+              "id": "c",
+              "label": "dpi",
+              "whyWrong": "Print resolution."
+            }
+          ],
+          "answer": "b",
+          "hint": "Cycles per second.",
+          "steps": [
+            "GHz."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "How many bytes in 2 KB?",
+          "answer": "2048",
+          "hint": "× 1 024.",
+          "steps": [
+            "2 048."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "How many 8 MB videos fit in 2 GB (whole files)?",
+          "answer": "256",
+          "hint": "2 048 ÷ 8.",
+          "steps": [
+            "256."
+          ]
+        }
+      ]
+    }
+  ]
+}

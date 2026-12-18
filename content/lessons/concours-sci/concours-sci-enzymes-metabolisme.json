@@ -1,0 +1,382 @@
+{
+  "slug": "concours-sci-enzymes-metabolisme",
+  "locale": "fr",
+  "topicCode": "CS.SVT.METABOLISME",
+  "title": "Enzymes et métabolisme énergétique : respiration et fermentation",
+  "subject": "SVT",
+  "exams": [
+    "FMSB",
+    "FASA",
+    "ENS_SCIENCES",
+    "ENSAI",
+    "COLTECH"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Biochimie et métabolisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire l'action et la spécificité d'une enzyme",
+    "Citer les facteurs de l'activité enzymatique",
+    "Comparer respiration et fermentation",
+    "Faire un bilan en ATP, O₂ et CO₂"
+  ],
+  "competences": [
+    "Répondre aux QCM d'enzymologie et de métabolisme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.SVT.METABOLISME"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une réaction de 10 minutes au laboratoire se fait en une seconde dans une cellule grâce aux **enzymes**. Et l'énergie de la cellule vient de la dégradation du glucose, par **respiration** (avec dioxygène) ou par **fermentation** (sans dioxygène)."
+    },
+    {
+      "type": "definition",
+      "term": "Enzyme",
+      "md": "Protéine qui joue le rôle de catalyseur biologique : elle accélère une réaction chimique sans être consommée et sans changer l'équilibre. Elle agit sur un substrat précis, au niveau de son **site actif**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Propriétés des enzymes",
+      "md": "- **Spécificité d'action** : une enzyme catalyse un seul type de réaction.\n- **Spécificité de substrat** : le substrat s'ajuste au site actif (clé et serrure).\n- Activité maximale à une **température optimale** (≈ 37 °C chez l'homme) et un **pH optimal**.\n- Une température trop élevée **dénature** la protéine : l'activité disparaît."
+    },
+    {
+      "type": "explain",
+      "title": "Les facteurs de l'activité",
+      "md": "La vitesse d'une réaction enzymatique augmente avec la concentration en substrat, puis atteint un **plateau** (Vmax) quand toutes les enzymes sont occupées. La courbe en fonction de la température ou du pH est **en cloche**, avec un optimum. Le froid ralentit sans détruire l'enzyme ; la chaleur excessive la détruit de façon irréversible.",
+      "simpler": "Trop chaud ou trop acide, l'enzyme perd sa forme et ne marche plus."
+    },
+    {
+      "type": "explain",
+      "title": "Respiration et fermentation",
+      "md": "- **Respiration** : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie. Elle commence par la glycolyse dans le cytoplasme, puis le cycle de Krebs (matrice) et la chaîne respiratoire (membrane interne de la mitochondrie). Bilan classique des cours : **36 ATP** par glucose.\n- **Fermentation** (sans O₂) : la glycolyse seule, suivie d'une réduction du pyruvate (lactique ou alcoolique). Bilan : **2 ATP** par glucose.",
+      "more": "La photosynthèse fait l'inverse : 6 CO₂ + 6 H₂O + lumière → C₆H₁₂O₆ + 6 O₂."
+    },
+    {
+      "type": "method",
+      "title": "Faire un bilan de respiration",
+      "steps": [
+        "Écrire l'équation avec les coefficients.",
+        "Relier les quantités par les coefficients (1 glucose → 6 O₂, 6 CO₂).",
+        "Multiplier par le nombre de moles de glucose.",
+        "Pour l'ATP, utiliser 36 (respiration) ou 2 (fermentation)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Dioxygène consommé",
+      "statement": "2 mol de glucose sont dégradées par respiration. Quelle quantité de O₂ ?",
+      "steps": [
+        "1 glucose : 6 O₂.",
+        "2 × 6 = 12."
+      ],
+      "result": "12 mol de O₂."
+    },
+    {
+      "type": "example",
+      "title": "Rendement relatif",
+      "statement": "3 mol de glucose : ATP par respiration et par fermentation ?",
+      "steps": [
+        "Respiration : 3 × 36 = 108.",
+        "Fermentation : 3 × 2 = 6."
+      ],
+      "result": "108 ATP contre 6 ATP : 18 fois plus."
+    },
+    {
+      "type": "example",
+      "title": "Effet de la chaleur",
+      "statement": "Une amylase (optimum 37 °C) est chauffée à 90 °C.",
+      "steps": [
+        "À cette température, la structure de la protéine est détruite."
+      ],
+      "result": "L'enzyme est dénaturée : l'activité est perdue, même au retour à 37 °C."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une enzyme est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un catalyseur biologique protéique"
+          },
+          {
+            "id": "b",
+            "label": "un lipide de réserve",
+            "whyWrong": "Les lipides de réserve sont les graisses, pas les enzymes."
+          }
+        ],
+        "answer": "a",
+        "hint": "Protéine.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "ATP produits par fermentation d'une molécule de glucose :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "Glycolyse seule.",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Mol de O₂ consommées pour 2 mol de glucose (respiration) :",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "× 6.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Mol de CO₂ produites par 0,5 mol de glucose (respiration) :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "0,5 × 6.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ATP (bilan classique) pour 3 mol de glucose par respiration :",
+        "answer": "108",
+        "tolerance": 0,
+        "hint": "3 × 36.",
+        "steps": [
+          "108."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ATP pour 5 mol de glucose par fermentation :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "5 × 2.",
+        "steps": [
+          "10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Rapport ATP respiration / ATP fermentation pour 1 mol de glucose :",
+        "answer": "18",
+        "tolerance": 0,
+        "hint": "36/2.",
+        "steps": [
+          "18."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que le froid dénature une enzyme comme la chaleur.",
+      "why": "Le froid ralentit l'enzyme mais sa structure reste intacte : l'activité revient en réchauffant. La chaleur excessive détruit la structure de façon irréversible.",
+      "right": "Froid : activité réduite et réversible. Chaleur élevée : dénaturation irréversible."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi la respiration produit plus d'ATP que la fermentation.",
+      "model": "La fermentation s'arrête à la glycolyse, qui donne seulement 2 ATP. La respiration continue la dégradation du glucose jusqu'au CO₂ dans la mitochondrie, avec le dioxygène comme accepteur final, et libère bien plus d'énergie : environ 36 ATP dans les cours classiques.",
+      "checklist": [
+        "Cite la glycolyse",
+        "Parle de la mitochondrie et de O₂",
+        "Compare 2 et 36"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Levures et respiration",
+      "situation": "Des levures dégradent 1 mol de glucose, d'abord avec dioxygène, puis sans dioxygène.",
+      "tasks": [
+        {
+          "prompt": "Écris l'équation de la respiration.",
+          "points": 2,
+          "hint": "Glucose + O₂.",
+          "answer": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie."
+        },
+        {
+          "prompt": "Quelle quantité de CO₂ pour 1 mol de glucose respiré ?",
+          "points": 2,
+          "hint": "Coefficient 6.",
+          "answer": "6 mol."
+        },
+        {
+          "prompt": "Compare les ATP dans les deux cas.",
+          "points": 3,
+          "hint": "36 contre 2.",
+          "answer": "36 ATP avec O₂ contre 2 ATP sans O₂."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Enzyme : catalyseur protéique, spécifique, site actif.",
+        "Activité : optimum de T et de pH, plateau de Vmax.",
+        "Chaleur forte : dénaturation irréversible.",
+        "Respiration : 6 O₂ → 6 CO₂ ; ~36 ATP par glucose.",
+        "Fermentation : glycolyse seule, 2 ATP."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Enzyme",
+          "back": "Catalyseur protéique spécifique."
+        },
+        {
+          "front": "Dénaturation",
+          "back": "Perte de la structure par chaleur ou pH extrême."
+        },
+        {
+          "front": "Respiration",
+          "back": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O."
+        },
+        {
+          "front": "Fermentation",
+          "back": "Sans O₂, 2 ATP."
+        },
+        {
+          "front": "Glycolyse",
+          "back": "Dans le cytoplasme."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Mol de CO₂ pour 1 mol de glucose respiré :",
+          "answer": "6",
+          "tolerance": 0,
+          "hint": "Coefficient 6.",
+          "steps": [
+            "6."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une enzyme dénaturée par la chaleur :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "perd son activité de façon irréversible"
+            },
+            {
+              "id": "b",
+              "label": "retrouve son activité en refroidissant",
+              "whyWrong": "La dénaturation est irréversible."
+            }
+          ],
+          "answer": "a",
+          "hint": "Structure détruite.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Mol de O₂ pour 4 mol de glucose :",
+          "answer": "24",
+          "tolerance": 0,
+          "hint": "4 × 6.",
+          "steps": [
+            "24."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "ATP pour 2 mol de glucose par respiration (bilan classique) :",
+          "answer": "72",
+          "tolerance": 0,
+          "hint": "2 × 36.",
+          "steps": [
+            "72."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "ATP pour 10 mol de glucose par fermentation :",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "10 × 2.",
+          "steps": [
+            "20."
+          ]
+        }
+      ]
+    }
+  ]
+}

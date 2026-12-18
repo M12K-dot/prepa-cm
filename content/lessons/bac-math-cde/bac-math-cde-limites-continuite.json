@@ -1,0 +1,505 @@
+{
+  "slug": "bac-math-cde-limites-continuite",
+  "locale": "fr",
+  "topicCode": "MATH.LIMITES",
+  "title": "Limites, asymptotes et continuité",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Limites et continuité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer des limites en levant les formes indéterminées usuelles",
+    "Déterminer les asymptotes verticales, horizontales et obliques d'une courbe",
+    "Utiliser le théorème des valeurs intermédiaires pour justifier qu'une équation admet une solution unique"
+  ],
+  "competences": [
+    "Factoriser par le terme dominant ou utiliser la quantité conjuguée pour lever une indétermination",
+    "Rédiger une justification d'existence et d'unicité de solution avec le théorème de la bijection"
+  ],
+  "prerequisites": [
+    "MATH.DERIV1",
+    "FM.FONC_RAT"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.LIM.1",
+    "BAC-MATH-CDE.LIM.2",
+    "BAC-MATH-CDE.LIM.3"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une petite savonnerie de Bonamoussadi dépense 20 000 FCFA de frais fixes par jour, plus 500 FCFA par savon fabriqué. Le coût moyen d'un savon quand on en fabrique x est C(x) = (500x + 20 000) / x. Plus on produit, plus ce coût baisse… mais jusqu'où ? Il ne descend jamais sous 500 FCFA : on dit que **C(x) tend vers 500 quand x tend vers +∞**.\n\nDans cette leçon, tu apprends à calculer ce genre de limites, à lever les formes indéterminées, à repérer les asymptotes d'une courbe et à utiliser la continuité pour résoudre des équations qu'on ne sait pas résoudre à la main."
+    },
+    {
+      "type": "hotspots",
+      "title": "Lire les limites sur la courbe de f(x) = (2x + 1)/(x − 1)",
+      "svg": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"300\" fill=\"#fff\"/><line x1=\"8\" y1=\"190\" x2=\"392\" y2=\"190\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"168\" y1=\"295\" x2=\"168\" y2=\"15\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"200\" y1=\"295\" x2=\"200\" y2=\"15\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"8\" y1=\"155\" x2=\"392\" y2=\"155\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"8.0,163.8 10.3,163.9 12.5,164.0 14.8,164.1 17.0,164.2 19.3,164.3 21.5,164.4 23.8,164.5 26.0,164.7 28.3,164.8 30.5,164.9 32.8,165.0 35.0,165.2 37.3,165.3 39.5,165.5 41.8,165.6 44.0,165.8 46.3,165.9 48.5,166.1 50.8,166.3 53.0,166.4 55.3,166.6 57.5,166.8 59.8,167.0 62.0,167.2 64.3,167.4 66.5,167.6 68.8,167.8 71.0,168.0 73.3,168.3 75.5,168.5 77.8,168.7 80.0,169.0 82.3,169.3 84.5,169.5 86.8,169.8 89.0,170.1 91.3,170.4 93.5,170.8 95.8,171.1 98.0,171.5 100.3,171.8 102.5,172.2 104.8,172.6 107.0,173.1 109.3,173.5 111.5,174.0 113.8,174.5 116.0,175.0 118.3,175.6 120.5,176.1 122.8,176.7 125.0,177.4 127.3,178.1 129.5,178.8 131.8,179.6 134.0,180.5 136.3,181.4 138.5,182.3 140.8,183.4 143.0,184.5 145.3,185.7 147.5,187.0 149.8,188.4 152.0,190.0 154.3,191.7 156.5,193.6 158.8,195.7 161.0,198.1 163.3,200.7 165.5,203.7 167.8,207.1 170.0,211.0 172.3,215.5 174.5,220.9 176.8,227.3 179.0,235.0 181.3,244.6 183.5,256.8 185.8,272.9 188.0,295.0\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.5\"/><polyline points=\"212.0,15.0 214.3,37.1 216.5,53.2 218.8,65.4 221.0,75.0 223.3,82.7 225.5,89.1 227.8,94.5 230.0,99.0 232.3,102.9 234.5,106.3 236.8,109.3 239.0,111.9 241.3,114.3 243.5,116.4 245.8,118.3 248.0,120.0 250.3,121.6 252.5,123.0 254.8,124.3 257.0,125.5 259.3,126.6 261.5,127.7 263.8,128.6 266.0,129.5 268.3,130.4 270.5,131.2 272.8,131.9 275.0,132.6 277.3,133.3 279.5,133.9 281.8,134.4 284.0,135.0 286.3,135.5 288.5,136.0 290.8,136.5 293.0,136.9 295.3,137.4 297.5,137.8 299.8,138.2 302.0,138.5 304.3,138.9 306.5,139.2 308.8,139.6 311.0,139.9 313.3,140.2 315.5,140.5 317.8,140.7 320.0,141.0 322.3,141.3 324.5,141.5 326.8,141.7 329.0,142.0 331.3,142.2 333.5,142.4 335.8,142.6 338.0,142.8 340.3,143.0 342.5,143.2 344.8,143.4 347.0,143.6 349.3,143.7 351.5,143.9 353.8,144.1 356.0,144.2 358.3,144.4 360.5,144.5 362.8,144.7 365.0,144.8 367.3,145.0 369.5,145.1 371.8,145.2 374.0,145.3 376.3,145.5 378.5,145.6 380.8,145.7 383.0,145.8 385.3,145.9 387.5,146.0 389.8,146.1 392.0,146.3\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.5\"/><circle cx=\"152\" cy=\"190\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"168\" cy=\"207.5\" r=\"5\" fill=\"#0f766e\"/><circle cx=\"296\" cy=\"137.5\" r=\"5\" fill=\"#0f766e\"/></svg>",
+      "alt": "Courbe à deux branches avec une asymptote verticale, une asymptote horizontale et trois points marqués.",
+      "points": [
+        {
+          "x": 50,
+          "y": 16.7,
+          "label": "Asymptote verticale",
+          "md": "Droite **x = 1** : f(x) tend vers −∞ à gauche de 1 et vers +∞ à droite de 1."
+        },
+        {
+          "x": 91.6,
+          "y": 51.7,
+          "label": "Asymptote horizontale",
+          "md": "Droite **y = 2** : f(x) tend vers 2 quand x tend vers ±∞."
+        },
+        {
+          "x": 38,
+          "y": 63.3,
+          "label": "Intersection avec l'axe des abscisses",
+          "md": "f(x) = 0 quand 2x + 1 = 0 : point **(−0,5 ; 0)**."
+        },
+        {
+          "x": 42,
+          "y": 69.2,
+          "label": "Intersection avec l'axe des ordonnées",
+          "md": "f(0) = 1/(−1) : point **(0 ; −1)**."
+        },
+        {
+          "x": 74,
+          "y": 45.8,
+          "label": "Point de la branche droite",
+          "md": "f(4) = 9/3 = **3**. La courbe reste au-dessus de y = 2 pour x > 1."
+        }
+      ]
+    },
+    {
+      "type": "grapher",
+      "title": "Teste tes propres fonctions : limites et asymptotes",
+      "md": "Garde f(x) = (2x + 1)/(x − 1) pour retrouver l'asymptote verticale x = 1, l'asymptote horizontale y = 2 et le zéro −0,5. Puis écris la tienne : (500*x+20000)/x donne le coût moyen d'un savon.",
+      "fx": "(2*x+1)/(x-1)",
+      "xMin": -6,
+      "xMax": 8,
+      "yMin": -8,
+      "yMax": 10,
+      "showZeros": true,
+      "showAsymptotes": true
+    },
+    {
+      "type": "explain",
+      "title": "Opérations sur les limites et formes indéterminées",
+      "md": "Les limites se combinent comme les nombres : somme, produit et quotient de limites finies se calculent directement. Avec l'infini, on applique des règles de bon sens : +∞ + 5 = +∞, 3 × (−∞) = −∞, 7 / (+∞) = 0.\n\nQuatre situations ne permettent **pas** de conclure directement ; on les appelle **formes indéterminées** :\n\n- ∞ − ∞\n- 0 × ∞\n- ∞ / ∞\n- 0 / 0\n\nDans ces cas, on transforme l'écriture de la fonction : factorisation par le terme de plus haut degré, simplification par un facteur commun, multiplication par la quantité conjuguée.",
+      "simpler": "Une forme indéterminée, c'est un match nul entre deux forces : on ne sait pas qui gagne tant qu'on n'a pas réécrit l'expression pour voir laquelle domine.",
+      "more": "Pour un polynôme ou une fonction rationnelle en +∞ ou en −∞, seuls les termes de plus haut degré comptent. Exemple : (2x² − 3x + 1) / (x² + 5) se comporte comme 2x² / x² = 2."
+    },
+    {
+      "type": "formula",
+      "label": "Fonction rationnelle à l'infini",
+      "expr": "lim (x→±∞) (aₙxⁿ + … + a₀) / (bₚxᵖ + … + b₀) = lim (x→±∞) aₙxⁿ / (bₚxᵖ)",
+      "md": "On garde seulement le terme de plus haut degré du numérateur et celui du dénominateur, puis on simplifie."
+    },
+    {
+      "type": "example",
+      "title": "Lever ∞ / ∞",
+      "statement": "Calcule lim (x→+∞) (2x² − 3x + 1) / (x² + 5).",
+      "steps": [
+        "Numérateur et dénominateur tendent vers +∞ : forme ∞ / ∞.",
+        "On factorise par x² : (2x² − 3x + 1) / (x² + 5) = (2 − 3/x + 1/x²) / (1 + 5/x²).",
+        "Quand x tend vers +∞, 3/x, 1/x² et 5/x² tendent vers 0.",
+        "Le quotient tend donc vers 2 / 1 = 2."
+      ],
+      "result": "La limite vaut 2."
+    },
+    {
+      "type": "example",
+      "title": "Lever 0 / 0 par simplification",
+      "statement": "Calcule lim (x→1) (x² − 1) / (x − 1).",
+      "steps": [
+        "En x = 1, numérateur et dénominateur valent 0 : forme 0 / 0.",
+        "x² − 1 = (x − 1)(x + 1).",
+        "Pour x ≠ 1 : (x² − 1) / (x − 1) = x + 1.",
+        "Quand x tend vers 1, x + 1 tend vers 2."
+      ],
+      "result": "La limite vaut 2."
+    },
+    {
+      "type": "explain",
+      "title": "Asymptotes d'une courbe",
+      "md": "Une **asymptote** est une droite dont la courbe se rapproche indéfiniment.\n\n- Si lim (x→a) f(x) = ±∞, la droite **x = a** est asymptote verticale.\n- Si lim (x→±∞) f(x) = b (b réel), la droite **y = b** est asymptote horizontale.\n- Si lim (x→±∞) [f(x) − (ax + b)] = 0, la droite **y = ax + b** est asymptote oblique.\n\nPour une fonction rationnelle dont le numérateur a un degré de plus que le dénominateur, on effectue la division euclidienne : f(x) = ax + b + r(x), avec r(x) qui tend vers 0 à l'infini.",
+      "simpler": "Verticale : la courbe file vers le haut ou le bas près d'un x interdit. Horizontale : la courbe se stabilise à une hauteur. Oblique : la courbe finit par longer une droite penchée."
+    },
+    {
+      "type": "definition",
+      "term": "Asymptote oblique",
+      "md": "La droite d'équation y = ax + b (a ≠ 0) est **asymptote oblique** à la courbe de f en +∞ si lim (x→+∞) [f(x) − (ax + b)] = 0. Même définition en −∞."
+    },
+    {
+      "type": "example",
+      "title": "Trouver une asymptote oblique",
+      "statement": "Soit f(x) = (x² + x + 1) / (x − 1) pour x ≠ 1. Détermine ses asymptotes.",
+      "steps": [
+        "Division : (x − 1)(x + 2) = x² + x − 2, donc x² + x + 1 = (x − 1)(x + 2) + 3.",
+        "Ainsi f(x) = x + 2 + 3 / (x − 1).",
+        "f(x) − (x + 2) = 3 / (x − 1) tend vers 0 en +∞ et en −∞ : y = x + 2 est asymptote oblique.",
+        "En x = 1, le numérateur vaut 3 et le dénominateur tend vers 0 : f(x) tend vers ±∞, donc x = 1 est asymptote verticale."
+      ],
+      "result": "Asymptote oblique y = x + 2 et asymptote verticale x = 1.",
+      "extra": true
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Valeurs intermédiaires et bijection",
+      "md": "**Théorème des valeurs intermédiaires** : si f est continue sur [a ; b], alors pour tout réel k compris entre f(a) et f(b), l'équation f(x) = k admet **au moins une** solution dans [a ; b].\n\n**Corollaire (théorème de la bijection)** : si de plus f est **strictement monotone** sur [a ; b], cette solution est **unique**."
+    },
+    {
+      "type": "method",
+      "title": "Montrer qu'une équation f(x) = 0 a une solution unique α dans [a ; b]",
+      "steps": [
+        "Justifier que f est continue sur [a ; b] (polynôme, quotient, composée de fonctions continues…).",
+        "Étudier le signe de f'(x) pour montrer que f est strictement monotone sur [a ; b].",
+        "Calculer f(a) et f(b) et vérifier qu'ils sont de signes contraires.",
+        "Conclure avec le théorème de la bijection : il existe un unique α dans ]a ; b[ tel que f(α) = 0."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Laquelle de ces situations est une forme indéterminée ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "+∞ + (+∞)",
+            "whyWrong": "Deux quantités qui grandissent ensemble : la somme tend vers +∞."
+          },
+          {
+            "id": "b",
+            "label": "+∞ − (+∞)"
+          },
+          {
+            "id": "c",
+            "label": "5 / (+∞)",
+            "whyWrong": "Un nombre fixe divisé par une quantité énorme tend vers 0."
+          }
+        ],
+        "answer": "b",
+        "hint": "Cherche le cas où deux forces de même taille s'opposent.",
+        "steps": [
+          "∞ − ∞ est l'une des quatre formes indéterminées : on ne peut pas conclure sans transformer l'expression."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule lim (x→+∞) (3x³ − x) / (6x³ + 2). Donne la valeur décimale.",
+        "answer": "0.5",
+        "hint": "Garde seulement les termes de plus haut degré.",
+        "steps": [
+          "Termes dominants : 3x³ / 6x³ = 1/2.",
+          "La limite vaut 0,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule lim (x→2) (x² − 4) / (x − 2).",
+        "answer": "4",
+        "hint": "Factorise x² − 4.",
+        "steps": [
+          "x² − 4 = (x − 2)(x + 2).",
+          "Pour x ≠ 2, le quotient vaut x + 2.",
+          "Quand x tend vers 2, x + 2 tend vers 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Soit f(x) = (2x² + 3x) / (x + 1). On a f(x) = 2x + 1 − 1 / (x + 1). La courbe de f admet l'asymptote oblique y = [1]x + [2].",
+        "answer": "[\"2\",\"1\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "1"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Que devient −1 / (x + 1) quand x tend vers l'infini ?",
+        "steps": [
+          "Vérification : (x + 1)(2x + 1) − 1 = 2x² + 3x + 1 − 1 = 2x² + 3x.",
+          "f(x) − (2x + 1) = −1 / (x + 1), qui tend vers 0 en ±∞.",
+          "L'asymptote oblique est y = 2x + 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Calcule lim (x→+∞) [√(x² + 4x) − x].",
+        "answer": "2",
+        "hint": "Multiplie et divise par la quantité conjuguée √(x² + 4x) + x.",
+        "steps": [
+          "Forme ∞ − ∞.",
+          "√(x² + 4x) − x = (x² + 4x − x²) / (√(x² + 4x) + x) = 4x / (√(x² + 4x) + x).",
+          "Pour x > 0, on divise par x : 4 / (√(1 + 4/x) + 1).",
+          "Quand x tend vers +∞, cela tend vers 4 / 2 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si f est continue sur [a ; b] et si f(a) et f(b) sont de signes contraires, alors f s'annule au moins une fois entre a et b.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pense au théorème des valeurs intermédiaires avec k = 0.",
+        "steps": [
+          "0 est compris entre f(a) et f(b).",
+          "Par le théorème des valeurs intermédiaires, f(x) = 0 a au moins une solution dans [a ; b]."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "lim (x→+∞) (x² − x) = +∞ − ∞ = 0",
+      "why": "∞ − ∞ est indéterminé, ce n'est pas 0. Ici x² grandit beaucoup plus vite que x.",
+      "right": "x² − x = x²(1 − 1/x) ; comme 1 − 1/x tend vers 1, la limite est +∞."
+    },
+    {
+      "type": "mistake",
+      "wrong": "lim (x→0) 1/x = +∞",
+      "why": "Le signe du dénominateur dépend du côté : pour x < 0, 1/x est négatif.",
+      "right": "lim (x→0, x > 0) 1/x = +∞ et lim (x→0, x < 0) 1/x = −∞ : on étudie la limite à droite et à gauche."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Formes indéterminées : ∞ − ∞, 0 × ∞, ∞ / ∞, 0 / 0.",
+        "À l'infini, une fonction rationnelle a la même limite que le quotient de ses termes de plus haut degré.",
+        "0 / 0 en a : factoriser par (x − a) puis simplifier.",
+        "Avec des racines carrées, penser à la quantité conjuguée.",
+        "Asymptote oblique y = ax + b : f(x) − (ax + b) tend vers 0.",
+        "Continue + strictement monotone + changement de signe : solution unique (théorème de la bijection)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Les quatre formes indéterminées",
+          "back": "∞ − ∞ ; 0 × ∞ ; ∞ / ∞ ; 0 / 0"
+        },
+        {
+          "front": "Condition d'asymptote verticale x = a",
+          "back": "f(x) tend vers +∞ ou −∞ quand x tend vers a."
+        },
+        {
+          "front": "Condition d'asymptote oblique y = ax + b en +∞",
+          "back": "lim (x→+∞) [f(x) − (ax + b)] = 0"
+        },
+        {
+          "front": "Théorème des valeurs intermédiaires",
+          "back": "f continue sur [a ; b], k entre f(a) et f(b) : f(x) = k a au moins une solution dans [a ; b]."
+        },
+        {
+          "front": "Ce qui garantit l'unicité de la solution",
+          "back": "La stricte monotonie de f sur l'intervalle."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule lim (x→−∞) (5x² + 1) / (1 − x²).",
+          "answer": "-5",
+          "hint": "Termes de plus haut degré : 5x² et −x².",
+          "steps": [
+            "5x² / (−x²) = −5.",
+            "La limite vaut −5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Écris les équations des asymptotes de la courbe de f(x) = (3x − 1) / (x + 2) : asymptote verticale x = [1], asymptote horizontale y = [2].",
+          "answer": "[\"-2\", \"3\"]",
+          "hint": "Valeur interdite pour la verticale, limite en ±∞ pour l'horizontale.",
+          "steps": [
+            "x + 2 = 0 pour x = −2 et le numérateur vaut −7 ≠ 0 : asymptote verticale x = −2.",
+            "En ±∞, f(x) a la limite 3x / x = 3 : asymptote horizontale y = 3."
+          ],
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "-2",
+                  "−2"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "3"
+                ],
+                "numeric": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Calcule lim (x→3) (x² − 9) / (x² − 3x).",
+          "answer": "2",
+          "hint": "Factorise numérateur et dénominateur par (x − 3).",
+          "steps": [
+            "x² − 9 = (x − 3)(x + 3) et x² − 3x = x(x − 3).",
+            "Pour x ≠ 3, le quotient vaut (x + 3) / x.",
+            "En x = 3 : 6 / 3 = 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : l'équation x³ + x − 1 = 0 admet une unique solution dans [0 ; 1].",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Étudie la dérivée de g(x) = x³ + x − 1 et calcule g(0) et g(1).",
+          "steps": [
+            "g est un polynôme, donc continue.",
+            "g'(x) = 3x² + 1 > 0 : g est strictement croissante.",
+            "g(0) = −1 < 0 et g(1) = 1 > 0.",
+            "Par le théorème de la bijection, la solution existe et est unique."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque limite à sa valeur.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "lim (x→0, x > 0) 1/x"
+              },
+              {
+                "id": "2",
+                "label": "lim (x→0, x < 0) 1/x"
+              },
+              {
+                "id": "3",
+                "label": "lim (x→+∞) (x + 1)/x"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "+∞"
+              },
+              {
+                "id": "b",
+                "label": "−∞"
+              },
+              {
+                "id": "c",
+                "label": "1"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+          "hint": "Regarde le signe de x près de 0.",
+          "steps": [
+            "Pour x > 0 proche de 0, 1/x est un grand positif : +∞.",
+            "Pour x < 0 proche de 0, 1/x est un grand négatif : −∞.",
+            "(x + 1)/x = 1 + 1/x tend vers 1."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Calcule lim (x→+∞) x[√(1 + 1/x) − 1]. Donne la valeur décimale.",
+          "answer": "0.5",
+          "hint": "Multiplie par la quantité conjuguée √(1 + 1/x) + 1.",
+          "steps": [
+            "x[√(1 + 1/x) − 1] = x × (1/x) / (√(1 + 1/x) + 1) = 1 / (√(1 + 1/x) + 1).",
+            "Quand x tend vers +∞, cela tend vers 1 / 2 = 0,5."
+          ]
+        }
+      ]
+    }
+  ]
+}

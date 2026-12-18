@@ -1,0 +1,424 @@
+{
+  "slug": "gce-a-chem-kinetics-radioactivity",
+  "locale": "en",
+  "topicCode": "GA.CHI.KINETICS",
+  "title": "Reaction kinetics and radioactive decay",
+  "subject": "CHI",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Physical chemistry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Determine orders of reaction and the rate constant from data",
+    "Use half-life for first-order processes, including radioactive decay",
+    "Explain the effect of temperature and catalysts, using the Arrhenius equation"
+  ],
+  "competences": [
+    "Deduce units of a rate constant",
+    "Link a rate equation to a rate-determining step"
+  ],
+  "prerequisites": [
+    "GA.MATH.LOG_EXP"
+  ],
+  "syllabusRefs": [
+    "GCE-A.CHEM.PHY.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Palm wine turns sour much faster in the heat of Kribi than in a refrigerator. **Kinetics** studies how fast reactions go and what controls the speed."
+    },
+    {
+      "type": "explain",
+      "title": "The rate equation",
+      "md": "rate = k[A]^m[B]^n. The orders m and n are found **by experiment**, not from the balanced equation. The overall order is m + n. The slowest step of the mechanism, the **rate-determining step**, controls the rate.",
+      "simpler": "Change one concentration at a time and see what the rate does."
+    },
+    {
+      "type": "explain",
+      "title": "Temperature and catalysts",
+      "md": "Only collisions with energy at least Ea react. Raising T greatly increases the fraction of such molecules. A catalyst gives another route with lower Ea; it is not used up and does not change ΔH or the equilibrium position.",
+      "simpler": "Heat gives more molecules enough energy; a catalyst lowers the hill."
+    },
+    {
+      "type": "definition",
+      "term": "Half-life t½",
+      "md": "The time for the amount of a reactant (or of undecayed nuclei) to fall to half."
+    },
+    {
+      "type": "definition",
+      "term": "Activation energy Ea",
+      "md": "The minimum energy colliding particles need to react."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "First-order processes",
+      "md": "The half-life is constant, independent of the initial amount. Radioactive decay is first order and unaffected by temperature or chemical state."
+    },
+    {
+      "type": "formula",
+      "label": "First-order decay",
+      "expr": "[A] = [A]₀ e^(−kt) ; N = N₀ e^(−λt)"
+    },
+    {
+      "type": "formula",
+      "label": "Half-life",
+      "expr": "t½ = ln 2 / k"
+    },
+    {
+      "type": "formula",
+      "label": "Arrhenius",
+      "expr": "k = A e^(−Ea/RT) ; ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂), R = 8.31 J K⁻¹ mol⁻¹"
+    },
+    {
+      "type": "method",
+      "title": "Orders from initial rates",
+      "steps": [
+        "Find two experiments where only one concentration changes.",
+        "Compare the factor on the concentration with the factor on the rate: ×1 means order 0, ×2 order 1, ×4 order 2 (for doubling).",
+        "Repeat for the other reactant.",
+        "Substitute one experiment to find k.",
+        "Deduce the units of k."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Initial rates",
+      "statement": "Experiments ([A], [B], rate): (0.10, 0.10, 2.0×10⁻³), (0.20, 0.10, 4.0×10⁻³), (0.20, 0.20, 1.6×10⁻²), in mol dm⁻³ and mol dm⁻³ s⁻¹. Find the rate equation.",
+      "steps": [
+        "[A] doubles, rate doubles: order 1 in A.",
+        "[B] doubles, rate ×4: order 2 in B.",
+        "k = 2.0×10⁻³/(0.10×0.10²) = 2.0."
+      ],
+      "result": "rate = 2.0[A][B]², k in dm⁶ mol⁻² s⁻¹"
+    },
+    {
+      "type": "example",
+      "title": "Half-life",
+      "statement": "A first-order reaction has k = 0.0231 min⁻¹. What fraction remains after 90 minutes?",
+      "steps": [
+        "t½ = 0.693/0.0231 = 30 min.",
+        "90 min = 3 half-lives."
+      ],
+      "result": "1/8 remains"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The units of a first-order rate constant are:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "s⁻¹"
+          },
+          {
+            "id": "b",
+            "label": "mol dm⁻³ s⁻¹",
+            "whyWrong": "Those are the units of rate."
+          },
+          {
+            "id": "c",
+            "label": "dm³ mol⁻¹ s⁻¹",
+            "whyWrong": "That is second order."
+          }
+        ],
+        "answer": "a",
+        "hint": "k = rate / concentration.",
+        "steps": [
+          "s⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a catalyst changes the enthalpy change of a reaction.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "It changes the route only.",
+        "steps": [
+          "Reactants and products are the same, so ΔH is unchanged."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "rate = k[X]². [X] is tripled. By what factor does the rate increase?",
+        "answer": "9",
+        "hint": "3².",
+        "steps": [
+          "9."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A radioactive sample of 80 g has a half-life of 20 minutes. What mass in grams remains undecayed after 60 minutes?",
+        "answer": "10",
+        "hint": "Three half-lives.",
+        "steps": [
+          "80 → 40 → 20 → 10 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A rate constant doubles between 300 K and 310 K. Find Ea in kJ mol⁻¹.",
+        "tolerance": 0.005,
+        "answer": "53.6",
+        "hint": "ln 2 = (Ea/R)(1/300 − 1/310).",
+        "steps": [
+          "Ea = 8.31×0.693/1.075×10⁻⁴ = 53 600 J mol⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The activity of an isotope falls to 1/16 of its initial value in 24 hours. Find the half-life in hours.",
+        "answer": "6",
+        "hint": "1/16 = (1/2)⁴.",
+        "steps": [
+          "24/4 = 6 h."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Taking the orders from the stoichiometric coefficients.",
+      "why": "The equation shows the overall change, not the mechanism.",
+      "right": "Orders come from experimental data."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a rise of 10 K can roughly double a reaction rate.",
+      "model": "The number of collisions rises only slightly. The important effect is that the fraction of molecules with energy of at least Ea grows sharply, as the Maxwell–Boltzmann distribution shifts.",
+      "checklist": [
+        "I mentioned activation energy",
+        "I mentioned the energy distribution",
+        "I said collision frequency is the smaller effect"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Decomposition of hydrogen peroxide",
+      "situation": "In a first-order decomposition, [H₂O₂] falls from 0.80 to 0.40 mol dm⁻³ in 15 minutes and to 0.20 mol dm⁻³ after 30 minutes.",
+      "tasks": [
+        {
+          "prompt": "Justify that the reaction is first order and find k.",
+          "points": 3,
+          "hint": "Compare the half-lives.",
+          "answer": "Two successive half-lives of 15 min are equal; k = ln 2/15 = 0.046 min⁻¹."
+        },
+        {
+          "prompt": "When is the concentration 0.10 mol dm⁻³?",
+          "points": 1,
+          "hint": "Halve again.",
+          "answer": "After 3 half-lives: 45 minutes."
+        },
+        {
+          "prompt": "Find the initial rate.",
+          "points": 2,
+          "hint": "rate = k[H₂O₂].",
+          "answer": "k×0.80 = 0.037 mol dm⁻³ min⁻¹."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rate equation",
+          "back": "rate = k[A]^m[B]^n, orders from experiment"
+        },
+        {
+          "front": "First-order half-life",
+          "back": "ln 2 / k"
+        },
+        {
+          "front": "Arrhenius",
+          "back": "k = A e^(−Ea/RT)"
+        },
+        {
+          "front": "Catalyst",
+          "back": "Lower-Ea route; ΔH and equilibrium position unchanged"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Orders are experimental.",
+        "Units of k depend on the overall order.",
+        "First order has a constant half-life.",
+        "Radioactive decay is first order.",
+        "Higher T or a catalyst gives a larger k."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "For a zero-order reactant, the graph of its concentration against time is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a straight line with negative gradient"
+            },
+            {
+              "id": "b",
+              "label": "an exponential curve",
+              "whyWrong": "That is first order."
+            },
+            {
+              "id": "c",
+              "label": "a horizontal line",
+              "whyWrong": "The concentration still falls."
+            }
+          ],
+          "answer": "a",
+          "hint": "Constant rate.",
+          "steps": [
+            "The gradient is constant."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The rate-determining step of a mechanism is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "the slowest step"
+            },
+            {
+              "id": "b",
+              "label": "the first step",
+              "whyWrong": "It may or may not be the slowest."
+            },
+            {
+              "id": "c",
+              "label": "the most exothermic step",
+              "whyWrong": "Speed is not set by ΔH."
+            }
+          ],
+          "answer": "a",
+          "hint": "Bottleneck.",
+          "steps": [
+            "The slowest step."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Carbon-14 (proton number 6) emits a β⁻ particle. The product is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "nitrogen-14"
+            },
+            {
+              "id": "b",
+              "label": "boron-14",
+              "whyWrong": "β⁻ emission raises the proton number."
+            },
+            {
+              "id": "c",
+              "label": "carbon-13",
+              "whyWrong": "Mass number does not change in β decay."
+            }
+          ],
+          "answer": "a",
+          "hint": "A neutron becomes a proton.",
+          "steps": [
+            "Proton number 7, mass number 14."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: the half-life of a first-order reaction is independent of the initial concentration.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "ln 2 / k.",
+          "steps": [
+            "It depends only on k."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "rate = k[A][B]. Both concentrations are doubled. By what factor does the rate change?",
+          "answer": "4",
+          "hint": "2 × 2.",
+          "steps": [
+            "4."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "slug": "gce-a-math-friction-inclined-planes",
+  "locale": "en",
+  "topicCode": "GA.MATH.FRICTION",
+  "title": "Forces, friction and inclined planes",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Resolve forces parallel and perpendicular to a surface",
+    "Use F ≤ μR, with equality when sliding or about to slide",
+    "Apply Newton's second law on horizontal and inclined planes"
+  ],
+  "competences": [
+    "Draw a correct force diagram",
+    "Decide whether a body moves"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.MEC.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Porters at a market in Bafoussam slide heavy sacks up a plank into a truck. How hard must they push, and will the sack slide back if they stop? We need **friction** and **resolving forces**. Take g = 9.8 m s⁻²."
+    },
+    {
+      "type": "explain",
+      "title": "How friction behaves",
+      "md": "Friction acts along the surface and opposes relative motion, or the tendency to move. At rest it takes exactly the value needed for equilibrium, up to a maximum μR. Once sliding, F = μR.",
+      "simpler": "Friction is only as big as it needs to be, until it reaches its limit."
+    },
+    {
+      "type": "explain",
+      "title": "Axes along the slope",
+      "md": "On a plane at angle θ, take one axis along the slope and one perpendicular to it. The weight mg has components mg sin θ down the slope and mg cos θ into the plane.",
+      "simpler": "Sine pulls along the slope, cosine presses into it."
+    },
+    {
+      "type": "definition",
+      "term": "Normal reaction R",
+      "md": "The force exerted by the surface on the body, perpendicular to the surface."
+    },
+    {
+      "type": "definition",
+      "term": "Coefficient of friction μ",
+      "md": "The ratio of limiting friction to normal reaction: F_max = μR."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Law of friction",
+      "md": "F ≤ μR. Equality holds in limiting equilibrium and during sliding."
+    },
+    {
+      "type": "formula",
+      "label": "Sliding down a rough plane",
+      "expr": "a = g(sin θ − μ cos θ)"
+    },
+    {
+      "type": "formula",
+      "label": "Sliding up a rough plane (no push)",
+      "expr": "deceleration = g(sin θ + μ cos θ)"
+    },
+    {
+      "type": "formula",
+      "label": "Condition to stay at rest",
+      "expr": "tan θ ≤ μ"
+    },
+    {
+      "type": "method",
+      "title": "Solving a friction problem",
+      "steps": [
+        "Draw the body with every force: weight, R, friction and applied forces.",
+        "Choose axes parallel and perpendicular to the surface.",
+        "Resolve perpendicular to find R.",
+        "Decide the direction of friction: against motion or tendency to move.",
+        "Resolve parallel: ΣF = ma, or ΣF = 0 for equilibrium."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Crate on a floor",
+      "statement": "A 20 kg crate on a horizontal floor (μ = 0.4) is pulled horizontally with 100 N. Find its acceleration.",
+      "steps": [
+        "R = 20 × 9.8 = 196 N.",
+        "F = 0.4 × 196 = 78.4 N.",
+        "100 − 78.4 = 20a."
+      ],
+      "result": "a = 1.08 m s⁻²"
+    },
+    {
+      "type": "example",
+      "title": "Block on a slope",
+      "statement": "A block slides down a plane inclined at 30° with μ = 0.2. Find its acceleration.",
+      "steps": [
+        "R = mg cos 30°.",
+        "mg sin 30° − 0.2 mg cos 30° = ma.",
+        "a = 9.8(0.5 − 0.2 × 0.8660)."
+      ],
+      "result": "a ≈ 3.20 m s⁻²"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A box at rest on a floor is pushed with 30 N. The limiting friction is 50 N. What is the friction force in newtons?",
+        "answer": "30",
+        "hint": "Is the box moving?",
+        "steps": [
+          "It stays at rest, so friction balances the push: 30 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: on an inclined plane with no other forces, the normal reaction equals mg.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Resolve perpendicular to the plane.",
+        "steps": [
+          "R = mg cos θ, which is less than mg."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the limiting friction in newtons on a 10 kg block on a horizontal surface with μ = 0.3.",
+        "answer": "29.4",
+        "hint": "R = mg.",
+        "steps": [
+          "0.3 × 98 = 29.4 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A block is just about to slide on a plane inclined at 20°. Find μ to 3 decimal places.",
+        "tolerance": 0.005,
+        "answer": "0.364",
+        "hint": "μ = tan θ.",
+        "steps": [
+          "tan 20° = 0.364."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 5 kg block slides down a 40° slope with μ = 0.5. Find the acceleration in m s⁻² to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "2.55",
+        "hint": "a = g(sin θ − μ cos θ).",
+        "steps": [
+          "9.8(0.6428 − 0.3830) = 2.55."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A block is projected up a 30° slope with μ = 0.2. Find the size of its deceleration in m s⁻² to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "6.6",
+        "hint": "Friction now acts down the slope.",
+        "steps": [
+          "9.8(0.5 + 0.1732) = 6.60."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Always writing F = μR.",
+      "why": "μR is only the maximum. A body at rest and not on the point of moving can have F < μR.",
+      "right": "F ≤ μR; equality only when sliding or about to slide."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the angle at which a body starts to slide does not depend on its mass.",
+      "model": "Along the slope the driving force is mg sin θ and the greatest friction is μ mg cos θ. Both are proportional to m, so m cancels, leaving tan θ = μ.",
+      "checklist": [
+        "I wrote both forces",
+        "I said the mass cancels",
+        "I ended with tan θ = μ"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Sack on a ramp",
+      "situation": "A 50 kg sack rests on a plank inclined at 25° to the horizontal, with μ = 0.3.",
+      "tasks": [
+        {
+          "prompt": "Show that the sack slides if no one holds it.",
+          "points": 2,
+          "hint": "Compare tan θ with μ.",
+          "answer": "tan 25° = 0.466 > 0.3, so friction cannot hold it."
+        },
+        {
+          "prompt": "Find the least force parallel to the plank that keeps it from sliding down.",
+          "points": 3,
+          "hint": "Friction acts up the plane and helps you.",
+          "answer": "490(sin 25° − 0.3 cos 25°) ≈ 73.9 N."
+        },
+        {
+          "prompt": "Find the force needed to push it up at constant speed.",
+          "points": 3,
+          "hint": "Friction now acts down the plane.",
+          "answer": "490(sin 25° + 0.3 cos 25°) ≈ 340 N."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Friction law",
+          "back": "F ≤ μR"
+        },
+        {
+          "front": "R on an incline (no other force)",
+          "back": "mg cos θ"
+        },
+        {
+          "front": "Weight component down the slope",
+          "back": "mg sin θ"
+        },
+        {
+          "front": "Body just about to slide",
+          "back": "μ = tan θ"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Draw all forces first.",
+        "Resolve perpendicular to find R.",
+        "Friction opposes motion or tendency to move.",
+        "F reaches μR only at the limit or when sliding.",
+        "Slope: sin along, cos perpendicular."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The friction force on a sliding body acts:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "perpendicular to the surface",
+              "whyWrong": "That is the normal reaction."
+            },
+            {
+              "id": "b",
+              "label": "opposite to the motion of the body relative to the surface"
+            },
+            {
+              "id": "c",
+              "label": "always up the slope",
+              "whyWrong": "If the body moves up, friction acts down."
+            }
+          ],
+          "answer": "b",
+          "hint": "What does friction oppose?",
+          "steps": [
+            "Relative motion."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find R in newtons for an 8 kg block on a plane inclined at 60°.",
+          "answer": "39.2",
+          "hint": "R = mg cos θ.",
+          "steps": [
+            "8 × 9.8 × 0.5 = 39.2 N."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in this model, the coefficient of friction depends on the area of contact.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Which quantities appear in F_max = μR?",
+          "steps": [
+            "μ depends on the pair of surfaces, not the area."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A car skids to rest on a level road with μ = 0.5. Find its deceleration in m s⁻².",
+          "answer": "4.9",
+          "hint": "μmg = ma.",
+          "steps": [
+            "a = 0.5 × 9.8 = 4.9."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 5,
+          "prompt": "A 4 kg block is pulled by 20 N at 30° above the horizontal on a floor with μ = 0.25. Find the acceleration in m s⁻² to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "2.51",
+          "hint": "The vertical part of the pull reduces R.",
+          "steps": [
+            "R = 39.2 − 10 = 29.2 N.",
+            "F = 7.3 N.",
+            "a = (17.32 − 7.3)/4 = 2.51."
+          ]
+        }
+      ]
+    }
+  ]
+}

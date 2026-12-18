@@ -1,0 +1,461 @@
+{
+  "slug": "gce-o-phy-current-electricity",
+  "locale": "en",
+  "topicCode": "GO.PHY.ELEC",
+  "title": "Current electricity: Ohm's law, resistors in circuits, power and cost",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Electricity and magnetism",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define current, potential difference, e.m.f. and resistance and state their SI units",
+    "Apply Ohm's law and calculate the combined resistance of resistors in series and in parallel",
+    "Calculate electrical energy, power and the cost of using household appliances"
+  ],
+  "competences": [
+    "Analyse simple series and parallel circuits: currents, potential differences and resistances",
+    "Quote correct units for every calculated physical quantity"
+  ],
+  "prerequisites": [
+    "GO.PHY.MEASURE"
+  ],
+  "syllabusRefs": [
+    "GCE-O.PHY.ELE.1",
+    "GCE-O.PHY.ELE.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-subject-report-2023"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In a family house in Buea, the electricity bill has doubled since the family bought a new freezer and an electric iron. Which appliance costs the most? Why do the lights stay on when one bulb blows? To answer, you need the basic laws of electric circuits.\n\nThe GCE Board's examiners regularly note that candidates lose many marks by forgetting **units** and by confusing current with potential difference. This lesson insists on precise definitions and units."
+    },
+    {
+      "type": "explain",
+      "title": "Current, potential difference and e.m.f.",
+      "md": "**Electric current** I is the rate of flow of charge: I = Q / t. Its unit is the **ampere (A)**; charge is measured in **coulombs (C)**. Current is measured with an **ammeter connected in series**.\n\n**Potential difference** (p.d.) V between two points is the energy converted (from electrical to other forms) per unit charge passing between them. Its unit is the **volt (V)**: 1 V = 1 J/C. It is measured with a **voltmeter connected in parallel** across the component.\n\nThe **electromotive force** (e.m.f.) of a source is the work done per unit charge by the source in converting other forms of energy (chemical, mechanical…) into electrical energy. It is also measured in volts.",
+      "simpler": "Current is how much charge passes each second. Potential difference is how much energy each coulomb of charge delivers. E.m.f. is how much energy each coulomb receives from the battery.",
+      "more": "In a series circuit, energy is conserved: the sum of the p.d.s across the components equals the e.m.f. of the source (if the source has negligible internal resistance)."
+    },
+    {
+      "type": "lab",
+      "title": "Ohm's law V = IR and power",
+      "md": "For a fixed resistance R, voltage V rises in proportion to current I. Power dissipated is P = I²R.",
+      "params": [
+        {
+          "name": "I",
+          "label": "current I (A)",
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "value": 2
+        },
+        {
+          "name": "R",
+          "label": "resistance R (Ω)",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "value": 10
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 5,
+        "yMin": 0,
+        "yMax": 500,
+        "xLabel": "I (A)",
+        "yLabel": "V (V)",
+        "curves": [
+          {
+            "expr": "x*R",
+            "label": "V = IR"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "V = IR",
+          "expr": "I*R",
+          "unit": "V",
+          "digits": 2
+        },
+        {
+          "label": "P = I²R",
+          "expr": "I^2*R",
+          "unit": "W",
+          "digits": 2
+        }
+      ],
+      "caption": "Doubling the current quadruples the power (P ∝ I²)."
+    },
+    {
+      "type": "definition",
+      "term": "Resistance and Ohm's law",
+      "md": "The **resistance** R of a conductor is the ratio of the p.d. across it to the current through it: R = V / I, in **ohms (Ω)**. **Ohm's law**: the current through a metallic conductor is directly proportional to the p.d. across it, provided the temperature and other physical conditions remain constant."
+    },
+    {
+      "type": "formula",
+      "label": "Ohm's law",
+      "expr": "V = I × R",
+      "md": "V in volts, I in amperes, R in ohms."
+    },
+    {
+      "type": "explain",
+      "title": "Series and parallel circuits",
+      "md": "**Series**: components are connected one after another in a single loop.\n\n- The **same current** flows through each component.\n- The p.d.s across the components **add up** to the supply p.d.\n- If one bulb blows, the circuit is broken and everything goes off.\n\n**Parallel**: components are connected in separate branches between the same two points.\n\n- Each branch has the **same p.d.** (the supply p.d.).\n- The branch currents **add up** to the total current.\n- If one bulb blows, the others stay on: this is why house circuits are wired in parallel.",
+      "simpler": "Series: one road, so the same traffic passes everywhere. Parallel: several roads side by side, so the traffic divides between them."
+    },
+    {
+      "type": "formula",
+      "label": "Combined resistance",
+      "expr": "Series: R = R₁ + R₂ + … ; Parallel: 1/R = 1/R₁ + 1/R₂ + …",
+      "md": "For two resistors in parallel: R = R₁R₂ / (R₁ + R₂). The combined resistance in parallel is always smaller than the smallest resistor."
+    },
+    {
+      "type": "formula",
+      "label": "Electrical energy and power",
+      "expr": "E = V × I × t ; P = V × I = I²R = V²/R",
+      "md": "E in joules (t in seconds), P in watts. For bills: energy in kWh = power in kW × time in hours, and 1 kWh = 3 600 000 J."
+    },
+    {
+      "type": "method",
+      "title": "Solving a circuit problem",
+      "steps": [
+        "Draw or read the circuit and decide which components are in series and which are in parallel.",
+        "Calculate the combined (total) resistance.",
+        "Use I = V / R with the supply p.d. to find the total current.",
+        "Use the series and parallel rules to find the current and p.d. for each component.",
+        "Check: p.d.s in series add up to the supply; currents in parallel branches add up to the total. Write units."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Two resistors in series",
+      "statement": "A 4 Ω resistor and an 8 Ω resistor are connected in series to a 6 V battery of negligible internal resistance. Find the current and the p.d. across each resistor.",
+      "steps": [
+        "R = 4 + 8 = 12 Ω.",
+        "I = V / R = 6 / 12 = 0.5 A, the same in both resistors.",
+        "V₁ = 0.5 × 4 = 2 V and V₂ = 0.5 × 8 = 4 V.",
+        "Check: 2 V + 4 V = 6 V ✓."
+      ],
+      "result": "I = 0.5 A; 2 V across the 4 Ω resistor and 4 V across the 8 Ω resistor."
+    },
+    {
+      "type": "example",
+      "title": "Two resistors in parallel",
+      "statement": "A 6 Ω resistor and a 3 Ω resistor are connected in parallel to a 6 V supply. Find the combined resistance, the total current and the current in each branch.",
+      "steps": [
+        "R = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω.",
+        "Total current I = 6 / 2 = 3 A.",
+        "Each branch has 6 V: I₁ = 6 / 6 = 1 A and I₂ = 6 / 3 = 2 A.",
+        "Check: 1 A + 2 A = 3 A ✓."
+      ],
+      "result": "R = 2 Ω, total current 3 A, branch currents 1 A and 2 A."
+    },
+    {
+      "type": "example",
+      "title": "Cost of ironing clothes",
+      "statement": "A 1 500 W electric iron is used for 2 hours a day for 30 days. Assuming 1 kWh costs 80 FCFA, calculate the cost.",
+      "steps": [
+        "P = 1 500 W = 1.5 kW.",
+        "Time = 2 × 30 = 60 h.",
+        "Energy = 1.5 × 60 = 90 kWh.",
+        "Cost = 90 × 80 = 7 200 FCFA."
+      ],
+      "result": "The ironing costs 7 200 FCFA for the month (at the assumed price of 80 FCFA per kWh).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the SI unit of resistance?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The volt",
+            "whyWrong": "The volt is the unit of p.d. and e.m.f."
+          },
+          {
+            "id": "b",
+            "label": "The ohm"
+          },
+          {
+            "id": "c",
+            "label": "The watt",
+            "whyWrong": "The watt is the unit of power."
+          }
+        ],
+        "answer": "b",
+        "hint": "Its symbol is Ω.",
+        "steps": [
+          "R = V / I is measured in ohms (Ω), 1 Ω = 1 V/A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: in a series circuit, the current is the same at every point.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "There is only one path for the charges.",
+        "steps": [
+          "Charge cannot accumulate or escape in a single loop, so the same current flows everywhere."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A current of 2 A flows through a 6 Ω resistor. Calculate the p.d. across it, in volts.",
+        "answer": "12",
+        "hint": "V = IR.",
+        "steps": [
+          "V = 2 × 6 = 12 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A lamp connected to a 240 V supply takes a current of 0.25 A. Calculate its power, in watts.",
+        "answer": "60",
+        "hint": "P = VI.",
+        "steps": [
+          "P = 240 × 0.25 = 60 W."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"A 6 Ω and a 3 Ω resistor in parallel have a combined resistance of 9 Ω.\"",
+      "why": "Adding resistances is the rule for series only. In parallel, there are more paths for the current, so the combined resistance decreases.",
+      "right": "In parallel, R = (6 × 3) / (6 + 3) = 2 Ω, smaller than either resistor."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Energy used by a 12 V, 2 A motor in 5 minutes: E = 12 × 2 × 5 = 120 J.",
+      "why": "In E = VIt the time must be in seconds when the energy is in joules.",
+      "right": "t = 5 × 60 = 300 s, so E = 12 × 2 × 300 = 7 200 J."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A motor connected to a 12 V supply draws a current of 2.0 A for 5 minutes. Calculate the electrical energy supplied, in joules.",
+        "answer": "7200",
+        "hint": "E = IVt, with t in seconds.",
+        "steps": [
+          "t = 300 s.",
+          "E = 2.0 × 12 × 300 = 7 200 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calculate, in ohms, the combined resistance of a 12 Ω resistor and a 4 Ω resistor connected in parallel.",
+        "answer": "3",
+        "hint": "R = R₁R₂ / (R₁ + R₂).",
+        "steps": [
+          "R = (12 × 4) / (12 + 4) = 48 / 16 = 3 Ω."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "I = Q/t (A); p.d. = energy per unit charge (V); e.m.f. = energy given per unit charge by the source (V).",
+        "Ohm's law: V = IR, for a metallic conductor at constant temperature.",
+        "Series: same current, p.d.s add up, R = R₁ + R₂.",
+        "Parallel: same p.d., currents add up, 1/R = 1/R₁ + 1/R₂.",
+        "E = VIt (J, t in s); P = VI (W); cost = kWh × price per kWh."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Definition of e.m.f.",
+          "back": "The work done per unit charge by a source in converting other forms of energy into electrical energy."
+        },
+        {
+          "front": "How is a voltmeter connected?",
+          "back": "In parallel across the component."
+        },
+        {
+          "front": "Two resistors R₁ and R₂ in parallel",
+          "back": "R = R₁R₂ / (R₁ + R₂)"
+        },
+        {
+          "front": "1 kWh in joules",
+          "back": "3 600 000 J (3.6 × 10⁶ J)"
+        },
+        {
+          "front": "Why are house lamps wired in parallel?",
+          "back": "Each lamp gets the full mains p.d. and can be switched independently; if one fails, the others stay on."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "How must an ammeter be connected to measure the current through a lamp?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "In series with the lamp"
+            },
+            {
+              "id": "b",
+              "label": "In parallel across the lamp",
+              "whyWrong": "That is how a voltmeter is connected."
+            },
+            {
+              "id": "c",
+              "label": "Across the terminals of the battery only",
+              "whyWrong": "An ammeter across the battery would short-circuit it."
+            }
+          ],
+          "answer": "a",
+          "hint": "The current to be measured must pass through the meter.",
+          "steps": [
+            "The ammeter is placed in the same loop as the lamp: in series."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Resistors of 2 Ω, 3 Ω and 5 Ω are connected in series. Find the combined resistance in ohms.",
+          "answer": "10",
+          "hint": "Add them.",
+          "steps": [
+            "R = 2 + 3 + 5 = 10 Ω."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A 3 Ω and a 6 Ω resistor are connected in series to a 9 V battery of negligible internal resistance. Calculate the p.d. across the 6 Ω resistor, in volts.",
+          "answer": "6",
+          "hint": "Find the current first.",
+          "steps": [
+            "R = 9 Ω, so I = 9 / 9 = 1 A.",
+            "V = 1 × 6 = 6 V."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each physical quantity with its SI unit.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Current"
+              },
+              {
+                "id": "2",
+                "label": "Potential difference"
+              },
+              {
+                "id": "3",
+                "label": "Energy"
+              },
+              {
+                "id": "4",
+                "label": "Power"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Joule"
+              },
+              {
+                "id": "b",
+                "label": "Ampere"
+              },
+              {
+                "id": "c",
+                "label": "Watt"
+              },
+              {
+                "id": "d",
+                "label": "Volt"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"d\",\"3\":\"a\",\"4\":\"c\"}",
+          "hint": "Units are often named after scientists: Ampère, Volta, Joule, Watt.",
+          "steps": [
+            "Current: ampere.",
+            "p.d.: volt.",
+            "Energy: joule.",
+            "Power: watt."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A 200 W freezer runs 24 hours a day for 30 days. Assuming 1 kWh costs 80 FCFA, calculate the cost in FCFA.",
+          "answer": "11520",
+          "hint": "Convert the power to kW and the time to hours.",
+          "steps": [
+            "P = 0.2 kW; t = 24 × 30 = 720 h.",
+            "Energy = 0.2 × 720 = 144 kWh.",
+            "Cost = 144 × 80 = 11 520 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}

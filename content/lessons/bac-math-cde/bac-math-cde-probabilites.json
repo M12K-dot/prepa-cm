@@ -1,0 +1,440 @@
+{
+  "slug": "bac-math-cde-probabilites",
+  "locale": "fr",
+  "topicCode": "MATH.PROBA",
+  "title": "Probabilités conditionnelles et loi binomiale",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Probabilités",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer une probabilité conditionnelle et utiliser un arbre pondéré",
+    "Appliquer la formule des probabilités totales et reconnaître des événements indépendants",
+    "Calculer l'espérance et la variance d'une variable aléatoire, en particulier pour une loi binomiale"
+  ],
+  "competences": [
+    "Justifier qu'une variable aléatoire suit une loi binomiale et en donner les paramètres",
+    "Calculer P(X = k) et P(X ≥ 1) pour une loi binomiale"
+  ],
+  "prerequisites": [
+    "MATH.DENOMBR"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.PRO.1",
+    "BAC-MATH-CDE.PRO.2",
+    "BAC-MATH-CDE.PRO.3"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un lycée de Ngaoundéré, 40 % des élèves de Terminale scientifique sont en série C et 60 % en série D. 30 % des élèves de C possèdent une calculatrice graphique, contre 20 % des élèves de D. On croise un élève avec une calculatrice graphique : quelle est la probabilité qu'il soit en série C ?\n\nPour répondre, il faut des **probabilités conditionnelles**. Et quand on répète la même expérience plusieurs fois (plusieurs tirs, plusieurs clients, plusieurs pièces), c'est la **loi binomiale** qui entre en jeu. Ces deux outils reviennent dans presque tous les sujets du BAC."
+    },
+    {
+      "type": "explain",
+      "title": "Probabilité conditionnelle et arbre pondéré",
+      "md": "Soit A un événement de probabilité non nulle. La **probabilité de B sachant A** est :\n\n- P_A(B) = P(A ∩ B) / P(A), d'où P(A ∩ B) = P(A) × P_A(B).\n\nUn **arbre pondéré** organise ces calculs :\n\n- sur chaque branche, on écrit une probabilité (conditionnelle à partir du deuxième niveau) ;\n- la somme des probabilités des branches issues d'un même nœud vaut 1 ;\n- la probabilité d'un chemin est le **produit** des probabilités rencontrées.",
+      "simpler": "P_A(B), c'est la probabilité de B quand on sait déjà que A s'est produit : on ne regarde plus que la partie A de la population.",
+      "more": "Ne pas confondre P_A(B) et P_B(A). Dans l'introduction, P_C(calculatrice) = 0,3, mais P_calculatrice(C) est une autre quantité, qu'on obtient avec la formule de Bayes."
+    },
+    {
+      "type": "lab",
+      "title": "Union et probabilité conditionnelle",
+      "md": "Règle P(A), P(B) et P(A∩B). Le labo calcule P(A∪B) = P(A) + P(B) − P(A∩B) et P(A|B) = P(A∩B)/P(B).",
+      "params": [
+        {
+          "name": "pA",
+          "label": "P(A)",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.5
+        },
+        {
+          "name": "pB",
+          "label": "P(B)",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.4
+        },
+        {
+          "name": "pAB",
+          "label": "P(A∩B)",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.2
+        }
+      ],
+      "outputs": [
+        {
+          "label": "P(A∪B)",
+          "expr": "pA+pB-pAB",
+          "digits": 2
+        },
+        {
+          "label": "P(A|B)",
+          "expr": "pAB/pB",
+          "digits": 2
+        }
+      ],
+      "caption": "P(A∩B) doit rester ≤ P(A) et ≤ P(B) pour avoir un sens."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Probabilités totales et indépendance",
+      "md": "**Formule des probabilités totales** : si A et son contraire Ā partagent l'univers, alors pour tout événement B :\n\n- P(B) = P(A ∩ B) + P(Ā ∩ B) = P(A) P_A(B) + P(Ā) P_Ā(B).\n\n**Indépendance** : A et B sont indépendants si P(A ∩ B) = P(A) × P(B), ce qui revient (si P(A) ≠ 0) à P_A(B) = P(B)."
+    },
+    {
+      "type": "example",
+      "title": "Les calculatrices du lycée",
+      "statement": "Avec les données de l'introduction, calcule la probabilité qu'un élève ait une calculatrice graphique (événement G), puis la probabilité qu'il soit en série C sachant qu'il en a une.",
+      "steps": [
+        "P(C ∩ G) = 0,4 × 0,3 = 0,12 et P(D ∩ G) = 0,6 × 0,2 = 0,12.",
+        "Probabilités totales : P(G) = 0,12 + 0,12 = 0,24.",
+        "P_G(C) = P(C ∩ G) / P(G) = 0,12 / 0,24."
+      ],
+      "result": "P(G) = 0,24 et P_G(C) = 0,5."
+    },
+    {
+      "type": "explain",
+      "title": "Variable aléatoire, espérance et variance",
+      "md": "Une **variable aléatoire** X associe un nombre à chaque issue. Sa **loi** est le tableau des valeurs xᵢ et des probabilités pᵢ = P(X = xᵢ), avec Σ pᵢ = 1.\n\n- **Espérance** : E(X) = Σ pᵢ xᵢ (la moyenne à long terme).\n- **Variance** : V(X) = Σ pᵢ xᵢ² − [E(X)]².\n- **Écart-type** : σ(X) = √V(X).",
+      "simpler": "L'espérance, c'est ce qu'on gagne en moyenne par partie si on joue un très grand nombre de fois."
+    },
+    {
+      "type": "example",
+      "title": "Un jeu de kermesse",
+      "statement": "À une kermesse, un ticket coûte 100 FCFA. On perd sa mise avec probabilité 0,5, on récupère sa mise (gain 0) avec probabilité 0,3 et on gagne 500 FCFA net avec probabilité 0,2. Calcule l'espérance du gain X.",
+      "steps": [
+        "Loi de X : −100 (0,5) ; 0 (0,3) ; 500 (0,2). La somme des probabilités vaut 1.",
+        "E(X) = −100 × 0,5 + 0 × 0,3 + 500 × 0,2 = −50 + 0 + 100."
+      ],
+      "result": "E(X) = 50 FCFA : le jeu est favorable au joueur.",
+      "extra": true
+    },
+    {
+      "type": "definition",
+      "term": "Loi binomiale B(n ; p)",
+      "md": "On répète **n fois de façon indépendante** une même épreuve à deux issues (succès de probabilité p, échec de probabilité 1 − p). La variable X qui **compte le nombre de succès** suit la **loi binomiale** de paramètres n et p."
+    },
+    {
+      "type": "formula",
+      "label": "Loi binomiale",
+      "expr": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ ; E(X) = np ; V(X) = np(1 − p)",
+      "md": "k va de 0 à n et C(n, k) = n! / [k! (n − k)!] est le nombre de façons de placer les k succès parmi les n épreuves."
+    },
+    {
+      "type": "method",
+      "title": "Justifier une loi binomiale et calculer",
+      "steps": [
+        "Identifier l'épreuve répétée et ses deux issues ; préciser le succès et sa probabilité p.",
+        "Vérifier que les n répétitions sont identiques et indépendantes.",
+        "Conclure : X, nombre de succès, suit B(n ; p).",
+        "Pour « au moins un succès », passer par le contraire : P(X ≥ 1) = 1 − P(X = 0) = 1 − (1 − p)ⁿ."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "La vendeuse de beignets",
+      "statement": "Chaque passant achète des beignets avec la probabilité 0,3, indépendamment des autres. Quatre passants se présentent. X est le nombre d'acheteurs. Calcule P(X = 2), P(X ≥ 1) et E(X).",
+      "steps": [
+        "Épreuve répétée 4 fois de façon indépendante, succès « achète » de probabilité 0,3 : X suit B(4 ; 0,3).",
+        "P(X = 2) = C(4, 2) × 0,3² × 0,7² = 6 × 0,09 × 0,49 = 0,2646.",
+        "P(X ≥ 1) = 1 − 0,7⁴ = 1 − 0,2401 = 0,7599.",
+        "E(X) = 4 × 0,3 = 1,2."
+      ],
+      "result": "P(X = 2) = 0,2646 ; P(X ≥ 1) = 0,7599 ; E(X) = 1,2 acheteur en moyenne."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle formule donne P_A(B), avec P(A) ≠ 0 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "P(A ∩ B) / P(B)",
+            "whyWrong": "Ça, c'est P_B(A) : on divise par la probabilité de l'événement connu."
+          },
+          {
+            "id": "b",
+            "label": "P(A ∩ B) / P(A)"
+          },
+          {
+            "id": "c",
+            "label": "P(A) × P(B)",
+            "whyWrong": "Ce produit vaut P(A ∩ B) seulement si A et B sont indépendants."
+          }
+        ],
+        "answer": "b",
+        "hint": "On divise par la probabilité de ce qu'on sait déjà.",
+        "steps": [
+          "P_A(B) = P(A ∩ B) / P(A)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "P(A) = 0,5 et P_A(B) = 0,4. Calcule P(A ∩ B).",
+        "answer": "0.2",
+        "hint": "P(A ∩ B) = P(A) × P_A(B).",
+        "steps": [
+          "P(A ∩ B) = 0,5 × 0,4 = 0,2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "X suit la loi binomiale B(20 ; 0,15). Calcule E(X).",
+        "answer": "3",
+        "hint": "E(X) = np.",
+        "steps": [
+          "E(X) = 20 × 0,15 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On lance trois fois une pièce équilibrée. Quelle est la probabilité d'obtenir exactement 3 fois pile ?",
+        "answer": "0.125",
+        "hint": "X suit B(3 ; 0,5) ; calcule P(X = 3).",
+        "steps": [
+          "P(X = 3) = C(3, 3) × 0,5³ × 0,5⁰ = 1 × 0,125 × 1 = 0,125."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "P(A) = 0,7 ; P_A(B) = 0,1 ; P_Ā(B) = 0,3. Calcule P(B).",
+        "answer": "0.16",
+        "hint": "Formule des probabilités totales ; P(Ā) = 0,3.",
+        "steps": [
+          "P(A ∩ B) = 0,7 × 0,1 = 0,07.",
+          "P(Ā ∩ B) = 0,3 × 0,3 = 0,09.",
+          "P(B) = 0,07 + 0,09 = 0,16."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : A et B sont indépendants lorsque P(A ∩ B) = P(A) + P(B).",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "L'indépendance s'exprime avec un produit.",
+        "steps": [
+          "A et B sont indépendants si P(A ∩ B) = P(A) × P(B)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre P_A(B) et P_B(A)",
+      "why": "Dans l'exemple du lycée, P_C(G) = 0,3 mais P_G(C) = 0,5 : ce ne sont pas les mêmes populations de référence.",
+      "right": "Repérer l'événement qu'on sait réalisé : c'est lui qui est en indice et au dénominateur."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour B(4 ; 0,3), écrire P(X = 2) = 0,3² × 0,7²",
+      "why": "On oublie le nombre de façons de placer les 2 succès parmi les 4 épreuves.",
+      "right": "P(X = 2) = C(4, 2) × 0,3² × 0,7² = 6 × 0,09 × 0,49 = 0,2646."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "P_A(B) = P(A ∩ B)/P(A) et P(A ∩ B) = P(A) × P_A(B).",
+        "Arbre : produit le long d'un chemin, somme 1 aux branches d'un même nœud.",
+        "Probabilités totales : P(B) = P(A)P_A(B) + P(Ā)P_Ā(B).",
+        "Indépendance : P(A ∩ B) = P(A) × P(B).",
+        "E(X) = Σ pᵢxᵢ ; V(X) = Σ pᵢxᵢ² − E(X)².",
+        "B(n ; p) : P(X = k) = C(n, k) pᵏ(1 − p)ⁿ⁻ᵏ, E = np, V = np(1 − p).",
+        "P(X ≥ 1) = 1 − (1 − p)ⁿ."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "P_A(B)",
+          "back": "P(A ∩ B) / P(A)"
+        },
+        {
+          "front": "Formule des probabilités totales (avec A et Ā)",
+          "back": "P(B) = P(A)P_A(B) + P(Ā)P_Ā(B)"
+        },
+        {
+          "front": "A et B indépendants",
+          "back": "P(A ∩ B) = P(A) × P(B)"
+        },
+        {
+          "front": "P(X = k) pour X ~ B(n ; p)",
+          "back": "C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ"
+        },
+        {
+          "front": "Espérance et variance de B(n ; p)",
+          "back": "E = np ; V = np(1 − p)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule C(5, 2).",
+          "answer": "10",
+          "hint": "C(n, k) = n! / [k!(n − k)!].",
+          "steps": [
+            "C(5, 2) = 5! / (2! × 3!) = 120 / (2 × 6) = 10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "X suit B(10 ; 0,2). Calcule V(X).",
+          "answer": "1.6",
+          "hint": "V(X) = np(1 − p).",
+          "steps": [
+            "V(X) = 10 × 0,2 × 0,8 = 1,6."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un apprenti mécanicien réussit un réglage avec la probabilité 0,9. Il fait 3 réglages indépendants. Quelle est la probabilité qu'au moins un réglage soit raté ?",
+          "answer": "0.271",
+          "hint": "X = nombre de réglages ratés suit B(3 ; 0,1). Passe par le contraire.",
+          "steps": [
+            "Rater a pour probabilité 0,1 : X suit B(3 ; 0,1).",
+            "P(X ≥ 1) = 1 − P(X = 0) = 1 − 0,9³ = 1 − 0,729 = 0,271."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "P(A) = 0,7 ; P_A(B) = 0,1 ; P_Ā(B) = 0,3. Calcule P_B(A) (valeur exacte décimale).",
+          "answer": "0.4375",
+          "hint": "P_B(A) = P(A ∩ B) / P(B), avec P(B) obtenue par les probabilités totales.",
+          "steps": [
+            "P(A ∩ B) = 0,07 et P(B) = 0,07 + 0,09 = 0,16.",
+            "P_B(A) = 0,07 / 0,16 = 0,4375."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Quelles conditions faut-il réunir pour que le nombre de succès X suive une loi binomiale ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Chaque épreuve n'a que deux issues : succès ou échec"
+            },
+            {
+              "id": "b",
+              "label": "Les épreuves sont répétées de façon indépendante"
+            },
+            {
+              "id": "c",
+              "label": "Le succès a la même probabilité p à chaque épreuve"
+            },
+            {
+              "id": "d",
+              "label": "La probabilité de succès vaut forcément 1/2",
+              "whyWrong": "p peut être n'importe quel réel entre 0 et 1."
+            }
+          ],
+          "answer": "a,b,c",
+          "hint": "Pense au schéma de Bernoulli.",
+          "steps": [
+            "Il faut n épreuves de Bernoulli identiques (même p) et indépendantes.",
+            "La valeur de p est quelconque."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Vrai ou faux : si P(A) = 0,4, P(B) = 0,5 et P(A ∪ B) = 0,7, alors A et B sont indépendants.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Calcule P(A ∩ B) avec P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+          "steps": [
+            "P(A ∩ B) = 0,4 + 0,5 − 0,7 = 0,2.",
+            "P(A) × P(B) = 0,4 × 0,5 = 0,2.",
+            "Les deux sont égaux : A et B sont indépendants."
+          ]
+        }
+      ]
+    }
+  ]
+}

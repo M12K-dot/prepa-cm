@@ -1,0 +1,378 @@
+{
+  "slug": "bepc-math-angles-inscrits",
+  "locale": "fr",
+  "topicCode": "FM.ANGLES_INSCRITS",
+  "title": "Angle inscrit et angle au centre",
+  "subject": "MATH",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Géométrie plane",
+  "order": 21,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer angle inscrit et angle au centre",
+    "Utiliser la relation entre l'angle inscrit et l'angle au centre",
+    "Utiliser le triangle inscrit dans un demi-cercle"
+  ],
+  "competences": [
+    "Calculer un angle d'un cercle",
+    "Justifier avec la propriété utilisée"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.5"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour régler l'éclairage d'un stade circulaire, on doit comparer des angles vus du centre et du bord. Les angles dans un cercle suivent des règles simples."
+    },
+    {
+      "type": "definition",
+      "term": "Angle au centre",
+      "md": "Un **angle au centre** a son sommet au **centre O** du cercle et ses côtés qui coupent le cercle en A et B. Il intercepte l'**arc AB**."
+    },
+    {
+      "type": "definition",
+      "term": "Angle inscrit",
+      "md": "Un **angle inscrit** a son sommet **sur le cercle** et ses côtés qui coupent le cercle ; il intercepte un arc."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Angle inscrit et angle au centre",
+      "md": "Si un angle inscrit et un angle au centre interceptent **le même arc**, l'angle au centre est le **double** de l'angle inscrit : **angle au centre = 2 × angle inscrit**.\nDeux angles inscrits qui interceptent le **même arc** sont **égaux**."
+    },
+    {
+      "type": "explain",
+      "title": "Triangle inscrit dans un demi-cercle",
+      "md": "Si un triangle ABC est inscrit dans un cercle et que **[BC] est un diamètre**, alors l'angle **A est droit (90°)**. Réciproquement, si un triangle rectangle est inscrit, son **hypoténuse** est un diamètre. En effet, l'angle au centre qui intercepte le demi-cercle vaut 180°, donc l'angle inscrit vaut 90°.",
+      "simpler": "Diamètre + point du cercle = angle droit."
+    },
+    {
+      "type": "explain",
+      "title": "Utiliser la propriété",
+      "md": "Pour trouver un angle : repérer l'**arc** intercepté, chercher un angle au centre ou un autre angle inscrit sur le même arc, puis appliquer ×2 ou ÷2 ou l'égalité.",
+      "more": "Un angle inscrit de 40° intercepte un arc de 80° (mesure égale à l'angle au centre)."
+    },
+    {
+      "type": "method",
+      "title": "Calculer un angle dans un cercle",
+      "steps": [
+        "Repérer l'arc intercepté.",
+        "Distinguer angle au centre / inscrit.",
+        "Appliquer au centre = 2 × inscrit.",
+        "Si un diamètre : angle droit.",
+        "Rédiger la propriété."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Angle inscrit",
+      "statement": "L'angle au centre AOB vaut 80°. Quel est l'angle inscrit ACB (même arc) ?",
+      "steps": [
+        "80 ÷ 2 = 40."
+      ],
+      "result": "40°."
+    },
+    {
+      "type": "example",
+      "title": "Angle au centre",
+      "statement": "L'angle inscrit vaut 35°. Quel est l'angle au centre ?",
+      "steps": [
+        "35 × 2 = 70."
+      ],
+      "result": "70°."
+    },
+    {
+      "type": "example",
+      "title": "Demi-cercle",
+      "statement": "ABC inscrit, [BC] diamètre, angle B = 50°. Calcule C.",
+      "steps": [
+        "A = 90°.",
+        "C = 180 − 90 − 50 = 40."
+      ],
+      "result": "40°.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que l'angle inscrit est le double de l'angle au centre.",
+      "why": "C'est l'inverse.",
+      "right": "Au centre = 2 × inscrit."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer la règle avec deux arcs différents.",
+      "why": "Les deux angles doivent intercepter le même arc.",
+      "right": "Repérer l'arc commun."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi un triangle inscrit dans un demi-cercle est rectangle.",
+      "model": "Le diamètre BC intercepte un demi-cercle, donc l'angle au centre vaut 180°. L'angle inscrit en A intercepte le même arc : il vaut 180 ÷ 2 = 90°. Le triangle est rectangle en A.",
+      "checklist": [
+        "Arc commun",
+        "Moitié",
+        "90°"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le stade",
+      "situation": "Dans un cercle de centre O, A, B, C sont sur le cercle. L'angle **AOB = 100°** et le triangle **BCD** est inscrit avec **[BD] diamètre** et **angle DBC = 35°**.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'angle inscrit ACB.",
+          "points": 2,
+          "answer": "100 ÷ 2 = **50°**."
+        },
+        {
+          "prompt": "Donne la mesure de BCD.",
+          "points": 2,
+          "answer": "**90°** (diamètre)."
+        },
+        {
+          "prompt": "Calcule BDC.",
+          "points": 2,
+          "answer": "180 − 90 − 35 = **55°**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un angle au centre est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le double de l'angle inscrit"
+          },
+          {
+            "id": "b",
+            "label": "la moitié"
+          },
+          {
+            "id": "c",
+            "label": "égal"
+          }
+        ],
+        "answer": "a",
+        "hint": "Même arc.",
+        "steps": [
+          "Double."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Angle au centre = 80°. Angle inscrit ?",
+        "answer": "40",
+        "hint": "÷ 2.",
+        "steps": [
+          "40."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Angle inscrit = 35°. Angle au centre ?",
+        "answer": "70",
+        "hint": "× 2.",
+        "steps": [
+          "70."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ABC rectangle en A inscrit, B = 50°. Angle C ?",
+        "answer": "40",
+        "hint": "180 − 90 − 50.",
+        "steps": [
+          "40."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un triangle inscrit dans un demi-cercle est rectangle.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Diamètre.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Angle au centre = 2 × angle inscrit (même arc).",
+        "Deux angles inscrits sur le même arc sont égaux.",
+        "Diamètre → angle droit."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation centre / inscrit ?",
+          "back": "Centre = 2 × inscrit."
+        },
+        {
+          "front": "Diamètre et angle inscrit ?",
+          "back": "90°."
+        },
+        {
+          "front": "Deux inscrits, même arc ?",
+          "back": "Égaux."
+        },
+        {
+          "front": "Hypoténuse inscrite ?",
+          "back": "Un diamètre."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un angle inscrit a son sommet :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "sur le cercle"
+            },
+            {
+              "id": "b",
+              "label": "au centre"
+            },
+            {
+              "id": "c",
+              "label": "hors du cercle"
+            }
+          ],
+          "answer": "a",
+          "hint": "Position.",
+          "steps": [
+            "Sur le cercle."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Au centre 120° : inscrit ?",
+          "answer": "60",
+          "hint": "÷ 2.",
+          "steps": [
+            "60."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Inscrit 28° : au centre ?",
+          "answer": "56",
+          "hint": "× 2.",
+          "steps": [
+            "56."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les vraies.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Même arc : inscrits égaux"
+            },
+            {
+              "id": "b",
+              "label": "Centre = 2 × inscrit"
+            },
+            {
+              "id": "c",
+              "label": "Inscrit = 2 × centre"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Rappel.",
+          "steps": [
+            "La dernière est fausse."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : l'angle inscrit sur un diamètre vaut 90°.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Demi-cercle.",
+          "steps": [
+            "Oui."
+          ]
+        }
+      ]
+    }
+  ]
+}

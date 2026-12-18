@@ -1,0 +1,410 @@
+{
+  "slug": "gce-a-acc-budgets-variance-analysis",
+  "locale": "en",
+  "topicCode": "GA.COMPTA.BUDGETS",
+  "title": "Budgets and variance analysis",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Accounting",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Explain the purposes and types of budgets",
+    "Prepare a simple cash budget",
+    "Calculate sales, material price and material usage variances and say whether they are favourable or adverse"
+  ],
+  "competences": [
+    "Compute closing cash balances",
+    "Classify a variance as favourable or adverse"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ACC.4"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A school canteen plans its sales and purchases for the term and later compares what really happened with the plan. Budgets set targets, and variances show where performance differs and why."
+    },
+    {
+      "type": "explain",
+      "title": "Budgets",
+      "md": "A **budget** is a financial plan for a future period. Its purposes are planning, coordination, control, communication and motivation. Types: **sales budget** (usually the starting point, since sales are the limiting factor), **production budget**, **purchases budget**, **cash budget** and the **master budget** (the budgeted income statement and balance sheet). A **cash budget** shows expected receipts and payments month by month: **closing cash = opening cash + receipts − payments**, and the closing figure becomes next month's opening balance. A **flexible budget** is adjusted to the actual level of activity. Non-cash items such as depreciation are not included in a cash budget.",
+      "simpler": "A cash budget forecasts cash coming in and going out each month."
+    },
+    {
+      "type": "explain",
+      "title": "Variance analysis",
+      "md": "A **variance** is the difference between the budgeted (standard) figure and the actual figure. A variance that increases profit is **favourable (F)**; one that reduces profit is **adverse (A)**. **Sales variance** = actual sales − budgeted sales. **Material price variance** = (standard price − actual price) × actual quantity. **Material usage variance** = (standard quantity for actual output − actual quantity) × standard price. If the actual price is higher than standard the price variance is adverse; if more material is used than standard the usage variance is adverse. Reasons: price rises, poor quality materials, waste, new suppliers, or inefficiency. Management investigates large variances ('management by exception').",
+      "simpler": "Compare actual with standard, then explain and act."
+    },
+    {
+      "type": "definition",
+      "term": "Variance",
+      "md": "The difference between a budgeted or standard figure and the actual result."
+    },
+    {
+      "type": "definition",
+      "term": "Master budget",
+      "md": "The summary budget combining the budgeted income statement, balance sheet and cash budget."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Favourable and adverse",
+      "md": "A variance is favourable if it increases profit and adverse if it reduces profit."
+    },
+    {
+      "type": "formula",
+      "label": "Cash budget",
+      "expr": "closing cash = opening cash + receipts − payments"
+    },
+    {
+      "type": "formula",
+      "label": "Material price variance",
+      "expr": "(standard price − actual price) × actual quantity"
+    },
+    {
+      "type": "formula",
+      "label": "Material usage variance",
+      "expr": "(standard quantity − actual quantity) × standard price"
+    },
+    {
+      "type": "method",
+      "title": "Calculating a variance",
+      "steps": [
+        "Find the standard figure and the actual figure.",
+        "Use the formula for the type of variance.",
+        "Compute the amount.",
+        "State favourable or adverse.",
+        "Suggest a possible cause."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Cash budget",
+      "statement": "Opening cash 200 000, receipts 500 000, payments 450 000. Find closing cash.",
+      "steps": [
+        "200 000 + 500 000 − 450 000."
+      ],
+      "result": "250 000 FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Price variance",
+      "statement": "Standard price 200 FCFA/kg, actual 220 FCFA/kg, actual quantity 1 000 kg. Find the price variance.",
+      "steps": [
+        "(200 − 220) × 1 000 = −20 000."
+      ],
+      "result": "20 000 adverse"
+    },
+    {
+      "type": "example",
+      "title": "Usage variance",
+      "statement": "Standard quantity 950 kg, actual 1 000 kg, standard price 200. Find the usage variance.",
+      "steps": [
+        "(950 − 1 000) × 200 = −10 000."
+      ],
+      "result": "10 000 adverse"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which budget is usually prepared first?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Sales budget"
+          },
+          {
+            "id": "b",
+            "label": "Cash budget",
+            "whyWrong": "It follows."
+          },
+          {
+            "id": "c",
+            "label": "Master budget",
+            "whyWrong": "It is the last."
+          }
+        ],
+        "answer": "a",
+        "hint": "Principal budget factor.",
+        "steps": [
+          "Sales budget."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: an adverse variance reduces profit.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Costs higher or sales lower than planned.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Opening cash 100 000, receipts 650 000, payments 700 000. Find the closing cash.",
+        "answer": "50000",
+        "hint": "Add receipts, subtract payments.",
+        "steps": [
+          "100 000 + 650 000 − 700 000 = 50 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Budgeted sales 5 000 000 and actual sales 5 400 000. Find the sales variance (positive is favourable).",
+        "answer": "400000",
+        "hint": "Actual minus budget.",
+        "steps": [
+          "400 000 favourable."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Standard price 50, actual price 45, actual quantity 2 000. Find the favourable price variance.",
+        "answer": "10000",
+        "hint": "(50 − 45) × 2 000.",
+        "steps": [
+          "10 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Standard quantity 400 kg, actual 380 kg, standard price 100. Find the favourable usage variance.",
+        "answer": "2000",
+        "hint": "(400 − 380) × 100.",
+        "steps": [
+          "2 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Including depreciation as a payment in the cash budget.",
+      "why": "Depreciation is a non-cash expense, so no cash leaves the business.",
+      "right": "List only actual cash receipts and payments."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why budgets are useful.",
+      "model": "Budgets set targets and plan resources, coordinate departments, control spending by comparing with actual results, and motivate managers. Variances show where to investigate.",
+      "checklist": [
+        "I mentioned planning",
+        "I mentioned control or variances",
+        "I mentioned coordination or motivation"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A canteen's month",
+      "situation": "A canteen budgeted 800 kg of rice at 700 FCFA/kg. It used 850 kg bought at 720 FCFA/kg.",
+      "tasks": [
+        {
+          "prompt": "Find the price variance.",
+          "points": 2,
+          "hint": "Use actual quantity.",
+          "answer": "(700 − 720) × 850 = −17 000: 17 000 adverse."
+        },
+        {
+          "prompt": "Find the usage variance.",
+          "points": 2,
+          "hint": "Use standard price.",
+          "answer": "(800 − 850) × 700 = −35 000: 35 000 adverse."
+        },
+        {
+          "prompt": "Suggest one cause of the usage variance.",
+          "points": 1,
+          "hint": "More material than planned.",
+          "answer": "Waste, spoilage or poor-quality rice."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Closing cash",
+          "back": "Opening + receipts − payments"
+        },
+        {
+          "front": "Price variance",
+          "back": "(standard price − actual price) × actual quantity"
+        },
+        {
+          "front": "Usage variance",
+          "back": "(standard qty − actual qty) × standard price"
+        },
+        {
+          "front": "Adverse",
+          "back": "Reduces profit"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Budgets plan, coordinate and control.",
+        "Cash budgets use only cash items.",
+        "Variances compare actual with standard.",
+        "Adverse variances reduce profit."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A flexible budget is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "adjusted to actual activity"
+            },
+            {
+              "id": "b",
+              "label": "fixed once",
+              "whyWrong": "That is a fixed budget."
+            },
+            {
+              "id": "c",
+              "label": "only for cash",
+              "whyWrong": "Not limited to cash."
+            }
+          ],
+          "answer": "a",
+          "hint": "Changes with level of output.",
+          "steps": [
+            "Adjusted to actual activity."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Opening 30 000, receipts 120 000, payments 110 000. Find the closing cash.",
+          "answer": "40000",
+          "hint": "30 + 120 − 110.",
+          "steps": [
+            "40 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: using more material than standard gives an adverse usage variance.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "More cost.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Standard price 80, actual 90, actual quantity 500. Find the adverse price variance.",
+          "answer": "5000",
+          "hint": "10 × 500.",
+          "steps": [
+            "5 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Management by exception means:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "investigating only large variances"
+            },
+            {
+              "id": "b",
+              "label": "ignoring all variances",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "changing the budget daily",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Focus on key differences.",
+          "steps": [
+            "Investigate large variances."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "slug": "premiere-chimie-ti-hydrocarbures-polymeres",
+  "locale": "fr",
+  "topicCode": "FX.CHI.TI_ORGANIQUE",
+  "title": "Chimie TI : hydrocarbures et polymères (reconstitué à vérifier)",
+  "subject": "CHI",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_TI"
+  ],
+  "level": "Première",
+  "series": [
+    "TI"
+  ],
+  "chapter": "Chimie générale et industrielle",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Reconnaître alcanes et alcènes et leurs formules générales",
+    "Écrire des réactions de combustion et d'addition",
+    "Décrire la polymérisation et calculer un degré de polymérisation"
+  ],
+  "competences": [
+    "Relier la structure d'un monomère aux propriétés d'un matériau plastique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.CHITI.2"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les sacs plastiques, les tuyaux PVC et les fibres synthétiques sont des polymères fabriqués à partir d'hydrocarbures issus du pétrole. Connaître leur chimie aide à les choisir et à les recycler."
+    },
+    {
+      "type": "definition",
+      "term": "Hydrocarbures",
+      "md": "Un **hydrocarbure** ne contient que du **carbone et de l'hydrogène**. **Alcanes** (liaisons simples) : formule **CₙH₂ₙ₊₂** (méthane CH₄, éthane C₂H₆). **Alcènes** (une double liaison C=C) : formule **CₙH₂ₙ** (éthylène C₂H₄, propène C₃H₆)."
+    },
+    {
+      "type": "explain",
+      "title": "Combustion et addition",
+      "md": "- **Combustion complète** : hydrocarbure + O₂ → CO₂ + H₂O. Exemple : **CH₄ + 2 O₂ → CO₂ + 2 H₂O**. Si l'oxygène manque, il se forme du CO (toxique) et du carbone.\n- **Addition** sur la double liaison des alcènes : **C₂H₄ + Br₂ → C₂H₄Br₂** (le dibrome se décolore : test des alcènes). Les alcanes réagissent surtout par substitution."
+    },
+    {
+      "type": "explain",
+      "title": "Polymérisation",
+      "md": "Un **polymère** est une macromolécule formée par l'enchaînement de nombreux **monomères** identiques. La **polymérisation par addition** de l'éthylène donne le **polyéthylène** : **n CH₂=CH₂ → (–CH₂–CH₂–)ₙ**. Le **chlorure de vinyle** CH₂=CHCl donne le **PVC**. Le nombre n est le **degré de polymérisation**."
+    },
+    {
+      "type": "formula",
+      "label": "Degré de polymérisation",
+      "expr": "n = M(polymère) / M(monomère)",
+      "md": "La masse molaire du polymère est celle d'une chaîne moyenne."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Propriétés et usages",
+      "md": "**Thermoplastiques** (polyéthylène, PVC) : ramollissent à la chaleur, recyclables par refonte. **Thermodurcissables** : durcissent à la chaleur, non refondables. Usages : emballages, tuyaux, isolants électriques. Les plastiques posent un problème d'environnement : tri et recyclage indispensables."
+    },
+    {
+      "type": "example",
+      "title": "Formule d'un alcane",
+      "statement": "Un alcane a 5 atomes de carbone. Donne sa formule.",
+      "steps": [
+        "CₙH₂ₙ₊₂ avec n = 5.",
+        "H = 2 × 5 + 2 = 12."
+      ],
+      "result": "C₅H₁₂."
+    },
+    {
+      "type": "example",
+      "title": "Degré de polymérisation",
+      "statement": "Un polyéthylène a M = 28 000 g/mol, le monomère C₂H₄ a M = 28 g/mol. Calcule n.",
+      "steps": [
+        "n = 28 000 / 28 = 1 000."
+      ],
+      "result": "n = 1 000."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un hydrocarbure",
+      "steps": [
+        "Compter C et H ; reconnaître alcane (CₙH₂ₙ₊₂) ou alcène (CₙH₂ₙ).",
+        "Écrire la réaction (combustion ou addition).",
+        "Équilibrer.",
+        "Pour un polymère, calculer n."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'éthylène C₂H₄ est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Un alcène"
+          },
+          {
+            "id": "b",
+            "label": "Un alcane",
+            "whyWrong": "Il aurait C₂H₆."
+          },
+          {
+            "id": "c",
+            "label": "Un alcool",
+            "whyWrong": "Contient O."
+          }
+        ],
+        "answer": "a",
+        "hint": "CₙH₂ₙ.",
+        "steps": [
+          "Un alcène."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : les alcènes décolorent l'eau de dibrome.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Test.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la formule d'un alcane à 3 carbones ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "C₃H₆",
+            "whyWrong": "Alcène."
+          },
+          {
+            "id": "b",
+            "label": "C₃H₄",
+            "whyWrong": "Alcyne."
+          },
+          {
+            "id": "c",
+            "label": "C₃H₈"
+          }
+        ],
+        "answer": "c",
+        "hint": "2n + 2.",
+        "steps": [
+          "C₃H₈."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Nombre d'atomes H d'un alcane à 7 carbones ?",
+        "answer": "16",
+        "hint": "2 × 7 + 2.",
+        "steps": [
+          "16."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire C₂H₆ pour l'éthylène.",
+      "why": "C₂H₆ est l'éthane, un alcane.",
+      "right": "L'éthylène est C₂H₄."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier d'équilibrer l'équation de combustion.",
+      "why": "Atomes non conservés.",
+      "right": "CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "PVC : M = 62 500 g/mol, monomère CH₂=CHCl (M = 62,5). n ?",
+        "answer": "1000",
+        "hint": "62 500 / 62,5.",
+        "steps": [
+          "1 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre de molécules d'O₂ pour brûler une molécule de CH₄ ?",
+        "answer": "2",
+        "hint": "CH₄ + 2 O₂.",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment se forme le polyéthylène.",
+      "model": "Des molécules d'éthylène se lient les unes aux autres grâce à leur double liaison, qui s'ouvre. Elles forment une longue chaîne : le polyéthylène.",
+      "checklist": [
+        "J'ai parlé de la double liaison",
+        "J'ai parlé de l'enchaînement de monomères",
+        "J'ai nommé le polyéthylène"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Du monomère au plastique",
+      "situation": "Le propène CH₂=CH–CH₃ se polymérise en polypropylène (M(propène) = 42 g/mol). Un échantillon a M = 84 000 g/mol.",
+      "tasks": [
+        {
+          "prompt": "Quel type d'hydrocarbure est le propène ?",
+          "points": 1,
+          "answer": "Un **alcène** (C₃H₆)."
+        },
+        {
+          "prompt": "Calcule n.",
+          "points": 2,
+          "answer": "n = 84 000 / 42 = **2 000**."
+        },
+        {
+          "prompt": "Écris l'équation générale.",
+          "points": 2,
+          "answer": "n CH₂=CH–CH₃ → (–CH₂–CH(CH₃)–)ₙ."
+        },
+        {
+          "prompt": "Pourquoi recycler ce plastique ?",
+          "points": 1,
+          "answer": "Il est **thermoplastique** et **peu biodégradable**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Alcanes CₙH₂ₙ₊₂ ; alcènes CₙH₂ₙ.",
+        "Combustion : CO₂ + H₂O ; addition sur C=C.",
+        "Polymérisation : n monomères → polymère.",
+        "n = M(polymère)/M(monomère).",
+        "Thermoplastiques recyclables."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Alcane",
+          "back": "CₙH₂ₙ₊₂, liaisons simples."
+        },
+        {
+          "front": "Alcène",
+          "back": "CₙH₂ₙ, une double liaison."
+        },
+        {
+          "front": "Monomère",
+          "back": "Petite molécule qui se répète."
+        },
+        {
+          "front": "PVC",
+          "back": "Polymère du chlorure de vinyle."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La formule d'un alcène à 4 carbones est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "C₄H₈"
+            },
+            {
+              "id": "b",
+              "label": "C₄H₁₀",
+              "whyWrong": "Alcane."
+            },
+            {
+              "id": "c",
+              "label": "C₄H₆",
+              "whyWrong": "Alcyne."
+            }
+          ],
+          "answer": "a",
+          "hint": "CₙH₂ₙ.",
+          "steps": [
+            "C₄H₈."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : un polymère est formé de nombreux monomères.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Macromolécule.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "M(polymère) = 14 000, M(monomère) = 28 : n ?",
+          "answer": "500",
+          "hint": "14 000/28.",
+          "steps": [
+            "500."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un thermoplastique :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Se décompose en cendres",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Ne contient pas de carbone",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Se ramollit à la chaleur"
+            }
+          ],
+          "answer": "c",
+          "hint": "Refonte.",
+          "steps": [
+            "Se ramollit à la chaleur."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Produits de la combustion complète d'un hydrocarbure :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "CO et C",
+              "whyWrong": "Combustion incomplète."
+            },
+            {
+              "id": "b",
+              "label": "CO₂ et H₂O"
+            },
+            {
+              "id": "c",
+              "label": "H₂ seul",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Complète.",
+          "steps": [
+            "CO₂ et H₂O."
+          ]
+        }
+      ]
+    }
+  ]
+}

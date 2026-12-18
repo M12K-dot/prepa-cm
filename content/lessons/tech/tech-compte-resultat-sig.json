@@ -1,0 +1,401 @@
+{
+  "slug": "tech-compte-resultat-sig",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.RESULTAT",
+  "title": "Compte de résultat et soldes de gestion",
+  "subject": "COMPTA",
+  "exams": [
+    "BAC_TECH",
+    "BTS",
+    "HND"
+  ],
+  "level": "Terminale CG",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Comptabilité analytique et gestion : le compte de résultat",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer la marge commerciale, la valeur ajoutée et l'excédent brut d'exploitation",
+    "Enchaîner les soldes jusqu'au résultat d'exploitation et au résultat des activités ordinaires",
+    "Interpréter chaque solde de gestion"
+  ],
+  "competences": [
+    "Construire la cascade des soldes de gestion à partir des charges et produits d'un exercice"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.CG.RESULTAT"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un commerçant de Bafoussam vend du matériel électrique. À la fin de l'année, son comptable lui annonce un résultat. Mais d'où vient ce bénéfice ? Du commerce lui-même, des frais de personnel maîtrisés, ou d'un coup de chance financier ? Les **soldes de gestion** découpent le compte de résultat en étapes pour répondre à cette question."
+    },
+    {
+      "type": "definition",
+      "term": "Compte de résultat",
+      "md": "Document qui récapitule, pour un exercice, tous les **produits** (ce que l'entreprise gagne) et toutes les **charges** (ce qu'elle dépense). Leur différence est le résultat net : bénéfice si les produits dépassent les charges, perte sinon."
+    },
+    {
+      "type": "explain",
+      "title": "La cascade des soldes",
+      "md": "On part des ventes et on descend étape par étape. À chaque étape, on retire un type de charges :\n\n1. **Marge commerciale** : ce que rapporte l'activité de revente.\n2. **Valeur ajoutée** : la richesse créée par l'entreprise elle-même.\n3. **Excédent brut d'exploitation (EBE)** : ce que l'exploitation dégage avant amortissements.\n4. **Résultat d'exploitation** : après amortissements.\n5. **Résultat des activités ordinaires** : en ajoutant le résultat financier.",
+      "simpler": "Chaque solde est le précédent moins un nouveau type de dépenses."
+    },
+    {
+      "type": "explain",
+      "title": "Le coût d'achat des marchandises vendues",
+      "md": "Les marchandises achetées ne sont pas toutes vendues dans l'année. Il faut corriger les achats par la **variation de stock** : on ajoute le stock du début (qui sera vendu) et on retire le stock de la fin (resté en magasin). Coût d'achat des marchandises vendues = achats + stock initial − stock final.",
+      "more": "Si le stock final est plus grand que le stock initial, le coût des marchandises vendues est inférieur aux achats."
+    },
+    {
+      "type": "formula",
+      "label": "Marge commerciale",
+      "expr": "MC = ventes de marchandises - coût d'achat des marchandises vendues"
+    },
+    {
+      "type": "formula",
+      "label": "Valeur ajoutée (entreprise commerciale)",
+      "expr": "VA = MC - consommations intermédiaires (services extérieurs, autres achats)"
+    },
+    {
+      "type": "formula",
+      "label": "Excédent brut d'exploitation",
+      "expr": "EBE = VA - impôts et taxes - charges de personnel",
+      "md": "On ajoute les subventions d'exploitation s'il y en a."
+    },
+    {
+      "type": "formula",
+      "label": "Résultat d'exploitation",
+      "expr": "RE = EBE - dotations aux amortissements et provisions",
+      "md": "On tient aussi compte des reprises et des autres produits et charges."
+    },
+    {
+      "type": "formula",
+      "label": "Résultat des activités ordinaires",
+      "expr": "RAO = RE + résultat financier, avec résultat financier = produits financiers - charges financières"
+    },
+    {
+      "type": "method",
+      "title": "Calculer les soldes de gestion",
+      "steps": [
+        "Calculer le coût d'achat des marchandises vendues : achats + stock initial − stock final.",
+        "Calculer la marge commerciale : ventes − ce coût.",
+        "Retirer les consommations intermédiaires pour obtenir la valeur ajoutée.",
+        "Retirer impôts et taxes et charges de personnel pour obtenir l'EBE.",
+        "Retirer les dotations pour obtenir le résultat d'exploitation, puis ajouter le résultat financier pour le RAO."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Marge commerciale",
+      "statement": "Ventes de marchandises : 12 000 000 F. Achats : 7 000 000 F. Stock initial : 1 000 000 F. Stock final : 1 400 000 F. Calcule la marge commerciale.",
+      "steps": [
+        "Coût d'achat des marchandises vendues = 7 000 000 + 1 000 000 − 1 400 000 = 6 600 000.",
+        "MC = 12 000 000 − 6 600 000 = 5 400 000."
+      ],
+      "result": "Marge commerciale = 5 400 000 F."
+    },
+    {
+      "type": "example",
+      "title": "De la marge au résultat d'exploitation",
+      "statement": "Avec MC = 5 400 000 F, services extérieurs 900 000 F, impôts et taxes 300 000 F, personnel 2 000 000 F et dotations 500 000 F. Calcule VA, EBE et RE.",
+      "steps": [
+        "VA = 5 400 000 − 900 000 = 4 500 000.",
+        "EBE = 4 500 000 − 300 000 − 2 000 000 = 2 200 000.",
+        "RE = 2 200 000 − 500 000 = 1 700 000."
+      ],
+      "result": "VA = 4 500 000 F ; EBE = 2 200 000 F ; RE = 1 700 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Résultat des activités ordinaires",
+      "statement": "RE = 1 700 000 F, charges financières 200 000 F, produits financiers 50 000 F. Calcule le RAO.",
+      "steps": [
+        "Résultat financier = 50 000 − 200 000 = −150 000.",
+        "RAO = 1 700 000 − 150 000 = 1 550 000."
+      ],
+      "result": "RAO = 1 550 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'excédent brut d'exploitation est calculé :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "avant les dotations aux amortissements"
+          },
+          {
+            "id": "b",
+            "label": "après les dotations aux amortissements",
+            "whyWrong": "C'est le résultat d'exploitation qui les déduit."
+          },
+          {
+            "id": "c",
+            "label": "après l'impôt sur le résultat",
+            "whyWrong": "L'impôt n'intervient qu'à la fin, pour le résultat net."
+          }
+        ],
+        "answer": "a",
+        "hint": "L'EBE vient avant le résultat d'exploitation.",
+        "steps": [
+          "Les dotations se retirent de l'EBE pour obtenir le RE.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Ventes de marchandises 5 000 000 F ; coût d'achat des marchandises vendues 3 200 000 F. Marge commerciale (en F) ?",
+        "answer": "1800000",
+        "tolerance": 0,
+        "hint": "Ventes − coût.",
+        "steps": [
+          "5 000 000 − 3 200 000 = 1 800 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Achats 4 000 000 F ; stock initial 500 000 F ; stock final 800 000 F. Coût d'achat des marchandises vendues (en F) ?",
+        "answer": "3700000",
+        "tolerance": 0,
+        "hint": "Achats + SI − SF.",
+        "steps": [
+          "4 000 000 + 500 000 − 800 000 = 3 700 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "MC 2 500 000 F ; services extérieurs 600 000 F. Valeur ajoutée (en F) ?",
+        "answer": "1900000",
+        "tolerance": 0,
+        "hint": "MC − consommations intermédiaires.",
+        "steps": [
+          "2 500 000 − 600 000 = 1 900 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "VA 3 000 000 F ; impôts et taxes 200 000 F ; charges de personnel 1 500 000 F. EBE (en F) ?",
+        "answer": "1300000",
+        "tolerance": 0,
+        "hint": "Retire les deux postes.",
+        "steps": [
+          "3 000 000 − 200 000 − 1 500 000 = 1 300 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "EBE 1 300 000 F ; dotations 400 000 F ; charges financières 100 000 F ; aucun produit financier. RAO (en F) ?",
+        "answer": "800000",
+        "tolerance": 0,
+        "hint": "RE d'abord, puis le résultat financier.",
+        "steps": [
+          "RE = 1 300 000 − 400 000 = 900 000.",
+          "Résultat financier = −100 000.",
+          "RAO = 900 000 − 100 000 = 800 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la marge commerciale avec les achats : ventes − achats, sans tenir compte des stocks.",
+      "why": "Une partie des achats n'est pas encore vendue. Sans la variation de stock, on charge à l'exercice des marchandises encore en magasin et on sous-estime la marge.",
+      "right": "Utiliser le coût d'achat des marchandises vendues = achats + stock initial − stock final."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi on calcule plusieurs soldes (marge, valeur ajoutée, EBE) au lieu de donner seulement le résultat net.",
+      "model": "Le résultat net mélange tout : le commerce, le personnel, les amortissements, la finance et les impôts. Les soldes de gestion montrent l'origine du résultat étape par étape. La marge commerciale mesure la rentabilité de la revente. La valeur ajoutée mesure la richesse créée par l'entreprise. L'EBE mesure ce que l'exploitation produit avant amortissements. On repère ainsi où l'entreprise gagne ou perd de l'argent.",
+      "checklist": [
+        "Dit que les soldes localisent l'origine du résultat",
+        "Cite au moins marge commerciale, valeur ajoutée et EBE",
+        "Donne ce que mesure chaque solde"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Soldes de gestion d'une entreprise commerciale",
+      "situation": "Une entreprise commerciale présente : ventes de marchandises 8 000 000 F ; achats de marchandises 4 500 000 F ; stock initial 600 000 F ; stock final 400 000 F ; services extérieurs 700 000 F ; impôts et taxes 150 000 F ; charges de personnel 1 400 000 F ; dotations aux amortissements 300 000 F ; charges financières 100 000 F ; pas de produit financier.",
+      "tasks": [
+        {
+          "prompt": "Calcule le coût d'achat des marchandises vendues puis la marge commerciale.",
+          "points": 3,
+          "hint": "Achats + SI − SF.",
+          "answer": "Coût = 4 500 000 + 600 000 − 400 000 = 4 700 000 ; MC = 8 000 000 − 4 700 000 = 3 300 000 F."
+        },
+        {
+          "prompt": "Calcule la valeur ajoutée.",
+          "points": 2,
+          "hint": "MC − services extérieurs.",
+          "answer": "VA = 3 300 000 − 700 000 = 2 600 000 F."
+        },
+        {
+          "prompt": "Calcule l'EBE.",
+          "points": 2,
+          "hint": "VA − impôts et taxes − personnel.",
+          "answer": "EBE = 2 600 000 − 150 000 − 1 400 000 = 1 050 000 F."
+        },
+        {
+          "prompt": "Calcule le résultat d'exploitation et le résultat des activités ordinaires.",
+          "points": 3,
+          "hint": "Retire les dotations, puis le résultat financier.",
+          "answer": "RE = 1 050 000 − 300 000 = 750 000 F ; résultat financier = −100 000 ; RAO = 750 000 − 100 000 = 650 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Coût d'achat des marchandises vendues = achats + stock initial − stock final.",
+        "MC = ventes − coût d'achat des marchandises vendues.",
+        "VA = MC − consommations intermédiaires.",
+        "EBE = VA − impôts et taxes − charges de personnel.",
+        "RE = EBE − dotations ; RAO = RE + résultat financier."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Marge commerciale",
+          "back": "Ventes de marchandises − coût d'achat des marchandises vendues."
+        },
+        {
+          "front": "Valeur ajoutée",
+          "back": "Marge commerciale − consommations intermédiaires."
+        },
+        {
+          "front": "EBE",
+          "back": "VA − impôts et taxes − charges de personnel (avant amortissements)."
+        },
+        {
+          "front": "Résultat financier",
+          "back": "Produits financiers − charges financières."
+        },
+        {
+          "front": "Coût d'achat des marchandises vendues",
+          "back": "Achats + stock initial − stock final."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Ventes 900 000 F ; coût d'achat des marchandises vendues 600 000 F. Marge commerciale (en F) ?",
+          "answer": "300000",
+          "tolerance": 0,
+          "hint": "Ventes − coût.",
+          "steps": [
+            "900 000 − 600 000 = 300 000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "MC 800 000 F ; consommations intermédiaires 300 000 F. Valeur ajoutée (en F) ?",
+          "answer": "500000",
+          "tolerance": 0,
+          "hint": "MC − CI.",
+          "steps": [
+            "800 000 − 300 000 = 500 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "VA 1 000 000 F ; personnel 600 000 F ; impôts et taxes 100 000 F. EBE (en F) ?",
+          "answer": "300000",
+          "tolerance": 0,
+          "hint": "Retire les deux postes.",
+          "steps": [
+            "1 000 000 − 600 000 − 100 000 = 300 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le résultat financier est égal à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "produits financiers − charges financières"
+            },
+            {
+              "id": "b",
+              "label": "charges financières − produits financiers",
+              "whyWrong": "Le signe est inversé."
+            }
+          ],
+          "answer": "a",
+          "hint": "Produits moins charges.",
+          "steps": [
+            "Comme tout résultat : produits − charges.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "RE 700 000 F ; produits financiers 40 000 F ; charges financières 90 000 F. RAO (en F) ?",
+          "answer": "650000",
+          "tolerance": 0,
+          "hint": "Résultat financier = 40 000 − 90 000.",
+          "steps": [
+            "Résultat financier = −50 000.",
+            "RAO = 700 000 − 50 000 = 650 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

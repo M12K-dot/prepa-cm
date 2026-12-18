@@ -1,0 +1,442 @@
+{
+  "slug": "gce-o-ict-internet-html-databases",
+  "locale": "en",
+  "topicCode": "GO.ICT.WEB_DB",
+  "title": "Internet, e-mail, HTML and databases",
+  "subject": "INFO",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Networks and data",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe the Internet and the World Wide Web",
+    "Use e-mail and web addresses correctly",
+    "Write simple HTML",
+    "Describe database tables, records and fields"
+  ],
+  "competences": [
+    "Read a URL",
+    "Design a simple table with a primary key"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.ICT.NET.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Searching for a past question, sending a CV by e-mail and checking exam results online all use the Internet. Behind many websites sit databases that store the information."
+    },
+    {
+      "type": "definition",
+      "term": "Internet and Web",
+      "md": "The **Internet** is the worldwide network of connected networks. The **World Wide Web (WWW)** is the collection of web pages accessed over the Internet using a **browser**. An **ISP** (Internet service provider) gives access. A **URL** such as https://www.example.com/page.html has a **protocol** (https), a **domain name** and a **path**."
+    },
+    {
+      "type": "explain",
+      "title": "E-mail",
+      "md": "An e-mail address has the form **user@domain**. **To** is the main recipient, **Cc** sends a visible copy and **Bcc** a hidden copy. You can add **attachments**. Good practice: clear **subject**, polite tone, check the address, scan attachments for viruses, and beware of **spam and phishing**. **HTTPS** encrypts web traffic.",
+      "simpler": "user@domain."
+    },
+    {
+      "type": "explain",
+      "title": "Basic HTML",
+      "md": "**HTML** (HyperText Markup Language) describes web pages with **tags**. Structure: **<html>**, **<head>** with **<title>**, and **<body>**. Common tags: **<h1>** (heading), **<p>** (paragraph), **<b>** (bold), **<a href=\"url\">** (link), **<img src=\"file\">** (image), **<ul><li>** (bullet list), **<table>**. Most tags open and close, for example <p>Hello</p>.",
+      "simpler": "Tags in pairs."
+    },
+    {
+      "type": "explain",
+      "title": "Databases",
+      "md": "A **database** is an organised collection of data. A **table** has **fields** (columns, such as Name) and **records** (rows, one per person or item). A **primary key** is a field that is unique for each record (student ID). A **query** retrieves records that meet a condition, for example **SELECT * FROM Students WHERE Class = '4A'**. Databases allow fast searching, sorting and reporting.",
+      "simpler": "Fields down, records across."
+    },
+    {
+      "type": "method",
+      "title": "Designing a table",
+      "steps": [
+        "List the data you need to store.",
+        "Choose a field for each item with a suitable data type.",
+        "Choose a primary key that is unique.",
+        "Enter records and test with a query."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Items in a table",
+      "statement": "A table has 5 fields and 200 records. How many data items does it hold?",
+      "steps": [
+        "Each record has one value per field.",
+        "5 × 200 = 1 000."
+      ],
+      "result": "1 000 items."
+    },
+    {
+      "type": "example",
+      "title": "HTML",
+      "statement": "Write HTML for a paragraph that says Welcome.",
+      "steps": [
+        "Use the p tag."
+      ],
+      "result": "<p>Welcome</p>"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which tag makes the largest heading?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "<h1>"
+          },
+          {
+            "id": "b",
+            "label": "<p>",
+            "whyWrong": "Paragraph."
+          },
+          {
+            "id": "c",
+            "label": "<b>",
+            "whyWrong": "Bold."
+          }
+        ],
+        "answer": "a",
+        "hint": "Heading level 1.",
+        "steps": [
+          "<h1>."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a primary key must be unique for each record.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Identifies a record.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A table has 8 fields and 50 records. How many data items does it hold?",
+        "answer": "400",
+        "hint": "Multiply.",
+        "steps": [
+          "8 × 50 = 400."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "In user@school.cm, the domain is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "school.cm"
+          },
+          {
+            "id": "b",
+            "label": "user",
+            "whyWrong": "Name."
+          },
+          {
+            "id": "c",
+            "label": "@",
+            "whyWrong": "Separator."
+          }
+        ],
+        "answer": "a",
+        "hint": "After @.",
+        "steps": [
+          "school.cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The Internet and the Web are the same thing.",
+      "why": "The Internet is the network; the Web is one service that runs on it. E-mail also uses the Internet.",
+      "right": "Web ⊂ Internet services."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Any field can be a primary key.",
+      "why": "A primary key must be unique, so a name or class could repeat.",
+      "right": "Use a unique ID."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Which tag inserts a picture?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "<img>"
+          },
+          {
+            "id": "b",
+            "label": "<a>",
+            "whyWrong": "Link."
+          },
+          {
+            "id": "c",
+            "label": "<li>",
+            "whyWrong": "List item."
+          }
+        ],
+        "answer": "a",
+        "hint": "Source file.",
+        "steps": [
+          "<img>."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A class table has 40 students and the query Class = '4A' returns 12 records. How many records are not returned?",
+        "answer": "28",
+        "hint": "Subtract.",
+        "steps": [
+          "40 − 12 = 28."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between a field and a record.",
+      "model": "A field is one column holding one kind of data, such as a surname. A record is one row containing all the fields about one person or item.",
+      "checklist": [
+        "Field: column",
+        "Record: row",
+        "Table holds both"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A library database",
+      "situation": "A school library stores books in a database.",
+      "tasks": [
+        {
+          "prompt": "(a) Suggest a primary key field.",
+          "answer": "**Book ID** (or ISBN)."
+        },
+        {
+          "prompt": "(b) Name two other fields.",
+          "answer": "**Title** and **Author**."
+        },
+        {
+          "prompt": "(c) State what a query does.",
+          "answer": "It **retrieves records** that meet a condition."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Internet: network of networks; Web: pages via a browser.",
+        "URL: protocol, domain, path.",
+        "E-mail: To, Cc, Bcc, attachments.",
+        "HTML: tags for heading, paragraph, link, image.",
+        "Database: tables, fields, records, primary key.",
+        "Queries retrieve matching records."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "URL",
+          "back": "Web address"
+        },
+        {
+          "front": "ISP",
+          "back": "Gives Internet access"
+        },
+        {
+          "front": "Bcc",
+          "back": "Hidden copy of an e-mail"
+        },
+        {
+          "front": "HTML",
+          "back": "Language for web pages"
+        },
+        {
+          "front": "Primary key",
+          "back": "Unique field for each record"
+        },
+        {
+          "front": "Query",
+          "back": "Search of a database"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Software used to view web pages is a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "browser"
+            },
+            {
+              "id": "b",
+              "label": "compiler",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "spreadsheet",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Chrome, Firefox.",
+          "steps": [
+            "Browser."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The tag that creates a hyperlink is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "<a>"
+            },
+            {
+              "id": "b",
+              "label": "<h1>",
+              "whyWrong": "Heading."
+            },
+            {
+              "id": "c",
+              "label": "<ul>",
+              "whyWrong": "List."
+            }
+          ],
+          "answer": "a",
+          "hint": "Anchor.",
+          "steps": [
+            "<a>."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: https encrypts traffic.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Secure.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A table has 6 fields and 25 records. How many data items?",
+          "answer": "150",
+          "hint": "6 × 25.",
+          "steps": [
+            "150."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "A row in a table is a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "record"
+            },
+            {
+              "id": "b",
+              "label": "field",
+              "whyWrong": "Column."
+            },
+            {
+              "id": "c",
+              "label": "query",
+              "whyWrong": "Search."
+            }
+          ],
+          "answer": "a",
+          "hint": "One entry.",
+          "steps": [
+            "Record."
+          ]
+        }
+      ]
+    }
+  ]
+}

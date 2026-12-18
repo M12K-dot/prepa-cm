@@ -1,0 +1,461 @@
+{
+  "slug": "premiere-travail-energie-cinetique",
+  "locale": "fr",
+  "topicCode": "PHY.ENERGIE",
+  "title": "Travail d'une force, énergie cinétique et énergie mécanique",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Travail et énergie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le travail d'une force constante et la puissance moyenne correspondante",
+    "Calculer l'énergie cinétique d'un solide en translation et appliquer le théorème de l'énergie cinétique",
+    "Utiliser l'énergie potentielle de pesanteur et la conservation de l'énergie mécanique"
+  ],
+  "competences": [
+    "Faire le bilan des forces appliquées à un système et le signe de leur travail",
+    "Déterminer une vitesse, une hauteur ou une force inconnue par un raisonnement énergétique"
+  ],
+  "prerequisites": [
+    "PHY.CINEMATIQUE",
+    "MATH.PROD_SCAL"
+  ],
+  "syllabusRefs": [
+    "CL1.PHY.TRAVAIL",
+    "CL1.PHY.EC",
+    "CL1.PHY.EP"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché Mokolo de Yaoundé, un pousseur tire son pousse-pousse chargé de sacs de riz. Plus il tire fort et longtemps, plus il se fatigue : il fournit un **travail**. Ce travail ne disparaît pas : il se retrouve dans la **vitesse** du pousse-pousse, ou dans la **hauteur** des sacs qu'on monte dans un camion.\n\nDans cette leçon, tu apprends à mesurer ces échanges d'énergie. Dans tous les calculs, on prend g = 10 N/kg."
+    },
+    {
+      "type": "explain",
+      "title": "Le travail : une force qui déplace son point d'application",
+      "md": "Une force F, constante, dont le point d'application se déplace de A à B, effectue un **travail** égal au produit scalaire de la force par le déplacement :\n\nW(F) = F · AB = F × AB × cos α, où α est l'angle entre F et AB.\n\n- 0 ≤ α < 90° : W > 0, travail **moteur** (la force aide le mouvement).\n- α = 90° : W = 0, la force ne travaille pas.\n- 90° < α ≤ 180° : W < 0, travail **résistant** (la force freine le mouvement).",
+      "simpler": "Seule la partie de la force qui va dans le sens du déplacement compte. Une force perpendiculaire au mouvement, comme la réaction d'une route horizontale, ne travaille pas.",
+      "more": "Le travail du poids ne dépend pas du chemin suivi : W(P) = m g (z_A − z_B). Il est positif quand l'objet descend et négatif quand il monte."
+    },
+    {
+      "type": "lab",
+      "title": "Énergie cinétique Ec = ½mv²",
+      "md": "Change la masse m et la vitesse v. L'énergie cinétique grandit avec le carré de la vitesse : doubler v multiplie Ec par 4.",
+      "params": [
+        {
+          "name": "m",
+          "label": "masse m (kg)",
+          "min": 0.5,
+          "max": 5,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "v",
+          "label": "vitesse v (m/s)",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 10
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 1000,
+        "xLabel": "v (m/s)",
+        "yLabel": "Ec (J)",
+        "curves": [
+          {
+            "expr": "0.5*m*x^2",
+            "label": "Ec = ½mv²"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Ec = ½mv²",
+          "expr": "0.5*m*v^2",
+          "unit": "J",
+          "digits": 1
+        }
+      ],
+      "caption": "La courbe est une parabole : Ec ∝ v²."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 150'><line x1='10' y1='120' x2='270' y2='120' stroke='#475569' stroke-width='2'/><rect x='40' y='85' width='60' height='35' fill='#e2e8f0' stroke='#0f172a'/><line x1='100' y1='100' x2='170' y2='55' stroke='#d97706' stroke-width='2.5'/><polygon points='170,55 157,57 163,66' fill='#d97706'/><text x='172' y='52' font-size='13' fill='#d97706'>F</text><line x1='100' y1='100' x2='180' y2='100' stroke='#475569' stroke-dasharray='4 3'/><text x='122' y='96' font-size='12' fill='#0f172a'>α</text><line x1='70' y1='138' x2='230' y2='138' stroke='#047857' stroke-width='2'/><polygon points='230,138 220,133 220,143' fill='#047857'/><text x='140' y='132' font-size='12' fill='#047857'>AB</text></svg>",
+      "alt": "Une caisse posée au sol est tirée par une force F inclinée d'un angle α au-dessus de l'horizontale ; le déplacement AB est horizontal.",
+      "caption": "Seule la composante horizontale F cos α travaille."
+    },
+    {
+      "type": "formula",
+      "label": "Travail et puissance",
+      "expr": "W = F × AB × cos α (en J) ; P = W / Δt (en W)",
+      "md": "1 joule (J) = 1 newton × 1 mètre ; 1 watt (W) = 1 joule par seconde."
+    },
+    {
+      "type": "example",
+      "title": "Le pousseur du marché Mokolo",
+      "statement": "Le pousseur exerce une force horizontale de 150 N, dans le sens du mouvement, sur 40 m. Il met 60 s. Calcule le travail de cette force et la puissance moyenne développée.",
+      "steps": [
+        "La force est parallèle au déplacement et de même sens : α = 0, cos α = 1.",
+        "W = 150 × 40 × 1 = 6000 J.",
+        "P = W / Δt = 6000 / 60 = 100 W."
+      ],
+      "result": "W = 6000 J et P = 100 W."
+    },
+    {
+      "type": "explain",
+      "title": "Énergie cinétique et théorème de l'énergie cinétique",
+      "md": "Un solide de masse m en translation à la vitesse v possède une **énergie cinétique** Ec = ½ m v².\n\nLe **théorème de l'énergie cinétique** relie travail et vitesse : dans un référentiel galiléen, la variation d'énergie cinétique d'un solide entre deux instants est égale à la somme des travaux des forces extérieures qui s'exercent sur lui :\n\nEc(B) − Ec(A) = Σ W(forces extérieures).",
+      "simpler": "Les forces motrices « remplissent » la réserve de vitesse, les forces résistantes la « vident ». Le bilan se lit dans le changement d'Ec.",
+      "more": "Comme v est au carré, doubler la vitesse multiplie l'énergie cinétique par 4. C'est pourquoi un véhicule rapide a besoin d'une distance de freinage beaucoup plus longue."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème de l'énergie cinétique",
+      "md": "Pour un solide en translation dans un référentiel galiléen : **ΔEc = Ec(final) − Ec(initial) = Σ W(F ext)**."
+    },
+    {
+      "type": "definition",
+      "term": "Énergie mécanique",
+      "md": "L'**énergie potentielle de pesanteur** d'un solide de masse m à l'altitude z vaut Ep = m g z (avec Ep = 0 à l'altitude de référence z = 0). L'**énergie mécanique** est Em = Ec + Ep. En l'absence de frottements, **Em se conserve**."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème par l'énergie",
+      "steps": [
+        "Définir le système et le référentiel (terrestre, supposé galiléen).",
+        "Faire le bilan des forces extérieures.",
+        "Calculer le travail de chaque force entre l'état initial et l'état final.",
+        "Écrire le théorème de l'énergie cinétique (ou la conservation de Em s'il n'y a pas de frottements).",
+        "Isoler l'inconnue et vérifier l'unité du résultat."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "La mangue qui tombe",
+      "statement": "Une mangue se détache d'une branche située à 5 m du sol, sans vitesse initiale. On néglige les frottements de l'air. Avec quelle vitesse touche-t-elle le sol ?",
+      "steps": [
+        "Seul le poids travaille : W(P) = m g h = m × 10 × 5 = 50 m.",
+        "Théorème de l'énergie cinétique : ½ m v² − 0 = 50 m.",
+        "La masse se simplifie : v² = 100.",
+        "v = 10 m/s."
+      ],
+      "result": "La mangue arrive au sol à 10 m/s (36 km/h), quelle que soit sa masse."
+    },
+    {
+      "type": "example",
+      "title": "Le démarrage d'une moto-taxi",
+      "statement": "Une moto-taxi avec son passager (masse totale 200 kg) passe de l'arrêt à 10 m/s sur 50 m de route horizontale. Calcule la variation d'énergie cinétique puis la force motrice moyenne, supposée constante et horizontale (on néglige les frottements).",
+      "steps": [
+        "Ec finale = ½ × 200 × 10² = 10 000 J ; Ec initiale = 0.",
+        "Le poids et la réaction de la route sont perpendiculaires au déplacement : ils ne travaillent pas.",
+        "ΔEc = W(F) = F × 50, donc F × 50 = 10 000.",
+        "F = 200 N."
+      ],
+      "result": "ΔEc = 10 000 J et F = 200 N.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une force reste perpendiculaire au déplacement de son point d'application. Que vaut son travail ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Il est maximal",
+            "whyWrong": "Le travail est maximal quand la force est parallèle au déplacement, de même sens."
+          },
+          {
+            "id": "b",
+            "label": "Il est nul"
+          },
+          {
+            "id": "c",
+            "label": "Il est négatif",
+            "whyWrong": "Un travail négatif correspond à un angle supérieur à 90°."
+          }
+        ],
+        "answer": "b",
+        "hint": "cos 90° = ?",
+        "steps": [
+          "W = F × AB × cos 90° et cos 90° = 0.",
+          "Le travail est nul."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si la vitesse d'un véhicule double, son énergie cinétique double aussi.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Regarde la puissance de v dans Ec = ½ m v².",
+        "steps": [
+          "Avec 2v : ½ m (2v)² = 4 × ½ m v².",
+          "L'énergie cinétique est multipliée par 4, pas par 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un ballon de football de 0,5 kg roule à 4 m/s. Calcule son énergie cinétique en joules.",
+        "answer": "4",
+        "hint": "Ec = ½ m v².",
+        "steps": [
+          "Ec = ½ × 0,5 × 4² = 0,25 × 16 = 4 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un docker du port de Douala soulève un sac de cacao de 50 kg de 1,2 m vers le haut. Calcule le travail du poids du sac, en joules (attention au signe).",
+        "answer": "-600",
+        "hint": "Le sac monte : le poids s'oppose au mouvement.",
+        "steps": [
+          "W(P) = −m g h car le sac monte.",
+          "W(P) = −50 × 10 × 1,2 = −600 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une pierre tombe sans vitesse initiale du haut d'un pont situé à 20 m au-dessus de l'eau. Frottements négligés. Calcule sa vitesse en arrivant dans l'eau (m/s).",
+        "answer": "20",
+        "hint": "Conservation de l'énergie : ½ m v² = m g h.",
+        "steps": [
+          "½ m v² = m g h, donc v² = 2 g h = 2 × 10 × 20 = 400.",
+          "v = 20 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une voiture de 1000 kg roule à 20 m/s sur une route horizontale. Elle freine et s'arrête sur 40 m. Calcule l'intensité de la force de freinage, supposée constante (en N).",
+        "answer": "5000",
+        "hint": "La force de freinage est opposée au déplacement : son travail vaut −F × d.",
+        "steps": [
+          "ΔEc = 0 − ½ × 1000 × 20² = −200 000 J.",
+          "Seule la force de freinage travaille : −F × 40 = −200 000.",
+          "F = 5000 N."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Le poids d'un objet qui monte effectue un travail positif W = m g h.",
+      "why": "Quand l'objet monte, le poids (vers le bas) s'oppose au déplacement : son travail est résistant, donc négatif.",
+      "right": "W(P) = m g (z_A − z_B) : négatif à la montée, positif à la descente."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ec = m v² / 2 avec v en km/h.",
+      "why": "Les unités du Système international sont obligatoires : v en m/s, m en kg, pour obtenir des joules. 72 km/h = 20 m/s (diviser par 3,6).",
+      "right": "Convertir d'abord la vitesse en m/s, puis appliquer Ec = ½ m v²."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "W(F) = F × AB × cos α : moteur si α < 90°, nul si α = 90°, résistant si α > 90°.",
+        "Puissance moyenne : P = W / Δt, en watts.",
+        "Ec = ½ m v² ; doubler v multiplie Ec par 4.",
+        "Théorème de l'énergie cinétique : ΔEc = somme des travaux des forces extérieures.",
+        "Sans frottements, Em = Ec + m g z se conserve."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Travail d'une force constante",
+          "back": "W = F × AB × cos α, en joules"
+        },
+        {
+          "front": "Travail du poids entre A et B",
+          "back": "W = m g (z_A − z_B)"
+        },
+        {
+          "front": "Énergie cinétique",
+          "back": "Ec = ½ m v² (m en kg, v en m/s)"
+        },
+        {
+          "front": "Théorème de l'énergie cinétique",
+          "back": "Ec(B) − Ec(A) = Σ W(F ext)"
+        },
+        {
+          "front": "Énergie mécanique",
+          "back": "Em = Ec + Ep, avec Ep = m g z"
+        },
+        {
+          "front": "Unité de puissance",
+          "back": "Le watt : 1 W = 1 J/s"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une force de 100 N inclinée de 60° par rapport au déplacement déplace son point d'application de 10 m. Calcule son travail en joules.",
+          "answer": "500",
+          "hint": "cos 60° = 0,5.",
+          "steps": [
+            "W = 100 × 10 × cos 60° = 1000 × 0,5 = 500 J."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Dans quelle unité s'exprime une puissance ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Le joule (J)",
+              "whyWrong": "Le joule est l'unité de l'énergie et du travail."
+            },
+            {
+              "id": "b",
+              "label": "Le watt (W)"
+            },
+            {
+              "id": "c",
+              "label": "Le newton (N)",
+              "whyWrong": "Le newton est l'unité de la force."
+            }
+          ],
+          "answer": "b",
+          "hint": "Puissance = énergie / durée.",
+          "steps": [
+            "P = W / Δt s'exprime en J/s, c'est-à-dire en watts."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule l'énergie potentielle de pesanteur d'un régime de plantain de 2 kg accroché à 15 m au-dessus du sol (référence : le sol), en joules.",
+          "answer": "300",
+          "hint": "Ep = m g z.",
+          "steps": [
+            "Ep = 2 × 10 × 15 = 300 J."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque grandeur à sa formule.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Énergie cinétique"
+              },
+              {
+                "id": "2",
+                "label": "Énergie potentielle de pesanteur"
+              },
+              {
+                "id": "3",
+                "label": "Puissance moyenne"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "W / Δt"
+              },
+              {
+                "id": "b",
+                "label": "½ m v²"
+              },
+              {
+                "id": "c",
+                "label": "m g z"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "L'énergie cinétique dépend de la vitesse, l'énergie potentielle de l'altitude.",
+          "steps": [
+            "Ec = ½ m v².",
+            "Ep = m g z.",
+            "P = W / Δt."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un enfant lance une balle verticalement vers le haut à 8 m/s. Frottements négligés. De quelle hauteur (en m) monte-t-elle au-dessus du point de lancement ?",
+          "answer": "3.2",
+          "tolerance": 0.01,
+          "hint": "Au sommet, la vitesse est nulle : toute l'énergie cinétique est devenue potentielle.",
+          "steps": [
+            "½ m v² = m g h, donc h = v² / (2g).",
+            "h = 64 / 20 = 3,2 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

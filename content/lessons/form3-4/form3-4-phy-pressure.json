@@ -1,0 +1,430 @@
+{
+  "slug": "form3-4-phy-pressure",
+  "locale": "en",
+  "topicCode": "PG.PHY.PRESSURE",
+  "title": "Pressure in solids, liquids and the atmosphere",
+  "subject": "PHY",
+  "exams": [
+    "FORM_4"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Define pressure and calculate it with p = F / A",
+    "Calculate the pressure in a liquid with p = hρg",
+    "Explain everyday effects of pressure and of atmospheric pressure"
+  ],
+  "competences": [
+    "Explain why sharp tools cut well and why wide tyres or snowshoe-like feet sink less",
+    "Find the total pressure at a depth in water, including atmospheric pressure"
+  ],
+  "prerequisites": [
+    "GO.PHY.MEASURE"
+  ],
+  "syllabusRefs": [
+    "F34.PHY.MEC.1"
+  ],
+  "sources": [
+    "form3-4-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "During the rainy season, a loaded truck on a muddy road near Kumba sinks into the ground, while a lighter motorbike passes. A sharp cutlass cuts grass easily; a blunt one only crushes it. Water spurts out much harder from a hole at the bottom of a tank than from a hole near the top.\n\nAll three facts are explained by one idea: **pressure**, the force acting on each square metre of surface."
+    },
+    {
+      "type": "definition",
+      "term": "Pressure",
+      "md": "**Pressure** is the force acting perpendicularly on a unit area of a surface. Its SI unit is the **pascal (Pa)**: 1 Pa = 1 N/m²."
+    },
+    {
+      "type": "lab",
+      "title": "Pressure P = F / A",
+      "md": "For a fixed force F, a smaller area A gives a larger pressure. That is why a sharp blade cuts.",
+      "params": [
+        {
+          "name": "F",
+          "label": "force F (N)",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "value": 20
+        },
+        {
+          "name": "A",
+          "label": "area A (m^2)",
+          "min": 0.1,
+          "max": 5,
+          "step": 0.1,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": 0.1,
+        "xMax": 5,
+        "yMin": 0,
+        "yMax": 200,
+        "xLabel": "A (m^2)",
+        "yLabel": "P (Pa)",
+        "curves": [
+          {
+            "expr": "F/x",
+            "label": "P = F / A"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "P = F / A",
+          "expr": "F/A",
+          "unit": "Pa",
+          "digits": 1
+        }
+      ],
+      "caption": "As area decreases, pressure rises sharply (inverse relationship)."
+    },
+    {
+      "type": "formula",
+      "label": "Pressure on a surface",
+      "expr": "p = F / A",
+      "md": "F is the force in newtons (N), A the area in square metres (m²), p the pressure in pascals (Pa). The weight of an object of mass m is W = mg, with g = 10 N/kg in this lesson."
+    },
+    {
+      "type": "explain",
+      "title": "Same force, different pressure",
+      "md": "For a given force, pressure is **inversely proportional** to area:\n\n- **Small area, large pressure**: the edge of a cutlass, a needle, a nail point. The force is concentrated.\n- **Large area, small pressure**: wide truck tyres, a tractor's caterpillar tracks, the wide base of a building's foundation. The force is spread out.",
+      "simpler": "Press on your hand with a pencil's flat end, then with its sharp tip, using the same force. The tip hurts more: the same push is squeezed onto a tiny area.",
+      "more": "Halving the area doubles the pressure. A person standing on one foot exerts twice the pressure on the floor as when standing on both feet, because the weight is the same but the area is halved."
+    },
+    {
+      "type": "example",
+      "title": "Standing on one foot",
+      "statement": "A student of mass 60 kg stands on the floor. Each shoe has a contact area of 0.02 m². Find the pressure on the floor when he stands on both feet, then on one foot. (g = 10 N/kg)",
+      "steps": [
+        "Weight: W = mg = 60 × 10 = 600 N.",
+        "Both feet: A = 2 × 0.02 = 0.04 m², so p = 600 / 0.04 = 15 000 Pa.",
+        "One foot: A = 0.02 m², so p = 600 / 0.02 = 30 000 Pa."
+      ],
+      "result": "15 000 Pa on both feet, 30 000 Pa on one foot: half the area gives double the pressure."
+    },
+    {
+      "type": "explain",
+      "title": "Pressure in liquids",
+      "md": "A liquid presses on everything it touches because of its weight. Experiments show that the pressure in a liquid:\n\n1. **increases with depth**;\n2. **increases with the density** of the liquid;\n3. acts **equally in all directions** at a given depth;\n4. does **not** depend on the shape or width of the container.",
+      "simpler": "The deeper you go, the more liquid is above you pushing down. That is why divers feel pressure in their ears."
+    },
+    {
+      "type": "formula",
+      "label": "Pressure due to a liquid",
+      "expr": "p = h ρ g",
+      "md": "h is the depth below the surface in m, ρ the density of the liquid in kg/m³ and g = 10 N/kg. For water, ρ = 1 000 kg/m³."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect x='40' y='20' width='90' height='170' fill='#38bdf8' fill-opacity='0.35' stroke='#475569' stroke-width='2'/><circle cx='130' cy='60' r='3' fill='#0f172a'/><circle cx='130' cy='110' r='3' fill='#0f172a'/><circle cx='130' cy='160' r='3' fill='#0f172a'/><path d='M132 60 Q 150 62 165 95' fill='none' stroke='#0284c7' stroke-width='2'/><path d='M132 110 Q 170 112 200 160' fill='none' stroke='#0284c7' stroke-width='2'/><path d='M132 160 Q 200 162 250 195' fill='none' stroke='#0284c7' stroke-width='2'/><text x='150' y='30' font-size='12' fill='#0f172a'>deeper hole → stronger jet</text></svg>",
+      "alt": "A tall tank of water with three holes on its side at different heights. The jet from the lowest hole travels furthest, the jet from the top hole the shortest.",
+      "caption": "The lowest hole has the greatest depth of water above it, so the greatest pressure."
+    },
+    {
+      "type": "example",
+      "title": "Pressure at the bottom of a water tank",
+      "statement": "A water tank in Bamenda is filled to a depth of 2 m. Find the pressure due to the water at the bottom of the tank. (ρ = 1 000 kg/m³, g = 10 N/kg)",
+      "steps": [
+        "p = h ρ g.",
+        "p = 2 × 1 000 × 10.",
+        "p = 20 000 Pa."
+      ],
+      "result": "The water exerts 20 000 Pa (2 × 10⁴ Pa) on the bottom."
+    },
+    {
+      "type": "explain",
+      "title": "Atmospheric pressure",
+      "md": "The air above us has weight, so it also exerts a pressure: **atmospheric pressure**. At sea level, for example on the beach at Limbe, it is about **100 000 Pa** (1.0 × 10⁵ Pa). It is measured with a **barometer**.\n\nAtmospheric pressure **decreases with altitude**, because there is less air above. It is lower on the slopes of Mount Cameroon than at Limbe.\n\nAt a depth h in open water, the **total pressure** is the atmospheric pressure plus the pressure of the water: p_total = p_atm + hρg.",
+      "simpler": "We live at the bottom of an ocean of air. We do not feel it because the air inside our body pushes back equally.",
+      "more": "Drinking with a straw uses atmospheric pressure: sucking lowers the air pressure inside the straw, and the atmosphere pushes the drink up."
+    },
+    {
+      "type": "example",
+      "title": "Total pressure at the bottom of a pool",
+      "statement": "A swimming pool is 4 m deep. Atmospheric pressure is 100 000 Pa. Find the total pressure at the bottom. (ρ = 1 000 kg/m³, g = 10 N/kg)",
+      "steps": [
+        "Water pressure: 4 × 1 000 × 10 = 40 000 Pa.",
+        "Total: 100 000 + 40 000 = 140 000 Pa."
+      ],
+      "result": "Total pressure at the bottom = 140 000 Pa = 1.4 × 10⁵ Pa.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the SI unit of pressure?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "newton (N)",
+            "whyWrong": "The newton is the unit of force."
+          },
+          {
+            "id": "b",
+            "label": "pascal (Pa)"
+          },
+          {
+            "id": "c",
+            "label": "joule (J)",
+            "whyWrong": "The joule is the unit of energy."
+          }
+        ],
+        "answer": "b",
+        "hint": "1 ? = 1 N/m².",
+        "steps": [
+          "The SI unit of pressure is the pascal: 1 Pa = 1 N/m²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a sharp knife cuts better than a blunt one because its edge has a smaller area, so the same force gives a greater pressure.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "p = F / A: what happens to p when A is small?",
+        "steps": [
+          "For the same force F, a smaller area A gives a larger pressure p = F / A.",
+          "The statement is true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A force of 500 N acts on an area of 0.25 m². Find the pressure in Pa.",
+        "answer": "2000",
+        "hint": "p = F / A.",
+        "steps": [
+          "p = 500 / 0.25 = 2 000 Pa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the pressure due to the water at a depth of 5 m in a lake. (ρ = 1 000 kg/m³, g = 10 N/kg)",
+        "answer": "50000",
+        "hint": "p = h ρ g.",
+        "steps": [
+          "p = 5 × 1 000 × 10 = 50 000 Pa."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the mass in kg as the force: p = 60 / 0.04 for a 60 kg student.",
+      "why": "Pressure uses a force in newtons. The force exerted by the student on the floor is his weight W = mg, not his mass.",
+      "right": "F = 60 × 10 = 600 N, then p = 600 / 0.04 = 15 000 Pa."
+    },
+    {
+      "type": "mistake",
+      "wrong": "A wide tank holds more water, so the pressure at its bottom is greater than in a narrow tank of the same depth.",
+      "why": "Liquid pressure depends only on depth, density and g, not on the width or shape of the container.",
+      "right": "Same depth and same liquid give the same pressure: p = hρg in both tanks."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A box of weight 240 N measures 1.2 m × 0.5 m × 0.4 m. What is the greatest pressure, in Pa, it can exert on the floor?",
+        "answer": "1200",
+        "hint": "The greatest pressure is obtained on the face with the smallest area.",
+        "steps": [
+          "Face areas: 1.2 × 0.5 = 0.6 m², 1.2 × 0.4 = 0.48 m², 0.5 × 0.4 = 0.2 m².",
+          "Smallest area: 0.2 m².",
+          "p = 240 / 0.2 = 1 200 Pa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 2,
+        "prompt": "Which factors increase the pressure due to a liquid at a point?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A greater depth of the point"
+          },
+          {
+            "id": "b",
+            "label": "A greater density of the liquid"
+          },
+          {
+            "id": "c",
+            "label": "A wider container"
+          },
+          {
+            "id": "d",
+            "label": "A container with a different shape"
+          }
+        ],
+        "answer": "a,b",
+        "hint": "Look at the formula p = hρg.",
+        "steps": [
+          "p = hρg depends on the depth h and the density ρ (g is constant).",
+          "Width and shape of the container do not appear in the formula."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pressure p = F / A, in pascals (1 Pa = 1 N/m²).",
+        "Same force on a smaller area gives a greater pressure.",
+        "In a liquid, p = hρg: it grows with depth and density, acts in all directions and ignores the container's shape.",
+        "Atmospheric pressure is about 1.0 × 10⁵ Pa at sea level and decreases with altitude.",
+        "Total pressure under water = atmospheric pressure + hρg."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pressure on a surface",
+          "back": "p = F / A"
+        },
+        {
+          "front": "1 pascal",
+          "back": "1 N/m²"
+        },
+        {
+          "front": "Pressure in a liquid",
+          "back": "p = hρg"
+        },
+        {
+          "front": "Atmospheric pressure at sea level",
+          "back": "About 100 000 Pa (1.0 × 10⁵ Pa)"
+        },
+        {
+          "front": "Instrument that measures atmospheric pressure",
+          "back": "Barometer"
+        },
+        {
+          "front": "Why do trucks for muddy roads have wide tyres?",
+          "back": "A larger area reduces the pressure on the ground, so they sink less."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A bag of weight 60 N rests on an area of 0.03 m². Find the pressure in Pa.",
+          "answer": "2000",
+          "hint": "p = F / A.",
+          "steps": [
+            "p = 60 / 0.03 = 2 000 Pa."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Why are the foundations of a building made much wider than its walls?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "To spread the weight over a larger area and reduce the pressure on the soil"
+            },
+            {
+              "id": "b",
+              "label": "To increase the weight of the building",
+              "whyWrong": "Wider foundations are not about adding weight; they reduce pressure."
+            },
+            {
+              "id": "c",
+              "label": "To increase the pressure on the soil",
+              "whyWrong": "A larger area reduces the pressure, which stops the building sinking."
+            }
+          ],
+          "answer": "a",
+          "hint": "Think of p = F / A with a large A.",
+          "steps": [
+            "The weight of the building is fixed.",
+            "A larger area A gives a smaller pressure, so the soil does not give way."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the pressure due to water at a depth of 3 m. (ρ = 1 000 kg/m³, g = 10 N/kg)",
+          "answer": "30000",
+          "hint": "p = hρg.",
+          "steps": [
+            "p = 3 × 1 000 × 10 = 30 000 Pa."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A pressure of 2 000 Pa acts on an area of 0.5 m². Find the force in N.",
+          "answer": "1000",
+          "hint": "Rearrange p = F / A.",
+          "steps": [
+            "F = p × A.",
+            "F = 2 000 × 0.5 = 1 000 N."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A diver is 6 m below the surface of the sea near Limbe. Sea water has a density of 1 030 kg/m³ and atmospheric pressure is 100 000 Pa. Find the total pressure on the diver in Pa. (g = 10 N/kg)",
+          "answer": "161800",
+          "hint": "Total pressure = atmospheric pressure + hρg.",
+          "steps": [
+            "Water pressure: 6 × 1 030 × 10 = 61 800 Pa.",
+            "Total: 100 000 + 61 800 = 161 800 Pa."
+          ]
+        }
+      ]
+    }
+  ]
+}

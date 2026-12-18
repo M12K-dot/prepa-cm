@@ -1,0 +1,511 @@
+{
+  "slug": "bac-math-cde-nombres-complexes",
+  "locale": "fr",
+  "topicCode": "MATH.COMPLEXES",
+  "title": "Nombres complexes : formes algébrique, trigonométrique et exponentielle",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Nombres complexes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculer avec la forme algébrique : somme, produit, quotient, conjugué, module",
+    "Passer de la forme algébrique à la forme trigonométrique ou exponentielle",
+    "Résoudre une équation du second degré à coefficients réels dans ℂ",
+    "Déterminer la nature d'un triangle à l'aide des affixes"
+  ],
+  "competences": [
+    "Multiplier par le conjugué pour écrire un quotient sous forme algébrique",
+    "Interpréter module et argument comme distance et angle"
+  ],
+  "prerequisites": [
+    "MATH.SECOND_DEGRE",
+    "MATH.TRIGO"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.CPX.1",
+    "BAC-MATH-CDE.CPX.2",
+    "BAC-MATH-CDE.CPX.3",
+    "BAC-MATH-CDE.CPX.4"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'équation x² + 1 = 0 n'a pas de solution réelle. Les mathématiciens ont pourtant inventé un nombre i tel que i² = −1, et ce « nombre imaginaire » est devenu un outil très concret : les techniciens d'ENEO l'utilisent pour calculer les courants alternatifs, et au BAC il sert à résoudre des équations et à faire de la géométrie plane sans figure compliquée.\n\nChaque année, un exercice entier du BAC C, D, E ou TI porte sur les nombres complexes. Cette leçon rassemble l'essentiel."
+    },
+    {
+      "type": "explain",
+      "title": "Forme algébrique, conjugué et module",
+      "md": "Tout nombre complexe s'écrit de façon unique **z = a + ib**, avec a et b réels et i² = −1. a est la **partie réelle** Re(z), b la **partie imaginaire** Im(z).\n\nOn calcule comme avec des polynômes, en remplaçant i² par −1.\n\n- Le **conjugué** de z = a + ib est z̄ = a − ib.\n- Le **module** de z est |z| = √(a² + b²).\n- On a z × z̄ = a² + b² = |z|², un réel positif.\n\nPour écrire un quotient sous forme algébrique, on **multiplie numérateur et dénominateur par le conjugué du dénominateur**.",
+      "simpler": "Un complexe, c'est un point du plan : a se lit sur l'axe horizontal, b sur l'axe vertical. Le module est la distance de ce point à l'origine.",
+      "more": "Dans un repère orthonormé (O ; u, v), le point M(a ; b) a pour affixe z = a + ib. Si A et B ont pour affixes zA et zB, alors AB = |zB − zA|."
+    },
+    {
+      "type": "lab",
+      "title": "Le complexe z = a + bi dans le plan",
+      "md": "a est la partie réelle, b la partie imaginaire. Le module |z| est la distance à l'origine. Observe aussi z² = (a² − b²) + 2ab·i.",
+      "params": [
+        {
+          "name": "a",
+          "label": "partie réelle a",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "value": 3
+        },
+        {
+          "name": "b",
+          "label": "partie imaginaire b",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "value": 4
+        }
+      ],
+      "outputs": [
+        {
+          "label": "module |z| = √(a² + b²)",
+          "expr": "sqrt(a^2+b^2)",
+          "digits": 2
+        },
+        {
+          "label": "Re(z²) = a² − b²",
+          "expr": "a^2-b^2",
+          "digits": 2
+        },
+        {
+          "label": "Im(z²) = 2ab",
+          "expr": "2*a*b",
+          "digits": 2
+        },
+        {
+          "label": "argument ≈ atan(b/a) (rad)",
+          "expr": "atan(b/a)",
+          "digits": 2
+        }
+      ],
+      "caption": "L'argument via atan(b/a) n'est exact que pour a > 0 ; sinon ajuster de ±π."
+    },
+    {
+      "type": "example",
+      "title": "Produit et quotient",
+      "statement": "Écris sous forme algébrique (2 + 3i)(1 − i) puis 1 / (1 + i).",
+      "steps": [
+        "(2 + 3i)(1 − i) = 2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i.",
+        "1 / (1 + i) = (1 − i) / [(1 + i)(1 − i)] = (1 − i) / (1 + 1).",
+        "1 / (1 + i) = 1/2 − (1/2)i."
+      ],
+      "result": "(2 + 3i)(1 − i) = 5 + i et 1/(1 + i) = 1/2 − (1/2)i."
+    },
+    {
+      "type": "definition",
+      "term": "Argument et forme exponentielle",
+      "md": "Pour z ≠ 0 d'image M, un **argument** de z, noté arg z, est une mesure de l'angle orienté (u, OM), définie à 2π près. Si r = |z| et θ = arg z, alors z = r(cos θ + i sin θ) = **r e^(iθ)** : c'est la **forme trigonométrique**, ou **exponentielle**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Module et argument d'un produit, d'un quotient, d'une puissance",
+      "md": "Pour z et z' non nuls et n entier :\n\n- |zz'| = |z| × |z'| et arg(zz') = arg z + arg z' (à 2π près) ;\n- |z / z'| = |z| / |z'| et arg(z / z') = arg z − arg z' ;\n- |zⁿ| = |z|ⁿ et arg(zⁿ) = n arg z ;\n- arg(z̄) = −arg z.\n\nEn forme exponentielle : r e^(iθ) × r' e^(iθ') = rr' e^(i(θ + θ')). La **formule de Moivre** s'écrit (e^(iθ))ⁿ = e^(inθ)."
+    },
+    {
+      "type": "example",
+      "title": "Passer en forme exponentielle",
+      "statement": "Écris z = 1 + i√3 sous forme exponentielle, puis calcule z³.",
+      "steps": [
+        "|z| = √(1 + 3) = 2.",
+        "cos θ = 1/2 et sin θ = √3/2, donc θ = π/3.",
+        "z = 2 e^(iπ/3).",
+        "z³ = 2³ e^(iπ) = 8 × (−1)."
+      ],
+      "result": "z = 2 e^(iπ/3) et z³ = −8.",
+      "extra": true
+    },
+    {
+      "type": "formula",
+      "label": "Équation az² + bz + c = 0 à coefficients réels, Δ < 0",
+      "expr": "z₁ = (−b − i√(−Δ)) / (2a) et z₂ = (−b + i√(−Δ)) / (2a)",
+      "md": "Avec Δ = b² − 4ac. Les deux solutions sont conjuguées. Si Δ ≥ 0, on retrouve les solutions réelles habituelles."
+    },
+    {
+      "type": "example",
+      "title": "Résoudre z² − 2z + 5 = 0",
+      "statement": "Résous dans ℂ l'équation z² − 2z + 5 = 0.",
+      "steps": [
+        "Δ = (−2)² − 4 × 1 × 5 = 4 − 20 = −16 < 0.",
+        "√(−Δ) = √16 = 4.",
+        "z = (2 ± 4i) / 2 = 1 ± 2i."
+      ],
+      "result": "S = {1 − 2i ; 1 + 2i}."
+    },
+    {
+      "type": "explain",
+      "title": "Complexes et géométrie : nature d'un triangle",
+      "md": "Pour trois points distincts A, B, C d'affixes zA, zB, zC, on calcule le quotient Z = (zC − zA) / (zB − zA).\n\n- |Z| = AC / AB : si |Z| = 1, le triangle est **isocèle en A**.\n- arg Z est une mesure de l'angle orienté (AB, AC) : si arg Z = ±π/2, le triangle est **rectangle en A**.\n- Si Z = i ou Z = −i, le triangle est **rectangle isocèle en A**.\n- Si Z = e^(±iπ/3), le triangle est **équilatéral**.",
+      "simpler": "Le module de Z compare deux longueurs ; l'argument de Z mesure l'angle entre les deux côtés partant de A."
+    },
+    {
+      "type": "method",
+      "title": "Déterminer la nature du triangle ABC",
+      "steps": [
+        "Choisir le sommet suspect (souvent celui qui revient dans l'énoncé), par exemple A.",
+        "Calculer Z = (zC − zA) / (zB − zA) sous forme algébrique.",
+        "En déduire |Z| et un argument de Z.",
+        "Conclure : |Z| = 1 donne isocèle en A, arg Z = ±π/2 donne rectangle en A."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que vaut i³ ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1",
+            "whyWrong": "C'est i⁴ qui vaut 1."
+          },
+          {
+            "id": "b",
+            "label": "−i"
+          },
+          {
+            "id": "c",
+            "label": "i",
+            "whyWrong": "i³ = i² × i = −i."
+          }
+        ],
+        "answer": "b",
+        "hint": "i³ = i² × i.",
+        "steps": [
+          "i³ = i² × i = (−1) × i = −i."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule le module de z = 3 − 4i.",
+        "answer": "5",
+        "hint": "|a + ib| = √(a² + b²).",
+        "steps": [
+          "|z| = √(9 + 16) = √25 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "(1 + 2i)(3 − i) = [1] + [2]i.",
+        "answer": "[\"5\",\"5\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "5"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "5"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Développe et remplace i² par −1.",
+        "steps": [
+          "(1 + 2i)(3 − i) = 3 − i + 6i − 2i².",
+          "= 3 + 5i + 2 = 5 + 5i."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule la partie imaginaire de Z = (2 + i) / (1 − i).",
+        "answer": "1.5",
+        "hint": "Multiplie numérateur et dénominateur par 1 + i.",
+        "steps": [
+          "Z = (2 + i)(1 + i) / [(1 − i)(1 + i)] = (2 + 2i + i + i²) / 2.",
+          "= (1 + 3i) / 2 = 1/2 + (3/2)i.",
+          "Im(Z) = 3/2 = 1,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "A, B, C ont pour affixes zA = 1, zB = 3 et zC = 1 + 2i. Quelle est la nature du triangle ABC ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Équilatéral",
+            "whyWrong": "Il faudrait Z = e^(±iπ/3) ; ici Z = i."
+          },
+          {
+            "id": "b",
+            "label": "Rectangle isocèle en A"
+          },
+          {
+            "id": "c",
+            "label": "Rectangle en B seulement",
+            "whyWrong": "Le calcul en A donne déjà un angle droit en A."
+          }
+        ],
+        "answer": "b",
+        "hint": "Calcule (zC − zA) / (zB − zA).",
+        "steps": [
+          "zC − zA = 2i et zB − zA = 2.",
+          "Z = 2i / 2 = i, donc |Z| = 1 et arg Z = π/2.",
+          "AC = AB et l'angle en A est droit : triangle rectangle isocèle en A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le conjugué de 2 − 5i est −2 + 5i.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le conjugué ne change que le signe de la partie imaginaire.",
+        "steps": [
+          "Le conjugué de a + ib est a − ib.",
+          "Le conjugué de 2 − 5i est 2 + 5i. −2 + 5i est l'opposé de 2 − 5i."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "|3 − 4i| = √(9 − 16)",
+      "why": "Le module utilise les carrés des parties réelle et imaginaire, qui sont des réels : a = 3 et b = −4. On n'y met pas i.",
+      "right": "|3 − 4i| = √(3² + (−4)²) = √25 = 5."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un argument de −2i est π/2",
+      "why": "Le point d'affixe −2i est sur l'axe des imaginaires, mais en dessous de l'origine.",
+      "right": "arg(−2i) = −π/2 (à 2π près)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "z = a + ib avec i² = −1 ; z̄ = a − ib ; |z| = √(a² + b²) ; z z̄ = |z|².",
+        "Quotient : multiplier haut et bas par le conjugué du dénominateur.",
+        "z = r e^(iθ) avec r = |z| et θ = arg z.",
+        "Produit : modules multipliés, arguments additionnés ; (e^(iθ))ⁿ = e^(inθ).",
+        "Δ < 0 : z = (−b ± i√(−Δ)) / (2a).",
+        "Z = (zC − zA)/(zB − zA) : |Z| = AC/AB et arg Z = (AB, AC)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Module de a + ib",
+          "back": "√(a² + b²)"
+        },
+        {
+          "front": "z × z̄",
+          "back": "|z|², un réel positif"
+        },
+        {
+          "front": "Forme exponentielle de z",
+          "back": "r e^(iθ), avec r = |z| et θ = arg z"
+        },
+        {
+          "front": "arg(zz')",
+          "back": "arg z + arg z' (à 2π près)"
+        },
+        {
+          "front": "Solutions de az² + bz + c = 0 si Δ < 0",
+          "back": "(−b ± i√(−Δ)) / (2a)"
+        },
+        {
+          "front": "Z = (zC − zA)/(zB − zA) = i",
+          "back": "Triangle ABC rectangle isocèle en A"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule la partie réelle de (1 + i)².",
+          "answer": "0",
+          "hint": "Développe avec (a + b)².",
+          "steps": [
+            "(1 + i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i.",
+            "La partie réelle est 0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel est un argument de z = −2i ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "π/2",
+              "whyWrong": "π/2 correspond à un point au-dessus de l'origine, comme 2i."
+            },
+            {
+              "id": "b",
+              "label": "−π/2"
+            },
+            {
+              "id": "c",
+              "label": "π",
+              "whyWrong": "π correspond aux réels négatifs, comme −2."
+            }
+          ],
+          "answer": "b",
+          "hint": "Place le point d'affixe −2i dans le plan.",
+          "steps": [
+            "−2i = 2(cos(−π/2) + i sin(−π/2)).",
+            "Un argument est −π/2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Les solutions de z² + 4z + 13 = 0 s'écrivent z = [1] ± [2]i.",
+          "answer": "[\"-2\",\"3\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "-2"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "3"
+                ],
+                "numeric": true
+              }
+            ]
+          },
+          "hint": "Calcule Δ, puis √(−Δ).",
+          "steps": [
+            "Δ = 16 − 52 = −36 ; √(−Δ) = 6.",
+            "z = (−4 ± 6i) / 2 = −2 ± 3i."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Calcule (1 + i)⁸.",
+          "answer": "16",
+          "hint": "Passe par la forme exponentielle : 1 + i = √2 e^(iπ/4).",
+          "steps": [
+            "(1 + i)⁸ = (√2)⁸ e^(i × 8π/4) = 16 e^(2iπ).",
+            "e^(2iπ) = 1, donc (1 + i)⁸ = 16."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Pour z et z' complexes non nuls, quelles affirmations sont toujours vraies ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "|zz'| = |z| × |z'|"
+            },
+            {
+              "id": "b",
+              "label": "|z + z'| = |z| + |z'|",
+              "whyWrong": "Avec z = 1 et z' = −1 : |0| = 0 alors que |1| + |−1| = 2."
+            },
+            {
+              "id": "c",
+              "label": "z × z̄ = |z|²"
+            },
+            {
+              "id": "d",
+              "label": "arg(z̄) = −arg z (à 2π près)"
+            }
+          ],
+          "answer": "a,c,d",
+          "hint": "Le module se comporte bien avec le produit, pas avec la somme.",
+          "steps": [
+            "|zz'| = |z||z'| : vrai.",
+            "|z + z'| ≤ |z| + |z'| seulement (inégalité triangulaire) : b est faux.",
+            "z z̄ = a² + b² = |z|² : vrai.",
+            "Le conjugué est le symétrique par rapport à l'axe des réels : arg(z̄) = −arg z, vrai."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 5,
+          "prompt": "Calcule le module de Z = (1 + i√3)⁴ / (1 + i)².",
+          "answer": "8",
+          "hint": "|zⁿ| = |z|ⁿ et |z/z'| = |z|/|z'|.",
+          "steps": [
+            "|1 + i√3| = 2, donc |(1 + i√3)⁴| = 16.",
+            "|1 + i| = √2, donc |(1 + i)²| = 2.",
+            "|Z| = 16 / 2 = 8."
+          ]
+        }
+      ]
+    }
+  ]
+}

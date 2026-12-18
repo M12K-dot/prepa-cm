@@ -1,0 +1,390 @@
+{
+  "slug": "concours-admin-calcul-numerique",
+  "locale": "fr",
+  "topicCode": "CX.MATH.BEPC_CALCUL",
+  "title": "Calcul numérique sans calculatrice : fractions, puissances, radicaux",
+  "subject": "MATH",
+  "exams": [
+    "ENIEG",
+    "TRESOR",
+    "DOUANES",
+    "GENDARMERIE"
+  ],
+  "level": "Concours d'entrée (niveau BEPC)",
+  "series": [],
+  "chapter": "Calcul et mathématiques de concours",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer avec des fractions",
+    "Appliquer les règles des puissances",
+    "Simplifier un radical"
+  ],
+  "competences": [
+    "Calculer rapidement et exactement sans calculatrice"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONCOURS-ADMIN.CALCUL.NUMERIQUE"
+  ],
+  "sources": [
+    "concours-admin-kamerpower-enieg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au concours, la calculatrice est interdite. Une expression comme (2³ × 2⁴) / 2⁵ ou √72 doit se simplifier à la main. Il suffit de connaître **trois familles de règles** : fractions, puissances et radicaux."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Fractions",
+      "md": "- a/b + c/d = (ad + bc)/(bd) ; on réduit au même dénominateur.\n- (a/b) × (c/d) = (ac)/(bd).\n- (a/b) ÷ (c/d) = (a/b) × (d/c).\n- Prendre une fraction d'un nombre, c'est multiplier : 3/4 de 120 = 3/4 × 120 = 90."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Puissances",
+      "md": "aᵐ × aⁿ = aᵐ⁺ⁿ ; aᵐ / aⁿ = aᵐ⁻ⁿ ; (aᵐ)ⁿ = aᵐⁿ ; a⁰ = 1 ; a⁻ⁿ = 1/aⁿ."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Radicaux",
+      "md": "√(ab) = √a × √b ; √(a²) = a pour a ≥ 0 ; √a × √a = a. On simplifie un radical en sortant le plus grand carré possible : √72 = √(36 × 2) = 6√2."
+    },
+    {
+      "type": "explain",
+      "title": "Fractions : au même dénominateur",
+      "md": "Pour additionner 2/3 + 3/4, on cherche un dénominateur commun (12) : 8/12 + 9/12 = 17/12. On simplifie à la fin en divisant haut et bas par leur plus grand diviseur commun.",
+      "simpler": "On ne peut additionner que des morceaux de même taille."
+    },
+    {
+      "type": "explain",
+      "title": "Puissances : même base",
+      "md": "Les règles ne fonctionnent que si la **base est la même**. 2³ × 2⁴ = 2⁷ = 128 mais 2³ × 3⁴ ne se simplifie pas. Un exposant négatif donne l'inverse : 2⁻² = 1/4 = 0,25.",
+      "more": "Ne pas confondre (aᵐ)ⁿ = aᵐⁿ et aᵐ × aⁿ = aᵐ⁺ⁿ."
+    },
+    {
+      "type": "method",
+      "title": "Simplifier un radical",
+      "steps": [
+        "Décomposer le nombre sous la racine en produit avec un carré parfait.",
+        "Séparer la racine du produit.",
+        "Remplacer la racine du carré parfait par sa valeur.",
+        "Écrire le résultat sous la forme a√b."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Fractions",
+      "statement": "Calcule 2/3 + 3/4 et 3/4 de 120.",
+      "steps": [
+        "2/3 + 3/4 = 8/12 + 9/12 = 17/12.",
+        "3/4 de 120 = 3 × 120 / 4 = 90."
+      ],
+      "result": "17/12 ; 90."
+    },
+    {
+      "type": "example",
+      "title": "Puissances",
+      "statement": "Calcule (2³ × 2⁴) / 2⁵.",
+      "steps": [
+        "2³ × 2⁴ = 2⁷.",
+        "2⁷ / 2⁵ = 2².",
+        "2² = 4."
+      ],
+      "result": "4."
+    },
+    {
+      "type": "example",
+      "title": "Radicaux",
+      "statement": "Simplifie √50 et calcule √12 × √3.",
+      "steps": [
+        "√50 = √(25 × 2) = 5√2.",
+        "√12 × √3 = √36 = 6."
+      ],
+      "result": "5√2 ; 6."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "a⁰ (a différent de 0) est égal à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1"
+          },
+          {
+            "id": "b",
+            "label": "0",
+            "whyWrong": "Tout nombre non nul à la puissance 0 vaut 1."
+          }
+        ],
+        "answer": "a",
+        "hint": "Règle de l'exposant zéro.",
+        "steps": [
+          "a⁰ = 1.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "2⁵ = ?",
+        "answer": "32",
+        "tolerance": 0,
+        "hint": "2 × 2 × 2 × 2 × 2.",
+        "steps": [
+          "2⁵ = 32."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "(2³ × 2⁴) / 2⁵ = ?",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "Ajoute puis soustrais les exposants.",
+        "steps": [
+          "2⁷ / 2⁵ = 2² = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "3/4 de 120 ?",
+        "answer": "90",
+        "tolerance": 0,
+        "hint": "120 × 3 / 4.",
+        "steps": [
+          "120 / 4 = 30.",
+          "30 × 3 = 90."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "√72 = a√2. Valeur de a ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "72 = 36 × 2.",
+        "steps": [
+          "√72 = √36 × √2 = 6√2.",
+          "a = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "1/2 + 1/4 + 1/8 = ? (décimal)",
+        "answer": "0.875",
+        "tolerance": 0,
+        "hint": "Dénominateur 8.",
+        "steps": [
+          "4/8 + 2/8 + 1/8 = 7/8.",
+          "7/8 = 0,875."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "√12 × √3 = ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Regroupe sous une racine.",
+        "steps": [
+          "√36 = 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire (a + b)² = a² + b².",
+      "why": "Il manque le double produit : (a + b)² = a² + 2ab + b². Par exemple (3 + 4)² = 49, alors que 3² + 4² = 25.",
+      "right": "Développer avec l'identité (a + b)² = a² + 2ab + b²."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment simplifier √72.",
+      "model": "Je cherche le plus grand carré parfait qui divise 72. C'est 36, car 72 = 36 × 2. Je sépare la racine : √72 = √36 × √2. Comme √36 = 6, j'obtiens 6√2.",
+      "checklist": [
+        "Cherche un carré parfait",
+        "Sépare la racine",
+        "Conclut a√b"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Série de calculs sans calculatrice",
+      "situation": "Calcule sans calculatrice : A = 2/3 + 3/4 ; B = (2³ × 2⁴) / 2⁵ ; C = √50 + √18.",
+      "tasks": [
+        {
+          "prompt": "Calcule A.",
+          "points": 2,
+          "hint": "Dénominateur 12.",
+          "answer": "A = 8/12 + 9/12 = 17/12."
+        },
+        {
+          "prompt": "Calcule B.",
+          "points": 2,
+          "hint": "Même base.",
+          "answer": "B = 2⁷ / 2⁵ = 2² = 4."
+        },
+        {
+          "prompt": "Calcule C sous la forme a√2.",
+          "points": 3,
+          "hint": "Simplifie chaque radical.",
+          "answer": "√50 = 5√2 et √18 = 3√2 donc C = 8√2."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Fractions : même dénominateur pour additionner ; multiplication directe.",
+        "Puissances : aᵐ × aⁿ = aᵐ⁺ⁿ ; aᵐ / aⁿ = aᵐ⁻ⁿ ; a⁰ = 1.",
+        "Radicaux : √(ab) = √a √b ; sortir les carrés parfaits.",
+        "Les règles de puissances exigent la même base.",
+        "(a + b)² = a² + 2ab + b²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "a⁰",
+          "back": "1 (a non nul)."
+        },
+        {
+          "front": "aᵐ × aⁿ",
+          "back": "aᵐ⁺ⁿ."
+        },
+        {
+          "front": "√(ab)",
+          "back": "√a × √b."
+        },
+        {
+          "front": "a/b ÷ c/d",
+          "back": "a/b × d/c."
+        },
+        {
+          "front": "(a + b)²",
+          "back": "a² + 2ab + b²."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "10³ = ?",
+          "answer": "1000",
+          "tolerance": 0,
+          "hint": "10 × 10 × 10.",
+          "steps": [
+            "1000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "√49 = ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "7"
+            },
+            {
+              "id": "b",
+              "label": "49",
+              "whyWrong": "C'est le carré, pas la racine."
+            }
+          ],
+          "answer": "a",
+          "hint": "7 × 7 = 49.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "2⁻² = ? (décimal)",
+          "answer": "0.25",
+          "tolerance": 0,
+          "hint": "1/2².",
+          "steps": [
+            "1/4 = 0,25."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "√18 = a√2. Valeur de a ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "18 = 9 × 2.",
+          "steps": [
+            "√9 × √2 = 3√2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "(2/3) ÷ (4/9) = ? (décimal)",
+          "answer": "1.5",
+          "tolerance": 0,
+          "hint": "Multiplie par l'inverse.",
+          "steps": [
+            "2/3 × 9/4 = 18/12 = 3/2.",
+            "1,5."
+          ]
+        }
+      ]
+    }
+  ]
+}

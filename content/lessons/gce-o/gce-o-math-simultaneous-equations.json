@@ -1,0 +1,519 @@
+{
+  "slug": "gce-o-math-simultaneous-equations",
+  "locale": "en",
+  "topicCode": "GO.MATH.ALGEBRA",
+  "title": "Simultaneous linear equations in two unknowns",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Algebra",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Solve a pair of linear simultaneous equations by substitution and by elimination",
+    "Form simultaneous equations from a word problem and interpret the solution",
+    "Check a solution by substituting it into both equations"
+  ],
+  "competences": [
+    "Choose the most efficient method (substitution or elimination) for a given pair of equations",
+    "Translate everyday situations involving prices in FCFA, ages or quantities into equations"
+  ],
+  "prerequisites": [
+    "GO.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "GCE-O.MATH.ALG.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-subject-report-2023",
+    "gce-o-570-mathematics-aims"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At a snack bar in Akwa, Douala, Ebai pays 1 900 FCFA for 3 loaves of bread and 2 tins of sardines. Her friend Ngozi pays 2 300 FCFA for 1 loaf and 4 tins. Neither receipt shows the price of one loaf or one tin. Yet with these two pieces of information you can find both prices.\n\nThis is the idea of **simultaneous equations**: two equations, two unknowns, one pair of values that makes both true at the same time. It is one of the most frequently examined skills in GCE O Level Mathematics, in Paper 1 (MCQ) and in Paper 2 word problems."
+    },
+    {
+      "type": "lab",
+      "title": "The solution is where the lines cross",
+      "md": "x = price of a loaf, y = price of a tin. Change the two bills and read the intersection.",
+      "params": [
+        {
+          "name": "s",
+          "label": "3 loaves + 2 tins",
+          "min": 1500,
+          "max": 2500,
+          "step": 100,
+          "value": 1900,
+          "unit": "FCFA"
+        },
+        {
+          "name": "t",
+          "label": "1 loaf + 4 tins",
+          "min": 2000,
+          "max": 3000,
+          "step": 100,
+          "value": 2300,
+          "unit": "FCFA"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 800,
+        "yMin": 0,
+        "yMax": 1200,
+        "xLabel": "loaf",
+        "yLabel": "tin",
+        "curves": [
+          {
+            "expr": "(s-3*x)/2",
+            "label": "3x + 2y = s"
+          },
+          {
+            "expr": "(t-x)/4",
+            "label": "x + 4y = t"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Price of a loaf x",
+          "expr": "(4*s-2*t)/10",
+          "digits": 0,
+          "unit": "FCFA"
+        },
+        {
+          "label": "Price of a tin y",
+          "expr": "(3*t-s)/10",
+          "digits": 0,
+          "unit": "FCFA"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "What does it mean to solve two equations simultaneously?",
+      "md": "An equation such as x + y = 10 has infinitely many solutions: (1 ; 9), (4 ; 6), (7.5 ; 2.5)… If we add a second condition, for example x − y = 4, only **one pair** satisfies both: x = 7 and y = 3.\n\nSolving simultaneous equations means finding the values of the unknowns that make **every** equation true at once. For linear equations in x and y, there are three possibilities:\n\n- exactly one solution (the usual case at O Level);\n- no solution (the equations contradict each other);\n- infinitely many solutions (the two equations say the same thing).",
+      "simpler": "One equation alone is like one clue in a riddle: many answers fit. A second clue removes all the wrong answers and leaves just one pair.",
+      "more": "Each linear equation in x and y is the equation of a straight line. One solution means the lines cross at one point; no solution means the lines are parallel; infinitely many solutions means the two lines are the same line."
+    },
+    {
+      "type": "definition",
+      "term": "Simultaneous linear equations",
+      "md": "Two (or more) **linear** equations in the same unknowns that must be satisfied **at the same time**. The **solution** is the pair of values (x ; y) which makes each equation true."
+    },
+    {
+      "type": "explain",
+      "title": "Two algebraic methods: substitution and elimination",
+      "md": "**Substitution**: make one unknown the subject of one equation, then replace it in the other equation. You obtain an equation with a single unknown.\n\n**Elimination**: multiply one or both equations by suitable numbers so that the coefficients of one unknown become equal (or opposite). Then subtract (or add) the equations to eliminate that unknown.\n\nSubstitution is fastest when one unknown already has coefficient 1 or −1 (for example x − y = 4). Elimination is fastest when the coefficients are larger numbers (for example 3x + 2y = 12 and 5x − 3y = 1).",
+      "simpler": "Substitution: \"replace one letter by what it equals\". Elimination: \"make one letter disappear by adding or subtracting the equations\"."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Operations that keep the same solution",
+      "md": "The solution of a system does not change if you:\n\n- multiply both sides of one equation by the same non-zero number;\n- add (or subtract) one equation to (or from) another, term by term;\n- replace an unknown by an expression that is equal to it."
+    },
+    {
+      "type": "formula",
+      "label": "General form of a pair of linear equations",
+      "expr": "a₁x + b₁y = c₁ and a₂x + b₂y = c₂",
+      "md": "There is exactly one solution when a₁b₂ − a₂b₁ ≠ 0."
+    },
+    {
+      "type": "method",
+      "title": "Solving by elimination",
+      "steps": [
+        "Write both equations in the form ax + by = c, with the x-terms, y-terms and constants lined up.",
+        "Choose the unknown to eliminate and multiply the equations so that its coefficients are equal or opposite.",
+        "Subtract the equations if the coefficients are equal, add them if they are opposite.",
+        "Solve the resulting equation in one unknown.",
+        "Substitute this value into one original equation to find the other unknown.",
+        "Check the pair in the other original equation and state the answer clearly."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Substitution",
+      "statement": "Solve the simultaneous equations 2x + 3y = 13 and x − y = 4.",
+      "steps": [
+        "From x − y = 4, make x the subject: x = 4 + y.",
+        "Substitute into the first equation: 2(4 + y) + 3y = 13.",
+        "Expand: 8 + 2y + 3y = 13, so 5y = 5 and y = 1.",
+        "Then x = 4 + 1 = 5.",
+        "Check: 2 × 5 + 3 × 1 = 10 + 3 = 13 ✓ and 5 − 1 = 4 ✓."
+      ],
+      "result": "x = 5 and y = 1."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 200'><line x1='20' y1='170' x2='250' y2='170' stroke='#475569'/><line x1='40' y1='190' x2='40' y2='10' stroke='#475569'/><text x='242' y='184' font-size='11' fill='#475569'>x</text><text x='28' y='18' font-size='11' fill='#475569'>y</text><line x1='80' y1='210' x2='240' y2='50' stroke='#047857' stroke-width='2'/><text x='196' y='60' font-size='11' fill='#047857'>x − y = 4</text><line x1='40' y1='83' x2='200' y2='190' stroke='#d97706' stroke-width='2'/><text x='60' y='70' font-size='11' fill='#d97706'>2x + 3y = 13</text><circle cx='140' cy='150' r='4' fill='#0f172a'/><text x='120' y='140' font-size='11' fill='#0f172a'>(5 ; 1)</text></svg>",
+      "alt": "Two straight lines on axes: the green line x − y = 4 rises, the orange line 2x + 3y = 13 falls; they cross at the point (5 ; 1).",
+      "caption": "Graphically, the solution is the point where the two lines intersect (sketch, not to scale)."
+    },
+    {
+      "type": "example",
+      "title": "Word problem: prices at the snack bar",
+      "statement": "3 loaves of bread and 2 tins of sardines cost 1 900 FCFA. 1 loaf and 4 tins cost 2 300 FCFA. Find the price of one loaf and of one tin.",
+      "steps": [
+        "Let b be the price of a loaf and s the price of a tin, in FCFA.",
+        "Equations: 3b + 2s = 1 900 (1) and b + 4s = 2 300 (2).",
+        "Multiply (1) by 2: 6b + 4s = 3 800 (3).",
+        "Subtract (2) from (3): 5b = 1 500, so b = 300.",
+        "From (2): 300 + 4s = 2 300, so 4s = 2 000 and s = 500.",
+        "Check in (1): 3 × 300 + 2 × 500 = 900 + 1 000 = 1 900 ✓."
+      ],
+      "result": "A loaf costs 300 FCFA and a tin of sardines costs 500 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Elimination when both equations must be multiplied",
+      "statement": "Solve 3x + 2y = 12 and 5x − 3y = 1.",
+      "steps": [
+        "To eliminate y, make its coefficients 6 and −6.",
+        "Multiply the first equation by 3: 9x + 6y = 36.",
+        "Multiply the second equation by 2: 10x − 6y = 2.",
+        "Add: 19x = 38, so x = 2.",
+        "Substitute in 3x + 2y = 12: 6 + 2y = 12, so y = 3.",
+        "Check: 5 × 2 − 3 × 3 = 10 − 9 = 1 ✓."
+      ],
+      "result": "x = 2 and y = 3.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "On a graph, what does the solution of two simultaneous linear equations represent?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The point where the line of each equation meets the y-axis",
+            "whyWrong": "That is the y-intercept of each line, not a point common to both lines."
+          },
+          {
+            "id": "b",
+            "label": "The point of intersection of the two lines"
+          },
+          {
+            "id": "c",
+            "label": "The gradient of the two lines",
+            "whyWrong": "A gradient is a single number describing steepness, not a pair (x ; y)."
+          }
+        ],
+        "answer": "b",
+        "hint": "The solution must lie on both lines at the same time.",
+        "steps": [
+          "A point lies on a line when its coordinates satisfy the equation of that line.",
+          "The only point lying on both lines is their point of intersection."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: the equations x + y = 5 and 2x + 2y = 7 have no solution.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Divide the second equation by 2 and compare with the first.",
+        "steps": [
+          "2x + 2y = 7 gives x + y = 3.5.",
+          "x + y cannot equal 5 and 3.5 at the same time.",
+          "The lines are parallel: there is no solution."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Solve x + y = 10 and x − y = 4. Give the value of x.",
+        "answer": "7",
+        "hint": "Add the two equations: y disappears.",
+        "steps": [
+          "Adding: 2x = 14, so x = 7.",
+          "Then y = 10 − 7 = 3. Check: 7 − 3 = 4 ✓."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Solve 2x + y = 11 and x − y = 1. Then x = [1] and y = [2].",
+        "answer": "[\"4\",\"3\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "The coefficients of y are +1 and −1: add the equations.",
+        "steps": [
+          "Adding: 3x = 12, so x = 4.",
+          "From x − y = 1: y = 4 − 1 = 3.",
+          "Check: 2 × 4 + 3 = 11 ✓."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Subtracting x − y = 4 from 2x + 3y = 13 gives x + 2y = 9.",
+      "why": "The y-terms are 3y and −y. Subtracting −y means adding y: 3y − (−y) = 4y, not 2y. Sign errors when subtracting negative terms are the most common cause of wrong answers.",
+      "right": "(2x + 3y) − (x − y) = 13 − 4 gives x + 4y = 9."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Finding y = 1 and writing it as the final answer.",
+      "why": "The question asks for both unknowns. Examiners award the final mark only when both values are given and correct.",
+      "right": "Substitute back to find x, check both equations, then write: x = 5, y = 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For a school concert in Bamenda, 2 adult tickets and 3 child tickets cost 7 000 FCFA, while 3 adult tickets and 1 child ticket cost 7 000 FCFA. Find the price of one adult ticket, in FCFA.",
+        "answer": "2000",
+        "hint": "Let a and c be the prices. From the second equation, c = 7 000 − 3a.",
+        "steps": [
+          "2a + 3c = 7 000 and 3a + c = 7 000.",
+          "c = 7 000 − 3a, so 2a + 3(7 000 − 3a) = 7 000.",
+          "2a + 21 000 − 9a = 7 000, so −7a = −14 000 and a = 2 000.",
+          "c = 7 000 − 6 000 = 1 000. Check: 4 000 + 3 000 = 7 000 ✓."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Put the steps of the elimination method in the correct order.",
+        "data": {
+          "items": [
+            {
+              "id": "c",
+              "label": "Check the pair in the other equation"
+            },
+            {
+              "id": "m",
+              "label": "Multiply to make the coefficients of one unknown equal"
+            },
+            {
+              "id": "s",
+              "label": "Solve the equation in one unknown"
+            },
+            {
+              "id": "e",
+              "label": "Add or subtract the equations"
+            },
+            {
+              "id": "b",
+              "label": "Substitute back to find the second unknown"
+            }
+          ]
+        },
+        "answer": "m,e,s,b,c",
+        "hint": "You cannot add or subtract usefully before the coefficients match.",
+        "steps": [
+          "Match the coefficients.",
+          "Eliminate one unknown by adding or subtracting.",
+          "Solve for the remaining unknown.",
+          "Substitute back.",
+          "Check."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The solution of simultaneous equations is the pair of values that satisfies both equations.",
+        "Substitution: express one unknown in terms of the other and replace it.",
+        "Elimination: match the coefficients of one unknown, then add (opposite signs) or subtract (same signs).",
+        "Graphically, the solution is the intersection point of two straight lines; parallel lines give no solution.",
+        "Always check your answer in the equation you did not use last, and give both values."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "When do you add the two equations in elimination?",
+          "back": "When the coefficients of the unknown to eliminate are opposite (e.g. +6y and −6y)."
+        },
+        {
+          "front": "When is substitution the quickest method?",
+          "back": "When one unknown has coefficient 1 or −1 in one of the equations."
+        },
+        {
+          "front": "Graphical meaning of the solution",
+          "back": "The coordinates of the point where the two lines cross."
+        },
+        {
+          "front": "System with no solution",
+          "back": "The two lines are parallel: same gradient, different intercepts (e.g. x + y = 5 and x + y = 3.5)."
+        },
+        {
+          "front": "(3y) − (−y) = ?",
+          "back": "4y"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Solve y = 2x and x + y = 9. Give the value of y.",
+          "answer": "6",
+          "hint": "Replace y by 2x in the second equation.",
+          "steps": [
+            "x + 2x = 9, so 3x = 9 and x = 3.",
+            "y = 2 × 3 = 6."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Solve 3x + y = 7 and x + y = 3. Write the pair: x = [1] and y = [2].",
+          "answer": "[\"2\", \"1\"]",
+          "hint": "Subtract the second equation from the first.",
+          "steps": [
+            "(3x + y) − (x + y) = 7 − 3 gives 2x = 4, so x = 2.",
+            "y = 3 − 2 = 1. Check: 6 + 1 = 7 ✓."
+          ],
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "2"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "1"
+                ],
+                "numeric": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Solve 4x − 3y = 1 and 2x + y = 13. Give the value of x + y.",
+          "answer": "9",
+          "hint": "Make y the subject of the second equation.",
+          "steps": [
+            "y = 13 − 2x.",
+            "4x − 3(13 − 2x) = 1 gives 4x − 39 + 6x = 1, so 10x = 40 and x = 4.",
+            "y = 13 − 8 = 5. Check: 16 − 15 = 1 ✓.",
+            "x + y = 9."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each pair of equations with its solution (x ; y).",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "x + y = 6 and x − y = 2"
+              },
+              {
+                "id": "2",
+                "label": "x + 2y = 7 and x − y = 1"
+              },
+              {
+                "id": "3",
+                "label": "2x + y = 5 and x + y = 3"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "(2 ; 1)"
+              },
+              {
+                "id": "b",
+                "label": "(4 ; 2)"
+              },
+              {
+                "id": "c",
+                "label": "(3 ; 2)"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Eliminate one unknown in each pair, or test each answer in both equations.",
+          "steps": [
+            "Pair 1: adding gives 2x = 8, x = 4, y = 2.",
+            "Pair 2: subtracting gives 3y = 6, y = 2, x = 3.",
+            "Pair 3: subtracting gives x = 2, y = 1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A father is now three times as old as his son. In 10 years' time he will be twice as old as his son. How old is the father now?",
+          "answer": "30",
+          "hint": "Let f and s be the present ages: f = 3s and f + 10 = 2(s + 10).",
+          "steps": [
+            "Substitute f = 3s: 3s + 10 = 2s + 20.",
+            "s = 10, so f = 30.",
+            "Check: in 10 years, 40 = 2 × 20 ✓."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "slug": "concours-sci-suites-logiques",
+  "locale": "fr",
+  "topicCode": "CS.LOGIC.SUITES_LOGIQUES",
+  "title": "Suites logiques",
+  "subject": "LOGIC",
+  "exams": [
+    "UCAC_ICAM",
+    "ENSTP",
+    "IUT",
+    "ENSP"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "Logique : suites",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Reconnaître le type de suite",
+    "Trouver le terme suivant",
+    "Calculer un terme éloigné"
+  ],
+  "competences": [
+    "Maîtriser : Suites logiques"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.LOGIC.SUITES_LOGIQUES"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un test classique : « Quel est le terme suivant ? ». Cinq familles de règles couvrent la plupart des cas."
+    },
+    {
+      "type": "explain",
+      "title": "Les familles",
+      "md": "**Arithmétique** : on **ajoute** toujours le même nombre (3, 7, 11, 15 → +4 → 19). **Géométrique** : on **multiplie** par le même nombre (2, 6, 18, 54 → ×3 → 162). **Fibonacci** : chaque terme est la somme des deux précédents (1, 1, 2, 3, 5, 8 → 13). **Carrés** : 1, 4, 9, 16 → 25. **Alternée** : deux règles entrelacées (1, 10, 2, 20, 3, 30 → 4)."
+    },
+    {
+      "type": "explain",
+      "title": "Terme éloigné",
+      "md": "Pour une suite arithmétique de premier terme u₁ et de raison r : **uₙ = u₁ + (n − 1) r**. Pour 3, 7, 11… le 10ᵉ terme est 3 + 9 × 4 = 39. Pour une suite géométrique : **uₙ = u₁ × qⁿ⁻¹**. Pour 2, 6, 18… le 4ᵉ terme est 2 × 3³ = 54. Teste toujours la règle sur **tous** les termes donnés."
+    },
+    {
+      "type": "example",
+      "title": "Arithmétique",
+      "statement": "3, 7, 11, 15, ?",
+      "steps": [
+        "Différence +4."
+      ],
+      "result": "19."
+    },
+    {
+      "type": "example",
+      "title": "Terme éloigné",
+      "statement": "Suite 3, 7, 11 : quel est le 10ᵉ terme ?",
+      "steps": [
+        "3 + 9 × 4."
+      ],
+      "result": "39."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Suivant : 3, 7, 11, 15, ?",
+        "answer": "19",
+        "tolerance": 0,
+        "hint": "+ 4.",
+        "steps": [
+          "+ 4. Résultat : 19."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Suivant : 2, 6, 18, 54, ?",
+        "answer": "162",
+        "tolerance": 0,
+        "hint": "× 3.",
+        "steps": [
+          "× 3. Résultat : 162."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Suivant : 1, 1, 2, 3, 5, 8, ?",
+        "answer": "13",
+        "tolerance": 0,
+        "hint": "5 + 8.",
+        "steps": [
+          "5 + 8. Résultat : 13."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Suivant : 1, 4, 9, 16, ?",
+        "answer": "25",
+        "tolerance": 0,
+        "hint": "Carrés.",
+        "steps": [
+          "Carrés. Résultat : 25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Suivant : 100, 90, 80, 70, ?",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "− 10.",
+        "steps": [
+          "− 10. Résultat : 60."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Vérifier la règle sur deux termes seulement.",
+      "why": "Une règle doit marcher sur toute la suite.",
+      "right": "Tester tous les termes."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Suites à identifier",
+      "situation": "Trouve la règle et le terme suivant.",
+      "tasks": [
+        {
+          "prompt": "2, 5, 8, 11, ?",
+          "points": 2,
+          "hint": "+ 3.",
+          "answer": "14."
+        },
+        {
+          "prompt": "3, 6, 12, 24, ?",
+          "points": 2,
+          "hint": "× 2.",
+          "answer": "48."
+        },
+        {
+          "prompt": "0, 1, 1, 2, 3, 5, ?",
+          "points": 2,
+          "hint": "Fibonacci.",
+          "answer": "8."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Différence constante ?",
+        "Rapport constant ?",
+        "Somme des deux précédents ?",
+        "Carrés, cubes.",
+        "Suites alternées."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Arithmétique",
+          "back": "On ajoute une constante."
+        },
+        {
+          "front": "Géométrique",
+          "back": "On multiplie par une constante."
+        },
+        {
+          "front": "Fibonacci",
+          "back": "Somme des deux précédents."
+        },
+        {
+          "front": "uₙ arithmétique",
+          "back": "u₁ + (n − 1) r."
+        },
+        {
+          "front": "uₙ géométrique",
+          "back": "u₁ × qⁿ⁻¹."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "10ᵉ terme de 3, 7, 11, … :",
+          "answer": "39",
+          "tolerance": 0,
+          "hint": "3 + 9 × 4.",
+          "steps": [
+            "3 + 9 × 4. Résultat : 39."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "4ᵉ terme de 2, 6, 18, … :",
+          "answer": "54",
+          "tolerance": 0,
+          "hint": "2 × 3³.",
+          "steps": [
+            "2 × 3³. Résultat : 54."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Suivant : 5, 10, 20, 40, ?",
+          "answer": "80",
+          "tolerance": 0,
+          "hint": "× 2.",
+          "steps": [
+            "× 2. Résultat : 80."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Suivant : 1, 10, 2, 20, 3, 30, ?",
+          "answer": "4",
+          "tolerance": 0,
+          "hint": "Alternée.",
+          "steps": [
+            "Alternée. Résultat : 4."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La suite 2, 5, 8, 11 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "arithmétique"
+            },
+            {
+              "id": "b",
+              "label": "géométrique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "de Fibonacci",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Raison + 3.",
+          "steps": [
+            "La bonne réponse est : arithmétique."
+          ]
+        }
+      ]
+    }
+  ]
+}

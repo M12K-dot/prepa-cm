@@ -1,0 +1,496 @@
+{
+  "slug": "gce-o-math-percentages-interest",
+  "locale": "en",
+  "topicCode": "GO.MATH.PERCENT",
+  "title": "Percentages, profit and loss, simple and compound interest",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Number and arithmetic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculate a percentage of a quantity, a percentage change and a reverse percentage",
+    "Compute profit, loss, discount and their percentages",
+    "Calculate simple interest and compound interest and compare them"
+  ],
+  "competences": [
+    "Use multipliers such as 1.15 or 0.88 to increase or decrease quantities in FCFA",
+    "Solve commercial problems from everyday Cameroonian life: markets, savings, loans and depreciation"
+  ],
+  "prerequisites": [
+    "GO.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "GCE-O.MATH.NUM.4"
+  ],
+  "sources": [
+    "gce-o-camgceb-subject-report-2023",
+    "gce-o-570-mathematics-aims"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Mama Ngono sells rice at Mokolo market in Yaoundé. She buys a bag for 18 000 FCFA and sells it for 21 600 FCFA. Is that a good profit? Her son wants to save 200 000 FCFA in a credit union paying 5% per year. How much will he have after two years?\n\nPercentages are the language of trade, savings and loans. In this lesson you learn to compute them quickly with **multipliers**, and to distinguish **simple** from **compound** interest, a classic GCE O Level question."
+    },
+    {
+      "type": "explain",
+      "title": "Percentages and multipliers",
+      "md": "\"Per cent\" means \"out of 100\": 15% = 15/100 = 0.15.\n\n- To find 15% of 40 000 FCFA: 0.15 × 40 000 = 6 000 FCFA.\n- To **increase** a quantity by 15%: multiply by 1 + 0.15 = **1.15**.\n- To **decrease** a quantity by 12%: multiply by 1 − 0.12 = **0.88**.\n\nThe **percentage change** compares the change with the **original** value:\n\n- percentage change = (change ÷ original value) × 100.",
+      "simpler": "Think of the original value as 100%. A 15% increase gives 115% of it, so you multiply by 1.15. A 12% decrease leaves 88% of it, so you multiply by 0.88.",
+      "more": "Successive changes multiply: an increase of 10% followed by a decrease of 10% gives 1.10 × 0.90 = 0.99, a 1% overall decrease, not 0%."
+    },
+    {
+      "type": "lab",
+      "title": "Simple versus compound interest",
+      "caption": "Simple interest grows in a straight line; compound interest grows faster because interest earns interest.",
+      "params": [
+        {
+          "name": "P",
+          "label": "principal",
+          "min": 10000,
+          "max": 500000,
+          "step": 10000,
+          "value": 100000,
+          "unit": "FCFA"
+        },
+        {
+          "name": "r",
+          "label": "rate",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 10,
+          "unit": "%"
+        },
+        {
+          "name": "n",
+          "label": "years",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 5
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 1500000,
+        "curves": [
+          {
+            "expr": "P*(1+r*x/100)",
+            "label": "simple"
+          },
+          {
+            "expr": "P*(1+r/100)^x",
+            "label": "compound"
+          }
+        ],
+        "xLabel": "years",
+        "yLabel": "amount"
+      },
+      "outputs": [
+        {
+          "label": "Simple amount",
+          "expr": "P*(1+r*n/100)",
+          "digits": 0,
+          "unit": "FCFA"
+        },
+        {
+          "label": "Compound amount",
+          "expr": "P*(1+r/100)^n",
+          "digits": 0,
+          "unit": "FCFA"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Profit, loss and discount",
+      "md": "**Cost price (CP)**: what the trader paid. **Selling price (SP)**: what the customer pays.\n\n- If SP > CP, **profit** = SP − CP; profit % = (profit ÷ CP) × 100.\n- If SP < CP, **loss** = CP − SP; loss % = (loss ÷ CP) × 100.\n- A **discount** is a reduction of the marked price, usually given as a percentage of the marked price."
+    },
+    {
+      "type": "example",
+      "title": "Profit percentage at the market",
+      "statement": "A trader buys a bag of rice for 18 000 FCFA and sells it for 21 600 FCFA. Find her profit percentage.",
+      "steps": [
+        "Profit = 21 600 − 18 000 = 3 600 FCFA.",
+        "Profit % = (3 600 ÷ 18 000) × 100.",
+        "3 600 ÷ 18 000 = 0.2, and 0.2 × 100 = 20."
+      ],
+      "result": "The profit is 20% of the cost price."
+    },
+    {
+      "type": "explain",
+      "title": "Simple interest and compound interest",
+      "md": "When you save or borrow money, the **principal** P earns **interest** at a rate R% per year.\n\n- **Simple interest**: the interest is calculated on the original principal only. It is the same every year.\n- **Compound interest**: each year's interest is added to the principal, and the next year's interest is calculated on this new, larger amount. The interest grows every year.\n\nFor the same P, R and number of years (more than one), compound interest is always greater than simple interest.",
+      "simpler": "Simple interest: you are paid only on your first deposit. Compound interest: you are also paid on the interest you already earned."
+    },
+    {
+      "type": "formula",
+      "label": "Simple interest",
+      "expr": "I = (P × R × T) / 100 and A = P + I",
+      "md": "P = principal, R = rate per cent per year, T = time in years, A = amount."
+    },
+    {
+      "type": "formula",
+      "label": "Compound interest",
+      "expr": "A = P × (1 + R/100)ⁿ and interest = A − P",
+      "md": "n = number of years (interest added once a year). For depreciation at R% per year, use A = P × (1 − R/100)ⁿ."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Reverse percentages",
+      "md": "If a price **after** a change of R% is known, divide by the multiplier to find the original price:\n\n- original = new value ÷ (1 + R/100) after an increase;\n- original = new value ÷ (1 − R/100) after a decrease."
+    },
+    {
+      "type": "method",
+      "title": "Answering an interest question",
+      "steps": [
+        "Identify P, R and T (or n) and check whether the interest is simple or compound.",
+        "Simple: compute I = PRT/100, then A = P + I if the amount is asked.",
+        "Compound: compute the multiplier 1 + R/100, raise it to the power n, then multiply by P.",
+        "Subtract P if the question asks for the interest only.",
+        "Give the answer in FCFA, with the unit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Simple versus compound interest",
+      "statement": "Paul saves 200 000 FCFA for 2 years at 5% per year. Compare the interest earned with simple interest and with compound interest.",
+      "steps": [
+        "Simple interest: I = 200 000 × 5 × 2 / 100 = 20 000 FCFA.",
+        "Compound interest: A = 200 000 × 1.05² = 200 000 × 1.1025 = 220 500 FCFA.",
+        "Compound interest earned = 220 500 − 200 000 = 20 500 FCFA.",
+        "Difference: 20 500 − 20 000 = 500 FCFA, the interest earned in year 2 on the first year's interest (5% of 10 000)."
+      ],
+      "result": "Simple interest: 20 000 FCFA; compound interest: 20 500 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Discount on a phone",
+      "statement": "A phone in a shop in Bafoussam is marked 85 000 FCFA. During a promotion a 12% discount is given. What does the customer pay?",
+      "steps": [
+        "Multiplier for a 12% decrease: 1 − 0.12 = 0.88.",
+        "85 000 × 0.88 = 74 800.",
+        "Check: discount = 12% of 85 000 = 10 200, and 85 000 − 10 200 = 74 800 ✓."
+      ],
+      "result": "The customer pays 74 800 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "By which number do you multiply a price to increase it by 15%?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "0.15",
+            "whyWrong": "Multiplying by 0.15 gives 15% of the price, not the increased price."
+          },
+          {
+            "id": "b",
+            "label": "1.15"
+          },
+          {
+            "id": "c",
+            "label": "0.85",
+            "whyWrong": "0.85 is the multiplier for a 15% decrease."
+          },
+          {
+            "id": "d",
+            "label": "15",
+            "whyWrong": "That would make the price 15 times larger."
+          }
+        ],
+        "answer": "b",
+        "hint": "New price = 100% + 15% of the old price.",
+        "steps": [
+          "100% + 15% = 115% = 1.15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: if a price increases by 10% and then decreases by 10%, it returns to its original value.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Multiply the two multipliers.",
+        "steps": [
+          "1.10 × 0.90 = 0.99.",
+          "The final price is 99% of the original: a 1% decrease overall."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calculate 25% of 48 000 FCFA.",
+        "answer": "12000",
+        "hint": "25% = 1/4.",
+        "steps": [
+          "0.25 × 48 000 = 12 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the simple interest, in FCFA, on 120 000 FCFA invested for 5 years at 8% per annum.",
+        "answer": "48000",
+        "hint": "I = PRT/100.",
+        "steps": [
+          "I = 120 000 × 8 × 5 / 100.",
+          "120 000 × 40 = 4 800 000, and 4 800 000 / 100 = 48 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "A price rises from 5 000 FCFA to 6 000 FCFA, so the percentage increase is 1 000 ÷ 6 000 × 100 ≈ 16.7%.",
+      "why": "A percentage change is always calculated on the original value, not on the new value.",
+      "right": "Percentage increase = 1 000 ÷ 5 000 × 100 = 20%."
+    },
+    {
+      "type": "mistake",
+      "wrong": "After a 20% discount a customer pays 36 000 FCFA, so the original price was 36 000 × 1.20 = 43 200 FCFA.",
+      "why": "The 20% was taken off the original price, not off 36 000. Adding 20% of 36 000 does not undo the discount.",
+      "right": "36 000 is 80% of the original price, so the original price = 36 000 ÷ 0.80 = 45 000 FCFA."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A moto-taxi driver buys a motorbike for 650 000 FCFA and sells it two years later for 520 000 FCFA. Find his loss percentage.",
+        "answer": "20",
+        "hint": "Loss % = loss ÷ cost price × 100.",
+        "steps": [
+          "Loss = 650 000 − 520 000 = 130 000 FCFA.",
+          "130 000 ÷ 650 000 = 0.2.",
+          "Loss % = 20%."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "400 000 FCFA is invested at 10% per annum compound interest for 2 years. The amount is [1] FCFA and the interest earned is [2] FCFA.",
+        "answer": "[\"484000\",\"84000\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "484000",
+                "484 000"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "84000",
+                "84 000"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "A = 400 000 × 1.1².",
+        "steps": [
+          "1.1² = 1.21.",
+          "A = 400 000 × 1.21 = 484 000 FCFA.",
+          "Interest = 484 000 − 400 000 = 84 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "R% = R/100; increase by R%: multiply by 1 + R/100; decrease by R%: multiply by 1 − R/100.",
+        "Percentage change, profit % and loss % are calculated on the original (cost) value.",
+        "Reverse percentage: divide the new value by the multiplier.",
+        "Simple interest: I = PRT/100, the same every year.",
+        "Compound interest: A = P(1 + R/100)ⁿ; depreciation: A = P(1 − R/100)ⁿ."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Multiplier for a 12% decrease",
+          "back": "0.88"
+        },
+        {
+          "front": "Formula for simple interest",
+          "back": "I = P × R × T / 100"
+        },
+        {
+          "front": "Formula for the amount with compound interest",
+          "back": "A = P(1 + R/100)ⁿ"
+        },
+        {
+          "front": "Profit percentage",
+          "back": "(SP − CP) ÷ CP × 100"
+        },
+        {
+          "front": "Price after a 20% discount is 36 000 FCFA. Original price?",
+          "back": "36 000 ÷ 0.8 = 45 000 FCFA"
+        },
+        {
+          "front": "Why is compound interest larger than simple interest?",
+          "back": "Interest is also earned on the interest of previous years."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "The price of a shirt rises from 5 000 FCFA to 6 000 FCFA. Find the percentage increase.",
+          "answer": "20",
+          "hint": "Divide the increase by the original price.",
+          "steps": [
+            "Increase = 1 000 FCFA.",
+            "1 000 ÷ 5 000 × 100 = 20%."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "After a 20% discount, Amina pays 36 000 FCFA for a pair of shoes. What was the marked price?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "43 200 FCFA",
+              "whyWrong": "This adds 20% of 36 000; the discount was 20% of the marked price, not of 36 000."
+            },
+            {
+              "id": "b",
+              "label": "45 000 FCFA"
+            },
+            {
+              "id": "c",
+              "label": "28 800 FCFA",
+              "whyWrong": "This takes a further 20% off; the marked price must be larger than 36 000."
+            }
+          ],
+          "answer": "b",
+          "hint": "36 000 FCFA represents 80% of the marked price.",
+          "steps": [
+            "Marked price × 0.8 = 36 000.",
+            "Marked price = 36 000 ÷ 0.8 = 45 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "300 000 FCFA is invested at 5% per annum simple interest. After how many years will the interest be 60 000 FCFA?",
+          "answer": "4",
+          "hint": "Make T the subject: T = 100I / (PR).",
+          "steps": [
+            "T = 100 × 60 000 / (300 000 × 5).",
+            "= 6 000 000 / 1 500 000 = 4 years."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each change with its multiplier.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Increase of 25%"
+              },
+              {
+                "id": "2",
+                "label": "Decrease of 25%"
+              },
+              {
+                "id": "3",
+                "label": "Increase of 5%"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "1.05"
+              },
+              {
+                "id": "b",
+                "label": "1.25"
+              },
+              {
+                "id": "c",
+                "label": "0.75"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Start from 1 (that is, 100%) and add or subtract the rate.",
+          "steps": [
+            "1 + 0.25 = 1.25.",
+            "1 − 0.25 = 0.75.",
+            "1 + 0.05 = 1.05."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A taxi bought for 4 000 000 FCFA loses 15% of its value each year (compound depreciation). Find its value, in FCFA, after 2 years.",
+          "answer": "2890000",
+          "hint": "Use the multiplier 0.85 twice.",
+          "steps": [
+            "0.85² = 0.7225.",
+            "4 000 000 × 0.7225 = 2 890 000 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}

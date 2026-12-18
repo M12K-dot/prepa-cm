@@ -1,0 +1,361 @@
+{
+  "slug": "seconde-chimie-mole-masse-molaire-concentration",
+  "locale": "fr",
+  "topicCode": "CHI.MOLE",
+  "title": "Mole, masse molaire et concentration",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Chimie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Passer d'une masse, d'un volume de gaz ou d'un nombre d'entités à une quantité de matière",
+    "Calculer une masse molaire",
+    "Calculer une concentration et préparer une dilution"
+  ],
+  "competences": [
+    "Préparer une solution de concentration donnée"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.PC.CHI.3"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au centre de santé de Mbalmayo, on prépare un sérum à une concentration précise. Les molécules sont trop petites pour être comptées une à une. Les chimistes les comptent par **paquets** : les moles."
+    },
+    {
+      "type": "definition",
+      "term": "La mole",
+      "md": "La **mole** (mol) est l'unité de quantité de matière. Une mole contient environ **6,02 × 10²³** entités. Ce nombre par mole est la **constante d'Avogadro** NA."
+    },
+    {
+      "type": "formula",
+      "label": "Quantité de matière",
+      "expr": "n = N / NA = m / M",
+      "md": "N : nombre d'entités ; m : masse en g ; M : masse molaire en g/mol."
+    },
+    {
+      "type": "explain",
+      "title": "La masse molaire",
+      "md": "La **masse molaire** est la masse d'une mole. Pour une molécule, on additionne les masses molaires atomiques en tenant compte des indices.\n\nAvec H = 1, C = 12, O = 16 g/mol : M(H₂O) = 2 × 1 + 16 = 18 g/mol.",
+      "simpler": "Une douzaine d'œufs et une douzaine de mangues contiennent le même nombre d'objets mais ne pèsent pas pareil. La mole, c'est la même idée."
+    },
+    {
+      "type": "example",
+      "title": "Masse molaire et quantité de matière",
+      "statement": "Combien de moles de glucose C₆H₁₂O₆ dans 36 g ?",
+      "steps": [
+        "M = 6 × 12 + 12 × 1 + 6 × 16 = 180 g/mol.",
+        "n = m/M = 36/180.",
+        "n = 0,20 mol."
+      ],
+      "result": "36 g de glucose représentent 0,20 mol."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Cas des gaz : volume molaire",
+      "md": "Dans les mêmes conditions de température et de pression, une mole de n'importe quel gaz (supposé parfait) occupe le même volume Vm : **n = V / Vm**. Vm = **22,4 L/mol** à 0 °C sous 1 atm, environ **24 L/mol** à 20 °C."
+    },
+    {
+      "type": "explain",
+      "title": "Concentrations d'une solution",
+      "md": "- **Concentration molaire** : C = n / V (mol/L), V étant le volume de la **solution**.\n- **Concentration massique** : Cm = m / V (g/L).\n- Lien : **Cm = C × M**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "La dilution",
+      "md": "Diluer, c'est ajouter du solvant. La quantité de soluté ne change pas : **C₀ × V₀ = C₁ × V₁**. Le facteur de dilution est F = C₀/C₁ = V₁/V₀."
+    },
+    {
+      "type": "example",
+      "title": "Préparer par dilution",
+      "statement": "On veut 200 mL d'une solution à 0,10 mol/L à partir d'une solution à 1,0 mol/L. Quel volume prélever ?",
+      "steps": [
+        "C₀V₀ = C₁V₁.",
+        "V₀ = 0,10 × 200 / 1,0 = 20 mL.",
+        "Prélever 20 mL à la pipette, verser dans une fiole jaugée de 200 mL, compléter à l'eau distillée jusqu'au trait."
+      ],
+      "result": "Il faut prélever 20 mL."
+    },
+    {
+      "type": "method",
+      "title": "Préparer une solution par dissolution",
+      "steps": [
+        "Calculer n = C × V puis m = n × M.",
+        "Peser la masse m de solide.",
+        "Introduire le solide dans une fiole jaugée contenant un peu d'eau distillée.",
+        "Agiter jusqu'à dissolution, compléter au trait de jauge, boucher et homogénéiser."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité de la masse molaire ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "mol/L",
+            "whyWrong": "C'est une concentration molaire."
+          },
+          {
+            "id": "b",
+            "label": "g/mol"
+          },
+          {
+            "id": "c",
+            "label": "g/L",
+            "whyWrong": "C'est une concentration massique."
+          }
+        ],
+        "answer": "b",
+        "hint": "C'est la masse d'une mole.",
+        "steps": [
+          "Masse par mole : g/mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : lors d'une dilution, la quantité de matière de soluté diminue.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "On ajoute seulement du solvant.",
+        "steps": [
+          "La quantité de soluté est conservée ; la concentration diminue."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Masse molaire du dioxyde de carbone CO₂ en g/mol (C = 12, O = 16) ?",
+        "answer": "44",
+        "hint": "Un carbone et deux oxygènes.",
+        "steps": [
+          "12 + 2 × 16 = 44 g/mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Quantité de matière contenue dans 9 g d'eau (M = 18 g/mol), en mol ?",
+        "answer": "0.5",
+        "hint": "n = m/M.",
+        "steps": [
+          "9/18 = 0,5 mol."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer C = n / V avec V en millilitres.",
+      "why": "La concentration s'exprime en mol/L.",
+      "right": "Convertir : 250 mL = 0,250 L."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre pour V le volume d'eau ajouté.",
+      "why": "La concentration se rapporte au volume total de solution.",
+      "right": "Compléter la fiole jusqu'au trait : V est la contenance de la fiole."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Masse de NaCl (M = 58,5 g/mol) à peser pour 500 mL de solution à 0,20 mol/L, en g ?",
+        "answer": "5.85",
+        "hint": "n = C V puis m = n M.",
+        "steps": [
+          "n = 0,20 × 0,500 = 0,10 mol.",
+          "m = 0,10 × 58,5 = 5,85 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Quel volume occupent 11 g de CO₂ (M = 44 g/mol) à 0 °C sous 1 atm, en L ?",
+        "answer": "5.6",
+        "hint": "Calcule n puis multiplie par 22,4.",
+        "steps": [
+          "n = 0,25 mol.",
+          "V = 0,25 × 22,4 = 5,6 L."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi les chimistes utilisent la mole.",
+      "model": "Les atomes et les molécules sont trop petits et trop nombreux pour être comptés un à un. La mole est un paquet de 6,02 × 10²³ entités. En pesant une masse, on connaît le nombre de paquets (n = m/M), et on peut mélanger les réactifs dans les bonnes proportions.",
+      "checklist": [
+        "J'ai dit qu'on ne peut pas compter les entités une à une",
+        "J'ai donné le nombre d'Avogadro",
+        "J'ai relié masse et quantité de matière"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le sérum physiologique",
+      "situation": "Un sérum physiologique contient 9,0 g de chlorure de sodium (M = 58,5 g/mol) par litre de solution.",
+      "tasks": [
+        {
+          "prompt": "Calcule sa concentration molaire.",
+          "points": 2,
+          "answer": "C = 9,0/58,5 ≈ **0,154 mol/L**."
+        },
+        {
+          "prompt": "Quelle masse de sel faut-il pour 500 mL ?",
+          "points": 1,
+          "answer": "m = 9,0 × 0,500 = **4,5 g**."
+        },
+        {
+          "prompt": "On dispose d'une solution mère à 90 g/L. Quel volume prélever pour préparer 500 mL de sérum ?",
+          "points": 2,
+          "hint": "Calcule le facteur de dilution.",
+          "answer": "Facteur de dilution : 90/9,0 = 10. Il faut **50 mL** de solution mère, complétés à 500 mL."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "1 mol = 6,02 × 10²³ entités.",
+        "n = m/M = N/NA.",
+        "Pour un gaz : n = V/Vm.",
+        "C = n/V ; Cm = m/V = C × M.",
+        "Dilution : C₀V₀ = C₁V₁."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Constante d'Avogadro",
+          "back": "6,02 × 10²³ mol⁻¹."
+        },
+        {
+          "front": "n à partir d'une masse",
+          "back": "n = m/M."
+        },
+        {
+          "front": "Volume molaire à 0 °C, 1 atm",
+          "back": "22,4 L/mol."
+        },
+        {
+          "front": "Dilution",
+          "back": "C₀V₀ = C₁V₁."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Masse molaire de CH₄ en g/mol (C = 12, H = 1) ?",
+          "answer": "16",
+          "hint": "1 C et 4 H.",
+          "steps": [
+            "12 + 4 = 16."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Masse de 3 mol d'eau (M = 18 g/mol) en g ?",
+          "answer": "54",
+          "hint": "m = n M.",
+          "steps": [
+            "3 × 18 = 54 g."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "0,4 mol de soluté dans 2 L de solution : concentration en mol/L ?",
+          "answer": "0.2",
+          "hint": "C = n/V.",
+          "steps": [
+            "0,4/2 = 0,2 mol/L."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Concentration massique d'une solution de glucose à 0,50 mol/L (M = 180 g/mol), en g/L ?",
+          "answer": "90",
+          "hint": "Cm = C M.",
+          "steps": [
+            "0,50 × 180 = 90 g/L."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On dilue 25 mL d'une solution à 2,0 mol/L jusqu'à 500 mL. Concentration finale en mol/L ?",
+          "answer": "0.1",
+          "hint": "C₁ = C₀V₀/V₁.",
+          "steps": [
+            "2,0 × 25/500 = 0,10 mol/L."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "slug": "gce-a-fmath-simple-harmonic-motion",
+  "locale": "en",
+  "topicCode": "GA.MATH.FM_SHM",
+  "title": "Simple harmonic motion",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Further Mathematics: Mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Recognise the SHM equation ẍ = −ω²x and its solutions",
+    "Use v² = ω²(A² − x²), the period and the maximum speed and acceleration",
+    "Find ω for a spring–mass system and a simple pendulum"
+  ],
+  "competences": [
+    "Link the circular functions to oscillations",
+    "Use energy to check a result"
+  ],
+  "prerequisites": [
+    "PG.AMATH.TRIG"
+  ],
+  "syllabusRefs": [
+    "GCE-A.FM.MEC.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A tuning fork, a child on a swing in a Douala park, a mass on a spring: all oscillate with the same mathematics. When the force pulling back is proportional to the displacement, the motion is **simple harmonic**."
+    },
+    {
+      "type": "explain",
+      "title": "The defining equation",
+      "md": "A particle moves with SHM if its acceleration is proportional to its displacement from a fixed point and directed towards it: ẍ = −ω²x. The solution is x = A cos(ωt + φ). A is the amplitude, ω the angular frequency (rad s⁻¹).",
+      "simpler": "The farther from the centre, the harder the pull back."
+    },
+    {
+      "type": "explain",
+      "title": "Speed and acceleration",
+      "md": "Speed is largest at the centre (x = 0) and zero at the extremes. Acceleration is largest at the extremes and zero at the centre. The period T = 2π/ω does not depend on the amplitude.",
+      "simpler": "Fast in the middle, slow at the ends, and the time for one swing is the same whatever the size."
+    },
+    {
+      "type": "definition",
+      "term": "Period and frequency",
+      "md": "T is the time for one complete oscillation; f = 1/T, and ω = 2πf = 2π/T."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Speed–displacement relation",
+      "md": "v² = ω²(A² − x²). Maximum speed vmax = Aω at x = 0; maximum acceleration amax = Aω² at x = ±A."
+    },
+    {
+      "type": "formula",
+      "label": "Spring–mass",
+      "expr": "ω = √(k/m), T = 2π√(m/k)"
+    },
+    {
+      "type": "formula",
+      "label": "Simple pendulum (small angles)",
+      "expr": "T = 2π√(l/g)"
+    },
+    {
+      "type": "formula",
+      "label": "Energy",
+      "expr": "E = ½mω²A² = ½kA²"
+    },
+    {
+      "type": "method",
+      "title": "Solving an SHM problem",
+      "steps": [
+        "Identify ω from the equation or the period.",
+        "Use v² = ω²(A² − x²) to link speed and position.",
+        "For times, use x = A cos(ωt) and solve for ωt in radians.",
+        "For a spring or pendulum, find ω from k and m or from g and l."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Maximum speed and acceleration",
+      "statement": "A particle has A = 0.2 m and T = 0.5 s. Find vmax and amax.",
+      "steps": [
+        "ω = 2π/0.5 = 4π = 12.57 rad s⁻¹.",
+        "vmax = 0.2 × 12.57.",
+        "amax = 0.2 × 157.9."
+      ],
+      "result": "vmax ≈ 2.51 m s⁻¹, amax ≈ 31.6 m s⁻²"
+    },
+    {
+      "type": "example",
+      "title": "Mass on a spring",
+      "statement": "m = 0.5 kg, k = 200 N m⁻¹, A = 0.05 m. Find T and the speed at x = 0.03 m.",
+      "steps": [
+        "ω = √(200/0.5) = 20 rad s⁻¹ and T = 2π/20 = 0.314 s.",
+        "v = 20√(0.05² − 0.03²) = 20 × 0.04."
+      ],
+      "result": "T ≈ 0.314 s ; v = 0.80 m s⁻¹"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In SHM the speed is greatest:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "at the extremes",
+            "whyWrong": "There the particle momentarily stops."
+          },
+          {
+            "id": "b",
+            "label": "at the equilibrium position"
+          },
+          {
+            "id": "c",
+            "label": "halfway between",
+            "whyWrong": "Speed is not greatest there."
+          }
+        ],
+        "answer": "b",
+        "hint": "Energy is all kinetic at the centre.",
+        "steps": [
+          "x = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the period of SHM increases with amplitude.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "T = 2π/ω.",
+        "steps": [
+          "T does not depend on A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "ω = 3 rad s⁻¹ and A = 0.4 m. Find the maximum speed in m s⁻¹.",
+        "answer": "1.2",
+        "hint": "Aω.",
+        "steps": [
+          "0.4 × 3 = 1.2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "ω = 5 rad s⁻¹. Find the period in seconds to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "1.26",
+        "hint": "2π/ω.",
+        "steps": [
+          "2π/5 = 1.2566."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ẍ = −16x and the amplitude is 0.5 m. Find the maximum speed in m s⁻¹.",
+        "answer": "2",
+        "hint": "ω² = 16.",
+        "steps": [
+          "ω = 4, vmax = 0.5 × 4 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the period of a simple pendulum of length 1.0 m (g = 9.8 m s⁻²) to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "2.01",
+        "hint": "2π√(l/g).",
+        "steps": [
+          "2π√(1/9.8) = 2.007 s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using ω = 2π × T.",
+      "why": "Angular frequency is 2π divided by the period.",
+      "right": "ω = 2π/T = 2πf."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using degrees in x = A cos(ωt).",
+      "why": "The ω-based formulas assume radians.",
+      "right": "Set the calculator to radians."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the speed is maximum at the centre but the acceleration is zero there.",
+      "model": "At the centre the restoring force, and so the acceleration, is zero. The particle has been accelerating all the way in, so it has its greatest speed. Past the centre the force reverses and slows it.",
+      "checklist": [
+        "I said acceleration is zero at x = 0",
+        "I linked speed to the earlier acceleration",
+        "I mentioned the reversal of force"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A vibrating blade",
+      "situation": "A particle moves with x = 0.1 cos(8t), x in metres and t in seconds.",
+      "tasks": [
+        {
+          "prompt": "State the amplitude and the period.",
+          "points": 1,
+          "hint": "Compare with A cos(ωt).",
+          "answer": "A = 0.1 m ; T = 2π/8 ≈ 0.785 s."
+        },
+        {
+          "prompt": "Find the speed at x = 0.06 m.",
+          "points": 2,
+          "hint": "v² = ω²(A² − x²).",
+          "answer": "v = 8√(0.01 − 0.0036) = 8 × 0.08 = 0.64 m s⁻¹."
+        },
+        {
+          "prompt": "How long does it take to go from x = 0.1 m to x = 0.05 m?",
+          "points": 3,
+          "hint": "Radians.",
+          "answer": "cos(8t) = 0.5, so 8t = π/3 and t ≈ 0.131 s."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "SHM equation",
+          "back": "ẍ = −ω²x"
+        },
+        {
+          "front": "Speed",
+          "back": "v² = ω²(A² − x²)"
+        },
+        {
+          "front": "Period",
+          "back": "T = 2π/ω"
+        },
+        {
+          "front": "Spring ω",
+          "back": "√(k/m)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The acceleration is −ω² times the displacement.",
+        "T = 2π/ω is independent of amplitude.",
+        "vmax = Aω at the centre, amax = Aω² at the ends.",
+        "Spring: ω² = k/m. Pendulum: ω² = g/l."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which equation describes SHM?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ẍ = −ω²x"
+            },
+            {
+              "id": "b",
+              "label": "ẍ = −ωx²",
+              "whyWrong": "Acceleration is not proportional to displacement."
+            },
+            {
+              "id": "c",
+              "label": "ẍ = ω²",
+              "whyWrong": "A constant acceleration is not SHM."
+            }
+          ],
+          "answer": "a",
+          "hint": "Acceleration ∝ −displacement.",
+          "steps": [
+            "ẍ = −ω²x."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A spring with k = 200 N m⁻¹ is oscillating with A = 0.05 m. Find the total energy in joules.",
+          "answer": "0.25",
+          "hint": "½kA².",
+          "steps": [
+            "0.5 × 200 × 0.0025 = 0.25 J."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the magnitude of the acceleration in SHM is largest at the ends of the motion.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "a = ω²x.",
+          "steps": [
+            "At x = ±A, a = ω²A."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "The mass on a spring is multiplied by 4. By what factor does the period change?",
+          "answer": "2",
+          "hint": "T ∝ √m.",
+          "steps": [
+            "√4 = 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "ω = 5 rad s⁻¹. Find the size of the acceleration in m s⁻² at x = 0.2 m.",
+          "answer": "5",
+          "hint": "ω²x.",
+          "steps": [
+            "25 × 0.2 = 5."
+          ]
+        }
+      ]
+    }
+  ]
+}

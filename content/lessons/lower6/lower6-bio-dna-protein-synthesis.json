@@ -1,0 +1,466 @@
+{
+  "slug": "lower6-bio-dna-protein-synthesis",
+  "locale": "en",
+  "topicCode": "GA.SVT.DNA",
+  "title": "DNA structure, replication and protein synthesis",
+  "subject": "SVT",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Molecular biology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe the structure of DNA and apply the base-pairing rules",
+    "Explain semi-conservative replication and interpret the Meselson–Stahl experiment",
+    "Describe transcription and translation and use the genetic code"
+  ],
+  "competences": [
+    "Deduce the complementary strand, the mRNA and the tRNA anticodons from a DNA sequence",
+    "Calculate base percentages, DNA lengths and numbers of amino acids"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "L6.BIO.MOL.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sickle cell disease is common in Cameroon. It is caused by a change of **one single base** in the gene for β-globin: in the mRNA, the codon GAG becomes GUG, and one amino acid (glutamic acid) is replaced by another (valine). The red blood cells then become sickle-shaped.\n\nTo understand how one base can change a protein, you need to know how DNA is built, how it is copied, and how its message is turned into a protein."
+    },
+    {
+      "type": "definition",
+      "term": "Nucleotide",
+      "md": "DNA is a polymer of **nucleotides**. Each nucleotide contains a **deoxyribose** sugar, a **phosphate** group and a nitrogenous **base**: adenine (A), thymine (T), guanine (G) or cytosine (C). A and G are **purines** (two rings); C and T are **pyrimidines** (one ring)."
+    },
+    {
+      "type": "hotspots",
+      "title": "DNA double helix",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><path d=\"M60 40 C140 40 140 260 220 260 C300 260 300 40 380 40\" stroke=\"#1d4ed8\" stroke-width=\"8\" fill=\"none\"/><path d=\"M60 260 C140 260 140 40 220 40 C300 40 300 260 380 260\" stroke=\"#be123c\" stroke-width=\"8\" fill=\"none\"/><g stroke-width=\"8\"><path d=\"M85 55 L85 245\" stroke=\"#22c55e\"/><path d=\"M115 90 L115 210\" stroke=\"#f59e0b\"/><path d=\"M165 90 L165 210\" stroke=\"#a855f7\"/><path d=\"M195 55 L195 245\" stroke=\"#22c55e\"/><path d=\"M245 55 L245 245\" stroke=\"#f59e0b\"/><path d=\"M275 90 L275 210\" stroke=\"#a855f7\"/><path d=\"M325 90 L325 210\" stroke=\"#22c55e\"/><path d=\"M355 55 L355 245\" stroke=\"#f59e0b\"/></g></svg>",
+      "alt": "A section of DNA drawn as a twisted ladder: two sugar-phosphate backbones with paired bases as rungs.",
+      "points": [
+        {
+          "x": 15,
+          "y": 13.3,
+          "label": "Sugar-phosphate backbone",
+          "md": "Each strand is a chain of deoxyribose sugars joined by phosphate groups. The two strands run in opposite directions (antiparallel)."
+        },
+        {
+          "x": 21.2,
+          "y": 50,
+          "label": "Base pair A–T",
+          "md": "Adenine always pairs with thymine (2 hydrogen bonds). In RNA, uracil replaces thymine."
+        },
+        {
+          "x": 28.7,
+          "y": 50,
+          "label": "Base pair G–C",
+          "md": "Guanine always pairs with cytosine (3 hydrogen bonds). This complementary pairing lets DNA be copied exactly."
+        },
+        {
+          "x": 55,
+          "y": 13.3,
+          "label": "Double helix",
+          "md": "The two strands twist around each other. During transcription, one strand is used as a template to make mRNA."
+        },
+        {
+          "x": 68.8,
+          "y": 50,
+          "label": "Gene",
+          "md": "A sequence of bases that codes for a protein: every three bases (a codon) code for one amino acid."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "The double helix",
+      "md": "Nucleotides are joined by phosphodiester bonds to form a sugar–phosphate backbone. Two strands wind round each other to form a **double helix**:\n\n- the strands are **antiparallel**: one runs 5′ → 3′, the other 3′ → 5′;\n- bases pair by **hydrogen bonds**: A with T (2 hydrogen bonds), G with C (3 hydrogen bonds);\n- a purine always pairs with a pyrimidine, so the width of the helix is constant;\n- one complete turn contains 10 base pairs and is 3.4 nm long (0.34 nm per base pair).",
+      "simpler": "DNA is a twisted ladder: the sides are sugar and phosphate, the rungs are pairs of bases, always A–T or G–C.",
+      "more": "Because A pairs with T and G with C, in double-stranded DNA %A = %T and %G = %C (Chargaff's rule). So %A + %G = 50 %."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 200'><line x1='50' y1='15' x2='50' y2='185' stroke='#475569' stroke-width='6'/><line x1='170' y1='15' x2='170' y2='185' stroke='#475569' stroke-width='6'/><g font-size='13' text-anchor='middle'><rect x='55' y='25' width='52' height='20' fill='#bbf7d0'/><rect x='113' y='25' width='52' height='20' fill='#fecaca'/><text x='81' y='40'>A</text><text x='139' y='40'>T</text><rect x='55' y='65' width='52' height='20' fill='#bfdbfe'/><rect x='113' y='65' width='52' height='20' fill='#fde68a'/><text x='81' y='80'>G</text><text x='139' y='80'>C</text><rect x='55' y='105' width='52' height='20' fill='#fecaca'/><rect x='113' y='105' width='52' height='20' fill='#bbf7d0'/><text x='81' y='120'>T</text><text x='139' y='120'>A</text><rect x='55' y='145' width='52' height='20' fill='#fde68a'/><rect x='113' y='145' width='52' height='20' fill='#bfdbfe'/><text x='81' y='160'>C</text><text x='139' y='160'>G</text></g><text x='30' y='14' font-size='11' fill='#0f172a'>5′</text><text x='30' y='196' font-size='11' fill='#0f172a'>3′</text><text x='178' y='14' font-size='11' fill='#0f172a'>3′</text><text x='178' y='196' font-size='11' fill='#0f172a'>5′</text></svg>",
+      "alt": "Section of DNA drawn as a ladder: two grey sugar-phosphate backbones running in opposite directions (5′ to 3′ and 3′ to 5′), joined by base pairs A–T, G–C, T–A and C–G.",
+      "caption": "Two antiparallel strands joined by complementary base pairs."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Complementary base pairing",
+      "md": "- In DNA: A ↔ T and G ↔ C.\n- From DNA to RNA: A → U, T → A, G → C, C → G (RNA contains **uracil** instead of thymine)."
+    },
+    {
+      "type": "explain",
+      "title": "Semi-conservative replication",
+      "md": "Before a cell divides, its DNA is copied:\n\n1. **Helicase** breaks the hydrogen bonds and unwinds the helix.\n2. Each old strand acts as a **template**.\n3. Free nucleotides pair with the exposed bases; **DNA polymerase** joins them, building the new strand in the 5′ → 3′ direction.\n4. **DNA ligase** joins the fragments of the lagging strand.\n\nEach new molecule contains **one old strand and one new strand**: replication is **semi-conservative**. Meselson and Stahl (1958) showed this by growing bacteria on heavy nitrogen ¹⁵N, then on light ¹⁴N. After one generation all the DNA had intermediate density (hybrid); after two generations, half was hybrid and half was light.",
+      "simpler": "The two strands separate like a zip, and each half rebuilds its missing partner.",
+      "more": "After n generations in ¹⁴N, starting from one fully heavy molecule, there are 2ⁿ molecules; always exactly 2 of them are hybrid. The fraction of hybrid DNA is therefore 2 / 2ⁿ."
+    },
+    {
+      "type": "explain",
+      "title": "From gene to protein",
+      "md": "**Transcription** (in the nucleus): RNA polymerase reads the **template strand** of a gene and builds a complementary **messenger RNA** (mRNA). The mRNA leaves the nucleus through a nuclear pore.\n\n**Translation** (at a ribosome in the cytoplasm): the mRNA is read in **codons** of three bases. Each transfer RNA (tRNA) carries a specific amino acid and has an **anticodon** complementary to a codon. The ribosome joins the amino acids by **peptide bonds**.\n\nThe **genetic code**: 64 codons; AUG is the start codon (methionine); UAA, UAG and UGA are stop codons; most amino acids have several codons (the code is **degenerate**).",
+      "simpler": "DNA is the master recipe locked in the nucleus. mRNA is a photocopy taken to the kitchen (the ribosome), where tRNAs bring the ingredients in the right order.",
+      "more": "A substitution of one base changes one codon. It may change one amino acid (as in sickle cell disease), create a stop codon, or change nothing if the new codon codes for the same amino acid."
+    },
+    {
+      "type": "method",
+      "title": "From a DNA template to tRNA anticodons",
+      "steps": [
+        "Write the template strand with its 3′ and 5′ ends.",
+        "Write the mRNA by complementary pairing, replacing T by U; the mRNA runs 5′ → 3′.",
+        "Cut the mRNA into codons of three bases from the start codon.",
+        "Write each anticodon as the complement of its codon.",
+        "Use the genetic code to read the amino acids, stopping at a stop codon."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Chargaff's rule",
+      "statement": "A DNA sample from a cassava leaf contains 22 % guanine. Find the percentages of C, A and T.",
+      "steps": [
+        "%C = %G = 22 %.",
+        "%A + %T = 100 − 44 = 56 %.",
+        "%A = %T = 28 %."
+      ],
+      "result": "C = 22 %, A = 28 %, T = 28 %."
+    },
+    {
+      "type": "example",
+      "title": "Transcription and anticodons",
+      "statement": "A template strand reads 3′-TAC GGA TTC-5′. Write the mRNA and the tRNA anticodons.",
+      "steps": [
+        "Pair each base: T → A, A → U, C → G, G → C.",
+        "mRNA: 5′-AUG CCU AAG-3′.",
+        "Anticodons (complements of the codons): UAC, GGA, UUC."
+      ],
+      "result": "mRNA 5′-AUG CCU AAG-3′; anticodons UAC, GGA, UUC. AUG is the start codon."
+    },
+    {
+      "type": "example",
+      "title": "Meselson and Stahl after two generations",
+      "statement": "Bacteria with only ¹⁵N DNA are transferred to a ¹⁴N medium. What fraction of the DNA molecules is hybrid after two generations?",
+      "steps": [
+        "Generation 1: the 2 molecules are both hybrid (¹⁵N/¹⁴N).",
+        "Generation 2: each hybrid gives 1 hybrid + 1 light: 4 molecules, 2 hybrid, 2 light."
+      ],
+      "result": "2/4 = ½ of the molecules are hybrid.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In DNA, adenine pairs with…",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Guanine",
+            "whyWrong": "Two purines would be too wide for the helix."
+          },
+          {
+            "id": "b",
+            "label": "Thymine"
+          },
+          {
+            "id": "c",
+            "label": "Uracil",
+            "whyWrong": "Uracil is found in RNA, not DNA."
+          }
+        ],
+        "answer": "b",
+        "hint": "A purine pairs with a pyrimidine, with 2 hydrogen bonds.",
+        "steps": [
+          "A pairs with T by 2 hydrogen bonds."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: after replication, one daughter molecule contains both old strands and the other contains two new strands.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Think of the Meselson–Stahl result after one generation.",
+        "steps": [
+          "That would be conservative replication.",
+          "Replication is semi-conservative: each daughter molecule has one old and one new strand."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A double-stranded DNA molecule contains 30 % adenine. What percentage of its bases is guanine?",
+        "answer": "20",
+        "hint": "%A + %G = 50 %.",
+        "steps": [
+          "%T = %A = 30 %.",
+          "%G + %C = 40 %, so %G = 20 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "A DNA template triplet 3′-AGC-5′ is transcribed into the mRNA codon 5′-[1]-3′.",
+        "answer": "[\"UCG\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "UCG"
+              ]
+            }
+          ]
+        },
+        "hint": "A → U, G → C, C → G.",
+        "steps": [
+          "A → U, G → C, C → G.",
+          "The codon is UCG."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "In the Meselson–Stahl experiment, what fraction of DNA molecules is hybrid after three generations in ¹⁴N? Give a decimal.",
+        "answer": "0.25",
+        "hint": "After n generations there are 2ⁿ molecules, and always 2 hybrids.",
+        "steps": [
+          "After 3 generations: 2³ = 8 molecules.",
+          "2 are hybrid, 6 are light.",
+          "Fraction hybrid = 2/8 = 0.25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A gene segment contains 150 base pairs. What is its length in nanometres?",
+        "answer": "51",
+        "hint": "Each base pair adds 0.34 nm along the helix.",
+        "steps": [
+          "150 × 0.34 = 51 nm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing the mRNA of the template 3′-TAC-5′ as 5′-ATG-3′.",
+      "why": "RNA contains uracil, not thymine. Adenine in DNA pairs with uracil in RNA.",
+      "right": "The mRNA codon is 5′-AUG-3′."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Counting the stop codon as an amino acid: an mRNA of 100 codons (including the stop) gives 100 amino acids.",
+      "why": "A stop codon has no tRNA carrying an amino acid; it only ends translation.",
+      "right": "100 codons including one stop codon give 99 amino acids."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A nucleotide = deoxyribose + phosphate + base (A, T, G or C).",
+        "DNA: two antiparallel strands, A–T (2 H-bonds) and G–C (3 H-bonds); %A = %T, %G = %C.",
+        "Replication is semi-conservative: helicase, DNA polymerase (5′ → 3′), ligase.",
+        "Transcription makes mRNA (U instead of T); translation at ribosomes uses tRNA anticodons.",
+        "The code is read in triplets; AUG starts; UAA, UAG, UGA stop; the code is degenerate."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Components of a DNA nucleotide",
+          "back": "Deoxyribose, phosphate, nitrogenous base"
+        },
+        {
+          "front": "Purines and pyrimidines",
+          "back": "Purines: A, G (two rings). Pyrimidines: C, T, U (one ring)."
+        },
+        {
+          "front": "Chargaff's rule",
+          "back": "In double-stranded DNA, %A = %T and %G = %C."
+        },
+        {
+          "front": "Semi-conservative replication",
+          "back": "Each new DNA molecule has one old strand and one new strand."
+        },
+        {
+          "front": "Start codon",
+          "back": "AUG (methionine)"
+        },
+        {
+          "front": "Stop codons",
+          "back": "UAA, UAG, UGA"
+        },
+        {
+          "front": "Role of tRNA",
+          "back": "Carries a specific amino acid; its anticodon pairs with an mRNA codon."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which sugar is found in DNA?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Ribose",
+              "whyWrong": "Ribose is the sugar of RNA."
+            },
+            {
+              "id": "b",
+              "label": "Deoxyribose"
+            },
+            {
+              "id": "c",
+              "label": "Glucose",
+              "whyWrong": "Glucose is not part of nucleotides."
+            }
+          ],
+          "answer": "b",
+          "hint": "The name DNA gives it away.",
+          "steps": [
+            "DNA = deoxyribonucleic acid: its sugar is deoxyribose."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Put the stages of protein synthesis in order.",
+          "data": {
+            "items": [
+              {
+                "id": "p",
+                "label": "Amino acids are joined by peptide bonds"
+              },
+              {
+                "id": "t",
+                "label": "RNA polymerase transcribes the template strand into mRNA"
+              },
+              {
+                "id": "a",
+                "label": "tRNA anticodons pair with mRNA codons at the ribosome"
+              },
+              {
+                "id": "e",
+                "label": "mRNA leaves the nucleus through a nuclear pore"
+              }
+            ]
+          },
+          "answer": "t,e,a,p",
+          "hint": "Transcription happens in the nucleus, translation in the cytoplasm.",
+          "steps": [
+            "Transcription in the nucleus.",
+            "mRNA exits to the cytoplasm.",
+            "Codon–anticodon pairing at the ribosome.",
+            "Peptide bonds form between amino acids."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "An mRNA coding region has 303 nucleotides, from the start codon AUG to the stop codon inclusive. How many amino acids are in the polypeptide?",
+          "answer": "100",
+          "hint": "Count codons, then remove the stop codon.",
+          "steps": [
+            "303 / 3 = 101 codons.",
+            "The stop codon codes for no amino acid: 101 − 1 = 100 amino acids."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Select all the features of RNA that differ from DNA.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Contains ribose"
+            },
+            {
+              "id": "b",
+              "label": "Contains uracil instead of thymine"
+            },
+            {
+              "id": "c",
+              "label": "Forms a double helix",
+              "whyWrong": "That is DNA; mRNA is single-stranded."
+            },
+            {
+              "id": "d",
+              "label": "Is usually single-stranded"
+            }
+          ],
+          "answer": "a,b,d",
+          "hint": "Three of the four are true for RNA.",
+          "steps": [
+            "RNA: ribose, uracil, single strand.",
+            "DNA: deoxyribose, thymine, double helix."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A DNA segment of 10 base pairs contains 4 G–C pairs. How many hydrogen bonds hold its two strands together?",
+          "answer": "24",
+          "hint": "G–C: 3 hydrogen bonds; A–T: 2 hydrogen bonds.",
+          "steps": [
+            "4 G–C pairs: 4 × 3 = 12.",
+            "6 A–T pairs: 6 × 2 = 12.",
+            "Total = 24 hydrogen bonds."
+          ]
+        }
+      ]
+    }
+  ]
+}

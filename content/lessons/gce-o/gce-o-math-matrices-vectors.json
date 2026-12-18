@@ -1,0 +1,387 @@
+{
+  "slug": "gce-o-math-matrices-vectors",
+  "locale": "en",
+  "topicCode": "GO.MATH.MATRIX_VECT",
+  "title": "Matrices, vectors and transformations",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Matrices, vectors and transformations",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Add and multiply 2 × 2 matrices",
+    "Find the determinant and inverse of a 2 × 2 matrix",
+    "Use column vectors, magnitude and position vectors",
+    "Describe reflections, rotations, enlargements and translations"
+  ],
+  "competences": [
+    "Find the image of a point under a matrix transformation",
+    "Test whether a matrix has an inverse"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.MATH.MV.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A computer game moves a character by rotating and reflecting points on the screen. Behind the scenes, each move is a **matrix** acting on a **vector** of coordinates."
+    },
+    {
+      "type": "definition",
+      "term": "Matrix and vector",
+      "md": "A **matrix** is a rectangular array of numbers. A **column vector** (x, y)ᵀ describes a displacement. Matrices of the same size are added by adding corresponding entries. A matrix can be multiplied by a number k by multiplying every entry by k."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Matrix multiplication",
+      "md": "Rows of the first matrix are combined with columns of the second: [[a, b],[c, d]] × [[e, f],[g, h]] = [[ae + bg, af + bh],[ce + dg, cf + dh]]. In general **AB ≠ BA**."
+    },
+    {
+      "type": "formula",
+      "label": "Determinant and inverse of A = [[a, b],[c, d]]",
+      "expr": "det A = ad − bc; A⁻¹ = (1 ÷ det A) × [[d, −b],[−c, a]]",
+      "md": "The inverse exists only if det A ≠ 0 (a singular matrix has none)."
+    },
+    {
+      "type": "explain",
+      "title": "Vectors",
+      "md": "The **magnitude** of the vector (x, y) is √(x² + y²). For points A and B, the vector AB = B − A. Two vectors are **parallel** if one is a multiple of the other. Vectors add by adding components, so AB + BC = AC.",
+      "simpler": "AB means 'from A to B'."
+    },
+    {
+      "type": "explain",
+      "title": "Transformations",
+      "md": "- **Translation** by (a, b): every point moves by the vector.\n- **Reflection** in the x-axis: matrix [[1, 0],[0, −1]].\n- **Rotation** of 90° anticlockwise about the origin: matrix [[0, −1],[1, 0]].\n- **Enlargement** with scale factor k about the origin: matrix [[k, 0],[0, k]].\n\nTo find an image, multiply the matrix by the column vector of the point. Areas change by the square of the scale factor, and by |det| for a general matrix.",
+      "simpler": "Matrix times column gives the image."
+    },
+    {
+      "type": "method",
+      "title": "Finding an inverse",
+      "steps": [
+        "Calculate the determinant ad − bc.",
+        "If it is zero, stop: no inverse.",
+        "Swap a and d; change the signs of b and c.",
+        "Divide every entry by the determinant.",
+        "Check that A × A⁻¹ = I (the identity)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Matrix product",
+      "statement": "Find [[1, 2],[3, 4]] × [[0, 1],[1, 0]].",
+      "steps": [
+        "Row 1: (1×0 + 2×1, 1×1 + 2×0) = (2, 1).",
+        "Row 2: (3×0 + 4×1, 3×1 + 4×0) = (4, 3)."
+      ],
+      "result": "[[2, 1],[4, 3]]."
+    },
+    {
+      "type": "example",
+      "title": "Inverse",
+      "statement": "Find the inverse of A = [[2, 1],[3, 4]].",
+      "steps": [
+        "det = 8 − 3 = 5.",
+        "Swap a and d, change signs of b and c: [[4, −1],[−3, 2]].",
+        "Divide by 5."
+      ],
+      "result": "A⁻¹ = (1/5)[[4, −1],[−3, 2]]."
+    },
+    {
+      "type": "example",
+      "title": "Rotation",
+      "statement": "Find the image of (2, 3) under rotation of 90° anticlockwise about the origin.",
+      "steps": [
+        "[[0, −1],[1, 0]] × (2, 3)ᵀ.",
+        "= (0×2 − 1×3, 1×2 + 0×3) = (−3, 2)."
+      ],
+      "result": "(−3, 2)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: for any two matrices A and B, AB = BA.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Try the example above.",
+        "steps": [
+          "Matrix multiplication is not commutative: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The determinant of [[a, b],[c, d]] is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ad − bc"
+          },
+          {
+            "id": "b",
+            "label": "ad + bc",
+            "whyWrong": "Wrong sign."
+          },
+          {
+            "id": "c",
+            "label": "ab − cd",
+            "whyWrong": "Wrong entries."
+          }
+        ],
+        "answer": "a",
+        "hint": "Product of the diagonals.",
+        "steps": [
+          "ad − bc."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the determinant of [[3, 2],[1, 4]].",
+        "answer": "10",
+        "hint": "ad − bc.",
+        "steps": [
+          "12 − 2 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the magnitude of the vector (6, 8).",
+        "answer": "10",
+        "hint": "√(36 + 64).",
+        "steps": [
+          "√100 = 10."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The inverse of [[a, b],[c, d]] is [[d, b],[c, a]] ÷ det.",
+      "why": "The entries b and c must change sign.",
+      "right": "[[d, −b],[−c, a]] ÷ det."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The vector AB is A − B.",
+      "why": "AB means from A to B, so it is B − A.",
+      "right": "AB = B − A."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The vector AB runs from A(1, 2) to B(4, 6). Find |AB|.",
+        "answer": "5",
+        "hint": "Components (3, 4).",
+        "steps": [
+          "√(9 + 16) = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Find k so that [[k, 2],[3, 6]] has no inverse.",
+        "answer": "1",
+        "hint": "det = 0.",
+        "steps": [
+          "6k − 6 = 0.",
+          "k = 1."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a matrix with determinant zero has no inverse.",
+      "model": "The inverse formula divides every entry by the determinant. A determinant of zero would require division by zero, which is impossible. Geometrically the matrix squashes the plane onto a line or a point, so different points land in the same place and the transformation cannot be reversed.",
+      "checklist": [
+        "Division by zero",
+        "Squashes the plane",
+        "Cannot be reversed"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A transformation",
+      "situation": "A is the matrix [[0, −1],[1, 0]]. The triangle has vertices P(1, 0), Q(3, 0) and R(3, 2).",
+      "tasks": [
+        {
+          "prompt": "(a) Find the image of P, Q and R.",
+          "answer": "P′ = (0, 1); Q′ = (0, 3); R′ = (−2, 3)."
+        },
+        {
+          "prompt": "(b) Describe the transformation.",
+          "answer": "A **rotation of 90° anticlockwise about the origin**."
+        },
+        {
+          "prompt": "(c) Find det A and say what it tells you about the area.",
+          "answer": "det A = 0 − (−1) = **1**, so the area is **unchanged**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Matrices of the same size add entry by entry.",
+        "AB ≠ BA in general.",
+        "det = ad − bc; inverse swaps a and d and negates b and c.",
+        "No inverse when det = 0.",
+        "|(x, y)| = √(x² + y²) and AB = B − A.",
+        "Transformation images come from matrix × column vector."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Determinant of [[a,b],[c,d]]",
+          "back": "ad − bc"
+        },
+        {
+          "front": "Inverse of a 2 × 2 matrix",
+          "back": "(1/det) [[d, −b],[−c, a]]"
+        },
+        {
+          "front": "Vector AB",
+          "back": "B − A"
+        },
+        {
+          "front": "Magnitude of (x, y)",
+          "back": "√(x² + y²)"
+        },
+        {
+          "front": "Reflection in the x-axis",
+          "back": "[[1, 0],[0, −1]]"
+        },
+        {
+          "front": "Identity matrix",
+          "back": "[[1, 0],[0, 1]]"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Add [[1, 2],[3, 4]] and [[1, 1],[1, 1]]. Give the entry in row 2, column 2.",
+          "answer": "5",
+          "hint": "Add the entries.",
+          "steps": [
+            "4 + 1 = 5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the determinant of [[5, 2],[3, 4]].",
+          "answer": "14",
+          "hint": "ad − bc.",
+          "steps": [
+            "20 − 6 = 14."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A matrix has an inverse when its determinant is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "not zero"
+            },
+            {
+              "id": "b",
+              "label": "zero",
+              "whyWrong": "Then it is singular."
+            },
+            {
+              "id": "c",
+              "label": "negative only",
+              "whyWrong": "Any non-zero value works."
+            }
+          ],
+          "answer": "a",
+          "hint": "Division by det.",
+          "steps": [
+            "Non-zero."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A = (2, 5) and B = (6, 8). Find |AB|.",
+          "answer": "5",
+          "hint": "(4, 3).",
+          "steps": [
+            "√(16 + 9) = 5."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Under enlargement with scale factor 3, a shape has area 4 cm². Find the image area in cm².",
+          "answer": "36",
+          "hint": "k².",
+          "steps": [
+            "9 × 4 = 36."
+          ]
+        }
+      ]
+    }
+  ]
+}

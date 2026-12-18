@@ -1,0 +1,510 @@
+{
+  "slug": "bac-pc-lois-de-newton",
+  "locale": "fr",
+  "topicCode": "PHY.MECANIQUE",
+  "title": "Les lois de Newton et le théorème du centre d'inertie",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Lois de Newton et applications",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Énoncer les trois lois de Newton et préciser le cadre d'un référentiel galiléen",
+    "Appliquer le théorème du centre d'inertie pour calculer une accélération ou une force",
+    "Projeter une relation vectorielle sur des axes bien choisis"
+  ],
+  "competences": [
+    "Faire le bilan des forces extérieures appliquées à un système et le représenter",
+    "Résoudre un problème de dynamique du point par la méthode : système, référentiel, bilan, loi, projection"
+  ],
+  "prerequisites": [
+    "PHY.CINEMATIQUE",
+    "PHY.ENERGIE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.NEWTON"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur la route Douala–Yaoundé, un camion chargé de régimes de plantain met beaucoup plus de temps à démarrer qu'une moto. Pourquoi ? Parce que, pour une même force motrice, un corps de grande masse acquiert une petite accélération.\n\nLes **lois de Newton** relient les forces qui agissent sur un corps à la façon dont son mouvement change. Ce sont les outils de base de toute la mécanique du BAC : chute, plan incliné, ascenseur, satellites, particules chargées."
+    },
+    {
+      "type": "explain",
+      "title": "Système, référentiel galiléen et forces extérieures",
+      "md": "Avant toute loi, il faut préciser trois choses :\n\n- le **système** étudié (le corps dont on suit le mouvement) ;\n- le **référentiel** : le solide de référence par rapport auquel on décrit le mouvement ;\n- les **forces extérieures** : actions exercées par l'extérieur sur le système (poids, réaction d'un support, tension d'un fil, frottements, force motrice…).\n\nUn **référentiel galiléen** est un référentiel dans lequel le principe d'inertie est vérifié. Pour les mouvements de courte durée au voisinage du sol, le **référentiel terrestre** est considéré comme galiléen.",
+      "simpler": "On choisit d'abord « qui » on étudie, « par rapport à quoi » on le regarde, puis on liste « qui le pousse ou le tire ».",
+      "more": "Pour les satellites, on utilise le référentiel géocentrique (centre de la Terre et trois étoiles lointaines) ; pour les planètes, le référentiel héliocentrique."
+    },
+    {
+      "type": "lab",
+      "title": "Deuxième loi de Newton : a = F / m",
+      "md": "Pour une force F constante, l'accélération est inversement proportionnelle à la masse. Plus l'objet est lourd, moins il accélère.",
+      "params": [
+        {
+          "name": "F",
+          "label": "force F (N)",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "value": 20
+        },
+        {
+          "name": "m",
+          "label": "masse m (kg)",
+          "min": 0.5,
+          "max": 10,
+          "step": 0.5,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 100,
+        "yMin": 0,
+        "yMax": 50,
+        "xLabel": "F (N)",
+        "yLabel": "a (m/s²)",
+        "curves": [
+          {
+            "expr": "x/m",
+            "label": "a = F / m"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "a = F / m",
+          "expr": "F/m",
+          "unit": "m/s²",
+          "digits": 2
+        }
+      ],
+      "caption": "À masse fixée, a est proportionnelle à F (droite) ; à F fixée, a ∝ 1/m."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Première loi : le principe d'inertie",
+      "md": "Dans un référentiel galiléen, si la somme des forces extérieures appliquées à un solide est nulle (solide isolé ou pseudo-isolé), son centre d'inertie G est **au repos** ou en **mouvement rectiligne uniforme**. La réciproque est vraie."
+    },
+    {
+      "type": "definition",
+      "term": "Centre d'inertie",
+      "md": "Le **centre d'inertie** G d'un solide est le point dont le mouvement est le plus simple : c'est lui qui obéit aux lois de Newton. Pour un solide homogène, il est confondu avec le centre de gravité."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Deuxième loi : le théorème du centre d'inertie",
+      "md": "Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un solide de masse m est égale au produit de sa masse par le vecteur accélération de son centre d'inertie.\n\nConséquence : le vecteur accélération a **même direction et même sens** que la somme des forces."
+    },
+    {
+      "type": "formula",
+      "label": "Théorème du centre d'inertie (TCI)",
+      "expr": "ΣF⃗ext = m · a⃗G",
+      "md": "Forces en newtons (N), masse en kilogrammes (kg), accélération en mètres par seconde au carré (m/s² ou m·s⁻²)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Troisième loi : le principe des actions réciproques",
+      "md": "Si un corps A exerce sur un corps B une force F⃗A/B, alors B exerce sur A une force F⃗B/A telle que **F⃗B/A = −F⃗A/B**. Ces deux forces ont la même droite d'action, la même intensité, des sens opposés, et s'appliquent sur **deux corps différents**."
+    },
+    {
+      "type": "explain",
+      "title": "Passer du vecteur aux nombres : la projection",
+      "md": "La relation ΣF⃗ = m a⃗ est vectorielle. Pour calculer, on la **projette** sur un ou deux axes :\n\n- on choisit un axe Ox dans le sens du mouvement, et un axe Oy perpendiculaire ;\n- chaque force donne une composante positive, négative ou nulle selon son orientation ;\n- sur un plan incliné d'angle α, le poids se décompose en P sin α le long de la pente et P cos α perpendiculairement.\n\nSur l'axe perpendiculaire au mouvement, l'accélération est nulle : la somme des composantes y est donc nulle. C'est souvent là qu'on trouve la réaction du support.",
+      "simpler": "On remplace une égalité entre flèches par deux égalités entre nombres, une par axe."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 170'><polygon points='20,150 240,150 240,40' fill='#e2e8f0' stroke='#475569'/><rect x='150' y='72' width='34' height='22' fill='#047857' transform='rotate(-26.6 167 83)'/><line x1='167' y1='83' x2='167' y2='140' stroke='#b91c1c' stroke-width='2'/><text x='172' y='140' font-size='12' fill='#b91c1c'>P</text><line x1='167' y1='83' x2='148' y2='45' stroke='#1d4ed8' stroke-width='2'/><text x='134' y='44' font-size='12' fill='#1d4ed8'>R</text><line x1='167' y1='83' x2='120' y2='106' stroke='#d97706' stroke-width='2' stroke-dasharray='4 3'/><text x='100' y='118' font-size='12' fill='#d97706'>x (sens du mouvement)</text><text x='205' y='145' font-size='12' fill='#0f172a'>α</text></svg>",
+      "alt": "Bloc vert posé sur un plan incliné d'angle α. Le poids P est vertical vers le bas, la réaction R est perpendiculaire au plan, l'axe x descend le long de la pente.",
+      "caption": "Bilan des forces sur un solide glissant sans frottement sur un plan incliné."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème avec le TCI",
+      "steps": [
+        "Préciser le système et le référentiel (supposé galiléen).",
+        "Faire le bilan des forces extérieures et les représenter sur un schéma.",
+        "Écrire le TCI : ΣF⃗ext = m a⃗G.",
+        "Choisir des axes et projeter la relation.",
+        "Résoudre les équations obtenues, puis vérifier l'unité et le nombre de chiffres significatifs."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Force motrice d'une voiture qui démarre",
+      "statement": "Une voiture de masse m = 1,2 × 10³ kg démarre sur une route horizontale à Bafoussam avec une accélération a = 2,5 m/s². Les frottements équivalent à une force f = 4,0 × 10² N opposée au mouvement. Calcule la force motrice F.",
+      "steps": [
+        "Système : la voiture ; référentiel terrestre supposé galiléen.",
+        "Forces : poids P⃗, réaction R⃗ de la route, force motrice F⃗, frottements f⃗.",
+        "TCI : P⃗ + R⃗ + F⃗ + f⃗ = m a⃗.",
+        "Projection sur l'axe horizontal orienté dans le sens du mouvement : 0 + 0 + F − f = m a.",
+        "F = m a + f = 1,2 × 10³ × 2,5 + 4,0 × 10² = 3,0 × 10³ + 0,40 × 10³ = 3,4 × 10³ N."
+      ],
+      "result": "F = 3,4 × 10³ N."
+    },
+    {
+      "type": "example",
+      "title": "Sac glissant sur une rampe inclinée",
+      "statement": "Un sac de cacao de masse m = 50 kg glisse sans frottement le long d'une rampe inclinée d'un angle α = 30° sur l'horizontale, au port de Kribi. On prend g = 9,8 N/kg. Calcule l'accélération du sac et l'intensité de la réaction de la rampe.",
+      "steps": [
+        "Forces : le poids P⃗ (P = mg) et la réaction R⃗ perpendiculaire à la rampe (pas de frottement).",
+        "TCI : P⃗ + R⃗ = m a⃗.",
+        "Projection sur l'axe x descendant le long de la pente : mg sin α + 0 = m a, donc a = g sin α = 9,8 × 0,50 = 4,9 m/s².",
+        "Projection sur l'axe y perpendiculaire à la rampe : −mg cos α + R = 0, donc R = mg cos α.",
+        "R = 50 × 9,8 × cos 30° = 490 × 0,866 ≈ 4,2 × 10² N."
+      ],
+      "result": "a = 4,9 m/s² et R ≈ 4,2 × 10² N."
+    },
+    {
+      "type": "example",
+      "title": "Dans un ascenseur qui accélère vers le haut",
+      "statement": "Une élève de masse 70 kg est debout sur le plancher d'un ascenseur d'un immeuble de Yaoundé. L'ascenseur monte avec une accélération de 1,5 m/s² dirigée vers le haut. Calcule la force R exercée par le plancher sur l'élève (g = 9,8 N/kg).",
+      "steps": [
+        "Forces sur l'élève : son poids P⃗ vers le bas et la réaction R⃗ du plancher vers le haut.",
+        "Projection du TCI sur un axe vertical orienté vers le haut : R − mg = m a.",
+        "R = m (g + a) = 70 × (9,8 + 1,5) = 70 × 11,3 = 791 N."
+      ],
+      "result": "R ≈ 7,9 × 10² N : l'élève se sent « plus lourde » que son poids (686 N).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans un référentiel galiléen, le centre d'inertie d'un solide pseudo-isolé est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "forcément immobile",
+            "whyWrong": "Il peut aussi être en mouvement rectiligne uniforme."
+          },
+          {
+            "id": "b",
+            "label": "au repos ou en mouvement rectiligne uniforme"
+          },
+          {
+            "id": "c",
+            "label": "en mouvement circulaire uniforme",
+            "whyWrong": "Un mouvement circulaire a une accélération non nulle : la somme des forces ne peut pas être nulle."
+          }
+        ],
+        "answer": "b",
+        "hint": "Relis le principe d'inertie.",
+        "steps": [
+          "Somme des forces nulle ⇒ a⃗ = 0⃗ ⇒ vitesse constante (éventuellement nulle).",
+          "Le centre d'inertie est donc au repos ou en mouvement rectiligne uniforme."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la force qu'exerce la Terre sur une mangue et la force qu'exerce la mangue sur la Terre se compensent, donc la mangue ne peut pas tomber.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Sur quels corps s'appliquent ces deux forces ?",
+        "steps": [
+          "Les deux forces sont égales et opposées (3e loi), mais l'une s'applique à la mangue, l'autre à la Terre.",
+          "Des forces appliquées à des corps différents ne se compensent jamais : sur la mangue, seul le poids agit (en négligeant l'air), elle tombe."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un chariot de masse 150 kg est soumis à une somme de forces de 600 N. Calcule son accélération en m/s².",
+        "answer": "4",
+        "hint": "a = ΣF / m.",
+        "steps": [
+          "a = 600 / 150 = 4,0 m/s²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une moto-taxi et son conducteur (masse totale 180 kg) freinent sur une route horizontale avec une accélération de valeur 3,0 m/s². On néglige les autres frottements. Donne l'intensité de la force de freinage en N.",
+        "answer": "540",
+        "hint": "Projette le TCI sur l'axe du mouvement : la force de freinage est la seule force horizontale.",
+        "steps": [
+          "Sur l'axe orienté dans le sens du mouvement : −F = m a avec a = −3,0 m/s².",
+          "F = 180 × 3,0 = 540 N = 5,4 × 10² N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un bloc de 40 kg descend un plan incliné de 20° sur l'horizontale. Les frottements équivalent à une force constante de 30 N parallèle au plan. Avec g = 9,8 N/kg, calcule l'accélération du bloc en m/s² (2 chiffres significatifs).",
+        "answer": "2.6",
+        "tolerance": 0.02,
+        "hint": "Sur l'axe de la pente : mg sin α − f = m a.",
+        "steps": [
+          "mg sin α = 40 × 9,8 × sin 20° = 392 × 0,342 ≈ 134 N.",
+          "m a = 134 − 30 = 104 N.",
+          "a = 104 / 40 ≈ 2,6 m/s²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Range les étapes de résolution d'un problème de dynamique.",
+        "data": {
+          "items": [
+            {
+              "id": "p",
+              "label": "Projeter la relation sur des axes"
+            },
+            {
+              "id": "s",
+              "label": "Définir le système et le référentiel"
+            },
+            {
+              "id": "t",
+              "label": "Écrire le théorème du centre d'inertie"
+            },
+            {
+              "id": "b",
+              "label": "Faire le bilan des forces extérieures"
+            }
+          ]
+        },
+        "answer": "s,b,t,p",
+        "hint": "On ne peut pas écrire la loi avant de connaître les forces.",
+        "steps": [
+          "Système et référentiel.",
+          "Bilan des forces.",
+          "TCI.",
+          "Projection."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le corps avance, donc il y a forcément une force dans le sens du mouvement. »",
+      "why": "Le TCI relie les forces à l'accélération, pas à la vitesse. Un palet qui glisse sur la glace sans frottement continue d'avancer sans aucune force horizontale ; une voiture qui freine avance alors que la force horizontale est dirigée vers l'arrière.",
+      "right": "La somme des forces a le sens du vecteur accélération, qui peut être opposé à la vitesse."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire R = mg pour la réaction sur un plan incliné.",
+      "why": "Sur un plan incliné, seule la composante du poids perpendiculaire au plan est compensée par la réaction.",
+      "right": "Sans frottement, R = mg cos α."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Toujours préciser le système et un référentiel galiléen (terrestre pour les mouvements courts).",
+        "1re loi : ΣF⃗ = 0⃗ ⇔ repos ou mouvement rectiligne uniforme.",
+        "2e loi (TCI) : ΣF⃗ext = m a⃗G ; a⃗ a le sens de ΣF⃗.",
+        "3e loi : F⃗B/A = −F⃗A/B, forces appliquées à deux corps différents.",
+        "On projette la relation vectorielle sur des axes ; sur l'axe perpendiculaire au mouvement, la somme des composantes est nulle."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Énoncé du principe d'inertie",
+          "back": "Dans un référentiel galiléen, ΣF⃗ext = 0⃗ ⇔ le centre d'inertie est au repos ou en mouvement rectiligne uniforme."
+        },
+        {
+          "front": "Théorème du centre d'inertie",
+          "back": "ΣF⃗ext = m a⃗G (référentiel galiléen)."
+        },
+        {
+          "front": "Principe des actions réciproques",
+          "back": "F⃗B/A = −F⃗A/B : même droite d'action, même intensité, sens opposés, corps différents."
+        },
+        {
+          "front": "Accélération sur un plan incliné sans frottement",
+          "back": "a = g sin α"
+        },
+        {
+          "front": "Réaction d'un plan incliné sans frottement",
+          "back": "R = mg cos α"
+        },
+        {
+          "front": "Unité de l'accélération",
+          "back": "m/s² (m·s⁻²) ; 1 N = 1 kg·m/s²"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule le poids, en N, d'un élève de 60 kg (g = 9,8 N/kg).",
+          "answer": "588",
+          "hint": "P = mg.",
+          "steps": [
+            "P = 60 × 9,8 = 588 N ≈ 5,9 × 10² N."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un ascenseur descend et ralentit avant de s'arrêter. Pour une personne à l'intérieur, la réaction R du plancher est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "inférieure au poids",
+              "whyWrong": "C'est le cas quand l'accélération est dirigée vers le bas."
+            },
+            {
+              "id": "b",
+              "label": "égale au poids",
+              "whyWrong": "Ce serait le cas à vitesse constante."
+            },
+            {
+              "id": "c",
+              "label": "supérieure au poids"
+            }
+          ],
+          "answer": "c",
+          "hint": "Descendre en ralentissant : l'accélération est dirigée vers le haut.",
+          "steps": [
+            "La vitesse est vers le bas et diminue : a⃗ est vers le haut.",
+            "Axe vers le haut : R − mg = m a avec a > 0, donc R > mg."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une personne de 50 kg est dans un ascenseur qui monte avec une accélération de 2,0 m/s². Avec g = 9,8 N/kg, calcule la réaction du plancher en N.",
+          "answer": "590",
+          "hint": "R = m(g + a).",
+          "steps": [
+            "Axe vertical vers le haut : R − mg = m a.",
+            "R = 50 × (9,8 + 2,0) = 50 × 11,8 = 590 N."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une voiture de 1 000 kg passe de 0 à 20 m/s en 10 s, en ligne droite, avec une accélération constante. Les frottements valent 500 N. Calcule la force motrice en N.",
+          "answer": "2500",
+          "hint": "Calcule d'abord a = Δv / Δt.",
+          "steps": [
+            "a = (20 − 0) / 10 = 2,0 m/s².",
+            "F − f = m a donc F = 1 000 × 2,0 + 500 = 2 500 N = 2,5 × 10³ N."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque loi à son énoncé.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Première loi"
+              },
+              {
+                "id": "2",
+                "label": "Deuxième loi"
+              },
+              {
+                "id": "3",
+                "label": "Troisième loi"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "F⃗B/A = −F⃗A/B"
+              },
+              {
+                "id": "b",
+                "label": "ΣF⃗ = 0⃗ ⇔ repos ou MRU"
+              },
+              {
+                "id": "c",
+                "label": "ΣF⃗ = m a⃗G"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Inertie, centre d'inertie, actions réciproques.",
+          "steps": [
+            "1re loi : principe d'inertie.",
+            "2e loi : théorème du centre d'inertie.",
+            "3e loi : actions réciproques."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Deux caisses posées sur un sol horizontal sans frottement sont reliées par un fil : la caisse A (4,0 kg) est tirée par une force horizontale de 30 N et entraîne la caisse B (2,0 kg) placée derrière. Calcule la tension du fil en N.",
+          "answer": "10",
+          "hint": "Applique le TCI à l'ensemble pour trouver a, puis à la caisse B seule.",
+          "steps": [
+            "Ensemble {A + B} : 30 = (4,0 + 2,0) a, donc a = 5,0 m/s².",
+            "Caisse B seule : la seule force horizontale est la tension T.",
+            "T = m_B a = 2,0 × 5,0 = 10 N."
+          ]
+        }
+      ]
+    }
+  ]
+}

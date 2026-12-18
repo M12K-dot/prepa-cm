@@ -1,0 +1,401 @@
+{
+  "slug": "gce-a-eco-money-inflation-policy",
+  "locale": "en",
+  "topicCode": "GA.ECO.MONEY_POLICY",
+  "title": "Money, inflation and economic policy",
+  "subject": "ECO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Macroeconomics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe the functions of money and the quantity theory",
+    "Measure inflation with a price index and distinguish its causes",
+    "Explain monetary and fiscal policy and their limits"
+  ],
+  "competences": [
+    "Calculate inflation and real values",
+    "Match a policy to a macroeconomic problem"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ECO.MAC.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "When the price of a bag of rice rises from 15 000 to 18 000 FCFA, your money buys less. Inflation, the role of the central bank and the government's budget are the key ideas of this lesson."
+    },
+    {
+      "type": "explain",
+      "title": "Money and prices",
+      "md": "Money serves as a medium of exchange, a unit of account, a store of value and a standard of deferred payment. The quantity theory of money says MV = PT: if V (velocity) and T (output) are constant, the price level P is proportional to the money supply M.",
+      "simpler": "More money chasing the same goods raises prices."
+    },
+    {
+      "type": "explain",
+      "title": "Inflation and policy",
+      "md": "Inflation is a sustained rise in the general price level. **Demand-pull**: total demand exceeds supply. **Cost-push**: rising costs (wages, imported inputs). Monetary policy (central bank: interest rates, reserve requirements, money supply) and fiscal policy (government: spending and taxes) are used to stabilise the economy.",
+      "simpler": "Cool a hot economy by making money dearer and spending lower."
+    },
+    {
+      "type": "definition",
+      "term": "Inflation rate",
+      "md": "The percentage change in a price index over a period."
+    },
+    {
+      "type": "definition",
+      "term": "Real value",
+      "md": "A nominal value adjusted for price changes."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Policy direction",
+      "md": "Contractionary policy (higher interest rates, higher taxes, lower spending) reduces demand and inflation. Expansionary policy does the reverse to fight unemployment."
+    },
+    {
+      "type": "formula",
+      "label": "Price index",
+      "expr": "Index = (cost of basket now / cost in base year) × 100"
+    },
+    {
+      "type": "formula",
+      "label": "Inflation",
+      "expr": "(Index₂ − Index₁)/Index₁ × 100"
+    },
+    {
+      "type": "formula",
+      "label": "Quantity theory",
+      "expr": "MV = PT"
+    },
+    {
+      "type": "formula",
+      "label": "Money multiplier",
+      "expr": "1 / reserve ratio"
+    },
+    {
+      "type": "method",
+      "title": "Calculating inflation and real change",
+      "steps": [
+        "Compute the index for each date.",
+        "Inflation = percentage change in the index.",
+        "Real change in wages ≈ nominal change − inflation.",
+        "For MV = PT, solve for the missing variable."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Price index",
+      "statement": "A basket costs 40 000 FCFA in the base year and 47 000 FCFA now. Find the index. If the index a year later is 126 and this year's is 120, find the inflation rate.",
+      "steps": [
+        "Index = 47 000/40 000 × 100 = 117.5.",
+        "Inflation = (126 − 120)/120 × 100."
+      ],
+      "result": "Index 117.5 ; inflation 5 %"
+    },
+    {
+      "type": "example",
+      "title": "Quantity theory",
+      "statement": "M = 500, V = 4, T = 1000. Find P. If M rises to 600, find the new P.",
+      "steps": [
+        "P = 500 × 4/1000 = 2.",
+        "P = 600 × 4/1000 = 2.4."
+      ],
+      "result": "P = 2, rising to 2.4 (+20 %)"
+    },
+    {
+      "type": "example",
+      "title": "Real wage",
+      "statement": "Nominal wages rise by 8 % while prices rise by 5 %. Find the approximate real change.",
+      "steps": [
+        "8 − 5 = 3 %.",
+        "Exactly: 1.08/1.05 − 1 = 2.9 %."
+      ],
+      "result": "About +3 %"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Demand-pull inflation is caused by:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "rising production costs",
+            "whyWrong": "That is cost-push."
+          },
+          {
+            "id": "b",
+            "label": "total demand exceeding available supply"
+          },
+          {
+            "id": "c",
+            "label": "falling money supply",
+            "whyWrong": "That would lower prices."
+          }
+        ],
+        "answer": "b",
+        "hint": "Too much demand.",
+        "steps": [
+          "Demand above supply pulls prices up."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: raising the central bank's interest rate is a contractionary policy.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Borrowing becomes costlier.",
+        "steps": [
+          "It reduces spending and inflation."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A price index rises from 150 to 159. Find the inflation rate in per cent.",
+        "answer": "6",
+        "hint": "Change ÷ original.",
+        "steps": [
+          "9/150 = 6 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "M = 800, V = 5, T = 2000. Find P.",
+        "answer": "2",
+        "hint": "P = MV/T.",
+        "steps": [
+          "4000/2000 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Wages rise by 8 % and inflation is 5 %. Find the approximate real wage change in per cent.",
+        "answer": "3",
+        "hint": "Subtract.",
+        "steps": [
+          "8 − 5 = 3 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The reserve ratio is 20 % and a bank receives a new deposit of 1000. Find the maximum total of new deposits in the banking system.",
+        "answer": "5000",
+        "hint": "Multiplier 1/0.2.",
+        "steps": [
+          "5 × 1000 = 5000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating a fall in the inflation rate as a fall in prices.",
+      "why": "Disinflation means prices still rise, but more slowly.",
+      "right": "Falling prices are deflation."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how an increase in the interest rate reduces inflation.",
+      "model": "Borrowing becomes more expensive and saving more attractive, so consumption and investment fall. Lower demand eases pressure on prices.",
+      "checklist": [
+        "I said borrowing is dearer",
+        "I said spending falls",
+        "I linked this to lower demand and prices"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Quantity theory",
+      "situation": "An economy has M = 2000 billion FCFA, V = 3 and T = 3000 (output units).",
+      "tasks": [
+        {
+          "prompt": "Find the price level P.",
+          "points": 1,
+          "hint": "MV = PT.",
+          "answer": "P = MV/T = 6000/3000 = 2."
+        },
+        {
+          "prompt": "M rises by 10 % with V and T constant. Find the new P.",
+          "points": 2,
+          "hint": "Substitute.",
+          "answer": "P = 2200 × 3/3000 = 2.2, which is 10 % higher."
+        },
+        {
+          "prompt": "Output also rises by 10 %. Find P and comment.",
+          "points": 3,
+          "hint": "T = 3300.",
+          "answer": "P = 6600/3300 = 2: no inflation. Money growth in line with output growth keeps prices stable."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Functions of money",
+          "back": "Medium of exchange, unit of account, store of value, deferred payment"
+        },
+        {
+          "front": "Quantity theory",
+          "back": "MV = PT"
+        },
+        {
+          "front": "Contractionary policy",
+          "back": "Higher rates or taxes, lower spending"
+        },
+        {
+          "front": "Real value",
+          "back": "Nominal adjusted for price changes"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Inflation is a sustained rise in the price level.",
+        "Causes: demand-pull and cost-push.",
+        "The money supply drives prices in the quantity theory.",
+        "Monetary and fiscal policies have opposite settings for fighting inflation and unemployment."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is NOT a function of money?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Medium of exchange",
+              "whyWrong": "It is a function."
+            },
+            {
+              "id": "b",
+              "label": "Source of production"
+            },
+            {
+              "id": "c",
+              "label": "Unit of account",
+              "whyWrong": "It is a function."
+            }
+          ],
+          "answer": "b",
+          "hint": "Think of what money does.",
+          "steps": [
+            "Money is not itself a factor of production."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A wage of 100 000 FCFA rises by 4 % while prices rise by 6 %. Find the approximate real change in per cent.",
+          "answer": "-2",
+          "hint": "Subtract.",
+          "steps": [
+            "4 − 6 = −2 %."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a lower rate of inflation means that prices are falling.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Disinflation versus deflation.",
+          "steps": [
+            "Prices rise more slowly."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "M = 600, V = 4, P = 2. Find T.",
+          "answer": "1200",
+          "hint": "T = MV/P.",
+          "steps": [
+            "2400/2 = 1200."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "The nominal interest rate is 6 % and inflation is 4 %. Find the approximate real interest rate in per cent.",
+          "answer": "2",
+          "hint": "Subtract.",
+          "steps": [
+            "6 − 4 = 2 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

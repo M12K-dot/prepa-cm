@@ -1,0 +1,410 @@
+{
+  "slug": "gce-a-math-statistics-regression-normal",
+  "locale": "en",
+  "topicCode": "GA.MATH.STATS_DATA",
+  "title": "Grouped data, regression and the normal distribution",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Statistics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Estimate the mean and standard deviation from grouped data",
+    "Fit a least-squares regression line and interpret the correlation coefficient",
+    "Calculate probabilities for a normal distribution by standardising"
+  ],
+  "competences": [
+    "Choose a suitable summary of a data set",
+    "Distinguish correlation from causation"
+  ],
+  "prerequisites": [
+    "GA.MATH.RANDOM_VAR"
+  ],
+  "syllabusRefs": [
+    "GCE-A.MATH.STA.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A school in Maroua compares study hours with test marks, and wants to know what share of pupils will pass. Statistics answers with a mean and spread, a line of best fit and the bell-shaped **normal distribution**."
+    },
+    {
+      "type": "explain",
+      "title": "Grouped data and regression",
+      "md": "For grouped data, use the **class midpoint** x as an estimate for each class. The regression line y = a + bx of y on x has gradient b = Sxy/Sxx and passes through the mean point (x̄, ȳ). The correlation coefficient r lies between −1 and 1.",
+      "simpler": "The line is the one that makes the squared vertical gaps as small as possible."
+    },
+    {
+      "type": "explain",
+      "title": "Normal distribution",
+      "md": "If X ~ N(μ, σ²), the standardised variable Z = (X − μ)/σ has mean 0 and standard deviation 1. Probabilities are read from tables of Φ(z) = P(Z ≤ z). The curve is symmetrical: Φ(−z) = 1 − Φ(z).",
+      "simpler": "Subtract the mean, divide by the spread, then use the table."
+    },
+    {
+      "type": "definition",
+      "term": "Variance",
+      "md": "σ² = Σfx²/Σf − x̄². The standard deviation σ is its square root."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Standard normal values",
+      "md": "Φ(1) = 0.8413, Φ(2) = 0.9772, Φ(1.645) = 0.95, Φ(0.5) = 0.6915. About 68 % of values lie within one σ of μ and about 95 % within two."
+    },
+    {
+      "type": "formula",
+      "label": "Mean of grouped data",
+      "expr": "x̄ = Σfx / Σf"
+    },
+    {
+      "type": "formula",
+      "label": "Regression line of y on x",
+      "expr": "y − ȳ = b(x − x̄), b = Sxy/Sxx"
+    },
+    {
+      "type": "formula",
+      "label": "Correlation coefficient",
+      "expr": "r = Sxy / √(Sxx Syy)"
+    },
+    {
+      "type": "formula",
+      "label": "Standardising",
+      "expr": "Z = (X − μ)/σ"
+    },
+    {
+      "type": "method",
+      "title": "Normal probability",
+      "steps": [
+        "Sketch the curve and shade the required area.",
+        "Standardise the boundary values.",
+        "Use Φ and the symmetry Φ(−z) = 1 − Φ(z).",
+        "For P(Z > z) take 1 − Φ(z); for an interval, subtract.",
+        "For an inverse problem, find z from the table, then x = μ + zσ."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Grouped data",
+      "statement": "Classes with midpoints 5, 15, 25, 35 have frequencies 4, 10, 16, 10. Find the mean and standard deviation.",
+      "steps": [
+        "Σf = 40, Σfx = 920, mean = 23.",
+        "Σfx² = 24 600.",
+        "σ² = 24 600/40 − 23² = 615 − 529 = 86."
+      ],
+      "result": "Mean 23, σ ≈ 9.27"
+    },
+    {
+      "type": "example",
+      "title": "Regression",
+      "statement": "x = 1, 2, 3, 4, 5 and y = 2, 4, 5, 4, 5. Find the regression line and r.",
+      "steps": [
+        "x̄ = 3, ȳ = 4, Sxx = 10, Sxy = 6, Syy = 6.",
+        "b = 0.6 and a = 4 − 1.8 = 2.2.",
+        "r = 6/√60."
+      ],
+      "result": "y = 2.2 + 0.6x ; r ≈ 0.775"
+    },
+    {
+      "type": "example",
+      "title": "Normal",
+      "statement": "Heights are N(170, 8²). Find P(X > 186) and P(162 < X < 178).",
+      "steps": [
+        "z = (186 − 170)/8 = 2, so 1 − 0.9772 = 0.0228.",
+        "z = ±1: 2(0.8413) − 1 = 0.6826."
+      ],
+      "result": "0.0228 and 0.6826"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A correlation coefficient of −0.9 shows:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a weak positive relationship",
+            "whyWrong": "The sign is negative and the size is large."
+          },
+          {
+            "id": "b",
+            "label": "a strong negative relationship"
+          },
+          {
+            "id": "c",
+            "label": "that x causes a fall in y",
+            "whyWrong": "Correlation alone does not prove causation."
+          }
+        ],
+        "answer": "b",
+        "hint": "Look at sign and size.",
+        "steps": [
+          "Strong, and y tends to fall as x rises."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a strong correlation proves that one variable causes the other.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Think of a hidden third variable.",
+        "steps": [
+          "Correlation measures association only."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "X ~ N(50, 10²). Find the z-value for x = 65.",
+        "answer": "1.5",
+        "hint": "(x − μ)/σ.",
+        "steps": [
+          "15/10 = 1.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Use y = 2.2 + 0.6x to estimate y when x = 10.",
+        "answer": "8.2",
+        "hint": "Substitute.",
+        "steps": [
+          "2.2 + 6 = 8.2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Z is standard normal. Find P(Z < 0.5).",
+        "tolerance": 0.001,
+        "answer": "0.6915",
+        "hint": "Read the table.",
+        "steps": [
+          "Φ(0.5) = 0.6915."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "X ~ N(50, σ²) and P(X < 40) = 0.1587. Find σ.",
+        "answer": "10",
+        "hint": "Φ(−1) = 0.1587.",
+        "steps": [
+          "(40 − 50)/σ = −1, so σ = 10."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the class boundaries instead of midpoints for the mean.",
+      "why": "The midpoint represents the average position in the class.",
+      "right": "Use midpoints."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Forgetting to square-root the variance.",
+      "why": "σ and σ² have different units.",
+      "right": "σ = √variance; the normal distribution is written N(μ, σ²)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why standardising is useful.",
+      "model": "All normal distributions have the same shape. Subtracting μ and dividing by σ turns any of them into the standard normal, so one table is enough.",
+      "checklist": [
+        "I mentioned the common shape",
+        "I described subtract and divide",
+        "I said one table is enough"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Examination marks",
+      "situation": "Marks in a Lower Sixth test are N(52, 12²).",
+      "tasks": [
+        {
+          "prompt": "Find the probability that a pupil scores below 40.",
+          "points": 2,
+          "hint": "Standardise.",
+          "answer": "z = −1, so P = 1 − 0.8413 = 0.1587."
+        },
+        {
+          "prompt": "Find P(X > 64).",
+          "points": 1,
+          "hint": "Symmetry.",
+          "answer": "z = 1, so 0.1587."
+        },
+        {
+          "prompt": "Find the lowest mark of the top 10 %.",
+          "points": 3,
+          "hint": "Inverse normal.",
+          "answer": "z = 1.2816, so x = 52 + 12(1.2816) ≈ 67.4."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Grouped mean",
+          "back": "Σfx/Σf with midpoints"
+        },
+        {
+          "front": "Variance",
+          "back": "Σfx²/Σf − x̄²"
+        },
+        {
+          "front": "Regression gradient",
+          "back": "b = Sxy/Sxx"
+        },
+        {
+          "front": "Standardise",
+          "back": "Z = (X − μ)/σ"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Use class midpoints.",
+        "The regression line passes through (x̄, ȳ).",
+        "r measures linear association only.",
+        "Standardise, then use Φ.",
+        "Φ(−z) = 1 − Φ(z)."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The regression line of y on x always passes through:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "(0, 0)",
+              "whyWrong": "Not in general."
+            },
+            {
+              "id": "b",
+              "label": "(x̄, ȳ)"
+            },
+            {
+              "id": "c",
+              "label": "the first data point",
+              "whyWrong": "It is a fitted line, not an interpolation."
+            }
+          ],
+          "answer": "b",
+          "hint": "Look at y − ȳ = b(x − x̄).",
+          "steps": [
+            "It passes through the mean point."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Midpoints 10, 20, 30 have frequencies 2, 5, 3. Find the mean.",
+          "answer": "21",
+          "hint": "Σfx/Σf.",
+          "steps": [
+            "(20 + 100 + 90)/10 = 21."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a variance can be negative.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "It is a mean of squares.",
+          "steps": [
+            "Variance is never negative."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Z is standard normal. Find P(−1 < Z < 1).",
+          "tolerance": 0.001,
+          "answer": "0.6826",
+          "hint": "2Φ(1) − 1.",
+          "steps": [
+            "2(0.8413) − 1 = 0.6826."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Sxy = 48 and Sxx = 16. Find the regression gradient.",
+          "answer": "3",
+          "hint": "b = Sxy/Sxx.",
+          "steps": [
+            "48/16 = 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

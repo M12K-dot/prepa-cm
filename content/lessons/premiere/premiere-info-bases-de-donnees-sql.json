@@ -1,0 +1,439 @@
+{
+  "slug": "premiere-info-bases-de-donnees-sql",
+  "locale": "fr",
+  "topicCode": "FS.INFO.BDD",
+  "title": "Systèmes d'information et bases de données (reconstitué à vérifier)",
+  "subject": "INFO",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Informatique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir base de données, table, champ, enregistrement et clé primaire",
+    "Exprimer des requêtes SQL simples (SELECT, WHERE, INSERT, UPDATE, DELETE)",
+    "Relier deux tables par une clé étrangère"
+  ],
+  "competences": [
+    "Lire et écrire une requête SQL élémentaire"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.INFO.1"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une école garde la liste de ses élèves, leurs notes et leurs classes. Pour retrouver une information en quelques secondes, on utilise une base de données, et pour la questionner on emploie le langage SQL."
+    },
+    {
+      "type": "definition",
+      "term": "Base de données",
+      "md": "Une **base de données** est un ensemble organisé d'informations stockées et gérées par un **SGBD** (système de gestion de base de données). Elle est composée de **tables** : chaque **ligne** est un **enregistrement**, chaque **colonne** un **champ**."
+    },
+    {
+      "type": "explain",
+      "title": "Clés",
+      "md": "- **Clé primaire** : champ (ou ensemble de champs) qui **identifie de façon unique** chaque enregistrement (par exemple le matricule d'un élève).\n- **Clé étrangère** : champ d'une table qui reprend la clé primaire d'une autre table pour les **relier** (par exemple le numéro de classe dans la table Élèves)."
+    },
+    {
+      "type": "explain",
+      "title": "Le langage SQL",
+      "md": "- `SELECT champs FROM table` : lit les données.\n- `WHERE condition` : filtre.\n- `ORDER BY champ` : trie.\n- `INSERT INTO table VALUES (...)` : ajoute.\n- `UPDATE table SET champ = valeur WHERE ...` : modifie.\n- `DELETE FROM table WHERE ...` : supprime.\nFonctions : COUNT, SUM, AVG, MIN, MAX."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Bonnes pratiques",
+      "md": "Une table décrit **un seul type d'objet** ; on évite de **répéter** les mêmes informations (on utilise des clés étrangères). Toujours préciser **WHERE** dans UPDATE et DELETE, sinon toute la table est touchée. Les données sensibles doivent être protégées."
+    },
+    {
+      "type": "example",
+      "title": "Une requête",
+      "statement": "Table Eleves(matricule, nom, classe, note). Écris la requête qui liste les noms des élèves de la classe « 1reC ».",
+      "steps": [
+        "SELECT nom FROM Eleves WHERE classe = '1reC';"
+      ],
+      "result": "SELECT nom FROM Eleves WHERE classe = '1reC'."
+    },
+    {
+      "type": "example",
+      "title": "Moyenne",
+      "statement": "Quelle requête donne la moyenne des notes ?",
+      "steps": [
+        "SELECT AVG(note) FROM Eleves;"
+      ],
+      "result": "SELECT AVG(note) FROM Eleves."
+    },
+    {
+      "type": "method",
+      "title": "Écrire une requête SQL",
+      "steps": [
+        "Identifier la table et les champs.",
+        "Écrire SELECT ... FROM ...",
+        "Ajouter WHERE pour filtrer.",
+        "Relire : conditions, guillemets, point-virgule."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une ligne d'une table s'appelle :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Un enregistrement"
+          },
+          {
+            "id": "b",
+            "label": "Un champ",
+            "whyWrong": "Colonne."
+          },
+          {
+            "id": "c",
+            "label": "Une clé",
+            "whyWrong": "Identifiant."
+          }
+        ],
+        "answer": "a",
+        "hint": "Ligne.",
+        "steps": [
+          "Enregistrement."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la clé primaire identifie un enregistrement de façon unique.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Unicité.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle commande lit des données ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "DELETE",
+            "whyWrong": "Supprime."
+          },
+          {
+            "id": "b",
+            "label": "SELECT"
+          },
+          {
+            "id": "c",
+            "label": "INSERT",
+            "whyWrong": "Ajoute."
+          }
+        ],
+        "answer": "b",
+        "hint": "Lecture.",
+        "steps": [
+          "SELECT."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une table a 4 enregistrements de notes 10, 12, 14, 16 : AVG(note) ?",
+        "answer": "13",
+        "hint": "52/4.",
+        "steps": [
+          "13."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier WHERE dans un DELETE.",
+      "why": "Toutes les lignes seraient supprimées.",
+      "right": "Toujours filtrer avec WHERE."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Choisir le nom comme clé primaire.",
+      "why": "Deux élèves peuvent avoir le même nom.",
+      "right": "Utiliser un matricule unique."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Quel champ relie deux tables ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La clé primaire seule",
+            "whyWrong": "Elle identifie."
+          },
+          {
+            "id": "b",
+            "label": "Le titre",
+            "whyWrong": "Non."
+          },
+          {
+            "id": "c",
+            "label": "La clé étrangère"
+          }
+        ],
+        "answer": "c",
+        "hint": "Référence.",
+        "steps": [
+          "La clé étrangère."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Avec les notes 8, 10, 12, 14, 16, COUNT(*) WHERE note >= 12 ?",
+        "answer": "3",
+        "hint": "12, 14, 16.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à quoi sert une clé primaire.",
+      "model": "Elle donne à chaque enregistrement un identifiant unique, pour qu'on puisse le retrouver et le relier à d'autres tables sans ambiguïté, même si deux personnes ont le même nom.",
+      "checklist": [
+        "J'ai parlé d'identifiant unique",
+        "J'ai donné un exemple",
+        "J'ai parlé des liens entre tables"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La table des élèves",
+      "situation": "Table Eleves(matricule, nom, classe, note) : (E1, Ali, 1reC, 12), (E2, Bea, 1reC, 15), (E3, Cyr, 1reD, 9), (E4, Dia, 1reC, 10).",
+      "tasks": [
+        {
+          "prompt": "Que renvoie SELECT nom FROM Eleves WHERE note >= 12 ?",
+          "points": 2,
+          "answer": "**Ali et Bea**."
+        },
+        {
+          "prompt": "Que renvoie SELECT COUNT(*) FROM Eleves WHERE classe = '1reC' ?",
+          "points": 2,
+          "answer": "**3**."
+        },
+        {
+          "prompt": "Que renvoie SELECT AVG(note) FROM Eleves WHERE classe = '1reC' ?",
+          "points": 2,
+          "answer": "(12 + 15 + 10)/3 = **12,33**."
+        },
+        {
+          "prompt": "Quelle est la clé primaire ?",
+          "points": 1,
+          "answer": "**matricule**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Table : enregistrements (lignes) et champs (colonnes).",
+        "Clé primaire = unique ; clé étrangère = lien.",
+        "SELECT, WHERE, ORDER BY, INSERT, UPDATE, DELETE.",
+        "COUNT, SUM, AVG, MIN, MAX."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "SGBD",
+          "back": "Logiciel qui gère une base de données."
+        },
+        {
+          "front": "Clé primaire",
+          "back": "Identifie de façon unique un enregistrement."
+        },
+        {
+          "front": "SELECT",
+          "back": "Lit des données."
+        },
+        {
+          "front": "WHERE",
+          "back": "Filtre selon une condition."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une colonne d'une table s'appelle :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un champ"
+            },
+            {
+              "id": "b",
+              "label": "Un enregistrement",
+              "whyWrong": "Ligne."
+            },
+            {
+              "id": "c",
+              "label": "Une requête",
+              "whyWrong": "Question."
+            }
+          ],
+          "answer": "a",
+          "hint": "Colonne.",
+          "steps": [
+            "Un champ."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : UPDATE sans WHERE modifie toute la table.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Danger.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "AVG de 6, 8, 10 ?",
+          "answer": "8",
+          "hint": "24/3.",
+          "steps": [
+            "8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La commande qui ajoute un enregistrement est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "SELECT",
+              "whyWrong": "Lit."
+            },
+            {
+              "id": "b",
+              "label": "DELETE",
+              "whyWrong": "Supprime."
+            },
+            {
+              "id": "c",
+              "label": "INSERT"
+            }
+          ],
+          "answer": "c",
+          "hint": "Ajout.",
+          "steps": [
+            "INSERT."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une clé étrangère sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Trier",
+              "whyWrong": "ORDER BY."
+            },
+            {
+              "id": "b",
+              "label": "Relier deux tables"
+            },
+            {
+              "id": "c",
+              "label": "Supprimer",
+              "whyWrong": "DELETE."
+            }
+          ],
+          "answer": "b",
+          "hint": "Référence.",
+          "steps": [
+            "Relier deux tables."
+          ]
+        }
+      ]
+    }
+  ]
+}

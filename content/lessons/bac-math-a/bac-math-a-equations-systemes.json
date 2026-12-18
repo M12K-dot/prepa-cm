@@ -1,0 +1,514 @@
+{
+  "slug": "bac-math-a-equations-systemes",
+  "locale": "fr",
+  "topicCode": "MATH.EQUATIONS",
+  "title": "Équations, inéquations et systèmes : résoudre et mettre en équation",
+  "subject": "MATH",
+  "exams": [
+    "PROBATOIRE_A",
+    "BAC_A"
+  ],
+  "level": "Première et Terminale",
+  "series": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "ABI"
+  ],
+  "chapter": "Équations, inéquations et systèmes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Résoudre une équation et une inéquation du premier degré",
+    "Résoudre une équation du second degré à l'aide du discriminant",
+    "Résoudre un système de deux équations à deux inconnues",
+    "Mettre en équation un problème concret"
+  ],
+  "competences": [
+    "Traduire un énoncé de la vie courante (achats, tickets, terrain) en équation ou en système",
+    "Vérifier une solution en la remplaçant dans l'énoncé"
+  ],
+  "prerequisites": [
+    "MATH.CALC_LITT"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-A.EQ.1",
+    "BAC-MATH-A.EQ.2"
+  ],
+  "sources": [
+    "bac-math-a-digischool-bac-a-abi-2024"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché Mfoundi, une cliente paie 3 400 FCFA pour 2 kg de tomates et 3 kg d'oignons ; une autre paie 1 400 FCFA pour 1 kg de chaque. Quel est le prix d'un kilo de tomates ?\n\nRésoudre ce genre de question, c'est **mettre en équation** puis **résoudre**. Cette leçon regroupe les outils indispensables : premier degré, second degré et systèmes."
+    },
+    {
+      "type": "explain",
+      "title": "Équations et inéquations du premier degré",
+      "md": "Pour résoudre une équation du premier degré, on isole x en faisant **la même opération des deux côtés**.\n\n- 3x − 7 = 2x + 5 ⇔ 3x − 2x = 5 + 7 ⇔ x = 12.\n\nPour une **inéquation**, c'est pareil, avec une règle en plus : si on multiplie ou divise par un nombre **négatif**, on **change le sens** de l'inégalité.\n\n- −2x + 6 > 0 ⇔ −2x > −6 ⇔ x < 3 (on a divisé par −2 : > devient <).",
+      "simpler": "Une équation, c'est une balance en équilibre : ce que tu fais d'un côté, tu le fais de l'autre. Pour une inéquation, attention : diviser par un nombre négatif retourne la balance.",
+      "more": "L'ensemble des solutions d'une inéquation s'écrit souvent sous forme d'intervalle : x < 3 donne S = ]−∞ ; 3[."
+    },
+    {
+      "type": "lab",
+      "title": "Deux droites, une solution",
+      "md": "Un système de deux équations = deux droites. La solution est leur point d'intersection. Change les coefficients et observe.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a (droite 1)",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "b (droite 1)",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 1
+        },
+        {
+          "name": "c",
+          "label": "c (droite 2)",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": -1
+        },
+        {
+          "name": "d",
+          "label": "d (droite 2)",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 3
+        }
+      ],
+      "plot": {
+        "xMin": -5,
+        "xMax": 5,
+        "yMin": -8,
+        "yMax": 8,
+        "xLabel": "x",
+        "yLabel": "y",
+        "curves": [
+          {
+            "expr": "a*x+b",
+            "label": "y = ax + b"
+          },
+          {
+            "expr": "c*x+d",
+            "label": "y = cx + d"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "x de l'intersection",
+          "expr": "(d-b)/(a-c)",
+          "digits": 2
+        }
+      ],
+      "caption": "Si a = c (droites parallèles), il n'y a pas d'intersection (affiché « — »)."
+    },
+    {
+      "type": "definition",
+      "term": "Discriminant",
+      "md": "Pour l'équation ax² + bx + c = 0 (a ≠ 0), le **discriminant** est Δ = b² − 4ac."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Solutions d'une équation du second degré",
+      "md": "- Si Δ > 0 : deux solutions x₁ = (−b − √Δ) / (2a) et x₂ = (−b + √Δ) / (2a).\n- Si Δ = 0 : une seule solution x₀ = −b / (2a).\n- Si Δ < 0 : aucune solution réelle."
+    },
+    {
+      "type": "formula",
+      "label": "Racines quand Δ > 0",
+      "expr": "x = (−b ± √Δ) / (2a),  avec Δ = b² − 4ac"
+    },
+    {
+      "type": "example",
+      "title": "Une équation du second degré",
+      "statement": "Résous x² − 5x + 6 = 0.",
+      "steps": [
+        "a = 1, b = −5, c = 6.",
+        "Δ = (−5)² − 4 × 1 × 6 = 25 − 24 = 1.",
+        "Δ > 0 : x₁ = (5 − 1) / 2 = 2 et x₂ = (5 + 1) / 2 = 3.",
+        "Vérification : 2² − 5 × 2 + 6 = 0 et 3² − 5 × 3 + 6 = 0."
+      ],
+      "result": "S = {2 ; 3}."
+    },
+    {
+      "type": "explain",
+      "title": "Systèmes de deux équations à deux inconnues",
+      "md": "Deux méthodes classiques :\n\n- **Substitution** : on exprime une inconnue en fonction de l'autre dans une équation, puis on remplace dans l'autre équation.\n- **Combinaison** : on multiplie les équations par des nombres bien choisis pour qu'en les additionnant ou en les soustrayant, une inconnue disparaisse.\n\nOn termine toujours par une **vérification** dans les deux équations.",
+      "simpler": "Avec deux inconnues, il faut deux informations. On se débrouille pour en faire disparaître une, on trouve l'autre, puis on revient chercher la première.",
+      "more": "Choisis la substitution quand une inconnue a le coefficient 1 (x + y = 1 400 donne directement x = 1 400 − y). Choisis la combinaison quand tous les coefficients sont différents de 1."
+    },
+    {
+      "type": "example",
+      "title": "Tomates et oignons au marché Mfoundi",
+      "statement": "2 kg de tomates et 3 kg d'oignons coûtent 3 400 FCFA ; 1 kg de tomates et 1 kg d'oignons coûtent 1 400 FCFA. Trouve le prix d'un kilo de chaque légume.",
+      "steps": [
+        "Soit t le prix d'un kilo de tomates et o celui d'un kilo d'oignons.",
+        "Système : 2t + 3o = 3 400 et t + o = 1 400.",
+        "De la 2e équation : t = 1 400 − o.",
+        "On remplace : 2(1 400 − o) + 3o = 3 400 ⇔ 2 800 + o = 3 400 ⇔ o = 600.",
+        "t = 1 400 − 600 = 800.",
+        "Vérification : 2 × 800 + 3 × 600 = 1 600 + 1 800 = 3 400."
+      ],
+      "result": "Le kilo de tomates coûte 800 FCFA et le kilo d'oignons 600 FCFA."
+    },
+    {
+      "type": "proof",
+      "title": "D'où vient la formule du discriminant (idée)",
+      "md": "Pour a = 1 : x² + bx + c = (x + b/2)² − b²/4 + c. L'équation devient (x + b/2)² = (b² − 4c) / 4 = Δ / 4. Un carré est toujours positif ou nul : si Δ < 0, pas de solution ; si Δ ≥ 0, x + b/2 = ± √Δ / 2, donc x = (−b ± √Δ) / 2."
+    },
+    {
+      "type": "method",
+      "title": "Mettre un problème en équation",
+      "steps": [
+        "Choisis les inconnues et écris clairement ce qu'elles représentent (avec l'unité).",
+        "Traduis chaque phrase de l'énoncé en égalité.",
+        "Résous l'équation ou le système.",
+        "Vérifie que la solution respecte l'énoncé (nombre positif, entier si on compte des personnes…).",
+        "Rédige une phrase de conclusion."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Un terrain à Mbalmayo",
+      "statement": "Un terrain rectangulaire a un périmètre de 100 m et une aire de 600 m². Trouve ses dimensions.",
+      "steps": [
+        "Soit L et l la longueur et la largeur : 2(L + l) = 100, donc L + l = 50, et L × l = 600.",
+        "l = 50 − L, donc L(50 − L) = 600 ⇔ L² − 50L + 600 = 0.",
+        "Δ = 2 500 − 2 400 = 100 ; √Δ = 10.",
+        "L = (50 + 10) / 2 = 30 ou L = (50 − 10) / 2 = 20.",
+        "Si L = 30, alors l = 20 (et inversement)."
+      ],
+      "result": "Le terrain mesure 30 m sur 20 m.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est le discriminant de 2x² + 3x − 2 = 0 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "−7",
+            "whyWrong": "Attention : −4ac = −4 × 2 × (−2) = +16."
+          },
+          {
+            "id": "b",
+            "label": "25"
+          },
+          {
+            "id": "c",
+            "label": "1",
+            "whyWrong": "Revois le calcul de −4ac."
+          }
+        ],
+        "answer": "b",
+        "hint": "Δ = b² − 4ac avec a = 2, b = 3, c = −2.",
+        "steps": [
+          "b² = 9.",
+          "−4ac = −4 × 2 × (−2) = 16.",
+          "Δ = 9 + 16 = 25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Résous 5x + 4 = 2x − 11. Donne x.",
+        "answer": "-5",
+        "hint": "Regroupe les x à gauche et les nombres à droite.",
+        "steps": [
+          "5x − 2x = −11 − 4.",
+          "3x = −15.",
+          "x = −5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "L'équation x² + 2x − 15 = 0 a deux solutions. Donne la solution positive.",
+        "answer": "3",
+        "hint": "Calcule Δ = b² − 4ac.",
+        "steps": [
+          "Δ = 4 + 60 = 64 ; √Δ = 8.",
+          "x₁ = (−2 − 8) / 2 = −5 et x₂ = (−2 + 8) / 2 = 3.",
+          "La solution positive est 3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "−2x > −6 donne x > 3.",
+      "why": "On a divisé les deux membres par −2, un nombre négatif : le sens de l'inégalité doit changer.",
+      "right": "−2x > −6 ⇔ x < 3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour x² − 5x + 6, écrire Δ = −5² − 24 = −49.",
+      "why": "Le carré porte sur b tout entier, signe compris : (−5)² = 25. Écrire −5² revient à calculer −25.",
+      "right": "Δ = (−5)² − 4 × 1 × 6 = 25 − 24 = 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Dans une salle de cinéma de Yaoundé, le ticket coûte 1 000 FCFA pour un adulte et 500 FCFA pour un enfant. Un groupe de 30 personnes a payé 21 000 FCFA. Il y avait [1] adultes et [2] enfants.",
+        "answer": "[\"12\",\"18\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "12"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "18"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "a + e = 30 et 1 000a + 500e = 21 000.",
+        "steps": [
+          "Divise la 2e équation par 500 : 2a + e = 42.",
+          "Soustrais a + e = 30 : a = 12.",
+          "e = 30 − 12 = 18.",
+          "Vérification : 12 × 1 000 + 18 × 500 = 12 000 + 9 000 = 21 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le produit de deux nombres entiers consécutifs positifs est 132. Quel est le plus petit des deux ?",
+        "answer": "11",
+        "hint": "Appelle n le plus petit : n(n + 1) = 132.",
+        "steps": [
+          "n² + n − 132 = 0.",
+          "Δ = 1 + 528 = 529 ; √Δ = 23.",
+          "n = (−1 + 23) / 2 = 11 ou n = (−1 − 23) / 2 = −12 (rejeté car négatif).",
+          "Vérification : 11 × 12 = 132."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si le discriminant d'une équation du second degré est négatif, l'équation n'a aucune solution réelle.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Peut-on prendre la racine carrée d'un nombre négatif ?",
+        "steps": [
+          "Si Δ < 0, √Δ n'existe pas dans les réels.",
+          "L'équation n'a donc pas de solution réelle."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Premier degré : on isole x en faisant la même opération des deux côtés.",
+        "Inéquation : multiplier ou diviser par un négatif change le sens.",
+        "Second degré : Δ = b² − 4ac ; deux, une ou aucune solution selon le signe de Δ.",
+        "Racines : (−b ± √Δ) / (2a).",
+        "Système : substitution ou combinaison, puis vérification.",
+        "Mise en équation : inconnues nommées, traduction, résolution, vérification, conclusion."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Discriminant de ax² + bx + c",
+          "back": "Δ = b² − 4ac"
+        },
+        {
+          "front": "Δ > 0",
+          "back": "Deux solutions (−b ± √Δ) / (2a)"
+        },
+        {
+          "front": "Δ = 0",
+          "back": "Une solution −b / (2a)"
+        },
+        {
+          "front": "Δ < 0",
+          "back": "Aucune solution réelle"
+        },
+        {
+          "front": "Diviser une inéquation par −2",
+          "back": "On change le sens de l'inégalité"
+        },
+        {
+          "front": "Méthode de substitution",
+          "back": "Exprimer une inconnue avec l'autre, puis remplacer dans l'autre équation"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Résous 4x − 8 = 0.",
+          "answer": "2",
+          "hint": "Ajoute 8, puis divise par 4.",
+          "steps": [
+            "4x = 8.",
+            "x = 2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel est l'ensemble des solutions de −3x + 9 ≤ 0 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "]−∞ ; 3]",
+              "whyWrong": "Tu as oublié de changer le sens en divisant par −3."
+            },
+            {
+              "id": "b",
+              "label": "[3 ; +∞["
+            },
+            {
+              "id": "c",
+              "label": "[−3 ; +∞[",
+              "whyWrong": "9 / 3 = 3, pas −3."
+            }
+          ],
+          "answer": "b",
+          "hint": "Isole x et attention au signe du coefficient.",
+          "steps": [
+            "−3x ≤ −9.",
+            "On divise par −3 : le sens change, x ≥ 3.",
+            "S = [3 ; +∞[."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "L'équation x² − 4x + 4 = 0 a une seule solution. Laquelle ?",
+          "answer": "2",
+          "hint": "Calcule Δ ; s'il est nul, la solution est −b / (2a).",
+          "steps": [
+            "Δ = 16 − 16 = 0.",
+            "x₀ = 4 / 2 = 2.",
+            "On peut aussi remarquer que x² − 4x + 4 = (x − 2)²."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque équation au nombre de ses solutions réelles.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "x² + x + 1 = 0"
+              },
+              {
+                "id": "2",
+                "label": "x² − 6x + 9 = 0"
+              },
+              {
+                "id": "3",
+                "label": "x² − 1 = 0"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Deux solutions"
+              },
+              {
+                "id": "b",
+                "label": "Aucune solution"
+              },
+              {
+                "id": "c",
+                "label": "Une seule solution"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Calcule Δ pour chacune.",
+          "steps": [
+            "x² + x + 1 : Δ = 1 − 4 = −3 < 0, aucune solution.",
+            "x² − 6x + 9 : Δ = 36 − 36 = 0, une solution (x = 3).",
+            "x² − 1 : Δ = 0 + 4 = 4 > 0, deux solutions (−1 et 1)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "À la librairie, 3 cahiers et 2 stylos coûtent 1 300 FCFA ; 2 cahiers et 5 stylos coûtent 1 600 FCFA. Quel est le prix d'un cahier, en FCFA ?",
+          "answer": "300",
+          "hint": "Méthode par combinaison : multiplie la 1re équation par 2 et la 2e par 3.",
+          "steps": [
+            "6c + 4s = 2 600 et 6c + 15s = 4 800.",
+            "En soustrayant : 11s = 2 200, donc s = 200.",
+            "3c + 400 = 1 300, donc c = 300.",
+            "Vérification : 2 × 300 + 5 × 200 = 600 + 1 000 = 1 600."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "slug": "seconde-math-systemes-lineaires-regionnement-plan",
+  "locale": "fr",
+  "topicCode": "FM.SYSTEMES_PL",
+  "title": "Systèmes linéaires à deux inconnues et régionnement du plan",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Activités numériques et algébriques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Résoudre un système de deux équations à deux inconnues",
+    "Mettre un problème en système",
+    "Représenter l'ensemble des solutions d'une inéquation ou d'un système d'inéquations"
+  ],
+  "competences": [
+    "Modéliser une situation par un système et interpréter la solution"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.MATH.ALG.4"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché de Mfoundi, Ngo achète 3 kg de tomates et 2 kg d'oignons pour 2 900 F. Mbarga achète 2 kg de tomates et 5 kg d'oignons pour 4 500 F. Quel est le prix du kilo de chaque produit ? Deux inconnues et deux équations : c'est un **système**."
+    },
+    {
+      "type": "definition",
+      "term": "Système linéaire",
+      "md": "Un **système de deux équations linéaires à deux inconnues** s'écrit { ax + by = c ; a′x + b′y = c′ }. **Résoudre** le système, c'est trouver tous les couples (x ; y) qui vérifient **les deux** équations à la fois."
+    },
+    {
+      "type": "explain",
+      "title": "Deux méthodes de résolution",
+      "md": "- **Substitution** : on isole une inconnue dans une équation, puis on la remplace dans l'autre.\n- **Combinaison** : on multiplie les équations par des nombres pour que les coefficients d'une inconnue soient opposés, puis on additionne.",
+      "simpler": "Substitution : on remplace. Combinaison : on fait disparaître."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Nombre de solutions",
+      "md": "Soit D = ab′ − a′b (le déterminant).\n\n- Si **D ≠ 0** : une **unique solution** x = (cb′ − c′b)/D et y = (ac′ − a′c)/D.\n- Si **D = 0** : aucune solution ou une infinité (les droites ax + by = c et a′x + b′y = c′ sont parallèles ou confondues)."
+    },
+    {
+      "type": "example",
+      "title": "Combinaison",
+      "statement": "Résous x + y = 10 et x − y = 4.",
+      "steps": [
+        "On additionne : 2x = 14, donc x = 7.",
+        "On reporte : y = 10 − 7 = 3.",
+        "Vérification : 7 − 3 = 4."
+      ],
+      "result": "S = {(7 ; 3)}."
+    },
+    {
+      "type": "example",
+      "title": "Substitution",
+      "statement": "Résous 2x + 3y = 12 et 4x − y = 10.",
+      "steps": [
+        "Deuxième équation : y = 4x − 10.",
+        "On remplace : 2x + 3(4x − 10) = 12, donc 14x = 42 et x = 3.",
+        "y = 4 × 3 − 10 = 2.",
+        "Vérification : 2 × 3 + 3 × 2 = 12."
+      ],
+      "result": "S = {(3 ; 2)}."
+    },
+    {
+      "type": "explain",
+      "title": "Inéquation à deux inconnues : un demi-plan",
+      "md": "La droite d'équation ax + by = c partage le plan en **deux demi-plans**. L'ensemble des points vérifiant ax + by ≤ c est l'un d'eux, bord compris.\n\nPour savoir lequel : on **teste un point** qui n'est pas sur la droite (l'origine O(0 ; 0) si elle n'est pas dessus) et on regarde si l'inégalité est vraie."
+    },
+    {
+      "type": "example",
+      "title": "Régionner le plan",
+      "statement": "Représente l'ensemble des points (x ; y) tels que x ≥ 0, y ≥ 0 et x + y ≤ 4.",
+      "steps": [
+        "La droite x + y = 4 passe par (4 ; 0) et (0 ; 4).",
+        "Test de O : 0 + 0 ≤ 4 est vrai : on garde le côté de l'origine.",
+        "Avec x ≥ 0 et y ≥ 0 : on obtient un triangle de sommets (0 ; 0), (4 ; 0), (0 ; 4)."
+      ],
+      "result": "Triangle plein de sommets O, (4 ; 0) et (0 ; 4), bords compris."
+    },
+    {
+      "type": "method",
+      "title": "Mettre un problème en système",
+      "steps": [
+        "Choisir les inconnues et préciser leurs unités.",
+        "Traduire chaque phrase par une équation.",
+        "Résoudre le système.",
+        "Vérifier dans l'énoncé et conclure par une phrase."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : (3 ; 2) est solution de 2x + 3y = 12 et 4x − y = 10.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Remplace x et y dans les deux équations.",
+        "steps": [
+          "6 + 6 = 12 et 12 − 2 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Que dit D = ab′ − a′b ≠ 0 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le système a une unique solution"
+          },
+          {
+            "id": "b",
+            "label": "Le système n'a pas de solution",
+            "whyWrong": "C'est plutôt le cas D = 0."
+          },
+          {
+            "id": "c",
+            "label": "Le système a une infinité de solutions",
+            "whyWrong": "Cela se produit seulement si D = 0 et les équations sont proportionnelles."
+          }
+        ],
+        "answer": "a",
+        "hint": "Droites non parallèles.",
+        "steps": [
+          "Les deux droites se coupent en un seul point."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résous x + 2y = 7 et x − y = 1. Donne y.",
+        "answer": "2",
+        "hint": "Soustrais les deux équations.",
+        "steps": [
+          "3y = 6, y = 2 (puis x = 3)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résous 3x + 2y = 16 et x = y + 2. Donne x.",
+        "answer": "4",
+        "hint": "Substitue x.",
+        "steps": [
+          "3(y + 2) + 2y = 16, 5y = 10, y = 2, x = 4."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner deux équations sans rendre les coefficients opposés.",
+      "why": "L'addition ne supprime aucune inconnue.",
+      "right": "Multiplier d'abord pour obtenir des coefficients opposés."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour 2x + y ≤ 4, choisir le demi-plan sans test.",
+      "why": "On risque de prendre le mauvais côté.",
+      "right": "Tester un point comme O(0 ; 0) : 0 ≤ 4 est vrai, on garde le côté de l'origine."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Résous 5x − 2y = 4 et 2x + 3y = 13. Donne x.",
+        "answer": "2",
+        "hint": "Combinaison : élimine y.",
+        "steps": [
+          "15x − 6y = 12 et 4x + 6y = 26 : 19x = 38, x = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le point (1 ; 2) vérifie-t-il 3x + y ≤ 6 ? Donne la valeur de 3x + y.",
+        "answer": "5",
+        "hint": "Calcule la valeur.",
+        "steps": [
+          "3 + 2 = 5 ≤ 6 : oui."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi un système de deux équations à deux inconnues peut n'avoir aucune solution.",
+      "model": "Chaque équation est une droite du plan. Les solutions sont les points communs aux deux droites. Si les droites sont parallèles et distinctes, elles n'ont aucun point commun : pas de solution. Si elles sont confondues, tous les points sont communs : une infinité de solutions.",
+      "checklist": [
+        "J'ai relié équation et droite",
+        "J'ai parlé des droites parallèles",
+        "J'ai évoqué le cas des droites confondues"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Au marché",
+      "situation": "Ngo achète 3 kg de tomates et 2 kg d'oignons pour 2 900 F. Mbarga achète 2 kg de tomates et 5 kg d'oignons pour 4 500 F. On note t le prix du kilo de tomates et o celui du kilo d'oignons, en francs.",
+      "tasks": [
+        {
+          "prompt": "Écris le système.",
+          "points": 1,
+          "answer": "**3t + 2o = 2 900** et **2t + 5o = 4 500**."
+        },
+        {
+          "prompt": "Résous-le.",
+          "points": 3,
+          "hint": "Cherche à éliminer t.",
+          "answer": "On multiplie la première par 2 et la seconde par 3 : 6t + 4o = 5 800 et 6t + 15o = 13 500. Soustraction : 11o = 7 700, **o = 700**. Puis 3t = 2 900 − 1 400 = 1 500, **t = 500**."
+        },
+        {
+          "prompt": "Quelle est la dépense pour 4 kg de tomates et 3 kg d'oignons ?",
+          "points": 1,
+          "answer": "4 × 500 + 3 × 700 = **4 100 F**."
+        },
+        {
+          "prompt": "Ngo dispose de 5 000 F. Le couple (x ; y) de kilos de tomates et d'oignons vérifie 500x + 700y ≤ 5 000. Le couple (4 ; 4) convient-il ?",
+          "points": 1,
+          "answer": "500 × 4 + 700 × 4 = 4 800 ≤ 5 000 : **oui**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Résoudre : substitution ou combinaison.",
+        "D = ab′ − a′b ≠ 0 : solution unique.",
+        "Chaque équation est une droite ; la solution est leur intersection.",
+        "ax + by ≤ c : un demi-plan, repéré par un point test.",
+        "Toujours vérifier la solution dans l'énoncé."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Déterminant d'un système",
+          "back": "D = ab′ − a′b."
+        },
+        {
+          "front": "Si D = 0",
+          "back": "Aucune solution ou une infinité."
+        },
+        {
+          "front": "Méthode de substitution",
+          "back": "Isoler une inconnue puis la remplacer."
+        },
+        {
+          "front": "Point test d'un demi-plan",
+          "back": "O(0 ; 0) si elle n'est pas sur la droite."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "x + y = 9 et x − y = 1. x = ?",
+          "answer": "5",
+          "hint": "Additionne.",
+          "steps": [
+            "2x = 10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "2x + y = 7 et x + y = 4. x = ?",
+          "answer": "3",
+          "hint": "Soustrais.",
+          "steps": [
+            "x = 3, y = 1."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le système x + y = 2 et 2x + 2y = 6 a :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Aucune solution"
+            },
+            {
+              "id": "b",
+              "label": "Une solution",
+              "whyWrong": "D = 0."
+            },
+            {
+              "id": "c",
+              "label": "Une infinité de solutions",
+              "whyWrong": "Les seconds membres ne sont pas proportionnels."
+            }
+          ],
+          "answer": "a",
+          "hint": "2x + 2y = 6 revient à x + y = 3.",
+          "steps": [
+            "x + y ne peut valoir à la fois 2 et 3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Deux nombres de somme 25 et de différence 7. Le plus grand ?",
+          "answer": "16",
+          "hint": "Système.",
+          "steps": [
+            "x = 16, y = 9."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "3x + 5y = 1 et 2x + 3y = 0. y = ?",
+          "answer": "2",
+          "hint": "Combinaison.",
+          "steps": [
+            "9x + 15y = 3 et 10x + 15y = 0 donnent x = −3 puis y = 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

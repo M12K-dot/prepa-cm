@@ -1,0 +1,465 @@
+{
+  "slug": "gce-a-philo-rules-of-inference-validity",
+  "locale": "en",
+  "topicCode": "GA.PHILO.INFERENCE",
+  "title": "Rules of inference and validity",
+  "subject": "PHILO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Logic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Distinguish validity, soundness and truth",
+    "Apply modus ponens, modus tollens and other rules of inference",
+    "Identify the fallacies of affirming the consequent and denying the antecedent"
+  ],
+  "competences": [
+    "Test an argument form with a truth table",
+    "Build a short proof"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.PHI.INF.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A good argument needs more than true statements; it needs a correct form. Logic studies which forms always lead from true premises to a true conclusion, and which only look convincing."
+    },
+    {
+      "type": "explain",
+      "title": "Validity and soundness",
+      "md": "An **argument** has premises and a conclusion. It is **valid** if it is impossible for the premises to be true and the conclusion false, whatever their actual truth. It is **sound** if it is valid and all premises are actually true. A valid argument can have a false conclusion if a premise is false: 'All fish can fly; a shark is a fish; therefore sharks fly' is valid but unsound. To test the **form** of a propositional argument, build a **truth table**: the form is invalid if one row makes every premise true and the conclusion false. A truth table with n variables has 2ⁿ rows.",
+      "simpler": "Valid means the form guarantees the conclusion; sound means valid with true premises."
+    },
+    {
+      "type": "explain",
+      "title": "Rules of inference and fallacies",
+      "md": "Valid forms: **modus ponens** (p ⇒ q; p; therefore q), **modus tollens** (p ⇒ q; ¬q; therefore ¬p), **hypothetical syllogism** (p ⇒ q; q ⇒ r; therefore p ⇒ r), **disjunctive syllogism** (p ∨ q; ¬p; therefore q), **simplification** (p ∧ q; therefore p), **conjunction** (p; q; therefore p ∧ q), **addition** (p; therefore p ∨ q) and **constructive dilemma**. Invalid forms (fallacies): **affirming the consequent** (p ⇒ q; q; therefore p) and **denying the antecedent** (p ⇒ q; ¬p; therefore ¬q). Example of the first: 'If it rains, the ground is wet; the ground is wet; so it rained' (invalid, as the ground may be wet for another reason).",
+      "simpler": "Learn the valid forms and the two classic fallacies."
+    },
+    {
+      "type": "definition",
+      "term": "Valid argument",
+      "md": "An argument whose conclusion must be true if its premises are true."
+    },
+    {
+      "type": "definition",
+      "term": "Sound argument",
+      "md": "A valid argument with all true premises."
+    },
+    {
+      "type": "definition",
+      "term": "Modus tollens",
+      "md": "From p ⇒ q and not q, infer not p."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Modus ponens",
+      "md": "From p ⇒ q and p, infer q."
+    },
+    {
+      "type": "method",
+      "title": "Testing an argument",
+      "steps": [
+        "Translate the argument into symbols.",
+        "Identify the form: ponens, tollens or another.",
+        "Compare it to a valid form or a known fallacy.",
+        "If unsure, build a truth table and look for a counterexample row.",
+        "Judge soundness by checking the premises."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Modus ponens",
+      "statement": "If a student studies, she passes. Amina studies. What follows?",
+      "steps": [
+        "p ⇒ q and p, so q."
+      ],
+      "result": "Amina passes"
+    },
+    {
+      "type": "example",
+      "title": "Modus tollens",
+      "statement": "If it is a mango tree, it bears fruit. This tree bears no fruit. What follows?",
+      "steps": [
+        "p ⇒ q and ¬q, so ¬p."
+      ],
+      "result": "It is not a mango tree"
+    },
+    {
+      "type": "example",
+      "title": "Fallacy",
+      "statement": "If a person lives in Douala, they live in Cameroon. John lives in Cameroon, so he lives in Douala. Is this valid?",
+      "steps": [
+        "The form is: p ⇒ q, q, therefore p.",
+        "This is affirming the consequent."
+      ],
+      "result": "Invalid; he may live elsewhere in Cameroon"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which form is valid?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "p ⇒ q; q; therefore p",
+            "whyWrong": "That is affirming the consequent."
+          },
+          {
+            "id": "b",
+            "label": "p ⇒ q; ¬q; therefore ¬p"
+          },
+          {
+            "id": "c",
+            "label": "p ⇒ q; ¬p; therefore ¬q",
+            "whyWrong": "That is denying the antecedent."
+          }
+        ],
+        "answer": "b",
+        "hint": "Modus tollens.",
+        "steps": [
+          "p ⇒ q; ¬q; ¬p."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a valid argument can have a false conclusion.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "If a premise is false.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many rows has the truth table of an argument with 3 variables?",
+        "answer": "8",
+        "hint": "2ⁿ.",
+        "steps": [
+          "2³ = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "'Either Paul is at school or at home; he is not at school.' What follows?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "He is at home"
+          },
+          {
+            "id": "b",
+            "label": "He is at school",
+            "whyWrong": "That contradicts the premise."
+          },
+          {
+            "id": "c",
+            "label": "Nothing follows",
+            "whyWrong": "A conclusion follows."
+          }
+        ],
+        "answer": "a",
+        "hint": "Disjunctive syllogism.",
+        "steps": [
+          "At home."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "'If the sun shines the match is played. The match was not played. So the sun did not shine.' This is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "modus tollens"
+          },
+          {
+            "id": "b",
+            "label": "modus ponens",
+            "whyWrong": "That affirms the antecedent."
+          },
+          {
+            "id": "c",
+            "label": "denying the antecedent",
+            "whyWrong": "That denies p."
+          }
+        ],
+        "answer": "a",
+        "hint": "Not q, so not p.",
+        "steps": [
+          "Modus tollens."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "An argument is sound when it is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "valid and has all true premises"
+          },
+          {
+            "id": "b",
+            "label": "valid only",
+            "whyWrong": "It also needs true premises."
+          },
+          {
+            "id": "c",
+            "label": "has a true conclusion only",
+            "whyWrong": "A true conclusion is not enough."
+          }
+        ],
+        "answer": "a",
+        "hint": "Valid plus true premises.",
+        "steps": [
+          "Valid with true premises."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating an argument with a true conclusion as valid.",
+      "why": "A conclusion can be true by luck; validity depends on the form, not on the truth of the conclusion.",
+      "right": "Test the form and look for counterexamples."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between valid and sound.",
+      "model": "A valid argument has a form in which true premises force a true conclusion. A sound argument is a valid one whose premises are actually true.",
+      "checklist": [
+        "I defined valid",
+        "I defined sound",
+        "I mentioned true premises"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Testing arguments",
+      "situation": "Argument A: If it floods, the road closes; the road closed; so it flooded.",
+      "tasks": [
+        {
+          "prompt": "Name the form.",
+          "points": 1,
+          "hint": "p ⇒ q, q, p.",
+          "answer": "Affirming the consequent."
+        },
+        {
+          "prompt": "Is it valid? Explain.",
+          "points": 2,
+          "hint": "Find a counterexample.",
+          "answer": "No; the road may close for another reason, such as an accident."
+        },
+        {
+          "prompt": "Correct it to a valid argument.",
+          "points": 1,
+          "hint": "Affirm the antecedent.",
+          "answer": "If it floods, the road closes; it flooded; so the road closed (modus ponens)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Modus ponens",
+          "back": "p ⇒ q; p; therefore q"
+        },
+        {
+          "front": "Modus tollens",
+          "back": "p ⇒ q; ¬q; therefore ¬p"
+        },
+        {
+          "front": "Affirming the consequent",
+          "back": "Invalid: p ⇒ q; q; therefore p"
+        },
+        {
+          "front": "Sound argument",
+          "back": "Valid with true premises"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Validity depends on form.",
+        "Soundness requires validity and true premises.",
+        "Modus ponens and tollens are valid; affirming the consequent and denying the antecedent are not.",
+        "Truth tables test argument forms."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is a fallacy?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Denying the antecedent"
+            },
+            {
+              "id": "b",
+              "label": "Modus ponens",
+              "whyWrong": "That is valid."
+            },
+            {
+              "id": "c",
+              "label": "Hypothetical syllogism",
+              "whyWrong": "That is valid."
+            }
+          ],
+          "answer": "a",
+          "hint": "p ⇒ q; ¬p; ¬q.",
+          "steps": [
+            "Denying the antecedent."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "How many rows are needed for a truth table with 4 variables?",
+          "answer": "16",
+          "hint": "2⁴.",
+          "steps": [
+            "16."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: 'p ∧ q, therefore p' is a valid form.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Simplification.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Hypothetical syllogism concludes:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "p ⇒ r from p ⇒ q and q ⇒ r"
+            },
+            {
+              "id": "b",
+              "label": "q from p",
+              "whyWrong": "That needs p ⇒ q."
+            },
+            {
+              "id": "c",
+              "label": "¬p from ¬q",
+              "whyWrong": "That needs p ⇒ q."
+            }
+          ],
+          "answer": "a",
+          "hint": "Chain of implications.",
+          "steps": [
+            "p ⇒ r."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A counterexample row shows that a form is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "invalid"
+            },
+            {
+              "id": "b",
+              "label": "valid",
+              "whyWrong": "A counterexample proves invalidity."
+            },
+            {
+              "id": "c",
+              "label": "sound",
+              "whyWrong": "Soundness involves true premises."
+            }
+          ],
+          "answer": "a",
+          "hint": "True premises, false conclusion.",
+          "steps": [
+            "Invalid."
+          ]
+        }
+      ]
+    }
+  ]
+}

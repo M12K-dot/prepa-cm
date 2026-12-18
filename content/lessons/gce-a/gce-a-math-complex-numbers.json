@@ -1,0 +1,491 @@
+{
+  "slug": "gce-a-math-complex-numbers",
+  "locale": "en",
+  "topicCode": "GA.MATH.COMPLEX",
+  "title": "Complex numbers: algebra, modulus, argument and polar form",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A"
+  ],
+  "level": "Upper Sixth",
+  "series": [],
+  "chapter": "Complex numbers",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Add, subtract, multiply and divide complex numbers in the form a + bi",
+    "Find the modulus and argument of a complex number and represent it on an Argand diagram",
+    "Write a complex number in polar form and solve quadratic equations with complex roots"
+  ],
+  "competences": [
+    "Use the conjugate to divide complex numbers",
+    "Choose the correct quadrant when calculating an argument"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PURE.5"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level",
+    "gce-a-775-further-maths-aims"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Electrical engineers who design the alternating-current network that supplies Douala and Bamenda describe a circuit's opposition to current by a single number such as Z = 3 + 4i ohms: a resistance of 3 Ω combined with a reactance of 4 Ω. That number is a **complex number**.\n\nComplex numbers began as a trick to solve equations like x² + 1 = 0, which have no real solution. Today they are an everyday tool in electricity, signal processing and mechanics. This lesson builds the algebra and geometry you need for the A Level paper."
+    },
+    {
+      "type": "explain",
+      "title": "The number i and the form a + bi",
+      "md": "We define a number **i** with i² = −1. A complex number is written z = a + bi, where a and b are real: a is the **real part**, Re(z), and b is the **imaginary part**, Im(z).\n\nCalculations follow the usual rules of algebra, replacing i² by −1 whenever it appears:\n- (3 + 2i) + (1 − 4i) = 4 − 2i\n- (3 + 2i)(1 − 4i) = 3 − 12i + 2i − 8i² = 3 − 10i + 8 = 11 − 10i\n\nThe **conjugate** of z = a + bi is z* = a − bi. The product z z* = a² + b² is always real.",
+      "simpler": "Treat i like a letter x in algebra, with one extra rule: every time you meet i², write −1 instead.",
+      "more": "To divide, multiply the top and bottom by the conjugate of the denominator. The denominator becomes a real number, and you can split the result into real and imaginary parts."
+    },
+    {
+      "type": "lab",
+      "title": "The complex number z = a + bi",
+      "md": "a is the real part, b the imaginary part. The modulus |z| is the distance from the origin in the Argand diagram.",
+      "params": [
+        {
+          "name": "a",
+          "label": "real part a",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "value": 3
+        },
+        {
+          "name": "b",
+          "label": "imaginary part b",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "value": 4
+        }
+      ],
+      "outputs": [
+        {
+          "label": "modulus |z| = sqrt(a^2 + b^2)",
+          "expr": "sqrt(a^2+b^2)",
+          "digits": 2
+        },
+        {
+          "label": "Re(z^2) = a^2 - b^2",
+          "expr": "a^2-b^2",
+          "digits": 2
+        },
+        {
+          "label": "Im(z^2) = 2ab",
+          "expr": "2*a*b",
+          "digits": 2
+        },
+        {
+          "label": "argument atan(b/a) (rad)",
+          "expr": "atan(b/a)",
+          "digits": 2
+        }
+      ],
+      "caption": "atan(b/a) gives the principal argument only when a > 0."
+    },
+    {
+      "type": "definition",
+      "term": "Modulus and argument",
+      "md": "For z = a + bi, drawn as the point (a, b) on an **Argand diagram**:\n- the **modulus** |z| = √(a² + b²) is its distance from the origin;\n- the **argument** arg z = θ is the angle from the positive real axis to the line joining O to z, with −π < θ ≤ π (principal argument)."
+    },
+    {
+      "type": "formula",
+      "label": "Polar (modulus-argument) form",
+      "expr": "z = r(cos θ + i sin θ), with r = |z|, θ = arg z",
+      "md": "Then a = r cos θ and b = r sin θ. Products: |z₁z₂| = |z₁| × |z₂| and arg(z₁z₂) = arg z₁ + arg z₂ (adjusted to lie in (−π, π])."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Complex roots of a real quadratic",
+      "md": "If az² + bz + c = 0 has real coefficients and b² − 4ac < 0, its two roots are complex **conjugates**: z = (−b ± i√(4ac − b²)) / (2a)."
+    },
+    {
+      "type": "explain",
+      "title": "Finding the argument without errors",
+      "md": "A calculator gives tan⁻¹(b/a) between −π/2 and π/2, which is correct only when z is in the first or fourth quadrant (a > 0). Always **sketch the point** first:\n- 1st quadrant (a > 0, b > 0): θ = tan⁻¹(b/a)\n- 2nd quadrant (a < 0, b > 0): θ = π − tan⁻¹(|b/a|)\n- 3rd quadrant (a < 0, b < 0): θ = −π + tan⁻¹(|b/a|)\n- 4th quadrant (a > 0, b < 0): θ = −tan⁻¹(|b/a|)",
+      "simpler": "Draw the point, find the acute angle α = tan⁻¹|b/a| with the real axis, then place it in the right quadrant.",
+      "more": "Points on the axes are special: arg(2i) = π/2, arg(−3) = π, arg(−5i) = −π/2."
+    },
+    {
+      "type": "method",
+      "title": "Converting a + bi to polar form",
+      "steps": [
+        "Plot the point (a, b) and note its quadrant.",
+        "Compute r = √(a² + b²).",
+        "Compute the acute angle α = tan⁻¹|b/a|.",
+        "Place θ in the correct quadrant, with −π < θ ≤ π.",
+        "Write z = r(cos θ + i sin θ)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Dividing complex numbers",
+      "statement": "Express (5 + 5i)/(1 + 2i) in the form a + bi.",
+      "steps": [
+        "Multiply top and bottom by the conjugate 1 − 2i.",
+        "Denominator: (1 + 2i)(1 − 2i) = 1 + 4 = 5.",
+        "Numerator: (5 + 5i)(1 − 2i) = 5 − 10i + 5i − 10i² = 5 − 5i + 10 = 15 − 5i.",
+        "Result: (15 − 5i)/5 = 3 − i."
+      ],
+      "result": "(5 + 5i)/(1 + 2i) = 3 − i."
+    },
+    {
+      "type": "example",
+      "title": "Polar form of 1 + i√3 and of −1 + i",
+      "statement": "Write z₁ = 1 + i√3 and z₂ = −1 + i in polar form.",
+      "steps": [
+        "z₁: r = √(1 + 3) = 2; first quadrant; θ = tan⁻¹(√3) = π/3. So z₁ = 2(cos π/3 + i sin π/3).",
+        "z₂: r = √(1 + 1) = √2; second quadrant (a < 0, b > 0); α = tan⁻¹(1) = π/4, so θ = π − π/4 = 3π/4.",
+        "So z₂ = √2(cos 3π/4 + i sin 3π/4)."
+      ],
+      "result": "z₁ = 2(cos π/3 + i sin π/3), z₂ = √2(cos 3π/4 + i sin 3π/4)."
+    },
+    {
+      "type": "example",
+      "title": "Impedance of a circuit",
+      "statement": "A circuit in a Douala workshop has impedance Z = 3 + 4i ohms. Find the size |Z| of the impedance and its phase angle arg Z in degrees.",
+      "steps": [
+        "|Z| = √(3² + 4²) = √25 = 5 Ω.",
+        "First quadrant: arg Z = tan⁻¹(4/3) ≈ 53.1°."
+      ],
+      "result": "|Z| = 5 Ω and the phase angle is about 53.1°.",
+      "extra": true
+    },
+    {
+      "type": "example",
+      "title": "A quadratic with complex roots",
+      "statement": "Solve z² − 4z + 13 = 0.",
+      "steps": [
+        "Discriminant: (−4)² − 4 × 1 × 13 = 16 − 52 = −36 < 0.",
+        "√(−36) = 6i.",
+        "z = (4 ± 6i)/2 = 2 ± 3i."
+      ],
+      "result": "z = 2 + 3i or z = 2 − 3i (a pair of conjugates)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is i³ equal to?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "−i"
+          },
+          {
+            "id": "b",
+            "label": "i",
+            "whyWrong": "i³ = i² × i = −1 × i, so the sign changes."
+          },
+          {
+            "id": "c",
+            "label": "−1",
+            "whyWrong": "−1 is i², not i³."
+          }
+        ],
+        "answer": "a",
+        "hint": "Write i³ = i² × i.",
+        "steps": [
+          "i³ = i² × i = (−1) × i = −i."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: the principal argument of z = −2 is π.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Plot −2 on the Argand diagram.",
+        "steps": [
+          "−2 lies on the negative real axis, so the angle from the positive real axis is π, which lies in (−π, π]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the modulus of z = 6 − 8i.",
+        "answer": "10",
+        "hint": "|z| = √(a² + b²).",
+        "steps": [
+          "|z| = √(36 + 64) = √100 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "(2 + i)(3 − i) = [1] + [2]i",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "7"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "1"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "answer": "[\"7\",\"1\"]",
+        "hint": "Expand, then replace i² by −1.",
+        "steps": [
+          "(2 + i)(3 − i) = 6 − 2i + 3i − i² = 6 + i + 1 = 7 + i."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "arg(−1 + i) = tan⁻¹(1/(−1)) = tan⁻¹(−1) = −π/4.",
+      "why": "The calculator value −π/4 corresponds to a point in the fourth quadrant. −1 + i is in the second quadrant (a < 0, b > 0), so the angle must be between π/2 and π.",
+      "right": "arg(−1 + i) = π − π/4 = 3π/4."
+    },
+    {
+      "type": "mistake",
+      "wrong": "|3 + 4i| = 3 + 4 = 7.",
+      "why": "The modulus is a distance on the Argand diagram, found by Pythagoras, not by adding the parts.",
+      "right": "|3 + 4i| = √(9 + 16) = 5."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find arg(−√3 − i) in radians, correct to 3 decimal places.",
+        "answer": "-2.618",
+        "tolerance": 0.01,
+        "hint": "Third quadrant: θ = −π + α with α = tan⁻¹(1/√3).",
+        "steps": [
+          "a = −√3 < 0 and b = −1 < 0: third quadrant.",
+          "α = tan⁻¹(1/√3) = π/6.",
+          "θ = −π + π/6 = −5π/6 ≈ −2.618."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Which are the roots of z² + 2z + 5 = 0?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "−1 ± 2i"
+          },
+          {
+            "id": "b",
+            "label": "1 ± 2i",
+            "whyWrong": "The sum of the roots is −b/a = −2, so the real part must be −1."
+          },
+          {
+            "id": "c",
+            "label": "−1 ± 4i",
+            "whyWrong": "√(−16) = 4i must still be divided by 2a = 2."
+          }
+        ],
+        "answer": "a",
+        "hint": "Discriminant: 4 − 20 = −16.",
+        "steps": [
+          "Δ = 2² − 4 × 5 = −16, √Δ = 4i.",
+          "z = (−2 ± 4i)/2 = −1 ± 2i."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "i² = −1; a complex number is z = a + bi with real part a and imaginary part b.",
+        "Conjugate z* = a − bi; z z* = a² + b² is real; divide by multiplying by the conjugate of the denominator.",
+        "Modulus |z| = √(a² + b²); argument θ measured from the positive real axis, −π < θ ≤ π.",
+        "Always sketch the point to put the argument in the correct quadrant.",
+        "Polar form z = r(cos θ + i sin θ); moduli multiply and arguments add.",
+        "A real quadratic with negative discriminant has a pair of conjugate complex roots."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "i²",
+          "back": "−1"
+        },
+        {
+          "front": "Conjugate of a + bi",
+          "back": "a − bi"
+        },
+        {
+          "front": "Modulus of a + bi",
+          "back": "√(a² + b²)"
+        },
+        {
+          "front": "Range of the principal argument",
+          "back": "−π < θ ≤ π"
+        },
+        {
+          "front": "Polar form",
+          "back": "z = r(cos θ + i sin θ)"
+        },
+        {
+          "front": "|z₁z₂| and arg(z₁z₂)",
+          "back": "|z₁||z₂| and arg z₁ + arg z₂"
+        },
+        {
+          "front": "arg(−1 + i)",
+          "back": "3π/4"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the real part of (4 − 3i) + (−1 + 5i).",
+          "answer": "3",
+          "hint": "Add the real parts together.",
+          "steps": [
+            "Real part: 4 + (−1) = 3 (the sum is 3 + 2i)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "What is the conjugate of 2 − 7i?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2 + 7i"
+            },
+            {
+              "id": "b",
+              "label": "−2 + 7i",
+              "whyWrong": "Only the sign of the imaginary part changes."
+            },
+            {
+              "id": "c",
+              "label": "−2 − 7i",
+              "whyWrong": "This is −z, not the conjugate."
+            }
+          ],
+          "answer": "a",
+          "hint": "Change the sign of the imaginary part only.",
+          "steps": [
+            "(2 − 7i)* = 2 + 7i."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the imaginary part of (1 + 3i)/(1 − i).",
+          "answer": "2",
+          "hint": "Multiply top and bottom by 1 + i.",
+          "steps": [
+            "Denominator: (1 − i)(1 + i) = 2.",
+            "Numerator: (1 + 3i)(1 + i) = 1 + i + 3i + 3i² = −2 + 4i.",
+            "Quotient: −1 + 2i, so the imaginary part is 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "z₁ = 3 + 4i and z₂ = 1 − i√3. Find |z₁z₂| without expanding the product.",
+          "answer": "10",
+          "hint": "|z₁z₂| = |z₁| × |z₂|.",
+          "steps": [
+            "|z₁| = 5 and |z₂| = √(1 + 3) = 2.",
+            "|z₁z₂| = 5 × 2 = 10."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each complex number with its principal argument.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "2i"
+              },
+              {
+                "id": "2",
+                "label": "−3"
+              },
+              {
+                "id": "3",
+                "label": "1 − i"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "π"
+              },
+              {
+                "id": "b",
+                "label": "−π/4"
+              },
+              {
+                "id": "c",
+                "label": "π/2"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+          "hint": "Plot each point on the Argand diagram.",
+          "steps": [
+            "2i is on the positive imaginary axis: π/2.",
+            "−3 is on the negative real axis: π.",
+            "1 − i is in the fourth quadrant with α = π/4: −π/4."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "slug": "bac-math-cde-fonction-exponentielle",
+  "locale": "fr",
+  "topicCode": "FM.EXP",
+  "title": "La fonction exponentielle",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Fonction exponentielle",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Utiliser les propriétés algébriques de l'exponentielle et son lien avec ln",
+    "Résoudre des équations et inéquations avec des exponentielles",
+    "Dériver e^u et utiliser les limites de référence dans une étude de fonction"
+  ],
+  "competences": [
+    "Poser X = eˣ pour se ramener à une équation du second degré",
+    "Étudier une fonction du type (ax + b)eˣ ou x e⁻ˣ"
+  ],
+  "prerequisites": [
+    "FM.LN",
+    "MATH.DERIVATION"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.EXP.1",
+    "BAC-MATH-CDE.EXP.2"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Du lait frais laissé hors du réfrigérateur dans la chaleur de Garoua : le nombre de bactéries y est modélisé par N(t) = 500 e^(0,7t), t en heures. Chaque heure, la population est multipliée par le même facteur e^0,7 ≈ 2. C'est une **croissance exponentielle**, la plus rapide des croissances usuelles.\n\nLa fonction exponentielle est la réciproque de ln. Tu vas apprendre à la manipuler, à résoudre des équations où l'inconnue est en exposant et à étudier des fonctions qui la contiennent."
+    },
+    {
+      "type": "explain",
+      "title": "L'exponentielle, réciproque de ln",
+      "md": "ln est une bijection de ]0 ; +∞[ sur ℝ. Sa réciproque est la **fonction exponentielle**, notée x ↦ eˣ (ou exp x), définie sur ℝ :\n\n- y = eˣ ⇔ x = ln y, avec y > 0 ;\n- **eˣ > 0 pour tout réel x** ;\n- e⁰ = 1 et e¹ = e ≈ 2,718 ;\n- ln(eˣ) = x pour tout réel x, et e^(ln x) = x pour tout x > 0 ;\n- (eˣ)' = eˣ : l'exponentielle est sa propre dérivée, donc strictement croissante.",
+      "simpler": "eˣ « défait » ce que fait ln, et inversement. Elle est toujours positive et monte de plus en plus vite.",
+      "more": "Les courbes de ln et de exp sont symétriques par rapport à la droite y = x, comme toute fonction et sa réciproque dans un repère orthonormé."
+    },
+    {
+      "type": "lab",
+      "title": "Fais varier f(x) = k·e^(ax)",
+      "caption": "a > 0 : la courbe monte ; a < 0 : elle descend vers 0 sans jamais l'atteindre. La courbe coupe toujours l'axe des ordonnées en k.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "value": 1
+        },
+        {
+          "name": "k",
+          "label": "k",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": -3,
+        "xMax": 3,
+        "yMin": -1,
+        "yMax": 10,
+        "curves": [
+          {
+            "expr": "k*exp(a*x)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "f(0)",
+          "expr": "k",
+          "digits": 2
+        },
+        {
+          "label": "f(1)",
+          "expr": "k*exp(a)",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Propriétés algébriques",
+      "md": "Pour tous réels a et b et tout entier n :\n\n- e^(a + b) = eᵃ × eᵇ\n- e^(−a) = 1 / eᵃ\n- e^(a − b) = eᵃ / eᵇ\n- (eᵃ)ⁿ = e^(na)\n\nEt comme exp est strictement croissante : eᵃ = eᵇ ⇔ a = b ; eᵃ < eᵇ ⇔ a < b."
+    },
+    {
+      "type": "explain",
+      "title": "Limites de référence et croissances comparées",
+      "md": "- lim (x→+∞) eˣ = +∞\n- lim (x→−∞) eˣ = 0 : l'axe des abscisses est asymptote horizontale en −∞\n- lim (x→+∞) eˣ / x = +∞\n- lim (x→−∞) x eˣ = 0\n- lim (x→0) (eˣ − 1) / x = 1\n\nRetiens : **l'exponentielle l'emporte sur x** (et sur toute puissance de x).",
+      "simpler": "Dans une course entre eˣ et x vers +∞, eˣ gagne toujours, et de très loin : e¹⁰ dépasse déjà 22 000."
+    },
+    {
+      "type": "formula",
+      "label": "Dérivée de e^u",
+      "expr": "(e^u)' = u' e^u",
+      "md": "Valable sur tout intervalle où u est dérivable. Exemple : (e^(−2x))' = −2 e^(−2x)."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre a e^(2x) + b eˣ + c = 0",
+      "steps": [
+        "Remarquer que e^(2x) = (eˣ)² et poser X = eˣ, avec X > 0.",
+        "Résoudre l'équation du second degré aX² + bX + c = 0.",
+        "Ne garder que les racines X strictement positives.",
+        "Revenir à x : eˣ = X ⇔ x = ln X."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Équation par changement d'inconnue",
+      "statement": "Résous dans ℝ : e^(2x) − 3eˣ + 2 = 0.",
+      "steps": [
+        "On pose X = eˣ > 0 : X² − 3X + 2 = 0.",
+        "Δ = 9 − 8 = 1, donc X = 1 ou X = 2, tous deux positifs.",
+        "eˣ = 1 ⇔ x = 0 ; eˣ = 2 ⇔ x = ln 2."
+      ],
+      "result": "S = {0 ; ln 2}."
+    },
+    {
+      "type": "example",
+      "title": "Étude de f(x) = x e^(−x)",
+      "statement": "Étudie les variations de f(x) = x e^(−x) sur ℝ et ses limites.",
+      "steps": [
+        "f'(x) = 1 × e^(−x) + x × (−e^(−x)) = (1 − x) e^(−x).",
+        "e^(−x) > 0 : f'(x) a le signe de 1 − x. f est croissante sur ]−∞ ; 1] et décroissante sur [1 ; +∞[.",
+        "Maximum : f(1) = e^(−1) = 1/e ≈ 0,368.",
+        "En +∞ : f(x) = x / eˣ, qui tend vers 0 (croissances comparées).",
+        "En −∞ : x tend vers −∞ et e^(−x) vers +∞, donc f(x) tend vers −∞."
+      ],
+      "result": "f croît jusqu'au maximum 1/e en x = 1, puis décroît vers 0 ; y = 0 est asymptote en +∞."
+    },
+    {
+      "type": "example",
+      "title": "Quand la contamination devient dangereuse",
+      "statement": "Avec N(t) = 500 e^(0,7t), au bout de combien d'heures le lait contient-il au moins 5 000 bactéries ?",
+      "steps": [
+        "500 e^(0,7t) ≥ 5 000 ⇔ e^(0,7t) ≥ 10.",
+        "ln est croissante : 0,7t ≥ ln 10.",
+        "t ≥ ln 10 / 0,7 ≈ 2,3026 / 0,7 ≈ 3,29."
+      ],
+      "result": "Au bout d'environ 3,3 heures (3 h 17 min environ).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Simplifie eˣ × e^(2x).",
+        "choices": [
+          {
+            "id": "a",
+            "label": "e^(2x²)",
+            "whyWrong": "On additionne les exposants, on ne les multiplie pas."
+          },
+          {
+            "id": "b",
+            "label": "e^(3x)"
+          },
+          {
+            "id": "c",
+            "label": "2e^(3x)",
+            "whyWrong": "Il n'apparaît aucun coefficient 2."
+          }
+        ],
+        "answer": "b",
+        "hint": "e^(a + b) = eᵃ × eᵇ.",
+        "steps": [
+          "eˣ × e^(2x) = e^(x + 2x) = e^(3x)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Résous e^(3x − 6) = 1.",
+        "answer": "2",
+        "hint": "1 = e⁰.",
+        "steps": [
+          "e^(3x − 6) = e⁰ ⇔ 3x − 6 = 0.",
+          "x = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Soit f(x) = e^(2x + 1). Calcule f'(0) et donne une valeur approchée à 10⁻³ près.",
+        "answer": "5.437",
+        "tolerance": 0.001,
+        "hint": "(e^u)' = u' e^u avec u(x) = 2x + 1.",
+        "steps": [
+          "f'(x) = 2 e^(2x + 1).",
+          "f'(0) = 2e ≈ 2 × 2,71828 ≈ 5,437."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Les solutions de e^(2x) − 5eˣ + 6 = 0, rangées dans l'ordre croissant, sont ln [1] et ln [2].",
+        "answer": "[\"2\",\"3\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Pose X = eˣ et résous X² − 5X + 6 = 0.",
+        "steps": [
+          "X² − 5X + 6 = (X − 2)(X − 3) = 0, donc X = 2 ou X = 3, tous deux positifs.",
+          "eˣ = 2 ⇔ x = ln 2 ; eˣ = 3 ⇔ x = ln 3.",
+          "ln 2 < ln 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Calcule lim (x→0) (e^(3x) − 1) / x.",
+        "answer": "3",
+        "hint": "Pose X = 3x et utilise lim (X→0) (e^X − 1)/X = 1.",
+        "steps": [
+          "(e^(3x) − 1)/x = 3 × (e^(3x) − 1)/(3x).",
+          "Quand x tend vers 0, X = 3x tend vers 0 et (e^X − 1)/X tend vers 1.",
+          "La limite vaut 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : il existe un réel x tel que eˣ = −1.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Quel est le signe de eˣ ?",
+        "steps": [
+          "eˣ > 0 pour tout réel x.",
+          "L'équation eˣ = −1 n'a donc aucune solution."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "e^(a + b) = eᵃ + eᵇ",
+      "why": "L'exponentielle transforme une somme d'exposants en produit. Avec a = b = 0 : e⁰ = 1 alors que e⁰ + e⁰ = 2.",
+      "right": "e^(a + b) = eᵃ × eᵇ"
+    },
+    {
+      "type": "mistake",
+      "wrong": "(e^(x²))' = e^(x²)",
+      "why": "Seule eˣ est sa propre dérivée. Pour e^u, il faut multiplier par u'.",
+      "right": "(e^(x²))' = 2x e^(x²)"
+    },
+    {
+      "type": "summary",
+      "points": [
+        "eˣ > 0 pour tout x ; e⁰ = 1 ; (eˣ)' = eˣ.",
+        "y = eˣ ⇔ x = ln y (y > 0) ; ln(eˣ) = x ; e^(ln x) = x pour x > 0.",
+        "e^(a + b) = eᵃeᵇ ; e^(−a) = 1/eᵃ ; (eᵃ)ⁿ = e^(na).",
+        "Limites : eˣ → +∞ en +∞, eˣ → 0 en −∞ ; eˣ/x → +∞ en +∞ ; x eˣ → 0 en −∞.",
+        "(e^u)' = u' e^u.",
+        "Pour a e^(2x) + b eˣ + c = 0 : poser X = eˣ > 0."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Signe de eˣ",
+          "back": "Toujours strictement positif."
+        },
+        {
+          "front": "e^(a + b)",
+          "back": "eᵃ × eᵇ"
+        },
+        {
+          "front": "Dérivée de e^u",
+          "back": "u' e^u"
+        },
+        {
+          "front": "lim (x→−∞) eˣ",
+          "back": "0"
+        },
+        {
+          "front": "lim (x→+∞) eˣ / x",
+          "back": "+∞"
+        },
+        {
+          "front": "lim (x→0) (eˣ − 1)/x",
+          "back": "1"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule e^(ln 7).",
+          "answer": "7",
+          "hint": "e^(ln x) = x pour x > 0.",
+          "steps": [
+            "exp et ln sont réciproques : e^(ln 7) = 7."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Que vaut lim (x→−∞) x eˣ ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "−∞",
+              "whyWrong": "eˣ tend vers 0 plus vite que x ne tend vers −∞."
+            },
+            {
+              "id": "b",
+              "label": "0"
+            },
+            {
+              "id": "c",
+              "label": "1",
+              "whyWrong": "Aucune raison d'obtenir 1 ici."
+            }
+          ],
+          "answer": "b",
+          "hint": "Croissances comparées en −∞.",
+          "steps": [
+            "C'est une limite de référence : lim (x→−∞) x eˣ = 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Résous e^(2x) = 9 et donne la solution à 10⁻³ près.",
+          "answer": "1.099",
+          "tolerance": 0.001,
+          "hint": "Applique ln : 2x = ln 9.",
+          "steps": [
+            "2x = ln 9 = 2 ln 3.",
+            "x = ln 3 ≈ 1,099."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Soit f(x) = (x − 1)eˣ. En quelle abscisse f atteint-elle son minimum ?",
+          "answer": "0",
+          "hint": "Calcule f'(x) et étudie son signe.",
+          "steps": [
+            "f'(x) = eˣ + (x − 1)eˣ = x eˣ.",
+            "eˣ > 0 : f'(x) a le signe de x.",
+            "f décroît sur ]−∞ ; 0] puis croît sur [0 ; +∞[ : minimum en x = 0, avec f(0) = −1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : pour tout réel x, eˣ ≥ x + 1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Étudie g(x) = eˣ − x − 1.",
+          "steps": [
+            "g'(x) = eˣ − 1, négatif pour x < 0 et positif pour x > 0.",
+            "g admet un minimum en 0 : g(0) = 1 − 0 − 1 = 0.",
+            "Donc g(x) ≥ 0, soit eˣ ≥ x + 1 pour tout x."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque fonction à sa dérivée.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "e^(−3x)"
+              },
+              {
+                "id": "2",
+                "label": "x eˣ"
+              },
+              {
+                "id": "3",
+                "label": "e^(x²)"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "(x + 1) eˣ"
+              },
+              {
+                "id": "b",
+                "label": "−3 e^(−3x)"
+              },
+              {
+                "id": "c",
+                "label": "2x e^(x²)"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"a\",\"3\":\"c\"}",
+          "hint": "(e^u)' = u' e^u et dérivée d'un produit.",
+          "steps": [
+            "(e^(−3x))' = −3 e^(−3x).",
+            "(x eˣ)' = eˣ + x eˣ = (x + 1)eˣ.",
+            "(e^(x²))' = 2x e^(x²)."
+          ]
+        }
+      ]
+    }
+  ]
+}

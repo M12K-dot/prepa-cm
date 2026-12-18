@@ -1,0 +1,446 @@
+{
+  "slug": "tech-amortissement-immobilisations",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.AMORT",
+  "title": "L'amortissement des immobilisations : plan linéaire, prorata et dégressif",
+  "subject": "COMPTA",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH"
+  ],
+  "level": "Première et Terminale CG",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Technique comptable : travaux d'inventaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Expliquer la notion d'amortissement et de valeur nette comptable",
+    "Construire un plan d'amortissement linéaire, avec prorata temporis la première année",
+    "Calculer les annuités d'un amortissement dégressif et enregistrer la dotation"
+  ],
+  "competences": [
+    "Établir le plan d'amortissement d'un véhicule ou d'un matériel",
+    "Passer l'écriture de dotation aux amortissements en fin d'exercice"
+  ],
+  "prerequisites": [
+    "TE.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TECH.CG.AMORT"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une société de transport de Douala achète un camion à 24 millions de FCFA. Ce camion servira plusieurs années, puis il sera usé. Faut-il compter toute la dépense dans les charges de l'année d'achat ? Non : le bénéfice de cette année serait écrasé et celui des années suivantes gonflé.\n\nLa comptabilité **répartit** le coût du bien sur sa durée d'utilisation : c'est l'**amortissement**. Chaque année, une part du coût, la **dotation**, devient une charge."
+    },
+    {
+      "type": "definition",
+      "term": "Amortissement",
+      "md": "L'**amortissement** est la constatation comptable de la dépréciation irréversible d'une immobilisation due à l'usage, au temps ou à l'obsolescence. Il concerne les immobilisations dont la durée d'utilisation est limitée (bâtiments, matériel, véhicules, mobilier). Les **terrains** ne s'amortissent pas en principe."
+    },
+    {
+      "type": "lab",
+      "title": "Amortissement linéaire",
+      "md": "Chaque année, on déduit la même annuité : (valeur d'origine − valeur résiduelle) / durée. Le taux linéaire vaut 100/n (%).",
+      "params": [
+        {
+          "name": "Vo",
+          "label": "valeur d'origine (FCFA)",
+          "min": 100000,
+          "max": 10000000,
+          "step": 100000,
+          "value": 1000000
+        },
+        {
+          "name": "Vr",
+          "label": "valeur résiduelle (FCFA)",
+          "min": 0,
+          "max": 5000000,
+          "step": 50000,
+          "value": 100000
+        },
+        {
+          "name": "n",
+          "label": "durée n (années)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 5
+        }
+      ],
+      "outputs": [
+        {
+          "label": "annuité = (Vo − Vr) / n",
+          "expr": "(Vo-Vr)/n",
+          "unit": "FCFA",
+          "digits": 0
+        },
+        {
+          "label": "taux linéaire = 100 / n",
+          "expr": "100/n",
+          "unit": "%",
+          "digits": 2
+        }
+      ],
+      "caption": "La base amortissable est Vo − Vr, répartie également sur n années."
+    },
+    {
+      "type": "explain",
+      "title": "Le vocabulaire du plan d'amortissement",
+      "md": "- **Valeur d'origine (VO)** : coût d'acquisition HT du bien (prix d'achat et frais accessoires).\n- **Durée d'utilisation n** : nombre d'années pendant lesquelles le bien sera utilisé.\n- **Annuité (ou dotation)** : part de la VO constatée en charge pour un exercice.\n- **Cumul des amortissements** : somme des annuités déjà passées.\n- **Valeur nette comptable (VNC)** = VO − cumul des amortissements.\n\nLe plan d'amortissement est un tableau : année, base, annuité, cumul, VNC de fin d'année.",
+      "simpler": "On découpe le prix du camion en parts égales (ou non) pour chaque année d'usage ; la VNC, c'est ce qu'il « vaut encore » dans les comptes."
+    },
+    {
+      "type": "formula",
+      "label": "Amortissement linéaire",
+      "expr": "taux = 100 / n (en %)   ;   annuité = VO × taux   ;   1re annuité = VO × taux × (mois d'utilisation / 12)",
+      "md": "Le prorata temporis s'applique l'année d'acquisition, à partir de la date de mise en service. Si la première annuité est réduite, une dernière annuité complète le reste au cours d'une année supplémentaire."
+    },
+    {
+      "type": "explain",
+      "title": "L'amortissement dégressif",
+      "md": "Certains biens perdent beaucoup de valeur au début (matériel informatique, machines). Le mode **dégressif** donne des annuités plus fortes les premières années.\n\n- Taux dégressif = taux linéaire × coefficient (le coefficient est fixé par la réglementation fiscale selon la durée ; à l'examen, il est donné dans l'énoncé).\n- Chaque annuité = **VNC du début d'année × taux dégressif**.\n- Dès que l'annuité linéaire calculée sur la VNC restante (VNC / nombre d'années restantes) devient **supérieure** à l'annuité dégressive, on passe au linéaire jusqu'à la fin.",
+      "more": "Le passage au linéaire garantit que le bien est totalement amorti à la fin de sa durée : sans lui, la VNC diminuerait sans jamais atteindre zéro."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Écriture de dotation (SYSCOHADA)",
+      "md": "En fin d'exercice (31 décembre), on enregistre :\n- **Débit 681** Dotations aux amortissements d'exploitation (par exemple 6813, immobilisations corporelles) ;\n- **Crédit 28** Amortissements (par exemple 2845, amortissements du matériel de transport).\n\nLe compte d'immobilisation (classe 2) reste à sa valeur d'origine : les amortissements sont cumulés à part, au crédit des comptes 28."
+    },
+    {
+      "type": "method",
+      "title": "Construire un plan d'amortissement linéaire",
+      "steps": [
+        "Calculer le taux : 100 / n.",
+        "Calculer l'annuité pleine : VO × taux.",
+        "Pour la première année, multiplier par (nombre de mois d'utilisation / 12).",
+        "Remplir le tableau année par année : cumul = cumul précédent + annuité ; VNC = VO − cumul.",
+        "Vérifier que la somme des annuités est égale à la VO (VNC finale nulle)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Plan linéaire d'un camion",
+      "statement": "Un transporteur de Douala achète un camion le 1er janvier N pour 24 000 000 FCFA HT. Durée d'utilisation : 5 ans, amortissement linéaire. Établis le plan d'amortissement.",
+      "steps": [
+        "Taux = 100 / 5 = 20 % ; annuité = 24 000 000 × 0,20 = 4 800 000 FCFA.",
+        "Fin N : cumul 4 800 000 ; VNC 19 200 000.",
+        "Fin N+1 : cumul 9 600 000 ; VNC 14 400 000.",
+        "Fin N+2 : cumul 14 400 000 ; VNC 9 600 000.",
+        "Fin N+3 : cumul 19 200 000 ; VNC 4 800 000.",
+        "Fin N+4 : cumul 24 000 000 ; VNC 0.",
+        "Écriture au 31/12/N : 6813 D 4 800 000 ; 2845 C 4 800 000."
+      ],
+      "result": "Annuité constante de 4 800 000 FCFA ; VNC nulle au bout de 5 ans."
+    },
+    {
+      "type": "example",
+      "title": "Prorata temporis : ordinateur mis en service le 1er avril",
+      "statement": "Un cabinet de Yaoundé met en service le 1er avril N un ordinateur de 1 200 000 FCFA HT, amortissable en linéaire sur 4 ans. Calcule la dotation de N et la VNC au 31 décembre N.",
+      "steps": [
+        "Taux = 100 / 4 = 25 % ; annuité pleine = 1 200 000 × 0,25 = 300 000 FCFA.",
+        "Du 1er avril au 31 décembre : 9 mois.",
+        "Dotation N = 300 000 × 9 / 12 = 225 000 FCFA.",
+        "VNC au 31/12/N = 1 200 000 − 225 000 = 975 000 FCFA.",
+        "Les années N+1 à N+3 reçoivent 300 000 chacune, et N+4 le reste : 3 mois, soit 75 000 FCFA."
+      ],
+      "result": "Dotation N = 225 000 FCFA ; VNC fin N = 975 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Plan dégressif avec passage au linéaire",
+      "statement": "Une machine de 10 000 000 FCFA, acquise le 1er janvier, est amortie en dégressif sur 5 ans avec un coefficient de 2 (donné par l'énoncé). Établis les annuités.",
+      "steps": [
+        "Taux linéaire 20 % ; taux dégressif = 20 % × 2 = 40 %.",
+        "Année 1 : 10 000 000 × 0,40 = 4 000 000 ; VNC 6 000 000.",
+        "Année 2 : 6 000 000 × 0,40 = 2 400 000 ; VNC 3 600 000.",
+        "Année 3 : dégressif 3 600 000 × 0,40 = 1 440 000 ; linéaire 3 600 000 / 3 = 1 200 000 ; on garde 1 440 000 ; VNC 2 160 000.",
+        "Année 4 : dégressif 2 160 000 × 0,40 = 864 000 ; linéaire 2 160 000 / 2 = 1 080 000 > 864 000 : on passe au linéaire.",
+        "Années 4 et 5 : 1 080 000 chacune ; VNC finale 0.",
+        "Contrôle : 4 000 000 + 2 400 000 + 1 440 000 + 1 080 000 + 1 080 000 = 10 000 000."
+      ],
+      "result": "Annuités : 4 000 000 ; 2 400 000 ; 1 440 000 ; 1 080 000 ; 1 080 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est le taux d'amortissement linéaire d'un bien utilisable 8 ans ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "8 %",
+            "whyWrong": "Le taux n'est pas égal à la durée : on calcule 100 / n."
+          },
+          {
+            "id": "b",
+            "label": "12,5 %"
+          },
+          {
+            "id": "c",
+            "label": "80 %",
+            "whyWrong": "Ce serait presque tout amortir en un an."
+          }
+        ],
+        "answer": "b",
+        "hint": "taux = 100 / n.",
+        "steps": [
+          "100 / 8 = 12,5 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un terrain acheté pour construire un entrepôt s'amortit sur 20 ans.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Un terrain s'use-t-il avec le temps ?",
+        "steps": [
+          "Un terrain n'a pas de durée d'utilisation limitée : en principe il ne s'amortit pas.",
+          "Seul le bâtiment construit dessus est amortissable."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un matériel de 6 000 000 FCFA est amorti en linéaire sur 5 ans. Calcule l'annuité, en FCFA.",
+        "answer": "1200000",
+        "hint": "annuité = VO / n.",
+        "steps": [
+          "6 000 000 × 20 % = 1 200 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un bâtiment de 8 000 000 FCFA est amorti en linéaire au taux de 10 % depuis le 1er janvier. Quelle est sa VNC, en FCFA, après 3 années complètes ?",
+        "answer": "5600000",
+        "hint": "VNC = VO − cumul des amortissements.",
+        "steps": [
+          "Annuité = 800 000 ; cumul sur 3 ans = 2 400 000.",
+          "VNC = 8 000 000 − 2 400 000 = 5 600 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un mobilier de 3 600 000 FCFA, amortissable en linéaire au taux de 20 %, est mis en service le 1er juillet N. Calcule la dotation de l'exercice N (clôture au 31 décembre), en FCFA.",
+        "answer": "360000",
+        "hint": "Compte les mois d'utilisation en N.",
+        "steps": [
+          "Annuité pleine = 3 600 000 × 0,20 = 720 000.",
+          "Du 1er juillet au 31 décembre : 6 mois.",
+          "Dotation N = 720 000 × 6 / 12 = 360 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un matériel de 5 000 000 FCFA est amorti en dégressif au taux de 30 %, à partir du 1er janvier. Calcule la deuxième annuité, en FCFA.",
+        "answer": "1050000",
+        "hint": "La deuxième annuité se calcule sur la VNC de fin de première année.",
+        "steps": [
+          "Année 1 : 5 000 000 × 0,30 = 1 500 000 ; VNC = 3 500 000.",
+          "Année 2 : 3 500 000 × 0,30 = 1 050 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "En dégressif, appliquer chaque année le taux dégressif à la valeur d'origine.",
+      "why": "Ce serait un amortissement linéaire déguisé, à un taux trop fort : le bien serait amorti plus vite que prévu et la VNC deviendrait négative.",
+      "right": "Appliquer le taux dégressif à la VNC du début de chaque année, puis passer au linéaire quand c'est plus avantageux."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Créditer directement le compte d'immobilisation (classe 2) du montant de la dotation.",
+      "why": "La valeur d'origine doit rester visible dans les comptes ; les amortissements sont suivis à part.",
+      "right": "Débit 681 (dotation) ; crédit 28 (amortissements). La VNC se lit en faisant VO − cumul du compte 28."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "L'amortissement répartit le coût d'une immobilisation sur sa durée d'utilisation.",
+        "Linéaire : taux = 100 / n ; annuité = VO × taux ; prorata temporis la 1re année.",
+        "VNC = VO − cumul des amortissements.",
+        "Dégressif : taux linéaire × coefficient appliqué à la VNC ; passage au linéaire quand il devient plus fort.",
+        "Écriture : débit 681 Dotations ; crédit 28 Amortissements."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Valeur nette comptable",
+          "back": "VO − cumul des amortissements"
+        },
+        {
+          "front": "Taux d'amortissement linéaire",
+          "back": "100 / n"
+        },
+        {
+          "front": "Annuité de la 1re année en linéaire",
+          "back": "VO × taux × mois d'utilisation / 12"
+        },
+        {
+          "front": "Base de l'annuité dégressive",
+          "back": "VNC du début de l'année"
+        },
+        {
+          "front": "Compte débité pour la dotation",
+          "back": "681 Dotations aux amortissements"
+        },
+        {
+          "front": "Compte crédité pour la dotation",
+          "back": "28 Amortissements (ex. 2845 pour le matériel de transport)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Quel est le taux linéaire, en %, d'un matériel informatique amorti sur 4 ans ?",
+          "answer": "25",
+          "hint": "100 / n.",
+          "steps": [
+            "100 / 4 = 25 %."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel compte est débité lors de l'enregistrement de la dotation aux amortissements d'un camion ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2845 Amortissements du matériel de transport",
+              "whyWrong": "Ce compte est crédité."
+            },
+            {
+              "id": "b",
+              "label": "6813 Dotations aux amortissements des immobilisations corporelles"
+            },
+            {
+              "id": "c",
+              "label": "245 Matériel de transport",
+              "whyWrong": "Le compte d'immobilisation n'est pas mouvementé par la dotation."
+            }
+          ],
+          "answer": "b",
+          "hint": "La dotation est une charge.",
+          "steps": [
+            "Dotation = charge : on débite 6813.",
+            "On crédite 2845."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un véhicule de 12 000 000 FCFA est amorti en linéaire sur 5 ans depuis le 1er janvier. Quel est le cumul des amortissements, en FCFA, après 2 ans ?",
+          "answer": "4800000",
+          "hint": "Annuité × nombre d'années.",
+          "steps": [
+            "Annuité = 12 000 000 × 20 % = 2 400 000.",
+            "Cumul sur 2 ans = 4 800 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un photocopieur de 2 400 000 FCFA, amorti en linéaire sur 4 ans, est mis en service le 1er octobre N. Calcule la dotation de N (clôture au 31 décembre), en FCFA.",
+          "answer": "150000",
+          "hint": "Il y a 3 mois d'utilisation en N.",
+          "steps": [
+            "Annuité pleine = 2 400 000 × 25 % = 600 000.",
+            "Dotation N = 600 000 × 3 / 12 = 150 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : sans valeur résiduelle, la somme de toutes les annuités d'un plan d'amortissement est égale à la valeur d'origine.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Quelle est la VNC à la fin du plan ?",
+          "steps": [
+            "À la fin du plan, VNC = 0, donc cumul des amortissements = VO."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une machine de 10 000 000 FCFA est amortie en dégressif au taux de 40 % (durée 5 ans). Quelle est sa VNC, en FCFA, à la fin de la deuxième année ?",
+          "answer": "3600000",
+          "hint": "Calcule les deux annuités successives sur la VNC.",
+          "steps": [
+            "Année 1 : 4 000 000 ; VNC 6 000 000.",
+            "Année 2 : 6 000 000 × 0,40 = 2 400 000 ; VNC 3 600 000 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}

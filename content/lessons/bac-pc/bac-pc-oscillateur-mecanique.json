@@ -1,0 +1,494 @@
+{
+  "slug": "bac-pc-oscillateur-mecanique",
+  "locale": "fr",
+  "topicCode": "FS.PHY.OSC_MECA",
+  "title": "Oscillateurs mécaniques : le pendule élastique",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Oscillateurs mécaniques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Établir l'équation différentielle du pendule élastique horizontal non amorti",
+    "Exprimer et calculer la pulsation propre, la période propre et la fréquence propre",
+    "Écrire l'équation horaire x(t) et exploiter la conservation de l'énergie mécanique"
+  ],
+  "competences": [
+    "Déterminer l'amplitude et la phase à l'origine à partir des conditions initiales",
+    "Relier énergie mécanique, amplitude et vitesse maximale"
+  ],
+  "prerequisites": [
+    "PHY.MECANIQUE",
+    "PHY.ENERGIE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.OSC_MECA"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les amortisseurs d'un taxi jaune qui passe sur les nids-de-poule de Douala, la balançoire d'une cour d'école, la corde d'une guitare au cabaret : tous ces systèmes **oscillent**, c'est-à-dire font des allers-retours autour d'une position d'équilibre.\n\nLe modèle le plus simple est le **pendule élastique** : un solide accroché à un ressort. Il permet de comprendre ce qu'est une période propre et pourquoi elle ne dépend pas de l'amplitude."
+    },
+    {
+      "type": "explain",
+      "title": "Le dispositif et la force de rappel",
+      "md": "Un solide de masse m, accroché à un ressort de raideur k, glisse sans frottement sur un banc horizontal. On repère la position de son centre d'inertie par l'abscisse x, avec x = 0 à l'équilibre (ressort ni tendu ni comprimé).\n\nQuand le solide est écarté de x, le ressort exerce une **force de rappel** T⃗ = −k x i⃗ : elle ramène toujours le solide vers l'équilibre. Le poids et la réaction du banc se compensent.",
+      "simpler": "Plus tu tires sur le ressort, plus il tire fort dans l'autre sens, et toujours vers le milieu."
+    },
+    {
+      "type": "lab",
+      "title": "Pendule élastique : x(t) = X·cos(2πt/T₀)",
+      "caption": "La période propre T₀ = 2π√(m/k) ne dépend pas de l'amplitude. Masse plus lourde : oscillations plus lentes.",
+      "params": [
+        {
+          "name": "m",
+          "label": "masse m",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "value": 0.5,
+          "unit": "kg"
+        },
+        {
+          "name": "k",
+          "label": "raideur k",
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "value": 20,
+          "unit": "N/m"
+        },
+        {
+          "name": "A",
+          "label": "amplitude X",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "value": 5,
+          "unit": "cm"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 4,
+        "yMin": -11,
+        "yMax": 11,
+        "curves": [
+          {
+            "expr": "A*cos(x/sqrt(m/k))"
+          }
+        ],
+        "xLabel": "t (s)",
+        "yLabel": "x (cm)"
+      },
+      "outputs": [
+        {
+          "label": "T₀",
+          "expr": "2*pi*sqrt(m/k)",
+          "digits": 3,
+          "unit": "s"
+        },
+        {
+          "label": "Fréquence",
+          "expr": "1/(2*pi*sqrt(m/k))",
+          "digits": 2,
+          "unit": "Hz"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Oscillateur harmonique",
+      "md": "Un système est un **oscillateur harmonique** si son abscisse x vérifie l'équation ẍ + ω0² x = 0, où ω0 est une constante positive appelée **pulsation propre**. Son mouvement est alors sinusoïdal."
+    },
+    {
+      "type": "proof",
+      "title": "Équation différentielle du pendule élastique",
+      "md": "Système : le solide ; référentiel terrestre galiléen. Forces : poids P⃗, réaction R⃗ (verticale, pas de frottement), tension T⃗ = −k x i⃗.\n\nTCI projeté sur l'axe horizontal : −k x = m ẍ, soit **ẍ + (k/m) x = 0**. On reconnaît un oscillateur harmonique de pulsation propre ω0 = √(k/m)."
+    },
+    {
+      "type": "formula",
+      "label": "Grandeurs propres",
+      "expr": "ω0 = √(k/m)   ;   T0 = 2π/ω0 = 2π √(m/k)   ;   N0 = 1/T0",
+      "md": "k en N/m, m en kg, ω0 en rad/s, T0 en s, N0 en hertz (Hz)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Solution de l'équation",
+      "md": "La solution générale est **x(t) = Xm cos(ω0 t + φ)**, où Xm > 0 est l'amplitude (en m) et φ la phase à l'origine (en rad). Xm et φ sont fixés par les conditions initiales ; ω0 ne dépend que de k et m : la période propre est **indépendante de l'amplitude** (isochronisme)."
+    },
+    {
+      "type": "explain",
+      "title": "Énergie du pendule élastique",
+      "md": "L'énergie mécanique est la somme de l'énergie cinétique du solide et de l'énergie potentielle élastique du ressort :\n\n- Ec = ½ m v²\n- Ep = ½ k x²\n- E = ½ m v² + ½ k x²\n\nSans frottement, E reste **constante**. Aux positions extrêmes (x = ±Xm), v = 0 et toute l'énergie est potentielle : E = ½ k Xm². Au passage par l'équilibre (x = 0), toute l'énergie est cinétique : E = ½ m Vm², avec Vm = ω0 Xm.",
+      "more": "Avec des frottements, E diminue au cours du temps : les oscillations sont amorties et l'amplitude décroît. C'est le rôle des amortisseurs d'une voiture."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 150'><line x1='20' y1='75' x2='250' y2='75' stroke='#475569'/><line x1='30' y1='140' x2='30' y2='10' stroke='#475569'/><path d='M30 25 C 55 25, 55 125, 80 125 S 105 25, 130 25 S 155 125, 180 125 S 205 25, 230 25' fill='none' stroke='#047857' stroke-width='2.5'/><line x1='30' y1='18' x2='130' y2='18' stroke='#d97706' stroke-width='1.5'/><text x='68' y='14' font-size='12' fill='#d97706'>T0</text><text x='8' y='29' font-size='12'>Xm</text><text x='2' y='129' font-size='12'>−Xm</text><text x='240' y='70' font-size='12'>t</text><text x='36' y='12' font-size='12'>x</text></svg>",
+      "alt": "Courbe sinusoïdale verte de x en fonction du temps, oscillant entre +Xm et −Xm ; la durée d'un motif complet est notée T0.",
+      "caption": "Enregistrement x(t) d'un pendule élastique non amorti, lâché depuis x = Xm."
+    },
+    {
+      "type": "method",
+      "title": "Écrire l'équation horaire x(t)",
+      "steps": [
+        "Calculer ω0 = √(k/m).",
+        "Écrire x(t) = Xm cos(ω0 t + φ) et v(t) = −Xm ω0 sin(ω0 t + φ).",
+        "Utiliser les conditions à t = 0 : x(0) = Xm cos φ et v(0) = −Xm ω0 sin φ.",
+        "En déduire Xm (> 0) et φ, en vérifiant les signes de cos φ et de sin φ."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Période et énergie d'un pendule élastique",
+      "statement": "Un solide de masse m = 200 g est accroché à un ressort de raideur k = 20 N/m. On l'écarte de 5,0 cm et on le lâche. Calcule ω0, T0, l'énergie mécanique et la vitesse maximale.",
+      "steps": [
+        "Conversion : m = 0,200 kg, Xm = 0,050 m.",
+        "ω0 = √(20 / 0,200) = √100 = 10 rad/s.",
+        "T0 = 2π / 10 ≈ 0,63 s ; N0 = 1 / 0,628 ≈ 1,6 Hz.",
+        "E = ½ k Xm² = ½ × 20 × 0,050² = 2,5 × 10⁻² J.",
+        "Vm = ω0 Xm = 10 × 0,050 = 0,50 m/s."
+      ],
+      "result": "ω0 = 10 rad/s ; T0 ≈ 0,63 s ; E = 2,5 × 10⁻² J ; Vm = 0,50 m/s."
+    },
+    {
+      "type": "example",
+      "title": "Équation horaire à partir des conditions initiales",
+      "statement": "Avec le même pendule (ω0 = 10 rad/s), le solide est lâché sans vitesse initiale depuis x0 = +3,0 cm à t = 0. Écris x(t).",
+      "steps": [
+        "v(0) = −Xm ω0 sin φ = 0 donc sin φ = 0 : φ = 0 ou φ = π.",
+        "x(0) = Xm cos φ = +0,030 m > 0, donc cos φ > 0 : φ = 0 et Xm = 0,030 m."
+      ],
+      "result": "x(t) = 3,0 × 10⁻² cos(10 t), x en m et t en s."
+    },
+    {
+      "type": "example",
+      "title": "Le pendule simple",
+      "statement": "Pour de petites oscillations, un pendule simple de longueur ℓ a pour période T0 = 2π √(ℓ/g). Calcule la période d'un pendule de 1,0 m (g = 9,8 m/s²).",
+      "steps": [
+        "T0 = 2π √(1,0 / 9,8) = 2π × 0,319 ≈ 2,0 s."
+      ],
+      "result": "T0 ≈ 2,0 s : un aller simple dure environ 1 s.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "De quoi dépend la période propre d'un pendule élastique non amorti ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "De la masse et de la raideur seulement"
+          },
+          {
+            "id": "b",
+            "label": "De l'amplitude des oscillations",
+            "whyWrong": "T0 = 2π√(m/k) ne contient pas Xm : c'est l'isochronisme."
+          },
+          {
+            "id": "c",
+            "label": "De la valeur de g",
+            "whyWrong": "Pour le pendule élastique horizontal, g n'intervient pas (c'est le pendule simple qui dépend de g)."
+          }
+        ],
+        "answer": "a",
+        "hint": "Regarde la formule T0 = 2π√(m/k).",
+        "steps": [
+          "T0 ne dépend que de m et de k."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si on multiplie la masse par 4 sans changer le ressort, la période propre double.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "T0 est proportionnelle à √m.",
+        "steps": [
+          "T0' = 2π√(4m/k) = 2 × 2π√(m/k) = 2 T0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule la pulsation propre, en rad/s, d'un pendule élastique de raideur 50 N/m et de masse 0,50 kg.",
+        "answer": "10",
+        "hint": "ω0 = √(k/m).",
+        "steps": [
+          "ω0 = √(50 / 0,50) = √100 = 10 rad/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un solide de 100 g est fixé à un ressort de raideur 40 N/m. Calcule la période propre en s (3 chiffres significatifs).",
+        "answer": "0.314",
+        "tolerance": 0.01,
+        "hint": "Convertis la masse en kg.",
+        "steps": [
+          "ω0 = √(40 / 0,100) = √400 = 20 rad/s.",
+          "T0 = 2π / 20 ≈ 0,314 s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un pendule élastique a une raideur de 80 N/m et oscille avec une amplitude de 5,0 cm. Calcule son énergie mécanique en J.",
+        "answer": "0.1",
+        "hint": "E = ½ k Xm², avec Xm en mètres.",
+        "steps": [
+          "E = ½ × 80 × (0,050)² = 40 × 0,0025 = 0,10 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un solide de 200 g fixé à un ressort a une énergie mécanique de 0,10 J (sans frottement). Quelle est sa vitesse, en m/s, quand il passe par la position d'équilibre ?",
+        "answer": "1",
+        "hint": "À l'équilibre, x = 0 : toute l'énergie est cinétique.",
+        "steps": [
+          "E = ½ m Vm², donc Vm = √(2E / m).",
+          "Vm = √(2 × 0,10 / 0,200) = √1,0 = 1,0 m/s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer T0 = 2π√(m/k) avec m en grammes.",
+      "why": "Les formules de physique s'appliquent avec les unités SI. Avec m = 200 au lieu de 0,200, la période est fausse d'un facteur √1000 ≈ 32.",
+      "right": "Convertir d'abord : 200 g = 0,200 kg ; 5,0 cm = 0,050 m."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre pulsation et fréquence : écrire N0 = ω0.",
+      "why": "La pulsation s'exprime en rad/s, la fréquence en Hz ; elles sont liées par ω0 = 2π N0.",
+      "right": "N0 = ω0 / (2π) = 1 / T0."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pendule élastique horizontal sans frottement : ẍ + (k/m) x = 0.",
+        "ω0 = √(k/m) ; T0 = 2π√(m/k) ; N0 = 1/T0.",
+        "x(t) = Xm cos(ω0 t + φ) ; Xm et φ viennent des conditions initiales.",
+        "E = ½ m v² + ½ k x² = ½ k Xm² = ½ m Vm², constante sans frottement.",
+        "La période propre ne dépend pas de l'amplitude."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Équation différentielle du pendule élastique",
+          "back": "ẍ + (k/m) x = 0"
+        },
+        {
+          "front": "Période propre du pendule élastique",
+          "back": "T0 = 2π √(m/k)"
+        },
+        {
+          "front": "Période propre du pendule simple (petites oscillations)",
+          "back": "T0 = 2π √(ℓ/g)"
+        },
+        {
+          "front": "Énergie mécanique d'un oscillateur harmonique",
+          "back": "E = ½ k Xm² = ½ m Vm²"
+        },
+        {
+          "front": "Vitesse maximale",
+          "back": "Vm = ω0 Xm, atteinte au passage par l'équilibre"
+        },
+        {
+          "front": "Isochronisme",
+          "back": "La période propre ne dépend pas de l'amplitude."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quelle est l'unité SI de la raideur k d'un ressort ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "N/m"
+            },
+            {
+              "id": "b",
+              "label": "N·m",
+              "whyWrong": "N·m est l'unité d'un moment ou d'un travail (J)."
+            },
+            {
+              "id": "c",
+              "label": "kg/s",
+              "whyWrong": "k relie une force (N) à un allongement (m)."
+            }
+          ],
+          "answer": "a",
+          "hint": "T = k × allongement.",
+          "steps": [
+            "k = T / Δℓ s'exprime en N/m."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un oscillateur a une période propre de 0,50 s. Quelle est sa fréquence propre en Hz ?",
+          "answer": "2",
+          "hint": "N0 = 1/T0.",
+          "steps": [
+            "N0 = 1 / 0,50 = 2,0 Hz."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un solide de 250 g accroché à un ressort oscille avec une période mesurée de 0,628 s. Calcule la raideur du ressort en N/m.",
+          "answer": "25",
+          "tolerance": 0.01,
+          "hint": "k = m ω0² avec ω0 = 2π/T0.",
+          "steps": [
+            "ω0 = 2π / 0,628 ≈ 10 rad/s.",
+            "k = 0,250 × 10² = 25 N/m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque grandeur à son unité.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Pulsation propre ω0"
+              },
+              {
+                "id": "2",
+                "label": "Période propre T0"
+              },
+              {
+                "id": "3",
+                "label": "Énergie mécanique E"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "joule (J)"
+              },
+              {
+                "id": "b",
+                "label": "radian par seconde (rad/s)"
+              },
+              {
+                "id": "c",
+                "label": "seconde (s)"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "ω0 = 2π/T0.",
+          "steps": [
+            "ω0 en rad/s.",
+            "T0 en s.",
+            "E en J."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : pour un pendule élastique sans frottement, l'énergie mécanique est la même aux positions extrêmes et à la position d'équilibre.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Que devient E sans frottement ?",
+          "steps": [
+            "Sans frottement, E se conserve : seule sa répartition entre Ec et Ep change."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Quelle longueur, en m, faut-il donner à un pendule simple pour que sa période soit de 2,0 s ? (g = 9,8 m/s², petites oscillations, 2 chiffres significatifs)",
+          "answer": "0.993",
+          "tolerance": 0.02,
+          "hint": "Isole ℓ dans T0 = 2π√(ℓ/g).",
+          "steps": [
+            "ℓ = g T0² / (4π²).",
+            "ℓ = 9,8 × 4,0 / 39,48 ≈ 0,99 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

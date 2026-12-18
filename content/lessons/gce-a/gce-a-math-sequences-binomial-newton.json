@@ -1,0 +1,411 @@
+{
+  "slug": "gce-a-math-sequences-binomial-newton",
+  "locale": "en",
+  "topicCode": "GA.MATH.SERIES_NUM",
+  "title": "Sequences, binomial expansion and numerical methods",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Pure Mathematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use the formulas for arithmetic and geometric progressions",
+    "Expand (1 + x)ⁿ for a positive integer n",
+    "Locate a root and improve it with the Newton–Raphson method"
+  ],
+  "competences": [
+    "Identify the type of sequence from two terms",
+    "Decide when a numerical estimate is accurate enough"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PURE.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A trader in Limbe saves a little more each month. How much will she have after two years? A sequence with a constant increase is an **arithmetic progression**. This lesson also covers constant multipliers, the binomial theorem and a fast method for solving equations that cannot be solved exactly."
+    },
+    {
+      "type": "explain",
+      "title": "Arithmetic and geometric progressions",
+      "md": "In an arithmetic progression (AP) each term is the previous one plus a **common difference** d. In a geometric progression (GP) each term is the previous one times a **common ratio** r. A GP has a finite sum to infinity only if |r| < 1.",
+      "simpler": "AP: add the same number each time. GP: multiply by the same number each time."
+    },
+    {
+      "type": "explain",
+      "title": "Binomial expansion and Newton–Raphson",
+      "md": "(1 + x)ⁿ expands with the binomial coefficients ⁿCᵣ. To solve f(x) = 0, first find an interval where f changes sign, then improve a guess x₀ with the tangent: x₁ = x₀ − f(x₀)/f′(x₀).",
+      "simpler": "Replace the curve by its tangent; the tangent meets the axis closer to the root."
+    },
+    {
+      "type": "definition",
+      "term": "Binomial coefficient",
+      "md": "ⁿCᵣ = n! / (r!(n − r)!), the number of ways to choose r objects from n."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Binomial theorem",
+      "md": "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ, for r = 0 to n. It has n + 1 terms."
+    },
+    {
+      "type": "formula",
+      "label": "AP: nth term and sum",
+      "expr": "uₙ = a + (n − 1)d ; Sₙ = (n/2)(2a + (n − 1)d)"
+    },
+    {
+      "type": "formula",
+      "label": "GP: nth term, sum and sum to infinity",
+      "expr": "uₙ = a rⁿ⁻¹ ; Sₙ = a(1 − rⁿ)/(1 − r) ; S∞ = a/(1 − r), |r| < 1"
+    },
+    {
+      "type": "formula",
+      "label": "Newton–Raphson",
+      "expr": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)"
+    },
+    {
+      "type": "method",
+      "title": "Newton–Raphson",
+      "steps": [
+        "Find f(a) and f(b) with opposite signs: a root lies between.",
+        "Differentiate to find f′(x).",
+        "Choose x₀ close to the root.",
+        "Apply the formula repeatedly.",
+        "Stop when two successive values agree to the accuracy required."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Savings plan",
+      "statement": "A sequence has first term 5 and common difference 3. Find the sum of the first 20 terms.",
+      "steps": [
+        "S₂₀ = (20/2)(2×5 + 19×3).",
+        "= 10 × 67."
+      ],
+      "result": "S₂₀ = 670"
+    },
+    {
+      "type": "example",
+      "title": "Geometric sum",
+      "statement": "A GP has first term 8 and ratio 0.5. Find S₅ and S∞.",
+      "steps": [
+        "S₅ = 8(1 − 1/32)/0.5 = 15.5.",
+        "S∞ = 8/(1 − 0.5) = 16."
+      ],
+      "result": "S₅ = 15.5 and S∞ = 16"
+    },
+    {
+      "type": "example",
+      "title": "Binomial",
+      "statement": "Expand (1 + 2x)⁵ up to x³.",
+      "steps": [
+        "Terms: 1 + ⁵C₁(2x) + ⁵C₂(2x)² + ⁵C₃(2x)³.",
+        "= 1 + 10x + 10×4x² + 10×8x³."
+      ],
+      "result": "1 + 10x + 40x² + 80x³ + …"
+    },
+    {
+      "type": "example",
+      "title": "Newton–Raphson",
+      "statement": "Take f(x) = x³ − x − 2 with x₀ = 1.5. Find x₁.",
+      "steps": [
+        "f(1.5) = −0.125 and f′(1.5) = 3(2.25) − 1 = 5.75.",
+        "x₁ = 1.5 + 0.125/5.75."
+      ],
+      "result": "x₁ ≈ 1.5217"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The nth term of an arithmetic progression is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a rⁿ⁻¹",
+            "whyWrong": "That is a geometric progression."
+          },
+          {
+            "id": "b",
+            "label": "a + (n − 1)d"
+          },
+          {
+            "id": "c",
+            "label": "a + nd",
+            "whyWrong": "The first term has no difference added."
+          }
+        ],
+        "answer": "b",
+        "hint": "The first term has zero differences.",
+        "steps": [
+          "uₙ = a + (n − 1)d."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a geometric series with ratio 1.5 has a sum to infinity.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Condition |r| < 1.",
+        "steps": [
+          "The terms grow, so the sum diverges."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An AP has a = 7 and d = −2. Find the 10th term.",
+        "answer": "-11",
+        "hint": "a + 9d.",
+        "steps": [
+          "7 − 18 = −11."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the sum to infinity of 12 + 4 + 4/3 + …",
+        "answer": "18",
+        "hint": "r = 1/3.",
+        "steps": [
+          "12/(1 − 1/3) = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the coefficient of x² in the expansion of (1 − 3x)⁶.",
+        "answer": "135",
+        "hint": "⁶C₂(−3)².",
+        "steps": [
+          "15 × 9 = 135."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A GP has third term 12 and sixth term 96. Find the sum of its first 8 terms.",
+        "answer": "765",
+        "hint": "Divide u₆ by u₃.",
+        "steps": [
+          "r³ = 8, r = 2, a = 3.",
+          "S₈ = 3(2⁸ − 1) = 765."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using Sₙ = (n/2)(a + nd).",
+      "why": "The last term is a + (n − 1)d, not a + nd.",
+      "right": "Sₙ = (n/2)(2a + (n − 1)d)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Starting Newton–Raphson where f′(x₀) is close to 0.",
+      "why": "The tangent is nearly horizontal and throws the estimate far away.",
+      "right": "Choose x₀ from a sign-change interval, away from stationary points."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how the Newton–Raphson formula comes from a tangent.",
+      "model": "The tangent at x₀ has slope f′(x₀) and passes through (x₀, f(x₀)). It meets the x-axis where 0 − f(x₀) = f′(x₀)(x − x₀), which gives x = x₀ − f(x₀)/f′(x₀).",
+      "checklist": [
+        "I wrote the tangent",
+        "I set y = 0",
+        "I solved for x"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Monthly savings",
+      "situation": "In month 1 Ama saves 5000 FCFA. Each month she saves 500 FCFA more than the month before.",
+      "tasks": [
+        {
+          "prompt": "How much does she save in total over 24 months?",
+          "points": 2,
+          "hint": "AP with a = 5000, d = 500.",
+          "answer": "S₂₄ = 12(10000 + 23×500) = 258 000 FCFA."
+        },
+        {
+          "prompt": "In which month does her saving first exceed 12 000 FCFA?",
+          "points": 2,
+          "hint": "Solve the inequality; month 15 gives exactly 12 000.",
+          "answer": "5000 + (n − 1)500 > 12000 gives n > 15, so month 16 (month 15 gives exactly 12 000 FCFA; month 16 gives 12 500 FCFA)."
+        },
+        {
+          "prompt": "After how many months does the total first reach 100 000 FCFA?",
+          "points": 3,
+          "hint": "Compare S₁₂ and S₁₃.",
+          "answer": "Sₙ = 250n² + 4750n ≥ 100 000 gives n ≥ 12.64, so n = 13 (S₁₃ = 104 000, S₁₂ = 93 000)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "AP sum",
+          "back": "Sₙ = (n/2)(2a + (n − 1)d)"
+        },
+        {
+          "front": "GP sum",
+          "back": "a(1 − rⁿ)/(1 − r)"
+        },
+        {
+          "front": "S∞",
+          "back": "a/(1 − r), |r| < 1"
+        },
+        {
+          "front": "Newton–Raphson",
+          "back": "x − f(x)/f′(x)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "AP adds d, GP multiplies by r.",
+        "S∞ exists only for |r| < 1.",
+        "(a + b)ⁿ has n + 1 terms with coefficients ⁿCᵣ.",
+        "Newton–Raphson uses the tangent.",
+        "Check a sign change before iterating."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "How many terms are there in the expansion of (1 + x)⁸?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "8",
+              "whyWrong": "There is one more term than the power."
+            },
+            {
+              "id": "b",
+              "label": "9"
+            },
+            {
+              "id": "c",
+              "label": "7",
+              "whyWrong": "Powers run from 0 to 8."
+            }
+          ],
+          "answer": "b",
+          "hint": "r = 0 to 8.",
+          "steps": [
+            "n + 1 = 9."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the sum of the integers from 1 to 100.",
+          "answer": "5050",
+          "hint": "AP with a = 1, d = 1.",
+          "steps": [
+            "(100/2)(1 + 100) = 5050."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the binomial expansion of (1 + x)ⁿ has n terms.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Count r = 0, 1, …, n.",
+          "steps": [
+            "It has n + 1 terms."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Use one Newton–Raphson step for f(x) = x² − 2 with x₀ = 1.5. Give x₁ to 4 decimal places.",
+          "tolerance": 0.0005,
+          "answer": "1.4167",
+          "hint": "f′ = 2x.",
+          "steps": [
+            "x₁ = 1.5 − 0.25/3 = 1.41667."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "The terms 1, 2, 4, 8, … are added. What is the smallest number of terms whose sum exceeds 1000?",
+          "answer": "10",
+          "hint": "Sₙ = 2ⁿ − 1.",
+          "steps": [
+            "2⁹ − 1 = 511 and 2¹⁰ − 1 = 1023."
+          ]
+        }
+      ]
+    }
+  ]
+}

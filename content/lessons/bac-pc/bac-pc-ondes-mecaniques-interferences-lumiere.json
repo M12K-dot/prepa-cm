@@ -1,0 +1,406 @@
+{
+  "slug": "bac-pc-ondes-mecaniques-interferences-lumiere",
+  "locale": "fr",
+  "topicCode": "FS.PHY.ONDES",
+  "title": "Ondes mécaniques, interférences et lumière",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Ondes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire une onde progressive et utiliser v = λ/T",
+    "Interpréter interférences et diffraction",
+    "Exploiter l'expérience des fentes d'Young"
+  ],
+  "competences": [
+    "Calculer une longueur d'onde ou un interfrange"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.ONDES"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une pierre jetée dans la rivière Sanaga crée des ronds qui s'écartent : c'est une **onde**. La lumière du soleil se comporte aussi comme une onde : elle se diffracte et produit des **interférences**, preuve de sa nature ondulatoire."
+    },
+    {
+      "type": "definition",
+      "term": "Onde progressive",
+      "md": "Propagation d'une perturbation **sans transport de matière**, avec transfert d'énergie. Elle est **transversale** (déformation ⟂ propagation : corde) ou **longitudinale** (déformation ∥ propagation : son)."
+    },
+    {
+      "type": "formula",
+      "label": "Célérité, période, longueur d'onde",
+      "expr": "v = d/Δt ; λ = v T = v/f",
+      "md": "T : période temporelle ; λ : période spatiale (distance parcourue en une période)."
+    },
+    {
+      "type": "explain",
+      "title": "Onde sinusoïdale",
+      "md": "En un point M à distance x de la source S : **y_M(t) = y_S(t − x/v)**, le même mouvement avec un retard τ = x/v. Deux points distants d'un multiple de λ vibrent **en phase** ; distants d'un nombre impair de λ/2, **en opposition de phase**.",
+      "simpler": "Chaque point reproduit le mouvement de la source avec un retard."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Interférences",
+      "md": "Deux ondes cohérentes (même fréquence, déphasage constant) se superposent. En un point M, avec δ = S₂M − S₁M (différence de marche) :\n\n- **δ = kλ** : interférences **constructives** (amplitude maximale) ;\n- **δ = (k + ½)λ** : interférences **destructives** (amplitude nulle ou minimale)."
+    },
+    {
+      "type": "explain",
+      "title": "Diffraction",
+      "md": "Une onde qui rencontre une ouverture ou un obstacle de dimension **a** comparable à λ s'étale. L'écart angulaire de la tache centrale est **θ ≈ λ/a** (radians, petit angle).",
+      "simpler": "Plus la fente est fine, plus l'onde s'étale.",
+      "more": "La lumière diffractée par une fente donne une tache centrale deux fois plus large que les taches secondaires."
+    },
+    {
+      "type": "formula",
+      "label": "Fentes d'Young",
+      "expr": "Interfrange : i = λ D / a",
+      "md": "a : distance entre les fentes ; D : distance fentes-écran. Franges brillantes en x = k i."
+    },
+    {
+      "type": "explain",
+      "title": "Lumière : onde et photons",
+      "md": "La lumière visible est une onde électromagnétique de longueur d'onde dans le vide **400 nm (violet) à 800 nm (rouge)**, célérité c = 3,0 × 10⁸ m/s dans le vide. Dans un milieu d'indice n, v = c/n et la fréquence ne change pas.",
+      "simpler": "La couleur d'une lumière dépend de sa fréquence, qui reste la même dans tous les milieux."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter les fentes d'Young",
+      "steps": [
+        "Repérer a, D et la longueur d'onde.",
+        "Mesurer la distance entre n franges consécutives, d'où i = distance/(n − 1).",
+        "Utiliser i = λD/a pour trouver λ ou a.",
+        "Vérifier que λ est cohérente avec le domaine visible.",
+        "Pour la lumière blanche, la frange centrale est blanche et les autres irisées."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Onde sur une corde",
+      "statement": "Une onde sinusoïdale de fréquence 20 Hz se propage à 10 m/s. Calcule λ et le retard d'un point situé à 2,5 m.",
+      "steps": [
+        "λ = v/f = 10/20 = 0,50 m.",
+        "τ = x/v = 2,5/10 = 0,25 s."
+      ],
+      "result": "λ = 0,50 m ; τ = 0,25 s (soit 5λ : même état vibratoire)."
+    },
+    {
+      "type": "example",
+      "title": "Fentes d'Young",
+      "statement": "a = 0,20 mm, D = 2,0 m, i = 6,0 mm. Calcule λ.",
+      "steps": [
+        "λ = i a / D.",
+        "λ = 6,0 × 10⁻³ × 0,20 × 10⁻³ / 2,0 = 6,0 × 10⁻⁷ m."
+      ],
+      "result": "λ = 600 nm (orange)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une onde progressive transporte :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "de l'énergie sans transport de matière"
+          },
+          {
+            "id": "b",
+            "label": "de la matière",
+            "whyWrong": "Les particules oscillent sur place."
+          },
+          {
+            "id": "c",
+            "label": "rien du tout",
+            "whyWrong": "Elle transporte de l'énergie."
+          }
+        ],
+        "answer": "a",
+        "hint": "Bouchon sur l'eau.",
+        "steps": [
+          "Énergie sans matière."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "f = 50 Hz, v = 340 m/s. λ en m ?",
+        "answer": "6.8",
+        "hint": "v/f.",
+        "steps": [
+          "340/50 = 6,8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "λ = 0,50 m, v = 2,0 m/s. T en s ?",
+        "answer": "0.25",
+        "hint": "λ/v.",
+        "steps": [
+          "0,25 s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Interfrange i = λD/a avec λ = 500 nm, D = 1,0 m, a = 0,50 mm. i en mm ?",
+        "answer": "1",
+        "hint": "Convertis en mètres.",
+        "steps": [
+          "5 × 10⁻⁷ × 1 / 5 × 10⁻⁴ = 10⁻³ m = 1 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "δ = 3λ/2 : en un point, deux ondes cohérentes donnent des interférences. Amplitude relative (0 = nulle, 1 = max) ?",
+        "answer": "0",
+        "hint": "δ = (k + ½)λ avec k = 1.",
+        "steps": [
+          "Destructives : 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : dans un milieu d'indice n > 1, la fréquence d'une lumière diminue.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "La fréquence est imposée par la source.",
+        "steps": [
+          "La fréquence reste la même, v et λ diminuent."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre λ et T",
+      "why": "λ est une longueur (m) et T un temps (s).",
+      "right": "λ = vT."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser a en mm sans convertir dans i = λD/a",
+      "why": "Le résultat est faux de plusieurs ordres de grandeur.",
+      "right": "Tout convertir en mètres."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi les interférences prouvent que la lumière est une onde.",
+      "model": "Seules des ondes peuvent s'additionner de façon à s'annuler : deux faisceaux lumineux peuvent donner de l'obscurité en certains points. Des particules classiques ne feraient que s'ajouter. Les franges alternées claires et sombres de l'expérience d'Young en sont la preuve.",
+      "checklist": [
+        "Superposition",
+        "Addition en phase ou opposition",
+        "Franges claires/sombres",
+        "Impossible avec des billes"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fentes d'Young avec un laser",
+      "situation": "Un laser de longueur d'onde λ éclaire deux fentes distantes de a = 0,30 mm. L'écran est à D = 3,0 m. Sur l'écran, 7 franges brillantes consécutives occupent 33,0 mm.",
+      "tasks": [
+        {
+          "prompt": "Calculer l'interfrange i.",
+          "points": 1,
+          "hint": "6 interfranges.",
+          "answer": "i = 33,0/6 = 5,5 mm."
+        },
+        {
+          "prompt": "Calculer λ.",
+          "points": 2,
+          "hint": "λ = ia/D.",
+          "answer": "λ = 5,5 × 10⁻³ × 3 × 10⁻⁴ / 3 = 5,5 × 10⁻⁷ m = 550 nm."
+        },
+        {
+          "prompt": "Quelle serait i avec un laser rouge de 650 nm ?",
+          "points": 1,
+          "hint": "i ∝ λ.",
+          "answer": "i ≈ 6,5 mm."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "v = λ/T = λf.",
+        "Onde sinusoïdale : y_M(t) = y_S(t − x/v).",
+        "Interférences : δ = kλ constructives, δ = (k + ½)λ destructives.",
+        "Diffraction : θ ≈ λ/a.",
+        "Fentes d'Young : i = λD/a.",
+        "Lumière visible : 400 à 800 nm, c = 3,0 × 10⁸ m/s dans le vide."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation entre v, λ, f",
+          "back": "v = λf"
+        },
+        {
+          "front": "Interférences constructives",
+          "back": "δ = kλ"
+        },
+        {
+          "front": "Interfrange d'Young",
+          "back": "i = λD/a"
+        },
+        {
+          "front": "Diffraction",
+          "back": "θ ≈ λ/a"
+        },
+        {
+          "front": "Domaine visible",
+          "back": "400 – 800 nm"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f = 440 Hz, v = 340 m/s. λ en cm ? (arrondi)",
+          "tolerance": 0.01,
+          "answer": "77",
+          "hint": "v/f.",
+          "steps": [
+            "0,773 m ≈ 77 cm."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "λ = 600 nm, D = 2 m, a = 0,4 mm. i en mm ?",
+          "answer": "3",
+          "hint": "λD/a.",
+          "steps": [
+            "6 × 10⁻⁷ × 2 / 4 × 10⁻⁴ = 3 × 10⁻³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Deux ondes arrivent en opposition de phase. L'interférence est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "destructive"
+            },
+            {
+              "id": "b",
+              "label": "constructive",
+              "whyWrong": "Il faudrait être en phase."
+            },
+            {
+              "id": "c",
+              "label": "impossible",
+              "whyWrong": "C'est un cas courant."
+            }
+          ],
+          "answer": "a",
+          "hint": "δ = (k + ½)λ.",
+          "steps": [
+            "Destructive."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Fente de largeur a = 0,10 mm éclairée par λ = 500 nm. Écart angulaire θ en rad ?",
+          "answer": "0.005",
+          "hint": "λ/a.",
+          "steps": [
+            "5 × 10⁻⁷/10⁻⁴ = 5 × 10⁻³ rad."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la lumière rouge a une longueur d'onde supérieure à celle de la lumière violette.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "800 nm contre 400 nm.",
+          "steps": [
+            "Oui."
+          ]
+        }
+      ]
+    }
+  ]
+}

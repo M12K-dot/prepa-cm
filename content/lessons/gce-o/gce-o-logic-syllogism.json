@@ -1,0 +1,281 @@
+{
+  "slug": "gce-o-logic-syllogism",
+  "locale": "en",
+  "topicCode": "GO.LOGIC.SYLLOGISM",
+  "title": "The categorical syllogism: structure and rules of validity",
+  "subject": "LOGIC",
+  "exams": ["GCE_O"],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Inference and argument",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Identify the major, minor and middle terms and the two premises of a categorical syllogism",
+    "State and apply the basic rules of validity",
+    "Judge whether a given syllogism is valid or invalid"
+  ],
+  "competences": [
+    "Separate validity (form) from truth (content) of an argument",
+    "Detect the common fallacies of the undistributed middle and illicit terms"
+  ],
+  "prerequisites": ["GO.LOGIC.PROPOSITIONS"],
+  "syllabusRefs": ["GCE-O.LOG.SYL.1"],
+  "sources": ["gce-o-camgceb-downloads", "gce-o-camgceb-ordinary-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "\"All teachers are patient; Mr. Bello is a teacher; therefore Mr. Bello is patient.\" This three-step reasoning is a **syllogism**. Logic asks a precise question: not *is it true?* but *does the conclusion follow?* A valid argument can even have a false conclusion if a premise is false — validity is about **form**, not facts.\n\nExaminers report that candidates confuse a true statement with a valid argument. This lesson keeps the two apart."
+    },
+    {
+      "type": "definition",
+      "term": "Categorical syllogism",
+      "md": "A **categorical syllogism** is an argument with exactly **three categorical propositions**: two **premises** and one **conclusion**, built from exactly **three terms**, each used twice."
+    },
+    {
+      "type": "explain",
+      "title": "The three terms and two premises",
+      "md": "In the standard form, the conclusion links a **subject** and a **predicate**:\n\n- The **major term (P)** is the predicate of the conclusion.\n- The **minor term (S)** is the subject of the conclusion.\n- The **middle term (M)** appears in both premises but **not** in the conclusion; it links the other two.\n\nThe **major premise** contains the major term; the **minor premise** contains the minor term.\n\nExample:\n- Major premise: All **men (M)** are **mortal (P)**.\n- Minor premise: Socrates **(S)** is a **man (M)**.\n- Conclusion: Socrates **(S)** is **mortal (P)**.",
+      "simpler": "The middle term is the bridge: it sits in both premises, does its job of connecting, then disappears from the conclusion."
+    },
+    {
+      "type": "explain",
+      "title": "The four categorical propositions (A, E, I, O)",
+      "md": "Each premise is one of four types, by **quantity** (universal/particular) and **quality** (affirmative/negative):\n\n- **A**: universal affirmative — *All S are P*.\n- **E**: universal negative — *No S are P*.\n- **I**: particular affirmative — *Some S are P*.\n- **O**: particular negative — *Some S are not P*.\n\nA term is **distributed** when the proposition refers to *all* members of that class. In A, the subject is distributed; in E, both terms; in I, neither; in O, the predicate.",
+      "more": "The vowels come from Latin: *AffIrmo* (I affirm → A, I) and *nEgO* (I deny → E, O)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Basic rules of a valid syllogism",
+      "md": "A categorical syllogism is **valid** only if:\n\n1. It has exactly **three terms** (no term used with two meanings).\n2. The **middle term is distributed at least once**.\n3. A term distributed in the **conclusion** must be distributed in its **premise**.\n4. **Two negative premises** give no valid conclusion.\n5. If one premise is negative, the conclusion must be negative (and vice versa).\n6. Two universal premises cannot give a particular conclusion only by adding existence (traditional rule).\n\nBreaking rule 2 is the **fallacy of the undistributed middle**; breaking rule 3 is an **illicit major/minor**."
+    },
+    {
+      "type": "example",
+      "title": "A valid syllogism",
+      "statement": "Test: All Cameroonians are Africans. All Bamileke are Cameroonians. Therefore all Bamileke are Africans.",
+      "steps": [
+        "Terms: P = Africans, S = Bamileke, M = Cameroonians.",
+        "Both premises are A (universal affirmative).",
+        "The middle term 'Cameroonians' is the subject of the first premise (an A proposition), so it is distributed — rule 2 satisfied.",
+        "No term is distributed in the conclusion that was not distributed in a premise — rule 3 satisfied.",
+        "No negative premises; conclusion affirmative — rules 4 and 5 satisfied."
+      ],
+      "result": "The argument is valid."
+    },
+    {
+      "type": "example",
+      "title": "The undistributed middle",
+      "statement": "Test: All dogs are animals. All cats are animals. Therefore all cats are dogs.",
+      "steps": [
+        "Terms: P = dogs, S = cats, M = animals.",
+        "The middle term 'animals' is the predicate of both A premises; the predicate of an A proposition is NOT distributed.",
+        "So the middle term is never distributed — rule 2 is broken.",
+        "The conclusion is also obviously false, which matches the invalidity."
+      ],
+      "result": "Invalid: the fallacy of the undistributed middle.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In a categorical syllogism, which term appears in both premises but not in the conclusion?",
+        "choices": [
+          { "id": "a", "label": "The middle term" },
+          { "id": "b", "label": "The major term", "whyWrong": "The major term is the predicate of the conclusion." },
+          { "id": "c", "label": "The minor term", "whyWrong": "The minor term is the subject of the conclusion." }
+        ],
+        "answer": "a",
+        "hint": "It is the bridge between the premises.",
+        "steps": ["The middle term links the premises and is absent from the conclusion."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a valid argument can have a false conclusion.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "v",
+        "hint": "Validity is about form, not facts.",
+        "steps": ["If a premise is false, a valid form can still lead to a false conclusion; validity only guarantees the conclusion follows IF the premises are true."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "\"No reptiles are warm-blooded.\" Which type of categorical proposition is this?",
+        "choices": [
+          { "id": "a", "label": "E (universal negative)" },
+          { "id": "b", "label": "A (universal affirmative)", "whyWrong": "'No... are...' is negative, not affirmative." },
+          { "id": "c", "label": "O (particular negative)", "whyWrong": "It speaks of all reptiles, so it is universal, not particular." }
+        ],
+        "answer": "a",
+        "hint": "'No S are P' is universal and negative.",
+        "steps": ["Universal + negative = E."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: an argument with two negative premises can still be valid.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "f",
+        "hint": "See rule 4.",
+        "steps": ["Two negative premises yield no valid conclusion (rule 4)."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"All footballers are fit; John is fit; therefore John is a footballer.\"",
+      "why": "The middle term 'fit' is the predicate of both affirmative premises and is never distributed. Being fit does not single out footballers, so the conclusion does not follow.",
+      "right": "This commits the fallacy of the undistributed middle: the argument is invalid, even though 'John is fit' may be true."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Match each categorical proposition to its type.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "All students are learners" },
+            { "id": "2", "label": "No birds are mammals" },
+            { "id": "3", "label": "Some workers are farmers" },
+            { "id": "4", "label": "Some drivers are not careful" }
+          ],
+          "right": [
+            { "id": "a", "label": "A" },
+            { "id": "b", "label": "E" },
+            { "id": "c", "label": "I" },
+            { "id": "d", "label": "O" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\",\"4\":\"d\"}",
+        "hint": "All=A, No=E, Some=I, Some...not=O.",
+        "steps": ["All → A; No → E; Some → I; Some...not → O."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A categorical syllogism has three propositions (two premises, one conclusion) and three terms.",
+        "Major term = predicate of conclusion; minor term = subject of conclusion; middle term = in both premises only.",
+        "Propositions: A (all are), E (none are), I (some are), O (some are not).",
+        "Validity depends on form: middle term distributed at least once; no illicit distribution; not two negatives.",
+        "Validity ≠ truth: a valid argument guarantees the conclusion only IF the premises are true."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "What are the three terms of a syllogism?", "back": "Major (predicate of conclusion), minor (subject of conclusion), middle (in both premises only)." },
+        { "front": "Name the four categorical propositions.", "back": "A = all S are P; E = no S are P; I = some S are P; O = some S are not P." },
+        { "front": "What is the fallacy of the undistributed middle?", "back": "The middle term is never distributed in either premise, so the premises do not connect." },
+        { "front": "Can two negative premises give a valid conclusion?", "back": "No — two negative premises yield no valid conclusion." },
+        { "front": "Does validity guarantee a true conclusion?", "back": "No. Validity guarantees the conclusion follows only if the premises are true." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The major term of a syllogism is:",
+          "choices": [
+            { "id": "a", "label": "the predicate of the conclusion" },
+            { "id": "b", "label": "the subject of the conclusion", "whyWrong": "That is the minor term." },
+            { "id": "c", "label": "the term in both premises only", "whyWrong": "That is the middle term." }
+          ],
+          "answer": "a",
+          "hint": "Major → predicate of the conclusion.",
+          "steps": ["By definition the major term is the predicate of the conclusion."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "\"Some teachers are writers\" is which type of proposition?",
+          "choices": [
+            { "id": "a", "label": "I (particular affirmative)" },
+            { "id": "b", "label": "A (universal affirmative)", "whyWrong": "'Some' makes it particular, not universal." },
+            { "id": "c", "label": "O (particular negative)", "whyWrong": "It is affirmative, not negative." }
+          ],
+          "answer": "a",
+          "hint": "Some + affirmative.",
+          "steps": ["Particular + affirmative = I."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: the syllogism \"All men are mortal; Socrates is a man; therefore Socrates is mortal\" is valid.",
+          "choices": [
+            { "id": "v", "label": "True" },
+            { "id": "f", "label": "False" }
+          ],
+          "answer": "v",
+          "hint": "Check the middle term 'man'.",
+          "steps": ["The middle term 'man' is distributed in the first (A) premise as its subject; all rules hold, so it is valid."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Why is \"All birds can fly; all eagles are birds; therefore all eagles can fly\" valid in form even though the first premise is doubtful?",
+          "choices": [
+            { "id": "a", "label": "Because validity depends only on the form, not on whether the premises are true" },
+            { "id": "b", "label": "Because the conclusion happens to be true", "whyWrong": "A true conclusion does not, by itself, make an argument valid." },
+            { "id": "c", "label": "Because all three propositions are affirmative", "whyWrong": "Affirmative propositions alone do not guarantee validity." }
+          ],
+          "answer": "a",
+          "hint": "Validity is structural.",
+          "steps": ["The form obeys the rules, so it is valid; soundness (true premises) is a separate question."]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 4,
+          "prompt": "Order the steps to test a syllogism for validity.",
+          "data": {
+            "items": [
+              { "id": "t", "label": "Identify the three terms (major, minor, middle)" },
+              { "id": "c", "label": "Classify each proposition as A, E, I or O" },
+              { "id": "d", "label": "Check distribution of the middle and end terms" },
+              { "id": "r", "label": "Apply the rules and state valid or invalid" }
+            ]
+          },
+          "answer": "t,c,d,r",
+          "hint": "Name terms, classify, check distribution, then rule.",
+          "steps": ["First identify terms, classify propositions, check distribution, then apply the rules."]
+        }
+      ]
+    }
+  ]
+}

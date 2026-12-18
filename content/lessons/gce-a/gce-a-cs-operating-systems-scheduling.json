@@ -1,0 +1,408 @@
+{
+  "slug": "gce-a-cs-operating-systems-scheduling",
+  "locale": "en",
+  "topicCode": "GA.INFO.OS_SCHEDULING",
+  "title": "Operating systems and process scheduling",
+  "subject": "INFO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Operating systems",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe the functions of an operating system",
+    "Explain process states",
+    "Calculate waiting and turnaround times for FCFS, SJF and round robin"
+  ],
+  "competences": [
+    "Draw Gantt charts",
+    "Compare scheduling algorithms"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.INF.OS.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A phone in Douala runs a call, music and a game at once, though it has few processor cores. The operating system (OS) shares the CPU among processes using a scheduling algorithm."
+    },
+    {
+      "type": "explain",
+      "title": "The operating system and process states",
+      "md": "The OS manages the processor, memory, files, devices and security, and provides the user interface. A **process** is a program in execution. States: **new**, **ready** (waiting for the CPU), **running**, **blocked/waiting** (for input/output) and **terminated**. The scheduler picks the next ready process; a context switch saves and restores process state.",
+      "simpler": "Many programs share one CPU by taking turns."
+    },
+    {
+      "type": "explain",
+      "title": "Scheduling algorithms",
+      "md": "**FCFS** (first come, first served) runs processes in order of arrival. **SJF** (shortest job first) runs the process with the smallest burst time first, giving the lowest average waiting time but needing the burst times in advance. **Round robin** gives each process a fixed time quantum in turn; unfinished processes go to the back of the queue. Turnaround time = completion − arrival; waiting time = turnaround − burst.",
+      "simpler": "SJF has the best average wait; round robin is fair."
+    },
+    {
+      "type": "definition",
+      "term": "Process",
+      "md": "A program that is being executed, with its own state and resources."
+    },
+    {
+      "type": "definition",
+      "term": "Time quantum",
+      "md": "The fixed slice of CPU time given to a process in round robin scheduling."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Scheduling times",
+      "md": "Turnaround = completion − arrival. Waiting = turnaround − burst."
+    },
+    {
+      "type": "formula",
+      "label": "Turnaround time",
+      "expr": "TAT = completion time − arrival time"
+    },
+    {
+      "type": "formula",
+      "label": "Waiting time",
+      "expr": "WT = TAT − burst time"
+    },
+    {
+      "type": "method",
+      "title": "Scheduling calculation",
+      "steps": [
+        "Draw a Gantt chart for the algorithm.",
+        "Read the completion time of each process.",
+        "Compute turnaround and waiting times.",
+        "Average the waiting times."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "FCFS",
+      "statement": "P1, P2 and P3 arrive at 0 with bursts 5, 3 and 8. Find the average waiting time for FCFS.",
+      "steps": [
+        "Completion: P1 5, P2 8, P3 16.",
+        "Waits: 0, 5, 8; total 13."
+      ],
+      "result": "13/3 = 4.33 ms"
+    },
+    {
+      "type": "example",
+      "title": "SJF",
+      "statement": "Same processes with SJF. Find the average waiting time.",
+      "steps": [
+        "Order P2 (3), P1 (5), P3 (8).",
+        "Waits: 0, 3, 8; total 11."
+      ],
+      "result": "11/3 = 3.67 ms"
+    },
+    {
+      "type": "example",
+      "title": "Round robin",
+      "statement": "Same processes with quantum 2. Find the completion times.",
+      "steps": [
+        "P1 0–2, P2 2–4, P3 4–6, P1 6–8, P2 8–9, P1 9–10, P3 10–16.",
+        "Completion: P1 10, P2 9, P3 16."
+      ],
+      "result": "P1 10, P2 9, P3 16"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which state means waiting for the CPU?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ready"
+          },
+          {
+            "id": "b",
+            "label": "blocked",
+            "whyWrong": "Waiting for input/output."
+          },
+          {
+            "id": "c",
+            "label": "terminated",
+            "whyWrong": "Finished."
+          }
+        ],
+        "answer": "a",
+        "hint": "In the queue.",
+        "steps": [
+          "Ready."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: SJF gives the lowest average waiting time when all processes arrive together.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Short jobs first.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A process arrives at 0, has burst 4 and completes at 12. Find its waiting time.",
+        "answer": "8",
+        "hint": "TAT − burst.",
+        "steps": [
+          "12 − 4 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Bursts 2, 4, 6 all arrive at 0 and run FCFS. Find the total waiting time.",
+        "answer": "8",
+        "hint": "Waits 0, 2, 6.",
+        "steps": [
+          "0+2+6 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For the round robin example (quantum 2), find the waiting time of P3 (burst 8, completion 16).",
+        "answer": "8",
+        "hint": "16 − 8.",
+        "steps": [
+          "8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For the round robin example, find the average turnaround time to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "11.67",
+        "hint": "(10 + 9 + 16)/3.",
+        "steps": [
+          "35/3 = 11.67."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Including the burst time in the waiting time.",
+      "why": "Waiting time is the time spent in the ready queue, not running.",
+      "right": "WT = turnaround − burst."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why round robin is called fair.",
+      "model": "Each process gets the CPU for the same quantum in turn, so no process waits indefinitely for a long process to finish, and response time stays short.",
+      "checklist": [
+        "I mentioned equal time slices",
+        "I mentioned taking turns",
+        "I contrasted it with FCFS"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Comparing schedulers",
+      "situation": "Four processes arrive at 0 with bursts 6, 2, 4 and 8.",
+      "tasks": [
+        {
+          "prompt": "Find the average waiting time for FCFS.",
+          "points": 2,
+          "hint": "Cumulative bursts.",
+          "answer": "Waits: 0, 6, 8, 12; total 26; average 6.5."
+        },
+        {
+          "prompt": "Find the average waiting time for SJF.",
+          "points": 2,
+          "hint": "Sort by burst.",
+          "answer": "Order 2, 4, 6, 8; waits 0, 2, 6, 12; total 20; average 5."
+        },
+        {
+          "prompt": "Which is better and why?",
+          "points": 1,
+          "hint": "Compare.",
+          "answer": "SJF, since its average waiting time is lower."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ready state",
+          "back": "Waiting for the CPU"
+        },
+        {
+          "front": "FCFS",
+          "back": "Order of arrival"
+        },
+        {
+          "front": "SJF",
+          "back": "Shortest burst first"
+        },
+        {
+          "front": "WT",
+          "back": "TAT − burst"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The OS shares CPU, memory and devices.",
+        "Processes move between ready, running, blocked.",
+        "FCFS, SJF and round robin differ in fairness and average wait.",
+        "WT = completion − arrival − burst."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A context switch:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "saves one process state and loads another"
+            },
+            {
+              "id": "b",
+              "label": "deletes a process",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "increases memory",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "CPU moves on.",
+          "steps": [
+            "Save and load."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Bursts 3, 1, 2 under SJF. Find the total waiting time.",
+          "answer": "4",
+          "hint": "Order 1, 2, 3.",
+          "steps": [
+            "0 + 1 + 3 = 4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: FCFS can make short processes wait behind a long one.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Convoy effect.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Round robin with a very large quantum behaves like:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "FCFS"
+            },
+            {
+              "id": "b",
+              "label": "SJF",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "a priority queue",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Each job finishes in one turn.",
+          "steps": [
+            "FCFS."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Process: arrival 2, burst 5, completion 12. Find the turnaround time.",
+          "answer": "10",
+          "hint": "12 − 2.",
+          "steps": [
+            "10."
+          ]
+        }
+      ]
+    }
+  ]
+}

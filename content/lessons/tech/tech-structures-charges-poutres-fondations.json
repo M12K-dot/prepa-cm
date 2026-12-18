@@ -1,0 +1,378 @@
+{
+  "slug": "tech-structures-charges-poutres-fondations",
+  "locale": "fr",
+  "topicCode": "CX.TECH.GC_STRUCTURES",
+  "title": "Structures : charges, poutres sur deux appuis et fondations",
+  "subject": "TECH",
+  "exams": [
+    "BT",
+    "BAC_TECH"
+  ],
+  "level": "Terminale F4",
+  "series": [
+    "F4"
+  ],
+  "chapter": "Génie civil : structures",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguer charges permanentes et d'exploitation",
+    "Combiner les charges aux états limites",
+    "Calculer réactions et moment d'une poutre isostatique",
+    "Dimensionner la surface d'une semelle"
+  ],
+  "competences": [
+    "Calculer les efforts dans une poutre et la surface d'une fondation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F4.GC"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation",
+    "tech-cameroon-tribune-bac-tech-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Comment savoir si une poutre portera un plancher ? Comment choisir la taille d'une semelle ? Le technicien de génie civil suit une chaîne : **charges** → **efforts dans la poutre** → **fondation**. Chaque maillon se calcule avec une formule simple."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les charges",
+      "md": "- **Charges permanentes G** : poids propre de la structure et des équipements fixes.\n- **Charges d'exploitation Q** : personnes, meubles, stockage, variables dans le temps.\n- **Combinaison à l'ELU** : **1,35 G + 1,5 Q** (état limite ultime : sécurité).\n- **Combinaison à l'ELS** : **G + Q** (état limite de service : déformations)."
+    },
+    {
+      "type": "formula",
+      "label": "Poutre sur deux appuis, charge uniforme p",
+      "expr": "R = p·L/2 ; M_max = p·L²/8",
+      "md": "p en kN/m, L en m, R en kN, M_max en kN·m (au milieu de la poutre)."
+    },
+    {
+      "type": "explain",
+      "title": "La poutre isostatique",
+      "md": "Une poutre simplement posée sur deux appuis, chargée uniformément, fléchit. Chaque appui reprend la moitié de la charge totale : **R = pL/2**. Le moment fléchissant est maximal au milieu : **M = pL²/8**. C'est ce moment qui dimensionne les armatures de la poutre en béton armé. Un doublement de la portée multiplie le moment par **quatre**.",
+      "simpler": "Les deux appuis se partagent la charge ; le milieu est le plus sollicité."
+    },
+    {
+      "type": "explain",
+      "title": "Les fondations",
+      "md": "Les fondations transmettent les charges au sol. Une **semelle isolée** supporte un poteau ; une **semelle filante** supporte un mur. La **contrainte sur le sol** est **σ = N / S** (N : charge en kN, S : surface en m², σ en kPa). Elle doit rester inférieure à la **contrainte admissible du sol σ_adm**, donnée par l'étude de sol. Surface minimale : S ≥ N / σ_adm.",
+      "more": "1 kPa = 1 kN/m² ; 1 MPa = 1 000 kPa."
+    },
+    {
+      "type": "method",
+      "title": "Du chargement à la semelle",
+      "steps": [
+        "Calculer p = 1,35 G + 1,5 Q (ELU) en kN/m.",
+        "Calculer R = pL/2 et M = pL²/8.",
+        "Pour la fondation : N = charge du poteau.",
+        "S ≥ N/σ_adm, puis choisir les dimensions."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Combinaison ELU",
+      "statement": "G = 10 kN/m et Q = 5 kN/m.",
+      "steps": [
+        "p = 1,35 × 10 + 1,5 × 5 = 13,5 + 7,5."
+      ],
+      "result": "p = 21 kN/m."
+    },
+    {
+      "type": "example",
+      "title": "Poutre de 4 m",
+      "statement": "p = 21 kN/m, L = 4 m.",
+      "steps": [
+        "R = 21 × 4/2 = 42 kN.",
+        "M = 21 × 16/8 = 42 kN·m."
+      ],
+      "result": "R = 42 kN et M_max = 42 kN·m."
+    },
+    {
+      "type": "example",
+      "title": "Surface de semelle",
+      "statement": "N = 240 kN, σ_adm = 0,2 MPa = 200 kPa.",
+      "steps": [
+        "S ≥ 240/200 = 1,2 m²."
+      ],
+      "result": "Semelle d'au moins 1,2 m², par exemple 1,1 m × 1,1 m."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le poids propre d'une poutre est une charge :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "permanente (G)"
+          },
+          {
+            "id": "b",
+            "label": "d'exploitation (Q)",
+            "whyWrong": "Q est variable : personnes, mobilier."
+          }
+        ],
+        "answer": "a",
+        "hint": "Il ne change pas.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combinaison ELU (kN/m) : G = 10, Q = 0 :",
+        "answer": "13.5",
+        "tolerance": 0.01,
+        "hint": "1,35 × 10.",
+        "steps": [
+          "13,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "p (kN/m) à l'ELU avec G = 10 kN/m et Q = 5 kN/m :",
+        "answer": "21",
+        "tolerance": 0,
+        "hint": "1,35 × 10 + 1,5 × 5.",
+        "steps": [
+          "21."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Réaction d'appui (kN) pour p = 21 kN/m et L = 4 m :",
+        "answer": "42",
+        "tolerance": 0,
+        "hint": "pL/2.",
+        "steps": [
+          "42."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Moment maximal (kN·m) pour p = 21 kN/m et L = 4 m :",
+        "answer": "42",
+        "tolerance": 0,
+        "hint": "pL²/8.",
+        "steps": [
+          "21 × 16/8 = 42."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Contrainte sur le sol (kPa) : N = 300 kN, S = 2 m².",
+        "answer": "150",
+        "tolerance": 0,
+        "hint": "N/S.",
+        "steps": [
+          "150 kPa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Surface minimale (m²) pour N = 240 kN et σ_adm = 0,2 MPa :",
+        "answer": "1.2",
+        "tolerance": 0.01,
+        "hint": "σ_adm = 200 kPa ; N/σ_adm.",
+        "steps": [
+          "1,2 m²."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser G + Q pour dimensionner la résistance de la poutre.",
+      "why": "La combinaison G + Q correspond à l'état de service (déformations). La résistance se vérifie à l'état limite ultime, avec les coefficients de sécurité 1,35 et 1,5.",
+      "right": "ELU : 1,35 G + 1,5 Q pour la résistance ; ELS : G + Q pour les déformations."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment passer des charges à la surface d'une semelle.",
+      "model": "On additionne les charges du poteau pour obtenir N. Le sol ne supporte qu'une contrainte maximale σ_adm donnée par l'étude de sol. La surface de la semelle doit donc valoir au moins N divisé par σ_adm, pour que N/S reste inférieur à σ_adm.",
+      "checklist": [
+        "Parle de N",
+        "Cite σ_adm",
+        "Donne S ≥ N/σ_adm"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Poutre d'un plancher",
+      "situation": "Une poutre de 5 m de portée sur deux appuis porte G = 12 kN/m et Q = 6 kN/m.",
+      "tasks": [
+        {
+          "prompt": "Calcule p à l'ELU.",
+          "points": 2,
+          "hint": "1,35 G + 1,5 Q.",
+          "answer": "16,2 + 9 = 25,2 kN/m."
+        },
+        {
+          "prompt": "Calcule la réaction d'appui.",
+          "points": 2,
+          "hint": "pL/2.",
+          "answer": "25,2 × 5/2 = 63 kN."
+        },
+        {
+          "prompt": "Calcule le moment maximal.",
+          "points": 3,
+          "hint": "pL²/8.",
+          "answer": "25,2 × 25/8 = 78,75 kN·m."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "G : charges permanentes ; Q : charges d'exploitation.",
+        "ELU : 1,35 G + 1,5 Q ; ELS : G + Q.",
+        "Poutre : R = pL/2, M_max = pL²/8.",
+        "Moment ×4 si la portée ×2.",
+        "Semelle : S ≥ N/σ_adm."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "ELU",
+          "back": "1,35 G + 1,5 Q."
+        },
+        {
+          "front": "Réaction d'une poutre",
+          "back": "pL/2."
+        },
+        {
+          "front": "Moment maximal",
+          "back": "pL²/8."
+        },
+        {
+          "front": "Contrainte du sol",
+          "back": "σ = N/S."
+        },
+        {
+          "front": "1 MPa",
+          "back": "1 000 kPa."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Réaction (kN) : p = 10 kN/m, L = 6 m.",
+          "answer": "30",
+          "tolerance": 0,
+          "hint": "pL/2.",
+          "steps": [
+            "30 kN."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le moment fléchissant d'une poutre uniformément chargée est maximal :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "au milieu"
+            },
+            {
+              "id": "b",
+              "label": "sur les appuis",
+              "whyWrong": "Il y est nul pour une poutre simplement posée."
+            }
+          ],
+          "answer": "a",
+          "hint": "pL²/8.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Moment (kN·m) : p = 8 kN/m, L = 6 m.",
+          "answer": "36",
+          "tolerance": 0,
+          "hint": "8 × 36/8.",
+          "steps": [
+            "36."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "p ELU (kN/m) : G = 20, Q = 10.",
+          "answer": "42",
+          "tolerance": 0,
+          "hint": "27 + 15.",
+          "steps": [
+            "42 kN/m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Surface (m²) pour N = 150 kN et σ_adm = 150 kPa :",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "150/150.",
+          "steps": [
+            "1 m²."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "slug": "bac-math-a-denombrement-probabilites",
+  "locale": "fr",
+  "topicCode": "MATH.DENOMBR",
+  "title": "Dénombrement et probabilités simples",
+  "subject": "MATH",
+  "exams": ["PROBATOIRE_A", "BAC_A"],
+  "level": "Première et Terminale",
+  "series": ["A1", "A2", "A3", "A4", "A5", "ABI"],
+  "chapter": "Dénombrement et probabilités",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Compter des possibilités avec le principe multiplicatif et un arbre",
+    "Distinguer permutations, arrangements et combinaisons",
+    "Calculer une probabilité en situation d'équiprobabilité",
+    "Utiliser l'événement contraire et la formule de la réunion"
+  ],
+  "competences": [
+    "Reconnaître si l'ordre compte et si les répétitions sont permises",
+    "Calculer la probabilité d'un tirage (urne, élection de délégués, jeu de dés)"
+  ],
+  "prerequisites": ["CX.MATH.PROPORTION"],
+  "syllabusRefs": ["BAC-MATH-A.DEN.1", "BAC-MATH-A.DEN.2"],
+  "sources": ["bac-math-a-digischool-bac-a-abi-2024"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au restaurant d'un carrefour de Yaoundé, le menu propose 3 entrées, 4 plats (ndolé, poulet DG, eru, koki) et 2 desserts. Combien de repas différents peut-on composer ? Dans une classe, si l'on tire deux délégués au hasard, quelle est la chance que ce soient deux filles ?\n\nPour répondre, il faut d'abord **compter** (dénombrer), puis **comparer** le nombre de cas favorables au nombre de cas possibles."
+    },
+    {
+      "type": "lab",
+      "title": "Compter : l'ordre compte-t-il ?",
+      "md": "Change le nombre de membres **n** : compare les bureaux (ordre compte) et les délégations (ordre sans importance). Puis tire 2 délégués dans une classe de **f** filles et **g** garçons.",
+      "params": [
+        {
+          "name": "n",
+          "label": "Membres de l'association",
+          "min": 3,
+          "max": 30,
+          "step": 1,
+          "value": 10
+        },
+        {
+          "name": "f",
+          "label": "Filles dans la classe",
+          "min": 2,
+          "max": 40,
+          "step": 1,
+          "value": 12
+        },
+        {
+          "name": "g",
+          "label": "Garçons dans la classe",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "value": 18
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Bureaux de 3 postes (arrangements)",
+          "expr": "n*(n-1)*(n-2)",
+          "digits": 0
+        },
+        {
+          "label": "Délégations de 3 (combinaisons)",
+          "expr": "n*(n-1)*(n-2)/6",
+          "digits": 0
+        },
+        {
+          "label": "P(les 2 délégués sont des filles)",
+          "expr": "f*(f-1)/((f+g)*(f+g-1))",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Le principe multiplicatif",
+      "md": "Si un choix se fait en plusieurs étapes indépendantes, avec n₁ possibilités pour la 1re étape, n₂ pour la 2e, etc., le nombre total de possibilités est **n₁ × n₂ × …**.\n\nMenu du restaurant : 3 × 4 × 2 = **24** repas différents.\n\nUn **arbre** permet de visualiser ces choix : chaque branche est une possibilité, chaque chemin complet est un résultat.",
+      "simpler": "Pour chaque entrée, j'ai 4 plats possibles : 3 × 4 = 12 couples entrée-plat. Pour chacun, 2 desserts : 12 × 2 = 24.",
+      "more": "Le principe multiplicatif permet de compter les codes : un cadenas à 3 chiffres (de 0 à 9, répétitions permises) a 10 × 10 × 10 = 1 000 codes possibles."
+    },
+    {
+      "type": "definition",
+      "term": "Factorielle, arrangements, combinaisons",
+      "md": "- **n!** (factorielle n) = n × (n − 1) × … × 2 × 1 : nombre de façons de **ranger n objets** (permutations). Par convention 0! = 1.\n- **Arrangements** Aₙᵖ = n × (n − 1) × … × (n − p + 1) : on choisit p objets parmi n, **l'ordre compte**, sans répétition.\n- **Combinaisons** Cₙᵖ = Aₙᵖ / p! : on choisit p objets parmi n, **l'ordre ne compte pas**."
+    },
+    {
+      "type": "formula",
+      "label": "Arrangements et combinaisons",
+      "expr": "Aₙᵖ = n! / (n − p)!     ;     Cₙᵖ = n! / (p! (n − p)!)"
+    },
+    {
+      "type": "example",
+      "title": "Le bureau et la délégation d'une association",
+      "statement": "Une association de jeunes de Nkongsamba a 10 membres. a) De combien de façons peut-on élire un président, un secrétaire et un trésorier (3 personnes différentes) ? b) De combien de façons peut-on choisir une délégation de 3 membres ?",
+      "steps": [
+        "a) Les postes sont différents : l'ordre compte. A₁₀³ = 10 × 9 × 8 = 720.",
+        "b) Une délégation n'a pas d'ordre : C₁₀³ = 720 / 3! = 720 / 6 = 120."
+      ],
+      "result": "720 bureaux possibles et 120 délégations possibles."
+    },
+    {
+      "type": "method",
+      "title": "Choisir le bon outil de dénombrement",
+      "steps": [
+        "Les répétitions sont-elles permises ? Si oui (codes, numéros), utilise le principe multiplicatif avec le même nombre à chaque étape.",
+        "Sans répétition : l'ordre compte-t-il (postes, classement, podium) ? Si oui, arrangements.",
+        "Sans répétition et sans ordre (groupe, délégation, tirage simultané) : combinaisons.",
+        "Si on range tous les objets : permutations, n!."
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Probabilité en situation d'équiprobabilité",
+      "md": "Une **expérience aléatoire** a plusieurs résultats possibles. L'ensemble de ces résultats est l'**univers** Ω. Un **événement** est une partie de Ω.\n\nSi tous les résultats ont la même chance (dé bien équilibré, tirage au hasard), on parle d'**équiprobabilité** et :\n\n- P(A) = nombre de cas favorables à A / nombre de cas possibles.\n\nUne probabilité est toujours comprise entre 0 et 1.",
+      "simpler": "Avec un dé normal, il y a 6 faces possibles. Obtenir un nombre pair correspond à 3 faces (2, 4, 6). Donc P = 3/6 = 1/2.",
+      "more": "« Tirer simultanément » plusieurs boules revient à choisir une partie sans ordre : on compte avec les combinaisons, à la fois pour les cas favorables et pour les cas possibles."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Événement contraire et réunion",
+      "md": "- **Contraire** : l'événement Ā (« non A ») vérifie **P(Ā) = 1 − P(A)**.\n- **Réunion** : **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**.\n- Si A et B sont incompatibles (A ∩ B vide), P(A ∪ B) = P(A) + P(B)."
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi on retire P(A ∩ B)",
+      "md": "Quand on additionne les cas favorables à A et ceux favorables à B, les cas qui sont à la fois dans A et dans B sont comptés **deux fois**. On les retire une fois : card(A ∪ B) = card(A) + card(B) − card(A ∩ B). En divisant par card(Ω), on obtient la formule des probabilités."
+    },
+    {
+      "type": "example",
+      "title": "Tirage dans une urne",
+      "statement": "Une urne contient 5 boules rouges et 3 boules vertes. On tire simultanément 2 boules au hasard. Quelle est la probabilité d'obtenir 2 boules rouges ?",
+      "steps": [
+        "Cas possibles : C₈² = 8 × 7 / 2 = 28.",
+        "Cas favorables : C₅² = 5 × 4 / 2 = 10.",
+        "P = 10 / 28 = 5 / 14 ≈ 0,357."
+      ],
+      "result": "La probabilité d'obtenir 2 boules rouges est 5/14, environ 0,36."
+    },
+    {
+      "type": "example",
+      "title": "Au moins une boule verte",
+      "statement": "Avec la même urne, quelle est la probabilité d'obtenir au moins une boule verte ?",
+      "steps": [
+        "« Au moins une verte » est le contraire de « deux rouges ».",
+        "P = 1 − 5/14 = 9/14 ≈ 0,643."
+      ],
+      "result": "La probabilité d'obtenir au moins une boule verte est 9/14.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "On choisit, parmi 8 coureurs, les trois premiers d'une course (or, argent, bronze). Quel outil utiliser ?",
+        "choices": [
+          { "id": "a", "label": "Les combinaisons", "whyWrong": "Ici, être 1er ou 3e n'est pas pareil : l'ordre compte." },
+          { "id": "b", "label": "Les arrangements" },
+          { "id": "c", "label": "La factorielle 8!", "whyWrong": "8! range les 8 coureurs, pas seulement les 3 premiers." }
+        ],
+        "answer": "b",
+        "hint": "Sans répétition : l'ordre compte-t-il ?",
+        "steps": ["Un même coureur ne peut pas avoir deux médailles : sans répétition.", "L'or et le bronze sont différents : l'ordre compte.", "On utilise A₈³ = 8 × 7 × 6 = 336."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "De combien de façons peut-on ranger 5 livres différents sur une étagère ?",
+        "answer": "120",
+        "hint": "Il s'agit de 5!.",
+        "steps": ["5! = 5 × 4 × 3 × 2 × 1 = 120."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dans un tournoi de football inter-quartiers, 6 équipes se rencontrent chacune une seule fois. Combien de matchs faut-il organiser ?",
+        "answer": "15",
+        "hint": "Un match = un groupe de 2 équipes, sans ordre.",
+        "steps": ["C₆² = 6 × 5 / 2 = 15 matchs."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour choisir une délégation de 3 personnes parmi 10, calculer 10 × 9 × 8 = 720.",
+      "why": "Ce calcul compte chaque groupe plusieurs fois, une fois pour chaque ordre possible (3! = 6 ordres). Dans une délégation, l'ordre ne compte pas.",
+      "right": "C₁₀³ = 720 / 6 = 120 délégations."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Obtenir une probabilité supérieure à 1, par exemple 28/10.",
+      "why": "Une probabilité est toujours comprise entre 0 et 1 : on a sûrement inversé cas favorables et cas possibles.",
+      "right": "P = cas favorables / cas possibles = 10/28."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien de codes à 3 chiffres (de 0 à 9) peut-on former si les trois chiffres doivent être tous différents ?",
+        "answer": "720",
+        "hint": "10 choix pour le 1er chiffre, puis un de moins à chaque étape.",
+        "steps": ["10 × 9 × 8 = 720.", "C'est l'arrangement A₁₀³, car l'ordre des chiffres compte."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Une classe de Première A4 compte 12 filles et 8 garçons. On tire au hasard 2 délégués. Le nombre de tirages possibles est [1] ; le nombre de tirages de 2 filles est [2].",
+        "answer": "[\"190\",\"66\"]",
+        "data": { "blanks": [{ "accept": ["190"], "numeric": true }, { "accept": ["66"], "numeric": true }] },
+        "hint": "On choisit 2 élèves sans ordre : combinaisons.",
+        "steps": ["C₂₀² = 20 × 19 / 2 = 190.", "C₁₂² = 12 × 11 / 2 = 66.", "P(2 filles) = 66 / 190 = 33/95 ≈ 0,35."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : pour tout événement A, P(A) + P(Ā) = 1.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "A et son contraire se partagent tous les résultats.",
+        "steps": ["Chaque résultat est soit dans A, soit dans Ā, jamais dans les deux.", "Donc P(A) + P(Ā) = P(Ω) = 1."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Principe multiplicatif : on multiplie les nombres de choix de chaque étape.",
+        "n! : ranger n objets.",
+        "Arrangements Aₙᵖ : p objets parmi n, l'ordre compte.",
+        "Combinaisons Cₙᵖ : p objets parmi n, l'ordre ne compte pas.",
+        "Équiprobabilité : P(A) = cas favorables / cas possibles.",
+        "P(Ā) = 1 − P(A) ; P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "5!", "back": "5 × 4 × 3 × 2 × 1 = 120" },
+        { "front": "A₁₀³", "back": "10 × 9 × 8 = 720" },
+        { "front": "C₁₀³", "back": "720 / 6 = 120" },
+        { "front": "Quand utiliser les combinaisons ?", "back": "Choix sans répétition où l'ordre ne compte pas (groupe, tirage simultané)" },
+        { "front": "Probabilité de l'événement contraire", "back": "P(Ā) = 1 − P(A)" },
+        { "front": "Probabilité de A ∪ B", "back": "P(A) + P(B) − P(A ∩ B)" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Dans un carnet de 20 tickets de tombola, 5 sont gagnants. On tire un ticket au hasard. Quelle est la probabilité qu'il soit gagnant (nombre décimal) ?",
+          "answer": "0.25",
+          "hint": "Cas favorables / cas possibles.",
+          "steps": ["P = 5 / 20 = 0,25."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Combien de groupes de 3 élèves peut-on former avec 5 élèves ?",
+          "choices": [
+            { "id": "a", "label": "60", "whyWrong": "60 = 5 × 4 × 3 compte les ordres : c'est A₅³." },
+            { "id": "b", "label": "10" },
+            { "id": "c", "label": "15", "whyWrong": "15 = 5 × 3 ne correspond à aucune formule de dénombrement ici." }
+          ],
+          "answer": "b",
+          "hint": "Un groupe n'a pas d'ordre.",
+          "steps": ["C₅³ = 5 × 4 × 3 / 3! = 60 / 6 = 10."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "P(A) = 0,5 ; P(B) = 0,4 et P(A ∩ B) = 0,2. Calcule P(A ∪ B).",
+          "answer": "0.7",
+          "hint": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+          "steps": ["P(A ∪ B) = 0,5 + 0,4 − 0,2 = 0,7."]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque situation à l'outil de dénombrement adapté.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "Ranger 6 élèves en file indienne" },
+              { "id": "2", "label": "Choisir 2 délégués parmi 30 élèves (sans poste)" },
+              { "id": "3", "label": "Élire un chef et un adjoint parmi 30 élèves" },
+              { "id": "4", "label": "Former un numéro de 4 chiffres, répétitions permises" }
+            ],
+            "right": [
+              { "id": "a", "label": "Arrangements" },
+              { "id": "b", "label": "Factorielle (permutations)" },
+              { "id": "c", "label": "Principe multiplicatif 10 × 10 × 10 × 10" },
+              { "id": "d", "label": "Combinaisons" }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"d\",\"3\":\"a\",\"4\":\"c\"}",
+          "hint": "Pose-toi deux questions : répétitions ? ordre ?",
+          "steps": ["Ranger tout le monde : 6!.", "Groupe sans ordre : combinaisons.", "Deux postes différents : l'ordre compte, arrangements.", "Répétitions permises : 10⁴ par le principe multiplicatif."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On lance deux fois un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir au moins un 6 ? Donne une valeur décimale arrondie au centième.",
+          "answer": "0.31",
+          "tolerance": 0.02,
+          "hint": "Passe par l'événement contraire : « aucun 6 ».",
+          "steps": ["Cas possibles : 6 × 6 = 36.", "Aucun 6 : 5 × 5 = 25 cas, donc P(aucun 6) = 25/36.", "P(au moins un 6) = 1 − 25/36 = 11/36 ≈ 0,31."]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "slug": "gce-a-geo-population",
+  "locale": "en",
+  "topicCode": "GA.GEO.POPULATION",
+  "title": "Population: growth, structure and the demographic transition",
+  "subject": "GEO",
+  "exams": ["GCE_A"],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Human geography",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate the natural increase and the growth rate of a population",
+    "Interpret population pyramids and the dependency ratio",
+    "Describe the stages of the demographic transition model"
+  ],
+  "competences": [
+    "Use birth and death rates to compute and project population change",
+    "Relate a population's age structure to its level of development, using Cameroon as a case"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["GCE-A.GEO.HUM.1"],
+  "sources": ["gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Cameroon's population has grown from about 5 million at independence to well over 25 million today, and more than 40% are under 15. What drives such growth, and what does a young population mean for schools, jobs and food? This lesson gives the tools demographers use.\n\nExaminers note that candidates often confuse the *birth rate* with the *growth rate*, and read population pyramids the wrong way. This lesson fixes both."
+    },
+    {
+      "type": "definition",
+      "term": "Key rates",
+      "md": "The **crude birth rate (CBR)** is the number of live births per 1 000 people per year. The **crude death rate (CDR)** is the number of deaths per 1 000 people per year. The **natural increase** is CBR − CDR, usually expressed per 1 000 or as a percentage (divide by 10). Migration is added separately to give the total change."
+    },
+    {
+      "type": "explain",
+      "title": "Natural increase and growth rate",
+      "md": "Population changes through **births, deaths and migration**.\n\n- **Natural increase** = births − deaths. A country with CBR 38 and CDR 10 has a natural increase of 28 per 1 000, i.e. **2.8% per year**.\n- The **growth rate** adds net migration to natural increase.\n\nA growth rate that stays constant produces **exponential** growth, because each year's increase is added to a larger base. A useful shortcut is the **doubling time ≈ 70 ÷ growth rate (%)**: at 2.8% a year, a population doubles in about 25 years.",
+      "simpler": "Births minus deaths gives the natural increase. Divide the per-1 000 figure by 10 to get a percentage. Steady growth doubles the population surprisingly fast.",
+      "more": "Exponential growth is why a 'small' difference in rate matters: 3% doubles in ~23 years, but 1% takes ~70 years."
+    },
+    {
+      "type": "lab",
+      "title": "Projecting a population",
+      "md": "Start from today's population and a yearly growth rate. The curve shows the population over the next 50 years; the output reads the projected size.",
+      "params": [
+        { "name": "P0", "label": "population now (millions)", "min": 5, "max": 40, "step": 1, "value": 25 },
+        { "name": "r", "label": "growth rate (% per year)", "min": 0.5, "max": 4, "step": 0.1, "value": 2.8 }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 50,
+        "yMin": 0,
+        "yMax": 120,
+        "xLabel": "years from now",
+        "yLabel": "population (millions)",
+        "curves": [
+          { "expr": "P0*(1+r/100)^x", "label": "projected population" }
+        ]
+      },
+      "outputs": [
+        { "label": "population in 25 years", "expr": "P0*(1+r/100)^25", "unit": "M", "digits": 1 },
+        { "label": "doubling time", "expr": "70/r", "unit": "yr", "digits": 0 }
+      ],
+      "caption": "A constant growth rate gives a rising (exponential) curve; the higher the rate, the shorter the doubling time."
+    },
+    {
+      "type": "explain",
+      "title": "Population pyramids and dependency",
+      "md": "A **population pyramid** shows the age and sex structure: age groups stacked up the vertical axis, males on the left, females on the right.\n\n- A **wide base** (many children) and narrow top = high birth rate, young population — typical of less developed countries such as Cameroon.\n- A **narrow base** and wide middle/top = low birth rate, ageing population — typical of developed countries.\n\nThe **dependency ratio** compares those *not* of working age to those who are:\n\ndependency ratio = (under-15s + over-64s) ÷ (15-64 population) × 100.\n\nA high ratio means the working population must support many dependants.",
+      "simpler": "A triangle with a fat bottom means lots of children and fast growth. A column shape means few children and an older society."
+    },
+    {
+      "type": "explain",
+      "title": "The demographic transition model",
+      "md": "The **demographic transition model (DTM)** describes how birth and death rates change as a country develops, in stages:\n\n1. **High stationary**: high CBR and high CDR → slow growth.\n2. **Early expanding**: CDR falls (better food, medicine) while CBR stays high → rapid growth.\n3. **Late expanding**: CBR starts to fall (family planning, urbanisation) → growth slows.\n4. **Low stationary**: low CBR and low CDR → slow growth again.\n\nMany African countries, including Cameroon, are in **Stage 2 or 3**: death rates have fallen but birth rates are still relatively high, giving rapid growth and a young population."
+    },
+    {
+      "type": "example",
+      "title": "Natural increase as a percentage",
+      "statement": "A region has a crude birth rate of 42 per 1 000 and a crude death rate of 12 per 1 000. Find the natural increase as a percentage.",
+      "steps": [
+        "Natural increase per 1 000 = CBR − CDR = 42 − 12 = 30.",
+        "Convert to a percentage: divide by 10 → 30 ÷ 10 = 3.0%."
+      ],
+      "result": "The natural increase is 3.0% per year."
+    },
+    {
+      "type": "example",
+      "title": "Dependency ratio",
+      "statement": "In a town, there are 48 000 under-15s, 12 000 over-64s and 90 000 aged 15-64. Find the dependency ratio.",
+      "steps": [
+        "Dependants = 48 000 + 12 000 = 60 000.",
+        "Working age = 90 000.",
+        "Ratio = (60 000 ÷ 90 000) × 100 = 66.7."
+      ],
+      "result": "The dependency ratio is about 67 dependants per 100 workers.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The natural increase of a population is:",
+        "choices": [
+          { "id": "a", "label": "births minus deaths" },
+          { "id": "b", "label": "births plus deaths", "whyWrong": "Adding them does not measure increase; deaths reduce the population." },
+          { "id": "c", "label": "births plus migration", "whyWrong": "That mixes in migration; natural increase is births minus deaths only." }
+        ],
+        "answer": "a",
+        "hint": "Natural = without migration.",
+        "steps": ["Natural increase = crude birth rate − crude death rate."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a population pyramid with a very wide base indicates a high birth rate.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "v",
+        "hint": "The base is the youngest age group.",
+        "steps": ["A wide base means many young children, i.e. a high birth rate."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "CBR = 36 per 1 000, CDR = 11 per 1 000. Find the natural increase as a percentage.",
+        "answer": "2.5",
+        "hint": "(CBR − CDR) ÷ 10.",
+        "steps": ["36 − 11 = 25 per 1 000 = 2.5%."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A population grows at 2.0% per year. Use the rule of 70 to estimate its doubling time in years.",
+        "answer": "35",
+        "hint": "70 ÷ growth rate.",
+        "steps": ["70 ÷ 2.0 = 35 years."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"The crude birth rate is 40 per 1 000, so the population grows by 40% each year.\"",
+      "why": "The birth rate alone is not the growth rate, and 40 per 1 000 is 4%, not 40%. Growth also needs the death rate subtracted (and migration added).",
+      "right": "If CDR is 12, natural increase = 40 − 12 = 28 per 1 000 = 2.8% per year."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Match each stage of the demographic transition with its description.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "Stage 1: high stationary" },
+            { "id": "2", "label": "Stage 2: early expanding" },
+            { "id": "3", "label": "Stage 3: late expanding" },
+            { "id": "4", "label": "Stage 4: low stationary" }
+          ],
+          "right": [
+            { "id": "a", "label": "Death rate falls, birth rate still high → rapid growth" },
+            { "id": "b", "label": "Both rates high → slow growth" },
+            { "id": "c", "label": "Both rates low → slow growth" },
+            { "id": "d", "label": "Birth rate now falling → growth slows" }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"a\",\"3\":\"d\",\"4\":\"c\"}",
+        "hint": "Track which rate is changing in each stage.",
+        "steps": ["Stage 1 both high; Stage 2 CDR falls; Stage 3 CBR falls; Stage 4 both low."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Natural increase = CBR − CDR (per 1 000); divide by 10 for a percentage.",
+        "Growth rate = natural increase + net migration; constant growth is exponential.",
+        "Doubling time ≈ 70 ÷ growth rate (%).",
+        "A wide-based pyramid = young, fast-growing population; dependency ratio = dependants ÷ working-age × 100.",
+        "The demographic transition runs from high CBR+CDR (Stage 1) to low CBR+CDR (Stage 4); Cameroon is around Stage 2-3."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Define the crude birth rate.", "back": "The number of live births per 1 000 people per year." },
+        { "front": "How do you get natural increase as a percentage?", "back": "(CBR − CDR) per 1 000, then divide by 10." },
+        { "front": "State the rule of 70.", "back": "Doubling time in years ≈ 70 ÷ growth rate (%)." },
+        { "front": "What does a wide-based population pyramid show?", "back": "A high birth rate and a young, fast-growing population." },
+        { "front": "What happens in Stage 2 of the DTM?", "back": "The death rate falls while the birth rate stays high, giving rapid growth." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "CBR = 30, CDR = 10 (per 1 000). Find the natural increase per 1 000.",
+          "answer": "20",
+          "hint": "Subtract.",
+          "steps": ["30 − 10 = 20 per 1 000."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Express a natural increase of 25 per 1 000 as a percentage.",
+          "answer": "2.5",
+          "hint": "Divide by 10.",
+          "steps": ["25 ÷ 10 = 2.5%."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A population of 20 000 has 6 000 dependants under 15 and 2 000 over 64, with 12 000 of working age. Find the dependency ratio (per 100).",
+          "answer": "66.7",
+          "tolerance": 0.01,
+          "hint": "(dependants ÷ working age) × 100.",
+          "steps": ["Dependants = 6 000 + 2 000 = 8 000.", "(8 000 ÷ 12 000) × 100 = 66.7."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A country with low birth rate and low death rate is in which DTM stage?",
+          "choices": [
+            { "id": "a", "label": "Stage 4 (low stationary)" },
+            { "id": "b", "label": "Stage 1 (high stationary)", "whyWrong": "Stage 1 has HIGH birth and death rates." },
+            { "id": "c", "label": "Stage 2 (early expanding)", "whyWrong": "Stage 2 still has a high birth rate." }
+          ],
+          "answer": "a",
+          "hint": "Both rates low.",
+          "steps": ["Low CBR and low CDR is Stage 4."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A population of 25 million grows at 2.8% per year. Estimate its size (in millions, to the nearest whole number) after 25 years, using doubling time from the rule of 70.",
+          "answer": "50",
+          "tolerance": 0.05,
+          "hint": "Doubling time ≈ 70 ÷ 2.8 = 25 years, so it roughly doubles.",
+          "steps": ["70 ÷ 2.8 = 25 years to double, so 25 million → about 50 million after 25 years."]
+        }
+      ]
+    }
+  ]
+}

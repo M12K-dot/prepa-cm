@@ -1,0 +1,342 @@
+{
+  "slug": "tech-effets-de-commerce-et-escompte",
+  "locale": "fr",
+  "topicCode": "TE.COMM.EFFETS",
+  "title": "Effets de commerce et escompte",
+  "subject": "COMM",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "BAC_TECH"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4"
+  ],
+  "chapter": "Commerce : effets",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Reconnaître un effet de commerce",
+    "Calculer l'échéance",
+    "Calculer l'escompte et la valeur nette"
+  ],
+  "competences": [
+    "Maîtriser : Effets de commerce et escompte"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.COMM.EFFETS"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un client ne peut pas payer tout de suite ? Il signe un **effet de commerce** : une promesse de paiement à une date. Le vendeur peut se faire payer avant par la banque : c'est l'**escompte**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Les effets",
+      "md": "La **lettre de change (traite)** est un ordre écrit du **tireur** (vendeur) au **tiré** (client) de payer une somme à une date (l'**échéance**) au **bénéficiaire**. Le **billet à ordre** est une promesse de paiement signée par le débiteur lui-même. L'**échéance** se calcule à partir de la date de création : 60 jours après le 10 mars donne le 9 mai. Le **porteur** peut garder l'effet jusqu'à l'échéance ou le faire **escompter** à sa banque."
+    },
+    {
+      "type": "explain",
+      "title": "Escompte",
+      "md": "**Escompte = valeur nominale × taux × durée / 360** (durée en jours, taux annuel). **Valeur nette = valeur nominale − escompte − commissions**. Exemple : effet de 600 000 F, 12 %, 30 jours : escompte = 600 000 × 0,12 × 30/360 = 6 000 F ; valeur nette = 594 000 F. L'escompte est une **avance** : la banque verse l'argent avant l'échéance."
+    },
+    {
+      "type": "example",
+      "title": "Escompte",
+      "statement": "Effet de 600 000 F, escompté à 12 %, 30 jours avant l'échéance.",
+      "steps": [
+        "600 000 × 0,12 × 30/360."
+      ],
+      "result": "Escompte 6 000 F ; valeur nette 594 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Échéance",
+      "statement": "Traite créée le 10 mars, payable à 60 jours.",
+      "steps": [
+        "Mars : 21 jours restants (jusqu'au 31) ; avril : 30 ; mai : 9."
+      ],
+      "result": "Échéance : 9 mai."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Escompte (F) : 600 000 F, 12 %, 30 jours.",
+        "answer": "6000",
+        "tolerance": 0,
+        "hint": "V × t × n/360.",
+        "steps": [
+          "V × t × n/360. Résultat : 6000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Valeur nette (F) : 600 000 − 6 000.",
+        "answer": "594000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 594000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Escompte (F) : 360 000 F, 10 %, 60 jours.",
+        "answer": "6000",
+        "tolerance": 0,
+        "hint": "360 000 × 0,1 × 60/360.",
+        "steps": [
+          "360 000 × 0,1 × 60/360. Résultat : 6000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Escompte (F) : 900 000 F, 8 %, 45 jours.",
+        "answer": "9000",
+        "tolerance": 0,
+        "hint": "900 000 × 0,08 × 45/360.",
+        "steps": [
+          "900 000 × 0,08 × 45/360. Résultat : 9000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Valeur nette (F) : 900 000 − 9 000.",
+        "answer": "891000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 891000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre escompte commercial et remise.",
+      "why": "L'escompte rémunère la banque pour l'avance ; la remise est une baisse de prix du vendeur.",
+      "right": "Escompte : taux × durée."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Escompter une traite",
+      "situation": "Une traite de 1 200 000 F est escomptée à 9 % à 40 jours de l'échéance, avec 5 000 F de commission.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'escompte.",
+          "points": 3,
+          "hint": "1 200 000 × 0,09 × 40/360.",
+          "answer": "12 000 F."
+        },
+        {
+          "prompt": "Calcule la valeur nette.",
+          "points": 3,
+          "hint": "1 200 000 − 12 000 − 5 000.",
+          "answer": "1 183 000 F."
+        },
+        {
+          "prompt": "Qui est le tireur ?",
+          "points": 1,
+          "hint": "Le créancier.",
+          "answer": "Le vendeur."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Lettre de change : tireur, tiré.",
+        "Billet à ordre : débiteur.",
+        "Escompte = V × t × n/360.",
+        "Valeur nette = nominal − escompte − commission.",
+        "Avance bancaire."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Tireur",
+          "back": "Vendeur qui émet la traite."
+        },
+        {
+          "front": "Tiré",
+          "back": "Client qui paie."
+        },
+        {
+          "front": "Échéance",
+          "back": "Date de paiement."
+        },
+        {
+          "front": "Escompte",
+          "back": "V × t × n/360."
+        },
+        {
+          "front": "Valeur nette",
+          "back": "Nominal − escompte − commission."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le tireur d'une lettre de change est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le client",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le vendeur"
+            },
+            {
+              "id": "c",
+              "label": "la banque",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Il donne l'ordre.",
+          "steps": [
+            "La bonne réponse est : le vendeur."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le tiré est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le vendeur",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le notaire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le client qui doit payer"
+            }
+          ],
+          "answer": "c",
+          "hint": "Débiteur.",
+          "steps": [
+            "La bonne réponse est : le client qui doit payer."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le billet à ordre est signé par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le débiteur"
+            },
+            {
+              "id": "b",
+              "label": "le créancier",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la douane",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Promesse.",
+          "steps": [
+            "La bonne réponse est : le débiteur."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Escompter un effet, c'est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'annuler",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le négocier avant l'échéance"
+            },
+            {
+              "id": "c",
+              "label": "le falsifier",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Banque.",
+          "steps": [
+            "La bonne réponse est : le négocier avant l'échéance."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Jours entre le 1er mai et le 31 mai :",
+          "answer": "30",
+          "tolerance": 0,
+          "hint": "31 − 1.",
+          "steps": [
+            "31 − 1. Résultat : 30."
+          ]
+        }
+      ]
+    }
+  ]
+}

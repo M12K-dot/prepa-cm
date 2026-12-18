@@ -1,0 +1,461 @@
+{
+  "slug": "gce-a-ict-project-design-documentation",
+  "locale": "en",
+  "topicCode": "GA.INFO.ICT_PROJECT",
+  "title": "ICT project: planning, design and documentation",
+  "subject": "INFO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "ICT project",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Follow the stages of the system development life cycle",
+    "Produce requirements, design, test plan and user documentation",
+    "Evaluate a finished system against its objectives"
+  ],
+  "competences": [
+    "Write measurable objectives",
+    "Design a simple test plan with expected results"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.INF.PRJ.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At A Level you build a small real system, for example a stock database for a school shop or a results spreadsheet for a class. Marks go not only to the finished product but also to your planning, testing and documentation."
+    },
+    {
+      "type": "explain",
+      "title": "The project life cycle",
+      "md": "A project follows the **system development life cycle**: (1) **Investigation / analysis**: study the existing system, find its problems by **interview, questionnaire, observation and document study**, and write the **user requirements and measurable objectives** (for example 'Search for a student record in under 5 seconds'). (2) **Design**: draw the **data flow diagram** or flowchart, design the **database tables** (fields, data types, primary key) and relationships, and design the **input forms, reports and screens**; plan **validation** (range, type, presence, length, format check). (3) **Implementation**: build the system using suitable software (spreadsheet, database, web page, or program). (4) **Testing**. (5) **Documentation and installation**. (6) **Evaluation and maintenance**.",
+      "simpler": "Analyse, design, build, test, document, evaluate."
+    },
+    {
+      "type": "explain",
+      "title": "Testing, documentation and evaluation",
+      "md": "A **test plan** lists each test with the **test data** (normal, extreme/boundary and erroneous), the **expected result** and the **actual result**. For example, for an age field that accepts 12 to 20, normal data is 15, boundary data are 12 and 20, and erroneous data are 11 and 'abc'. **Documentation** has two parts: **technical documentation** (for maintainers: design, data dictionary, code or formulas, test results) and **user documentation** (for users: how to start, enter data, print and back up, with screenshots and troubleshooting). **Evaluation** compares the finished system with the original objectives, gathers user feedback, lists strengths and weaknesses and suggests improvements. Good practice also includes **backups**, **passwords** and respect for the **data protection** of personal information. Plan time with a **Gantt chart**.",
+      "simpler": "Test with normal, boundary and erroneous data; document for users and maintainers."
+    },
+    {
+      "type": "definition",
+      "term": "Test plan",
+      "md": "A table of tests showing the test data, the expected result and the actual result."
+    },
+    {
+      "type": "definition",
+      "term": "Data dictionary",
+      "md": "A list of all fields in a database with their data type, size and validation rules."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Test data types",
+      "md": "Always test with normal data, boundary (extreme) data and erroneous data."
+    },
+    {
+      "type": "method",
+      "title": "Carrying out an ICT project",
+      "steps": [
+        "Describe the existing system and its problems.",
+        "Write measurable objectives.",
+        "Design the data, forms, reports and validation.",
+        "Build the system and keep a log of progress.",
+        "Test with normal, boundary and erroneous data.",
+        "Write user and technical documentation, then evaluate against the objectives."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Validation",
+      "statement": "An age field accepts values from 12 to 20. Give one boundary value and one erroneous value.",
+      "steps": [
+        "Boundary values are 12 and 20.",
+        "Erroneous values are 11, 21 or text."
+      ],
+      "result": "Boundary 12 (or 20); erroneous 'abc'"
+    },
+    {
+      "type": "example",
+      "title": "Objective",
+      "statement": "Rewrite 'make the system faster' as a measurable objective.",
+      "steps": [
+        "Add a number and a time limit."
+      ],
+      "result": "Find a student record in less than 5 seconds"
+    },
+    {
+      "type": "example",
+      "title": "Primary key",
+      "statement": "Which field is a good primary key for a student table?",
+      "steps": [
+        "It must be unique for every record."
+      ],
+      "result": "Student ID number"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which stage comes immediately after design in the life cycle?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Implementation"
+          },
+          {
+            "id": "b",
+            "label": "Evaluation",
+            "whyWrong": "It is last."
+          },
+          {
+            "id": "c",
+            "label": "Analysis",
+            "whyWrong": "It comes before design."
+          }
+        ],
+        "answer": "a",
+        "hint": "Build.",
+        "steps": [
+          "Implementation."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a test plan should include erroneous data.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "To check validation.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A field accepts marks from 0 to 20. How many integer values are valid?",
+        "answer": "21",
+        "hint": "Include both ends.",
+        "steps": [
+          "0 to 20 gives 21 values."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which is a boundary test value for a mark field that accepts 0–20?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "20"
+          },
+          {
+            "id": "b",
+            "label": "abc",
+            "whyWrong": "That is erroneous."
+          },
+          {
+            "id": "c",
+            "label": "10",
+            "whyWrong": "That is normal."
+          }
+        ],
+        "answer": "a",
+        "hint": "End of the range.",
+        "steps": [
+          "20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "A range check on a month field accepts:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1 to 12"
+          },
+          {
+            "id": "b",
+            "label": "a to z",
+            "whyWrong": "That is a type check."
+          },
+          {
+            "id": "c",
+            "label": "any text",
+            "whyWrong": "No."
+          }
+        ],
+        "answer": "a",
+        "hint": "Number limits.",
+        "steps": [
+          "1 to 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "User documentation is written for:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "the people who will use the system"
+          },
+          {
+            "id": "b",
+            "label": "only the programmers",
+            "whyWrong": "That is technical documentation."
+          },
+          {
+            "id": "c",
+            "label": "no one",
+            "whyWrong": "Not correct."
+          }
+        ],
+        "answer": "a",
+        "hint": "Audience.",
+        "steps": [
+          "The users."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Leaving the test plan until the end and recording only that the system 'works'.",
+      "why": "A test plan needs specific data, expected results and actual results for each test.",
+      "right": "Plan the tests during design and record every result."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how you would test a date-of-birth field.",
+      "model": "I would test normal dates, boundary dates such as the earliest allowed, and erroneous data such as text or a future date, and compare the actual result with the expected result.",
+      "checklist": [
+        "I mentioned normal data",
+        "I mentioned boundary data",
+        "I mentioned erroneous data"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A school shop database",
+      "situation": "A student builds a database for a school shop.",
+      "tasks": [
+        {
+          "prompt": "Write one measurable objective.",
+          "points": 2,
+          "hint": "Use a number.",
+          "answer": "Record a sale in less than 30 seconds."
+        },
+        {
+          "prompt": "Name two fields and their data types.",
+          "points": 1,
+          "hint": "Data dictionary.",
+          "answer": "Item name: text; price: number."
+        },
+        {
+          "prompt": "Suggest one validation rule for price.",
+          "points": 1,
+          "hint": "Prevent errors.",
+          "answer": "A range check: price must be above 0."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Life cycle",
+          "back": "Analyse, design, implement, test, document, evaluate"
+        },
+        {
+          "front": "Test data",
+          "back": "Normal, boundary and erroneous"
+        },
+        {
+          "front": "Primary key",
+          "back": "A unique field in a table"
+        },
+        {
+          "front": "Evaluation",
+          "back": "Compare with the objectives"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Follow the system life cycle.",
+        "Write measurable objectives.",
+        "Test with normal, boundary and erroneous data.",
+        "Provide user and technical documentation, and evaluate."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which method gathers opinions from many users quickly?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Questionnaire"
+            },
+            {
+              "id": "b",
+              "label": "Code review",
+              "whyWrong": "Not for fact gathering."
+            },
+            {
+              "id": "c",
+              "label": "Backup",
+              "whyWrong": "Not a method."
+            }
+          ],
+          "answer": "a",
+          "hint": "Written questions.",
+          "steps": [
+            "Questionnaire."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A field accepts ages 12 to 20. How many whole-number ages are valid?",
+          "answer": "9",
+          "hint": "20 − 12 + 1.",
+          "steps": [
+            "9."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: an evaluation compares the finished system with the original objectives.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Final stage.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A data dictionary lists:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "fields, types and sizes"
+            },
+            {
+              "id": "b",
+              "label": "only passwords",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "only users",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Database design.",
+          "steps": [
+            "Fields, types and sizes."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A Gantt chart helps to:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "plan the timing of tasks"
+            },
+            {
+              "id": "b",
+              "label": "store data",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "print documents",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Project management.",
+          "steps": [
+            "Plan tasks over time."
+          ]
+        }
+      ]
+    }
+  ]
+}

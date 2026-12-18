@@ -1,0 +1,418 @@
+{
+  "slug": "seconde-math-trigonometrie-cercle-trigonometrique",
+  "locale": "fr",
+  "topicCode": "MATH.TRIGO",
+  "title": "Cercle trigonométrique, cosinus et sinus d'un réel",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE",
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Géométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Convertir degrés et radians et calculer une longueur d'arc",
+    "Placer un réel sur le cercle trigonométrique et donner sa mesure principale",
+    "Utiliser cos² + sin² = 1, les valeurs remarquables et les angles associés"
+  ],
+  "competences": [
+    "Déterminer cosinus et sinus d'un réel à l'aide du cercle trigonométrique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.MATH.GEO.4"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une roue de vélo tourne ; la valve revient au même point à chaque tour. Pour décrire une position sur un cercle avec un **nombre**, on enroule la droite des réels autour d'un cercle de rayon 1. C'est le **cercle trigonométrique** : il donne un sens précis aux nombres cos x et sin x."
+    },
+    {
+      "type": "definition",
+      "term": "Radian",
+      "md": "Un **radian** est la mesure de l'angle au centre qui intercepte, sur un cercle de rayon R, un arc de longueur R. Le tour complet vaut **2π rad = 360°**, donc **π rad = 180°**. Pour convertir : mesure en rad = mesure en degrés × π/180."
+    },
+    {
+      "type": "formula",
+      "label": "Longueur d'un arc",
+      "expr": "l = R × α",
+      "md": "α est la mesure en **radians** de l'angle au centre, R le rayon. Avec α en degrés : l = π R α / 180."
+    },
+    {
+      "type": "definition",
+      "term": "Cercle trigonométrique",
+      "md": "C'est le cercle de centre O et de rayon 1 du plan muni d'un repère orthonormé direct (O ; I, J), **orienté dans le sens direct** (sens inverse des aiguilles d'une montre). À tout réel x on associe le point M du cercle obtenu en enroulant la droite numérique, 0 étant en I. Les réels x et x + 2kπ (k entier) correspondent au **même point**."
+    },
+    {
+      "type": "definition",
+      "term": "Cosinus et sinus d'un réel",
+      "md": "Si M est le point associé à x, **cos x** est l'abscisse de M et **sin x** son ordonnée : M(cos x ; sin x). La **mesure principale** d'un angle est son unique mesure dans l'intervalle ]−π ; π]."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Relation fondamentale et bornes",
+      "md": "Pour tout réel x : **cos² x + sin² x = 1**, −1 ≤ cos x ≤ 1, −1 ≤ sin x ≤ 1, cos(x + 2π) = cos x, sin(x + 2π) = sin x."
+    },
+    {
+      "type": "explain",
+      "title": "Valeurs remarquables",
+      "md": "| x | 0 | π/6 | π/4 | π/3 | π/2 |\n|---|---|---|---|---|---|\n| cos x | 1 | √3/2 | √2/2 | 1/2 | 0 |\n| sin x | 0 | 1/2 | √2/2 | √3/2 | 1 |\n\nAstuce : pour le sinus, 0, 1, 2, 3, 4 se lisent √0/2, √1/2, √2/2, √3/2, √4/2 ; le cosinus se lit à l'envers.",
+      "simpler": "Retiens la ligne du sinus, le cosinus est la même ligne lue de droite à gauche."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Angles associés",
+      "md": "- cos(−x) = cos x ; sin(−x) = −sin x\n- cos(π − x) = −cos x ; sin(π − x) = sin x\n- cos(π + x) = −cos x ; sin(π + x) = −sin x\n- cos(π/2 − x) = sin x ; sin(π/2 − x) = cos x"
+    },
+    {
+      "type": "example",
+      "title": "Mesure principale",
+      "statement": "Donne la mesure principale de 25π/4.",
+      "steps": [
+        "On retire des tours complets : 25π/4 = 24π/4 + π/4 = 6π + π/4.",
+        "6π = 3 tours complets, il reste π/4.",
+        "π/4 appartient à ]−π ; π]."
+      ],
+      "result": "La mesure principale est π/4."
+    },
+    {
+      "type": "example",
+      "title": "Cosinus d'un angle associé",
+      "statement": "Calcule cos(2π/3) et sin(2π/3).",
+      "steps": [
+        "2π/3 = π − π/3.",
+        "cos(π − π/3) = −cos(π/3) = −1/2.",
+        "sin(π − π/3) = sin(π/3) = √3/2."
+      ],
+      "result": "cos(2π/3) = −1/2 et sin(2π/3) = √3/2."
+    },
+    {
+      "type": "example",
+      "title": "Retrouver cos à partir de sin",
+      "statement": "On sait sin x = 3/5 et x ∈ [π/2 ; π]. Calcule cos x.",
+      "steps": [
+        "cos² x = 1 − sin² x = 1 − 9/25 = 16/25.",
+        "Donc cos x = 4/5 ou −4/5.",
+        "Sur [π/2 ; π], l'abscisse est négative."
+      ],
+      "result": "cos x = −4/5."
+    },
+    {
+      "type": "explain",
+      "title": "Lire cosinus et sinus sur le cercle",
+      "md": "Sur le cercle trigonométrique, on lit : cos x sur l'axe des **abscisses** et sin x sur l'axe des **ordonnées**. Le cercle se découpe en quatre quadrants : dans le premier (0 à π/2), cos et sin sont positifs ; dans le deuxième (π/2 à π), cos est négatif et sin positif ; dans le troisième, les deux sont négatifs ; dans le quatrième, cos est positif et sin négatif. Cette lecture suffit pour fixer le signe avant tout calcul."
+    },
+    {
+      "type": "method",
+      "title": "Calculer cos x et sin x",
+      "steps": [
+        "Ramener x à sa mesure principale en retirant des multiples de 2π.",
+        "Se ramener à un angle de [0 ; π/2] avec un angle associé (π − x, π + x, −x).",
+        "Lire la valeur dans le tableau et fixer le signe d'après le quadrant.",
+        "Vérifier avec cos² + sin² = 1."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la mesure en radians de 90° ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "π/2"
+          },
+          {
+            "id": "b",
+            "label": "π",
+            "whyWrong": "π rad vaut 180°."
+          },
+          {
+            "id": "c",
+            "label": "π/4",
+            "whyWrong": "π/4 vaut 45°."
+          }
+        ],
+        "answer": "a",
+        "hint": "180° = π.",
+        "steps": [
+          "90° est la moitié de 180°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : cos x peut valoir 1,2.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Abscisse d'un point d'un cercle de rayon 1.",
+        "steps": [
+          "Les valeurs de cos x sont dans [−1 ; 1]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convertis 3π/4 rad en degrés.",
+        "answer": "135",
+        "hint": "Multiplie par 180/π.",
+        "steps": [
+          "3 × 180/4 = 135°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Sur un cercle de rayon 5 cm, un arc a pour angle au centre 72°. Longueur de l'arc en cm (arrondie au centième) ?",
+        "answer": "6.28",
+        "tolerance": 0.005,
+        "hint": "72° = 2π/5 rad.",
+        "steps": [
+          "l = 5 × 2π/5 = 2π ≈ 6,28 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser une calculatrice réglée en degrés pour un réel exprimé en radians.",
+      "why": "cos(π/3) = 0,5 en radians, mais la calculatrice en degrés lit « 1,047° » et donne 0,9998.",
+      "right": "Régler la calculatrice en radians quand x est un réel."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire sin(π − x) = −sin x.",
+      "why": "On confond avec cos(π − x) = −cos x.",
+      "right": "sin(π − x) = sin x : les deux points sont symétriques par rapport à l'axe des ordonnées."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule cos(π/3) + sin(π/6).",
+        "answer": "1",
+        "hint": "Valeurs remarquables.",
+        "steps": [
+          "1/2 + 1/2 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "La mesure principale de 13π/3 s'écrit λπ. Donne λ (arrondi au dix-millième).",
+        "answer": "0.3333",
+        "tolerance": 0.01,
+        "hint": "13π/3 = 4π + π/3.",
+        "steps": [
+          "Il reste π/3, soit 0,3333 π."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi cos² x + sin² x = 1 pour tout réel x.",
+      "model": "Le point M associé à x est sur le cercle de centre O et de rayon 1. Ses coordonnées sont (cos x ; sin x). La distance OM vaut 1, donc cos² x + sin² x = OM² = 1 d'après Pythagore (distance dans un repère orthonormé).",
+      "checklist": [
+        "J'ai dit que M est sur le cercle de rayon 1",
+        "J'ai dit que M a pour coordonnées (cos x ; sin x)",
+        "J'ai relié OM² = 1 à la somme des carrés"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Sur le cercle",
+      "situation": "Soit x = 5π/6.",
+      "tasks": [
+        {
+          "prompt": "Écris 5π/6 sous la forme π − α avec α dans [0 ; π/2].",
+          "points": 1,
+          "answer": "5π/6 = π − π/6, donc **α = π/6**."
+        },
+        {
+          "prompt": "Calcule cos(5π/6) et sin(5π/6).",
+          "points": 2,
+          "answer": "cos = −cos(π/6) = **−√3/2** ; sin = sin(π/6) = **1/2**."
+        },
+        {
+          "prompt": "Vérifie la relation cos² + sin² = 1.",
+          "points": 1,
+          "answer": "(−√3/2)² + (1/2)² = 3/4 + 1/4 = **1**."
+        },
+        {
+          "prompt": "Convertis 5π/6 en degrés.",
+          "points": 1,
+          "answer": "5 × 180/6 = **150°**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "π rad = 180° ; l = R α (α en radians).",
+        "M(cos x ; sin x) est le point du cercle associé à x.",
+        "cos² x + sin² x = 1 ; valeurs dans [−1 ; 1].",
+        "Valeurs remarquables en 0, π/6, π/4, π/3, π/2.",
+        "Angles associés : x → −x, π − x, π + x, π/2 − x."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "π radians",
+          "back": "180 degrés."
+        },
+        {
+          "front": "Cosinus d'un réel",
+          "back": "Abscisse du point associé sur le cercle trigonométrique."
+        },
+        {
+          "front": "cos(π − x)",
+          "back": "−cos x."
+        },
+        {
+          "front": "Mesure principale",
+          "back": "Mesure de l'intervalle ]−π ; π]."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "60° s'écrit λπ rad. Donne λ (arrondi au dix-millième).",
+          "answer": "0.3333",
+          "tolerance": 0.01,
+          "hint": "60/180.",
+          "steps": [
+            "60/180 = 1/3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la valeur de sin(π/4) ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "√2/2"
+            },
+            {
+              "id": "b",
+              "label": "1/2",
+              "whyWrong": "C'est sin(π/6)."
+            },
+            {
+              "id": "c",
+              "label": "√3/2",
+              "whyWrong": "C'est sin(π/3)."
+            }
+          ],
+          "answer": "a",
+          "hint": "Même abscisse et ordonnée.",
+          "steps": [
+            "cos(π/4) = sin(π/4) = √2/2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "cos x = −0,6 et sin x > 0. Valeur de sin x ?",
+          "answer": "0.8",
+          "hint": "sin² = 1 − 0,36.",
+          "steps": [
+            "sin² = 0,64 ; sin > 0 donc 0,8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : cos(−x) = −cos x.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Symétrie par rapport à l'axe des abscisses.",
+          "steps": [
+            "cos est paire : cos(−x) = cos x."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "La mesure principale de −7π/2 s'écrit λπ. Donne λ.",
+          "answer": "0.5",
+          "tolerance": 0.01,
+          "hint": "−7π/2 + 4π.",
+          "steps": [
+            "−7π/2 + 8π/2 = π/2."
+          ]
+        }
+      ]
+    }
+  ]
+}

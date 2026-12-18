@@ -1,0 +1,400 @@
+{
+  "slug": "gce-a-phy-capacitors-rc-circuits",
+  "locale": "en",
+  "topicCode": "PG.APHY.CAPACITORS",
+  "title": "Capacitors: charge, energy and RC circuits",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Fields and electricity",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use C = Q/V and the energy stored in a capacitor",
+    "Combine capacitors in series and in parallel",
+    "Analyse the charging and discharging of a capacitor through a resistor"
+  ],
+  "competences": [
+    "Use the time constant RC",
+    "Choose the right energy formula from the given data"
+  ],
+  "prerequisites": [
+    "GA.PHY.CIRCUITS"
+  ],
+  "syllabusRefs": [
+    "GCE-A.PHY.PG.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A camera flash in a studio in Douala stores energy in a capacitor and releases it in a fraction of a second. Capacitors store charge, and the speed of charging and discharging is set by the **time constant**."
+    },
+    {
+      "type": "explain",
+      "title": "Capacitance and energy",
+      "md": "A capacitor of capacitance C holding charge Q at potential difference V satisfies C = Q/V. Unit: farad (1 F = 1 C V⁻¹). The energy stored is W = ½QV = ½CV² = Q²/2C, the area under the Q–V graph.",
+      "simpler": "A big capacitor stores more charge for the same voltage."
+    },
+    {
+      "type": "explain",
+      "title": "RC circuits",
+      "md": "Discharging through a resistor R: Q = Q₀ e^(−t/RC), and V and I decay in the same way. The **time constant** τ = RC is the time to fall to 1/e (37 %) of the initial value. Charging: Q = Q₀(1 − e^(−t/RC)).",
+      "simpler": "A big R or big C makes the capacitor discharge more slowly."
+    },
+    {
+      "type": "definition",
+      "term": "Capacitance",
+      "md": "The charge stored per unit potential difference: C = Q/V."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Combinations",
+      "md": "Parallel: C = C₁ + C₂ + …  Series: 1/C = 1/C₁ + 1/C₂ + …; capacitors in series carry the same charge."
+    },
+    {
+      "type": "formula",
+      "label": "Capacitance",
+      "expr": "C = Q/V"
+    },
+    {
+      "type": "formula",
+      "label": "Energy",
+      "expr": "W = ½CV² = ½QV"
+    },
+    {
+      "type": "formula",
+      "label": "Discharge",
+      "expr": "V = V₀ e^(−t/RC)"
+    },
+    {
+      "type": "formula",
+      "label": "Time constant",
+      "expr": "τ = RC"
+    },
+    {
+      "type": "method",
+      "title": "RC discharge calculations",
+      "steps": [
+        "Find τ = RC in seconds.",
+        "Use V = V₀ e^(−t/τ) (or Q or I).",
+        "For a given fraction, t = τ ln(V₀/V).",
+        "For energy, remember it depends on V²."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Charge and energy",
+      "statement": "A 100 μF capacitor is charged to 12 V. Find Q and the energy stored.",
+      "steps": [
+        "Q = CV = 100×10⁻⁶ × 12 = 1.2×10⁻³ C.",
+        "W = ½ × 100×10⁻⁶ × 144."
+      ],
+      "result": "Q = 1.2 mC ; W = 7.2 mJ"
+    },
+    {
+      "type": "example",
+      "title": "Combinations",
+      "statement": "Find the combined capacitance of 4 μF and 12 μF in series and in parallel.",
+      "steps": [
+        "Series: 1/C = 1/4 + 1/12 = 4/12, so 3 μF.",
+        "Parallel: 4 + 12 = 16 μF."
+      ],
+      "result": "3 μF in series ; 16 μF in parallel"
+    },
+    {
+      "type": "example",
+      "title": "Discharge",
+      "statement": "A 1000 μF capacitor charged to 9 V discharges through 10 kΩ. Find V after 20 s.",
+      "steps": [
+        "τ = 10⁴ × 10⁻³ = 10 s.",
+        "V = 9e⁻² = 9 × 0.1353."
+      ],
+      "result": "V ≈ 1.22 V"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "One farad is equivalent to:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "one coulomb per volt"
+          },
+          {
+            "id": "b",
+            "label": "one volt per coulomb",
+            "whyWrong": "That is the inverse."
+          },
+          {
+            "id": "c",
+            "label": "one joule per coulomb",
+            "whyWrong": "That is a volt."
+          }
+        ],
+        "answer": "a",
+        "hint": "C = Q/V.",
+        "steps": [
+          "C V⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: capacitors connected in series carry the same charge.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Charge has no other route.",
+        "steps": [
+          "The charge on each plate is the same."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 220 μF capacitor is charged to 5 V. Find Q in mC.",
+        "answer": "1.1",
+        "hint": "CV.",
+        "steps": [
+          "220×10⁻⁶ × 5 = 1.1×10⁻³ C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 2000 μF capacitor is charged to 6 V. Find the energy stored in mJ.",
+        "answer": "36",
+        "hint": "½CV².",
+        "steps": [
+          "0.5 × 2×10⁻³ × 36 = 0.036 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the combined capacitance in μF of 6 μF and 3 μF in series.",
+        "answer": "2",
+        "hint": "Product over sum.",
+        "steps": [
+          "18/9 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 1000 μF capacitor charged to 10 V discharges through 4.7 kΩ. Find the voltage after 4.7 s, in volts to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "3.68",
+        "hint": "t = τ.",
+        "steps": [
+          "V = 10/e = 3.68 V."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding capacitances in series.",
+      "why": "Series capacitors give a smaller total capacitance.",
+      "right": "Use 1/C = Σ 1/Cᵢ in series; add in parallel."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain what the time constant tells us.",
+      "model": "τ = RC is the time for the charge, voltage or current to fall to 1/e of the initial value. A larger τ means slower discharge.",
+      "checklist": [
+        "I defined τ = RC",
+        "I mentioned 37 % or 1/e",
+        "I linked a larger τ to a slower process"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Camera flash",
+      "situation": "A 470 μF capacitor is charged to 300 V and discharged through a lamp of resistance 50 Ω.",
+      "tasks": [
+        {
+          "prompt": "Find the energy stored.",
+          "points": 2,
+          "hint": "½CV².",
+          "answer": "W = ½ × 470×10⁻⁶ × 300² = 21.2 J."
+        },
+        {
+          "prompt": "Find the time constant and the initial current.",
+          "points": 2,
+          "hint": "τ = RC; I₀ = V₀/R.",
+          "answer": "τ = 470×10⁻⁶ × 50 = 0.0235 s. I₀ = 300/50 = 6.0 A."
+        },
+        {
+          "prompt": "Find the time for the voltage to fall to 100 V.",
+          "points": 3,
+          "hint": "Use the natural logarithm.",
+          "answer": "t = τ ln(300/100) = 0.0235 × 1.0986 = 0.0258 s."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "C",
+          "back": "Q/V"
+        },
+        {
+          "front": "Energy",
+          "back": "½CV²"
+        },
+        {
+          "front": "Series",
+          "back": "1/C = Σ1/Cᵢ"
+        },
+        {
+          "front": "τ",
+          "back": "RC, fall to 37 %"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "C = Q/V in farads.",
+        "Energy = ½CV².",
+        "Add in parallel, reciprocals in series.",
+        "Discharge is exponential with τ = RC."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The energy stored in a capacitor is represented on a Q–V graph by:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "the gradient",
+              "whyWrong": "The gradient is C."
+            },
+            {
+              "id": "b",
+              "label": "the area under the line"
+            },
+            {
+              "id": "c",
+              "label": "the intercept",
+              "whyWrong": "There is no energy intercept."
+            }
+          ],
+          "answer": "b",
+          "hint": "Work = ∫V dQ.",
+          "steps": [
+            "Area under the line."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Capacitors of 2, 3 and 5 μF are in parallel. Find the total in μF.",
+          "answer": "10",
+          "hint": "Add.",
+          "steps": [
+            "10."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: doubling the time constant doubles the time to fall to a given fraction of the initial voltage.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "t = τ ln(V₀/V).",
+          "steps": [
+            "t is proportional to τ."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A capacitor discharges with τ = 10 s from 100 V. Find the voltage after 20 s in volts to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "13.53",
+          "hint": "100e⁻².",
+          "steps": [
+            "13.53 V."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A capacitor of 1 mF holds a charge of 2 mC. Find the energy stored in mJ.",
+          "answer": "2",
+          "hint": "Q²/2C.",
+          "steps": [
+            "(2×10⁻³)²/(2×10⁻³) = 2×10⁻³ J."
+          ]
+        }
+      ]
+    }
+  ]
+}

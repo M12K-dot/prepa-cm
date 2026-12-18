@@ -1,0 +1,313 @@
+{
+  "slug": "cep-math-partage-moyenne-pourcentage",
+  "locale": "fr",
+  "topicCode": "CEP.MATH_PROBLEMES",
+  "title": "Partage, moyenne et pourcentage simple",
+  "subject": "MATH",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Résolution de problèmes",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Partager une quantité en parts égales",
+    "Calculer une moyenne simple",
+    "Calculer un pourcentage simple (10 %, 25 %, 50 %)",
+    "Choisir la bonne opération dans un problème"
+  ],
+  "competences": [
+    "Résoudre des problèmes de partage et de moyenne de la vie courante",
+    "Comprendre un pourcentage (remise, part)"
+  ],
+  "prerequisites": ["CEP.MATH_NUMERATION", "CEP.MATH_FRACTIONS"],
+  "syllabusRefs": ["CEP.MATH.PB.2"],
+  "sources": ["cep-minedub-curriculum-primaire-2018"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Partager 1 200 FCFA entre 4 amis, trouver la note moyenne d'un élève, calculer une remise de 10 % au marché : voilà trois problèmes très courants. Ils utilisent le **partage**, la **moyenne** et le **pourcentage**.\n\nDans cette leçon, nous apprenons à résoudre ces trois types de problèmes."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><rect x='10' y='10' width='160' height='16' fill='#fde68a'/><g stroke='#cbd5e1' stroke-width='1'><line x1='10' y1='10' x2='10' y2='170'/><line x1='26' y1='10' x2='26' y2='170'/><line x1='42' y1='10' x2='42' y2='170'/><line x1='58' y1='10' x2='58' y2='170'/><line x1='74' y1='10' x2='74' y2='170'/><line x1='90' y1='10' x2='90' y2='170'/><line x1='106' y1='10' x2='106' y2='170'/><line x1='122' y1='10' x2='122' y2='170'/><line x1='138' y1='10' x2='138' y2='170'/><line x1='154' y1='10' x2='154' y2='170'/><line x1='170' y1='10' x2='170' y2='170'/><line x1='10' y1='10' x2='170' y2='10'/><line x1='10' y1='26' x2='170' y2='26'/><line x1='10' y1='42' x2='170' y2='42'/><line x1='10' y1='58' x2='170' y2='58'/><line x1='10' y1='74' x2='170' y2='74'/><line x1='10' y1='90' x2='170' y2='90'/><line x1='10' y1='106' x2='170' y2='106'/><line x1='10' y1='122' x2='170' y2='122'/><line x1='10' y1='138' x2='170' y2='138'/><line x1='10' y1='154' x2='170' y2='154'/><line x1='10' y1='170' x2='170' y2='170'/></g><rect x='10' y='10' width='160' height='160' fill='none' stroke='#334155' stroke-width='2'/><text x='90' y='190' font-size='13' text-anchor='middle' fill='#b45309'>10 % = 10 cases sur 100</text></svg>",
+      "alt": "Un carré divisé en 100 petites cases (10 sur 10). La première ligne de 10 cases est colorée en jaune : elle représente 10 %, c'est-à-dire 10 cases sur 100.",
+      "caption": "Un pourcentage est une part sur 100 : 10 % = 10 sur 100. Une remise de 10 % sur 2 000 F enlève 200 F."
+    },
+    {
+      "type": "lab",
+      "title": "Moyenne et remise",
+      "md": "Change les trois notes d'Awa, puis le prix et la remise du pagne. La moyenne est affichée arrondie au centième quand la division ne tombe pas juste ; la somme des notes, elle, est exacte.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Note 1",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 15
+        },
+        {
+          "name": "b",
+          "label": "Note 2",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 11
+        },
+        {
+          "name": "c",
+          "label": "Note 3",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 13
+        },
+        {
+          "name": "p",
+          "label": "Prix du pagne",
+          "min": 1000,
+          "max": 20000,
+          "step": 500,
+          "value": 8000,
+          "unit": "FCFA"
+        },
+        {
+          "name": "r",
+          "label": "Remise",
+          "min": 0,
+          "max": 50,
+          "step": 5,
+          "value": 25,
+          "unit": "%"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Somme des notes",
+          "expr": "a+b+c",
+          "digits": 0
+        },
+        {
+          "label": "Moyenne (arrondie au centième)",
+          "expr": "(a+b+c)/3",
+          "digits": 2
+        },
+        {
+          "label": "Montant de la remise",
+          "expr": "p*r/100",
+          "digits": 0,
+          "unit": "FCFA"
+        },
+        {
+          "label": "Prix à payer",
+          "expr": "p-p*r/100",
+          "digits": 0,
+          "unit": "FCFA"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Le partage en parts égales",
+      "md": "**Partager** une quantité en parts **égales**, c'est faire une **division**.\n\nPour partager une quantité entre un certain nombre de personnes : on divise la quantité par le nombre de personnes.\n\nExemple : partager 1 200 FCFA entre 4 amis → 1 200 ÷ 4 = 300 FCFA chacun.\n\nParfois, il reste quelque chose : c'est le **reste** de la division.",
+      "simpler": "Partager en parts égales = diviser la quantité par le nombre de parts.",
+      "more": "Attention à la question : « combien chacun reçoit » (division) n'est pas « combien en tout » (multiplication)."
+    },
+    {
+      "type": "explain",
+      "title": "La moyenne",
+      "md": "La **moyenne** de plusieurs nombres se calcule en **deux étapes** :\n1. On **additionne** tous les nombres.\n2. On **divise** la somme par le nombre de nombres.\n\nExemple : un élève a eu 12, 14 et 10 en calcul. Moyenne = (12 + 14 + 10) ÷ 3 = 36 ÷ 3 = **12**.\n\nLa moyenne est un nombre « au milieu » : elle résume plusieurs résultats par un seul.",
+      "simpler": "Moyenne = (on additionne tout) puis (on divise par le nombre de valeurs).",
+      "more": "Une moyenne est toujours comprise entre la plus petite et la plus grande des valeurs."
+    },
+    {
+      "type": "explain",
+      "title": "Le pourcentage simple",
+      "md": "Un **pourcentage** est une part sur 100. **« pour cent »** veut dire « sur 100 ».\n- **50 %** = la moitié = ÷ 2.\n- **25 %** = le quart = ÷ 4.\n- **10 %** = le dixième = ÷ 10.\n\nExemple : 10 % de 2 000 FCFA → 2 000 ÷ 10 = 200 FCFA.\n\nPour calculer x % d'une quantité, on peut faire : quantité × x ÷ 100.",
+      "simpler": "50 % = moitié (÷2), 25 % = quart (÷4), 10 % = dixième (÷10). « pour cent » = sur 100.",
+      "more": "Une remise (réduction) de 10 % sur un prix, c'est enlever le dixième du prix."
+    },
+    {
+      "type": "example",
+      "title": "Un partage",
+      "statement": "On partage 1 500 FCFA également entre 5 enfants. Combien reçoit chaque enfant ?",
+      "steps": [
+        "Partage égal = division.",
+        "1 500 ÷ 5 = 300."
+      ],
+      "result": "Chaque enfant reçoit 300 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Une moyenne et un pourcentage",
+      "statement": "Awa a eu 15, 11 et 13 en lecture. Un pagne coûte 8 000 FCFA avec 25 % de remise. Calcule la moyenne d'Awa, puis la remise sur le pagne.",
+      "steps": [
+        "Moyenne : (15 + 11 + 13) ÷ 3 = 39 ÷ 3 = 13.",
+        "Remise de 25 % = le quart : 8 000 ÷ 4 = 2 000 FCFA."
+      ],
+      "result": "Moyenne d'Awa : 13. Remise sur le pagne : 2 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Pour partager une somme en parts égales, quelle opération utilise-t-on ?",
+        "choices": [
+          { "id": "a", "label": "La division" },
+          { "id": "b", "label": "La multiplication", "whyWrong": "La multiplication sert à répéter, pas à partager." },
+          { "id": "c", "label": "L'addition", "whyWrong": "L'addition réunit, elle ne partage pas." }
+        ],
+        "answer": "a",
+        "hint": "On coupe en parts égales.",
+        "steps": ["Partager en parts égales, c'est diviser."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On partage 20 bonbons entre 4 enfants, à parts égales. Combien chacun en reçoit-il ?",
+        "answer": "5",
+        "hint": "Divise 20 par 4.",
+        "steps": ["20 ÷ 4 = 5 bonbons chacun."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule 50 % de 600 FCFA.",
+        "answer": "300",
+        "hint": "50 % = la moitié.",
+        "steps": ["50 % = moitié : 600 ÷ 2 = 300 FCFA."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un élève a eu 8, 12 et 16. Quelle est sa moyenne ?",
+        "answer": "12",
+        "hint": "Additionne les trois notes, puis divise par 3.",
+        "steps": ["8 + 12 + 16 = 36.", "36 ÷ 3 = 12."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour la moyenne de 10, 14 et 12, faire (10 + 14 + 12) ÷ 2 = 18.",
+      "why": "On a divisé par 2 au lieu de 3. Il faut diviser par le nombre de valeurs, ici 3 notes.",
+      "right": "(10 + 14 + 12) ÷ 3 = 36 ÷ 3 = 12."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un article coûte 5 000 FCFA. Le marchand fait une remise de 10 %. Combien d'argent la remise fait-elle gagner ?",
+        "answer": "500",
+        "hint": "10 % = le dixième : divise par 10.",
+        "steps": ["10 % de 5 000 = 5 000 ÷ 10 = 500 FCFA."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un pantalon coûte 8 000 FCFA. Avec une remise de 25 %, combien le paie-t-on finalement ?",
+        "answer": "6000",
+        "hint": "Calcule d'abord la remise (le quart), puis enlève-la du prix.",
+        "steps": ["Remise : 25 % de 8 000 = 8 000 ÷ 4 = 2 000 FCFA.", "Prix payé : 8 000 − 2 000 = 6 000 FCFA."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Partager en parts égales = diviser la quantité par le nombre de parts.",
+        "Moyenne = additionner toutes les valeurs, puis diviser par leur nombre.",
+        "« pour cent » veut dire « sur 100 ».",
+        "50 % = ÷ 2 ; 25 % = ÷ 4 ; 10 % = ÷ 10.",
+        "Une remise se calcule, puis se soustrait du prix pour obtenir le prix payé."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Comment partager en parts égales ?", "back": "On divise la quantité par le nombre de parts." },
+        { "front": "Comment calculer une moyenne ?", "back": "On additionne tout, puis on divise par le nombre de valeurs." },
+        { "front": "50 % d'une quantité, c'est ?", "back": "La moitié (÷ 2)." },
+        { "front": "10 % d'une quantité, c'est ?", "back": "Le dixième (÷ 10)." },
+        { "front": "25 % d'une quantité, c'est ?", "back": "Le quart (÷ 4)." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule 50 % de 400.",
+          "answer": "200",
+          "hint": "La moitié de 400.",
+          "steps": ["50 % = ÷ 2 : 400 ÷ 2 = 200."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "On partage 3 600 FCFA entre 6 personnes. Combien chacune reçoit-elle ?",
+          "answer": "600",
+          "hint": "Divise 3 600 par 6.",
+          "steps": ["3 600 ÷ 6 = 600 FCFA chacune."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule 10 % de 3 000 FCFA.",
+          "answer": "300",
+          "hint": "Le dixième.",
+          "steps": ["3 000 ÷ 10 = 300 FCFA."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un élève a obtenu 9, 13, 11 et 15. Quelle est sa moyenne ?",
+          "answer": "12",
+          "hint": "Additionne les 4 notes, puis divise par 4.",
+          "steps": ["9 + 13 + 11 + 15 = 48.", "48 ÷ 4 = 12."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un sac coûte 12 000 FCFA. Avec une remise de 25 %, combien paie-t-on ?",
+          "answer": "9000",
+          "hint": "Remise = le quart ; prix payé = prix − remise.",
+          "steps": ["Remise : 12 000 ÷ 4 = 3 000 FCFA.", "Prix payé : 12 000 − 3 000 = 9 000 FCFA."]
+        }
+      ]
+    }
+  ]
+}

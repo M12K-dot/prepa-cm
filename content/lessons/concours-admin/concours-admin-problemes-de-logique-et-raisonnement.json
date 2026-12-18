@@ -1,0 +1,310 @@
+{
+  "slug": "concours-admin-problemes-de-logique-et-raisonnement",
+  "locale": "fr",
+  "topicCode": "CG.LOGIC.PROBLEMES",
+  "title": "Problèmes de calcul rapide",
+  "subject": "LOGIC",
+  "exams": [
+    "POLICE",
+    "GENDARMERIE",
+    "DOUANES",
+    "EMIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Logique : problèmes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Déduire avec un tableau",
+    "Résoudre un problème d'âges ou de partage",
+    "Dénombrer des cas simples"
+  ],
+  "competences": [
+    "Maîtriser : Problèmes de calcul rapide"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.LOGIC.PROBLEMES"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les problèmes de logique n'exigent **pas** de savoir avancé : ils demandent de la **méthode** : lire, schématiser, éliminer, vérifier. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Méthodes",
+      "md": "**1.** Lire l'énoncé en entier. **2.** Noter les données (inconnues, relations). **3.** Choisir un outil : **tableau** de déduction (un X dans chaque case exclue), **schéma**, **équation**, **liste** de cas. **4.** Éliminer les cas impossibles. **5.** Vérifier la réponse dans l'énoncé. Pour des affirmations « un menteur / un véridique », on teste chaque hypothèse et on garde celle qui n'entraîne **aucune contradiction**."
+    },
+    {
+      "type": "explain",
+      "title": "Types classiques",
+      "md": "**Âges** : Paul a 3 ans de plus que Luc ; la somme est 27 → Luc = x, Paul = x + 3 ; 2x + 3 = 27 ; x = 12 ; Paul = 15. **Partage** : 120 bonbons partagés en parts égales entre 8 enfants → 15 chacun. **Trajets** : distance = vitesse × temps. **Dénombrement** : avec 3 pantalons et 4 chemises, on peut faire 3 × 4 = **12 tenues**. **Poignées de main** : n personnes se serrent la main une fois chacune : n(n − 1)/2, soit 10 pour 5 personnes."
+    },
+    {
+      "type": "example",
+      "title": "Âges",
+      "statement": "Paul a 3 ans de plus que Luc ; somme 27.",
+      "steps": [
+        "2x + 3 = 27."
+      ],
+      "result": "Luc 12 ans ; Paul 15 ans."
+    },
+    {
+      "type": "example",
+      "title": "Dénombrement",
+      "statement": "3 pantalons et 4 chemises.",
+      "steps": [
+        "3 × 4."
+      ],
+      "result": "12 tenues."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Âge de Luc : Paul a 3 ans de plus que Luc ; somme 27.",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "2x + 3 = 27.",
+        "steps": [
+          "2x + 3 = 27. Résultat : 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Âge de Paul dans le même problème :",
+        "answer": "15",
+        "tolerance": 0,
+        "hint": "12 + 3.",
+        "steps": [
+          "12 + 3. Résultat : 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Part de chaque enfant : 120 bonbons pour 8 enfants.",
+        "answer": "15",
+        "tolerance": 0,
+        "hint": "120/8.",
+        "steps": [
+          "120/8. Résultat : 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre de tenues : 3 pantalons et 4 chemises.",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "3 × 4.",
+        "steps": [
+          "3 × 4. Résultat : 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Poignées de main entre 5 personnes :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "5 × 4/2.",
+        "steps": [
+          "5 × 4/2. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chercher la réponse sans noter les données.",
+      "why": "Un tableau évite les oublis et les contradictions.",
+      "right": "Noter et organiser."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un problème d'âges",
+      "situation": "Aujourd'hui, un père a 4 fois l'âge de son fils. Dans 5 ans, la somme de leurs âges sera 70.",
+      "tasks": [
+        {
+          "prompt": "Écris l'équation (x = âge du fils).",
+          "points": 2,
+          "hint": "Somme dans 5 ans : (4x + 5) + (x + 5).",
+          "answer": "5x + 10 = 70."
+        },
+        {
+          "prompt": "Calcule l'âge du fils.",
+          "points": 2,
+          "hint": "5x = 60.",
+          "answer": "12 ans."
+        },
+        {
+          "prompt": "Calcule l'âge du père.",
+          "points": 2,
+          "hint": "4 × 12.",
+          "answer": "48 ans."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Lire, noter, choisir un outil.",
+        "Éliminer.",
+        "Vérifier.",
+        "Âges : équation.",
+        "Dénombrer : multiplier."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Tableau",
+          "back": "Éliminer par croix."
+        },
+        {
+          "front": "Équation",
+          "back": "Traduire l'énoncé."
+        },
+        {
+          "front": "Vérifier",
+          "back": "Relire l'énoncé."
+        },
+        {
+          "front": "Dénombrement",
+          "back": "Multiplier les choix."
+        },
+        {
+          "front": "Poignées de main",
+          "back": "n(n − 1)/2."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Distance (km) : 60 km/h pendant 2 h 30.",
+          "answer": "150",
+          "tolerance": 0,
+          "hint": "60 × 2,5.",
+          "steps": [
+            "60 × 2,5. Résultat : 150."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Durée (h) : 180 km à 60 km/h.",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "180/60.",
+          "steps": [
+            "180/60. Résultat : 3."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Nombre de nombres de deux chiffres différents formés avec 1, 2, 3 :",
+          "answer": "6",
+          "tolerance": 0,
+          "hint": "3 × 2.",
+          "steps": [
+            "3 × 2. Résultat : 6."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un menteur dit toujours :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la vérité",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "rien",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "des affirmations fausses"
+            }
+          ],
+          "answer": "c",
+          "hint": "Définition du problème.",
+          "steps": [
+            "La bonne réponse est : des affirmations fausses."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pour éliminer un cas dans un tableau on utilise :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une croix"
+            },
+            {
+              "id": "b",
+              "label": "un chiffre au hasard",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "un point d'exclamation",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Méthode.",
+          "steps": [
+            "La bonne réponse est : une croix."
+          ]
+        }
+      ]
+    }
+  ]
+}

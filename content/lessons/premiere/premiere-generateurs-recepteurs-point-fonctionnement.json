@@ -1,0 +1,389 @@
+{
+  "slug": "premiere-generateurs-recepteurs-point-fonctionnement",
+  "locale": "fr",
+  "topicCode": "PF.PHY.GENERATEURS",
+  "title": "Générateurs, récepteurs et point de fonctionnement",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Physique : électricité et optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire la loi d'Ohm d'un générateur et d'un récepteur",
+    "Faire le bilan de puissance et calculer un rendement",
+    "Déterminer le point de fonctionnement d'un circuit"
+  ],
+  "competences": [
+    "Prévoir l'intensité dans un circuit série comportant générateur, moteur et résistance"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.PHY.GENERATEURS"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un village près d'Ebolowa sans réseau électrique, une batterie alimente une petite pompe. La batterie **fournit** de l'énergie, la pompe en **reçoit** et la transforme. Quelle intensité va circuler ? Quelle part de l'énergie est vraiment utile ?"
+    },
+    {
+      "type": "definition",
+      "term": "Générateur et récepteur",
+      "md": "Un **générateur** convertit une forme d'énergie en énergie électrique (pile, panneau solaire). Un **récepteur** actif convertit de l'énergie électrique en une autre forme qui n'est pas seulement de la chaleur (moteur, électrolyseur)."
+    },
+    {
+      "type": "formula",
+      "label": "Tension aux bornes d'un générateur linéaire",
+      "expr": "U = E − r·I",
+      "md": "E : force électromotrice (V) ; r : résistance interne (Ω) ; I : intensité (A). Convention générateur."
+    },
+    {
+      "type": "formula",
+      "label": "Tension aux bornes d'un récepteur linéaire",
+      "expr": "U = E′ + r′·I",
+      "md": "E′ : force contre-électromotrice (V) ; r′ : résistance interne (Ω). Convention récepteur."
+    },
+    {
+      "type": "explain",
+      "title": "Le bilan de puissance du générateur",
+      "md": "On multiplie U = E − rI par I : **UI = EI − rI²**.\n\n- EI : puissance totale convertie ;\n- UI : puissance électrique fournie au circuit ;\n- rI² : puissance perdue par effet Joule.\n\nRendement : **η = U/E**.",
+      "simpler": "La pile produit une certaine puissance, en garde une partie qui la chauffe, et donne le reste."
+    },
+    {
+      "type": "explain",
+      "title": "Le bilan de puissance du récepteur",
+      "md": "On multiplie U = E′ + r′I par I : **UI = E′I + r′I²**.\n\n- UI : puissance reçue ;\n- E′I : puissance utile (mécanique pour un moteur) ;\n- r′I² : pertes Joule.\n\nRendement : **η′ = E′/U**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de Pouillet (circuit série à une seule maille)",
+      "md": "**I = (ΣE − ΣE′) / ΣR**\n\nΣR est la somme de toutes les résistances de la maille, internes comprises. Le courant ne passe que si ΣE > ΣE′."
+    },
+    {
+      "type": "definition",
+      "term": "Point de fonctionnement",
+      "md": "C'est le couple (U ; I) commun au générateur et au dipôle branché à ses bornes. Graphiquement, c'est **l'intersection des deux caractéristiques** U = f(I)."
+    },
+    {
+      "type": "example",
+      "title": "Pile et résistance",
+      "statement": "Un générateur (E = 12 V, r = 2 Ω) alimente un conducteur ohmique R = 10 Ω. Trouve le point de fonctionnement.",
+      "steps": [
+        "Générateur : U = 12 − 2I.",
+        "Résistance : U = 10I.",
+        "10I = 12 − 2I donne I = 1 A.",
+        "U = 10 × 1 = 10 V."
+      ],
+      "result": "Point de fonctionnement : U = 10 V, I = 1 A."
+    },
+    {
+      "type": "example",
+      "title": "Batterie et moteur",
+      "statement": "Une batterie (E = 24 V, r = 1 Ω) alimente un moteur (E′ = 18 V, r′ = 2 Ω). Calcule I, la puissance utile et le rendement du moteur.",
+      "steps": [
+        "Pouillet : I = (24 − 18)/(1 + 2) = 2 A.",
+        "Tension commune : U = 18 + 2 × 2 = 22 V.",
+        "Puissance utile : E′I = 36 W.",
+        "Rendement : 18/22 ≈ 0,82."
+      ],
+      "result": "I = 2 A ; 36 W utiles ; rendement du moteur environ 82 %."
+    },
+    {
+      "type": "method",
+      "title": "Déterminer un point de fonctionnement",
+      "steps": [
+        "Écrire la relation U = f(I) du générateur.",
+        "Écrire la relation U = f(I) du récepteur.",
+        "Égaler les deux tensions et résoudre en I.",
+        "Calculer U et vérifier avec les deux relations."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle relation donne la tension d'un moteur en fonctionnement ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "U = E′ − r′I",
+            "whyWrong": "C'est la forme d'un générateur."
+          },
+          {
+            "id": "b",
+            "label": "U = E′ + r′I"
+          },
+          {
+            "id": "c",
+            "label": "U = r′I",
+            "whyWrong": "C'est la loi d'Ohm d'un conducteur ohmique, sans force contre-électromotrice."
+          }
+        ],
+        "answer": "b",
+        "hint": "Le moteur est un récepteur.",
+        "steps": [
+          "Pour un récepteur : U = E′ + r′I."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : quand un générateur ne débite pas (I = 0), la tension à ses bornes vaut E.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Remplace I par 0.",
+        "steps": [
+          "U = E − r × 0 = E."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un générateur a E = 9 V et r = 1,5 Ω. Quelle est sa tension quand il débite 2 A (en V) ?",
+        "answer": "6",
+        "hint": "U = E − rI.",
+        "steps": [
+          "U = 9 − 1,5 × 2 = 6 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "E = 6 V, r = 1 Ω, R = 5 Ω. Calcule I en ampères.",
+        "answer": "1",
+        "hint": "Pouillet.",
+        "steps": [
+          "I = 6/(1 + 5) = 1 A."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dans la loi de Pouillet, oublier les résistances internes.",
+      "why": "r et r′ s'opposent aussi au passage du courant et dissipent de l'énergie.",
+      "right": "Mettre au dénominateur toutes les résistances de la maille, internes comprises."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer U = E′ + r′I à un moteur dont le rotor est bloqué.",
+      "why": "Rotor bloqué, il n'y a plus de conversion mécanique : E′ = 0.",
+      "right": "Le moteur bloqué se comporte comme une résistance : U = r′I, avec un risque d'échauffement."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un générateur (E = 12 V, r = 2 Ω) débite 1,5 A. Quel est son rendement (nombre entre 0 et 1) ?",
+        "answer": "0.75",
+        "hint": "η = U/E.",
+        "steps": [
+          "U = 12 − 3 = 9 V.",
+          "η = 9/12 = 0,75."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "E = 30 V, r = 2 Ω alimente en série une résistance R = 5 Ω et un moteur (E′ = 12 V, r′ = 2 Ω). Calcule I en ampères.",
+        "answer": "2",
+        "hint": "I = (E − E′)/(r + R + r′).",
+        "steps": [
+          "I = (30 − 12)/9 = 2 A."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi la tension d'une pile baisse quand elle débite plus de courant, mais pas celle qu'on mesure à vide.",
+      "model": "La pile a une résistance interne r. Quand un courant I la traverse, une partie rI de la force électromotrice est perdue à l'intérieur : U = E − rI. Plus I est grand, plus la perte est grande. À vide, I = 0, il n'y a pas de perte et U = E.",
+      "checklist": [
+        "J'ai parlé de la résistance interne",
+        "J'ai écrit U = E − rI",
+        "J'ai expliqué le cas I = 0"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La pompe solaire du village",
+      "situation": "Une batterie (E = 24 V, r = 0,5 Ω) alimente le moteur d'une pompe (E′ = 20 V, r′ = 1,5 Ω).",
+      "tasks": [
+        {
+          "prompt": "Calcule l'intensité du courant.",
+          "points": 2,
+          "answer": "I = (24 − 20)/(0,5 + 1,5) = **2 A**."
+        },
+        {
+          "prompt": "Calcule la tension aux bornes du moteur et vérifie avec la batterie.",
+          "points": 2,
+          "answer": "Moteur : U = 20 + 1,5 × 2 = **23 V**. Batterie : U = 24 − 0,5 × 2 = 23 V."
+        },
+        {
+          "prompt": "Calcule la puissance utile et le rendement du moteur.",
+          "points": 2,
+          "answer": "Pu = E′I = **40 W** ; η = 20/23 ≈ **0,87**."
+        },
+        {
+          "prompt": "Quelle énergie utile le moteur fournit-il en 3 heures, en Wh ?",
+          "points": 1,
+          "answer": "40 × 3 = **120 Wh**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Générateur : U = E − rI.",
+        "Récepteur : U = E′ + r′I.",
+        "Rendements : U/E pour le générateur, E′/U pour le récepteur.",
+        "Pouillet : I = (ΣE − ΣE′)/ΣR.",
+        "Point de fonctionnement : intersection des deux caractéristiques."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Force électromotrice E",
+          "back": "Tension à vide d'un générateur (en V)."
+        },
+        {
+          "front": "Pertes Joule",
+          "back": "r·I²."
+        },
+        {
+          "front": "Rendement d'un moteur",
+          "back": "E′/U."
+        },
+        {
+          "front": "Point de fonctionnement",
+          "back": "Couple (U ; I) commun aux deux dipôles."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Quelle puissance fournit un générateur sous 10 V débitant 0,5 A (en W) ?",
+          "answer": "5",
+          "hint": "P = UI.",
+          "steps": [
+            "P = 10 × 0,5 = 5 W."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un moteur (E′ = 10 V, r′ = 1 Ω) est traversé par 2 A. Quelle est la tension à ses bornes (en V) ?",
+          "answer": "12",
+          "hint": "U = E′ + r′I.",
+          "steps": [
+            "U = 10 + 2 = 12 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Même moteur : quelle puissance mécanique théorique E′I fournit-il (en W) ?",
+          "answer": "20",
+          "hint": "Puissance utile = E′I.",
+          "steps": [
+            "10 × 2 = 20 W."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Sur un graphique U = f(I), où lit-on le point de fonctionnement ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "À l'intersection des deux caractéristiques"
+            },
+            {
+              "id": "b",
+              "label": "À l'ordonnée à l'origine du générateur",
+              "whyWrong": "C'est E, obtenue quand I = 0."
+            },
+            {
+              "id": "c",
+              "label": "À l'abscisse à l'origine du générateur",
+              "whyWrong": "C'est l'intensité de court-circuit."
+            }
+          ],
+          "answer": "a",
+          "hint": "Les deux dipôles ont la même tension et la même intensité.",
+          "steps": [
+            "Le couple (U ; I) doit vérifier les deux relations."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une pile (E = 4,5 V) débite 0,5 A et sa tension vaut alors 3,5 V. Que vaut r (en Ω) ?",
+          "answer": "2",
+          "hint": "U = E − rI.",
+          "steps": [
+            "rI = 1 V donc r = 1/0,5 = 2 Ω."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "slug": "gce-o-phy-motion-newton-momentum",
+  "locale": "en",
+  "topicCode": "GO.PHY.MOTION",
+  "title": "Motion, Newton's laws and momentum",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Measurement and mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe motion with speed, velocity and acceleration and read motion graphs",
+    "Use the equations of uniformly accelerated motion",
+    "State Newton's three laws and apply F = ma",
+    "Apply conservation of momentum to collisions"
+  ],
+  "competences": [
+    "Extract acceleration and distance from a velocity-time graph",
+    "Solve a two-body collision with a clear sign convention"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.PHY.MEC.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A motorbike taxi in Douala brakes hard: the bike slows, but a passenger tends to keep going. To explain this we need to describe motion (velocity, acceleration) and its cause (force)."
+    },
+    {
+      "type": "definition",
+      "term": "Distance, displacement, speed, velocity, acceleration",
+      "md": "- **Distance**: length of the path (scalar). **Displacement**: distance in a stated direction (vector).\n- **Speed** = distance/time. **Velocity** = displacement/time (vector).\n- **Acceleration** = change in velocity/time taken; unit m/s². A negative value along the direction of motion is a deceleration."
+    },
+    {
+      "type": "explain",
+      "title": "Motion graphs",
+      "md": "- Distance-time graph: the **gradient** is the speed. A flat line means at rest.\n- Velocity-time graph: the **gradient** is the acceleration; the **area under the graph** is the distance travelled (motion in one direction)."
+    },
+    {
+      "type": "formula",
+      "label": "Uniformly accelerated motion",
+      "expr": "v = u + at ; s = ut + ½at² ; v² = u² + 2as ; s = ½(u + v)t",
+      "md": "u initial velocity, v final velocity, a acceleration, s displacement, t time."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Newton's laws of motion",
+      "md": "1. A body stays at rest or moves with constant velocity unless a resultant external force acts on it.\n2. The resultant force equals the rate of change of momentum; for constant mass **F = ma**, with F in the direction of a.\n3. If body A exerts a force on body B, then B exerts an equal and opposite force on A."
+    },
+    {
+      "type": "explain",
+      "title": "Inertia, weight and free fall",
+      "md": "**Inertia** is the reluctance of a body to change its state of motion; it increases with mass. **Weight** W = mg is a force in newtons; mass is in kilograms. Near the Earth, ignoring air resistance, all bodies fall with acceleration g ≈ 10 m/s².\n\nWith air resistance, a falling body speeds up until resistance equals weight; it then falls at constant **terminal velocity**.",
+      "simpler": "No resultant force does not mean no motion. It means no change of motion."
+    },
+    {
+      "type": "definition",
+      "term": "Momentum and impulse",
+      "md": "**Momentum** p = mv (kg m/s), a vector. **Impulse** = force × time = change in momentum (N s).\n\n**Conservation of momentum**: in a collision or explosion with no external resultant force, total momentum before = total momentum after."
+    },
+    {
+      "type": "method",
+      "title": "Solving a collision problem",
+      "steps": [
+        "Choose a positive direction.",
+        "List masses and velocities before and after, with signs.",
+        "Write total momentum before = total momentum after.",
+        "If the bodies stick together, use the combined mass with one velocity.",
+        "Solve, then interpret the sign as a direction."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Accelerating car",
+      "statement": "A car starts from rest and accelerates at 3 m/s² for 8 s. Find its final velocity and the distance travelled.",
+      "steps": [
+        "u = 0, a = 3, t = 8.",
+        "v = u + at = 24 m/s.",
+        "s = ut + ½at² = ½ × 3 × 64 = 96 m."
+      ],
+      "result": "24 m/s and 96 m."
+    },
+    {
+      "type": "example",
+      "title": "Trolleys that stick",
+      "statement": "A 2 kg trolley moving at 6 m/s hits a stationary 4 kg trolley and they move off together. Find their common velocity.",
+      "steps": [
+        "Momentum before = 2 × 6 + 4 × 0 = 12 kg m/s.",
+        "Momentum after = (2 + 4)v = 6v.",
+        "6v = 12, so v = 2 m/s."
+      ],
+      "result": "2 m/s in the original direction."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a body moving at constant velocity has zero resultant force on it.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Think of Newton's first law.",
+        "steps": [
+          "Constant velocity means zero acceleration.",
+          "So the resultant force is zero: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What does the area under a velocity-time graph represent?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Acceleration",
+            "whyWrong": "Acceleration is the gradient."
+          },
+          {
+            "id": "b",
+            "label": "Distance travelled"
+          },
+          {
+            "id": "c",
+            "label": "Force",
+            "whyWrong": "Force needs the mass as well."
+          }
+        ],
+        "answer": "b",
+        "hint": "Multiply the axes: m/s × s.",
+        "steps": [
+          "(m/s) × s = m, a distance."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the resultant force, in N, that gives a 1 200 kg car an acceleration of 2 m/s².",
+        "answer": "2400",
+        "hint": "F = ma.",
+        "steps": [
+          "1 200 × 2 = 2 400 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A velocity rises uniformly from 5 m/s to 25 m/s in 4 s. Find the acceleration in m/s².",
+        "answer": "5",
+        "hint": "(v − u)/t.",
+        "steps": [
+          "(25 − 5)/4 = 5 m/s²."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The action and reaction forces cancel, so nothing can accelerate.",
+      "why": "The two forces of Newton's third law act on different bodies, so they cannot cancel on one body.",
+      "right": "Only forces acting on the same body are added to find its resultant."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding momenta of two bodies moving towards each other as positive numbers.",
+      "why": "Momentum is a vector. Opposite directions need opposite signs.",
+      "right": "Take one direction positive and give the other velocity a minus sign."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A car moving at 20 m/s brakes uniformly to rest in a distance of 50 m. Find the size of its deceleration in m/s².",
+        "answer": "4",
+        "hint": "v² = u² + 2as with v = 0.",
+        "steps": [
+          "0 = 400 + 100a.",
+          "a = −4 m/s², so the deceleration is 4 m/s²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A 4 kg gun fires a 0.02 kg bullet at 400 m/s. Find the recoil speed of the gun in m/s.",
+        "answer": "2",
+        "hint": "Total momentum is zero before firing.",
+        "steps": [
+          "0 = 0.02 × 400 − 4V.",
+          "V = 8/4 = 2 m/s."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain, using Newton's first law, why seat belts save lives.",
+      "model": "A moving passenger has inertia and keeps moving at the same velocity unless a force acts. When the car stops suddenly, nothing stops the passenger without a belt, so they hit the windscreen. The belt provides the backward force that decelerates them, spread over a longer time, which also reduces the force.",
+      "checklist": [
+        "Mentions inertia",
+        "Says a force is needed to change motion",
+        "Names the belt as that force"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A truck on the highway",
+      "situation": "A 3 000 kg truck starts from rest, reaches 15 m/s in 10 s, travels at 15 m/s for 20 s, then stops uniformly in 5 s.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the acceleration in the first stage.",
+          "answer": "a = 15/10 = **1.5 m/s²**."
+        },
+        {
+          "prompt": "(b) Find the resultant force during that stage.",
+          "answer": "F = 3 000 × 1.5 = **4 500 N**."
+        },
+        {
+          "prompt": "(c) Find the total distance travelled.",
+          "answer": "Areas: ½ × 10 × 15 = 75; 20 × 15 = 300; ½ × 5 × 15 = 37.5; total **412.5 m**.",
+          "hint": "Sketch the velocity-time graph and find its area."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Velocity and momentum are vectors.",
+        "Gradient of v-t graph = acceleration; area = distance.",
+        "v = u + at, s = ut + ½at², v² = u² + 2as for constant a.",
+        "F = ma gives the resultant force.",
+        "Action and reaction act on different bodies.",
+        "Total momentum is conserved when no external resultant force acts."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Acceleration",
+          "back": "(v − u)/t, in m/s²"
+        },
+        {
+          "front": "Newton's second law (constant mass)",
+          "back": "F = ma"
+        },
+        {
+          "front": "Newton's third law",
+          "back": "Equal and opposite forces on two different bodies"
+        },
+        {
+          "front": "Momentum",
+          "back": "p = mv, in kg m/s"
+        },
+        {
+          "front": "Impulse",
+          "back": "Ft = change in momentum"
+        },
+        {
+          "front": "Terminal velocity",
+          "back": "Constant velocity reached when air resistance equals weight"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A runner covers 100 m in 20 s. Find the average speed in m/s.",
+          "answer": "5",
+          "hint": "Distance ÷ time.",
+          "steps": [
+            "100/20 = 5 m/s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the weight, in N, of a 7 kg bag. Take g = 10 m/s².",
+          "answer": "70",
+          "hint": "W = mg.",
+          "steps": [
+            "7 × 10 = 70 N."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the momentum, in kg m/s, of a 0.5 kg ball moving at 12 m/s.",
+          "answer": "6",
+          "hint": "p = mv.",
+          "steps": [
+            "0.5 × 12 = 6 kg m/s."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A stone is dropped from rest. Taking g = 10 m/s², how far, in m, does it fall in 3 s?",
+          "answer": "45",
+          "hint": "s = ½gt².",
+          "steps": [
+            "½ × 10 × 9 = 45 m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A force of 30 N acts on a 5 kg block against a friction of 10 N. Find the acceleration in m/s².",
+          "answer": "4",
+          "hint": "Use the resultant force.",
+          "steps": [
+            "Resultant = 20 N.",
+            "a = 20/5 = 4 m/s²."
+          ]
+        }
+      ]
+    }
+  ]
+}

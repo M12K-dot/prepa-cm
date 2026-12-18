@@ -1,0 +1,385 @@
+{
+  "slug": "seconde-chimie-solutions-dissolution-dilution",
+  "locale": "fr",
+  "topicCode": "FX.CHI.SOLUTIONS",
+  "title": "Préparer une solution : dissolution et dilution",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Chimie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer une concentration molaire et massique",
+    "Préparer une solution par dissolution d'un solide",
+    "Préparer une solution par dilution en conservant la quantité de matière"
+  ],
+  "competences": [
+    "Choisir le matériel et les quantités pour préparer une solution de concentration donnée"
+  ],
+  "prerequisites": [
+    "CHI.MOLE"
+  ],
+  "syllabusRefs": [
+    "CL2.PC.CHI.3"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour préparer une solution de sel à la cantine ou une solution désinfectante au laboratoire, il ne suffit pas de « mettre un peu de poudre dans l'eau » : il faut peser la bonne masse et ajuster le volume. C'est la préparation d'une **solution de concentration connue**."
+    },
+    {
+      "type": "definition",
+      "term": "Solution, soluté, solvant",
+      "md": "Une **solution** est un mélange homogène obtenu en dissolvant un **soluté** (solide, liquide ou gaz) dans un **solvant** (ici, l'eau : solution aqueuse)."
+    },
+    {
+      "type": "formula",
+      "label": "Concentration molaire",
+      "expr": "C = n / V",
+      "md": "C en mol/L, n quantité de matière de soluté en mol, V volume de la solution en L."
+    },
+    {
+      "type": "formula",
+      "label": "Concentration massique",
+      "expr": "Cm = m / V = C × M",
+      "md": "Cm en g/L, m masse de soluté en g, M masse molaire du soluté en g/mol. Pour passer de l'une à l'autre : Cm = C × M."
+    },
+    {
+      "type": "explain",
+      "title": "Préparer une solution par dissolution",
+      "md": "1. Calculer la masse à peser : **m = C × V × M**.\n2. Peser m sur une balance (nacelle ou verre de montre).\n3. Introduire le solide dans une **fiole jaugée** de volume V avec de l'eau distillée jusqu'aux 2/3 environ ; boucher et agiter jusqu'à dissolution complète.\n4. Compléter avec de l'eau distillée **jusqu'au trait de jauge** (dernières gouttes à la pipette), boucher, homogénéiser par retournements.",
+      "simpler": "Le volume V est celui de la solution finale, pas celui de l'eau ajoutée."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Dilution : la quantité de matière se conserve",
+      "md": "Diluer, c'est ajouter du solvant à une solution **mère** (concentration Cm, volume prélevé Vm) pour obtenir une solution **fille** (Cf, Vf). Le soluté prélevé ne change pas : **n = Cm Vm = Cf Vf**. Le **facteur de dilution** est F = Cm/Cf = Vf/Vm (F > 1). La solution fille est toujours **moins concentrée**."
+    },
+    {
+      "type": "explain",
+      "title": "Préparer une solution par dilution",
+      "md": "1. Calculer le volume à prélever : **Vm = Cf Vf / Cm**.\n2. Verser un peu de solution mère dans un bécher, prélever Vm à la **pipette jaugée** (munie d'une propipette).\n3. Introduire dans une fiole jaugée de volume Vf contenant un peu d'eau distillée.\n4. Compléter avec de l'eau distillée jusqu'au trait de jauge, boucher, agiter.\n\n**Sécurité** : pour diluer un acide concentré, on verse **l'acide dans l'eau**, jamais l'inverse (lunettes et gants)."
+    },
+    {
+      "type": "example",
+      "title": "Dissolution du sel",
+      "statement": "On veut 500 mL de solution de chlorure de sodium à 0,10 mol/L. M(NaCl) = 58,5 g/mol. Quelle masse peser ?",
+      "steps": [
+        "V = 0,500 L.",
+        "n = C V = 0,10 × 0,500 = 0,050 mol.",
+        "m = n M = 0,050 × 58,5 = 2,925 g."
+      ],
+      "result": "Il faut peser environ 2,9 g de NaCl."
+    },
+    {
+      "type": "example",
+      "title": "Dilution",
+      "statement": "À partir d'une solution mère à 1,0 mol/L, on veut 100 mL de solution à 0,10 mol/L. Quel volume de solution mère prélever ? Quel est F ?",
+      "steps": [
+        "Vm = Cf Vf/Cm = 0,10 × 100/1,0 = 10 mL.",
+        "F = Cm/Cf = 1,0/0,10 = 10."
+      ],
+      "result": "10 mL de solution mère, complétés à 100 mL ; F = 10."
+    },
+    {
+      "type": "method",
+      "title": "Choisir la préparation",
+      "steps": [
+        "Si on dispose du solide : dissolution, m = C V M.",
+        "Si on dispose d'une solution plus concentrée : dilution, Vm = Cf Vf/Cm.",
+        "Choisir la verrerie : fiole jaugée de volume Vf ; pipette jaugée pour le prélèvement.",
+        "Compléter jusqu'au trait de jauge, boucher, homogénéiser."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lors d'une dilution, quelle grandeur se conserve ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La quantité de matière de soluté"
+          },
+          {
+            "id": "b",
+            "label": "La concentration",
+            "whyWrong": "Elle diminue."
+          },
+          {
+            "id": "c",
+            "label": "Le volume de la solution",
+            "whyWrong": "Il augmente."
+          }
+        ],
+        "answer": "a",
+        "hint": "On ajoute seulement du solvant.",
+        "steps": [
+          "n = Cm Vm = Cf Vf."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : on ajoute 90 mL d'eau à 10 mL de solution mère pour obtenir exactement 100 mL.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le volume final est ajusté au trait de jauge.",
+        "steps": [
+          "Les volumes ne sont pas rigoureusement additifs ; on complète jusqu'au trait de jauge."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "n = 0,30 mol dans 2,0 L. Concentration C en mol/L ?",
+        "answer": "0.15",
+        "hint": "C = n/V.",
+        "steps": [
+          "0,30/2,0 = 0,15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "M = 40 g/mol (NaOH), C = 0,50 mol/L. Concentration massique Cm en g/L ?",
+        "answer": "20",
+        "hint": "Cm = C M.",
+        "steps": [
+          "0,50 × 40 = 20 g/L."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dissoudre le soluté dans exactement V d'eau (par exemple 500 mL d'eau).",
+      "why": "Le volume de la solution n'est pas le volume d'eau ajoutée : le soluté occupe aussi de la place.",
+      "right": "Utiliser une fiole jaugée et compléter jusqu'au trait de jauge."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire Cm Vm = Cf Vm.",
+      "why": "On confond le volume prélevé et le volume final.",
+      "right": "Cm Vm = Cf Vf : le volume final est Vf."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On dilue 20 mL d'une solution à 0,50 mol/L pour obtenir 100 mL. Concentration finale en mol/L ?",
+        "answer": "0.10",
+        "hint": "Cf = Cm Vm/Vf.",
+        "steps": [
+          "0,50 × 20/100 = 0,10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Masse de glucose (M = 180 g/mol) à peser pour 250 mL de solution à 0,10 mol/L, en g ?",
+        "answer": "4.5",
+        "hint": "m = C V M.",
+        "steps": [
+          "0,10 × 0,250 × 180 = 4,5 g."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi une solution diluée est moins concentrée alors qu'on n'a rien retiré de soluté.",
+      "model": "Dans une dilution, on ajoute seulement de l'eau. La quantité de soluté reste la même, mais elle est répartie dans un volume plus grand. Comme la concentration est la quantité de soluté divisée par le volume, elle diminue.",
+      "checklist": [
+        "J'ai dit qu'on n'ajoute que du solvant",
+        "J'ai dit que n est constante",
+        "J'ai relié C = n/V au volume plus grand"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Acide chlorhydrique",
+      "situation": "Une solution commerciale d'acide chlorhydrique contient 37 % en masse de HCl et a pour densité 1,19. M(HCl) = 36,5 g/mol ; masse volumique de l'eau 1,00 kg/L. On veut 250 mL de solution à 0,10 mol/L.",
+      "tasks": [
+        {
+          "prompt": "Calcule la concentration molaire C de la solution commerciale.",
+          "points": 3,
+          "hint": "Masse d'un litre, puis masse de HCl, puis n.",
+          "answer": "1 L de solution a pour masse 1 190 g, dont 0,37 × 1 190 = 440,3 g de HCl. n = 440,3/36,5 = 12,06 mol. **C ≈ 12 mol/L**."
+        },
+        {
+          "prompt": "Calcule le volume de solution commerciale à prélever.",
+          "points": 2,
+          "answer": "Vm = Cf Vf/Cm = 0,10 × 250/12,06 = **2,07 mL ≈ 2,1 mL**."
+        },
+        {
+          "prompt": "Décris le protocole et une précaution.",
+          "points": 2,
+          "answer": "Pipette graduée de 5 mL pour prélever 2,1 mL, fiole jaugée de 250 mL contenant déjà de l'eau distillée ; compléter jusqu'au trait de jauge. **Verser l'acide dans l'eau**, avec lunettes et gants."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "C = n/V ; Cm = m/V = C M.",
+        "Dissolution : m = C V M ; fiole jaugée, compléter au trait de jauge.",
+        "Dilution : Cm Vm = Cf Vf ; F = Cm/Cf.",
+        "La solution fille est moins concentrée.",
+        "Acide concentré : toujours verser l'acide dans l'eau."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Concentration molaire",
+          "back": "C = n/V (mol/L)."
+        },
+        {
+          "front": "Relation entre Cm et C",
+          "back": "Cm = C × M."
+        },
+        {
+          "front": "Facteur de dilution",
+          "back": "F = Cm/Cf = Vf/Vm."
+        },
+        {
+          "front": "Verrerie de précision",
+          "back": "Fiole jaugée et pipette jaugée."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "m = 5,85 g de NaCl (58,5 g/mol) dans 1,0 L. C en mol/L ?",
+          "answer": "0.10",
+          "hint": "n = m/M.",
+          "steps": [
+            "0,10 mol/L."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour préparer 100 mL de solution diluée 10 fois, on prélève :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "10 mL de solution mère"
+            },
+            {
+              "id": "b",
+              "label": "90 mL de solution mère",
+              "whyWrong": "Ce serait une solution peu diluée."
+            },
+            {
+              "id": "c",
+              "label": "1 mL de solution mère",
+              "whyWrong": "Cela diluerait 100 fois."
+            }
+          ],
+          "answer": "a",
+          "hint": "Vm = Vf/F.",
+          "steps": [
+            "100/10 = 10 mL."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "On prélève 5,0 mL de solution à 2,0 mol/L et on complète à 50 mL. Cf en mol/L ?",
+          "answer": "0.20",
+          "hint": "Cf = Cm Vm/Vf.",
+          "steps": [
+            "2,0 × 5/50 = 0,20."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : lors d'une dilution, le facteur F est toujours supérieur à 1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "F = Cm/Cf.",
+          "steps": [
+            "La solution fille est moins concentrée."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Quelle masse de KOH (M = 56 g/mol) faut-il peser pour 200 mL à 0,25 mol/L, en g ?",
+          "answer": "2.8",
+          "hint": "m = C V M.",
+          "steps": [
+            "0,25 × 0,200 × 56 = 2,8 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

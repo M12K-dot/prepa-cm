@@ -1,0 +1,405 @@
+{
+  "slug": "gce-a-cs-databases-relational-sql",
+  "locale": "en",
+  "topicCode": "GA.INFO.DATABASES",
+  "title": "Databases and the relational model",
+  "subject": "INFO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Databases",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe tables, keys and relationships",
+    "Normalise a table to third normal form",
+    "Write simple SQL queries"
+  ],
+  "competences": [
+    "Identify primary and foreign keys",
+    "Predict the result of a SELECT query"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.INF.DB.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A school in Bamenda keeps students, subjects and marks. Storing everything in one big list repeats data and causes errors. A relational database splits the data into linked tables."
+    },
+    {
+      "type": "explain",
+      "title": "Tables, keys and normalisation",
+      "md": "A **relational database** stores data in tables (relations) of rows (records) and columns (fields). A **primary key** uniquely identifies each row. A **foreign key** is a field that holds the primary key of another table, creating a relationship (one-to-one, one-to-many, many-to-many; the last needs a link table). **Normalisation** removes redundancy. 1NF: no repeating groups; every field holds one value. 2NF: 1NF and no partial dependency on part of a composite key. 3NF: 2NF and no non-key field depends on another non-key field.",
+      "simpler": "Each fact is stored once, and tables are joined by keys."
+    },
+    {
+      "type": "explain",
+      "title": "SQL",
+      "md": "SQL is the standard query language. `SELECT fields FROM table WHERE condition ORDER BY field` returns rows. `INSERT INTO`, `UPDATE ... SET ... WHERE` and `DELETE FROM ... WHERE` change data. Aggregate functions: COUNT, SUM, AVG, MIN, MAX. `JOIN ... ON` combines tables using the keys. A cross join of tables with m and n rows gives m × n rows.",
+      "simpler": "SELECT chooses columns, WHERE chooses rows."
+    },
+    {
+      "type": "definition",
+      "term": "Primary key",
+      "md": "A field (or fields) whose value uniquely identifies each record in a table."
+    },
+    {
+      "type": "definition",
+      "term": "Foreign key",
+      "md": "A field in one table that matches the primary key of another table."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Normal forms",
+      "md": "1NF: atomic values. 2NF: no partial dependency. 3NF: no transitive dependency."
+    },
+    {
+      "type": "formula",
+      "label": "Basic query",
+      "expr": "SELECT field FROM table WHERE condition"
+    },
+    {
+      "type": "formula",
+      "label": "Aggregate",
+      "expr": "SELECT COUNT(*) FROM table WHERE condition"
+    },
+    {
+      "type": "method",
+      "title": "Writing and tracing a query",
+      "steps": [
+        "Identify the table and the fields wanted.",
+        "Write the WHERE condition for the rows.",
+        "Apply the condition row by row to find the result.",
+        "Apply aggregate functions to the selected rows."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Count",
+      "statement": "STUDENT has marks 12, 8, 15, 10, 6, 14. What does SELECT COUNT(*) FROM STUDENT WHERE mark >= 10 return?",
+      "steps": [
+        "Marks 12, 15, 10 and 14 satisfy the condition."
+      ],
+      "result": "4"
+    },
+    {
+      "type": "example",
+      "title": "Average",
+      "statement": "For the marks of the previous example, what does SELECT AVG(mark) FROM STUDENT WHERE mark >= 10 return?",
+      "steps": [
+        "Sum = 12 + 15 + 10 + 14 = 51.",
+        "Average = 51/4."
+      ],
+      "result": "12.75"
+    },
+    {
+      "type": "example",
+      "title": "Foreign key",
+      "statement": "In STUDENT(id, name, classID) and CLASS(classID, className), name the foreign key.",
+      "steps": [
+        "classID in STUDENT matches the primary key of CLASS."
+      ],
+      "result": "classID in STUDENT"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A primary key must be:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "unique for each record"
+          },
+          {
+            "id": "b",
+            "label": "the first field only",
+            "whyWrong": "It can be any field."
+          },
+          {
+            "id": "c",
+            "label": "a number only",
+            "whyWrong": "It can be text."
+          }
+        ],
+        "answer": "a",
+        "hint": "Identify rows.",
+        "steps": [
+          "Unique."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a foreign key in one table refers to a primary key in another.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "That is the link.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A table has 7 rows and a second table has 6 rows. How many rows does a cross join give?",
+        "answer": "42",
+        "hint": "m × n.",
+        "steps": [
+          "7 × 6 = 42."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Marks are 12, 8, 15, 10, 6, 14. What does SELECT MAX(mark) return?",
+        "answer": "15",
+        "hint": "Largest.",
+        "steps": [
+          "15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Marks are 12, 8, 15, 10, 6, 14. What does SELECT SUM(mark) return?",
+        "answer": "65",
+        "hint": "Add.",
+        "steps": [
+          "12+8+15+10+6+14 = 65."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many records does SELECT * FROM STUDENT WHERE mark < 10 return for marks 12, 8, 15, 10, 6, 14?",
+        "answer": "2",
+        "hint": "8 and 6.",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Storing a student's class name in every mark record.",
+      "why": "The data is repeated and can become inconsistent, a violation of normalisation.",
+      "right": "Store it once in a CLASS table and use a foreign key."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why we normalise a database.",
+      "model": "Normalisation removes repeated data, so that each fact is stored once. This saves space and prevents insertion, update and deletion anomalies, since a change is made in one place only.",
+      "checklist": [
+        "I mentioned removing redundancy",
+        "I mentioned anomalies",
+        "I mentioned storing facts once"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A school database",
+      "situation": "Tables: STUDENT(studentID, name, classID), CLASS(classID, className), MARK(studentID, subject, score).",
+      "tasks": [
+        {
+          "prompt": "Identify the primary key of STUDENT and a foreign key in it.",
+          "points": 1,
+          "hint": "Which field links to CLASS?",
+          "answer": "studentID is the primary key; classID is a foreign key."
+        },
+        {
+          "prompt": "Write a query for the names of students in class 'Lower Sixth Science' (use a join).",
+          "points": 3,
+          "hint": "Join on classID.",
+          "answer": "SELECT name FROM STUDENT JOIN CLASS ON STUDENT.classID = CLASS.classID WHERE className = 'Lower Sixth Science';"
+        },
+        {
+          "prompt": "Write a query for the average score in Physics.",
+          "points": 2,
+          "hint": "Use AVG.",
+          "answer": "SELECT AVG(score) FROM MARK WHERE subject = 'Physics';"
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Primary key",
+          "back": "Unique identifier"
+        },
+        {
+          "front": "Foreign key",
+          "back": "Links to another table's primary key"
+        },
+        {
+          "front": "3NF",
+          "back": "No transitive dependency"
+        },
+        {
+          "front": "Cross join",
+          "back": "m × n rows"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Data is stored in linked tables.",
+        "Keys identify rows and link tables.",
+        "Normalisation removes redundancy up to 3NF.",
+        "SQL queries select, filter, aggregate and join."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which clause filters rows?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "WHERE"
+            },
+            {
+              "id": "b",
+              "label": "ORDER BY",
+              "whyWrong": "Sorts rows."
+            },
+            {
+              "id": "c",
+              "label": "FROM",
+              "whyWrong": "Names the table."
+            }
+          ],
+          "answer": "a",
+          "hint": "Condition.",
+          "steps": [
+            "WHERE."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Marks are 5, 9, 14, 20. How many does SELECT COUNT(*) WHERE mark > 8 return?",
+          "answer": "3",
+          "hint": "9, 14, 20.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a many-to-many relationship needs a link table.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Break it into two one-to-many.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which normal form removes repeating groups?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1NF"
+            },
+            {
+              "id": "b",
+              "label": "2NF",
+              "whyWrong": "Partial dependency."
+            },
+            {
+              "id": "c",
+              "label": "3NF",
+              "whyWrong": "Transitive dependency."
+            }
+          ],
+          "answer": "a",
+          "hint": "Atomic values.",
+          "steps": [
+            "1NF."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find AVG for marks 10, 12, 14, 16.",
+          "answer": "13",
+          "hint": "Sum 52 over 4.",
+          "steps": [
+            "13."
+          ]
+        }
+      ]
+    }
+  ]
+}

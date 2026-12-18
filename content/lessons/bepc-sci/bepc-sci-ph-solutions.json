@@ -1,0 +1,294 @@
+{
+  "slug": "bepc-sci-ph-solutions",
+  "locale": "fr",
+  "topicCode": "CHI.ATOME_PH",
+  "title": "Solutions acides, basiques et neutres : le pH",
+  "subject": "CHI",
+  "exams": ["BEPC", "CL_3E"],
+  "level": "3e",
+  "series": [],
+  "chapter": "La matière et ses transformations",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Classer une solution aqueuse comme acide, neutre ou basique à partir de son pH",
+    "Utiliser le papier pH et un indicateur coloré (BBT)",
+    "Prévoir l'effet d'une dilution sur le pH et appliquer les règles de sécurité"
+  ],
+  "competences": [
+    "Identifier les ions responsables de l'acidité et de la basicité",
+    "Manipuler les produits acides et basiques de la maison sans danger"
+  ],
+  "prerequisites": ["FX.CHI.MOLECULES_4E"],
+  "syllabusRefs": ["BEPC-SCI.PCT.MAT.5", "BEPC-SCI.PCT.MAT.3"],
+  "sources": ["bepc-sci-cameroon-tribune-apc-2022"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Garoua, Aïssatou presse un citron dans un verre d'eau ; sa mère nettoie le carrelage avec de l'eau de Javel ; son frère se lave les mains au savon. Trois liquides du quotidien, trois comportements chimiques différents : le jus de citron est **acide**, l'eau de Javel et l'eau savonneuse sont **basiques**, l'eau pure est **neutre**.\n\nUn seul nombre permet de les classer : le **pH**."
+    },
+    {
+      "type": "explain",
+      "title": "Des ions dans les solutions",
+      "md": "Un **atome** est électriquement neutre : il possède autant d'électrons (négatifs) que de protons (positifs) dans son noyau. Un **ion** est un atome (ou un groupe d'atomes) qui a **perdu** ou **gagné** un ou plusieurs électrons :\n\n- un ion positif (**cation**) a perdu des électrons : Na⁺, H⁺, Cu²⁺ ;\n- un ion négatif (**anion**) a gagné des électrons : Cl⁻, OH⁻.\n\nDans une solution aqueuse :\n\n- les ions **hydrogène H⁺** sont responsables du caractère **acide** ;\n- les ions **hydroxyde OH⁻** sont responsables du caractère **basique** ;\n- dans une solution **neutre**, ces deux ions sont en quantités égales.",
+      "simpler": "Beaucoup d'ions H⁺ : la solution est acide. Beaucoup d'ions OH⁻ : elle est basique. Autant des deux : elle est neutre.",
+      "more": "Exemple : l'atome de sodium (Z = 11) a 11 électrons ; l'ion Na⁺ en a perdu un, il lui en reste 10."
+    },
+    {
+      "type": "definition",
+      "term": "pH",
+      "md": "Le **pH** est un nombre sans unité, compris entre 0 et 14 pour les solutions courantes, qui indique si une solution aqueuse est acide, neutre ou basique."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Échelle de pH (à 25 °C)",
+      "md": "- pH < 7 : solution **acide** (plus le pH est petit, plus la solution est acide).\n- pH = 7 : solution **neutre**.\n- pH > 7 : solution **basique** (plus le pH est grand, plus la solution est basique).\n\nQuelques valeurs approchées : jus de citron 2 à 3 ; vinaigre environ 3 ; lait environ 6,5 ; eau pure 7 ; sang environ 7,4 ; eau savonneuse environ 10 ; eau de Javel 11 à 12."
+    },
+    {
+      "type": "explain",
+      "title": "Mesurer le pH",
+      "md": "- Le **papier pH** : on dépose une goutte de solution avec un agitateur ; la couleur obtenue est comparée à une échelle de teintes sur la boîte.\n- Le **pH-mètre** : un appareil électronique qui donne une valeur précise.\n- Un **indicateur coloré** comme le **bleu de bromothymol (BBT)** : il devient **jaune** en milieu acide, **vert** en milieu neutre et **bleu** en milieu basique. Il indique la nature de la solution mais pas la valeur exacte du pH.",
+      "simpler": "Le papier pH donne un ordre de grandeur, le pH-mètre une valeur précise, le BBT seulement la catégorie (acide, neutre ou basique)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Dilution et sécurité",
+      "md": "Quand on **dilue** une solution acide avec de l'eau, son pH **augmente** et se rapproche de 7 sans jamais le dépasser. Quand on dilue une solution basique, son pH **diminue** et se rapproche de 7 sans descendre en dessous.\n\nSécurité : porter des lunettes et des gants ; pour diluer un acide concentré, **verser toujours l'acide dans l'eau**, lentement, jamais l'inverse (risque de projections brûlantes). Ne jamais mélanger l'eau de Javel avec un produit acide : il se dégage un gaz toxique, le dichlore."
+    },
+    {"type":"lab","title":"Diluer un acide ou une base","md":"Chaque cran multiplie le volume par **10** (on ajoute de l'eau). Observe : le pH se rapproche de 7 sans le franchir.","params":[{"name":"p0","label":"pH de départ de l'acide","min":1,"max":6,"step":0.5,"value":2.5},{"name":"n","label":"Nombre de dilutions par 10","min":0,"max":8,"step":1,"value":1}],"plot":{"xMin":0,"xMax":8,"yMin":0,"yMax":14,"xLabel":"dilutions par 10","yLabel":"pH","curves":[{"expr":"-log((10^(-(p0+x))+sqrt(10^(-2*(p0+x))+4*10^(-14)))/2)","label":"acide"},{"expr":"14+log((10^(-(p0+x))+sqrt(10^(-2*(p0+x))+4*10^(-14)))/2)","label":"base"}]},"outputs":[{"label":"pH de l'acide dilué","expr":"-log((10^(-(p0+n))+sqrt(10^(-2*(p0+n))+4*10^(-14)))/2)","digits":1},{"label":"pH de la base diluée","expr":"14+log((10^(-(p0+n))+sqrt(10^(-2*(p0+n))+4*10^(-14)))/2)","digits":1}],"caption":"Modèle d'un acide fort et d'une base forte à 25 °C. La base part du pH 14 − pH de l'acide."},
+    {
+      "type": "method",
+      "title": "Classer des solutions",
+      "steps": [
+        "Relever le pH de chaque solution.",
+        "Comparer chaque pH à 7 : inférieur → acide, égal → neutre, supérieur → basique.",
+        "Pour ranger de la plus acide à la plus basique, classer les pH par ordre croissant."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Classer des liquides de la maison",
+      "statement": "On mesure : vinaigre pH = 3 ; eau de Javel pH = 12 ; eau minérale pH = 7 ; lait pH = 6,5. Classe chaque liquide puis range-les du plus acide au plus basique.",
+      "steps": [
+        "Vinaigre : 3 < 7, acide. Lait : 6,5 < 7, légèrement acide.",
+        "Eau minérale : 7, neutre.",
+        "Eau de Javel : 12 > 7, basique.",
+        "Ordre croissant des pH : 3 ; 6,5 ; 7 ; 12."
+      ],
+      "result": "Vinaigre, lait, eau minérale, eau de Javel."
+    },
+    {
+      "type": "example",
+      "title": "Effet d'une dilution",
+      "statement": "Un jus de citron a un pH de 2,5. On ajoute beaucoup d'eau. Parmi les valeurs 1,5 ; 4 ; 8, laquelle peut être le nouveau pH ?",
+      "steps": [
+        "La dilution d'un acide fait augmenter le pH : 1,5 est impossible.",
+        "Le pH se rapproche de 7 sans le dépasser : 8 est impossible.",
+        "Il reste 4."
+      ],
+      "result": "Le nouveau pH peut être 4 : la solution reste acide, mais moins."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une solution a un pH égal à 7 à 25 °C. Elle est :",
+        "choices": [
+          { "id": "a", "label": "acide", "whyWrong": "Une solution acide a un pH inférieur à 7." },
+          { "id": "b", "label": "neutre" },
+          { "id": "c", "label": "basique", "whyWrong": "Une solution basique a un pH supérieur à 7." }
+        ],
+        "answer": "b",
+        "hint": "7 est la frontière.",
+        "steps": ["pH = 7 : solution neutre."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MULTI",
+        "difficulty": 1,
+        "prompt": "Coche toutes les solutions acides.",
+        "choices": [
+          { "id": "a", "label": "Jus de citron, pH = 2,5" },
+          { "id": "b", "label": "Vinaigre, pH = 3" },
+          { "id": "c", "label": "Eau savonneuse, pH = 10", "whyWrong": "10 > 7 : elle est basique." },
+          { "id": "d", "label": "Eau pure, pH = 7", "whyWrong": "pH = 7 : elle est neutre." }
+        ],
+        "answer": "a,b",
+        "hint": "Une solution acide a un pH inférieur à 7.",
+        "steps": ["2,5 < 7 et 3 < 7 : jus de citron et vinaigre sont acides.", "L'eau savonneuse est basique et l'eau pure est neutre."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque solution à la couleur prise par quelques gouttes de BBT.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "Vinaigre" },
+            { "id": "2", "label": "Eau pure" },
+            { "id": "3", "label": "Eau de Javel" }
+          ],
+          "right": [
+            { "id": "a", "label": "Bleu" },
+            { "id": "b", "label": "Jaune" },
+            { "id": "c", "label": "Vert" }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+        "hint": "BBT : jaune en milieu acide, vert en milieu neutre, bleu en milieu basique.",
+        "steps": ["Vinaigre, acide : jaune.", "Eau pure, neutre : vert.", "Eau de Javel, basique : bleu."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Range ces solutions de la plus acide à la plus basique.",
+        "data": {
+          "items": [
+            { "id": "j", "label": "Eau de Javel (pH = 12)" },
+            { "id": "e", "label": "Eau pure (pH = 7)" },
+            { "id": "v", "label": "Vinaigre (pH = 3)" },
+            { "id": "l", "label": "Lait (pH = 6,5)" },
+            { "id": "s", "label": "Eau savonneuse (pH = 10)" }
+          ]
+        },
+        "answer": "v,l,e,s,j",
+        "hint": "Range les pH par ordre croissant.",
+        "steps": ["3 < 6,5 < 7 < 10 < 12.", "Vinaigre, lait, eau pure, eau savonneuse, eau de Javel."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : quand on dilue une solution acide avec de l'eau, son pH diminue.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "La solution devient-elle plus ou moins acide ?",
+        "steps": ["En diluant, la solution devient moins acide.", "Son pH augmente et se rapproche de 7."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un pH de 2 est moins acide qu'un pH de 5, car 2 est plus petit.",
+      "why": "C'est l'inverse : plus le pH est petit, plus la solution est acide.",
+      "right": "pH = 2 est plus acide que pH = 5."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Verser de l'eau dans un flacon d'acide concentré pour le diluer.",
+      "why": "La réaction dégage beaucoup de chaleur et peut provoquer des projections d'acide brûlant.",
+      "right": "Verser lentement l'acide dans l'eau, avec lunettes et gants."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un ion est un atome ou groupe d'atomes qui a perdu (cation) ou gagné (anion) des électrons.",
+        "Ions H⁺ : acidité ; ions OH⁻ : basicité.",
+        "pH < 7 acide ; pH = 7 neutre ; pH > 7 basique.",
+        "BBT : jaune (acide), vert (neutre), bleu (basique).",
+        "Diluer rapproche le pH de 7 sans franchir cette valeur.",
+        "Toujours verser l'acide dans l'eau ; ne jamais mélanger Javel et acide."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "pH d'une solution neutre à 25 °C", "back": "7" },
+        { "front": "Ion responsable de l'acidité", "back": "L'ion hydrogène H⁺" },
+        { "front": "Ion responsable de la basicité", "back": "L'ion hydroxyde OH⁻" },
+        { "front": "Couleur du BBT en milieu basique", "back": "Bleu" },
+        { "front": "Effet d'une dilution sur un acide", "back": "Le pH augmente vers 7" },
+        { "front": "Règle de dilution d'un acide", "back": "Verser l'acide dans l'eau, jamais l'inverse" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quels ions sont responsables du caractère acide d'une solution ?",
+          "choices": [
+            { "id": "a", "label": "Les ions hydroxyde OH⁻", "whyWrong": "Ils sont responsables du caractère basique." },
+            { "id": "b", "label": "Les ions hydrogène H⁺" },
+            { "id": "c", "label": "Les ions chlorure Cl⁻", "whyWrong": "Ils sont présents dans l'eau salée, qui est neutre." }
+          ],
+          "answer": "b",
+          "hint": "Acide : H⁺.",
+          "steps": ["Les ions H⁺ en excès rendent une solution acide."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : pour diluer un acide concentré, on verse l'eau dans l'acide.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "f",
+          "hint": "Pense au risque de projection.",
+          "steps": ["On verse l'acide dans l'eau, lentement, jamais l'inverse."]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Une boisson gazeuse a un pH de 3. On la dilue avec beaucoup d'eau. Quel pH peut-on mesurer ensuite ?",
+          "choices": [
+            { "id": "a", "label": "2", "whyWrong": "Diluer un acide fait augmenter le pH, pas diminuer." },
+            { "id": "b", "label": "5" },
+            { "id": "c", "label": "9", "whyWrong": "Par dilution, une solution acide ne devient jamais basique." }
+          ],
+          "answer": "b",
+          "hint": "Le pH augmente vers 7 sans le dépasser.",
+          "steps": ["Le pH augmente : 2 est exclu.", "Il ne dépasse pas 7 : 9 est exclu.", "Réponse : 5."]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche toutes les solutions basiques.",
+          "choices": [
+            { "id": "a", "label": "Lessive, pH = 11" },
+            { "id": "b", "label": "Lait, pH = 6,5", "whyWrong": "6,5 < 7 : légèrement acide." },
+            { "id": "c", "label": "Eau de chaux, pH = 12" },
+            { "id": "d", "label": "Jus d'orange, pH = 3,5", "whyWrong": "3,5 < 7 : acide." }
+          ],
+          "answer": "a,c",
+          "hint": "Basique : pH supérieur à 7.",
+          "steps": ["11 > 7 et 12 > 7 : lessive et eau de chaux sont basiques."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "L'atome de sodium a pour numéro atomique Z = 11. Combien d'électrons possède l'ion sodium Na⁺ ?",
+          "answer": "10",
+          "hint": "L'atome neutre a Z électrons ; le signe + indique la perte d'un électron.",
+          "steps": ["Atome Na : 11 électrons.", "Na⁺ a perdu 1 électron : 11 − 1 = 10 électrons."]
+        }
+      ]
+    }
+  ]
+}

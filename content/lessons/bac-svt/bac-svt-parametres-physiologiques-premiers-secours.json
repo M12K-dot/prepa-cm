@@ -1,0 +1,398 @@
+{
+  "slug": "bac-svt-parametres-physiologiques-premiers-secours",
+  "locale": "fr",
+  "topicCode": "PF.SVT.SECOURISME",
+  "title": "Paramètres physiologiques et premiers secours",
+  "subject": "SVT",
+  "exams": [
+    "BAC_D"
+  ],
+  "level": "Terminale",
+  "series": [
+    "D"
+  ],
+  "chapter": "Santé et secourisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Mesurer et interpréter pouls, fréquence respiratoire, température et tension",
+    "Appliquer la conduite à tenir face à un saignement, un malaise ou un arrêt cardiaque",
+    "Alerter correctement les secours"
+  ],
+  "competences": [
+    "Évaluer l'état d'une victime et choisir les gestes de premiers secours"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-SVT.TLE.SECOURISME"
+  ],
+  "sources": [
+    "bac-svt-dres-sud-bac-d-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur la route de Bafoussam, un motocycliste chute et reste étendu. Les premiers témoins ont quelques minutes pour agir avant l'arrivée des secours. Savoir **observer** la victime et **agir** correctement peut lui sauver la vie."
+    },
+    {
+      "type": "explain",
+      "title": "Les paramètres physiologiques",
+      "md": "Valeurs normales chez l'adulte au repos :\n\n- **Pouls** : 60 à 100 battements/min (au poignet ou au cou) ;\n- **Fréquence respiratoire** : 12 à 20 cycles/min ;\n- **Température** : 36,5 à 37,5 °C ;\n- **Tension artérielle** : environ 120/80 mmHg (maximale/minimale).\n\nL'effort, la fièvre ou la peur accélèrent le pouls et la respiration.",
+      "simpler": "Ces valeurs sont des repères : un écart important est un signal d'alerte.",
+      "more": "Chez l'enfant, le pouls et la respiration sont plus rapides."
+    },
+    {
+      "type": "formula",
+      "label": "Calcul d'une fréquence",
+      "expr": "fréquence (par minute) = nombre de battements ou de cycles comptés × 60 / durée de comptage (s)"
+    },
+    {
+      "type": "definition",
+      "term": "Chaîne de secours",
+      "md": "Suite d'actions : **protéger** (écarter le danger), **alerter** (appeler les secours en précisant lieu, nature de l'accident, nombre et état des victimes), **secourir** (gestes adaptés)."
+    },
+    {
+      "type": "explain",
+      "title": "Conduite à tenir",
+      "md": "- **Hémorragie** : appuyer fortement sur la plaie avec un linge propre, allonger la victime, alerter.\n- **Brûlure** : refroidir à l'eau fraîche pendant 10 à 15 minutes, ne pas percer les cloques.\n- **Victime inconsciente qui respire** : **position latérale de sécurité (PLS)** pour libérer les voies aériennes.\n- **Victime inconsciente qui ne respire pas** (arrêt cardio-respiratoire) : alerter, **massage cardiaque** : 30 compressions au milieu du thorax, 100 à 120 par minute, profondeur 5 à 6 cm, puis 2 insufflations si l'on est formé, et utiliser un défibrillateur s'il y en a un.",
+      "simpler": "Saigne : appuie. Inconscient et respire : PLS. Inconscient et ne respire pas : masser.",
+      "more": "Ne jamais donner à boire à une personne inconsciente."
+    },
+    {
+      "type": "method",
+      "title": "Évaluer une victime",
+      "steps": [
+        "Sécuriser la zone.",
+        "Vérifier la conscience : poser des questions simples, secouer doucement les épaules.",
+        "Si inconsciente : libérer les voies aériennes (basculer la tête en arrière) et vérifier la respiration pendant 10 secondes.",
+        "Alerter les secours.",
+        "Agir selon l'état : PLS ou massage cardiaque."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Mesure du pouls",
+      "statement": "On compte 18 battements en 15 secondes. Quelle est la fréquence cardiaque et est-elle normale ?",
+      "steps": [
+        "18 × 60/15 = 72 battements par minute.",
+        "La valeur normale au repos est de 60 à 100."
+      ],
+      "result": "72 battements/min : valeur normale."
+    },
+    {
+      "type": "example",
+      "title": "Personne inconsciente",
+      "statement": "Un homme est allongé, ne répond pas aux questions, ne respire pas normalement. Quelles sont les actions dans l'ordre ?",
+      "steps": [
+        "Vérifier l'absence de danger.",
+        "Alerter ou faire alerter les secours.",
+        "Commencer le massage cardiaque (30 compressions), utiliser un défibrillateur s'il est disponible."
+      ],
+      "result": "Alerter puis masser sans attendre."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Valeur normale de la température corporelle ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "36,5 – 37,5 °C"
+          },
+          {
+            "id": "b",
+            "label": "38 – 39 °C",
+            "whyWrong": "Fièvre."
+          },
+          {
+            "id": "c",
+            "label": "34 – 35 °C",
+            "whyWrong": "Hypothermie."
+          }
+        ],
+        "answer": "a",
+        "hint": "Repère.",
+        "steps": [
+          "36,5 à 37,5 °C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "22 respirations en 60 s : fréquence respiratoire ?",
+        "answer": "22",
+        "hint": "Lecture directe.",
+        "steps": [
+          "22 par minute."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "40 battements en 30 s. Fréquence par minute ?",
+        "answer": "80",
+        "hint": "× 2.",
+        "steps": [
+          "80."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Pouls de 105 battements/min. De combien dépasse-t-il la limite haute de 100 ?",
+        "answer": "5",
+        "hint": "Soustraction.",
+        "steps": [
+          "5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Massage à 110 compressions par minute pendant 2 minutes. Nombre de compressions ?",
+        "answer": "220",
+        "hint": "Produit.",
+        "steps": [
+          "220."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : pour une brûlure, on applique du beurre ou du dentifrice.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Refroidir.",
+        "steps": [
+          "Eau fraîche pendant 10 à 15 minutes."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Déplacer une victime après un accident de moto sans raison",
+      "why": "On risque d'aggraver une lésion de la colonne vertébrale.",
+      "right": "Ne déplacer que s'il y a un danger immédiat."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Faire boire une victime inconsciente",
+      "why": "Elle peut s'étouffer.",
+      "right": "La mettre en PLS si elle respire."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi il faut alerter les secours avant ou en même temps que le massage cardiaque.",
+      "model": "Un arrêt cardiaque prive le cerveau d'oxygène en quelques minutes. Le massage maintient une circulation minimale, mais seule l'équipe médicale peut relancer le cœur avec des moyens adaptés. Plus l'alerte est précoce, plus les chances de survie sont élevées.",
+      "checklist": [
+        "Cerveau sans oxygène en quelques minutes",
+        "Massage = circulation minimale",
+        "Équipe médicale nécessaire",
+        "Alerte précoce"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Accident de la route",
+      "situation": "Un piéton est renversé : il est conscient, saigne abondamment à la jambe et se plaint de douleurs. On compte son pouls : 25 battements en 15 secondes.",
+      "tasks": [
+        {
+          "prompt": "Calculer le pouls par minute.",
+          "points": 1,
+          "hint": "× 4.",
+          "answer": "100 battements/min."
+        },
+        {
+          "prompt": "Que faire pour le saignement ?",
+          "points": 2,
+          "hint": "Compression directe.",
+          "answer": "Comprimer fortement la plaie avec un linge propre et allonger la victime."
+        },
+        {
+          "prompt": "Quelles informations donner à l'alerte ?",
+          "points": 2,
+          "hint": "Lieu, nature, victimes.",
+          "answer": "Adresse précise, nature de l'accident, nombre de victimes, état de chacune."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pouls adulte : 60 à 100/min ; respiration 12 à 20/min ; T° 36,5 à 37,5 °C ; tension ≈ 120/80.",
+        "Protéger, alerter, secourir.",
+        "Hémorragie : compression directe.",
+        "Inconscient qui respire : PLS.",
+        "Arrêt cardiaque : masser (30 compressions, 100 à 120/min, 5 à 6 cm).",
+        "Brûlure : eau fraîche 10 à 15 min."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pouls normal adulte",
+          "back": "60 à 100 battements/min"
+        },
+        {
+          "front": "Fréquence respiratoire adulte",
+          "back": "12 à 20 cycles/min"
+        },
+        {
+          "front": "PLS",
+          "back": "position latérale de sécurité"
+        },
+        {
+          "front": "Massage cardiaque",
+          "back": "30 compressions, 100 à 120/min"
+        },
+        {
+          "front": "Premier geste face à un danger",
+          "back": "protéger"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Pouls : 21 battements en 15 s. Par minute ?",
+          "answer": "84",
+          "hint": "× 4.",
+          "steps": [
+            "84."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Victime inconsciente qui respire :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "PLS"
+            },
+            {
+              "id": "b",
+              "label": "massage cardiaque",
+              "whyWrong": "Pour arrêt cardiaque."
+            },
+            {
+              "id": "c",
+              "label": "boire",
+              "whyWrong": "Interdit."
+            }
+          ],
+          "answer": "a",
+          "hint": "Position.",
+          "steps": [
+            "PLS."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une température de 39 °C est normale.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Fièvre.",
+          "steps": [
+            "Fièvre."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Quelle profondeur minimale de compression (cm) ?",
+          "answer": "5",
+          "hint": "Repère.",
+          "steps": [
+            "5 à 6 cm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Quand faut-il refroidir une brûlure ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "tout de suite, avec de l'eau fraîche"
+            },
+            {
+              "id": "b",
+              "label": "avec de la glace directement",
+              "whyWrong": "Risque de lésions."
+            },
+            {
+              "id": "c",
+              "label": "pas du tout",
+              "whyWrong": "Il faut refroidir."
+            }
+          ],
+          "answer": "a",
+          "hint": "Eau.",
+          "steps": [
+            "Eau fraîche 10 à 15 min."
+          ]
+        }
+      ]
+    }
+  ]
+}

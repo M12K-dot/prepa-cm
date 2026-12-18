@@ -1,0 +1,453 @@
+{
+  "slug": "gce-o-phy-gas-laws",
+  "locale": "en",
+  "topicCode": "PG.PHY.GAS_LAWS",
+  "title": "The gas laws",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Thermal physics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "State Boyle's law, Charles's law and the pressure law",
+    "Convert between degrees Celsius and kelvin",
+    "Solve problems with the combined gas equation",
+    "Explain the laws with the kinetic theory"
+  ],
+  "competences": [
+    "Choose the correct law from the quantity kept constant",
+    "Always convert to kelvin before calculating"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.PHY.THE.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A bicycle pump gets hot and its pressure rises as you push the plunger; a sealed can thrown into a fire may burst. The behaviour of a fixed mass of gas follows three simple laws."
+    },
+    {
+      "type": "definition",
+      "term": "Pressure, volume, temperature of a gas",
+      "md": "A fixed mass of gas is described by its **pressure** P (force per unit area, in Pa or N/m²), **volume** V (m³ or cm³) and **absolute temperature** T in **kelvin**. T (K) = θ (°C) + 273."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Boyle's law",
+      "md": "For a fixed mass of gas at **constant temperature**, the pressure is inversely proportional to the volume: PV = constant, or P₁V₁ = P₂V₂."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Charles's law",
+      "md": "For a fixed mass of gas at **constant pressure**, the volume is directly proportional to the absolute temperature: V/T = constant, or V₁/T₁ = V₂/T₂."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "The pressure law",
+      "md": "For a fixed mass of gas at **constant volume**, the pressure is directly proportional to the absolute temperature: P/T = constant, or P₁/T₁ = P₂/T₂."
+    },
+    {
+      "type": "formula",
+      "label": "Combined gas equation",
+      "expr": "P₁V₁/T₁ = P₂V₂/T₂",
+      "md": "Use it when two or three quantities change. T in kelvin."
+    },
+    {
+      "type": "lab",
+      "title": "Combined gas equation: changing V and temperature",
+      "md": "P₁V₁/T₁ = P₂V₂/T₂ with T (K) = θ (°C) + 273. With the same temperature the result is Boyle's law: the defaults (1 × 10⁵ Pa, 600 cm³ → 200 cm³) give the worked example, 3 × 10⁵ Pa. Heat the gas to see the extra rise in pressure.",
+      "params": [
+        {
+          "name": "P1",
+          "label": "Initial pressure P₁",
+          "unit": "10⁵ Pa",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "value": 1
+        },
+        {
+          "name": "V1",
+          "label": "Initial volume V₁",
+          "unit": "cm³",
+          "min": 100,
+          "max": 800,
+          "step": 10,
+          "value": 600
+        },
+        {
+          "name": "th1",
+          "label": "Initial temperature θ₁",
+          "unit": "°C",
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "value": 27
+        },
+        {
+          "name": "V2",
+          "label": "New volume V₂",
+          "unit": "cm³",
+          "min": 100,
+          "max": 800,
+          "step": 10,
+          "value": 200
+        },
+        {
+          "name": "th2",
+          "label": "New temperature θ₂",
+          "unit": "°C",
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "value": 27
+        }
+      ],
+      "plot": {
+        "xMin": 100,
+        "xMax": 800,
+        "yMin": 0,
+        "yMax": 8,
+        "xLabel": "V₂ (cm³)",
+        "yLabel": "P₂ (10⁵ Pa)",
+        "curves": [
+          {
+            "expr": "P1*V1*(th2+273)/((th1+273)*x)",
+            "label": "new temperature θ₂"
+          },
+          {
+            "expr": "P1*V1/x",
+            "label": "same temperature (Boyle)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "New pressure P₂",
+          "expr": "P1*V1*(th2+273)/((th1+273)*V2)",
+          "unit": "10⁵ Pa",
+          "digits": 2
+        }
+      ],
+      "caption": "Charles's law example: 300 cm³ at 27 °C heated to 127 °C at constant pressure gives 400 cm³."
+    },
+    {
+      "type": "explain",
+      "title": "Kinetic theory explanation",
+      "md": "Gas particles move randomly at high speed and collide with the walls: this causes the pressure. Reducing the volume at constant temperature means more frequent collisions, so pressure rises (Boyle). Heating makes particles faster, so collisions are harder and more frequent: pressure rises at constant volume (pressure law), or the gas expands at constant pressure (Charles).",
+      "simpler": "Faster or more crowded particles hit the walls more often and more strongly."
+    },
+    {
+      "type": "explain",
+      "title": "Absolute zero and the kelvin scale",
+      "md": "If the volume of a gas is plotted against temperature in °C at constant pressure, the straight line meets the temperature axis at about −273 °C, where the volume would be zero. This is **absolute zero**, 0 K. The kelvin scale starts there, so temperatures in kelvin are directly proportional to the average kinetic energy of the particles."
+    },
+    {
+      "type": "method",
+      "title": "Solving a gas problem",
+      "steps": [
+        "Write the quantities before and after.",
+        "Convert every temperature to kelvin.",
+        "Identify the constant quantity and the law.",
+        "Write the equation and solve for the unknown.",
+        "State the unit and check the direction of change."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Boyle's law",
+      "statement": "A gas of 600 cm³ at 1 × 10⁵ Pa is compressed to 200 cm³ at constant temperature. Find the new pressure.",
+      "steps": [
+        "P₁V₁ = P₂V₂.",
+        "1 × 10⁵ × 600 = P₂ × 200.",
+        "P₂ = 3 × 10⁵ Pa."
+      ],
+      "result": "3 × 10⁵ Pa."
+    },
+    {
+      "type": "example",
+      "title": "Charles's law",
+      "statement": "A gas of 300 cm³ at 27 °C is heated at constant pressure to 127 °C. Find the new volume.",
+      "steps": [
+        "T₁ = 300 K and T₂ = 400 K.",
+        "V₂ = V₁ × T₂/T₁ = 300 × 400/300 = 400 cm³."
+      ],
+      "result": "400 cm³."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which temperature scale must be used in gas law calculations?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Celsius",
+            "whyWrong": "Celsius gives wrong ratios."
+          },
+          {
+            "id": "b",
+            "label": "Kelvin"
+          },
+          {
+            "id": "c",
+            "label": "Fahrenheit",
+            "whyWrong": "Not used in the syllabus."
+          }
+        ],
+        "answer": "b",
+        "hint": "Absolute scale.",
+        "steps": [
+          "The laws need the absolute temperature."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: at constant temperature, halving the volume of a gas doubles its pressure.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "PV = constant.",
+        "steps": [
+          "P₁V₁ = P₂V₂, so V halves and P doubles: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convert 27 °C to kelvin.",
+        "answer": "300",
+        "hint": "Add 273.",
+        "steps": [
+          "27 + 273 = 300 K."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A gas has volume 12 m³ at 2 atm. At constant temperature the pressure becomes 4 atm. Find the new volume in m³.",
+        "answer": "6",
+        "hint": "Boyle's law.",
+        "steps": [
+          "2 × 12 = 4 × V₂.",
+          "V₂ = 6 m³."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using 27 and 127 directly in Charles's law.",
+      "why": "Celsius values are not proportional to the energy of the particles.",
+      "right": "Use 300 K and 400 K."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using Boyle's law when the gas is heated.",
+      "why": "Boyle's law holds only at constant temperature.",
+      "right": "Use the combined equation if T changes too."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A sealed tank has pressure 2 × 10⁵ Pa at 27 °C. Find its pressure in Pa at 87 °C (constant volume).",
+        "answer": "240000",
+        "hint": "Pressure law, kelvin.",
+        "steps": [
+          "T₁ = 300 K and T₂ = 360 K.",
+          "P₂ = 2 × 10⁵ × 360/300 = 2.4 × 10⁵ Pa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "12 cm³ of gas at 1 × 10⁵ Pa and 300 K is heated to 600 K and compressed until its pressure is 2 × 10⁵ Pa. Find the new volume in cm³.",
+        "answer": "12",
+        "hint": "Combined equation.",
+        "steps": [
+          "V₂ = P₁V₁T₂/(T₁P₂) = 10⁵ × 12 × 600/(300 × 2 × 10⁵).",
+          "V₂ = 12 cm³."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain with kinetic theory why the pressure in a car tyre rises after a long drive.",
+      "model": "Rubbing and friction heat the air in the tyre. The air particles move faster, so they hit the walls more often and with more force. The volume of the tyre hardly changes, so the pressure rises, as the pressure law says.",
+      "checklist": [
+        "Heating makes particles faster",
+        "More frequent, harder collisions",
+        "Constant volume, so pressure rises"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A gas syringe",
+      "situation": "A syringe traps 50 cm³ of air at 1 × 10⁵ Pa and 300 K.",
+      "tasks": [
+        {
+          "prompt": "(a) The plunger is pushed to 25 cm³ at constant temperature. Find the pressure.",
+          "answer": "1 × 10⁵ × 50 = P₂ × 25, so **P₂ = 2 × 10⁵ Pa**."
+        },
+        {
+          "prompt": "(b) The syringe is then warmed from 300 K to 360 K at constant pressure. Find the volume.",
+          "answer": "V = 25 × 360/300 = **30 cm³**."
+        },
+        {
+          "prompt": "(c) Name the law used in (a) and in (b).",
+          "answer": "(a) **Boyle's law**, (b) **Charles's law**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "T (K) = θ (°C) + 273.",
+        "Boyle: P₁V₁ = P₂V₂ at constant T.",
+        "Charles: V₁/T₁ = V₂/T₂ at constant P.",
+        "Pressure law: P₁/T₁ = P₂/T₂ at constant V.",
+        "Combined: P₁V₁/T₁ = P₂V₂/T₂.",
+        "Kinetic theory: pressure comes from particle collisions with the walls."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Boyle's law",
+          "back": "PV = constant at constant T"
+        },
+        {
+          "front": "Charles's law",
+          "back": "V/T = constant at constant P"
+        },
+        {
+          "front": "Pressure law",
+          "back": "P/T = constant at constant V"
+        },
+        {
+          "front": "0 °C in kelvin",
+          "back": "273 K"
+        },
+        {
+          "front": "Combined gas equation",
+          "back": "P₁V₁/T₁ = P₂V₂/T₂"
+        },
+        {
+          "front": "Cause of gas pressure",
+          "back": "Collisions of particles with the walls"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Convert 100 K to °C.",
+          "answer": "-173",
+          "hint": "Subtract 273.",
+          "steps": [
+            "100 − 273 = −173 °C."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "At constant temperature, 10 L of gas at 3 atm expands to 15 L. Find the pressure in atm.",
+          "answer": "2",
+          "hint": "P₂ = P₁V₁/V₂.",
+          "steps": [
+            "3 × 10 = P₂ × 15, so P₂ = 2 atm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A gas of 200 cm³ at 300 K is heated at constant pressure to 450 K. Find the new volume in cm³.",
+          "answer": "300",
+          "hint": "Charles's law.",
+          "steps": [
+            "V₂ = 200 × 450/300 = 300 cm³."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A gas at 1.5 × 10⁵ Pa and 300 K is cooled at constant volume to 200 K. Find the pressure in Pa.",
+          "answer": "100000",
+          "hint": "Pressure law.",
+          "steps": [
+            "P₂ = 1.5 × 10⁵ × 200/300 = 1 × 10⁵ Pa."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A bubble of volume 2 cm³ rises from the bottom of a lake, where pressure is 3 × 10⁵ Pa, to the surface at 1 × 10⁵ Pa (same temperature). Find its volume in cm³ at the surface.",
+          "answer": "6",
+          "hint": "Boyle's law.",
+          "steps": [
+            "3 × 10⁵ × 2 = 1 × 10⁵ × V₂.",
+            "V₂ = 6 cm³."
+          ]
+        }
+      ]
+    }
+  ]
+}

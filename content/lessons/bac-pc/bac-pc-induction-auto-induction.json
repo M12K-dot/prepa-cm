@@ -1,0 +1,409 @@
+{
+  "slug": "bac-pc-induction-auto-induction",
+  "locale": "fr",
+  "topicCode": "FS.PHY.INDUCTION",
+  "title": "Induction électromagnétique et auto-induction",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Électromagnétisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer un flux magnétique et appliquer la loi de Faraday-Lenz",
+    "Exprimer l'auto-induction d'une bobine",
+    "Étudier le circuit LC en oscillations libres"
+  ],
+  "competences": [
+    "Prévoir le sens du courant induit et calculer une f.é.m. induite"
+  ],
+  "prerequisites": [
+    "FS.PHY.CHAMP_MAG"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.1.INDUCTION",
+    "BAC-PC.PHY.T.LC"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La dynamo d'un vélo fait briller la lampe en roulant : un aimant tourne près d'une bobine, et un courant apparaît sans pile. Ce phénomène, l'**induction**, est à l'origine de presque toute l'électricité du réseau d'ENEO."
+    },
+    {
+      "type": "definition",
+      "term": "Flux magnétique",
+      "md": "À travers une surface plane d'aire S placée dans un champ uniforme B : **Φ = B S cos α**, où α est l'angle entre B et la normale à la surface. Unité : le weber (Wb)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de Faraday et loi de Lenz",
+      "md": "Toute variation du flux à travers un circuit y crée une **f.é.m. induite** : **e = −dΦ/dt** (Faraday).\n\nLe courant induit a un sens tel que ses effets **s'opposent à la cause** qui lui donne naissance (Lenz)."
+    },
+    {
+      "type": "explain",
+      "title": "Sens du courant induit",
+      "md": "Si le flux croît, le courant induit crée un champ opposé au champ inducteur pour le faire diminuer. Si le flux décroît, il crée un champ de même sens pour le maintenir.",
+      "simpler": "Le circuit résiste au changement, comme un volant d'inertie.",
+      "more": "Le signe moins dans e = −dΦ/dt traduit la loi de Lenz."
+    },
+    {
+      "type": "definition",
+      "term": "Auto-induction",
+      "md": "Une bobine parcourue par un courant i produit un flux propre **Φ = L i**, où L est l'**inductance** en henrys (H). Pour un solénoïde : **L = μ₀ N² S / ℓ**."
+    },
+    {
+      "type": "formula",
+      "label": "Tension aux bornes d'une bobine",
+      "expr": "u = L di/dt + r i",
+      "md": "La f.é.m. d'auto-induction vaut e = −L di/dt. Une bobine s'oppose aux variations de l'intensité."
+    },
+    {
+      "type": "formula",
+      "label": "Énergie emmagasinée",
+      "expr": "E_L = ½ L i²",
+      "md": "Aucune dissipation pour une bobine idéale (r = 0)."
+    },
+    {
+      "type": "explain",
+      "title": "Circuit LC en oscillations libres",
+      "md": "Un condensateur chargé se décharge dans une bobine : L d²q/dt² + q/C = 0. Les oscillations sont **sinusoïdales** de pulsation propre **ω₀ = 1/√(LC)**, période **T₀ = 2π√(LC)**.\n\nL'énergie totale ½ q²/C + ½ L i² reste constante : elle passe sans cesse du condensateur à la bobine.",
+      "simpler": "Comme un ressort et une masse : l'énergie va et vient entre deux formes."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une f.é.m. induite",
+      "steps": [
+        "Écrire le flux Φ(t) à travers le circuit.",
+        "Dériver Φ par rapport au temps.",
+        "e = −dΦ/dt.",
+        "Déterminer le sens du courant par la loi de Lenz.",
+        "Calculer i = e/R si la résistance du circuit est donnée."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Bobine dans un champ variable",
+      "statement": "Une bobine de N = 200 spires de surface S = 20 cm² est perpendiculaire à un champ qui passe de 0 à 0,50 T en 0,10 s. Calcule la f.é.m. moyenne.",
+      "steps": [
+        "Φ₁ − Φ₀ = N B S = 200 × 0,5 × 2 × 10⁻³ = 0,20 Wb.",
+        "|e| = ΔΦ/Δt = 0,20 / 0,10."
+      ],
+      "result": "|e| = 2,0 V."
+    },
+    {
+      "type": "example",
+      "title": "Oscillateur LC",
+      "statement": "L = 0,10 H et C = 1,0 µF. Calcule f₀ et l'énergie maximale si le condensateur est initialement chargé sous 10 V.",
+      "steps": [
+        "f₀ = 1/(2π√(LC)) = 1/(2π × 3,16 × 10⁻⁴) ≈ 503 Hz.",
+        "E = ½ C U² = 0,5 × 10⁻⁶ × 100 = 5,0 × 10⁻⁵ J."
+      ],
+      "result": "f₀ ≈ 503 Hz ; E = 50 µJ."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le signe moins dans e = −dΦ/dt traduit :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la loi de Lenz"
+          },
+          {
+            "id": "b",
+            "label": "la conservation de la charge",
+            "whyWrong": "Sans rapport."
+          },
+          {
+            "id": "c",
+            "label": "la loi d'Ohm",
+            "whyWrong": "Sans rapport."
+          }
+        ],
+        "answer": "a",
+        "hint": "Opposition à la cause.",
+        "steps": [
+          "Le courant induit s'oppose à la variation du flux."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "B = 0,20 T, S = 0,05 m², B ⟂ surface (α = 0). Φ en Wb ?",
+        "answer": "0.01",
+        "hint": "Φ = BS.",
+        "steps": [
+          "0,01 Wb."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "i passe de 0 à 2,0 A en 0,10 s dans une bobine de L = 0,50 H. |e| en V ?",
+        "answer": "10",
+        "hint": "L Δi/Δt.",
+        "steps": [
+          "0,5 × 2 / 0,1 = 10 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie dans une bobine L = 0,20 H parcourue par 3,0 A (en J) ?",
+        "answer": "0.9",
+        "hint": "½ L i².",
+        "steps": [
+          "0,5 × 0,2 × 9 = 0,9 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Circuit LC : on multiplie L par 4. La période est multipliée par ?",
+        "answer": "2",
+        "hint": "T₀ = 2π√(LC).",
+        "steps": [
+          "√4 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : un aimant immobile dans une bobine immobile y induit un courant.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Pas de variation du flux.",
+        "steps": [
+          "Il faut un flux variable."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le nombre de spires N dans le flux",
+      "why": "Le flux total à travers N spires est N B S.",
+      "right": "Φ_total = N B S cos α."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre L et sa résistance r",
+      "why": "L caractérise l'auto-induction, r la dissipation.",
+      "right": "u = L di/dt + r i."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une bobine retarde l'établissement du courant.",
+      "model": "Quand le courant croît, le flux propre croît et crée une f.é.m. qui s'oppose à cette augmentation (loi de Lenz). L'intensité ne peut donc pas monter instantanément ; plus L est grande, plus la montée est lente.",
+      "checklist": [
+        "Flux propre",
+        "f.é.m. d'auto-induction",
+        "Opposition à la variation",
+        "Rôle de L"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Alternateur simplifié",
+      "situation": "Une spire carrée de côté 10 cm tourne à vitesse angulaire ω = 100 rad/s dans un champ B = 0,40 T perpendiculaire à l'axe de rotation. À t = 0, B est normal au plan de la spire.",
+      "tasks": [
+        {
+          "prompt": "Exprimer le flux Φ(t).",
+          "points": 1,
+          "hint": "Φ = BS cos(ωt).",
+          "answer": "Φ = 4,0 × 10⁻³ cos(100t) Wb."
+        },
+        {
+          "prompt": "Calculer la f.é.m. e(t).",
+          "points": 2,
+          "hint": "−dΦ/dt.",
+          "answer": "e = 0,40 sin(100t) V."
+        },
+        {
+          "prompt": "Calculer la valeur efficace.",
+          "points": 1,
+          "hint": "E_m/√2.",
+          "answer": "E ≈ 0,28 V."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Φ = B S cos α ; e = −dΦ/dt.",
+        "Lenz : le courant induit s'oppose à la cause.",
+        "Φ = L i ; u = L di/dt + r i.",
+        "E_L = ½ L i².",
+        "Circuit LC : ω₀ = 1/√(LC), T₀ = 2π√(LC).",
+        "L d²q/dt² + q/C = 0 : oscillations sinusoïdales."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Flux magnétique",
+          "back": "Φ = B S cos α"
+        },
+        {
+          "front": "Loi de Faraday",
+          "back": "e = −dΦ/dt"
+        },
+        {
+          "front": "Énergie d'une bobine",
+          "back": "½ L i²"
+        },
+        {
+          "front": "Période propre d'un LC",
+          "back": "T₀ = 2π√(LC)"
+        },
+        {
+          "front": "Unité de L",
+          "back": "henry (H)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Φ passe de 0,02 à 0,08 Wb en 0,3 s. |e| moyen en V ?",
+          "answer": "0.2",
+          "hint": "ΔΦ/Δt.",
+          "steps": [
+            "0,06/0,3 = 0,2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "L = 25 mH, C = 4 µF. T₀ en ms ? (2π√(10⁻⁷))",
+          "tolerance": 0.02,
+          "answer": "1.99",
+          "hint": "T₀ = 2π√(LC).",
+          "steps": [
+            "2π × 3,16 × 10⁻⁴ = 1,99 ms."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Si le flux croît, le courant induit crée un champ :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "opposé au champ inducteur"
+            },
+            {
+              "id": "b",
+              "label": "de même sens",
+              "whyWrong": "Ce serait amplifier la cause."
+            },
+            {
+              "id": "c",
+              "label": "nul",
+              "whyWrong": "Il y a un courant."
+            }
+          ],
+          "answer": "a",
+          "hint": "Lenz.",
+          "steps": [
+            "Opposé."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "½ L i² = 0,16 J pour L = 0,2 H. i en A ?",
+          "tolerance": 0.01,
+          "answer": "1.265",
+          "hint": "i = √(2E/L).",
+          "steps": [
+            "√(1,6) ≈ 1,265."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : dans un circuit LC idéal l'énergie totale se conserve.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Pas de résistance.",
+          "steps": [
+            "Elle passe de C à L."
+          ]
+        }
+      ]
+    }
+  ]
+}

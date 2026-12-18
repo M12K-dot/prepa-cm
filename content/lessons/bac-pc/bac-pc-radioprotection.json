@@ -1,0 +1,396 @@
+{
+  "slug": "bac-pc-radioprotection",
+  "locale": "fr",
+  "topicCode": "PF.PHY.RADIOPROTECTION",
+  "title": "Radioprotection",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Physique nucléaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir dose absorbée et dose équivalente",
+    "Connaître les effets des rayonnements et les limites de dose",
+    "Appliquer les règles de protection : temps, distance, écran"
+  ],
+  "competences": [
+    "Évaluer une dose reçue et choisir une protection"
+  ],
+  "prerequisites": [
+    "PHY.NUCLEAIRE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.RADIOPROTECTION"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À l'hôpital, le radiologue porte un tablier de plomb pendant les examens. Les rayons X soignent, mais en excès ils abîment les cellules. La **radioprotection** apprend à mesurer les doses et à s'en protéger."
+    },
+    {
+      "type": "definition",
+      "term": "Rayonnements ionisants",
+      "md": "Rayonnements (α, β, γ, X, neutrons) capables d'arracher des électrons aux atomes de la matière traversée."
+    },
+    {
+      "type": "formula",
+      "label": "Dose absorbée",
+      "expr": "D = E / m",
+      "md": "E : énergie absorbée (J) ; m : masse irradiée (kg). Unité : le **gray** (Gy), 1 Gy = 1 J/kg."
+    },
+    {
+      "type": "formula",
+      "label": "Dose équivalente",
+      "expr": "H = w_R × D",
+      "md": "w_R : facteur de pondération du rayonnement (β, γ, X : 1 ; neutrons : 5 à 20 selon l'énergie ; α : 20). Unité : le **sievert** (Sv). 1 mSv = 10⁻³ Sv."
+    },
+    {
+      "type": "explain",
+      "title": "Effets biologiques",
+      "md": "- **Déterministes** (forte dose, au-delà d'un seuil) : brûlures, nausées, chute des globules blancs ; gravité croissante avec la dose.\n- **Stochastiques** (probabilistes, faibles doses) : cancers, anomalies génétiques ; la probabilité (et non la gravité) augmente avec la dose.",
+      "simpler": "Forte dose : dégâts certains et immédiats. Petite dose répétée : le risque augmente un peu, sans seuil sûr.",
+      "more": "Les rayons α sont arrêtés par une feuille de papier mais très dangereux ingérés ; les γ traversent beaucoup de matière."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Limites réglementaires (ordre de grandeur)",
+      "md": "- Public : **1 mSv par an** (hors médical et radioactivité naturelle).\n- Travailleur exposé : **20 mSv par an**.\n\nLa radioactivité naturelle moyenne est de l'ordre de 2,4 mSv par an."
+    },
+    {
+      "type": "explain",
+      "title": "Se protéger : temps, distance, écran",
+      "md": "- **Temps** : la dose est proportionnelle à la durée d'exposition.\n- **Distance** : pour une source ponctuelle, le débit de dose varie en **1/d²**.\n- **Écran** : α → papier ; β → aluminium ; X et γ → plomb ou béton épais ; neutrons → eau, paraffine.",
+      "simpler": "Rester peu de temps, loin de la source, derrière un écran adapté."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une dose reçue",
+      "steps": [
+        "Relever le débit de dose et la durée d'exposition.",
+        "Dose = débit × durée (même unité de temps).",
+        "Appliquer 1/d² si la distance change.",
+        "Multiplier par w_R pour passer de dose absorbée à dose équivalente.",
+        "Comparer aux limites annuelles."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Dose équivalente alpha",
+      "statement": "Un tissu reçoit D = 0,20 mGy de rayons α (w_R = 20). Calcule H.",
+      "steps": [
+        "H = 20 × 0,20 mGy = 4,0 mSv."
+      ],
+      "result": "H = 4,0 mSv, soit 4 fois la limite annuelle du public."
+    },
+    {
+      "type": "example",
+      "title": "Distance et temps",
+      "statement": "Débit de dose de 100 µSv/h à 1 m d'une source. Quelle dose reçoit un technicien resté 30 min à 2 m ?",
+      "steps": [
+        "À 2 m : débit = 100/2² = 25 µSv/h.",
+        "30 min = 0,5 h : dose = 25 × 0,5."
+      ],
+      "result": "H = 12,5 µSv."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'unité de la dose équivalente est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le sievert"
+          },
+          {
+            "id": "b",
+            "label": "le gray",
+            "whyWrong": "Dose absorbée."
+          },
+          {
+            "id": "c",
+            "label": "le becquerel",
+            "whyWrong": "Activité."
+          }
+        ],
+        "answer": "a",
+        "hint": "Sv.",
+        "steps": [
+          "Sievert."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "4 J absorbés par 80 kg. D en Gy ?",
+        "answer": "0.05",
+        "hint": "E/m.",
+        "steps": [
+          "0,05 Gy."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "D = 2 mGy de neutrons avec w_R = 10. H en mSv ?",
+        "answer": "20",
+        "hint": "w_R × D.",
+        "steps": [
+          "20 mSv."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un débit de dose est 64 µSv/h à 1 m. À 4 m, en µSv/h ?",
+        "answer": "4",
+        "hint": "1/d².",
+        "steps": [
+          "64/16 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un travailleur reçoit 50 µSv/h. En combien d'heures atteint-il 1 mSv ?",
+        "answer": "20",
+        "hint": "Dose/débit.",
+        "steps": [
+          "1000/50 = 20 h."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : une feuille de papier arrête les rayons gamma.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "γ très pénétrants.",
+        "steps": [
+          "Il faut du plomb ou du béton."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner des grays et des sieverts",
+      "why": "Le gray mesure l'énergie absorbée, le sievert tient compte de la nocivité du rayonnement.",
+      "right": "H = w_R × D."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser qu'une dose faible n'a aucun effet",
+      "why": "Les effets stochastiques n'ont pas de seuil : la probabilité augmente avec la dose.",
+      "right": "Limiter toute exposition inutile."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi les trois réflexes « temps, distance, écran » réduisent la dose.",
+      "model": "La dose est le produit du débit par le temps : moins on reste, moins on en reçoit. Le débit diminue en 1/d² quand on s'éloigne. Un écran absorbe une partie du rayonnement : seule une fraction arrive jusqu'à la personne.",
+      "checklist": [
+        "Dose = débit × temps",
+        "Débit en 1/d²",
+        "Écran absorbe",
+        "Combiner les trois"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Service de radiologie",
+      "situation": "Un manipulateur travaille 1 600 h par an à un poste où le débit de dose équivalente est de 5,0 µSv/h.",
+      "tasks": [
+        {
+          "prompt": "Calculer la dose annuelle.",
+          "points": 1,
+          "hint": "Débit × durée.",
+          "answer": "8 000 µSv = 8 mSv."
+        },
+        {
+          "prompt": "Comparer à la limite de 20 mSv.",
+          "points": 1,
+          "hint": "Pourcentage.",
+          "answer": "40 % de la limite."
+        },
+        {
+          "prompt": "De quel facteur faut-il réduire le débit pour tenir 1 mSv par an ?",
+          "points": 2,
+          "hint": "Rapport.",
+          "answer": "8 fois ; écran ou distance 2,83 fois plus grande (d² = 8)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "D = E/m en gray ; H = w_R × D en sievert.",
+        "w_R : β, γ, X = 1 ; α = 20 ; neutrons 5 à 20.",
+        "Effets déterministes (seuil) et stochastiques (probabilité).",
+        "Limites : public 1 mSv/an ; travailleur 20 mSv/an.",
+        "Protection : temps, distance (1/d²), écran.",
+        "α : papier ; β : aluminium ; γ : plomb."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Dose absorbée",
+          "back": "D = E/m (Gy)"
+        },
+        {
+          "front": "Dose équivalente",
+          "back": "H = w_R × D (Sv)"
+        },
+        {
+          "front": "Débit de dose et distance",
+          "back": "∝ 1/d²"
+        },
+        {
+          "front": "Écran pour β",
+          "back": "aluminium"
+        },
+        {
+          "front": "Limite annuelle public",
+          "back": "1 mSv"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "10 J dans 50 kg. D en Gy ?",
+          "answer": "0.2",
+          "hint": "E/m.",
+          "steps": [
+            "0,2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "D = 5 mGy en α (w_R = 20). H en mSv ?",
+          "answer": "100",
+          "hint": "20 × 5.",
+          "steps": [
+            "100."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pour réduire la dose d'un facteur 4 par la distance, on :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "double la distance"
+            },
+            {
+              "id": "b",
+              "label": "quadruple la distance",
+              "whyWrong": "1/16."
+            },
+            {
+              "id": "c",
+              "label": "triple la distance",
+              "whyWrong": "1/9."
+            }
+          ],
+          "answer": "a",
+          "hint": "1/d².",
+          "steps": [
+            "d × 2 donne 1/4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un débit de 200 µSv/h pendant 6 minutes. Dose en µSv ?",
+          "answer": "20",
+          "hint": "0,1 h.",
+          "steps": [
+            "20."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : les effets stochastiques ont un seuil de dose strict.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Probabilité.",
+          "steps": [
+            "Sans seuil."
+          ]
+        }
+      ]
+    }
+  ]
+}

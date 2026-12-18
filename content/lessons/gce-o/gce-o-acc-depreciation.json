@@ -1,0 +1,379 @@
+{
+  "slug": "gce-o-acc-depreciation",
+  "locale": "en",
+  "topicCode": "GO.COMPTA.DEPRECIATION",
+  "title": "Depreciation of fixed assets",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Adjustments and final accounts",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Explain why fixed assets are depreciated",
+    "Calculate depreciation by the straight-line and reducing-balance methods",
+    "Record depreciation and calculate net book value",
+    "Calculate profit or loss on disposal"
+  ],
+  "competences": [
+    "Choose the base for each method",
+    "Show the asset in the balance sheet at net book value"
+  ],
+  "prerequisites": [
+    "GO.COMPTA.DOUBLE_ENTRY"
+  ],
+  "syllabusRefs": [
+    "GCE-O.ACC.ADJ.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A transport company in Douala buys a minibus for 6 000 000 FCFA. After five years of hard use it is worth much less. If the company charged the whole cost to one year, that year would look very bad and the others too good. **Depreciation** spreads the cost over the years in which the asset is used."
+    },
+    {
+      "type": "definition",
+      "term": "Depreciation and net book value",
+      "md": "**Depreciation** is the part of the cost of a fixed asset that is used up in a period through wear and tear, passage of time or obsolescence. **Net book value (NBV)** = cost − total (accumulated) depreciation. Land is not normally depreciated."
+    },
+    {
+      "type": "explain",
+      "title": "Straight-line method",
+      "md": "The same amount each year:\n\n**Annual depreciation = (cost − estimated residual value) ÷ expected life in years**\n\nThe residual value is what the asset is expected to sell for at the end of its life. Equivalent to a fixed percentage of **cost** every year.",
+      "simpler": "Equal slices of the same cake."
+    },
+    {
+      "type": "explain",
+      "title": "Reducing-balance method",
+      "md": "A fixed **percentage of the net book value at the start of each year**. The charge is large at first and falls each year, which suits assets such as vehicles that lose value quickly. Residual value is not used in the calculation."
+    },
+    {
+      "type": "explain",
+      "title": "Recording depreciation",
+      "md": "Each year: **debit Depreciation expense account, credit Provision for depreciation (accumulated depreciation) account**. The expense reduces profit in the profit and loss account; in the balance sheet the asset is shown at cost less accumulated depreciation, giving the NBV."
+    },
+    {
+      "type": "explain",
+      "title": "Disposal of an asset",
+      "md": "When an asset is sold: **profit or loss on disposal = selling price − NBV at the date of sale**. A selling price above NBV is a profit; below NBV is a loss."
+    },
+    {
+      "type": "method",
+      "title": "Calculating depreciation",
+      "steps": [
+        "Read the cost, residual value, life and method.",
+        "Straight line: (cost − residual) ÷ life.",
+        "Reducing balance: rate × NBV at the start of the year.",
+        "NBV = cost − accumulated depreciation.",
+        "Disposal: compare proceeds with NBV."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Straight line",
+      "statement": "A machine costs 600 000 FCFA, has a residual value of 60 000 FCFA and a life of 5 years. Find the annual depreciation and the NBV after 2 years.",
+      "steps": [
+        "Annual depreciation = (600 000 − 60 000) ÷ 5 = 108 000.",
+        "After 2 years accumulated depreciation = 216 000.",
+        "NBV = 600 000 − 216 000 = 384 000."
+      ],
+      "result": "108 000 FCFA a year; NBV 384 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Reducing balance and disposal",
+      "statement": "The same machine is depreciated at 20 % reducing balance. Find the charge for years 1 and 2, then the profit or loss if it is sold for 400 000 FCFA at the end of year 2.",
+      "steps": [
+        "Year 1: 20 % × 600 000 = 120 000; NBV 480 000.",
+        "Year 2: 20 % × 480 000 = 96 000; NBV 384 000.",
+        "Disposal: 400 000 − 384 000 = 16 000 profit."
+      ],
+      "result": "Charges 120 000 and 96 000; profit on disposal 16 000 FCFA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: depreciation is a way of keeping cash aside to replace the asset.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Is any cash moved?",
+        "steps": [
+          "Depreciation is a book entry spreading the cost; it does not set cash aside: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In the balance sheet a fixed asset is shown at",
+        "choices": [
+          {
+            "id": "a",
+            "label": "cost less accumulated depreciation"
+          },
+          {
+            "id": "b",
+            "label": "cost only",
+            "whyWrong": "That ignores wear and tear."
+          },
+          {
+            "id": "c",
+            "label": "selling price",
+            "whyWrong": "It has not been sold."
+          }
+        ],
+        "answer": "a",
+        "hint": "Net book value.",
+        "steps": [
+          "NBV = cost − accumulated depreciation."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An asset costs 450 000 FCFA with no residual value and a 9-year life. Find the straight-line annual depreciation in FCFA.",
+        "answer": "50000",
+        "hint": "450 000 ÷ 9.",
+        "steps": [
+          "50 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Asset cost 200 000 FCFA, accumulated depreciation 80 000 FCFA. Find the NBV in FCFA.",
+        "answer": "120000",
+        "hint": "Cost minus accumulated.",
+        "steps": [
+          "200 000 − 80 000 = 120 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the original cost every year in the reducing-balance method.",
+      "why": "The percentage must be applied to the balance at the start of each year, after earlier depreciation.",
+      "right": "Year 2 charge = rate × NBV at the start of year 2."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating the depreciation charge as a cash payment in the cash book.",
+      "why": "No cash leaves the business; it is a non-cash entry.",
+      "right": "Debit Depreciation, credit Provision for depreciation."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A vehicle costs 200 000 FCFA and is depreciated at 25 % on the reducing balance. Find its NBV after 2 years in FCFA.",
+        "answer": "112500",
+        "hint": "200 000 × 0.75 × 0.75.",
+        "steps": [
+          "Year 1 NBV 150 000.",
+          "Year 2 NBV 112 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "An asset costing 900 000 FCFA is depreciated at 10 % reducing balance. Find the year 2 charge in FCFA.",
+        "answer": "81000",
+        "hint": "NBV at start of year 2 is 810 000.",
+        "steps": [
+          "Year 1: 90 000, NBV 810 000.",
+          "Year 2: 10 % × 810 000 = 81 000."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why charging depreciation does not mean the business has spent cash.",
+      "model": "The cash was spent when the asset was bought. Depreciation allocates that cost over the years in which the asset helps earn income. The entry reduces profit and the book value of the asset, but no money moves.",
+      "checklist": [
+        "Says cash was spent at purchase",
+        "Says depreciation spreads the cost",
+        "Says no cash moves in the entry"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A delivery van",
+      "situation": "A company buys a van for 5 000 000 FCFA. It expects to use it for 4 years and sell it for 1 000 000 FCFA. It uses the straight-line method.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the annual depreciation.",
+          "answer": "(5 000 000 − 1 000 000) ÷ 4 = **1 000 000 FCFA**."
+        },
+        {
+          "prompt": "(b) Find the NBV at the end of year 3.",
+          "answer": "5 000 000 − 3 × 1 000 000 = **2 000 000 FCFA**."
+        },
+        {
+          "prompt": "(c) The van is sold after 3 years for 2 300 000 FCFA. Find the profit or loss.",
+          "answer": "2 300 000 − 2 000 000 = **300 000 FCFA profit**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Depreciation spreads the cost of a fixed asset over its life.",
+        "Straight line = (cost − residual) ÷ years.",
+        "Reducing balance = rate × NBV at the start of the year.",
+        "NBV = cost − accumulated depreciation.",
+        "Entry: Dr Depreciation expense, Cr Provision for depreciation.",
+        "Profit or loss on disposal = selling price − NBV."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Straight-line depreciation",
+          "back": "(Cost − residual value) ÷ life"
+        },
+        {
+          "front": "Reducing balance",
+          "back": "Fixed % of the NBV at the start of the year"
+        },
+        {
+          "front": "Net book value",
+          "back": "Cost − accumulated depreciation"
+        },
+        {
+          "front": "Depreciation entry",
+          "back": "Dr Depreciation, Cr Provision for depreciation"
+        },
+        {
+          "front": "Profit on disposal",
+          "back": "Selling price greater than NBV"
+        },
+        {
+          "front": "Asset not depreciated",
+          "back": "Land"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Asset cost 800 000 FCFA, residual value 0, life 8 years. Find annual straight-line depreciation in FCFA.",
+          "answer": "100000",
+          "hint": "Divide cost by life.",
+          "steps": [
+            "800 000 ÷ 8 = 100 000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Depreciation is an example of",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a cash payment",
+              "whyWrong": "No cash leaves."
+            },
+            {
+              "id": "b",
+              "label": "an expense in the profit and loss account"
+            },
+            {
+              "id": "c",
+              "label": "a liability",
+              "whyWrong": "It is not owed to anyone."
+            }
+          ],
+          "answer": "b",
+          "hint": "It reduces profit.",
+          "steps": [
+            "It is charged against profit."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Cost 500 000 FCFA, depreciation 20 % straight line on cost. Find annual charge in FCFA.",
+          "answer": "100000",
+          "hint": "20 % of cost.",
+          "steps": [
+            "0.20 × 500 000 = 100 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "NBV at the start of the year is 160 000 FCFA; rate 25 % reducing balance. Find the NBV at the end of the year in FCFA.",
+          "answer": "120000",
+          "hint": "NBV minus 25 %.",
+          "steps": [
+            "Charge 40 000.",
+            "NBV = 120 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A machine with NBV 384 000 FCFA is sold for 350 000 FCFA. Find the loss on disposal in FCFA.",
+          "answer": "34000",
+          "hint": "NBV − selling price.",
+          "steps": [
+            "384 000 − 350 000 = 34 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

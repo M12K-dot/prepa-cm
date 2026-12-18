@@ -1,0 +1,413 @@
+{
+  "slug": "bepc-math-theoreme-pythagore",
+  "locale": "fr",
+  "topicCode": "MATH.PYTHAGORE",
+  "title": "Théorème de Pythagore et sa réciproque",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Triangle rectangle",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Calculer la longueur d'un côté d'un triangle rectangle avec le théorème de Pythagore",
+    "Démontrer qu'un triangle est rectangle, ou qu'il ne l'est pas, avec la réciproque ou la contraposée"
+  ],
+  "competences": [
+    "Rédiger une démonstration utilisant le théorème de Pythagore",
+    "Résoudre un problème concret (échelle, terrain, écran) faisant intervenir un angle droit"
+  ],
+  "prerequisites": [
+    "FM.RADICAUX"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.1"
+  ],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un électricien de Bafoussam pose une échelle de 5 m contre un mur. Le pied de l'échelle est à 1,4 m du mur. À quelle hauteur l'échelle touche-t-elle le mur ? Le mur, le sol et l'échelle forment un **triangle rectangle** : le théorème de Pythagore permet de répondre sans grimper.\n\nCe théorème est l'un des plus utilisés au BEPC, seul ou avec Thalès et la trigonométrie."
+    },
+    {
+      "type": "explain",
+      "title": "Le vocabulaire du triangle rectangle",
+      "md": "Un triangle rectangle possède un angle droit. Le côté **opposé à l'angle droit** est l'**hypoténuse** : c'est toujours le plus long côté. Les deux autres côtés sont les côtés de l'angle droit.\n\nSi ABC est rectangle en A, l'hypoténuse est [BC].",
+      "simpler": "Repère l'angle droit (le petit carré sur la figure). Le côté qui ne touche pas ce coin, c'est l'hypoténuse.",
+      "more": "Dans un triangle rectangle, les deux angles aigus sont complémentaires : leur somme vaut 90°."
+    },
+    {
+      "type": "lab",
+      "title": "Calcule l'hypoténuse",
+      "caption": "Dans un triangle rectangle, BC² = AB² + AC². Essaie 3 et 4 : tu obtiens 5.",
+      "params": [
+        {
+          "name": "b",
+          "label": "côté AB",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 3,
+          "unit": "cm"
+        },
+        {
+          "name": "c",
+          "label": "côté AC",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 4,
+          "unit": "cm"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "AB² + AC²",
+          "expr": "b^2+c^2",
+          "digits": 0
+        },
+        {
+          "label": "Hypoténuse BC",
+          "expr": "sqrt(b^2+c^2)",
+          "digits": 2,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème de Pythagore",
+      "md": "Si un triangle ABC est rectangle en A, alors le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés :\n\n- BC² = AB² + AC²"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170'><polygon points='30,140 190,140 30,30' fill='#ecfdf5' stroke='#047857' stroke-width='2'/><rect x='30' y='126' width='14' height='14' fill='none' stroke='#0f172a'/><text x='14' y='154' font-size='14' fill='#0f172a'>A</text><text x='194' y='154' font-size='14' fill='#0f172a'>B</text><text x='16' y='28' font-size='14' fill='#0f172a'>C</text><text x='112' y='80' font-size='13' fill='#b45309'>hypoténuse</text><text x='100' y='158' font-size='12' fill='#0f172a'>AB</text><text x='8' y='90' font-size='12' fill='#0f172a'>AC</text></svg>",
+      "alt": "Triangle ABC rectangle en A, l'angle droit est marqué en A ; le côté [BC] opposé à l'angle droit est nommé hypoténuse.",
+      "caption": "Triangle rectangle en A : BC² = AB² + AC²."
+    },
+    {
+      "type": "example",
+      "title": "Calculer l'hypoténuse",
+      "statement": "ABC est rectangle en A avec AB = 6 cm et AC = 8 cm. Calcule BC.",
+      "steps": [
+        "Le triangle ABC est rectangle en A, donc d'après le théorème de Pythagore : BC² = AB² + AC².",
+        "BC² = 6² + 8² = 36 + 64 = 100.",
+        "BC = √100 = 10 (une longueur est positive)."
+      ],
+      "result": "BC = 10 cm."
+    },
+    {
+      "type": "example",
+      "title": "L'échelle de l'électricien",
+      "statement": "Une échelle de 5 m est appuyée contre un mur vertical. Son pied est à 1,4 m du mur. À quelle hauteur touche-t-elle le mur ?",
+      "steps": [
+        "Le mur est perpendiculaire au sol : le triangle est rectangle et l'échelle est l'hypoténuse.",
+        "5² = 1,4² + h², donc h² = 25 − 1,96 = 23,04.",
+        "h = √23,04 = 4,8."
+      ],
+      "result": "L'échelle touche le mur à 4,8 m de hauteur."
+    },
+    {
+      "type": "explain",
+      "title": "La réciproque et la contraposée",
+      "md": "Le théorème part d'un triangle **rectangle** pour obtenir une égalité. Souvent, on veut l'inverse : savoir **si** un triangle est rectangle.\n\n- **Réciproque** : dans un triangle ABC, si BC² = AB² + AC², alors ABC est rectangle en A.\n- **Contraposée** : si le carré du plus grand côté n'est **pas** égal à la somme des carrés des deux autres, le triangle n'est **pas** rectangle.\n\nOn calcule **séparément** le carré du plus grand côté et la somme des carrés des deux autres, puis on compare.",
+      "simpler": "On teste l'égalité : si elle marche, l'angle est droit ; si elle ne marche pas, il n'est pas droit.",
+      "more": "Les maçons utilisent la corde à nœuds 3-4-5 : 3² + 4² = 9 + 16 = 25 = 5², ce qui leur donne un angle droit sans équerre."
+    },
+    {
+      "type": "method",
+      "title": "Rédiger la réciproque",
+      "steps": [
+        "Repère le plus grand côté.",
+        "Calcule son carré d'un côté.",
+        "Calcule la somme des carrés des deux autres côtés de l'autre côté.",
+        "Compare et conclus : égalité → rectangle (réciproque) ; sinon → pas rectangle (contraposée). Précise le sommet de l'angle droit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Rectangle ou pas ?",
+      "statement": "Triangle EFG : EF = 9 cm, FG = 15 cm, EG = 12 cm. Puis triangle RST : RS = 5 cm, ST = 6 cm, RT = 8 cm.",
+      "steps": [
+        "EFG : plus grand côté [FG]. FG² = 225 ; EF² + EG² = 81 + 144 = 225.",
+        "Égalité : d'après la réciproque, EFG est rectangle en E.",
+        "RST : plus grand côté [RT]. RT² = 64 ; RS² + ST² = 25 + 36 = 61.",
+        "64 ≠ 61 : d'après la contraposée, RST n'est pas rectangle."
+      ],
+      "result": "EFG est rectangle en E ; RST n'est pas rectangle.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le triangle MNP est rectangle en N. Quelle est son hypoténuse ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "[MN]",
+            "whyWrong": "[MN] passe par N, le sommet de l'angle droit."
+          },
+          {
+            "id": "b",
+            "label": "[MP]"
+          },
+          {
+            "id": "c",
+            "label": "[NP]",
+            "whyWrong": "[NP] passe par N, le sommet de l'angle droit."
+          }
+        ],
+        "answer": "b",
+        "hint": "L'hypoténuse est le côté opposé à l'angle droit.",
+        "steps": [
+          "L'angle droit est en N.",
+          "Le côté qui ne contient pas N est [MP]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un triangle de côtés 7 cm, 24 cm et 25 cm est rectangle.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Compare 25² avec 7² + 24².",
+        "steps": [
+          "25² = 625.",
+          "7² + 24² = 49 + 576 = 625.",
+          "Égalité : d'après la réciproque, le triangle est rectangle."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un triangle est rectangle ; les côtés de l'angle droit mesurent 9 cm et 12 cm. Calcule l'hypoténuse en cm.",
+        "answer": "15",
+        "hint": "Hypoténuse² = 9² + 12².",
+        "steps": [
+          "81 + 144 = 225.",
+          "√225 = 15 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dans un triangle rectangle, l'hypoténuse mesure 17 cm et un côté de l'angle droit 8 cm. Calcule l'autre côté en cm.",
+        "answer": "15",
+        "hint": "Cette fois, on soustrait : côté² = 17² − 8².",
+        "steps": [
+          "17² − 8² = 289 − 64 = 225.",
+          "√225 = 15 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Hypoténuse = 6 + 8 = 14 cm",
+      "why": "Le théorème porte sur les **carrés** des longueurs, pas sur les longueurs elles-mêmes.",
+      "right": "Hypoténuse² = 6² + 8² = 100, donc hypoténuse = 10 cm"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le côté de l'angle droit avec 8² + 17²",
+      "why": "Quand on cherche un côté de l'angle droit, l'hypoténuse est connue : il faut **soustraire** son carré moins l'autre carré.",
+      "right": "côté² = 17² − 8² = 225, donc côté = 15"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un champ de manioc rectangulaire mesure 40 m sur 30 m. Quelle est la longueur, en m, d'une allée qui le traverse en diagonale ?",
+        "answer": "50",
+        "hint": "La diagonale partage le rectangle en deux triangles rectangles.",
+        "steps": [
+          "d² = 40² + 30² = 1 600 + 900 = 2 500.",
+          "d = √2 500 = 50 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Un triangle a pour côtés 6 cm, 7 cm et 9 cm. Que peut-on conclure ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Il est rectangle, car 6 + 7 > 9",
+            "whyWrong": "Cette inégalité dit seulement que le triangle existe."
+          },
+          {
+            "id": "b",
+            "label": "On ne peut rien conclure",
+            "whyWrong": "La contraposée permet de conclure."
+          },
+          {
+            "id": "c",
+            "label": "Il n'est pas rectangle, car 9² ≠ 6² + 7²"
+          }
+        ],
+        "answer": "c",
+        "hint": "Compare 9² et 6² + 7².",
+        "steps": [
+          "9² = 81.",
+          "6² + 7² = 36 + 49 = 85.",
+          "81 ≠ 85 : d'après la contraposée, le triangle n'est pas rectangle."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "L'hypoténuse est le côté opposé à l'angle droit, c'est le plus long.",
+        "Pythagore : si ABC est rectangle en A, alors BC² = AB² + AC².",
+        "Pour un côté de l'angle droit, on soustrait : AB² = BC² − AC².",
+        "Réciproque : si BC² = AB² + AC², alors ABC est rectangle en A.",
+        "Si l'égalité est fausse, le triangle n'est pas rectangle (contraposée)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Hypoténuse",
+          "back": "Côté opposé à l'angle droit, le plus long du triangle rectangle."
+        },
+        {
+          "front": "Théorème de Pythagore (ABC rectangle en A)",
+          "back": "BC² = AB² + AC²"
+        },
+        {
+          "front": "À quoi sert la réciproque ?",
+          "back": "À démontrer qu'un triangle est rectangle."
+        },
+        {
+          "front": "Triplet 3-4-5",
+          "back": "3² + 4² = 5² : un triangle de côtés 3, 4, 5 est rectangle."
+        },
+        {
+          "front": "Diagonale d'un carré de côté c",
+          "back": "c√2"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Triangle rectangle de côtés de l'angle droit 3 cm et 4 cm : calcule l'hypoténuse en cm.",
+          "answer": "5",
+          "hint": "3² + 4² = ?",
+          "steps": [
+            "9 + 16 = 25.",
+            "√25 = 5 cm."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule la diagonale d'un carré de 5 cm de côté. Donne la valeur arrondie au centième (en cm).",
+          "answer": "7.07",
+          "tolerance": 0.002,
+          "hint": "d² = 5² + 5².",
+          "steps": [
+            "d² = 25 + 25 = 50.",
+            "d = √50 = 5√2 ≈ 7,07 cm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : un triangle de côtés 10 cm, 24 cm et 26 cm est rectangle.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Compare 26² et 10² + 24².",
+          "steps": [
+            "26² = 676.",
+            "10² + 24² = 100 + 576 = 676.",
+            "Égalité : le triangle est rectangle."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "L'écran rectangulaire d'un téléviseur mesure 80 cm de large et 60 cm de haut. Quelle est sa diagonale en cm ?",
+          "answer": "100",
+          "hint": "La diagonale est l'hypoténuse d'un triangle rectangle.",
+          "steps": [
+            "d² = 80² + 60² = 6 400 + 3 600 = 10 000.",
+            "d = 100 cm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un triangle isocèle a deux côtés de 13 cm et une base de 10 cm. Calcule son aire en cm².",
+          "answer": "60",
+          "hint": "La hauteur issue du sommet principal coupe la base en son milieu et forme un triangle rectangle.",
+          "steps": [
+            "La hauteur h coupe la base en deux segments de 5 cm.",
+            "h² = 13² − 5² = 169 − 25 = 144, donc h = 12 cm.",
+            "Aire = 10 × 12 / 2 = 60 cm²."
+          ]
+        }
+      ]
+    }
+  ]
+}

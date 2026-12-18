@@ -1,0 +1,281 @@
+{
+  "slug": "gce-o-eco-demand-supply",
+  "locale": "en",
+  "topicCode": "GO.ECO.DEMAND_SUPPLY",
+  "title": "Demand, supply and market equilibrium",
+  "subject": "ECO",
+  "exams": ["GCE_O"],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Basic economic ideas and the market",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "State the laws of demand and supply and explain the reasoning behind each",
+    "Find the equilibrium price and quantity where demand equals supply",
+    "Distinguish a movement along a curve from a shift of the whole curve"
+  ],
+  "competences": [
+    "Read demand and supply schedules and plot the curves",
+    "Explain the effect of a change in a non-price factor on market price in the Cameroonian context"
+  ],
+  "prerequisites": ["GO.ECO.BASICS"],
+  "syllabusRefs": ["GCE-O.ECO.MKT.1"],
+  "sources": ["gce-o-camgceb-subject-report-2023", "gce-o-camgceb-ordinary-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In the markets of Douala, the price of tomatoes falls in the rainy season and rises in the dry season, even though no one fixes the price by decree. How is a price set when thousands of buyers and sellers meet? The tools of **demand** and **supply** answer this.\n\nExaminers note that candidates often confuse a *movement along* a curve with a *shift* of the whole curve. This lesson keeps the two strictly apart."
+    },
+    {
+      "type": "definition",
+      "term": "Demand and supply",
+      "md": "**Demand** is the quantity of a good that buyers are willing and able to buy at each price, over a period of time. **Supply** is the quantity that sellers are willing and able to offer for sale at each price. \"Willing and able\" matters: wanting a car without the money to pay is not demand."
+    },
+    {
+      "type": "explain",
+      "title": "The law of demand and the law of supply",
+      "md": "**Law of demand**: as the price of a good rises, the quantity demanded falls (and vice versa), other things being equal. The demand curve therefore slopes **downwards**. When a good is dearer, buyers switch to substitutes and can afford less.\n\n**Law of supply**: as the price rises, the quantity supplied rises. The supply curve slopes **upwards**. A higher price makes it worth producing and selling more.\n\nThese laws describe a **movement along** the curve caused only by a change in the good's own price.",
+      "simpler": "Buyers want more when things are cheap; sellers want to sell more when prices are high. The market price settles where these two wishes meet.",
+      "more": "Price is measured on the vertical axis and quantity on the horizontal axis. The demand curve goes down to the right; the supply curve goes up to the right."
+    },
+    {
+      "type": "lab",
+      "title": "Finding the equilibrium",
+      "md": "Price is on the horizontal axis. The falling line is demand, the rising line is supply. Move the demand slider to shift demand and watch the equilibrium price and quantity change.",
+      "params": [
+        { "name": "D", "label": "demand level (intercept)", "min": 80, "max": 160, "step": 5, "value": 100 }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 40,
+        "yMin": 0,
+        "yMax": 160,
+        "xLabel": "price",
+        "yLabel": "quantity",
+        "curves": [
+          { "expr": "D - 2*x", "label": "demand" },
+          { "expr": "10 + 3*x", "label": "supply" }
+        ]
+      },
+      "outputs": [
+        { "label": "equilibrium price", "expr": "(D-10)/5", "digits": 1 },
+        { "label": "equilibrium quantity", "expr": "10 + 3*((D-10)/5)", "digits": 1 }
+      ],
+      "caption": "When demand rises (the falling line moves up), both the equilibrium price and the equilibrium quantity increase."
+    },
+    {
+      "type": "explain",
+      "title": "Equilibrium, shortages and surpluses",
+      "md": "The **equilibrium** is the price at which the quantity demanded exactly equals the quantity supplied. The market clears: there is neither a shortage nor a surplus.\n\n- If the price is **above** equilibrium, supply exceeds demand: a **surplus** (glut). Sellers cut prices to sell their stock, so the price falls back.\n- If the price is **below** equilibrium, demand exceeds supply: a **shortage**. Buyers bid the price up, so it rises back.\n\nThe market is therefore pushed towards the equilibrium automatically."
+    },
+    {
+      "type": "explain",
+      "title": "Shifts of the whole curve",
+      "md": "A **shift** happens when a factor *other than the good's own price* changes. The whole curve moves.\n\n**Demand shifts** with: incomes, the price of substitutes and complements, tastes, population and expectations. For example, a rise in incomes shifts demand for meat to the right.\n\n**Supply shifts** with: costs of production, technology, weather (for crops), taxes and subsidies. A good harvest shifts the supply of tomatoes to the right, lowering their price.\n\nKey rule: a change in the good's **own price** is a *movement along* the curve; a change in **any other factor** is a *shift* of the curve.",
+      "simpler": "Own price changes → you slide along the same line. Anything else changes → the whole line jumps to a new position."
+    },
+    {
+      "type": "example",
+      "title": "Reading a schedule to find equilibrium",
+      "statement": "At 200 FCFA, demand = 50 kg and supply = 30 kg. At 300 FCFA, demand = 40 kg and supply = 40 kg. At 400 FCFA, demand = 30 kg and supply = 50 kg. Find the equilibrium.",
+      "steps": [
+        "Equilibrium is where quantity demanded = quantity supplied.",
+        "At 200 FCFA: 50 ≠ 30 (shortage of 20 kg).",
+        "At 300 FCFA: 40 = 40 — they are equal.",
+        "At 400 FCFA: 30 ≠ 50 (surplus of 20 kg)."
+      ],
+      "result": "Equilibrium price = 300 FCFA, equilibrium quantity = 40 kg."
+    },
+    {
+      "type": "example",
+      "title": "A good harvest of tomatoes",
+      "statement": "Heavy, favourable rains produce a bumper tomato harvest. Using demand and supply, explain what happens to the price of tomatoes.",
+      "steps": [
+        "A better harvest affects sellers, not the good's own price directly: the supply curve shifts to the right.",
+        "Demand is unchanged.",
+        "At the old price there is now a surplus, so sellers lower prices.",
+        "A new equilibrium forms at a lower price and a higher quantity."
+      ],
+      "result": "The price of tomatoes falls and the quantity traded rises.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "According to the law of demand, when the price of a good rises, the quantity demanded:",
+        "choices": [
+          { "id": "a", "label": "falls" },
+          { "id": "b", "label": "rises", "whyWrong": "That describes supply, not demand." },
+          { "id": "c", "label": "stays the same", "whyWrong": "Demand responds to price; it does not stay fixed." }
+        ],
+        "answer": "a",
+        "hint": "Dearer goods are bought in smaller amounts.",
+        "steps": ["Higher price → lower quantity demanded: the demand curve slopes downwards."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: at a price above the equilibrium there is a shortage.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "f",
+        "hint": "Above equilibrium, sellers offer more than buyers want.",
+        "steps": ["Above equilibrium, supply exceeds demand: that is a surplus, not a shortage."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Demand is Qd = 100 − 2P and supply is Qs = 10 + 3P (P in hundreds of FCFA). Find the equilibrium price P.",
+        "answer": "18",
+        "hint": "Set Qd = Qs and solve for P.",
+        "steps": ["100 − 2P = 10 + 3P → 90 = 5P → P = 18."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Using Qd = 100 − 2P and Qs = 10 + 3P with the equilibrium price P = 18, find the equilibrium quantity.",
+        "answer": "64",
+        "hint": "Substitute P = 18 into either equation.",
+        "steps": ["Qs = 10 + 3 × 18 = 64. Check Qd = 100 − 36 = 64."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"Incomes rise, so the price of meat rises: this is a movement up the demand curve.\"",
+      "why": "Income is not the good's own price. A change in income shifts the whole demand curve; it is not a movement along it. Only a change in the price of meat itself is a movement along the curve.",
+      "right": "A rise in incomes shifts the demand curve to the right, giving a new equilibrium at a higher price and quantity."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The government gives a subsidy to maize farmers. Other things equal, what happens in the maize market?",
+        "choices": [
+          { "id": "a", "label": "Supply shifts right; price falls and quantity rises" },
+          { "id": "b", "label": "Demand shifts right; price and quantity rise", "whyWrong": "A subsidy to farmers affects sellers' costs, so it shifts supply, not demand." },
+          { "id": "c", "label": "Supply shifts left; price rises", "whyWrong": "A subsidy lowers costs, so supply increases (shifts right), not decreases." }
+        ],
+        "answer": "a",
+        "hint": "A subsidy lowers production costs for sellers.",
+        "steps": ["Lower costs increase supply (shift right); the new equilibrium has a lower price and higher quantity."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Demand slopes down (law of demand); supply slopes up (law of supply).",
+        "Equilibrium is where quantity demanded = quantity supplied; the market clears.",
+        "Above equilibrium → surplus (price falls); below equilibrium → shortage (price rises).",
+        "A change in the good's own price = movement along the curve.",
+        "A change in any other factor (income, costs, weather, tastes) = shift of the whole curve."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "State the law of demand.", "back": "As price rises, quantity demanded falls, other things being equal." },
+        { "front": "What is market equilibrium?", "back": "The price at which quantity demanded equals quantity supplied; the market clears." },
+        { "front": "What happens at a price above equilibrium?", "back": "A surplus: supply exceeds demand, so the price falls." },
+        { "front": "Movement along vs shift of a curve", "back": "Own-price change = movement along; any other factor = shift of the whole curve." },
+        { "front": "Name two factors that shift the supply curve.", "back": "Costs of production and technology (also weather, taxes, subsidies)." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The supply curve normally slopes:",
+          "choices": [
+            { "id": "a", "label": "upwards from left to right" },
+            { "id": "b", "label": "downwards from left to right", "whyWrong": "That is the demand curve." },
+            { "id": "c", "label": "horizontally", "whyWrong": "A horizontal supply curve is a special case, not the normal shape." }
+          ],
+          "answer": "a",
+          "hint": "Higher price, more supplied.",
+          "steps": ["By the law of supply, higher prices bring higher quantity supplied: upward slope."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Demand is Qd = 60 − P and supply is Qs = 20 + P. Find the equilibrium price P.",
+          "answer": "20",
+          "hint": "Set the two equal.",
+          "steps": ["60 − P = 20 + P → 40 = 2P → P = 20."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a fall in the price of a complement (e.g. cheaper fuel for cars) tends to increase the demand for the good (cars).",
+          "choices": [
+            { "id": "v", "label": "True" },
+            { "id": "f", "label": "False" }
+          ],
+          "answer": "v",
+          "hint": "Complements are used together.",
+          "steps": ["Cheaper fuel makes driving cheaper overall, so demand for cars shifts right."]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Match each event with its effect on the market.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "Good harvest (lower costs)" },
+              { "id": "2", "label": "Rise in consumer incomes" },
+              { "id": "3", "label": "New tax on sellers" }
+            ],
+            "right": [
+              { "id": "a", "label": "Demand shifts right" },
+              { "id": "b", "label": "Supply shifts right" },
+              { "id": "c", "label": "Supply shifts left" }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"a\",\"3\":\"c\"}",
+          "hint": "Costs and taxes affect supply; incomes affect demand.",
+          "steps": ["Good harvest → supply right; higher incomes → demand right; tax on sellers → supply left."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Demand is Qd = 120 − 4P and supply is Qs = 30 + 2P. Find the equilibrium quantity.",
+          "answer": "60",
+          "hint": "Find P first, then substitute.",
+          "steps": ["120 − 4P = 30 + 2P → 90 = 6P → P = 15.", "Q = 30 + 2 × 15 = 60."]
+        }
+      ]
+    }
+  ]
+}

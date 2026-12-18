@@ -1,0 +1,400 @@
+{
+  "slug": "gce-a-math-differentiation-applications",
+  "locale": "en",
+  "topicCode": "PG.AMATH.CURVES",
+  "title": "Applications of differentiation",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Pure Mathematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Find stationary points and classify them with the second derivative",
+    "Find equations of tangents and normals",
+    "Solve rates-of-change and optimisation problems"
+  ],
+  "competences": [
+    "Model a situation with one variable before differentiating",
+    "Check that a stationary point is a maximum or a minimum"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PG.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A farmer in Ngaoundéré has 60 m of fencing and wants the largest possible enclosure against a wall. Differentiation finds exactly where a quantity is largest or smallest, and how fast it changes."
+    },
+    {
+      "type": "explain",
+      "title": "Stationary points",
+      "md": "A stationary point of y = f(x) is where dy/dx = 0. Use the second derivative: d²y/dx² > 0 gives a **minimum**; d²y/dx² < 0 gives a **maximum**; if it equals 0 the test fails and the sign of dy/dx on each side must be checked (an inflection is possible).",
+      "simpler": "The tangent is flat at the top of a hill and the bottom of a valley."
+    },
+    {
+      "type": "explain",
+      "title": "Tangents, normals and rates",
+      "md": "At a point, the gradient of the tangent is dy/dx. The normal is perpendicular, with gradient −1/(dy/dx). For related rates use the chain rule: dV/dt = (dV/dr)(dr/dt).",
+      "simpler": "Chain the small changes: volume changes because radius changes, and radius changes with time."
+    },
+    {
+      "type": "definition",
+      "term": "Stationary point",
+      "md": "A point on a curve where dy/dx = 0."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Second-derivative test",
+      "md": "If f′(a) = 0 then f″(a) > 0 gives a local minimum and f″(a) < 0 gives a local maximum."
+    },
+    {
+      "type": "formula",
+      "label": "Tangent at (x₁, y₁)",
+      "expr": "y − y₁ = m(x − x₁), m = dy/dx at x₁"
+    },
+    {
+      "type": "formula",
+      "label": "Normal gradient",
+      "expr": "m_normal = −1/m"
+    },
+    {
+      "type": "formula",
+      "label": "Chain rule for rates",
+      "expr": "dV/dt = (dV/dr) × (dr/dt)"
+    },
+    {
+      "type": "method",
+      "title": "Optimisation",
+      "steps": [
+        "Write the quantity to optimise in terms of two variables.",
+        "Use the constraint to eliminate one variable.",
+        "Differentiate and set the derivative equal to 0.",
+        "Solve and reject values outside the allowed range.",
+        "Confirm a maximum or minimum with the second derivative, and answer the question asked."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Classifying stationary points",
+      "statement": "Find and classify the stationary points of y = x³ − 6x² + 9x + 2.",
+      "steps": [
+        "y′ = 3x² − 12x + 9 = 3(x − 1)(x − 3), so x = 1 or x = 3.",
+        "y″ = 6x − 12: at x = 1, y″ = −6 < 0; at x = 3, y″ = 6 > 0.",
+        "y(1) = 6 and y(3) = 2."
+      ],
+      "result": "Maximum (1, 6) and minimum (3, 2)"
+    },
+    {
+      "type": "example",
+      "title": "Tangent and normal",
+      "statement": "Find the tangent and the normal to y = x² − 4x + 5 at x = 3.",
+      "steps": [
+        "y = 2 and y′ = 2x − 4 = 2.",
+        "Tangent: y − 2 = 2(x − 3), so y = 2x − 4.",
+        "Normal gradient −1/2: y − 2 = −½(x − 3)."
+      ],
+      "result": "Tangent y = 2x − 4 ; normal y = −½x + 3.5"
+    },
+    {
+      "type": "example",
+      "title": "Related rates",
+      "statement": "A spherical balloon has dV/dt = 100π cm³ s⁻¹. Find dr/dt when r = 5 cm.",
+      "steps": [
+        "V = (4/3)πr³, so dV/dr = 4πr² = 100π at r = 5.",
+        "dr/dt = (dV/dt)/(dV/dr) = 100π/100π."
+      ],
+      "result": "dr/dt = 1 cm s⁻¹"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "At a stationary point, d²y/dx² > 0 indicates:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a local maximum",
+            "whyWrong": "A maximum has a negative second derivative."
+          },
+          {
+            "id": "b",
+            "label": "a local minimum"
+          },
+          {
+            "id": "c",
+            "label": "a point of inflection",
+            "whyWrong": "The test is inconclusive only if the second derivative is zero."
+          }
+        ],
+        "answer": "b",
+        "hint": "The curve is concave up.",
+        "steps": [
+          "Minimum."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: every point where f′(x) = 0 is a maximum or a minimum.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Try y = x³ at x = 0.",
+        "steps": [
+          "y = x³ has f′(0) = 0 but is increasing on both sides: an inflection."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the x-coordinate of the stationary point of y = x² − 6x + 1.",
+        "answer": "3",
+        "hint": "y′ = 0.",
+        "steps": [
+          "2x − 6 = 0, x = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the gradient of y = x³ − 2x at x = 2.",
+        "answer": "10",
+        "hint": "y′ = 3x² − 2.",
+        "steps": [
+          "3 × 4 − 2 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the gradient of the normal to y = x² + 2x at x = 1.",
+        "answer": "-0.25",
+        "hint": "Tangent gradient first.",
+        "steps": [
+          "y′ = 2x + 2 = 4.",
+          "Normal gradient = −1/4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A rectangle has perimeter 40 cm. Find its greatest area in cm².",
+        "answer": "100",
+        "hint": "Sides x and 20 − x.",
+        "steps": [
+          "A = x(20 − x), A′ = 20 − 2x = 0, x = 10.",
+          "A = 100."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Giving the value of x when the question asks for the maximum value.",
+      "why": "The stationary point has an x-coordinate and a y-value; the maximum value is the y-value.",
+      "right": "Substitute x back to find y (or the area or volume) and answer what was asked."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how you would show that a stationary point is a minimum.",
+      "model": "Differentiate once and solve f′(x) = 0 for the stationary x. Then evaluate f″ there. A positive value means the curve is concave up, so the point is a minimum.",
+      "checklist": [
+        "I solved f′(x) = 0",
+        "I used the second derivative",
+        "I linked positive f″ to a minimum"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fencing against a wall",
+      "situation": "A farmer has 60 m of fencing and builds a rectangular pen using a wall for one side. The two sides perpendicular to the wall are each x metres.",
+      "tasks": [
+        {
+          "prompt": "Show that the area is A = x(60 − 2x).",
+          "points": 2,
+          "hint": "Use the perimeter constraint.",
+          "answer": "The side parallel to the wall is 60 − 2x, so A = x(60 − 2x) = 60x − 2x²."
+        },
+        {
+          "prompt": "Find x for the maximum area.",
+          "points": 2,
+          "hint": "Differentiate.",
+          "answer": "A′ = 60 − 4x = 0, so x = 15."
+        },
+        {
+          "prompt": "Prove it is a maximum and find the area.",
+          "points": 2,
+          "hint": "Second derivative test.",
+          "answer": "A″ = −4 < 0, so a maximum. A = 15 × 30 = 450 m²."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Stationary point",
+          "back": "dy/dx = 0"
+        },
+        {
+          "front": "f″ > 0",
+          "back": "Local minimum"
+        },
+        {
+          "front": "Normal gradient",
+          "back": "−1/m"
+        },
+        {
+          "front": "Related rates",
+          "back": "dV/dt = dV/dr × dr/dt"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Set the derivative equal to zero to find stationary points.",
+        "Classify with the second derivative.",
+        "The normal has gradient −1/m.",
+        "Use the chain rule for rates.",
+        "Answer with the quantity asked, in correct units."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The derivative of xⁿ is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "n xⁿ⁻¹"
+            },
+            {
+              "id": "b",
+              "label": "xⁿ⁺¹/(n + 1)",
+              "whyWrong": "That is the integral."
+            },
+            {
+              "id": "c",
+              "label": "n xⁿ",
+              "whyWrong": "The power must be reduced by 1."
+            }
+          ],
+          "answer": "a",
+          "hint": "Power rule.",
+          "steps": [
+            "n xⁿ⁻¹."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A circular oil slick has radius increasing at 0.5 cm s⁻¹. Find dA/dt in cm² s⁻¹ when r = 10 cm, to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "31.42",
+          "hint": "dA/dt = 2πr dr/dt.",
+          "steps": [
+            "2π × 10 × 0.5 = 10π = 31.42."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: if f″(a) < 0 at a stationary point, the point is a local maximum.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Concave down.",
+          "steps": [
+            "A negative second derivative means a maximum."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the maximum value of y = x³ − 3x.",
+          "answer": "2",
+          "hint": "Stationary points at x = ±1.",
+          "steps": [
+            "y′ = 3x² − 3 = 0, x = ±1.",
+            "y″ = 6x, negative at x = −1.",
+            "y(−1) = −1 + 3 = 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the gradient of y = 2x³ at x = −1.",
+          "answer": "6",
+          "hint": "y′ = 6x².",
+          "steps": [
+            "6 × 1 = 6."
+          ]
+        }
+      ]
+    }
+  ]
+}

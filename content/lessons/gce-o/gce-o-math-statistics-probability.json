@@ -1,0 +1,385 @@
+{
+  "slug": "gce-o-math-statistics-probability",
+  "locale": "en",
+  "topicCode": "GO.MATH.STATS_PROB",
+  "title": "Statistics and probability",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Statistics and probability",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculate mean, median and mode from lists and frequency tables",
+    "Estimate the mean of grouped data",
+    "Use cumulative frequency to find the median",
+    "Calculate simple and combined probabilities"
+  ],
+  "competences": [
+    "Choose the best average for a situation",
+    "Use the multiplication and addition rules for events"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.MATH.STAT.1",
+    "F34.MATH.STA.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A teacher in Ngaoundéré wants a single number that describes how a class performed, and a shopkeeper in Bamenda wants to know the chance that the next customer buys rice. **Statistics** summarises data; **probability** measures chance."
+    },
+    {
+      "type": "definition",
+      "term": "Averages",
+      "md": "- **Mean** = sum of values ÷ number of values.\n- **Median** = middle value when the data are in order (mean of the two middle values if the number is even).\n- **Mode** = most frequent value.\n- **Range** = largest − smallest."
+    },
+    {
+      "type": "explain",
+      "title": "Frequency tables and grouped data",
+      "md": "From a frequency table, mean = Σfx ÷ Σf. For **grouped data** use the **midpoint** of each class as x; the result is an **estimate**. The **modal class** is the class with the highest frequency.",
+      "simpler": "Midpoints stand in for the whole class."
+    },
+    {
+      "type": "explain",
+      "title": "Cumulative frequency",
+      "md": "The **cumulative frequency** is a running total of the frequencies. Plot it against the **upper class boundary** and join the points with a smooth curve. The **median** is read at n/2, the lower quartile at n/4 and the upper quartile at 3n/4. The **interquartile range** = Q3 − Q1.",
+      "simpler": "Read across from n/2, then down."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Probability",
+      "md": "Probability = number of favourable outcomes ÷ total number of outcomes; it lies between 0 and 1. P(not A) = 1 − P(A). For **independent** events, P(A and B) = P(A) × P(B). For **mutually exclusive** events, P(A or B) = P(A) + P(B)."
+    },
+    {
+      "type": "method",
+      "title": "Mean of grouped data",
+      "steps": [
+        "Find the midpoint of each class.",
+        "Multiply each midpoint by its frequency.",
+        "Add these products: Σfx.",
+        "Add the frequencies: Σf.",
+        "Divide Σfx by Σf."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Mean, median, mode",
+      "statement": "Find the mean, median and mode of 2, 3, 3, 5, 7, 8, 8, 8, 10.",
+      "steps": [
+        "Sum = 54 and n = 9, so mean = 6.",
+        "Fifth value in order is 7, so median = 7.",
+        "8 occurs three times: mode = 8."
+      ],
+      "result": "Mean 6, median 7, mode 8."
+    },
+    {
+      "type": "example",
+      "title": "Grouped mean",
+      "statement": "Classes 0–10, 10–20, 20–30 have frequencies 4, 6 and 10. Estimate the mean.",
+      "steps": [
+        "Midpoints 5, 15, 25.",
+        "Σfx = 20 + 90 + 250 = 360.",
+        "Σf = 20, so mean = 18."
+      ],
+      "result": "18."
+    },
+    {
+      "type": "example",
+      "title": "Probability",
+      "statement": "A bag has 3 red, 5 blue and 2 green balls. Find P(red) and P(not red).",
+      "steps": [
+        "Total = 10.",
+        "P(red) = 3/10.",
+        "P(not red) = 1 − 3/10 = 7/10."
+      ],
+      "result": "3/10 and 7/10."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which average is most affected by an extreme value?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Mean"
+          },
+          {
+            "id": "b",
+            "label": "Median",
+            "whyWrong": "Not much affected."
+          },
+          {
+            "id": "c",
+            "label": "Mode",
+            "whyWrong": "Not affected."
+          }
+        ],
+        "answer": "a",
+        "hint": "Uses every value.",
+        "steps": [
+          "The mean moves most."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a probability can be greater than 1.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Maximum is certainty.",
+        "steps": [
+          "It lies between 0 and 1: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the median of 4, 9, 2, 7, 5.",
+        "answer": "5",
+        "hint": "Order first.",
+        "steps": [
+          "2, 4, 5, 7, 9: the middle is 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the mean of 6, 8, 10, 12.",
+        "answer": "9",
+        "hint": "Sum ÷ 4.",
+        "steps": [
+          "36 ÷ 4 = 9."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The median is the middle value in the list as written.",
+      "why": "The data must be ordered first.",
+      "right": "Order the data, then find the middle."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Probabilities of independent events are added.",
+      "why": "For 'A and B' for independent events you multiply. Add only for 'A or B' when mutually exclusive.",
+      "right": "Multiply for 'and', add for 'or'."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Two coins are tossed. Find P(two heads) as a decimal.",
+        "answer": "0.25",
+        "hint": "½ × ½.",
+        "steps": [
+          "0.5 × 0.5 = 0.25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "A bag has 5 blue and 5 red balls. Two are drawn without replacement. P(both blue) is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "2/9"
+          },
+          {
+            "id": "b",
+            "label": "1/4",
+            "whyWrong": "That assumes replacement."
+          },
+          {
+            "id": "c",
+            "label": "1/2",
+            "whyWrong": "That is P(one ball is blue)."
+          }
+        ],
+        "answer": "a",
+        "hint": "Second draw has 4 blue out of 9.",
+        "steps": [
+          "5/10 × 4/9 = 20/90 = 2/9."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain when you would prefer the median to the mean.",
+      "model": "The mean uses every value, so a few very large or very small values can pull it away from the typical value. The median depends only on the middle position, so it is a better description of a typical value when the data contain outliers, such as house prices or salaries.",
+      "checklist": [
+        "Mean is affected by extremes",
+        "Median is not",
+        "Gives an example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Test scores",
+      "situation": "Ten students scored: 4, 6, 6, 7, 7, 7, 8, 8, 9, 10.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the mean.",
+          "answer": "72 ÷ 10 = **7.2**."
+        },
+        {
+          "prompt": "(b) Find the median and the mode.",
+          "answer": "Middle values 7 and 7: median **7**; mode **7**."
+        },
+        {
+          "prompt": "(c) One student is picked at random. Find P(score of 8 or more).",
+          "answer": "8, 8, 9, 10: **4/10 = 2/5**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Mean = sum ÷ number; median = middle; mode = most frequent.",
+        "Grouped mean uses class midpoints.",
+        "Cumulative frequency gives the median and quartiles.",
+        "P(event) = favourable ÷ total.",
+        "P(not A) = 1 − P(A).",
+        "Independent: multiply; mutually exclusive: add."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Mean",
+          "back": "Sum of values ÷ number of values"
+        },
+        {
+          "front": "Median",
+          "back": "Middle value of ordered data"
+        },
+        {
+          "front": "Mode",
+          "back": "Most frequent value"
+        },
+        {
+          "front": "P(not A)",
+          "back": "1 − P(A)"
+        },
+        {
+          "front": "Independent events A and B",
+          "back": "P(A and B) = P(A) × P(B)"
+        },
+        {
+          "front": "Grouped mean formula",
+          "back": "Σfx ÷ Σf with midpoints"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the mode of 3, 5, 5, 6, 8, 5, 9.",
+          "answer": "5",
+          "hint": "Most frequent.",
+          "steps": [
+            "5 occurs three times."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the range of 12, 7, 20, 15.",
+          "answer": "13",
+          "hint": "Largest − smallest.",
+          "steps": [
+            "20 − 7 = 13."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A fair die is rolled. Find P(a number greater than 4) as a decimal rounded to 2 decimal places.",
+          "answer": "0.33",
+          "hint": "5 or 6.",
+          "steps": [
+            "2/6 = 0.33."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "The mean of 5 numbers is 8. A sixth number is added and the mean becomes 9. Find the sixth number.",
+          "answer": "14",
+          "hint": "Total changes.",
+          "steps": [
+            "Old total 40; new total 54.",
+            "54 − 40 = 14."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Two independent events have probabilities 0.4 and 0.5. Find P(both).",
+          "answer": "0.2",
+          "hint": "Multiply.",
+          "steps": [
+            "0.4 × 0.5 = 0.2."
+          ]
+        }
+      ]
+    }
+  ]
+}

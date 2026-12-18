@@ -1,0 +1,392 @@
+{
+  "slug": "concours-admin-statistiques-simples",
+  "locale": "fr",
+  "topicCode": "CX.MATH.STATS",
+  "title": "Statistiques : moyenne, médiane, mode",
+  "subject": "MATH",
+  "exams": [
+    "ENIEG",
+    "TRESOR",
+    "DOUANES",
+    "EAUX_FORETS"
+  ],
+  "level": "Concours d'entrée (niveau BEPC)",
+  "series": [],
+  "chapter": "Calcul et mathématiques de concours",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une moyenne simple et une moyenne pondérée",
+    "Déterminer la médiane, le mode et l'étendue",
+    "Lire un tableau d'effectifs"
+  ],
+  "competences": [
+    "Résumer une série statistique par ses indicateurs"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONCOURS-ADMIN.CALCUL.STATS"
+  ],
+  "sources": [
+    "concours-admin-kamerpower-enieg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un professeur annonce : « La moyenne de la classe est 10. » Cela suffit-il pour savoir si la classe est homogène ? Non : il faut aussi la **médiane**, le **mode** et l'**étendue**. Ces indicateurs apparaissent dans presque tous les concours."
+    },
+    {
+      "type": "formula",
+      "label": "Moyenne",
+      "expr": "Moyenne = somme des valeurs / nombre de valeurs",
+      "md": "Moyenne pondérée : Σ (valeur × effectif) / Σ effectifs."
+    },
+    {
+      "type": "definition",
+      "term": "Médiane",
+      "md": "Valeur qui partage la série **rangée par ordre croissant** en deux groupes de même effectif. Série de taille impaire : valeur du milieu. Série de taille paire : moyenne des deux valeurs centrales."
+    },
+    {
+      "type": "definition",
+      "term": "Mode et étendue",
+      "md": "Le **mode** est la valeur la plus fréquente. L'**étendue** est la différence entre la plus grande et la plus petite valeur."
+    },
+    {
+      "type": "explain",
+      "title": "Moyenne pondérée",
+      "md": "Quand des valeurs se répètent, on utilise un tableau d'effectifs. On multiplie chaque valeur par son effectif, on additionne, puis on divise par l'effectif total.",
+      "simpler": "On compte chaque valeur autant de fois qu'elle apparaît."
+    },
+    {
+      "type": "explain",
+      "title": "Quel indicateur choisir",
+      "md": "La moyenne est sensible aux valeurs extrêmes : une très grosse valeur la tire vers le haut. La médiane est plus stable. Le mode dit ce qui est le plus courant.",
+      "more": "Pour des salaires très inégaux, la médiane représente mieux la situation que la moyenne."
+    },
+    {
+      "type": "method",
+      "title": "Calculer les indicateurs d'une série",
+      "steps": [
+        "Ranger les valeurs par ordre croissant.",
+        "Compter les valeurs et les additionner : moyenne.",
+        "Prendre la valeur du milieu : médiane.",
+        "Repérer la valeur la plus fréquente : mode.",
+        "Soustraire le plus petit du plus grand : étendue."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Série de 7 notes",
+      "statement": "Notes : 6, 8, 9, 10, 12, 12, 13. Calcule moyenne, médiane, mode et étendue.",
+      "steps": [
+        "Somme = 70 ; moyenne = 70 / 7 = 10.",
+        "Rangée : la 4e valeur est 10 : médiane = 10.",
+        "Mode = 12 (deux fois).",
+        "Étendue = 13 − 6 = 7."
+      ],
+      "result": "Moyenne 10 ; médiane 10 ; mode 12 ; étendue 7."
+    },
+    {
+      "type": "example",
+      "title": "Taille paire",
+      "statement": "Valeurs : 4, 6, 8, 12. Médiane ?",
+      "steps": [
+        "Les deux valeurs centrales sont 6 et 8.",
+        "Médiane = (6 + 8) / 2 = 7."
+      ],
+      "result": "Médiane = 7."
+    },
+    {
+      "type": "example",
+      "title": "Moyenne pondérée",
+      "statement": "Note 8 (2 élèves), 10 (5 élèves), 12 (3 élèves). Moyenne ?",
+      "steps": [
+        "Somme = 8 × 2 + 10 × 5 + 12 × 3 = 16 + 50 + 36 = 102.",
+        "Effectif total = 10.",
+        "Moyenne = 102 / 10 = 10,2."
+      ],
+      "result": "Moyenne = 10,2."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La médiane se calcule sur une série :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "rangée par ordre croissant"
+          },
+          {
+            "id": "b",
+            "label": "dans le désordre",
+            "whyWrong": "Sans classement on ne peut pas repérer le milieu."
+          }
+        ],
+        "answer": "a",
+        "hint": "Il faut classer.",
+        "steps": [
+          "On classe d'abord les valeurs.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Moyenne de 4, 6, 8 ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Somme / 3.",
+        "steps": [
+          "18 / 3 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Étendue de la série 3, 9, 4, 15, 7 ?",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "Max − min.",
+        "steps": [
+          "15 − 3 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Médiane de 2, 5, 7, 9, 15 ?",
+        "answer": "7",
+        "tolerance": 0,
+        "hint": "Valeur du milieu.",
+        "steps": [
+          "La 3e valeur est 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Médiane de 3, 5, 9, 10 ?",
+        "answer": "7",
+        "tolerance": 0,
+        "hint": "Moyenne des deux centrales.",
+        "steps": [
+          "(5 + 9) / 2 = 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Notes 10 (4 élèves) et 14 (6 élèves). Moyenne ?",
+        "answer": "12.4",
+        "tolerance": 0,
+        "hint": "Pondérée.",
+        "steps": [
+          "Somme = 40 + 84 = 124.",
+          "124 / 10 = 12,4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "La moyenne de 5 notes est 12. Une 6e note de 18 est ajoutée. Nouvelle moyenne ?",
+        "answer": "13",
+        "tolerance": 0,
+        "hint": "Retrouve la somme d'abord.",
+        "steps": [
+          "Somme des 5 notes = 60.",
+          "Nouvelle somme = 78.",
+          "78 / 6 = 13."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la médiane sans ranger les valeurs.",
+      "why": "La médiane est la valeur du milieu d'une série ordonnée. Dans le désordre, la valeur du milieu n'a pas de sens.",
+      "right": "Toujours ranger par ordre croissant avant de chercher la médiane."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi la médiane représente mieux des salaires très inégaux que la moyenne.",
+      "model": "La moyenne additionne toutes les valeurs : un très gros salaire fait monter la moyenne alors que la plupart des gens gagnent moins. La médiane est la valeur du milieu : la moitié gagne moins, la moitié gagne plus. Un très gros salaire ne la déplace presque pas.",
+      "checklist": [
+        "Dit que la moyenne est sensible aux extrêmes",
+        "Définit la médiane comme valeur du milieu",
+        "Conclut sur le choix de la médiane"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Notes d'une classe",
+      "situation": "Les notes de 8 élèves : 5, 7, 8, 8, 10, 12, 14, 16.",
+      "tasks": [
+        {
+          "prompt": "Calcule la moyenne.",
+          "points": 2,
+          "hint": "Somme / 8.",
+          "answer": "Somme = 80 ; moyenne = 10."
+        },
+        {
+          "prompt": "Calcule la médiane.",
+          "points": 2,
+          "hint": "Moyenne des 4e et 5e valeurs.",
+          "answer": "(8 + 10) / 2 = 9."
+        },
+        {
+          "prompt": "Donne le mode et l'étendue.",
+          "points": 2,
+          "hint": "Valeur répétée et max − min.",
+          "answer": "Mode = 8 ; étendue = 16 − 5 = 11."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Moyenne = somme / effectif ; moyenne pondérée avec les effectifs.",
+        "Médiane : valeur du milieu de la série rangée.",
+        "Mode : valeur la plus fréquente.",
+        "Étendue : plus grande − plus petite valeur.",
+        "La médiane résiste aux valeurs extrêmes."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Moyenne",
+          "back": "Somme des valeurs / nombre de valeurs."
+        },
+        {
+          "front": "Médiane (taille paire)",
+          "back": "Moyenne des deux valeurs centrales."
+        },
+        {
+          "front": "Mode",
+          "back": "Valeur la plus fréquente."
+        },
+        {
+          "front": "Étendue",
+          "back": "Plus grande valeur − plus petite valeur."
+        },
+        {
+          "front": "Moyenne pondérée",
+          "back": "Σ valeur × effectif / effectif total."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Moyenne de 10, 12, 14 ?",
+          "answer": "12",
+          "tolerance": 0,
+          "hint": "Somme / 3.",
+          "steps": [
+            "36 / 3 = 12."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Étendue de 2, 8, 5 ?",
+          "answer": "6",
+          "tolerance": 0,
+          "hint": "8 − 2.",
+          "steps": [
+            "8 − 2 = 6."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Médiane de 1, 3, 3, 8, 20 ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "3e valeur.",
+          "steps": [
+            "3e valeur = 3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le mode de 2, 3, 3, 3, 4, 4 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3"
+            },
+            {
+              "id": "b",
+              "label": "4",
+              "whyWrong": "Il apparaît 2 fois, moins que 3."
+            }
+          ],
+          "answer": "a",
+          "hint": "Le plus fréquent.",
+          "steps": [
+            "3 apparaît 3 fois.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Notes 12 (3 élèves) et 16 (2 élèves). Moyenne ?",
+          "answer": "13.6",
+          "tolerance": 0,
+          "hint": "Pondérée.",
+          "steps": [
+            "Somme = 36 + 32 = 68.",
+            "68 / 5 = 13,6."
+          ]
+        }
+      ]
+    }
+  ]
+}

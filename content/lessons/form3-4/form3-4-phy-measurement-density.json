@@ -1,0 +1,434 @@
+{
+  "slug": "form3-4-phy-measurement-density",
+  "locale": "en",
+  "topicCode": "GO.PHY.MEASURE",
+  "title": "Measurement, volume and density",
+  "subject": "PHY",
+  "exams": [
+    "FORM_3",
+    "FORM_4"
+  ],
+  "level": "Form 3",
+  "series": [],
+  "chapter": "Measurement",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "State the SI units of the basic quantities and choose a suitable instrument to measure length",
+    "Measure the volume of a regular or irregular solid",
+    "Calculate density with ρ = m / V and use it to predict floating and sinking"
+  ],
+  "competences": [
+    "Use the displacement method with a measuring cylinder",
+    "Convert densities between g/cm³ and kg/m³"
+  ],
+  "prerequisites": [
+    "GO.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "F34.PHY.MEA.1"
+  ],
+  "sources": [
+    "form3-4-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At Limbe market, a basin of palm oil and a basin of water may have the same volume, yet the oil floats on water when the two are poured together. A small stone sinks in a stream near Buea while a big log floats. Size alone does not decide.\n\nThe quantity that decides is **density**: how much mass is packed into each unit of volume. Before calculating it, you need to measure mass and volume correctly."
+    },
+    {
+      "type": "explain",
+      "title": "Physical quantities and SI units",
+      "md": "A **physical quantity** is something that can be measured; it has a number and a unit. The International System (SI) fixes the **base units**:\n\n- length: metre (m)\n- mass: kilogram (kg)\n- time: second (s)\n- temperature: kelvin (K)\n- electric current: ampere (A)\n\nOther units are **derived** from them. For example, volume is in m³ and density in kg/m³.",
+      "simpler": "Every measurement is a number followed by a unit. \"5\" alone means nothing; \"5 kg\" or \"5 m\" does.",
+      "more": "Useful conversions: 1 m = 100 cm, 1 cm³ = 1 mL, 1 L = 1 000 cm³, 1 m³ = 1 000 000 cm³, 1 kg = 1 000 g."
+    },
+    {
+      "type": "lab",
+      "title": "Density = m / V",
+      "md": "Density tells how much mass is packed in a volume. Same material: mass and volume change together, density stays the same.",
+      "params": [
+        {
+          "name": "m",
+          "label": "mass m (g)",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "value": 50
+        },
+        {
+          "name": "V",
+          "label": "volume V (cm^3)",
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "value": 10
+        }
+      ],
+      "plot": {
+        "xMin": 1,
+        "xMax": 50,
+        "yMin": 0,
+        "yMax": 100,
+        "xLabel": "V (cm^3)",
+        "yLabel": "density (g/cm^3)",
+        "curves": [
+          {
+            "expr": "m/x",
+            "label": "density = m / V"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "density = m / V",
+          "expr": "m/V",
+          "unit": "g/cm^3",
+          "digits": 2
+        }
+      ],
+      "caption": "Water has density about 1 g/cm^3; denser than water sinks."
+    },
+    {
+      "type": "explain",
+      "title": "Choosing an instrument for length",
+      "md": "The instrument depends on the size of the object and the precision needed:\n\n- **Metre rule**: lengths of a few cm to 1 m, reads to 0.1 cm (1 mm). Read with the eye directly above the mark to avoid parallax error.\n- **Vernier calipers**: small lengths, internal and external diameters, reads to 0.01 cm (0.1 mm).\n- **Micrometer screw gauge**: very small lengths such as the diameter of a wire or the thickness of a sheet of paper, reads to 0.01 mm.",
+      "simpler": "The smaller the object, the finer the instrument: rule, then vernier, then micrometer."
+    },
+    {
+      "type": "explain",
+      "title": "Measuring volume",
+      "md": "- **Regular solid**: measure the sides and calculate. A rectangular block has V = length × width × height; a cube of side a has V = a³.\n- **Liquid**: pour it into a **measuring cylinder** and read the bottom of the meniscus at eye level.\n- **Irregular solid** (a stone, a key): use the **displacement method**. The solid pushes aside a volume of water equal to its own volume.",
+      "simpler": "When you drop a stone into water, the water level rises by exactly the volume of the stone."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect x='40' y='30' width='60' height='150' fill='none' stroke='#475569' stroke-width='2'/><rect x='42' y='105' width='56' height='73' fill='#38bdf8' fill-opacity='0.4'/><text x='106' y='110' font-size='12' fill='#0f172a'>50 cm³</text><rect x='190' y='30' width='60' height='150' fill='none' stroke='#475569' stroke-width='2'/><rect x='192' y='83' width='56' height='95' fill='#38bdf8' fill-opacity='0.4'/><polygon points='207,170 233,170 226,150 212,152' fill='#78716c'/><text x='256' y='88' font-size='12' fill='#0f172a'>65 cm³</text><text x='120' y='60' font-size='22' fill='#d97706'>→</text><text x='60' y='196' font-size='12' fill='#0f172a'>before</text><text x='212' y='196' font-size='12' fill='#0f172a'>after</text></svg>",
+      "alt": "Two measuring cylinders. The first holds water up to 50 cubic centimetres. In the second a stone lies at the bottom and the water level has risen to 65 cubic centimetres.",
+      "caption": "Volume of the stone = 65 − 50 = 15 cm³."
+    },
+    {
+      "type": "definition",
+      "term": "Density",
+      "md": "The **density** ρ (rho) of a substance is its **mass per unit volume**. Its SI unit is the kilogram per cubic metre (kg/m³); g/cm³ is also common.\n\nPure water has a density of about 1 g/cm³ = 1 000 kg/m³."
+    },
+    {
+      "type": "formula",
+      "label": "Density",
+      "expr": "ρ = m / V   (so m = ρ × V and V = m / ρ)",
+      "md": "Conversion: 1 g/cm³ = 1 000 kg/m³. To go from g/cm³ to kg/m³, multiply by 1 000."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Floating and sinking",
+      "md": "An object that does not absorb the liquid **floats** if its density is **less** than that of the liquid, and **sinks** if its density is **greater**. Oil (about 0.9 g/cm³) floats on water; iron (about 7.9 g/cm³) sinks."
+    },
+    {
+      "type": "example",
+      "title": "Density of a stone",
+      "statement": "A stone of mass 39 g is lowered into a measuring cylinder. The water level rises from 50 cm³ to 65 cm³. Find the density of the stone, in g/cm³ and in kg/m³.",
+      "steps": [
+        "Volume of the stone: V = 65 − 50 = 15 cm³.",
+        "ρ = m / V = 39 / 15 = 2.6 g/cm³.",
+        "In kg/m³: 2.6 × 1 000 = 2 600 kg/m³."
+      ],
+      "result": "ρ = 2.6 g/cm³ = 2 600 kg/m³. It is denser than water, so it sinks."
+    },
+    {
+      "type": "example",
+      "title": "Will the block float?",
+      "statement": "A rectangular block of wood measures 10 cm × 5 cm × 4 cm and has a mass of 120 g. Does it float on water?",
+      "steps": [
+        "V = 10 × 5 × 4 = 200 cm³.",
+        "ρ = 120 / 200 = 0.6 g/cm³.",
+        "0.6 g/cm³ is less than 1 g/cm³, the density of water."
+      ],
+      "result": "The block floats on water.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the SI unit of mass?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "gram (g)",
+            "whyWrong": "The gram is common but the SI base unit is the kilogram."
+          },
+          {
+            "id": "b",
+            "label": "kilogram (kg)"
+          },
+          {
+            "id": "c",
+            "label": "newton (N)",
+            "whyWrong": "The newton is the unit of force, for example weight."
+          }
+        ],
+        "answer": "b",
+        "hint": "It is the only SI base unit with a prefix in its name.",
+        "steps": [
+          "The SI base unit of mass is the kilogram (kg)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: an object with a density of 1.5 g/cm³ floats on water.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compare with the density of water, 1 g/cm³.",
+        "steps": [
+          "1.5 g/cm³ is greater than 1 g/cm³.",
+          "The object is denser than water, so it sinks: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A metal block has a mass of 540 g and a volume of 200 cm³. Find its density in g/cm³.",
+        "answer": "2.7",
+        "hint": "ρ = m / V.",
+        "steps": [
+          "ρ = 540 / 200.",
+          "ρ = 2.7 g/cm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convert a density of 2.7 g/cm³ into kg/m³.",
+        "answer": "2700",
+        "hint": "1 g/cm³ = 1 000 kg/m³.",
+        "steps": [
+          "2.7 × 1 000 = 2 700.",
+          "ρ = 2 700 kg/m³."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Taking the final reading of the measuring cylinder (65 cm³) as the volume of the stone.",
+      "why": "The final reading includes the water that was already there. Only the rise in level is due to the stone.",
+      "right": "Volume of the stone = final reading − initial reading = 65 − 50 = 15 cm³."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mixing units: ρ = 39 g / 0.000 015 m³ = 2 600 000.",
+      "why": "Grams were mixed with cubic metres, giving a number with no proper unit. Mass and volume must be in matching units.",
+      "right": "Use g with cm³ (2.6 g/cm³) or kg with m³ (0.039 kg / 0.000 015 m³ = 2 600 kg/m³)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A key of mass 96 g is dropped into a measuring cylinder. The water level rises from 40 cm³ to 52 cm³. Find the density of the key in g/cm³.",
+        "answer": "8",
+        "hint": "Find the volume by displacement first.",
+        "steps": [
+          "V = 52 − 40 = 12 cm³.",
+          "ρ = 96 / 12 = 8 g/cm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which instrument is best for measuring the diameter of a thin copper wire?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Metre rule",
+            "whyWrong": "It only reads to 1 mm, far too coarse for a thin wire."
+          },
+          {
+            "id": "b",
+            "label": "Measuring cylinder",
+            "whyWrong": "It measures volumes of liquids, not lengths."
+          },
+          {
+            "id": "c",
+            "label": "Micrometer screw gauge"
+          }
+        ],
+        "answer": "c",
+        "hint": "Which instrument reads to 0.01 mm?",
+        "steps": [
+          "A wire diameter is often less than 1 mm.",
+          "The micrometer screw gauge reads to 0.01 mm, so it is the best choice."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "SI base units: m, kg, s, K, A.",
+        "Metre rule (0.1 cm), vernier calipers (0.01 cm), micrometer screw gauge (0.01 mm).",
+        "Volume of an irregular solid = rise in water level in a measuring cylinder.",
+        "Density ρ = m / V; 1 g/cm³ = 1 000 kg/m³; water ≈ 1 g/cm³.",
+        "An object less dense than a liquid floats on it; a denser one sinks."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formula for density",
+          "back": "ρ = m / V"
+        },
+        {
+          "front": "SI unit of density",
+          "back": "kg/m³"
+        },
+        {
+          "front": "1 g/cm³ in kg/m³",
+          "back": "1 000 kg/m³"
+        },
+        {
+          "front": "Density of pure water",
+          "back": "About 1 g/cm³ = 1 000 kg/m³"
+        },
+        {
+          "front": "Displacement method",
+          "back": "Volume of the solid = final water level − initial water level"
+        },
+        {
+          "front": "Precision of a micrometer screw gauge",
+          "back": "0.01 mm"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the volume, in cm³, of a cube of side 3 cm.",
+          "answer": "27",
+          "hint": "V = a³.",
+          "steps": [
+            "V = 3 × 3 × 3 = 27 cm³."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "What is the mass, in kg, of 2 m³ of water? (density of water = 1 000 kg/m³)",
+          "answer": "2000",
+          "hint": "m = ρ × V.",
+          "steps": [
+            "m = 1 000 × 2 = 2 000 kg."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each instrument with its usual precision.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Metre rule"
+              },
+              {
+                "id": "2",
+                "label": "Vernier calipers"
+              },
+              {
+                "id": "3",
+                "label": "Micrometer screw gauge"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "0.01 mm"
+              },
+              {
+                "id": "b",
+                "label": "0.1 cm"
+              },
+              {
+                "id": "c",
+                "label": "0.01 cm"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "The finer the instrument, the smaller its precision.",
+          "steps": [
+            "Metre rule: 0.1 cm.",
+            "Vernier calipers: 0.01 cm.",
+            "Micrometer: 0.01 mm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A piece of metal has a density of 8 g/cm³ and a volume of 25 cm³. Find its mass in g.",
+          "answer": "200",
+          "hint": "m = ρ × V.",
+          "steps": [
+            "m = 8 × 25 = 200 g."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "An empty bottle has a mass of 150 g. Full of water it has a mass of 650 g; full of kerosene it has a mass of 550 g. Find the density of kerosene in g/cm³. (density of water = 1 g/cm³)",
+          "answer": "0.8",
+          "hint": "The water gives you the volume of the bottle.",
+          "steps": [
+            "Mass of water: 650 − 150 = 500 g, so the bottle holds 500 cm³.",
+            "Mass of kerosene: 550 − 150 = 400 g.",
+            "ρ = 400 / 500 = 0.8 g/cm³."
+          ]
+        }
+      ]
+    }
+  ]
+}

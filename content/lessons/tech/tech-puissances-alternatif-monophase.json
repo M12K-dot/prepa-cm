@@ -1,0 +1,486 @@
+{
+  "slug": "tech-puissances-alternatif-monophase",
+  "locale": "fr",
+  "topicCode": "TE.TECH.ALT_MONO",
+  "title": "Puissances en régime alternatif monophasé et relèvement du facteur de puissance",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F3",
+  "series": [
+    "F3"
+  ],
+  "chapter": "Électrotechnique : régime sinusoïdal monophasé",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer les puissances active, réactive et apparente d'un récepteur monophasé",
+    "Utiliser le triangle des puissances et la méthode de Boucherot pour une installation",
+    "Dimensionner un condensateur de relèvement du facteur de puissance"
+  ],
+  "competences": [
+    "Faire le bilan des puissances d'un atelier alimenté en 220 V",
+    "Expliquer pourquoi un mauvais facteur de puissance coûte cher"
+  ],
+  "prerequisites": [
+    "TE.TECH.CIRCUITS_CC"
+  ],
+  "syllabusRefs": [
+    "TECH.F3.ALT_MONO"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un atelier de menuiserie de Bafoussam, on branche sur le réseau 220 V – 50 Hz des lampes, une scie circulaire et une raboteuse. Le compteur mesure l'énergie consommée, mais le câble, le disjoncteur et le transformateur du quartier doivent supporter le **courant réel**, qui dépend aussi du **facteur de puissance** des moteurs.\n\nCette leçon t'apprend à distinguer trois puissances (active, réactive, apparente), à les additionner correctement pour une installation et à améliorer le facteur de puissance avec un condensateur."
+    },
+    {
+      "type": "explain",
+      "title": "Tension, courant et déphasage",
+      "md": "En régime sinusoïdal, la tension u(t) = U√2 sin(ωt) et le courant i(t) = I√2 sin(ωt − φ) ont la même fréquence, mais le courant peut être **décalé** d'un angle φ, appelé **déphasage**.\n\n- U et I sont les **valeurs efficaces** (celles lues sur un voltmètre ou un ampèremètre).\n- ω = 2πf est la pulsation : pour f = 50 Hz, ω ≈ 314 rad/s.\n- Récepteur **résistif** (lampe à incandescence, fer à repasser) : φ = 0.\n- Récepteur **inductif** (moteur, ballast) : le courant est en retard, φ > 0.\n- Récepteur **capacitif** (condensateur) : le courant est en avance, φ < 0.",
+      "simpler": "Le déphasage dit de combien le courant « traîne » derrière la tension. Une lampe ne le fait pas traîner, un moteur si."
+    },
+    {
+      "type": "lab",
+      "title": "Puissance active P = U·I·cos φ",
+      "md": "En monophasé, la puissance active dépend de la tension U, du courant I et du facteur de puissance cos φ.",
+      "params": [
+        {
+          "name": "U",
+          "label": "tension U (V)",
+          "min": 0,
+          "max": 400,
+          "step": 10,
+          "value": 230
+        },
+        {
+          "name": "I",
+          "label": "courant I (A)",
+          "min": 0,
+          "max": 20,
+          "step": 0.5,
+          "value": 5
+        },
+        {
+          "name": "cosphi",
+          "label": "cos φ",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.8
+        }
+      ],
+      "outputs": [
+        {
+          "label": "P = U·I·cos φ",
+          "expr": "U*I*cosphi",
+          "unit": "W",
+          "digits": 0
+        },
+        {
+          "label": "S = U·I (apparente)",
+          "expr": "U*I",
+          "unit": "VA",
+          "digits": 0
+        }
+      ],
+      "caption": "Plus cos φ est faible, plus on tire de courant pour la même puissance utile."
+    },
+    {
+      "type": "definition",
+      "term": "Puissances active, réactive et apparente",
+      "md": "- **Puissance active** P = U I cos φ, en watts (W) : c'est la puissance réellement transformée en chaleur, lumière ou travail mécanique. Le compteur la facture.\n- **Puissance réactive** Q = U I sin φ, en voltampères réactifs (var) : puissance échangée avec les bobinages et condensateurs, sans travail utile.\n- **Puissance apparente** S = U I, en voltampères (VA) : elle fixe le courant et donc la taille des câbles, des disjoncteurs et des transformateurs.\n- **Facteur de puissance** : k = P / S = cos φ en régime sinusoïdal."
+    },
+    {
+      "type": "formula",
+      "label": "Triangle des puissances",
+      "expr": "S² = P² + Q²   ;   cos φ = P / S   ;   tan φ = Q / P",
+      "md": "Les trois puissances forment un triangle rectangle : P sur le côté horizontal, Q sur le côté vertical, S sur l'hypoténuse."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 150'><line x1='30' y1='120' x2='210' y2='120' stroke='#047857' stroke-width='3'/><line x1='210' y1='120' x2='210' y2='30' stroke='#d97706' stroke-width='3'/><line x1='30' y1='120' x2='210' y2='30' stroke='#1d4ed8' stroke-width='3'/><text x='110' y='138' font-size='13' fill='#047857'>P (W)</text><text x='216' y='80' font-size='13' fill='#d97706'>Q (var)</text><text x='90' y='65' font-size='13' fill='#1d4ed8'>S (VA)</text><path d='M60 120 A30 30 0 0 0 57 107' fill='none' stroke='#475569'/><text x='64' y='114' font-size='12'>φ</text></svg>",
+      "alt": "Triangle rectangle : côté horizontal vert P en watts, côté vertical orange Q en var, hypoténuse bleue S en VA ; l'angle φ est entre P et S.",
+      "caption": "Le triangle des puissances d'un récepteur inductif."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème de Boucherot",
+      "md": "Pour une installation formée de plusieurs récepteurs :\n- la puissance active totale est la **somme** des puissances actives : P_t = ΣP ;\n- la puissance réactive totale est la **somme algébrique** des puissances réactives : Q_t = ΣQ (Q > 0 pour un récepteur inductif, Q < 0 pour un condensateur) ;\n- mais la puissance apparente totale **ne s'additionne pas** : S_t = √(P_t² + Q_t²)."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi relever le facteur de puissance ?",
+      "md": "À puissance active P égale, le courant vaut I = P / (U cos φ). Plus cos φ est faible, plus le courant est grand : les câbles chauffent davantage (pertes R I²), les chutes de tension augmentent et le distributeur doit installer des équipements plus gros. C'est pourquoi les gros clients industriels sont pénalisés lorsque leur facteur de puissance est trop bas.\n\nOn place alors un **condensateur en parallèle** sur l'installation. Il fournit une puissance réactive négative Q_C = −C U² ω qui compense en partie celle des moteurs. P ne change pas, Q diminue, donc S et I diminuent.",
+      "simpler": "Le moteur « emprunte » de la puissance réactive au réseau ; le condensateur la lui fournit sur place, ce qui soulage les câbles.",
+      "more": "Le condensateur ne modifie pas le fonctionnement des moteurs : chaque récepteur garde ses propres P et Q. Seul le courant fourni par la ligne diminue."
+    },
+    {
+      "type": "formula",
+      "label": "Capacité de relèvement de cos φ à cos φ'",
+      "expr": "C = P (tan φ − tan φ') / (U² ω)",
+      "md": "P en W, U en V, ω = 2πf en rad/s, C en farads. On l'obtient en écrivant Q_C = Q' − Q = P tan φ' − P tan φ."
+    },
+    {
+      "type": "method",
+      "title": "Bilan de puissances d'une installation",
+      "steps": [
+        "Pour chaque récepteur, calculer P et Q (Q = P tan φ, ou Q = U I sin φ).",
+        "Additionner les P, puis additionner algébriquement les Q (Boucherot).",
+        "Calculer S_t = √(P_t² + Q_t²).",
+        "En déduire le courant total I = S_t / U et le facteur de puissance cos φ_t = P_t / S_t.",
+        "Si nécessaire, calculer la capacité de relèvement avec C = P (tan φ − tan φ') / (U² ω)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Moteur d'un moulin à maïs",
+      "statement": "Le moteur monophasé d'un moulin à maïs à Bafoussam est alimenté sous 220 V. Il absorbe 10 A avec un facteur de puissance de 0,8. Calcule S, P et Q.",
+      "steps": [
+        "S = U I = 220 × 10 = 2 200 VA.",
+        "P = S cos φ = 2 200 × 0,8 = 1 760 W.",
+        "sin φ = √(1 − 0,8²) = √0,36 = 0,6.",
+        "Q = S sin φ = 2 200 × 0,6 = 1 320 var.",
+        "Vérification : √(1 760² + 1 320²) = √(3 097 600 + 1 742 400) = √4 840 000 = 2 200 VA."
+      ],
+      "result": "S = 2 200 VA ; P = 1 760 W ; Q = 1 320 var."
+    },
+    {
+      "type": "example",
+      "title": "Atelier de menuiserie : méthode de Boucherot",
+      "statement": "Un atelier alimenté en 220 V – 50 Hz comporte un éclairage de 1 200 W (cos φ = 1) et une raboteuse de 2 000 W avec cos φ = 0,8. Calcule la puissance apparente totale, le facteur de puissance de l'atelier et le courant en ligne.",
+      "steps": [
+        "Éclairage : P₁ = 1 200 W ; Q₁ = 0 var.",
+        "Raboteuse : tan φ₂ = 0,6 / 0,8 = 0,75, donc Q₂ = 2 000 × 0,75 = 1 500 var.",
+        "P_t = 1 200 + 2 000 = 3 200 W ; Q_t = 0 + 1 500 = 1 500 var.",
+        "S_t = √(3 200² + 1 500²) = √(10 240 000 + 2 250 000) = √12 490 000 ≈ 3 534 VA.",
+        "cos φ_t = 3 200 / 3 534 ≈ 0,91.",
+        "I = S_t / U = 3 534 / 220 ≈ 16,1 A."
+      ],
+      "result": "S_t ≈ 3 534 VA ; cos φ_t ≈ 0,91 ; I ≈ 16,1 A."
+    },
+    {
+      "type": "example",
+      "title": "Relever le facteur de puissance de l'atelier à 0,95",
+      "statement": "On veut porter le facteur de puissance de l'atelier précédent (P = 3 200 W, Q = 1 500 var) à 0,95. Calcule la capacité du condensateur à placer en parallèle.",
+      "steps": [
+        "tan φ = Q / P = 1 500 / 3 200 ≈ 0,469.",
+        "cos φ' = 0,95 donne sin φ' = √(1 − 0,9025) ≈ 0,312 et tan φ' ≈ 0,329.",
+        "Q' = P tan φ' = 3 200 × 0,329 ≈ 1 052 var ; le condensateur doit fournir 1 500 − 1 052 ≈ 448 var.",
+        "U² ω = 220² × 2π × 50 = 48 400 × 314,16 ≈ 1,52 × 10⁷.",
+        "C = 448 / (1,52 × 10⁷) ≈ 2,95 × 10⁻⁵ F."
+      ],
+      "result": "C ≈ 29,5 µF (on choisira un condensateur normalisé de 30 µF).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité de la puissance réactive Q ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le watt (W)",
+            "whyWrong": "Le watt est réservé à la puissance active P."
+          },
+          {
+            "id": "b",
+            "label": "Le voltampère (VA)",
+            "whyWrong": "Le VA est l'unité de la puissance apparente S."
+          },
+          {
+            "id": "c",
+            "label": "Le voltampère réactif (var)"
+          }
+        ],
+        "answer": "c",
+        "hint": "Chaque puissance a son unité propre, pour ne pas les confondre.",
+        "steps": [
+          "P en W, Q en var, S en VA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : pour une installation, la puissance apparente totale est la somme des puissances apparentes des récepteurs.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Pense au théorème de Boucherot.",
+        "steps": [
+          "On additionne les P et les Q, pas les S.",
+          "S_t = √(P_t² + Q_t²), qui est en général inférieure à la somme des S."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un récepteur alimenté sous 230 V absorbe 5 A avec un facteur de puissance de 0,9. Calcule sa puissance active, en W.",
+        "answer": "1035",
+        "hint": "P = U I cos φ.",
+        "steps": [
+          "P = 230 × 5 × 0,9 = 1 035 W."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une pompe de forage absorbe 1 500 W sous 220 V et l'ampèremètre indique 8 A. Calcule son facteur de puissance (3 décimales).",
+        "answer": "0.852",
+        "tolerance": 0.01,
+        "hint": "Calcule d'abord S = U I, puis cos φ = P / S.",
+        "steps": [
+          "S = 220 × 8 = 1 760 VA.",
+          "cos φ = 1 500 / 1 760 ≈ 0,852."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une installation consomme au total P = 4 000 W et Q = 3 000 var. Calcule sa puissance apparente, en VA.",
+        "answer": "5000",
+        "hint": "S² = P² + Q².",
+        "steps": [
+          "S = √(4 000² + 3 000²) = √(16 000 000 + 9 000 000) = √25 000 000 = 5 000 VA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un moteur de 2 000 W a un facteur de puissance de 0,8. On veut obtenir cos φ' = 1 (tan φ' = 0) sous 220 V – 50 Hz. Quelle capacité faut-il, en µF ? (arrondi à l'unité)",
+        "answer": "99",
+        "tolerance": 0.02,
+        "hint": "C = P (tan φ − tan φ') / (U² ω) avec tan φ = 0,75.",
+        "steps": [
+          "Q_C à fournir = 2 000 × 0,75 = 1 500 var.",
+          "U² ω = 48 400 × 314,16 ≈ 15 205 000.",
+          "C = 1 500 / 15 205 000 ≈ 9,87 × 10⁻⁵ F ≈ 99 µF."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les puissances apparentes : 1 200 VA + 2 500 VA = 3 700 VA pour l'atelier.",
+      "why": "Les puissances apparentes correspondent à des côtés de triangles qui ne sont pas parallèles : on ne peut pas les additionner directement.",
+      "right": "Additionner les P et les Q séparément, puis calculer S_t = √(P_t² + Q_t²) ≈ 3 534 VA."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire que le condensateur de relèvement diminue la puissance active facturée.",
+      "why": "Un condensateur parfait ne consomme pas de puissance active : il ne modifie que la puissance réactive.",
+      "right": "P reste la même ; ce sont Q, S et le courant en ligne qui diminuent."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "P = U I cos φ (W), Q = U I sin φ (var), S = U I (VA).",
+        "Triangle des puissances : S² = P² + Q², cos φ = P / S, tan φ = Q / P.",
+        "Boucherot : on additionne les P et les Q (algébriquement), jamais les S.",
+        "Un faible cos φ augmente le courant en ligne et les pertes.",
+        "Condensateur en parallèle : Q_C = −C U² ω ; C = P (tan φ − tan φ') / (U² ω)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Puissance active en monophasé",
+          "back": "P = U I cos φ, en watts"
+        },
+        {
+          "front": "Puissance réactive en monophasé",
+          "back": "Q = U I sin φ, en var"
+        },
+        {
+          "front": "Puissance apparente",
+          "back": "S = U I, en VA ; S² = P² + Q²"
+        },
+        {
+          "front": "Théorème de Boucherot",
+          "back": "P_t = ΣP et Q_t = ΣQ ; S_t = √(P_t² + Q_t²)"
+        },
+        {
+          "front": "Puissance réactive d'un condensateur",
+          "back": "Q_C = −C U² ω"
+        },
+        {
+          "front": "Capacité de relèvement",
+          "back": "C = P (tan φ − tan φ') / (U² ω)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un récepteur a une puissance apparente de 1 000 VA et sin φ = 0,6. Calcule sa puissance réactive, en var.",
+          "answer": "600",
+          "hint": "Q = S sin φ.",
+          "steps": [
+            "Q = 1 000 × 0,6 = 600 var."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel est le facteur de puissance d'un fer à repasser (récepteur purement résistif) ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0",
+              "whyWrong": "cos φ = 0 correspondrait à un récepteur purement réactif."
+            },
+            {
+              "id": "b",
+              "label": "1"
+            },
+            {
+              "id": "c",
+              "label": "0,8",
+              "whyWrong": "0,8 est une valeur typique d'un moteur, pas d'une résistance."
+            }
+          ],
+          "answer": "b",
+          "hint": "Pour une résistance, le courant est en phase avec la tension.",
+          "steps": [
+            "φ = 0, donc cos φ = 1."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un congélateur de boutique absorbe 2 200 W sous 220 V avec cos φ = 0,8. Calcule le courant absorbé, en A.",
+          "answer": "12.5",
+          "hint": "I = P / (U cos φ).",
+          "steps": [
+            "I = 2 200 / (220 × 0,8) = 2 200 / 176 = 12,5 A."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un moteur absorbe 1 000 W avec cos φ = 0,8. Calcule sa puissance réactive, en var.",
+          "answer": "750",
+          "hint": "Q = P tan φ ; pour cos φ = 0,8, tan φ = 0,75.",
+          "steps": [
+            "sin φ = 0,6 ; tan φ = 0,6 / 0,8 = 0,75.",
+            "Q = 1 000 × 0,75 = 750 var."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque grandeur à son unité.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Puissance active"
+              },
+              {
+                "id": "2",
+                "label": "Puissance réactive"
+              },
+              {
+                "id": "3",
+                "label": "Puissance apparente"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "VA"
+              },
+              {
+                "id": "b",
+                "label": "W"
+              },
+              {
+                "id": "c",
+                "label": "var"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Seule la puissance active s'exprime en watts.",
+          "steps": [
+            "P en W, Q en var, S en VA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : à puissance active constante, relever le facteur de puissance de 0,7 à 0,95 diminue le courant en ligne.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "I = P / (U cos φ).",
+          "steps": [
+            "P et U sont constants ; I est inversement proportionnel à cos φ.",
+            "Le courant est divisé par 0,95 / 0,7 ≈ 1,36 : il diminue d'environ 26 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "slug": "seconde-svt-microscope-optique-grossissement",
+  "locale": "fr",
+  "topicCode": "FX.SVT.MICROSCOPE",
+  "title": "Observer la cellule : le microscope optique",
+  "subject": "SVT",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Sciences de la vie et de la Terre",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Nommer les parties du microscope",
+    "Calculer un grossissement et une taille réelle",
+    "Réaliser un dessin d'observation"
+  ],
+  "competences": [
+    "Manipuler le microscope",
+    "Respecter les règles du dessin scientifique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.SVT.CEL.1"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une cellule mesure en général quelques dizaines de micromètres : invisible à l'œil nu. Le microscope optique permet de l'observer. Encore faut-il savoir le régler et calculer la taille réelle de ce que l'on voit."
+    },
+    {
+      "type": "definition",
+      "term": "Microscope optique",
+      "md": "Le **microscope optique** est un instrument qui donne une image agrandie d'un objet très petit grâce à des **lentilles** (objectif et oculaire) éclairées par une source lumineuse."
+    },
+    {
+      "type": "explain",
+      "title": "Les parties du microscope",
+      "md": "- **Oculaire** : lentille proche de l'œil.\n- **Objectifs** (fixés sur le revolver) : x4, x10, x40.\n- **Platine** : supporte la préparation, maintenue par des valets.\n- **Condenseur et diaphragme** : règlent l'éclairage.\n- **Source lumineuse** et miroir.\n- **Vis macrométrique** (mise au point rapide) et **vis micrométrique** (mise au point fine)."
+    },
+    {
+      "type": "formula",
+      "label": "Grossissement",
+      "expr": "G = G(objectif) × G(oculaire)",
+      "md": "Exemple : objectif ×40 et oculaire ×10 donnent G = ×400."
+    },
+    {
+      "type": "formula",
+      "label": "Taille réelle",
+      "expr": "taille réelle = taille mesurée sur le dessin / G",
+      "md": "Penser à convertir les unités : 1 mm = 1 000 µm."
+    },
+    {
+      "type": "explain",
+      "title": "Préparer et observer",
+      "md": "1. Placer l'**objectif le plus faible** (×4 ou ×10).\n2. Poser la **lame** avec la préparation (une goutte d'eau, un fragment de tissu, une lamelle).\n3. Faire la mise au point avec la vis macrométrique puis micrométrique.\n4. Changer d'objectif pour plus de détails, **sans** toucher à la lame.\n5. Colorer parfois (bleu de méthylène, eau iodée)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Règles du dessin d'observation",
+      "md": "Titre en haut, **crayon** bien taillé, traits nets sans ombres ni couleurs, légendes **horizontales** à la règle, **grossissement** indiqué, contours fermés."
+    },
+    {
+      "type": "example",
+      "title": "Calcul du grossissement",
+      "statement": "Oculaire ×10 et objectif ×40 : grossissement ?",
+      "steps": [
+        "G = 10 × 40 = 400."
+      ],
+      "result": "×400."
+    },
+    {
+      "type": "example",
+      "title": "Taille réelle",
+      "statement": "Une cellule mesure 4 cm sur le dessin fait avec G = ×400. Quelle est sa taille réelle en µm ?",
+      "steps": [
+        "4 cm = 40 mm.",
+        "40 / 400 = 0,1 mm.",
+        "0,1 mm = 100 µm."
+      ],
+      "result": "100 µm."
+    },
+    {
+      "type": "method",
+      "title": "Observer au microscope",
+      "steps": [
+        "Commencer par le plus faible grossissement.",
+        "Mettre au point lentement.",
+        "Dessiner ce que l'on voit réellement.",
+        "Calculer taille réelle et ranger l'appareil (objectif faible)."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle vis règle la mise au point fine ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La vis micrométrique"
+          },
+          {
+            "id": "b",
+            "label": "La vis macrométrique",
+            "whyWrong": "Mise au point rapide."
+          },
+          {
+            "id": "c",
+            "label": "Le diaphragme",
+            "whyWrong": "Éclairage."
+          }
+        ],
+        "answer": "a",
+        "hint": "Précision.",
+        "steps": [
+          "Micrométrique."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : on commence l'observation avec le plus fort grossissement.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "On commence faible.",
+        "steps": [
+          "On commence avec le plus faible."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Oculaire ×10, objectif ×10 : grossissement ?",
+        "answer": "100",
+        "hint": "10 × 10.",
+        "steps": [
+          "×100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Où pose-t-on la lame ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Sur l'oculaire",
+            "whyWrong": "Non."
+          },
+          {
+            "id": "b",
+            "label": "Sur le diaphragme",
+            "whyWrong": "Non."
+          },
+          {
+            "id": "c",
+            "label": "Sur la platine"
+          }
+        ],
+        "answer": "c",
+        "hint": "Support.",
+        "steps": [
+          "La platine."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le grossissement en additionnant.",
+      "why": "G = produit des grossissements, pas leur somme.",
+      "right": "G = G objectif × G oculaire."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier d'indiquer le grossissement sur le dessin.",
+      "why": "Sans lui, on ne peut pas connaître la taille réelle.",
+      "right": "Toujours écrire G = ×."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Objectif ×40, oculaire ×15 : grossissement ?",
+        "answer": "600",
+        "hint": "40 × 15.",
+        "steps": [
+          "×600."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Cellule de 2 cm sur dessin, G = ×200 : taille réelle en µm ? (20 mm / 200 = 0,1 mm)",
+        "answer": "100",
+        "hint": "0,1 mm = 100 µm.",
+        "steps": [
+          "100 µm."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment calculer la taille réelle d'une cellule observée.",
+      "model": "On mesure la taille du dessin, puis on la divise par le grossissement (objectif multiplié par oculaire). On convertit ensuite en micromètres.",
+      "checklist": [
+        "J'ai parlé de mesurer sur le dessin",
+        "J'ai parlé de diviser par le grossissement",
+        "J'ai parlé de la conversion"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Épiderme d'oignon",
+      "situation": "On observe une cellule d'oignon avec oculaire ×10 et objectif ×10. Sur le dessin, elle mesure 5 cm de long.",
+      "tasks": [
+        {
+          "prompt": "Quel est le grossissement ?",
+          "points": 1,
+          "answer": "10 × 10 = **×100**."
+        },
+        {
+          "prompt": "Taille réelle en mm ?",
+          "points": 2,
+          "answer": "5 cm = 50 mm ; 50 / 100 = **0,5 mm**."
+        },
+        {
+          "prompt": "Taille réelle en µm ?",
+          "points": 2,
+          "answer": "0,5 mm = **500 µm**."
+        },
+        {
+          "prompt": "Quelle précaution pour l'objectif ?",
+          "points": 1,
+          "answer": "Commencer au **plus faible** grossissement."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Microscope : oculaire, objectifs, platine, condenseur, vis.",
+        "G = G objectif × G oculaire.",
+        "Taille réelle = taille du dessin / G.",
+        "Dessin : titre, légendes horizontales, grossissement."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Oculaire",
+          "back": "Lentille devant l'œil."
+        },
+        {
+          "front": "Platine",
+          "back": "Supporte la lame."
+        },
+        {
+          "front": "Vis micrométrique",
+          "back": "Mise au point fine."
+        },
+        {
+          "front": "1 mm",
+          "back": "1 000 µm."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'objectif se trouve :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Sur le revolver"
+            },
+            {
+              "id": "b",
+              "label": "Sur la platine",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Sur la lame",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "Plusieurs objectifs.",
+          "steps": [
+            "Le revolver."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : G se calcule par produit.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Objectif × oculaire.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Oculaire ×10, objectif ×4 : G ?",
+          "answer": "40",
+          "hint": "10 × 4.",
+          "steps": [
+            "40."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "1 mm vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "10 µm",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "100 µm",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "1 000 µm"
+            }
+          ],
+          "answer": "c",
+          "hint": "Conversion.",
+          "steps": [
+            "1 000 µm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Les légendes du dessin sont :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Obliques",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Horizontales à la règle"
+            },
+            {
+              "id": "c",
+              "label": "Sans trait",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Règle.",
+          "steps": [
+            "Horizontales."
+          ]
+        }
+      ]
+    }
+  ]
+}

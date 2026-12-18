@@ -1,0 +1,459 @@
+{
+  "slug": "bepc-sci-poussee-archimede",
+  "locale": "fr",
+  "topicCode": "PF.PHY.ARCHIMEDE_4E",
+  "title": "La poussée d'Archimède et la flottaison",
+  "subject": "PHY",
+  "exams": [
+    "CL_4E",
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Mécanique",
+  "order": 20,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Définir la poussée d'Archimède et ses caractéristiques",
+    "Calculer une poussée avec Π = ρ × V × g",
+    "Prévoir si un objet flotte ou coule"
+  ],
+  "competences": [
+    "Convertir litres, dm³ et m³",
+    "Comparer la masse volumique d'un objet à celle du liquide"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.MEC.3"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur le Wouri, une lourde pirogue chargée de sacs flotte, alors qu'une petite pierre coule. Pourquoi un objet très lourd peut-il flotter et un petit objet couler ? La réponse tient à une force que l'eau exerce vers le haut : la **poussée d'Archimède**."
+    },
+    {
+      "type": "definition",
+      "term": "Poussée d'Archimède",
+      "md": "Tout corps plongé dans un liquide (ou un gaz) subit de la part du fluide une force **verticale, dirigée vers le haut** : la **poussée d'Archimède** Π. Elle s'exprime en **newtons (N)**."
+    },
+    {
+      "type": "definition",
+      "term": "Masse volumique",
+      "md": "La masse volumique ρ d'un corps est sa masse par unité de volume : **ρ = m / V**. Pour l'eau : ρ = 1 000 kg/m³ (soit 1 kg par litre)."
+    },
+    {
+      "type": "formula",
+      "label": "Valeur de la poussée d'Archimède",
+      "expr": "Π = ρ_liquide × V_immergé × g",
+      "md": "Π en N ; ρ en kg/m³ ; V (volume de la partie **immergée**) en m³ ; g ≈ 10 N/kg. Rappels : 1 L = 1 dm³ = 0,001 m³ ; 1 m³ = 1 000 L."
+    },
+    {
+      "type": "lab",
+      "title": "Un objet coule-t-il dans l'eau ?",
+      "md": "Eau : ρ = 1 000 kg/m³ ; g = 10 N/kg. Compare le poids de l'objet à la poussée maximale (objet entièrement immergé), Π = ρ × V × g. Les valeurs par défaut sont celles de l'exemple « Un objet coule-t-il ? » (3 kg, 2 L).",
+      "params": [
+        {
+          "name": "m",
+          "label": "Masse de l'objet",
+          "unit": "kg",
+          "min": 0.5,
+          "max": 10,
+          "step": 0.1,
+          "value": 3
+        },
+        {
+          "name": "V",
+          "label": "Volume de l'objet",
+          "unit": "L",
+          "min": 1,
+          "max": 10,
+          "step": 0.5,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 100,
+        "xLabel": "masse de l'objet (kg)",
+        "yLabel": "force (N)",
+        "curves": [
+          {
+            "expr": "10*x",
+            "label": "poids P"
+          },
+          {
+            "expr": "1000*(V/1000)*10",
+            "label": "poussée maximale Π"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Masse volumique de l'objet",
+          "expr": "m/(V/1000)",
+          "unit": "kg/m³",
+          "digits": 0
+        },
+        {
+          "label": "Poids P",
+          "expr": "m*10",
+          "unit": "N",
+          "digits": 1
+        },
+        {
+          "label": "Poussée maximale Π",
+          "expr": "1000*(V/1000)*10",
+          "unit": "N",
+          "digits": 1
+        },
+        {
+          "label": "Fraction immergée s'il flotte",
+          "expr": "(1+m/V-abs(1-m/V))/2",
+          "digits": 2
+        }
+      ],
+      "caption": "Si le poids dépasse la poussée maximale, l'objet coule. Sinon il flotte, avec la fraction immergée ρ_objet / ρ_eau (le bois de 600 kg/m³ s'enfonce à 0,6)."
+    },
+    {
+      "type": "explain",
+      "title": "D'où vient cette force ?",
+      "md": "Dans un liquide, la pression augmente avec la profondeur. Le bas d'un objet immergé est donc **plus pressé** que le haut : la somme de ces actions donne une force résultante **vers le haut**. Plus le volume immergé est grand, plus la poussée est grande.",
+      "simpler": "L'eau « soulève » l'objet, d'autant plus qu'il enfonce un grand volume."
+    },
+    {
+      "type": "explain",
+      "title": "Flotter ou couler",
+      "md": "Un objet est soumis à son **poids P** (vers le bas) et à la **poussée Π** (vers le haut).\n\n- Si Π ≥ P quand l'objet est entièrement immergé : il **flotte** (ou reste entre deux eaux).\n- Si Π < P : il **coule**.\n\nOn peut aussi comparer les masses volumiques : si **ρ_objet < ρ_liquide**, l'objet flotte ; si **ρ_objet > ρ_liquide**, il coule.",
+      "more": "Un objet qui flotte s'enfonce juste assez pour que Π = P. Un navire en acier flotte parce que sa coque creuse déplace un très grand volume d'eau."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une poussée et prévoir la flottaison",
+      "steps": [
+        "Repérer le liquide (donc ρ) et le volume immergé V.",
+        "Convertir V en m³ (L ÷ 1 000 ; dm³ ÷ 1 000).",
+        "Calculer Π = ρ × V × g.",
+        "Calculer le poids P = m × g (ou comparer les masses volumiques).",
+        "Conclure : Π ≥ P flotte ; Π < P coule."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Poussée sur un bloc entièrement immergé",
+      "statement": "Un bloc de volume 5 L est entièrement plongé dans l'eau (ρ = 1 000 kg/m³, g = 10 N/kg). Calcule la poussée.",
+      "steps": [
+        "V = 5 L = 0,005 m³.",
+        "Π = 1 000 × 0,005 × 10 = 50 N."
+      ],
+      "result": "La poussée est de 50 N."
+    },
+    {
+      "type": "example",
+      "title": "Un objet coule-t-il ?",
+      "statement": "Un objet de masse 3 kg et de volume 2 L est plongé dans l'eau. Flotte-t-il ?",
+      "steps": [
+        "ρ_objet = m / V = 3 / 0,002 = 1 500 kg/m³.",
+        "1 500 > 1 000, donc la masse volumique est plus grande que celle de l'eau.",
+        "Contrôle : P = 30 N ; Π maximale = 1 000 × 0,002 × 10 = 20 N < 30 N."
+      ],
+      "result": "L'objet coule."
+    },
+    {
+      "type": "example",
+      "title": "Le morceau de bois",
+      "statement": "Un bois a une masse volumique de 600 kg/m³. Quelle fraction de son volume est immergée quand il flotte dans l'eau ?",
+      "steps": [
+        "À l'équilibre, Π = P : 1 000 × V_imm × g = 600 × V × g.",
+        "V_imm / V = 600 / 1 000 = 0,6."
+      ],
+      "result": "Le bois s'enfonce à 60 % de son volume.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Un objet lourd coule toujours. »",
+      "why": "C'est le rapport masse/volume (masse volumique) qui compte, pas la masse seule. Un gros bateau très lourd flotte.",
+      "right": "On compare ρ_objet et ρ_liquide, ou Π et P."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser le volume en litres dans Π = ρ × V × g avec ρ = 1 000 kg/m³.",
+      "why": "Les unités ne sont pas cohérentes : le résultat est faux d'un facteur 1 000.",
+      "right": "Convertir d'abord V en m³ (5 L = 0,005 m³)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi une lourde pirogue flotte alors qu'un petit caillou coule.",
+      "model": "Un objet plongé dans l'eau subit son poids vers le bas et la poussée d'Archimède vers le haut. La pirogue, creuse, enfonce un grand volume d'eau : la poussée est grande et égale son poids, donc elle flotte. Le caillou, petit et dense, a un poids plus grand que la poussée qu'il reçoit : il coule. On peut dire aussi que le caillou a une masse volumique plus grande que celle de l'eau.",
+      "checklist": [
+        "J'ai parlé du poids et de la poussée",
+        "J'ai relié la poussée au volume immergé",
+        "J'ai comparé les masses volumiques ou Π et P"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La pirogue de pêche",
+      "situation": "Un pêcheur de Kribi possède une pirogue de **150 kg** et la charge de **150 kg** de poisson et de matériel. On prend g = 10 N/kg et ρ_eau = 1 000 kg/m³. La pirogue ne doit pas enfoncer plus de **0,3 m³** sans risquer de couler.",
+      "tasks": [
+        {
+          "prompt": "Calcule le poids total de la pirogue chargée.",
+          "points": 2,
+          "hint": "P = m × g.",
+          "answer": "m = 300 kg ; P = 300 × 10 = **3 000 N**."
+        },
+        {
+          "prompt": "Quel volume d'eau doit-elle déplacer pour flotter avec cette charge ?",
+          "points": 2,
+          "hint": "Π = P donc V = P / (ρ × g).",
+          "answer": "V = 3 000 / (1 000 × 10) = **0,3 m³** (300 L)."
+        },
+        {
+          "prompt": "Peut-elle prendre 50 kg de poisson en plus ? Justifie.",
+          "points": 2,
+          "answer": "Poussée maximale à 0,3 m³ : 3 000 N, déjà atteinte. Avec 50 kg de plus, le poids passe à 3 500 N > 3 000 N : **non**, elle coulerait."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Comment est dirigée la poussée d'Archimède ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Verticale, vers le haut"
+          },
+          {
+            "id": "b",
+            "label": "Verticale, vers le bas"
+          },
+          {
+            "id": "c",
+            "label": "Horizontale"
+          }
+        ],
+        "answer": "a",
+        "hint": "Elle soulève le corps.",
+        "steps": [
+          "La poussée d'Archimède est verticale et dirigée vers le haut."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule en N la poussée sur un objet de 0,004 m³ entièrement immergé dans l'eau (g = 10 N/kg).",
+        "answer": "40",
+        "hint": "Π = ρ × V × g.",
+        "steps": [
+          "Π = 1 000 × 0,004 × 10 = 40 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une poussée de 60 N s'exerce sur un objet dans l'eau. Quel est son volume immergé en m³ (g = 10 N/kg) ?",
+        "answer": "0.006",
+        "hint": "V = Π / (ρ × g).",
+        "steps": [
+          "V = 60 / (1 000 × 10) = 0,006 m³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un objet de 2,4 kg a un volume de 3 dm³. Calcule sa masse volumique en kg/m³.",
+        "answer": "800",
+        "hint": "Convertis 3 dm³ en m³.",
+        "steps": [
+          "V = 0,003 m³ ; ρ = 2,4 / 0,003 = 800 kg/m³ (il flotte)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un objet de masse volumique 900 kg/m³ flotte dans l'eau.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Compare à 1 000 kg/m³.",
+        "steps": [
+          "900 < 1 000 : l'objet flotte."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "La poussée d'Archimède est une force verticale, vers le haut, exercée par un fluide.",
+        "Π = ρ_liquide × V_immergé × g (V en m³).",
+        "Un objet flotte si Π ≥ P, ou si ρ_objet < ρ_liquide.",
+        "La masse seule ne décide pas : un bateau lourd mais creux flotte.",
+        "ρ_eau = 1 000 kg/m³ ; 1 L = 0,001 m³."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Direction de la poussée d'Archimède ?",
+          "back": "Verticale, vers le haut."
+        },
+        {
+          "front": "Formule de la poussée ?",
+          "back": "Π = ρ_liquide × V_immergé × g."
+        },
+        {
+          "front": "Masse volumique de l'eau ?",
+          "back": "1 000 kg/m³ (1 kg par litre)."
+        },
+        {
+          "front": "Condition de flottaison ?",
+          "back": "ρ_objet < ρ_liquide (ou Π ≥ P)."
+        },
+        {
+          "front": "Conversion de 1 L en m³ ?",
+          "back": "1 L = 0,001 m³."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La poussée d'Archimède s'exprime en :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "newtons"
+            },
+            {
+              "id": "b",
+              "label": "kilogrammes"
+            },
+            {
+              "id": "c",
+              "label": "litres"
+            }
+          ],
+          "answer": "a",
+          "hint": "Une force.",
+          "steps": [
+            "C'est une force : newton."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Poussée (N) sur 0,01 m³ immergé dans l'eau (g = 10 N/kg) ?",
+          "answer": "100",
+          "hint": "Π = ρ V g.",
+          "steps": [
+            "1 000 × 0,01 × 10 = 100 N."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Masse volumique (kg/m³) d'un objet de 0,5 kg et de volume 0,0004 m³ ?",
+          "answer": "1250",
+          "hint": "ρ = m / V.",
+          "steps": [
+            "0,5 / 0,0004 = 1 250 kg/m³."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les objets qui flottent dans l'eau.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Bois, ρ = 600 kg/m³"
+            },
+            {
+              "id": "b",
+              "label": "Fer, ρ = 7 800 kg/m³"
+            },
+            {
+              "id": "c",
+              "label": "Huile, ρ = 900 kg/m³"
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Compare à 1 000.",
+          "steps": [
+            "Seuls ceux dont ρ < 1 000 flottent."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : plus le volume immergé est grand, plus la poussée est grande.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Π ∝ V.",
+          "steps": [
+            "Π = ρ V g est proportionnelle à V."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "tech-logique-combinatoire",
+  "locale": "fr",
+  "topicCode": "TE.TECH.LOGIQUE",
+  "title": "Logique combinatoire : numération, portes logiques et simplification",
+  "subject": "TECH",
+  "exams": ["PROBATOIRE_TECH", "BAC_TECH", "BT"],
+  "level": "Première et Terminale F2, F3",
+  "series": ["F2", "F3"],
+  "chapter": "Électronique : logique combinatoire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Convertir un nombre entre les bases 10, 2 et 16",
+    "Associer chaque porte logique à son symbole, son équation et sa table de vérité",
+    "Établir et simplifier l'équation d'une sortie à partir d'un cahier des charges"
+  ],
+  "competences": [
+    "Traduire un problème concret (alarme, vote, commande) en table de vérité",
+    "Simplifier une équation logique avec l'algèbre de Boole"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["TECH.F2.LOGIQUE"],
+  "sources": ["tech-minesec-offre-formation"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le portail automatique d'une résidence à Bonapriso, la minuterie d'un couloir ou l'alarme d'une boutique prennent des décisions simples : « ouvrir si le bouton est pressé **et** si aucun obstacle n'est détecté ». Ces décisions se traduisent par des variables qui ne valent que **0** ou **1**, et par des opérations logiques.\n\nCette leçon couvre la numération binaire et hexadécimale, les portes logiques, l'algèbre de Boole et la méthode pour passer d'un cahier des charges à un circuit simplifié."
+    },
+    {
+      "type": "explain",
+      "title": "Numération : bases 10, 2 et 16",
+      "md": "En base 2 (binaire), on n'utilise que 0 et 1, et chaque rang vaut une puissance de 2 : 1, 2, 4, 8, 16, 32…\n\n- **Binaire → décimal** : on additionne les poids des rangs qui valent 1. 1011₂ = 8 + 0 + 2 + 1 = 11.\n- **Décimal → binaire** : on divise successivement par 2 et on lit les restes de bas en haut. 45 = 101101₂.\n- **Hexadécimal** (base 16) : chiffres 0 à 9 puis A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Un chiffre hexadécimal correspond à 4 bits : 2F₁₆ = 0010 1111₂ = 2 × 16 + 15 = 47.",
+      "simpler": "Le binaire, c'est compter avec seulement deux doigts : chaque position vaut le double de celle de droite."
+    },
+    {
+      "type": "definition",
+      "term": "Portes logiques de base",
+      "md": "On note a' le complément de a (« a barre »), · le ET, + le OU.\n- **NON (NOT)** : S = a' ; la sortie inverse l'entrée.\n- **ET (AND)** : S = a·b ; S = 1 seulement si a = 1 et b = 1.\n- **OU (OR)** : S = a + b ; S = 1 si au moins une entrée vaut 1.\n- **NON-ET (NAND)** : S = (a·b)' ; **NON-OU (NOR)** : S = (a + b)'.\n- **OU exclusif (XOR)** : S = a ⊕ b = a'·b + a·b' ; S = 1 si les entrées sont différentes."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Règles de l'algèbre de Boole",
+      "md": "- a + 0 = a ; a + 1 = 1 ; a·0 = 0 ; a·1 = a.\n- a + a = a ; a·a = a ; a + a' = 1 ; a·a' = 0 ; (a')' = a.\n- Distributivité : a·(b + c) = a·b + a·c.\n- Absorption : a + a·b = a ; a·(a + b) = a ; a + a'·b = a + b.\n- **Théorèmes de De Morgan** : (a + b)' = a'·b' et (a·b)' = a' + b'."
+    },
+    {
+      "type": "explain",
+      "title": "De la table de vérité à l'équation",
+      "md": "Avec n variables d'entrée, la table de vérité a 2ⁿ lignes. Pour écrire l'équation de la sortie :\n1. on repère les lignes où S = 1 ;\n2. pour chacune, on écrit le produit des variables, en prenant a si a = 1 et a' si a = 0 (un **minterme**) ;\n3. S est la somme (OU) de ces produits.\n\nOn simplifie ensuite avec les règles de Boole, ou avec un **tableau de Karnaugh**.",
+      "more": "Dans un tableau de Karnaugh, les cases voisines ne diffèrent que d'une variable (code de Gray : 00, 01, 11, 10). On regroupe les 1 par paquets de 2, 4 ou 8 cases adjacentes ; chaque paquet donne un produit où disparaissent les variables qui changent dans le paquet.",
+      "simpler": "On écrit une condition pour chaque cas où la sortie doit s'allumer, on les relie par des OU, puis on fait le ménage."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème de logique combinatoire",
+      "steps": [
+        "Définir les variables d'entrée (0 ou 1) et la sortie, avec leur signification.",
+        "Dresser la table de vérité (2ⁿ lignes) d'après le cahier des charges.",
+        "Écrire l'équation sous forme de somme de mintermes.",
+        "Simplifier avec l'algèbre de Boole ou un tableau de Karnaugh.",
+        "Dessiner le logigramme avec le moins de portes possible."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Conversions",
+      "statement": "Convertis 1011₂ en décimal, 45 en binaire et 2F₁₆ en décimal.",
+      "steps": [
+        "1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 11.",
+        "45 ÷ 2 = 22 reste 1 ; 22 ÷ 2 = 11 reste 0 ; 11 ÷ 2 = 5 reste 1 ; 5 ÷ 2 = 2 reste 1 ; 2 ÷ 2 = 1 reste 0 ; 1 ÷ 2 = 0 reste 1.",
+        "Lecture des restes de bas en haut : 45 = 101101₂ (vérification : 32 + 8 + 4 + 1 = 45).",
+        "2F₁₆ = 2 × 16 + 15 = 47."
+      ],
+      "result": "1011₂ = 11 ; 45 = 101101₂ ; 2F₁₆ = 47."
+    },
+    {
+      "type": "example",
+      "title": "Vote à la majorité d'un jury de trois membres",
+      "statement": "Lors d'un concours de danse à Ebolowa, trois jurés a, b, c appuient sur un bouton (1 = oui). Une lampe S s'allume si au moins deux jurés votent oui. Établis l'équation simplifiée de S.",
+      "steps": [
+        "Lignes où S = 1 : abc = 011, 101, 110, 111.",
+        "Somme de mintermes : S = a'·b·c + a·b'·c + a·b·c' + a·b·c.",
+        "On utilise a·b·c trois fois (a + a = a) : S = (a'·b·c + a·b·c) + (a·b'·c + a·b·c) + (a·b·c' + a·b·c).",
+        "Chaque parenthèse se simplifie : b·c(a' + a) = b·c ; a·c(b' + b) = a·c ; a·b(c' + c) = a·b.",
+        "S = a·b + b·c + a·c."
+      ],
+      "result": "S = a·b + b·c + a·c : trois portes ET à deux entrées et une porte OU à trois entrées."
+    },
+    {
+      "type": "example",
+      "title": "Utiliser De Morgan",
+      "statement": "Une alarme doit sonner (S = 1) lorsque ni la porte (a) ni la fenêtre (b) ne sont fermées, c'est-à-dire S = (a + b)'. Écris S comme un produit et indique quelle porte unique réalise cette fonction.",
+      "steps": [
+        "D'après De Morgan : (a + b)' = a'·b'.",
+        "S = 1 seulement si a = 0 et b = 0.",
+        "La fonction (a + b)' est réalisée directement par une porte NON-OU (NOR)."
+      ],
+      "result": "S = a'·b' : une seule porte NOR à deux entrées.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle porte donne une sortie à 1 seulement lorsque toutes ses entrées sont à 1 ?",
+        "choices": [
+          { "id": "a", "label": "OU", "whyWrong": "La porte OU donne 1 dès qu'une entrée vaut 1." },
+          { "id": "b", "label": "ET" },
+          { "id": "c", "label": "NON-ET", "whyWrong": "C'est l'inverse : NON-ET donne 0 lorsque toutes les entrées valent 1." }
+        ],
+        "answer": "b",
+        "hint": "Pense au mot « et » : il faut la première condition et la seconde.",
+        "steps": ["S = a·b vaut 1 uniquement pour a = 1 et b = 1."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : (a·b)' = a'·b'.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Applique le théorème de De Morgan.",
+        "steps": ["De Morgan : (a·b)' = a' + b'.", "Contre-exemple : a = 1, b = 0 donne (a·b)' = 1 mais a'·b' = 0·1 = 0."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convertis 11010₂ en décimal.",
+        "answer": "26",
+        "hint": "Poids des rangs : 16, 8, 4, 2, 1.",
+        "steps": ["11010₂ = 16 + 8 + 0 + 2 + 0 = 26."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convertis 3C₁₆ en décimal.",
+        "answer": "60",
+        "hint": "C = 12 et le rang de gauche vaut 16.",
+        "steps": ["3C₁₆ = 3 × 16 + 12 = 48 + 12 = 60."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Simplifie en une seule variable : a + a·b = [1].",
+        "data": { "blanks": [{ "accept": ["a"] }] },
+        "answer": "[\"a\"]",
+        "hint": "Mets a en facteur : a·(1 + b).",
+        "steps": ["a + a·b = a·(1 + b).", "1 + b = 1, donc a + a·b = a (règle d'absorption)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Simplifie S = a·b + a·b' + a'·b.",
+        "choices": [
+          { "id": "a", "label": "S = a", "whyWrong": "Tu as oublié le terme a'·b, qui vaut 1 pour a = 0 et b = 1." },
+          { "id": "b", "label": "S = a + b" },
+          { "id": "c", "label": "S = a ⊕ b", "whyWrong": "Le OU exclusif vaut 0 pour a = b = 1, alors qu'ici a·b donne S = 1." }
+        ],
+        "answer": "b",
+        "hint": "Regroupe d'abord a·b + a·b'.",
+        "steps": ["a·b + a·b' = a·(b + b') = a.", "S = a + a'·b = a + b (absorption)."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lire les restes de la division par 2 de haut en bas : pour 6, les restes 0, 1, 1 donnent 011₂, soit 3.",
+      "why": "Le premier reste obtenu est le bit de poids faible (le plus à droite). Il faut donc lire les restes en partant du dernier.",
+      "right": "Toujours lire les restes de bas en haut : 6 = 110₂ (4 + 2)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer De Morgan en complémentant les variables sans changer l'opérateur : (a + b)' = a' + b'.",
+      "why": "De Morgan échange aussi l'opérateur : le OU devient ET et le ET devient OU.",
+      "right": "(a + b)' = a'·b' et (a·b)' = a' + b'."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Binaire : poids 1, 2, 4, 8, 16… ; hexadécimal : 1 chiffre = 4 bits, A à F valent 10 à 15.",
+        "ET : 1 si toutes les entrées valent 1 ; OU : 1 si au moins une vaut 1 ; XOR : 1 si elles diffèrent.",
+        "De Morgan : (a + b)' = a'·b' et (a·b)' = a' + b'.",
+        "Absorption : a + a·b = a et a + a'·b = a + b.",
+        "Méthode : variables, table de vérité, somme de mintermes, simplification, logigramme."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Nombre de lignes d'une table de vérité à n entrées", "back": "2ⁿ" },
+        { "front": "Équation du OU exclusif", "back": "a ⊕ b = a'·b + a·b'" },
+        { "front": "Premier théorème de De Morgan", "back": "(a + b)' = a'·b'" },
+        { "front": "Second théorème de De Morgan", "back": "(a·b)' = a' + b'" },
+        { "front": "a + a'·b se simplifie en…", "back": "a + b" },
+        { "front": "Valeur de F en hexadécimal", "back": "15 (1111 en binaire)" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "CLOZE",
+          "difficulty": 1,
+          "prompt": "Écris 13 en binaire : 13 = [1]₂.",
+          "data": { "blanks": [{ "accept": ["1101"] }] },
+          "answer": "[\"1101\"]",
+          "hint": "13 = 8 + 4 + 1.",
+          "steps": ["13 = 8 + 4 + 0 + 1, donc 1101₂."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour a = 1 et b = 1, que vaut a ⊕ b (OU exclusif) ?",
+          "choices": [
+            { "id": "a", "label": "0" },
+            { "id": "b", "label": "1", "whyWrong": "C'est le résultat du OU simple, pas du OU exclusif." }
+          ],
+          "answer": "a",
+          "hint": "Le XOR vaut 1 seulement si les entrées sont différentes.",
+          "steps": ["a = b = 1 : les entrées sont égales, donc a ⊕ b = 0."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convertis 101101₂ en décimal.",
+          "answer": "45",
+          "hint": "Poids : 32, 16, 8, 4, 2, 1.",
+          "steps": ["32 + 0 + 8 + 4 + 0 + 1 = 45."]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque porte à son équation.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "NON-ET (NAND)" },
+              { "id": "2", "label": "NON-OU (NOR)" },
+              { "id": "3", "label": "OU exclusif (XOR)" }
+            ],
+            "right": [
+              { "id": "a", "label": "a'·b + a·b'" },
+              { "id": "b", "label": "a' + b'" },
+              { "id": "c", "label": "a'·b'" }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Utilise De Morgan pour NAND et NOR.",
+          "steps": ["NAND : (a·b)' = a' + b'.", "NOR : (a + b)' = a'·b'.", "XOR : a'·b + a·b'."]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une table de vérité à 4 variables d'entrée comporte 16 lignes.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Nombre de lignes = 2ⁿ.",
+          "steps": ["2⁴ = 16 combinaisons possibles."]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Un voyant S s'allume si au moins deux des trois capteurs a, b, c sont actifs. Quelle est l'équation simplifiée de S ?",
+          "choices": [
+            { "id": "a", "label": "S = a·b·c", "whyWrong": "Cette équation exige les trois capteurs actifs, pas seulement deux." },
+            { "id": "b", "label": "S = a + b + c", "whyWrong": "Un seul capteur actif suffirait alors." },
+            { "id": "c", "label": "S = a·b + b·c + a·c" }
+          ],
+          "answer": "c",
+          "hint": "C'est la fonction majorité étudiée dans l'exemple du jury.",
+          "steps": ["Mintermes : a'bc + ab'c + abc' + abc.", "Après simplification : S = a·b + b·c + a·c."]
+        }
+      ]
+    }
+  ]
+}

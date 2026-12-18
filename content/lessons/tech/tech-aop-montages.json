@@ -1,0 +1,413 @@
+{
+  "slug": "tech-aop-montages",
+  "locale": "fr",
+  "topicCode": "TE.TECH.AOP",
+  "title": "Amplificateur opérationnel : montages inverseur et non inverseur",
+  "subject": "TECH",
+  "exams": [
+    "BAC_TECH",
+    "CL_TLE",
+    "BT",
+    "BTS"
+  ],
+  "level": "Terminale F2",
+  "series": [
+    "F2"
+  ],
+  "chapter": "Électronique : l'amplificateur opérationnel",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Énoncer les propriétés de l'AOP idéal en régime linéaire",
+    "Calculer le gain des montages inverseur, non inverseur et suiveur",
+    "Reconnaître la saturation et limiter la tension de sortie"
+  ],
+  "competences": [
+    "Dimensionner les résistances d'un montage amplificateur à AOP pour un gain donné"
+  ],
+  "prerequisites": [
+    "CX.TECH.COMPOSANTS"
+  ],
+  "syllabusRefs": [
+    "TECH.F2.COMPOSANTS"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un micro de sonorisation produit une tension de quelques millivolts, trop faible pour attaquer un haut-parleur. Il faut l'**amplifier**. L'amplificateur opérationnel (AOP) est un composant à deux entrées et une sortie. Avec seulement deux résistances, on lui fait multiplier une tension par un gain précis."
+    },
+    {
+      "type": "definition",
+      "term": "Amplificateur opérationnel idéal",
+      "md": "Composant à deux entrées, **non inverseuse (+)** et **inverseuse (−)**, et une sortie. Idéalement : les courants d'entrée sont **nuls** (i+ = i− = 0) et le gain en boucle ouverte est infini."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Régime linéaire",
+      "md": "Quand la sortie est reliée à l'entrée inverseuse par une résistance (**réaction négative**), l'AOP fonctionne en **régime linéaire** : la tension différentielle est nulle, c'est-à-dire **V+ = V−**."
+    },
+    {
+      "type": "explain",
+      "title": "Régime saturé",
+      "md": "La tension de sortie ne peut pas dépasser la tension d'alimentation. Elle est limitée à **+Vsat** ou **−Vsat** (environ la tension d'alimentation). Si le calcul donne une sortie plus grande, la sortie reste bloquée à ±Vsat : l'AOP **sature**.",
+      "simpler": "Un amplificateur ne peut pas sortir plus de volts que son alimentation ne lui en donne."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois montages de base",
+      "md": "- **Inverseur** : le signal arrive par R1 sur l'entrée (−), la résistance R2 relie la sortie à (−), l'entrée (+) est à la masse. La sortie est **inversée** par rapport à l'entrée.\n- **Non inverseur** : le signal arrive sur (+). R1 relie (−) à la masse, R2 relie la sortie à (−). La sortie est **en phase** avec l'entrée.\n- **Suiveur** : la sortie est reliée directement à (−) et le signal à (+). La sortie recopie l'entrée."
+    },
+    {
+      "type": "formula",
+      "label": "Montage inverseur",
+      "expr": "Vs = -(R2 / R1) × Ve",
+      "md": "Gain négatif : la sortie change de signe."
+    },
+    {
+      "type": "formula",
+      "label": "Montage non inverseur",
+      "expr": "Vs = (1 + R2 / R1) × Ve",
+      "md": "Gain toujours supérieur ou égal à 1."
+    },
+    {
+      "type": "formula",
+      "label": "Montage suiveur",
+      "expr": "Vs = Ve",
+      "md": "Gain égal à 1 : sert d'adaptateur d'impédance."
+    },
+    {
+      "type": "method",
+      "title": "Calculer la sortie d'un montage à AOP",
+      "steps": [
+        "Identifier le montage (inverseur, non inverseur ou suiveur).",
+        "Écrire le gain avec la bonne formule à partir de R1 et R2.",
+        "Calculer Vs = gain × Ve.",
+        "Comparer |Vs| à Vsat : si |Vs| > Vsat, la sortie vaut ±Vsat (saturation)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Montage inverseur",
+      "statement": "R1 = 10 kΩ, R2 = 100 kΩ, Ve = 0,2 V. Calcule Vs.",
+      "steps": [
+        "Gain = −R2/R1 = −100/10 = −10.",
+        "Vs = −10 × 0,2 = −2 V."
+      ],
+      "result": "Vs = −2 V."
+    },
+    {
+      "type": "example",
+      "title": "Montage non inverseur",
+      "statement": "R1 = 10 kΩ, R2 = 90 kΩ, Ve = 0,3 V. Calcule le gain et Vs.",
+      "steps": [
+        "Gain = 1 + R2/R1 = 1 + 90/10 = 10.",
+        "Vs = 10 × 0,3 = 3 V."
+      ],
+      "result": "Gain = 10 ; Vs = 3 V."
+    },
+    {
+      "type": "example",
+      "title": "Saturation",
+      "statement": "Montage inverseur de gain −10, Ve = 2 V, tension de saturation Vsat = 12 V. Quelle est la sortie ?",
+      "steps": [
+        "Calcul théorique : Vs = −10 × 2 = −20 V.",
+        "|−20| > 12 : la sortie ne peut pas atteindre −20 V.",
+        "L'AOP sature à −Vsat."
+      ],
+      "result": "Vs = −12 V (saturation)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "En régime linéaire, pour un AOP idéal :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "V+ = V−"
+          },
+          {
+            "id": "b",
+            "label": "V+ = 0 toujours",
+            "whyWrong": "V+ n'est pas forcément à la masse (montage non inverseur)."
+          },
+          {
+            "id": "c",
+            "label": "i+ ≠ 0",
+            "whyWrong": "Les courants d'entrée sont nuls."
+          }
+        ],
+        "answer": "a",
+        "hint": "La tension différentielle est nulle.",
+        "steps": [
+          "La réaction négative impose V+ = V−.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Montage inverseur : R1 = 1 kΩ, R2 = 5 kΩ. Quel est le gain ?",
+        "answer": "-5",
+        "tolerance": 0,
+        "hint": "−R2/R1.",
+        "steps": [
+          "Gain = −5/1 = −5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Montage inverseur : R1 = 10 kΩ, R2 = 100 kΩ, Ve = 0,5 V. Vs (en V) ?",
+        "answer": "-5",
+        "tolerance": 0,
+        "hint": "Gain = −R2/R1.",
+        "steps": [
+          "Gain = −10.",
+          "Vs = −10 × 0,5 = −5 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Montage non inverseur : R1 = 2 kΩ, R2 = 8 kΩ. Gain ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "1 + R2/R1.",
+        "steps": [
+          "1 + 8/2 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Montage non inverseur : R1 = 1 kΩ, R2 = 9 kΩ, Ve = 0,4 V. Vs (en V) ?",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "Gain d'abord.",
+        "steps": [
+          "Gain = 1 + 9 = 10.",
+          "Vs = 10 × 0,4 = 4 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Montage inverseur de gain −20 avec R1 = 5 kΩ. Quelle valeur de R2 (en kΩ) ?",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "R2 = 20 × R1.",
+        "steps": [
+          "|Gain| = R2/R1 = 20.",
+          "R2 = 20 × 5 = 100 kΩ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Montage inverseur de gain −10, Ve = 1,5 V, Vsat = 12 V. Tension de sortie réelle (en V) ?",
+        "answer": "-12",
+        "tolerance": 0,
+        "hint": "Calcule la valeur théorique, puis compare à Vsat.",
+        "steps": [
+          "Valeur théorique : −10 × 1,5 = −15 V.",
+          "|−15| > 12 : saturation.",
+          "Vs = −12 V."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la formule du montage inverseur Vs = −(R2/R1) Ve pour un montage où le signal est appliqué sur l'entrée (+).",
+      "why": "Le signe et le gain changent selon l'entrée utilisée. Sur (+), le montage est non inverseur : le gain est 1 + R2/R1, positif.",
+      "right": "Repérer l'entrée du signal : sur (−) via R1 → inverseur ; sur (+) → non inverseur."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi on peut écrire V+ = V− pour un AOP qui a une résistance entre sa sortie et son entrée inverseuse.",
+      "model": "Le gain de l'AOP est très grand. Pour que la sortie reste finie, la différence de tension entre les deux entrées doit être presque nulle. La résistance entre la sortie et l'entrée inverseuse ramène une partie de la sortie sur l'entrée (−) : c'est la réaction négative. Elle oblige l'AOP à ajuster sa sortie jusqu'à ce que V− rejoigne V+. On est alors en régime linéaire et V+ = V−. Les courants d'entrée sont nuls.",
+      "checklist": [
+        "Parle du gain très grand",
+        "Cite la réaction négative",
+        "Conclut V+ = V− en régime linéaire"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Préamplificateur de micro",
+      "situation": "Un micro délivre un signal de 50 mV. On veut le porter à 0,5 V avec un montage non inverseur, en prenant R1 = 1 kΩ. L'alimentation donne Vsat = 12 V.",
+      "tasks": [
+        {
+          "prompt": "Quel est le gain nécessaire ?",
+          "points": 2,
+          "hint": "Gain = Vs / Ve.",
+          "answer": "Gain = 0,5 / 0,05 = 10."
+        },
+        {
+          "prompt": "Calcule R2.",
+          "points": 3,
+          "hint": "Gain = 1 + R2/R1.",
+          "answer": "1 + R2/1 = 10 donc R2 = 9 kΩ."
+        },
+        {
+          "prompt": "Que devient la sortie si le micro délivre 2 V sans changer le montage ?",
+          "points": 3,
+          "hint": "Compare à Vsat.",
+          "answer": "Vs théorique = 10 × 2 = 20 V, supérieur à 12 V : l'AOP sature et la sortie vaut +12 V."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "AOP idéal : courants d'entrée nuls ; en régime linéaire V+ = V−.",
+        "Inverseur : Vs = −(R2/R1) Ve.",
+        "Non inverseur : Vs = (1 + R2/R1) Ve.",
+        "Suiveur : Vs = Ve.",
+        "|Vs| est limité à Vsat : au-delà, l'AOP sature."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Gain du montage inverseur",
+          "back": "−R2/R1."
+        },
+        {
+          "front": "Gain du montage non inverseur",
+          "back": "1 + R2/R1."
+        },
+        {
+          "front": "Régime linéaire",
+          "back": "Réaction négative ; V+ = V−."
+        },
+        {
+          "front": "Saturation",
+          "back": "Sortie bloquée à +Vsat ou −Vsat."
+        },
+        {
+          "front": "Montage suiveur",
+          "back": "Vs = Ve ; gain égal à 1."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Montage suiveur, Ve = 3 V. Vs (en V) ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "Gain 1.",
+          "steps": [
+            "Vs = Ve = 3 V."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Dans le montage inverseur, la sortie par rapport à l'entrée est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "de signe opposé"
+            },
+            {
+              "id": "b",
+              "label": "de même signe",
+              "whyWrong": "C'est le montage non inverseur."
+            }
+          ],
+          "answer": "a",
+          "hint": "Le gain est négatif.",
+          "steps": [
+            "Gain = −R2/R1 < 0.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Montage non inverseur : R1 = 10 kΩ, R2 = 10 kΩ. Gain ?",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "1 + R2/R1.",
+          "steps": [
+            "1 + 1 = 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Montage inverseur : R1 = 2 kΩ, R2 = 6 kΩ, Ve = 1 V. Vs (en V) ?",
+          "answer": "-3",
+          "tolerance": 0,
+          "hint": "Gain = −3.",
+          "steps": [
+            "Gain = −6/2 = −3.",
+            "Vs = −3 × 1 = −3 V."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Montage non inverseur de gain 11 avec R1 = 1 kΩ. Valeur de R2 (en kΩ) ?",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "1 + R2/R1 = 11.",
+          "steps": [
+            "R2/R1 = 10.",
+            "R2 = 10 kΩ."
+          ]
+        }
+      ]
+    }
+  ]
+}

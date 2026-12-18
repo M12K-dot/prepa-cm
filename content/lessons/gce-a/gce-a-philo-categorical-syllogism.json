@@ -1,0 +1,505 @@
+{
+  "slug": "gce-a-philo-categorical-syllogism",
+  "locale": "en",
+  "topicCode": "GA.PHILO.SYLLOGISM",
+  "title": "The categorical syllogism and immediate inference",
+  "subject": "PHILO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Logic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Identify the four categorical propositions A, E, I, O and the square of opposition",
+    "Put a syllogism in standard form and name its terms",
+    "Test validity with the rules of the syllogism"
+  ],
+  "competences": [
+    "Detect common fallacies such as the undistributed middle",
+    "Distinguish validity from truth"
+  ],
+  "prerequisites": [
+    "GA.PHILO.PROP_LOGIC"
+  ],
+  "syllabusRefs": [
+    "GCE-A.PHI.LOG.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "\"All civil servants are paid monthly; all teachers are civil servants; so all teachers are paid monthly.\" This argument is valid whatever the facts. Aristotle's **syllogism** shows why, and also exposes arguments that only look valid."
+    },
+    {
+      "type": "explain",
+      "title": "Categorical propositions",
+      "md": "A: All S are P. E: No S are P. I: Some S are P. O: Some S are not P. A term is **distributed** when the statement says something about all members of it: A distributes S; E distributes S and P; I distributes neither; O distributes P.",
+      "simpler": "Count the 'all' and 'no' parts to know which terms are fully covered."
+    },
+    {
+      "type": "explain",
+      "title": "The syllogism",
+      "md": "A syllogism has two premises and a conclusion, with three terms: the **minor term** S (subject of the conclusion), the **major term** P (predicate of the conclusion) and the **middle term** M (in both premises but not in the conclusion). It is **valid** when the conclusion follows necessarily from the premises.",
+      "simpler": "The middle term is the link that connects S to P."
+    },
+    {
+      "type": "definition",
+      "term": "Validity",
+      "md": "An argument is valid if the conclusion must be true whenever the premises are true. A valid argument may have false premises."
+    },
+    {
+      "type": "definition",
+      "term": "Contradictories",
+      "md": "Propositions that cannot both be true nor both be false: A–O and E–I."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Rules of the syllogism",
+      "md": "1. The middle term must be distributed at least once. 2. A term distributed in the conclusion must be distributed in its premise. 3. No conclusion follows from two negative premises. 4. A negative conclusion needs exactly one negative premise. 5. Two universal premises cannot give a particular conclusion (without assuming that the classes are not empty)."
+    },
+    {
+      "type": "formula",
+      "label": "Barbara (AAA-1)",
+      "expr": "All M are P ; All S are M ; therefore All S are P"
+    },
+    {
+      "type": "formula",
+      "label": "Celarent (EAE-1)",
+      "expr": "No M are P ; All S are M ; therefore No S are P"
+    },
+    {
+      "type": "formula",
+      "label": "Darii (AII-1)",
+      "expr": "All M are P ; Some S are M ; therefore Some S are P"
+    },
+    {
+      "type": "formula",
+      "label": "Ferio (EIO-1)",
+      "expr": "No M are P ; Some S are M ; therefore Some S are not P"
+    },
+    {
+      "type": "method",
+      "title": "Testing a syllogism",
+      "steps": [
+        "Identify the conclusion, then S, P and M.",
+        "Label each proposition A, E, I or O.",
+        "Mark the distributed terms.",
+        "Check each rule in turn.",
+        "If one rule fails, the syllogism is invalid; if all hold, it is valid."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A valid argument (Barbara)",
+      "statement": "All civil servants are paid monthly. All teachers are civil servants. Therefore all teachers are paid monthly. Is it valid?",
+      "steps": [
+        "M = civil servants, P = paid monthly, S = teachers.",
+        "A, A, A in figure 1: the form of Barbara.",
+        "M is distributed in the first premise."
+      ],
+      "result": "Valid"
+    },
+    {
+      "type": "example",
+      "title": "An invalid argument",
+      "statement": "All cats are mammals. All dogs are mammals. Therefore all dogs are cats. Is it valid?",
+      "steps": [
+        "M = mammals; it is the predicate of two A propositions, which do not distribute their predicate.",
+        "Rule 1 fails: undistributed middle."
+      ],
+      "result": "Invalid (undistributed middle), although the premises are true"
+    },
+    {
+      "type": "example",
+      "title": "Opposition",
+      "statement": "Find the contradictory of \"All the students passed\".",
+      "steps": [
+        "A is contradicted by O."
+      ],
+      "result": "\"Some students did not pass\""
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The proposition \"No politician is honest\" is of type:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A",
+            "whyWrong": "A is universal affirmative."
+          },
+          {
+            "id": "b",
+            "label": "E"
+          },
+          {
+            "id": "c",
+            "label": "O",
+            "whyWrong": "O is particular negative."
+          }
+        ],
+        "answer": "b",
+        "hint": "Universal and negative.",
+        "steps": [
+          "E."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a valid syllogism must have true premises.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Validity concerns the form.",
+        "steps": [
+          "A valid argument may have false premises."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "In \"Some farmers are traders\", the distributed term is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "farmers",
+            "whyWrong": "I distributes neither term."
+          },
+          {
+            "id": "b",
+            "label": "traders",
+            "whyWrong": "I distributes neither term."
+          },
+          {
+            "id": "c",
+            "label": "neither"
+          }
+        ],
+        "answer": "c",
+        "hint": "Check the I proposition.",
+        "steps": [
+          "I: no distribution."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The contradictory of \"No S are P\" is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "All S are P",
+            "whyWrong": "That is the contrary, not the contradictory."
+          },
+          {
+            "id": "b",
+            "label": "Some S are P"
+          },
+          {
+            "id": "c",
+            "label": "Some S are not P",
+            "whyWrong": "That does not contradict E."
+          }
+        ],
+        "answer": "b",
+        "hint": "E is contradicted by I.",
+        "steps": [
+          "Some S are P."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "\"No reptiles are mammals; all snakes are reptiles; so no snakes are mammals.\" The mood and figure are:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "EAE-1 (Celarent)"
+          },
+          {
+            "id": "b",
+            "label": "AAA-1",
+            "whyWrong": "The first premise is negative."
+          },
+          {
+            "id": "c",
+            "label": "EIO-1",
+            "whyWrong": "The second premise is universal."
+          }
+        ],
+        "answer": "a",
+        "hint": "Identify the two premises.",
+        "steps": [
+          "E, A, E in the first figure."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "True or false: from two negative premises a valid conclusion can follow.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Rule 3.",
+        "steps": [
+          "Nothing follows from two negative premises."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thinking that a conclusion is valid because it is true.",
+      "why": "Validity concerns the link between premises and conclusion.",
+      "right": "Test the form with the rules, not the truth of the conclusion."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the fallacy of the undistributed middle with an example.",
+      "model": "If the middle term is never fully covered, the two premises may be about different members of the same class, so nothing links S and P. \"All cats are mammals, all dogs are mammals\" does not show dogs are cats.",
+      "checklist": [
+        "I said the middle term is never distributed",
+        "I gave an example",
+        "I said the premises are about different members"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Analysing arguments",
+      "situation": "Examine the argument: \"All members of the village council are elders. Some farmers are members of the village council. Therefore some farmers are elders.\"",
+      "tasks": [
+        {
+          "prompt": "Name S, P and M.",
+          "points": 1,
+          "hint": "Use the conclusion.",
+          "answer": "S = farmers, P = elders, M = members of the council."
+        },
+        {
+          "prompt": "Give the mood and figure.",
+          "points": 2,
+          "hint": "A first premise, I second premise, I conclusion.",
+          "answer": "A, I, I in the first figure: Darii."
+        },
+        {
+          "prompt": "Is it valid? Check rule 1.",
+          "points": 2,
+          "hint": "Check each rule.",
+          "answer": "Yes: M is the subject of an A proposition, so it is distributed; no term is illegitimately distributed."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "A, E, I, O",
+          "back": "All S are P; No S are P; Some S are P; Some S are not P"
+        },
+        {
+          "front": "Middle term",
+          "back": "In both premises, never in the conclusion"
+        },
+        {
+          "front": "Contradictories",
+          "back": "A–O and E–I"
+        },
+        {
+          "front": "Barbara",
+          "back": "AAA-1"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Four propositions: A, E, I, O.",
+        "Syllogism has S, P and M.",
+        "Validity is about form.",
+        "Check the five rules in order.",
+        "A–O and E–I are contradictories."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The middle term of a syllogism:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "appears in both premises but not in the conclusion"
+            },
+            {
+              "id": "b",
+              "label": "is the subject of the conclusion",
+              "whyWrong": "That is the minor term."
+            },
+            {
+              "id": "c",
+              "label": "is the predicate of the conclusion",
+              "whyWrong": "That is the major term."
+            }
+          ],
+          "answer": "a",
+          "hint": "It is the link.",
+          "steps": [
+            "Both premises, not the conclusion."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: \"All dogs are animals\" and \"No dogs are animals\" are contradictories.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "A and E are contraries.",
+          "steps": [
+            "They cannot both be true, but they can both be false; the contradictory of A is O."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The A proposition \"All S are P\" distributes:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "S only"
+            },
+            {
+              "id": "b",
+              "label": "P only",
+              "whyWrong": "P is not distributed."
+            },
+            {
+              "id": "c",
+              "label": "both S and P",
+              "whyWrong": "That is E."
+            }
+          ],
+          "answer": "a",
+          "hint": "Think of 'all S'.",
+          "steps": [
+            "Only the subject."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: an invalid argument must have a false conclusion.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Validity versus truth.",
+          "steps": [
+            "Its conclusion may be true; it simply does not follow."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "\"Some students are athletes; some athletes are tall; so some students are tall.\" The fault is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "no fault: it is valid",
+              "whyWrong": "Neither premise distributes M."
+            },
+            {
+              "id": "b",
+              "label": "the middle term is undistributed"
+            },
+            {
+              "id": "c",
+              "label": "two negative premises",
+              "whyWrong": "Both premises are affirmative."
+            }
+          ],
+          "answer": "b",
+          "hint": "Check the distribution of athletes.",
+          "steps": [
+            "In I propositions nothing is distributed."
+          ]
+        }
+      ]
+    }
+  ]
+}

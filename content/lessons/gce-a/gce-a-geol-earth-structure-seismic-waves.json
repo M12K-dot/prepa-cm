@@ -1,0 +1,455 @@
+{
+  "slug": "gce-a-geol-earth-structure-seismic-waves",
+  "locale": "en",
+  "topicCode": "GA.GEOL.EARTH_STRUCTURE",
+  "title": "Earth's internal structure and seismic waves",
+  "subject": "GEOL",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Geology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe the layers of the Earth and their properties",
+    "Distinguish P, S and surface waves",
+    "Explain how seismic evidence shows the Earth's structure and locate an earthquake"
+  ],
+  "competences": [
+    "Estimate the distance to an epicentre from the S–P time",
+    "Compare magnitude and intensity"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.GEL.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "No one has drilled to the centre of the Earth, yet we know its layers from earthquakes. Seismic waves travel through the planet and change speed and direction at boundaries, like X-rays of the Earth."
+    },
+    {
+      "type": "explain",
+      "title": "Layers of the Earth",
+      "md": "The **crust** is thin and rigid: about 5–10 km of dense **oceanic** crust (basalt) and about 30–70 km of lighter **continental** crust (granite-type). The **Mohorovičić discontinuity (Moho)** separates the crust from the **mantle**, which is about 2 900 km thick, mostly solid silicate rock (peridotite) but able to flow slowly; the uppermost mantle and crust form the rigid **lithosphere**, which lies on the weak **asthenosphere**. The **Gutenberg discontinuity** at about 2 900 km marks the top of the **outer core**, which is **liquid** iron and nickel, and the **Lehmann discontinuity** at about 5 150 km marks the **solid inner core**.",
+      "simpler": "Crust, mantle, liquid outer core, solid inner core."
+    },
+    {
+      "type": "explain",
+      "title": "Seismic waves and evidence",
+      "md": "An earthquake starts at the **focus** (hypocentre) and the point above it on the surface is the **epicentre**. **P waves** (primary) are compressional, the fastest, and travel through solids and liquids. **S waves** (secondary) are shear waves, slower, and **cannot travel through liquids**. **Surface waves** (Love and Rayleigh) travel along the surface and cause the most damage. S waves do not pass through the outer core, which creates an **S-wave shadow zone** and shows the outer core is liquid; P waves are refracted at the core, creating a **P-wave shadow zone** between about 103° and 142° from the epicentre. The distance to an epicentre is found from the **S–P time lag**: for speeds vP and vS, distance = lag ÷ (1/vS − 1/vP). **Magnitude** (Richter or moment magnitude) measures the energy released: each whole number is 10 times the amplitude and about 32 times the energy; **intensity** (Mercalli) measures the effects felt at a place.",
+      "simpler": "S waves stop at the liquid core; the S–P gap gives distance."
+    },
+    {
+      "type": "definition",
+      "term": "Moho",
+      "md": "The boundary between the Earth's crust and mantle, where seismic velocity increases sharply."
+    },
+    {
+      "type": "definition",
+      "term": "Epicentre",
+      "md": "The point on the Earth's surface directly above the focus of an earthquake."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "S waves and liquids",
+      "md": "S waves cannot pass through liquids, so the S-wave shadow zone shows that the outer core is liquid."
+    },
+    {
+      "type": "formula",
+      "label": "Distance from S–P lag",
+      "expr": "d = lag ÷ (1/vS − 1/vP)"
+    },
+    {
+      "type": "formula",
+      "label": "Amplitude ratio",
+      "expr": "amplitude ratio = 10^(M₁ − M₂)"
+    },
+    {
+      "type": "method",
+      "title": "Locating an earthquake",
+      "steps": [
+        "Read the arrival times of P and S waves at three stations.",
+        "Find the S–P lag at each.",
+        "Convert each lag to a distance.",
+        "Draw a circle of that radius around each station.",
+        "The circles meet at the epicentre."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "S-P distance",
+      "statement": "vP = 8 km/s and vS = 4 km/s. The S–P lag is 25 s. Find the distance.",
+      "steps": [
+        "1/4 − 1/8 = 1/8 s per km.",
+        "d = 25 ÷ (1/8) = 200."
+      ],
+      "result": "200 km"
+    },
+    {
+      "type": "example",
+      "title": "Magnitude",
+      "statement": "How many times greater is the amplitude of a magnitude 7 earthquake than a magnitude 5?",
+      "steps": [
+        "10^(7−5) = 10²."
+      ],
+      "result": "100 times"
+    },
+    {
+      "type": "example",
+      "title": "Shadow zone",
+      "statement": "What does the S-wave shadow zone prove?",
+      "steps": [
+        "S waves cannot pass through liquids.",
+        "They are blocked by the outer core."
+      ],
+      "result": "The outer core is liquid"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which seismic waves cannot travel through liquids?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "S waves"
+          },
+          {
+            "id": "b",
+            "label": "P waves",
+            "whyWrong": "They can."
+          },
+          {
+            "id": "c",
+            "label": "Both",
+            "whyWrong": "P waves can."
+          }
+        ],
+        "answer": "a",
+        "hint": "Shear waves.",
+        "steps": [
+          "S waves."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the inner core is solid.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pressure keeps it solid.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many times greater is the amplitude of magnitude 6 than magnitude 4?",
+        "answer": "100",
+        "hint": "10².",
+        "steps": [
+          "100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The boundary between crust and mantle is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "the Moho"
+          },
+          {
+            "id": "b",
+            "label": "the Gutenberg discontinuity",
+            "whyWrong": "That is mantle–core."
+          },
+          {
+            "id": "c",
+            "label": "the Lehmann discontinuity",
+            "whyWrong": "That is outer–inner core."
+          }
+        ],
+        "answer": "a",
+        "hint": "Mohorovičić.",
+        "steps": [
+          "Moho."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "vP = 6 km/s and vS = 3 km/s. The S–P lag is 12 s. Find the distance in km.",
+        "answer": "72",
+        "hint": "d = lag ÷ (1/3 − 1/6) = lag ÷ (1/6).",
+        "steps": [
+          "12 × 6 = 72."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Which waves cause the most damage at the surface?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Surface waves"
+          },
+          {
+            "id": "b",
+            "label": "P waves",
+            "whyWrong": "They are weaker at the surface."
+          },
+          {
+            "id": "c",
+            "label": "S waves",
+            "whyWrong": "Surface waves are larger."
+          }
+        ],
+        "answer": "a",
+        "hint": "Love and Rayleigh.",
+        "steps": [
+          "Surface waves."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying that the mantle is a liquid.",
+      "why": "The mantle is solid rock that flows very slowly; the only liquid layer is the outer core.",
+      "right": "Say 'solid but plastic' for the asthenosphere."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how we know the outer core is liquid.",
+      "model": "S waves cannot pass through liquids. They disappear on the far side of the Earth, so the outer core must be liquid.",
+      "checklist": [
+        "I mentioned S waves",
+        "I mentioned they cannot pass through a liquid",
+        "I mentioned the shadow zone"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Locating an earthquake",
+      "situation": "A station records S–P lags of 30 s. vP = 8 km/s and vS = 4 km/s.",
+      "tasks": [
+        {
+          "prompt": "Find the distance to the epicentre.",
+          "points": 2,
+          "hint": "Use the formula.",
+          "answer": "30 ÷ (1/4 − 1/8) = 30 × 8 = 240 km."
+        },
+        {
+          "prompt": "How many stations are needed to find the epicentre?",
+          "points": 1,
+          "hint": "Circles meet at one point.",
+          "answer": "At least three."
+        },
+        {
+          "prompt": "Name the wave that arrives first.",
+          "points": 1,
+          "hint": "Fastest.",
+          "answer": "P wave."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Moho",
+          "back": "Crust–mantle boundary"
+        },
+        {
+          "front": "Outer core",
+          "back": "Liquid iron and nickel"
+        },
+        {
+          "front": "P wave",
+          "back": "Compressional, fastest, passes through liquids"
+        },
+        {
+          "front": "S wave",
+          "back": "Shear, cannot pass through liquids"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The Earth has crust, mantle, outer core and inner core.",
+        "P waves pass through liquids; S waves do not.",
+        "The S–P lag gives the distance to the epicentre.",
+        "Each magnitude unit is a tenfold amplitude increase."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which layer is liquid?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Outer core"
+            },
+            {
+              "id": "b",
+              "label": "Mantle",
+              "whyWrong": "It is solid."
+            },
+            {
+              "id": "c",
+              "label": "Inner core",
+              "whyWrong": "It is solid."
+            }
+          ],
+          "answer": "a",
+          "hint": "Iron-nickel.",
+          "steps": [
+            "Outer core."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Magnitude 8 versus 6: amplitude ratio?",
+          "answer": "100",
+          "hint": "10².",
+          "steps": [
+            "100."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the epicentre is directly above the focus.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "On the surface.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Oceanic crust is mostly:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "basalt"
+            },
+            {
+              "id": "b",
+              "label": "granite",
+              "whyWrong": "Continental."
+            },
+            {
+              "id": "c",
+              "label": "limestone",
+              "whyWrong": "Sedimentary."
+            }
+          ],
+          "answer": "a",
+          "hint": "Dense.",
+          "steps": [
+            "Basalt."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Intensity is measured on the:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Mercalli scale"
+            },
+            {
+              "id": "b",
+              "label": "Mohs scale",
+              "whyWrong": "Mineral hardness."
+            },
+            {
+              "id": "c",
+              "label": "Richter scale",
+              "whyWrong": "That is magnitude."
+            }
+          ],
+          "answer": "a",
+          "hint": "Effects felt.",
+          "steps": [
+            "Mercalli."
+          ]
+        }
+      ]
+    }
+  ]
+}

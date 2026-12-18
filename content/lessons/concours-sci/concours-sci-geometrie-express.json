@@ -1,0 +1,395 @@
+{
+  "slug": "concours-sci-geometrie-express",
+  "locale": "fr",
+  "topicCode": "CS.MATH.GEOMETRIE_EXPRESS",
+  "title": "Géométrie express : Pythagore, Thalès, distances et cercle",
+  "subject": "MATH",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Géométrie plane",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Appliquer Pythagore et Thalès rapidement",
+    "Calculer une distance et un milieu dans un repère",
+    "Utiliser l'équation d'un cercle"
+  ],
+  "competences": [
+    "Résoudre vite un problème de géométrie plane"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.MATH.GEOMETRIE"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un problème de géométrie de concours se résout en quelques lignes si on connaît les bons outils. Quatre suffisent : **Pythagore**, **Thalès**, la **distance** dans un repère et l'**équation du cercle**."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Pythagore",
+      "md": "Dans un triangle rectangle d'hypoténuse a et de côtés b et c : a² = b² + c². Triplets à connaître : (3, 4, 5), (5, 12, 13), (8, 15, 17)."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Thalès",
+      "md": "Si (MN) est parallèle à (BC) avec M sur (AB) et N sur (AC) : AM/AB = AN/AC = MN/BC."
+    },
+    {
+      "type": "formula",
+      "label": "Distance et milieu",
+      "expr": "AB = √((xB − xA)² + (yB − yA)²) ; milieu I = ((xA + xB)/2 ; (yA + yB)/2)"
+    },
+    {
+      "type": "formula",
+      "label": "Cercle",
+      "expr": "Équation : (x − a)² + (y − b)² = r², de centre (a ; b) et de rayon r",
+      "md": "Aire : πr² ; périmètre : 2πr."
+    },
+    {
+      "type": "explain",
+      "title": "Reconnaître les triplets pythagoriciens",
+      "md": "Avec les triplets (3, 4, 5) et (5, 12, 13), on gagne du temps : si on lit un triangle rectangle avec des côtés 5 et 13 (hypoténuse), le troisième vaut 12 sans calcul. Les multiples marchent aussi : (6, 8, 10).",
+      "simpler": "Apprends les triplets : 3-4-5, 5-12-13, 8-15-17."
+    },
+    {
+      "type": "explain",
+      "title": "Quand utiliser Thalès",
+      "md": "Dès qu'une figure comporte une droite parallèle à un côté du triangle, pense à Thalès. Écris les rapports en gardant la même disposition : segment du petit triangle sur segment du grand triangle.",
+      "more": "La réciproque de Thalès sert à prouver que deux droites sont parallèles."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice de géométrie",
+      "steps": [
+        "Faire la figure et noter les données.",
+        "Repérer l'angle droit (Pythagore) ou les parallèles (Thalès).",
+        "Écrire la relation puis isoler l'inconnue.",
+        "Vérifier avec un ordre de grandeur."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Distance",
+      "statement": "A(1 ; 2) et B(4 ; 6). Calcule AB.",
+      "steps": [
+        "(4 − 1)² + (6 − 2)² = 9 + 16 = 25.",
+        "AB = √25 = 5."
+      ],
+      "result": "AB = 5."
+    },
+    {
+      "type": "example",
+      "title": "Thalès",
+      "statement": "AM = 3, AB = 9, AN = 4. Calcule AC.",
+      "steps": [
+        "AM/AB = AN/AC = 3/9 = 1/3.",
+        "AC = 4 × 3 = 12."
+      ],
+      "result": "AC = 12."
+    },
+    {
+      "type": "example",
+      "title": "Cercle",
+      "statement": "Le point (4 ; −2) est-il sur le cercle de centre (1 ; −2) et de rayon 3 ?",
+      "steps": [
+        "(4 − 1)² + (−2 + 2)² = 9 + 0 = 9 = 3²."
+      ],
+      "result": "Oui, il est sur le cercle."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Triangle rectangle, hypoténuse 13, un côté 5. L'autre côté ?",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "Triplet 5-12-13.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Thalès s'applique quand :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "deux droites sont parallèles"
+          },
+          {
+            "id": "b",
+            "label": "deux droites sont perpendiculaires",
+            "whyWrong": "Ce serait Pythagore."
+          }
+        ],
+        "answer": "a",
+        "hint": "Parallèles.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A(−2 ; 1), B(1 ; 5). Distance AB ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "√(9 + 16).",
+        "steps": [
+          "5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Milieu de A(1 ; 2) et B(4 ; 6) : abscisse ?",
+        "answer": "2.5",
+        "tolerance": 0,
+        "hint": "(1 + 4)/2.",
+        "steps": [
+          "2,5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "AM = 3, AB = 9, AN = 4. AC = ?",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "AC = AN × AB/AM.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Cercle de rayon 7, π = 22/7. Aire ?",
+        "answer": "154",
+        "tolerance": 0,
+        "hint": "π r².",
+        "steps": [
+          "22/7 × 49 = 154."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Cercle de rayon 7, π = 22/7. Périmètre ?",
+        "answer": "44",
+        "tolerance": 0,
+        "hint": "2 π r.",
+        "steps": [
+          "44."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire a² = b² − c² ou prendre un côté pour l'hypoténuse.",
+      "why": "L'hypoténuse est le plus grand côté, en face de l'angle droit. Seule la somme des carrés des deux côtés de l'angle droit égale son carré.",
+      "right": "Repérer d'abord l'angle droit, puis écrire hypoténuse² = somme des carrés."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment calculer une distance dans un repère.",
+      "model": "On calcule la différence des abscisses et celle des ordonnées, on met chacune au carré, on les additionne puis on prend la racine carrée. C'est le théorème de Pythagore appliqué au triangle rectangle formé par les deux points et les projections sur les axes.",
+      "checklist": [
+        "Différences des coordonnées",
+        "Carrés puis somme",
+        "Racine carrée"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un terrain rectangulaire",
+      "situation": "Un terrain rectangulaire de 12 m sur 5 m. On trace une diagonale. Un piquet M est placé à 3 m de A sur [AB] avec AB = 9 m, et le sentier (MN) est parallèle à (BC) avec AN = 4 m.",
+      "tasks": [
+        {
+          "prompt": "Calcule la longueur de la diagonale du terrain.",
+          "points": 2,
+          "hint": "Triplet 5-12-13.",
+          "answer": "13 m."
+        },
+        {
+          "prompt": "Calcule AC sachant que AM/AB = AN/AC.",
+          "points": 3,
+          "hint": "3/9 = 4/AC.",
+          "answer": "AC = 12 m."
+        },
+        {
+          "prompt": "Calcule l'aire du terrain.",
+          "points": 2,
+          "hint": "Longueur × largeur.",
+          "answer": "60 m²."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pythagore : a² = b² + c², hypoténuse en face de l'angle droit.",
+        "Thalès : rapports égaux si (MN) // (BC).",
+        "Distance : racine de la somme des carrés des différences.",
+        "Cercle : (x − a)² + (y − b)² = r².",
+        "Aire πr², périmètre 2πr."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Triplets pythagoriciens",
+          "back": "(3, 4, 5), (5, 12, 13), (8, 15, 17)."
+        },
+        {
+          "front": "Thalès",
+          "back": "AM/AB = AN/AC = MN/BC."
+        },
+        {
+          "front": "Distance AB",
+          "back": "√((xB−xA)² + (yB−yA)²)."
+        },
+        {
+          "front": "Équation du cercle",
+          "back": "(x − a)² + (y − b)² = r²."
+        },
+        {
+          "front": "Aire du disque",
+          "back": "π r²."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Hypoténuse de côtés 3 et 4 ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "Triplet.",
+          "steps": [
+            "5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'hypoténuse est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le côté en face de l'angle droit"
+            },
+            {
+              "id": "b",
+              "label": "le plus petit côté",
+              "whyWrong": "C'est le plus grand."
+            }
+          ],
+          "answer": "a",
+          "hint": "Définition.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A(0 ; 0), B(6 ; 8). AB = ?",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "√(36 + 64).",
+          "steps": [
+            "10."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Cercle de centre (1 ; −2) et de rayon 3 : r² = ?",
+          "answer": "9",
+          "tolerance": 0,
+          "hint": "Carré du rayon.",
+          "steps": [
+            "9."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Triangle de base 10 et de hauteur 6. Aire ?",
+          "answer": "30",
+          "tolerance": 0,
+          "hint": "10 × 6 / 2.",
+          "steps": [
+            "30."
+          ]
+        }
+      ]
+    }
+  ]
+}

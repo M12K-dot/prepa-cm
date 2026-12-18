@@ -1,0 +1,397 @@
+{
+  "slug": "gce-o-amath-coordinate-geometry",
+  "locale": "en",
+  "topicCode": "GO.AMATH.LINES",
+  "title": "Coordinate geometry of the straight line",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Trigonometry and coordinate geometry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Find the gradient, distance and midpoint of a segment",
+    "Write the equation of a straight line",
+    "Use gradients to test for parallel and perpendicular lines"
+  ],
+  "competences": [
+    "Find a line through two points",
+    "Find a perpendicular line through a given point"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.AMATH.GEO.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A surveyor marks two posts on a map grid and must find how far apart they are, where the middle is, and how steep the road between them is. All three come from coordinates."
+    },
+    {
+      "type": "definition",
+      "term": "Gradient",
+      "md": "The gradient m of a line through (x₁, y₁) and (x₂, y₂) is the rise divided by the run: **m = (y₂ − y₁) ÷ (x₂ − x₁)**. A positive gradient rises to the right; a negative gradient falls."
+    },
+    {
+      "type": "formula",
+      "label": "Distance and midpoint",
+      "expr": "d = √[(x₂ − x₁)² + (y₂ − y₁)²];   M = ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+      "md": "The distance formula is Pythagoras' theorem on the coordinate grid."
+    },
+    {
+      "type": "explain",
+      "title": "Equation of a line",
+      "md": "The line with gradient m and y-intercept c is **y = mx + c**. If you know the gradient and one point (x₁, y₁), use **y − y₁ = m(x − x₁)**. Given two points, find the gradient first, then substitute one point. Vertical lines are x = k; horizontal lines are y = k.",
+      "simpler": "Gradient first, then a point."
+    },
+    {
+      "type": "explain",
+      "title": "Parallel and perpendicular lines",
+      "md": "Parallel lines have **equal gradients**: m₁ = m₂. Perpendicular lines have gradients whose **product is −1**: m₁ × m₂ = −1, so the perpendicular gradient is −1/m. For example, a line of gradient 2 is perpendicular to a line of gradient −1/2.",
+      "simpler": "Flip it and change the sign."
+    },
+    {
+      "type": "method",
+      "title": "Line through two points",
+      "steps": [
+        "Compute m = (y₂ − y₁) ÷ (x₂ − x₁).",
+        "Write y − y₁ = m(x − x₁) using one point.",
+        "Expand and rearrange to y = mx + c.",
+        "Check by substituting the other point."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Gradient, distance, midpoint",
+      "statement": "For A(1, 2) and B(4, 6), find the distance AB.",
+      "steps": [
+        "Horizontal change 3, vertical change 4.",
+        "d = √(9 + 16) = √25 = 5."
+      ],
+      "result": "AB = 5 units."
+    },
+    {
+      "type": "example",
+      "title": "Equation of a line",
+      "statement": "Find the equation of the line through (0, 3) with gradient 2.",
+      "steps": [
+        "y-intercept c = 3.",
+        "y = 2x + 3."
+      ],
+      "result": "y = 2x + 3."
+    },
+    {
+      "type": "example",
+      "title": "Perpendicular line",
+      "statement": "Find the equation of the line perpendicular to y = 2x + 1 through (4, 1).",
+      "steps": [
+        "Perpendicular gradient = −1/2.",
+        "y − 1 = −1/2 (x − 4).",
+        "y = −x/2 + 3."
+      ],
+      "result": "y = −½x + 3."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The gradient of the line through (1, 2) and (4, 6) is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "4/3"
+          },
+          {
+            "id": "b",
+            "label": "3/4",
+            "whyWrong": "Rise over run, not run over rise."
+          },
+          {
+            "id": "c",
+            "label": "4",
+            "whyWrong": "Divide by the change in x, which is 3."
+          }
+        ],
+        "answer": "a",
+        "hint": "Rise ÷ run.",
+        "steps": [
+          "(6 − 2) ÷ (4 − 1) = 4/3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: parallel lines have the same gradient.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "They never meet.",
+        "steps": [
+          "m₁ = m₂."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the distance between (−1, −2) and (5, 6).",
+        "answer": "10",
+        "hint": "Differences 6 and 8.",
+        "steps": [
+          "√(36 + 64) = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "The line y = 2x + 3 passes through the point (4, k). Find k.",
+        "answer": "11",
+        "hint": "Substitute x = 4.",
+        "steps": [
+          "y = 8 + 3 = 11."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The perpendicular to gradient 2 has gradient −2.",
+      "why": "Only the sign changes, not the number. You must also invert it, because m₁ × m₂ = −1.",
+      "right": "The perpendicular gradient is −1/2."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Midpoint of (2, 4) and (6, 8) is (4, 4).",
+      "why": "Average x with x and y with y: (2 + 6)/2 = 4 and (4 + 8)/2 = 6.",
+      "right": "Midpoint is (4, 6)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the y-intercept of the line through (1, 5) and (3, 9).",
+        "answer": "3",
+        "hint": "m = 2, then c = y − mx.",
+        "steps": [
+          "m = (9 − 5)/(3 − 1) = 2.",
+          "5 = 2(1) + c, so c = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Line L has equation y = 2x + 1. The line through (4, 1) perpendicular to L meets the y-axis at which y-value?",
+        "answer": "3",
+        "hint": "Perpendicular gradient −1/2.",
+        "steps": [
+          "y − 1 = −1/2 (x − 4).",
+          "At x = 0: y = 1 + 2 = 3."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the product of the gradients of perpendicular lines is −1.",
+      "model": "If one line has gradient m (rise m, run 1), turning it through 90° swaps rise and run and flips the direction, giving a gradient of −1/m. Multiplying m by −1/m always gives −1.",
+      "checklist": [
+        "Rotate 90°",
+        "Swap rise and run",
+        "Product is −1"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Plotting a new road",
+      "situation": "On a town map, a straight road runs from A(0, 2) to B(6, 8).",
+      "tasks": [
+        {
+          "prompt": "(a) Find the gradient of AB.",
+          "answer": "m = (8 − 2)/(6 − 0) = **1**."
+        },
+        {
+          "prompt": "(b) Find the equation of AB.",
+          "answer": "**y = x + 2**."
+        },
+        {
+          "prompt": "(c) A well sits at the midpoint of AB. Find its coordinates.",
+          "answer": "((0 + 6)/2, (2 + 8)/2) = **(3, 5)**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Gradient m = (y₂ − y₁)/(x₂ − x₁).",
+        "Distance = √(Δx² + Δy²).",
+        "Midpoint is the average of the coordinates.",
+        "y = mx + c, or y − y₁ = m(x − x₁).",
+        "Parallel: equal gradients.",
+        "Perpendicular: m₁m₂ = −1."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Gradient formula",
+          "back": "(y₂ − y₁)/(x₂ − x₁)"
+        },
+        {
+          "front": "Line equation",
+          "back": "y = mx + c"
+        },
+        {
+          "front": "Parallel condition",
+          "back": "m₁ = m₂"
+        },
+        {
+          "front": "Perpendicular condition",
+          "back": "m₁ × m₂ = −1"
+        },
+        {
+          "front": "Midpoint",
+          "back": "Average of the x's and of the y's"
+        },
+        {
+          "front": "Distance",
+          "back": "√[(x₂ − x₁)² + (y₂ − y₁)²]"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The midpoint of (2, 4) and (6, 8) is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "(4, 6)"
+            },
+            {
+              "id": "b",
+              "label": "(4, 4)",
+              "whyWrong": "Average y as well."
+            },
+            {
+              "id": "c",
+              "label": "(8, 12)",
+              "whyWrong": "That is the sum, not the average."
+            }
+          ],
+          "answer": "a",
+          "hint": "Average each coordinate.",
+          "steps": [
+            "(4, 6)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the gradient of y = 3x − 7.",
+          "answer": "3",
+          "hint": "Compare with y = mx + c.",
+          "steps": [
+            "m = 3."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A line parallel to y = 5x − 2 has gradient",
+          "choices": [
+            {
+              "id": "a",
+              "label": "5"
+            },
+            {
+              "id": "b",
+              "label": "−5",
+              "whyWrong": "That is not parallel."
+            },
+            {
+              "id": "c",
+              "label": "−1/5",
+              "whyWrong": "That is perpendicular."
+            }
+          ],
+          "answer": "a",
+          "hint": "Equal gradients.",
+          "steps": [
+            "m = 5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the distance from (0, 0) to (9, 12).",
+          "answer": "15",
+          "hint": "Pythagoras.",
+          "steps": [
+            "√(81 + 144) = 15."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Find k so that the line through (0, 1) and (k, 7) has gradient 2.",
+          "answer": "3",
+          "hint": "6/k = 2.",
+          "steps": [
+            "(7 − 1)/(k − 0) = 2.",
+            "k = 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

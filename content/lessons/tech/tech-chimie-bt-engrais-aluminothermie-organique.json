@@ -1,0 +1,297 @@
+{
+  "slug": "tech-chimie-bt-engrais-aluminothermie-organique",
+  "locale": "fr",
+  "topicCode": "CX.CHI.BT_CHIMIE",
+  "title": "Chimie du BT : engrais, aluminothermie, composés organiques",
+  "subject": "CHI",
+  "exams": [
+    "BT"
+  ],
+  "level": "Brevet de technicien (BT)",
+  "series": [
+    "F4",
+    "F3"
+  ],
+  "chapter": "Chimie du BT",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Lire la formule d'un engrais NPK",
+    "Calculer des quantités avec l'aluminothermie",
+    "Calculer des masses molaires de composés organiques"
+  ],
+  "competences": [
+    "Maîtriser : Chimie du BT : engrais, aluminothermie, composés organiques"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.CHI.BT_CHIMIE"
+  ],
+  "sources": [
+    "recon-bt"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Trois applications de la chimie dans l'industrie : les **engrais** (agriculture), l'**aluminothermie** (soudure des rails) et les **composés organiques** (alcools, acides). Dans les trois cas, on calcule avec les **masses molaires**."
+    },
+    {
+      "type": "explain",
+      "title": "Engrais et aluminothermie",
+      "md": "Un engrais **NPK 15-10-5** contient 15 % d'azote, 10 % de phosphore (P₂O₅) et 5 % de potassium (K₂O) en masse. L'**aluminothermie** utilise la réaction **2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe** : très exothermique, elle produit du fer liquide utilisé pour souder les rails. Masses molaires : Al 27, Fe 56, O 16 g/mol."
+    },
+    {
+      "type": "explain",
+      "title": "Composés organiques",
+      "md": "Un **alcool** porte le groupe −OH (éthanol C₂H₅OH, M = 46 g/mol) ; un **acide carboxylique** porte −COOH (acide éthanoïque CH₃COOH, M = 60 g/mol). Avec C = 12, H = 1, O = 16 g/mol. Pour un calcul : n = m/M ; le rapport des coefficients de l'équation donne les quantités des autres espèces."
+    },
+    {
+      "type": "example",
+      "title": "Masse molaire",
+      "statement": "Fe₂O₃ : M = 2 × 56 + 3 × 16.",
+      "steps": [
+        "112 + 48 = 160 g/mol.",
+        "80 g correspondent à n = 80/160."
+      ],
+      "result": "M = 160 g/mol ; 80 g = 0,5 mol."
+    },
+    {
+      "type": "example",
+      "title": "Aluminothermie",
+      "statement": "On fait réagir 0,5 mol de Fe₂O₃ avec de l'aluminium en excès.",
+      "steps": [
+        "1 mol de Fe₂O₃ donne 2 mol de Fe.",
+        "0,5 mol donne 1 mol de Fe."
+      ],
+      "result": "1 mol de fer, soit 56 g."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Masse molaire de Fe₂O₃ (g/mol) :",
+        "answer": "160",
+        "tolerance": 0,
+        "hint": "2 × 56 + 3 × 16.",
+        "steps": [
+          "2 × 56 + 3 × 16. Résultat : 160."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quantité de matière (mol) dans 80 g de Fe₂O₃ :",
+        "answer": "0.5",
+        "tolerance": 0,
+        "hint": "80/160.",
+        "steps": [
+          "80/160. Résultat : 0.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Moles de fer produites à partir de 0,5 mol de Fe₂O₃ :",
+        "answer": "1",
+        "tolerance": 0,
+        "hint": "Coefficient 2/1.",
+        "steps": [
+          "Coefficient 2/1. Résultat : 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Masse (g) de 1 mol de fer :",
+        "answer": "56",
+        "tolerance": 0,
+        "hint": "M(Fe).",
+        "steps": [
+          "M(Fe). Résultat : 56."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Moles d'aluminium nécessaires pour 0,5 mol de Fe₂O₃ :",
+        "answer": "1",
+        "tolerance": 0,
+        "hint": "Coefficient 2/1.",
+        "steps": [
+          "Coefficient 2/1. Résultat : 1."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lire un engrais comme un pourcentage d'azote pur.",
+      "why": "Les nombres N-P-K sont des pourcentages massiques de N, P₂O₅ et K₂O : leur somme est inférieure à 100 %.",
+      "right": "NPK 15-10-5 : 15 kg d'azote par sac de 100 kg."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Soudure de rails",
+      "situation": "Pour une soudure, on utilise 160 g d'oxyde de fer Fe₂O₃ (M = 160 g/mol).",
+      "tasks": [
+        {
+          "prompt": "Quelle quantité de matière de Fe₂O₃ ?",
+          "points": 2,
+          "hint": "m/M.",
+          "answer": "1 mol."
+        },
+        {
+          "prompt": "Quelle masse de fer est obtenue ?",
+          "points": 3,
+          "hint": "2 mol de Fe × 56.",
+          "answer": "112 g."
+        },
+        {
+          "prompt": "Quelle masse d'aluminium est consommée ?",
+          "points": 3,
+          "hint": "2 mol × 27.",
+          "answer": "54 g."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "NPK : N, P₂O₅, K₂O en pourcentages massiques.",
+        "Aluminothermie : 2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe.",
+        "n = m/M.",
+        "Coefficients = rapports de quantités.",
+        "Alcool −OH ; acide −COOH."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "NPK",
+          "back": "Azote, phosphore, potassium."
+        },
+        {
+          "front": "Aluminothermie",
+          "back": "2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe."
+        },
+        {
+          "front": "Alcool",
+          "back": "Groupe −OH."
+        },
+        {
+          "front": "Acide carboxylique",
+          "back": "Groupe −COOH."
+        },
+        {
+          "front": "Quantité de matière",
+          "back": "n = m/M."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Azote (kg) dans 100 kg d'engrais NPK 15-10-5 :",
+          "answer": "15",
+          "tolerance": 0,
+          "hint": "15 %.",
+          "steps": [
+            "15 %. Résultat : 15."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Masse molaire de l'éthanol C₂H₆O (g/mol) :",
+          "answer": "46",
+          "tolerance": 0,
+          "hint": "24 + 6 + 16.",
+          "steps": [
+            "24 + 6 + 16. Résultat : 46."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Masse (g) de 0,5 mol d'éthanol :",
+          "answer": "23",
+          "tolerance": 0,
+          "hint": "0,5 × 46.",
+          "steps": [
+            "0,5 × 46. Résultat : 23."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'aluminothermie sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "souder les rails"
+            },
+            {
+              "id": "b",
+              "label": "fabriquer des engrais",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "purifier l'eau",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Fer liquide très chaud.",
+          "steps": [
+            "La bonne réponse est : souder les rails."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Masse (g) d'aluminium pour 2 mol (M = 27 g/mol) :",
+          "answer": "54",
+          "tolerance": 0,
+          "hint": "2 × 27.",
+          "steps": [
+            "2 × 27. Résultat : 54."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "slug": "bepc-sci-architecture-ordinateur",
+  "locale": "fr",
+  "topicCode": "FS.INFO.ARCHI",
+  "title": "L'architecture d'un ordinateur",
+  "subject": "INFO",
+  "exams": [
+    "CL_4E",
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Informatique (reconstitué, à vérifier)",
+  "order": 30,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Nommer les éléments de l'unité centrale",
+    "Classer les périphériques (entrée, sortie, stockage)",
+    "Convertir les unités de mémoire"
+  ],
+  "competences": [
+    "Choisir le périphérique adapté à un besoin",
+    "Calculer une capacité de stockage"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.INFO.1"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand tu tapes un texte au clavier et qu'il apparaît à l'écran, plusieurs pièces travaillent ensemble. Un ordinateur reçoit des **données**, les **traite**, les **mémorise** et les **affiche**."
+    },
+    {
+      "type": "definition",
+      "term": "Unité centrale",
+      "md": "L'**unité centrale** contient le **processeur** (qui exécute les calculs), la **mémoire vive RAM** (mémoire de travail, effacée à l'extinction), le **disque dur ou SSD** (stockage durable) et la **carte mère** qui relie le tout."
+    },
+    {
+      "type": "definition",
+      "term": "Périphériques",
+      "md": "Un **périphérique d'entrée** envoie des données à l'ordinateur (clavier, souris, scanner, microphone). Un **périphérique de sortie** restitue le résultat (écran, imprimante, haut-parleur). Un écran tactile est à la fois d'entrée et de sortie."
+    },
+    {
+      "type": "explain",
+      "title": "Le trajet de l'information",
+      "md": "**Entrée → traitement → sortie**, avec la **mémoire** au centre. Exemple : tu tapes une lettre (entrée) ; le processeur la traite avec la RAM ; elle s'affiche (sortie) ; tu l'enregistres sur le disque (stockage).",
+      "simpler": "Entrée, traitement, sortie, stockage."
+    },
+    {
+      "type": "explain",
+      "title": "Les unités de mémoire",
+      "md": "L'unité de base est l'**octet** (8 bits). **1 Ko ≈ 1 000 octets ; 1 Mo ≈ 1 000 Ko ; 1 Go ≈ 1 000 Mo ; 1 To ≈ 1 000 Go** (on arrondit à 1 000 dans les exercices). La **RAM** est rapide mais volatile ; le **disque** est plus lent mais conserve les fichiers.",
+      "more": "Le système d'exploitation (Windows, Android, Linux) gère le matériel et les logiciels."
+    },
+    {
+      "type": "method",
+      "title": "Choisir ou classer un élément",
+      "steps": [
+        "Se demander : l'élément envoie, reçoit, traite ou stocke ?",
+        "Entrée = envoie des données ; sortie = affiche ou imprime.",
+        "Pour une capacité, convertir toutes les unités avant de diviser.",
+        "Conclure avec le bon nom."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Classer",
+      "statement": "Classe : clavier, imprimante, scanner, écran.",
+      "steps": [
+        "Entrée : clavier, scanner.",
+        "Sortie : imprimante, écran."
+      ],
+      "result": "Entrée : clavier, scanner ; sortie : imprimante, écran."
+    },
+    {
+      "type": "example",
+      "title": "Capacité",
+      "statement": "Une clé USB de 16 Go : combien de photos de 4 Mo ?",
+      "steps": [
+        "16 Go = 16 000 Mo.",
+        "16 000 / 4 = 4 000."
+      ],
+      "result": "4 000 photos."
+    },
+    {
+      "type": "example",
+      "title": "RAM ou disque ?",
+      "statement": "Où est enregistré un fichier après extinction de l'ordinateur ?",
+      "steps": [
+        "La RAM est effacée ; le disque conserve."
+      ],
+      "result": "Sur le disque dur (ou SSD).",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre mémoire RAM et disque dur.",
+      "why": "La RAM est temporaire ; le disque garde les données.",
+      "right": "RAM : travail en cours ; disque : stockage durable."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir Go en Mo avant de diviser.",
+      "why": "Les unités ne sont pas homogènes.",
+      "right": "Tout convertir dans la même unité."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qui se passe entre le moment où tu tapes une lettre et son affichage.",
+      "model": "Le clavier (entrée) envoie la lettre à l'unité centrale. Le processeur la traite avec la RAM. Le résultat est envoyé à l'écran (sortie). Pour la garder, on l'enregistre sur le disque dur.",
+      "checklist": [
+        "Entrée",
+        "Processeur/RAM",
+        "Sortie et stockage"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Équiper un cybercafé",
+      "situation": "Un cybercafé achète un disque de **500 Go** pour sauvegarder des photos de **5 Mo**.",
+      "tasks": [
+        {
+          "prompt": "Convertis 500 Go en Mo.",
+          "points": 2,
+          "answer": "**500 000 Mo**."
+        },
+        {
+          "prompt": "Combien de photos peut-on stocker ?",
+          "points": 2,
+          "answer": "500 000 / 5 = **100 000 photos**."
+        },
+        {
+          "prompt": "Cite deux périphériques de sortie utiles au cybercafé.",
+          "points": 2,
+          "answer": "Écran, imprimante (ou haut-parleurs)."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel élément exécute les calculs ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le processeur"
+          },
+          {
+            "id": "b",
+            "label": "Le clavier"
+          },
+          {
+            "id": "c",
+            "label": "L'écran"
+          }
+        ],
+        "answer": "a",
+        "hint": "Cerveau.",
+        "steps": [
+          "Le processeur."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convertis 2 Go en Mo.",
+        "answer": "2000",
+        "hint": "1 Go = 1 000 Mo.",
+        "steps": [
+          "2 000 Mo."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Clé de 8 Go, fichiers de 2 Mo : combien ?",
+        "answer": "4000",
+        "hint": "8 000 / 2.",
+        "steps": [
+          "4 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Disque de 1 To, vidéos de 500 Mo : combien ?",
+        "answer": "2000",
+        "hint": "1 To = 1 000 000 Mo.",
+        "steps": [
+          "1 000 000 / 500 = 2 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la RAM conserve les données après extinction.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Volatile.",
+        "steps": [
+          "Elle est effacée."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Unité centrale : processeur, RAM, disque, carte mère.",
+        "Entrée → traitement → sortie, plus le stockage.",
+        "Périphériques d'entrée : clavier, souris ; de sortie : écran, imprimante.",
+        "1 Go ≈ 1 000 Mo ; 1 Mo ≈ 1 000 Ko.",
+        "RAM volatile ; disque durable."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rôle du processeur ?",
+          "back": "Exécuter les calculs."
+        },
+        {
+          "front": "RAM ?",
+          "back": "Mémoire de travail, volatile."
+        },
+        {
+          "front": "Exemple de périphérique de sortie ?",
+          "back": "Écran, imprimante."
+        },
+        {
+          "front": "1 Go ≈ ?",
+          "back": "1 000 Mo."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La souris est un périphérique :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "d'entrée"
+            },
+            {
+              "id": "b",
+              "label": "de sortie"
+            },
+            {
+              "id": "c",
+              "label": "de stockage"
+            }
+          ],
+          "answer": "a",
+          "hint": "Elle envoie.",
+          "steps": [
+            "D'entrée."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "3 Go en Mo ?",
+          "answer": "3000",
+          "hint": "×1 000.",
+          "steps": [
+            "3 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Disque 100 Go, fichiers 20 Mo : combien ?",
+          "answer": "5000",
+          "hint": "100 000/20.",
+          "steps": [
+            "5 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les périphériques de sortie.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Écran"
+            },
+            {
+              "id": "b",
+              "label": "Imprimante"
+            },
+            {
+              "id": "c",
+              "label": "Clavier"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Restituent.",
+          "steps": [
+            "Le clavier est une entrée."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : 1 octet = 8 bits.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Octet.",
+          "steps": [
+            "Oui."
+          ]
+        }
+      ]
+    }
+  ]
+}

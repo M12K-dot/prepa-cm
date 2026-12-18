@@ -1,0 +1,438 @@
+{
+  "slug": "lower6-phy-emf-internal-resistance",
+  "locale": "en",
+  "topicCode": "GA.PHY.CIRCUITS",
+  "title": "Electromotive force and internal resistance",
+  "subject": "PHY",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Current electricity",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define electromotive force and distinguish it from terminal potential difference",
+    "Use E = V + Ir and I = E / (R + r) to analyse a circuit",
+    "Find E and r from experimental readings or a V–I graph, and state the condition for maximum power transfer"
+  ],
+  "competences": [
+    "Interpret the gradient and intercept of a V–I graph for a source",
+    "Set up and solve two simultaneous equations from two sets of readings"
+  ],
+  "prerequisites": [
+    "GA.PHY.DIMENSIONS"
+  ],
+  "syllabusRefs": [
+    "L6.PHY.ELE.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level",
+    "lower6-kamerpower-physics-780"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A taxi driver in Douala switches on his headlights, then turns the starter motor: the headlights suddenly dim. The battery has not changed, so why does the voltage at its terminals drop? Because the battery itself has a resistance, the **internal resistance**, and a large current wastes voltage inside it.\n\nThis lesson explains electromotive force, internal resistance and how to measure them."
+    },
+    {
+      "type": "definition",
+      "term": "Electromotive force (e.m.f.)",
+      "md": "The **e.m.f.** E of a source is the energy converted from other forms (chemical, mechanical…) into electrical energy **per unit charge** passing through the source. Unit: volt (1 V = 1 J C⁻¹).\n\nThe **terminal potential difference** V is the energy per unit charge delivered to the external circuit."
+    },
+    {
+      "type": "lab",
+      "title": "Terminal voltage V = E - I·r",
+      "md": "A real cell has an emf E and an internal resistance r. The terminal voltage drops as the current I rises.",
+      "params": [
+        {
+          "name": "emf",
+          "label": "emf E (V)",
+          "min": 1,
+          "max": 12,
+          "step": 0.5,
+          "value": 9
+        },
+        {
+          "name": "r",
+          "label": "internal resistance r (Ω)",
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "value": 0.5
+        },
+        {
+          "name": "I",
+          "label": "current I (A)",
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 5,
+        "yMin": 0,
+        "yMax": 12,
+        "xLabel": "I (A)",
+        "yLabel": "V (V)",
+        "curves": [
+          {
+            "expr": "emf-x*r",
+            "label": "V = E - I·r"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "terminal V = E - I·r",
+          "expr": "emf-I*r",
+          "unit": "V",
+          "digits": 2
+        }
+      ],
+      "caption": "At I = 0, V equals the emf; the slope of the line is -r."
+    },
+    {
+      "type": "explain",
+      "title": "Where do the lost volts go?",
+      "md": "A real source behaves like an ideal e.m.f. E in series with a small resistance r. When a current I flows, part of the energy is dissipated inside the source as heat. The p.d. across r is called the **lost volts**, Ir.\n\nEnergy conservation per unit charge gives: E = V + Ir. With an external resistance R, V = IR, so E = I(R + r).",
+      "simpler": "The battery makes E volts, but it must spend Ir volts pushing the current through itself. What is left, V, reaches the lamp.",
+      "more": "When no current flows (open circuit), Ir = 0 and V = E. That is why a high-resistance voltmeter connected alone across a cell reads almost exactly its e.m.f."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Circuit with a source of internal resistance",
+      "md": "For a source of e.m.f. E and internal resistance r connected to an external resistance R:\n\n- I = E / (R + r)\n- V = E − Ir = IR\n- Power delivered to R: P = I²R"
+    },
+    {
+      "type": "formula",
+      "label": "Terminal p.d.",
+      "expr": "V = E − I r",
+      "md": "A graph of V against I is a straight line with intercept E on the V-axis and gradient −r."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'><line x1='40' y1='150' x2='225' y2='150' stroke='#475569'/><line x1='40' y1='160' x2='40' y2='15' stroke='#475569'/><text x='215' y='168' font-size='12' fill='#0f172a'>I</text><text x='26' y='22' font-size='12' fill='#0f172a'>V</text><line x1='40' y1='40' x2='200' y2='130' stroke='#047857' stroke-width='2.5'/><circle cx='40' cy='40' r='4' fill='#d97706'/><text x='12' y='44' font-size='12' fill='#d97706'>E</text><line x1='90' y1='68' x2='150' y2='68' stroke='#94a3b8' stroke-dasharray='4 3'/><line x1='150' y1='68' x2='150' y2='102' stroke='#94a3b8' stroke-dasharray='4 3'/><text x='155' y='90' font-size='12' fill='#0f172a'>gradient = −r</text></svg>",
+      "alt": "Straight line graph of terminal p.d. V against current I, falling from the intercept E on the V-axis, with gradient −r.",
+      "caption": "V–I graph for a source: intercept E, gradient −r."
+    },
+    {
+      "type": "explain",
+      "title": "Maximum power transfer",
+      "md": "The power delivered to the load is P = I²R = E²R / (R + r)². It is small when R is very small (little voltage across R) and when R is very large (little current). It is **maximum when R = r**, and then P_max = E² / (4r).\n\nAt maximum power the efficiency R / (R + r) is only 50 %: half the energy is wasted inside the source.",
+      "simpler": "To get the most power out of a source, the load must match its internal resistance.",
+      "more": "Power stations do not work at maximum power transfer: they keep r much smaller than R so that the efficiency is high."
+    },
+    {
+      "type": "method",
+      "title": "Finding E and r from two readings",
+      "steps": [
+        "Write E = V₁ + I₁r for the first reading.",
+        "Write E = V₂ + I₂r for the second reading.",
+        "Subtract to find r, then substitute back to find E.",
+        "Check that r is positive and small compared with the loads."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "The taxi battery",
+      "statement": "A battery of e.m.f. 12 V and internal resistance 0.5 Ω is connected to a lamp of resistance 5.5 Ω. Find the current, the terminal p.d. and the lost volts.",
+      "steps": [
+        "I = E / (R + r) = 12 / (5.5 + 0.5) = 12 / 6 = 2 A.",
+        "V = IR = 2 × 5.5 = 11 V.",
+        "Lost volts = Ir = 2 × 0.5 = 1 V. Check: 11 + 1 = 12 V."
+      ],
+      "result": "I = 2 A, V = 11 V, lost volts = 1 V."
+    },
+    {
+      "type": "example",
+      "title": "Two sets of readings",
+      "statement": "A student in Bamenda reads V = 8.5 V when I = 1.0 A, and V = 7.5 V when I = 3.0 A. Find E and r.",
+      "steps": [
+        "E = 8.5 + 1.0r and E = 7.5 + 3.0r.",
+        "Subtract: 0 = 1.0 − 2.0r, so r = 0.5 Ω.",
+        "E = 8.5 + 0.5 = 9.0 V."
+      ],
+      "result": "E = 9.0 V and r = 0.5 Ω."
+    },
+    {
+      "type": "example",
+      "title": "Maximum power",
+      "statement": "A source has E = 6 V and r = 2 Ω. Find the maximum power it can deliver to a load.",
+      "steps": [
+        "Maximum power when R = r = 2 Ω.",
+        "I = 6 / (2 + 2) = 1.5 A.",
+        "P = I²R = 1.5² × 2 = 4.5 W. Check: E² / (4r) = 36 / 8 = 4.5 W."
+      ],
+      "result": "P_max = 4.5 W, with R = 2 Ω.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which statement defines the e.m.f. of a source?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The force that pushes electrons round the circuit",
+            "whyWrong": "Despite its name, e.m.f. is not a force; it is measured in volts."
+          },
+          {
+            "id": "b",
+            "label": "The energy converted into electrical energy per unit charge passing through the source"
+          },
+          {
+            "id": "c",
+            "label": "The p.d. across the external resistor",
+            "whyWrong": "That is the terminal p.d. V, which is less than E when a current flows."
+          }
+        ],
+        "answer": "b",
+        "hint": "1 V = 1 J C⁻¹.",
+        "steps": [
+          "E is energy converted per coulomb inside the source, from other forms into electrical energy."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: when no current flows, the terminal p.d. of a cell equals its e.m.f.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Use V = E − Ir with I = 0.",
+        "steps": [
+          "If I = 0, the lost volts Ir = 0, so V = E."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A cell of e.m.f. 9 V and internal resistance 1 Ω is connected to an 8 Ω resistor. Find the terminal p.d. in volts.",
+        "answer": "8",
+        "hint": "Find I first.",
+        "steps": [
+          "I = 9 / (8 + 1) = 1 A.",
+          "V = IR = 1 × 8 = 8 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A torch cell has e.m.f. 1.5 V and internal resistance 0.6 Ω. It supplies a current of 0.5 A. Find the terminal p.d. in volts.",
+        "answer": "1.2",
+        "hint": "V = E − Ir.",
+        "steps": [
+          "Ir = 0.5 × 0.6 = 0.3 V.",
+          "V = 1.5 − 0.3 = 1.2 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "With a 4 Ω resistor, a battery gives a current of 0.50 A. With a 9 Ω resistor, it gives 0.25 A. Find the internal resistance r in ohms.",
+        "answer": "1",
+        "hint": "E = I(R + r) for both readings; the e.m.f. is the same.",
+        "steps": [
+          "0.50(4 + r) = 0.25(9 + r).",
+          "2 + 0.5r = 2.25 + 0.25r.",
+          "0.25r = 0.25, so r = 1 Ω (and E = 2.5 V)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A battery has e.m.f. 12 V and internal resistance 3 Ω. What is the maximum power, in watts, it can deliver to an external resistor?",
+        "answer": "12",
+        "hint": "P_max = E² / (4r), when R = r.",
+        "steps": [
+          "R = 3 Ω, I = 12 / 6 = 2 A.",
+          "P = 2² × 3 = 12 W = 144 / 12 ✓."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using I = E / R and ignoring r.",
+      "why": "The current flows through the source as well as the load, so the total resistance is R + r. Ignoring r overestimates the current.",
+      "right": "I = E / (R + r)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Reading the gradient of the V–I graph as +r, or the intercept on the I-axis as E.",
+      "why": "V decreases as I increases, so the gradient is −r. E is where the line meets the V-axis (I = 0).",
+      "right": "Intercept on the V-axis = E ; gradient = −r."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "E is the energy converted into electrical energy per unit charge; V is the energy delivered per unit charge to the external circuit.",
+        "E = V + Ir and I = E / (R + r).",
+        "The lost volts Ir increase with the current.",
+        "V–I graph: intercept E, gradient −r.",
+        "Maximum power when R = r: P_max = E² / (4r), efficiency 50 %."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Definition of e.m.f.",
+          "back": "Energy converted from other forms into electrical energy per unit charge passing through the source."
+        },
+        {
+          "front": "Relation between E, V, I and r",
+          "back": "E = V + Ir"
+        },
+        {
+          "front": "Current with internal resistance",
+          "back": "I = E / (R + r)"
+        },
+        {
+          "front": "Lost volts",
+          "back": "Ir, the p.d. across the internal resistance"
+        },
+        {
+          "front": "Condition for maximum power transfer",
+          "back": "R = r ; then P_max = E² / (4r)"
+        },
+        {
+          "front": "V–I graph of a source",
+          "back": "Straight line: intercept E, gradient −r"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "What is the SI unit of e.m.f.?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Newton",
+              "whyWrong": "E.m.f. is energy per charge, not a force."
+            },
+            {
+              "id": "b",
+              "label": "Volt"
+            },
+            {
+              "id": "c",
+              "label": "Ohm",
+              "whyWrong": "The ohm is the unit of resistance."
+            }
+          ],
+          "answer": "b",
+          "hint": "J C⁻¹.",
+          "steps": [
+            "E.m.f. is measured in volts (1 V = 1 J C⁻¹)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A source of e.m.f. 6 V and internal resistance 0.5 Ω delivers 2 A. Find the terminal p.d. in volts.",
+          "answer": "5",
+          "hint": "V = E − Ir.",
+          "steps": [
+            "V = 6 − 2 × 0.5 = 5 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A V–I graph for a battery meets the V-axis at 4.5 V and passes through (I = 0.5 A, V = 3.5 V). Find r in ohms.",
+          "answer": "2",
+          "hint": "Gradient = −r.",
+          "steps": [
+            "Gradient = (3.5 − 4.5) / (0.5 − 0) = −2 V A⁻¹.",
+            "r = 2 Ω."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: when a source delivers maximum power to its load, its efficiency is 50 %.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Efficiency = R / (R + r) with R = r.",
+          "steps": [
+            "R = r gives R / (R + r) = r / 2r = 0.5 = 50 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Two identical cells, each of e.m.f. 1.5 V and internal resistance 0.5 Ω, are connected in series to a 2.0 Ω resistor. Find the power dissipated in the resistor, in watts.",
+          "answer": "2",
+          "hint": "In series, the e.m.f.s add and the internal resistances add.",
+          "steps": [
+            "Total E = 3.0 V, total r = 1.0 Ω.",
+            "I = 3.0 / (2.0 + 1.0) = 1.0 A.",
+            "P = I²R = 1.0² × 2.0 = 2.0 W."
+          ]
+        }
+      ]
+    }
+  ]
+}

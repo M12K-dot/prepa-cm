@@ -1,0 +1,301 @@
+{
+  "slug": "tech-interets-simples-et-composes-comparaison",
+  "locale": "fr",
+  "topicCode": "TE.MATH.INTERETS",
+  "title": "Intérêts simples et composés",
+  "subject": "MATH",
+  "exams": [
+    "BAC_TECH",
+    "CL_TLE",
+    "BT",
+    "BTS",
+    "HND"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "F4",
+    "G1",
+    "BT"
+  ],
+  "chapter": "Maths : intérêts",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer valeur acquise simple et composée",
+    "Comparer les deux placements",
+    "Trouver un capital ou une durée"
+  ],
+  "competences": [
+    "Maîtriser : Intérêts simples et composés"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.INTERETS"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Deux banques proposent 8 % : l'une en intérêts **simples**, l'autre en intérêts **composés**. Après quelques années, le résultat est très différent."
+    },
+    {
+      "type": "explain",
+      "title": "Simples et composés",
+      "md": "**Intérêts simples** : I = C × t × n ; valeur acquise **A = C(1 + t n)**. **Intérêts composés** : **A = C(1 + t)ⁿ**. Exemple : C = 500 000 F, 8 %, 3 ans. Simples : I = 120 000 ; A = 620 000. Composés : 1,08³ = 1,259712 ; A = 629 856 F ; intérêts = 129 856 F. Les composés rapportent plus, car les intérêts produisent à leur tour des intérêts."
+    },
+    {
+      "type": "explain",
+      "title": "Capital et durée",
+      "md": "Pour retrouver un capital : **C = A/(1 + t n)** (simples) ou **C = A × (1 + t)⁻ⁿ** (composés). Pour doubler un capital à intérêts simples de 10 % : 1 + 0,1 n = 2, donc n = 10 ans. À intérêts composés de 10 % : 1,1ⁿ = 2 donne n ≈ 7,3 ans. Les périodes doivent être cohérentes avec le taux (taux annuel, durée en années)."
+    },
+    {
+      "type": "example",
+      "title": "Comparaison",
+      "statement": "500 000 F à 8 % pendant 3 ans.",
+      "steps": [
+        "Simples : 500 000 × (1 + 0,24).",
+        "Composés : 500 000 × 1,259712."
+      ],
+      "result": "Simples 620 000 F ; composés 629 856 F."
+    },
+    {
+      "type": "example",
+      "title": "Capital initial",
+      "statement": "On veut 220 500 F dans 2 ans à 5 % composés.",
+      "steps": [
+        "C = 220 500 / 1,1025."
+      ],
+      "result": "C = 200 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Intérêt simple (F) : 500 000 F, 8 %, 3 ans.",
+        "answer": "120000",
+        "tolerance": 0,
+        "hint": "C × t × n.",
+        "steps": [
+          "C × t × n. Résultat : 120000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Valeur acquise simple (F) :",
+        "answer": "620000",
+        "tolerance": 0,
+        "hint": "500 000 + 120 000.",
+        "steps": [
+          "500 000 + 120 000. Résultat : 620000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "1,08³ (valeur approchée) :",
+        "answer": "1.259712",
+        "tolerance": 0.001,
+        "hint": "1,08 × 1,08 × 1,08.",
+        "steps": [
+          "1,08 × 1,08 × 1,08. Résultat : 1.259712."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Valeur acquise composée (F) : 500 000 à 8 % sur 3 ans.",
+        "answer": "629856",
+        "tolerance": 0.001,
+        "hint": "× 1,259712.",
+        "steps": [
+          "× 1,259712. Résultat : 629856."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Intérêts composés (F) : 629 856 − 500 000.",
+        "answer": "129856",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 129856."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer la formule simple à un placement composé.",
+      "why": "Pour n ≥ 2, les deux formules donnent des résultats différents.",
+      "right": "Lire l'énoncé : simple ou composé."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Deux placements",
+      "situation": "Awa place 400 000 F à 6 % à intérêts simples pendant 4 ans ; Brice place 400 000 F à 6 % à intérêts composés pendant 4 ans (1,06⁴ ≈ 1,262477).",
+      "tasks": [
+        {
+          "prompt": "Calcule la valeur acquise d'Awa.",
+          "points": 2,
+          "hint": "400 000 × (1 + 0,24).",
+          "answer": "496 000 F."
+        },
+        {
+          "prompt": "Calcule celle de Brice.",
+          "points": 2,
+          "hint": "400 000 × 1,262477.",
+          "answer": "≈ 504 991 F."
+        },
+        {
+          "prompt": "Qui a gagné le plus ?",
+          "points": 1,
+          "hint": "Compare.",
+          "answer": "Brice, d'environ 8 991 F de plus."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Simples : linéaire.",
+        "Composés : exponentiel.",
+        "Retrouver le capital.",
+        "Cohérence taux et durée.",
+        "Lire l'énoncé."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Simples",
+          "back": "A = C(1 + t n)."
+        },
+        {
+          "front": "Composés",
+          "back": "A = C(1 + t)ⁿ."
+        },
+        {
+          "front": "Capital composé",
+          "back": "C = A(1 + t)⁻ⁿ."
+        },
+        {
+          "front": "Composé > simple",
+          "back": "Dès n ≥ 2."
+        },
+        {
+          "front": "Unités",
+          "back": "Taux annuel, durée en années."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Capital (F) : 220 500 F dans 2 ans à 5 % composés.",
+          "answer": "200000",
+          "tolerance": 0,
+          "hint": "220 500/1,1025.",
+          "steps": [
+            "220 500/1,1025. Résultat : 200000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Durée (ans) pour doubler à 10 % simples :",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "0,1 n = 1.",
+          "steps": [
+            "0,1 n = 1. Résultat : 10."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "1,05² :",
+          "answer": "1.1025",
+          "tolerance": 0.001,
+          "hint": "Carré.",
+          "steps": [
+            "Carré. Résultat : 1.1025."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "À durée et taux égaux (n ≥ 2), les intérêts composés sont :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "plus élevés"
+            },
+            {
+              "id": "b",
+              "label": "plus faibles",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "égaux",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Intérêts sur intérêts.",
+          "steps": [
+            "La bonne réponse est : plus élevés."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Valeur acquise (F) : 100 000 F, 10 % composés, 2 ans.",
+          "answer": "121000",
+          "tolerance": 0,
+          "hint": "× 1,21.",
+          "steps": [
+            "× 1,21. Résultat : 121000."
+          ]
+        }
+      ]
+    }
+  ]
+}

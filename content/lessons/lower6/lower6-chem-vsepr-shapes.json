@@ -1,0 +1,467 @@
+{
+  "slug": "lower6-chem-vsepr-shapes",
+  "locale": "en",
+  "topicCode": "GA.CHI.SHAPES",
+  "title": "Shapes of molecules: the VSEPR theory",
+  "subject": "CHI",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Chemical bonding",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Count the bonding pairs and lone pairs around the central atom of a molecule or ion",
+    "Predict the shape and bond angles of molecules and ions with up to six electron pairs",
+    "Use the shape of a molecule to decide whether it is polar"
+  ],
+  "competences": [
+    "Explain differences in bond angles using the order of repulsion lone pair–lone pair > lone pair–bond pair > bond pair–bond pair",
+    "Name shapes correctly: linear, trigonal planar, tetrahedral, trigonal pyramidal, bent, trigonal bipyramidal, octahedral"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "L6.CHI.BON.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Salt from the sea at Limbe dissolves easily in water, but not in petrol. Part of the explanation is the **shape** of the water molecule: it is bent, not straight, so it is polar.\n\nHow can you predict the shape of a molecule you have never seen? The **valence shell electron pair repulsion (VSEPR)** theory does it with a simple idea: electron pairs repel each other and get as far apart as possible."
+    },
+    {
+      "type": "definition",
+      "term": "VSEPR theory",
+      "md": "The electron pairs in the valence shell of the central atom (bonding pairs and lone pairs) **repel one another** and arrange themselves as far apart as possible, to minimise repulsion. The shape of the molecule is described by the positions of the **atoms** only."
+    },
+    {
+      "type": "explain",
+      "title": "Counting electron pairs",
+      "md": "For a central atom bonded by single bonds to H or halogen atoms:\n\n1. Take the number of valence electrons of the central atom.\n2. Add one electron for each atom bonded to it.\n3. Add one electron per negative charge, subtract one per positive charge.\n4. Divide by 2: this is the number of electron pairs.\n5. Lone pairs = total pairs − number of bonded atoms.\n\nA **double or triple bond counts as one region** of electron density, like a single bond, when deciding the shape.",
+      "simpler": "Count how many groups of electrons surround the central atom, then spread them out as evenly as possible in 3D.",
+      "more": "For CO₂, carbon has two double bonds and no lone pair: two regions of electron density, so the molecule is linear (180°)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Basic shapes (no lone pairs)",
+      "md": "- 2 pairs: **linear**, 180° (BeCl₂)\n- 3 pairs: **trigonal planar**, 120° (BF₃)\n- 4 pairs: **tetrahedral**, 109.5° (CH₄)\n- 5 pairs: **trigonal bipyramidal**, 90° and 120° (PCl₅)\n- 6 pairs: **octahedral**, 90° (SF₆)"
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Effect of lone pairs",
+      "md": "Lone pairs are closer to the central nucleus and repel more strongly than bonding pairs:\n\n- lone pair–lone pair > lone pair–bond pair > bond pair–bond pair\n\nEach lone pair squeezes the bond angle by about 2.5°: NH₃ (3 bonding + 1 lone pair) is **trigonal pyramidal**, 107°; H₂O (2 bonding + 2 lone pairs) is **bent** (V-shaped), 104.5°."
+    },
+    {
+      "type": "formula",
+      "label": "Number of electron pairs around the central atom",
+      "expr": "pairs = (valence electrons of central atom + number of bonded atoms − charge) / 2"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 330 150'><g stroke='#0f172a' stroke-width='2'><line x1='55' y1='70' x2='55' y2='20'/><line x1='55' y1='70' x2='20' y2='100'/><line x1='55' y1='70' x2='90' y2='100'/><line x1='55' y1='70' x2='62' y2='110' stroke-dasharray='4 3'/><line x1='165' y1='70' x2='130' y2='100'/><line x1='165' y1='70' x2='200' y2='100'/><line x1='165' y1='70' x2='172' y2='110' stroke-dasharray='4 3'/><line x1='275' y1='70' x2='245' y2='105'/><line x1='275' y1='70' x2='305' y2='105'/></g><circle cx='55' cy='70' r='9' fill='#475569'/><circle cx='165' cy='70' r='9' fill='#2563eb'/><circle cx='275' cy='70' r='9' fill='#dc2626'/><ellipse cx='165' cy='42' rx='7' ry='13' fill='#fde68a' stroke='#b45309'/><ellipse cx='262' cy='44' rx='6' ry='12' fill='#fde68a' stroke='#b45309' transform='rotate(-25 262 44)'/><ellipse cx='288' cy='44' rx='6' ry='12' fill='#fde68a' stroke='#b45309' transform='rotate(25 288 44)'/><text x='30' y='140' font-size='12' fill='#0f172a'>CH₄ 109.5°</text><text x='140' y='140' font-size='12' fill='#0f172a'>NH₃ 107°</text><text x='245' y='140' font-size='12' fill='#0f172a'>H₂O 104.5°</text></svg>",
+      "alt": "Three sketches: methane with four bonds (tetrahedral, 109.5°), ammonia with three bonds and one yellow lone pair (pyramidal, 107°), water with two bonds and two yellow lone pairs (bent, 104.5°).",
+      "caption": "Four electron pairs in each case; each lone pair (yellow) closes the bond angle a little more."
+    },
+    {
+      "type": "method",
+      "title": "Predicting a shape",
+      "steps": [
+        "Identify the central atom and count its valence electrons.",
+        "Add the electrons from the bonded atoms and adjust for the charge.",
+        "Find the number of pairs, then the number of lone pairs.",
+        "Choose the arrangement of the pairs (linear, trigonal planar, tetrahedral…).",
+        "Name the shape from the positions of the atoms only and give the bond angle."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Ammonia, NH₃",
+      "statement": "Predict the shape and bond angle of NH₃.",
+      "steps": [
+        "N has 5 valence electrons; 3 H atoms add 3: total 8 electrons, so 4 pairs.",
+        "3 bonded atoms, so 4 − 3 = 1 lone pair.",
+        "The 4 pairs are arranged tetrahedrally; the atoms form a pyramid.",
+        "The lone pair repels more, so the angle is less than 109.5°."
+      ],
+      "result": "Trigonal pyramidal, H–N–H ≈ 107°."
+    },
+    {
+      "type": "example",
+      "title": "Sulfur hexafluoride, SF₆",
+      "statement": "Predict the shape and bond angle of SF₆.",
+      "steps": [
+        "S has 6 valence electrons; 6 F atoms add 6: total 12, so 6 pairs.",
+        "6 bonded atoms, so no lone pair.",
+        "Six pairs point to the corners of an octahedron."
+      ],
+      "result": "Octahedral, F–S–F = 90°."
+    },
+    {
+      "type": "example",
+      "title": "The ammonium ion, NH₄⁺",
+      "statement": "Predict the shape and bond angle of NH₄⁺.",
+      "steps": [
+        "N: 5 electrons; 4 H add 4; positive charge removes 1: 8 electrons, 4 pairs.",
+        "4 bonded atoms, so no lone pair."
+      ],
+      "result": "Tetrahedral, 109.5°.",
+      "extra": true
+    },
+    {
+      "type": "explain",
+      "title": "Shape and polarity",
+      "md": "A molecule with polar bonds is **non-polar** if its shape is symmetrical, because the bond dipoles cancel. CO₂ (linear), BF₃ (trigonal planar) and CCl₄ (tetrahedral) are non-polar.\n\nIf the shape is not symmetrical, the dipoles do not cancel and the molecule is **polar**: H₂O (bent) and NH₃ (pyramidal) are polar.",
+      "simpler": "Polar bonds pulling equally in opposite directions cancel out, like a tug of war with equal teams.",
+      "more": "This is why water dissolves ionic salts: its partial negative oxygen end attracts cations and its partial positive hydrogen ends attract anions."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "According to VSEPR theory, why do electron pairs take particular positions around the central atom?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "They attract each other strongly",
+            "whyWrong": "Electron pairs are negatively charged: they repel each other."
+          },
+          {
+            "id": "b",
+            "label": "They get as far apart as possible to minimise repulsion"
+          },
+          {
+            "id": "c",
+            "label": "They always lie in one plane",
+            "whyWrong": "Most arrangements are three-dimensional, such as the tetrahedron."
+          }
+        ],
+        "answer": "b",
+        "hint": "Like charges repel.",
+        "steps": [
+          "Electron pairs repel and spread out to minimise repulsion."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: in VSEPR theory, a double bond counts as one region of electron density.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Think of CO₂.",
+        "steps": [
+          "Both pairs of a double bond point in the same direction.",
+          "CO₂ has two regions and is linear."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each molecule with its shape.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "CH₄"
+            },
+            {
+              "id": "2",
+              "label": "BF₃"
+            },
+            {
+              "id": "3",
+              "label": "SF₆"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "Octahedral"
+            },
+            {
+              "id": "b",
+              "label": "Tetrahedral"
+            },
+            {
+              "id": "c",
+              "label": "Trigonal planar"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+        "hint": "Count the electron pairs: 4, 3 and 6.",
+        "steps": [
+          "CH₄: 4 pairs, no lone pair → tetrahedral.",
+          "BF₃: (3 + 3)/2 = 3 pairs → trigonal planar.",
+          "SF₆: 6 pairs → octahedral."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "What is the H–C–H bond angle in methane, in degrees?",
+        "answer": "109.5",
+        "hint": "Four bonding pairs, no lone pair.",
+        "steps": [
+          "Four pairs give a regular tetrahedron: 109.5°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Phosphorus is in the same group as nitrogen. What is the shape of PH₃?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Trigonal planar",
+            "whyWrong": "P has a lone pair, so there are 4 pairs, not 3."
+          },
+          {
+            "id": "b",
+            "label": "Trigonal pyramidal"
+          },
+          {
+            "id": "c",
+            "label": "Tetrahedral",
+            "whyWrong": "The pairs are arranged tetrahedrally, but the shape names only the atoms: 3 atoms around P form a pyramid."
+          }
+        ],
+        "answer": "b",
+        "hint": "P has 5 valence electrons, like N.",
+        "steps": [
+          "5 + 3 = 8 electrons, 4 pairs.",
+          "3 bonding pairs and 1 lone pair: trigonal pyramidal, like NH₃."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Xenon has 8 valence electrons. How many lone pairs are there on Xe in XeF₄?",
+        "answer": "2",
+        "hint": "Total pairs = (8 + 4) / 2.",
+        "steps": [
+          "(8 + 4) / 2 = 6 pairs.",
+          "4 bonded atoms, so 6 − 4 = 2 lone pairs.",
+          "The lone pairs sit opposite each other: XeF₄ is square planar."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Describing water as tetrahedral because it has four electron pairs.",
+      "why": "The arrangement of the pairs is tetrahedral, but the shape is named from the positions of the atoms only. Two atoms around O with two lone pairs give a bent molecule.",
+      "right": "H₂O is bent (V-shaped), with a bond angle of 104.5°."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Deciding that CO₂ is polar because the C=O bonds are polar.",
+      "why": "The molecule is linear: the two bond dipoles are equal and opposite, so they cancel.",
+      "right": "CO₂ has polar bonds but is a non-polar molecule."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Electron pairs around the central atom repel and get as far apart as possible.",
+        "2, 3, 4, 5, 6 pairs: linear, trigonal planar, tetrahedral, trigonal bipyramidal, octahedral.",
+        "Repulsion: lone pair–lone pair > lone pair–bond pair > bond pair–bond pair.",
+        "NH₃ is trigonal pyramidal (107°); H₂O is bent (104.5°).",
+        "Symmetrical molecules with polar bonds can be non-polar."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Shape and angle for 2 bonding pairs",
+          "back": "Linear, 180°"
+        },
+        {
+          "front": "Shape and angle for 3 bonding pairs",
+          "back": "Trigonal planar, 120°"
+        },
+        {
+          "front": "Shape and angle for 4 bonding pairs",
+          "back": "Tetrahedral, 109.5°"
+        },
+        {
+          "front": "3 bonding pairs + 1 lone pair",
+          "back": "Trigonal pyramidal, about 107°"
+        },
+        {
+          "front": "2 bonding pairs + 2 lone pairs",
+          "back": "Bent (V-shaped), about 104.5°"
+        },
+        {
+          "front": "Order of repulsion",
+          "back": "lp–lp > lp–bp > bp–bp"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "BeCl₂ has two bonding pairs and no lone pair on Be. What is the Cl–Be–Cl bond angle, in degrees?",
+          "answer": "180",
+          "hint": "Two pairs as far apart as possible.",
+          "steps": [
+            "Two pairs point in opposite directions: linear, 180°."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "What is the shape of the water molecule?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Linear",
+              "whyWrong": "The two lone pairs on O push the bonds together."
+            },
+            {
+              "id": "b",
+              "label": "Bent (V-shaped)"
+            },
+            {
+              "id": "c",
+              "label": "Trigonal planar",
+              "whyWrong": "Water has only two atoms around O."
+            }
+          ],
+          "answer": "b",
+          "hint": "O: (6 + 2)/2 = 4 pairs, with 2 lone pairs.",
+          "steps": [
+            "4 pairs: 2 bonding, 2 lone.",
+            "The atoms form a V shape with an angle of 104.5°."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Select all the polar molecules.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "H₂O"
+            },
+            {
+              "id": "b",
+              "label": "NH₃"
+            },
+            {
+              "id": "c",
+              "label": "CO₂",
+              "whyWrong": "Linear and symmetrical: the dipoles cancel."
+            },
+            {
+              "id": "d",
+              "label": "CCl₄",
+              "whyWrong": "Tetrahedral and symmetrical: the four dipoles cancel."
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Look for molecules whose shape is not symmetrical.",
+          "steps": [
+            "H₂O (bent) and NH₃ (pyramidal) are not symmetrical: polar.",
+            "CO₂ and CCl₄ are symmetrical: non-polar."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "What is the H–N–H bond angle in the ammonium ion NH₄⁺, in degrees?",
+          "answer": "109.5",
+          "hint": "Count the pairs, remembering the positive charge.",
+          "steps": [
+            "(5 + 4 − 1)/2 = 4 pairs, all bonding.",
+            "Regular tetrahedron: 109.5°."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 4,
+          "prompt": "Arrange these molecules in order of increasing bond angle.",
+          "data": {
+            "items": [
+              {
+                "id": "b",
+                "label": "BF₃"
+              },
+              {
+                "id": "c",
+                "label": "CH₄"
+              },
+              {
+                "id": "w",
+                "label": "H₂O"
+              },
+              {
+                "id": "n",
+                "label": "NH₃"
+              }
+            ]
+          },
+          "answer": "w,n,c,b",
+          "hint": "More lone pairs means a smaller angle; BF₃ has only 3 pairs.",
+          "steps": [
+            "H₂O 104.5° (2 lone pairs).",
+            "NH₃ 107° (1 lone pair).",
+            "CH₄ 109.5°.",
+            "BF₃ 120°."
+          ]
+        }
+      ]
+    }
+  ]
+}

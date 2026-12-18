@@ -1,0 +1,470 @@
+{
+  "slug": "seconde-physique-mouvement-vitesse",
+  "locale": "fr",
+  "topicCode": "FX.PHY.MOUVEMENT",
+  "title": "Décrire un mouvement : référentiel, trajectoire et vitesse",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Physique : mécanique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Choisir un référentiel et décrire la trajectoire d'un point",
+    "Calculer une vitesse moyenne et convertir les km/h en m/s",
+    "Estimer une vitesse instantanée à partir d'un enregistrement",
+    "Reconnaître et modéliser un mouvement rectiligne uniforme"
+  ],
+  "competences": [
+    "Exploiter une chronophotographie pour déterminer la nature d'un mouvement",
+    "Utiliser l'équation horaire x(t) = vt + x₀ pour prévoir une position"
+  ],
+  "prerequisites": [
+    "PHY.FORCES_MVT"
+  ],
+  "syllabusRefs": [
+    "CL2.PC.MEC.1"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un car qui roule de Yaoundé vers Douala, Aïcha est assise et lit. Pour son voisin, elle est **immobile**. Pour un vendeur de bâtons de manioc au bord de la route, elle passe à toute vitesse. Qui a raison ? Les deux !\n\nUn mouvement se décrit toujours **par rapport à quelque chose**. Dans cette leçon, tu apprends à choisir ce « quelque chose » (le référentiel), à décrire la trajectoire et à calculer des vitesses."
+    },
+    {
+      "type": "explain",
+      "title": "Référentiel et relativité du mouvement",
+      "md": "Un **référentiel** est un objet de référence par rapport auquel on étudie le mouvement, associé à un repère d'espace et à une horloge.\n\n- Le **référentiel terrestre** : le sol, un arbre, un bâtiment. C'est le plus utilisé pour les mouvements de la vie courante.\n- Le référentiel lié à un véhicule : le car, le taxi.\n\nUn même objet peut être immobile dans un référentiel et en mouvement dans un autre : le mouvement est **relatif**. On doit donc toujours préciser le référentiel.",
+      "simpler": "Avant de dire « ça bouge », il faut dire « par rapport à quoi ». Aïcha ne bouge pas par rapport au car, mais bouge par rapport à la route.",
+      "more": "Pour étudier le mouvement de la Terre autour du Soleil, on utilise le référentiel héliocentrique (centré sur le Soleil). Le choix du référentiel dépend du problème."
+    },
+    {
+      "type": "lab",
+      "title": "Mouvement rectiligne uniforme : x = x₀ + v·t",
+      "caption": "La position est une droite en fonction du temps ; sa pente est la vitesse. v < 0 : le mobile recule.",
+      "params": [
+        {
+          "name": "v",
+          "label": "vitesse v",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "value": 2,
+          "unit": "m/s"
+        },
+        {
+          "name": "p",
+          "label": "position initiale x₀",
+          "min": -10,
+          "max": 10,
+          "step": 1,
+          "value": 0,
+          "unit": "m"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": -40,
+        "yMax": 40,
+        "curves": [
+          {
+            "expr": "p+v*x"
+          }
+        ],
+        "xLabel": "t (s)",
+        "yLabel": "x (m)"
+      },
+      "outputs": [
+        {
+          "label": "Position à t = 5 s",
+          "expr": "p+5*v",
+          "digits": 1,
+          "unit": "m"
+        },
+        {
+          "label": "Vitesse en km/h",
+          "expr": "v*3.6",
+          "digits": 1,
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Trajectoire",
+      "md": "La **trajectoire** d'un point est l'ensemble des positions successives occupées par ce point au cours du mouvement, dans un référentiel donné. Elle peut être **rectiligne** (une droite), **circulaire** (un cercle ou un arc) ou **curviligne** (une courbe quelconque)."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse moyenne",
+      "expr": "v_m = d / Δt",
+      "md": "d : distance parcourue (m) ; Δt : durée du parcours (s) ; v_m en m/s. Conversion : 1 m/s = 3,6 km/h, donc pour passer des km/h aux m/s on divise par 3,6."
+    },
+    {
+      "type": "example",
+      "title": "Vitesse moyenne du car",
+      "statement": "On suppose que le car parcourt 240 km entre Yaoundé et Douala en 4 h. Calcule sa vitesse moyenne en km/h puis en m/s.",
+      "steps": [
+        "v_m = 240 km / 4 h = 60 km/h.",
+        "En m/s : 60 / 3,6 ≈ 16,7 m/s.",
+        "Autre méthode : 240 000 m / 14 400 s ≈ 16,7 m/s."
+      ],
+      "result": "v_m = 60 km/h ≈ 16,7 m/s."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse instantanée et chronophotographie",
+      "md": "La vitesse moyenne ne dit pas ce qui se passe à chaque instant : le car ralentit aux postes de péage et accélère en ligne droite. La **vitesse instantanée** est la vitesse à un instant donné ; c'est ce qu'affiche le compteur.\n\nSur une **chronophotographie**, on repère les positions M₀, M₁, M₂… d'un point à intervalles de temps égaux τ. On estime la vitesse au point Mᵢ par la vitesse moyenne entre le point d'avant et le point d'après :\n\n- vᵢ ≈ M₍ᵢ₋₁₎M₍ᵢ₊₁₎ / (2τ).",
+      "simpler": "Pour connaître la vitesse en un point, on regarde la distance entre son voisin de gauche et son voisin de droite, et on divise par le temps pour aller de l'un à l'autre (2τ).",
+      "more": "Le vecteur vitesse en Mᵢ a pour direction la tangente à la trajectoire, pour sens celui du mouvement et pour longueur la valeur vᵢ à une échelle choisie."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 120'><line x1='15' y1='60' x2='250' y2='60' stroke='#94a3b8' stroke-dasharray='3 3'/><circle cx='25' cy='60' r='4' fill='#0f172a'/><circle cx='65' cy='60' r='4' fill='#0f172a'/><circle cx='105' cy='60' r='4' fill='#0f172a'/><circle cx='145' cy='60' r='4' fill='#0f172a'/><circle cx='185' cy='60' r='4' fill='#0f172a'/><circle cx='225' cy='60' r='4' fill='#0f172a'/><text x='18' y='48' font-size='11' fill='#0f172a'>M₀</text><text x='58' y='48' font-size='11' fill='#0f172a'>M₁</text><text x='98' y='48' font-size='11' fill='#0f172a'>M₂</text><text x='138' y='48' font-size='11' fill='#0f172a'>M₃</text><text x='178' y='48' font-size='11' fill='#0f172a'>M₄</text><text x='218' y='48' font-size='11' fill='#0f172a'>M₅</text><line x1='105' y1='80' x2='185' y2='80' stroke='#d97706' stroke-width='2'/><text x='118' y='98' font-size='11' fill='#d97706'>M₂M₄ parcouru en 2τ</text></svg>",
+      "alt": "Six points M₀ à M₅ alignés et également espacés sur une droite en pointillés. Un segment orange relie M₂ à M₄ avec la mention « M₂M₄ parcouru en 2τ ».",
+      "caption": "Points alignés et également espacés à intervalles τ : mouvement rectiligne uniforme. La vitesse en M₃ vaut M₂M₄ / (2τ)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Mouvement rectiligne uniforme (MRU)",
+      "md": "Un mouvement est **rectiligne uniforme** si la trajectoire est une droite et si la vitesse reste constante. Sur une chronophotographie, les points sont alignés et également espacés.\n\nSur un axe (O, x), la position suit l'**équation horaire** x(t) = v·t + x₀, où x₀ est la position à t = 0 et v la vitesse (positive si le mobile avance dans le sens de l'axe)."
+    },
+    {
+      "type": "method",
+      "title": "Déterminer une vitesse instantanée sur un enregistrement",
+      "steps": [
+        "Repère l'intervalle de temps τ entre deux positions et convertis-le en secondes.",
+        "Mesure la distance entre le point qui précède et le point qui suit le point étudié.",
+        "Tiens compte de l'échelle du document pour obtenir la distance réelle, en mètres.",
+        "Divise cette distance par 2τ."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Vitesse sur une chronophotographie",
+      "statement": "Sur un enregistrement, τ = 40 ms et la distance réelle M₂M₄ vaut 12 cm. Calcule la vitesse au point M₃.",
+      "steps": [
+        "τ = 40 ms = 0,040 s, donc 2τ = 0,080 s.",
+        "M₂M₄ = 12 cm = 0,12 m.",
+        "v₃ = 0,12 / 0,080 = 1,5 m/s."
+      ],
+      "result": "v₃ = 1,5 m/s."
+    },
+    {
+      "type": "example",
+      "title": "Prévoir une position",
+      "statement": "Une moto-taxi roule en ligne droite à vitesse constante v = 15 m/s. À t = 0, elle se trouve à x₀ = 100 m d'un carrefour pris comme origine. Où se trouve-t-elle à t = 20 s ?",
+      "steps": [
+        "Équation horaire : x(t) = 15t + 100.",
+        "x(20) = 15 × 20 + 100 = 300 + 100 = 400 m."
+      ],
+      "result": "La moto-taxi est à 400 m du carrefour.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Aïcha est assise dans un car en marche. Par rapport à quoi est-elle immobile ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Par rapport à la route",
+            "whyWrong": "Le car avance sur la route, Aïcha avec lui : elle bouge par rapport à la route."
+          },
+          {
+            "id": "b",
+            "label": "Par rapport à son siège dans le car"
+          },
+          {
+            "id": "c",
+            "label": "Par rapport aux arbres du bord de la route",
+            "whyWrong": "Les arbres sont liés au sol : Aïcha se déplace par rapport à eux."
+          }
+        ],
+        "answer": "b",
+        "hint": "Cherche l'objet qui se déplace avec elle.",
+        "steps": [
+          "Aïcha et son siège se déplacent ensemble : sa position par rapport au siège ne change pas.",
+          "Dans le référentiel du car, elle est immobile."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la trajectoire d'un point dépend du référentiel choisi.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pense à la valve d'une roue de vélo vue par le cycliste et vue par un piéton.",
+        "steps": [
+          "Pour le cycliste (référentiel du vélo), la valve décrit un cercle.",
+          "Pour le piéton (référentiel terrestre), elle décrit une courbe qui avance en formant des arches.",
+          "La trajectoire dépend donc du référentiel."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un taxi roule à 72 km/h. Quelle est sa vitesse en m/s ?",
+        "answer": "20",
+        "hint": "Divise par 3,6.",
+        "steps": [
+          "72 / 3,6 = 20 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un élève de Bamenda court 5 km en 25 min. Quelle est sa vitesse moyenne en km/h ?",
+        "answer": "12",
+        "hint": "Convertis 25 min en heures.",
+        "steps": [
+          "25 min = 25/60 h.",
+          "v_m = 5 / (25/60) = 5 × 60 / 25 = 12 km/h."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Convertir 72 km/h en m/s en multipliant : 72 × 3,6 = 259,2 m/s.",
+      "why": "Une vitesse en m/s est plus petite que la même vitesse en km/h (1 m/s = 3,6 km/h). 259 m/s serait la vitesse d'un avion de ligne.",
+      "right": "km/h → m/s : on divise par 3,6 ; m/s → km/h : on multiplie par 3,6. 72 km/h = 20 m/s."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Aïcha est immobile », sans préciser le référentiel.",
+      "why": "Le mouvement est relatif : la phrase est vraie dans le référentiel du car et fausse dans le référentiel terrestre.",
+      "right": "« Aïcha est immobile dans le référentiel du car. »"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Sur une chronophotographie, τ = 50 ms et la distance réelle M₃M₅ vaut 9 cm. Calcule la vitesse au point M₄, en m/s.",
+        "answer": "0.9",
+        "tolerance": 0.001,
+        "hint": "v₄ = M₃M₅ / (2τ), avec les unités du système international.",
+        "steps": [
+          "2τ = 2 × 0,050 = 0,10 s.",
+          "M₃M₅ = 0,09 m.",
+          "v₄ = 0,09 / 0,10 = 0,9 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Sur une chronophotographie, les positions d'un palet sont alignées et les distances entre deux positions successives augmentent. Quel est son mouvement ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Rectiligne uniforme",
+            "whyWrong": "Uniforme signifierait des distances égales entre positions successives."
+          },
+          {
+            "id": "b",
+            "label": "Rectiligne accéléré"
+          },
+          {
+            "id": "c",
+            "label": "Circulaire uniforme",
+            "whyWrong": "Les points sont alignés : la trajectoire est une droite, pas un cercle."
+          }
+        ],
+        "answer": "b",
+        "hint": "Alignés : forme de la trajectoire ; distances croissantes : évolution de la vitesse.",
+        "steps": [
+          "Points alignés : mouvement rectiligne.",
+          "Distances croissantes pendant des durées égales : la vitesse augmente.",
+          "Mouvement rectiligne accéléré."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un mouvement se décrit toujours dans un référentiel ; il est relatif.",
+        "La trajectoire est l'ensemble des positions successives : rectiligne, circulaire ou curviligne.",
+        "v_m = d / Δt ; 1 m/s = 3,6 km/h.",
+        "Vitesse instantanée sur un enregistrement : vᵢ ≈ M₍ᵢ₋₁₎M₍ᵢ₊₁₎ / (2τ).",
+        "Mouvement rectiligne uniforme : trajectoire droite, vitesse constante, x(t) = vt + x₀."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Référentiel",
+          "back": "Objet de référence (avec un repère et une horloge) par rapport auquel on étudie un mouvement."
+        },
+        {
+          "front": "Trajectoire",
+          "back": "Ensemble des positions successives d'un point dans un référentiel donné."
+        },
+        {
+          "front": "Vitesse moyenne",
+          "back": "v_m = d / Δt"
+        },
+        {
+          "front": "Conversion km/h → m/s",
+          "back": "Diviser par 3,6."
+        },
+        {
+          "front": "Vitesse instantanée en Mᵢ (chronophotographie)",
+          "back": "vᵢ ≈ M₍ᵢ₋₁₎M₍ᵢ₊₁₎ / (2τ)"
+        },
+        {
+          "front": "Équation horaire du MRU",
+          "back": "x(t) = vt + x₀"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Convertis 10 m/s en km/h.",
+          "answer": "36",
+          "hint": "m/s → km/h : multiplier par 3,6.",
+          "steps": [
+            "10 × 3,6 = 36 km/h."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la trajectoire de la valve d'une roue de vélo dans le référentiel du cadre du vélo ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Une droite",
+              "whyWrong": "La valve tourne autour de l'axe de la roue, fixe par rapport au cadre."
+            },
+            {
+              "id": "b",
+              "label": "Un cercle"
+            },
+            {
+              "id": "c",
+              "label": "Un point fixe",
+              "whyWrong": "La roue tourne par rapport au cadre : la valve bouge."
+            }
+          ],
+          "answer": "b",
+          "hint": "Par rapport au cadre, l'axe de la roue ne bouge pas.",
+          "steps": [
+            "L'axe est fixe dans le référentiel du cadre.",
+            "La valve reste à distance constante de l'axe : sa trajectoire est un cercle."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "L'équation horaire d'un mobile est x(t) = 3t + 2 (x en m, t en s). Quelle est sa position à t = 4 s ?",
+          "answer": "14",
+          "hint": "Remplace t par 4.",
+          "steps": [
+            "x(4) = 3 × 4 + 2 = 14 m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Range dans l'ordre les étapes pour trouver la vitesse au point M₃ d'une chronophotographie.",
+          "data": {
+            "items": [
+              {
+                "id": "d",
+                "label": "Diviser la distance par 2τ"
+              },
+              {
+                "id": "t",
+                "label": "Convertir τ en secondes"
+              },
+              {
+                "id": "e",
+                "label": "Convertir la distance réelle en mètres grâce à l'échelle"
+              },
+              {
+                "id": "m",
+                "label": "Mesurer M₂M₄ sur le document"
+              }
+            ]
+          },
+          "answer": "t,m,e,d",
+          "hint": "Le calcul final vient en dernier.",
+          "steps": [
+            "Convertir τ en s.",
+            "Mesurer M₂M₄.",
+            "Appliquer l'échelle et convertir en m.",
+            "Calculer v₃ = M₂M₄ / (2τ)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Sur une route droite, une voiture A a pour équation horaire x_A(t) = 20t et une voiture B, qui roule en sens inverse, x_B(t) = 900 − 25t (x en m, t en s). À quel instant, en secondes, se croisent-elles ?",
+          "answer": "20",
+          "hint": "Elles se croisent quand x_A(t) = x_B(t).",
+          "steps": [
+            "20t = 900 − 25t donne 45t = 900.",
+            "t = 20 s.",
+            "Contrôle : x_A(20) = 400 m et x_B(20) = 900 − 500 = 400 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

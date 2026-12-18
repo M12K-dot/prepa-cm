@@ -1,0 +1,344 @@
+{
+  "slug": "tech-ajustement-lineaire-et-correlation",
+  "locale": "fr",
+  "topicCode": "TE.MATH.AJUST",
+  "title": "Ajustement linéaire et corrélation",
+  "subject": "MATH",
+  "exams": [
+    "BAC_TECH",
+    "CL_TLE",
+    "BTS",
+    "HND"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "F4",
+    "G1"
+  ],
+  "chapter": "Maths : ajustement linéaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer le point moyen",
+    "Calculer la droite de régression",
+    "Faire une prévision"
+  ],
+  "competences": [
+    "Maîtriser : Ajustement linéaire et corrélation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.AJUST"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand deux grandeurs évoluent ensemble (publicité et ventes, taille et poids), on cherche une **droite** qui résume le **nuage de points**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Point moyen et droite",
+      "md": "Le **point moyen** G a pour coordonnées (**x̄ ; ȳ**), les moyennes des x et des y. La **droite de régression de y en x** est y = ax + b, avec **a = Σ(x − x̄)(y − ȳ) / Σ(x − x̄)²** et **b = ȳ − a x̄**. La droite passe toujours par G. Exemple : x = 1, 2, 3, 4, 5 et y = 2, 4, 5, 4, 5 : x̄ = 3, ȳ = 4, Σ(x − x̄)² = 10, Σ(x − x̄)(y − ȳ) = 6, donc a = 0,6 et b = 2,2."
+    },
+    {
+      "type": "explain",
+      "title": "Prévoir et interpréter",
+      "md": "Avec y = 0,6x + 2,2, la **prévision** pour x = 6 est y = 0,6 × 6 + 2,2 = 5,8. Le **coefficient de corrélation r** (entre −1 et 1) mesure la qualité de l'ajustement : plus |r| est proche de 1, plus les points sont alignés ; r > 0 signifie que y augmente avec x. Attention : une corrélation n'est pas une **causalité**, et une prévision loin des données est peu fiable."
+    },
+    {
+      "type": "example",
+      "title": "Point moyen",
+      "statement": "x : 1, 2, 3, 4, 5 ; y : 2, 4, 5, 4, 5.",
+      "steps": [
+        "x̄ = 15/5.",
+        "ȳ = 20/5."
+      ],
+      "result": "G(3 ; 4)."
+    },
+    {
+      "type": "example",
+      "title": "Prévision",
+      "statement": "Droite y = 0,6x + 2,2.",
+      "steps": [
+        "x = 6 : 0,6 × 6 + 2,2."
+      ],
+      "result": "y = 5,8."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Moyenne x̄ de 1, 2, 3, 4, 5 :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "15/5.",
+        "steps": [
+          "15/5. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Moyenne ȳ de 2, 4, 5, 4, 5 :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "20/5.",
+        "steps": [
+          "20/5. Résultat : 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Coefficient directeur a = 6/10 :",
+        "answer": "0.6",
+        "tolerance": 0,
+        "hint": "Rapport.",
+        "steps": [
+          "Rapport. Résultat : 0.6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Ordonnée b = ȳ − a x̄ avec ȳ = 4, a = 0,6, x̄ = 3 :",
+        "answer": "2.2",
+        "tolerance": 0,
+        "hint": "4 − 1,8.",
+        "steps": [
+          "4 − 1,8. Résultat : 2.2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prévision y pour x = 6 avec y = 0,6x + 2,2 :",
+        "answer": "5.8",
+        "tolerance": 0,
+        "hint": "Remplacer.",
+        "steps": [
+          "Remplacer. Résultat : 5.8."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire qu'une corrélation prouve une cause.",
+      "why": "Deux grandeurs peuvent évoluer ensemble sans que l'une cause l'autre.",
+      "right": "Corrélation ≠ causalité."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Ventes et publicité",
+      "situation": "Dépenses de publicité x (en milliers de F) : 10, 20, 30, 40 ; ventes y (en milliers de F) : 100, 150, 160, 210.",
+      "tasks": [
+        {
+          "prompt": "Calcule le point moyen.",
+          "points": 2,
+          "hint": "x̄ = 25 ; ȳ = 155.",
+          "answer": "G(25 ; 155)."
+        },
+        {
+          "prompt": "Calcule a (Σ(x − x̄)² = 500 ; Σ(x − x̄)(y − ȳ) = 1 050).",
+          "points": 3,
+          "hint": "1 050/500.",
+          "answer": "a = 2,1."
+        },
+        {
+          "prompt": "Écris l'équation et prévois y pour x = 50.",
+          "points": 3,
+          "hint": "b = 155 − 52,5 = 102,5.",
+          "answer": "y = 2,1x + 102,5 ; pour x = 50 : 207,5."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Point moyen G.",
+        "a puis b.",
+        "La droite passe par G.",
+        "r proche de ±1.",
+        "Corrélation ≠ causalité."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Point moyen",
+          "back": "(x̄ ; ȳ)."
+        },
+        {
+          "front": "a",
+          "back": "Σ(x − x̄)(y − ȳ)/Σ(x − x̄)²."
+        },
+        {
+          "front": "b",
+          "back": "ȳ − a x̄."
+        },
+        {
+          "front": "r",
+          "back": "Qualité de l'ajustement."
+        },
+        {
+          "front": "Prévision",
+          "back": "Remplacer x dans y = ax + b."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Prévision y pour x = 10 avec y = 0,6x + 2,2 :",
+          "answer": "8.2",
+          "tolerance": 0,
+          "hint": "6 + 2,2.",
+          "steps": [
+            "6 + 2,2. Résultat : 8.2."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La droite de régression passe par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'origine toujours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le point moyen"
+            },
+            {
+              "id": "c",
+              "label": "le premier point seulement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "G.",
+          "steps": [
+            "La bonne réponse est : le point moyen."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un coefficient r proche de 1 signifie :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "aucune liaison",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "une liaison négative",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une forte liaison positive"
+            }
+          ],
+          "answer": "c",
+          "hint": "Points alignés.",
+          "steps": [
+            "La bonne réponse est : une forte liaison positive."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un coefficient r proche de −1 signifie :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une forte liaison négative"
+            },
+            {
+              "id": "b",
+              "label": "aucune liaison",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une liaison positive",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "y baisse quand x monte.",
+          "steps": [
+            "La bonne réponse est : une forte liaison négative."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Une prévision loin des données est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "toujours exacte",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "peu fiable"
+            },
+            {
+              "id": "c",
+              "label": "impossible à écrire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Extrapolation.",
+          "steps": [
+            "La bonne réponse est : peu fiable."
+          ]
+        }
+      ]
+    }
+  ]
+}

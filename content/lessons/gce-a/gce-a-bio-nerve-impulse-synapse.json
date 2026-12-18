@@ -1,0 +1,434 @@
+{
+  "slug": "gce-a-bio-nerve-impulse-synapse",
+  "locale": "en",
+  "topicCode": "GA.SVT.NERVE",
+  "title": "The nerve impulse and synaptic transmission",
+  "subject": "SVT",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Physiology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Explain the resting potential and the action potential",
+    "Describe conduction in myelinated and unmyelinated axons",
+    "Describe transmission across a cholinergic synapse"
+  ],
+  "competences": [
+    "Interpret an action-potential graph",
+    "Explain the refractory period and the all-or-nothing law"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.BIO.PHY.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "If you touch a hot pan, a message races along neurones in milliseconds and you pull your hand away. Neurones carry electrical impulses along axons and chemical signals across synapses."
+    },
+    {
+      "type": "explain",
+      "title": "Resting and action potentials",
+      "md": "At rest the inside of an axon is about −70 mV relative to outside. The sodium–potassium pump moves 3 Na⁺ out and 2 K⁺ in using ATP, and the membrane is more permeable to K⁺ than Na⁺. A stimulus above **threshold** (about −55 mV) opens voltage-gated Na⁺ channels: Na⁺ floods in (**depolarisation**, up to about +40 mV). Then Na⁺ channels close and K⁺ channels open: K⁺ leaves (**repolarisation**), with a brief overshoot (hyperpolarisation). During the **refractory period** a new impulse cannot be started, so impulses travel one way and are separate.",
+      "simpler": "A stimulus opens Na⁺ gates: the inside becomes briefly positive, then it resets."
+    },
+    {
+      "type": "explain",
+      "title": "Conduction and the synapse",
+      "md": "An action potential is **all-or-nothing**: a bigger stimulus gives more frequent impulses, not bigger ones. Local currents trigger the next section. In myelinated axons the impulse jumps between nodes of Ranvier (**saltatory conduction**), which is much faster. At a cholinergic synapse, the impulse opens Ca²⁺ channels; Ca²⁺ makes vesicles release acetylcholine (ACh) into the cleft; ACh binds receptors on the post-synaptic membrane, opening Na⁺ channels and starting a new impulse if the threshold is reached; acetylcholinesterase then breaks ACh down. Synapses ensure one-way transmission and allow summation.",
+      "simpler": "Chemical messenger crosses the gap; the enzyme then clears it."
+    },
+    {
+      "type": "definition",
+      "term": "Threshold",
+      "md": "The minimum depolarisation needed to trigger an action potential."
+    },
+    {
+      "type": "definition",
+      "term": "Saltatory conduction",
+      "md": "Conduction in which the impulse jumps from one node of Ranvier to the next along a myelinated axon."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "All-or-nothing law",
+      "md": "An action potential either occurs fully, if the threshold is reached, or not at all; its size does not depend on the stimulus strength."
+    },
+    {
+      "type": "formula",
+      "label": "Conduction speed",
+      "expr": "v = distance / time"
+    },
+    {
+      "type": "method",
+      "title": "Action potential graph questions",
+      "steps": [
+        "Identify the resting potential, threshold and peak.",
+        "Rising phase: Na⁺ enters. Falling phase: K⁺ leaves.",
+        "Measure the time of one impulse for the frequency.",
+        "For synapse questions, follow Ca²⁺, vesicles, ACh, receptors and breakdown."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Conduction speed",
+      "statement": "An impulse travels 0.90 m along an axon in 6.0 ms. Find the speed.",
+      "steps": [
+        "Time = 6.0×10⁻³ s.",
+        "v = 0.90/0.0060."
+      ],
+      "result": "150 m s⁻¹"
+    },
+    {
+      "type": "example",
+      "title": "Poison",
+      "statement": "A toxin blocks acetylcholinesterase. Predict the effect at the synapse.",
+      "steps": [
+        "ACh is not broken down.",
+        "It keeps binding receptors, so the post-synaptic cell stays stimulated."
+      ],
+      "result": "Continuous stimulation"
+    },
+    {
+      "type": "example",
+      "title": "Myelin",
+      "statement": "Explain why myelinated neurones conduct faster.",
+      "steps": [
+        "Myelin insulates the axon.",
+        "Depolarisation occurs only at nodes, so the impulse jumps between nodes."
+      ],
+      "result": "Saltatory conduction"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "During depolarisation, the main ion movement is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Na⁺ entering the axon"
+          },
+          {
+            "id": "b",
+            "label": "K⁺ entering the axon",
+            "whyWrong": "K⁺ leaves in repolarisation."
+          },
+          {
+            "id": "c",
+            "label": "Cl⁻ leaving the axon",
+            "whyWrong": "Not the main event."
+          }
+        ],
+        "answer": "a",
+        "hint": "Voltage-gated Na⁺ channels.",
+        "steps": [
+          "Na⁺ in."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a stronger stimulus produces a larger action potential.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "All-or-nothing.",
+        "steps": [
+          "Same size, more frequent."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An impulse travels 1.2 m in 8.0 ms. Find the speed in m s⁻¹.",
+        "answer": "150",
+        "hint": "d/t.",
+        "steps": [
+          "1.2/0.008 = 150."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Impulses arrive at 20 per second. Find the time between impulses in ms.",
+        "answer": "50",
+        "hint": "1/20 s.",
+        "steps": [
+          "50 ms."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The axon of a myelinated neurone conducts at 120 m s⁻¹. Find the time in ms to travel 0.60 m.",
+        "answer": "5",
+        "hint": "t = d/v.",
+        "steps": [
+          "0.60/120 = 0.005 s = 5 ms."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The refractory period means that:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a new action potential cannot be started yet"
+          },
+          {
+            "id": "b",
+            "label": "the neurone is permanently damaged",
+            "whyWrong": "It is temporary."
+          },
+          {
+            "id": "c",
+            "label": "the impulse can travel backwards",
+            "whyWrong": "It cannot."
+          }
+        ],
+        "answer": "a",
+        "hint": "Channels reset.",
+        "steps": [
+          "No new impulse."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying a stronger stimulus makes a bigger impulse.",
+      "why": "Action potentials are all-or-nothing.",
+      "right": "A stronger stimulus raises the frequency."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how an impulse crosses a synapse.",
+      "model": "Ca²⁺ enters the presynaptic knob and vesicles release ACh. ACh diffuses across the cleft and binds receptors, opening Na⁺ channels on the post-synaptic membrane. Acetylcholinesterase then breaks down ACh.",
+      "checklist": [
+        "I mentioned Ca²⁺ and vesicles",
+        "I mentioned ACh binding receptors",
+        "I mentioned the enzyme"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A nerve toxin",
+      "situation": "A toxin blocks voltage-gated Na⁺ channels in axons.",
+      "tasks": [
+        {
+          "prompt": "Predict the effect on the action potential.",
+          "points": 2,
+          "hint": "Na⁺ entry is needed.",
+          "answer": "Depolarisation cannot occur, so no action potential is produced."
+        },
+        {
+          "prompt": "Explain the effect on muscle contraction.",
+          "points": 2,
+          "hint": "Chain of events.",
+          "answer": "No impulses reach the muscle, so no ACh is released and the muscle is paralysed."
+        },
+        {
+          "prompt": "Name one use of local anaesthetics based on this idea.",
+          "points": 1,
+          "hint": "Dental work.",
+          "answer": "They block Na⁺ channels in sensory neurones, so pain signals are not sent."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Resting potential",
+          "back": "About −70 mV"
+        },
+        {
+          "front": "Threshold",
+          "back": "About −55 mV"
+        },
+        {
+          "front": "Depolarisation",
+          "back": "Na⁺ enters"
+        },
+        {
+          "front": "Repolarisation",
+          "back": "K⁺ leaves"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Resting potential is about −70 mV, kept by the pump.",
+        "Na⁺ in then K⁺ out gives the action potential.",
+        "All-or-nothing; myelin speeds conduction.",
+        "ACh crosses the synapse and is broken down."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The sodium–potassium pump moves:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3 Na⁺ out and 2 K⁺ in"
+            },
+            {
+              "id": "b",
+              "label": "2 Na⁺ out and 3 K⁺ in",
+              "whyWrong": "Reversed."
+            },
+            {
+              "id": "c",
+              "label": "3 Na⁺ in and 2 K⁺ out",
+              "whyWrong": "Wrong direction."
+            }
+          ],
+          "answer": "a",
+          "hint": "Active transport.",
+          "steps": [
+            "3 out, 2 in."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which ion entering the presynaptic knob triggers the release of neurotransmitter?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Ca²⁺"
+            },
+            {
+              "id": "b",
+              "label": "K⁺",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "Cl⁻",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Vesicle fusion.",
+          "steps": [
+            "Calcium."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: synapses allow transmission in only one direction.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Receptors are only post-synaptic.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An impulse takes 4.0 ms to travel 0.40 m. Find the speed in m s⁻¹.",
+          "answer": "100",
+          "hint": "d/t.",
+          "steps": [
+            "100."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Acetylcholinesterase:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "breaks down acetylcholine in the cleft"
+            },
+            {
+              "id": "b",
+              "label": "makes acetylcholine",
+              "whyWrong": "It breaks it down."
+            },
+            {
+              "id": "c",
+              "label": "opens Na⁺ channels",
+              "whyWrong": "Receptors do."
+            }
+          ],
+          "answer": "a",
+          "hint": "Clearing the signal.",
+          "steps": [
+            "Breaks down ACh."
+          ]
+        }
+      ]
+    }
+  ]
+}

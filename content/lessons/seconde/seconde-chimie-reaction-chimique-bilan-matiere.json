@@ -1,0 +1,414 @@
+{
+  "slug": "seconde-chimie-reaction-chimique-bilan-matiere",
+  "locale": "fr",
+  "topicCode": "FX.CHI.REACTION",
+  "title": "La réaction chimique : équation et bilan de matière",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Chimie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Équilibrer une équation chimique",
+    "Identifier le réactif limitant",
+    "Faire le bilan de matière d'une réaction totale"
+  ],
+  "competences": [
+    "Prévoir les quantités de produits formés et de réactifs restants"
+  ],
+  "prerequisites": [
+    "CHI.MOLE"
+  ],
+  "syllabusRefs": [
+    "CL2.PC.CHI.4"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand le gaz butane brûle sous la marmite, il disparaît avec une partie du dioxygène de l'air ; du dioxyde de carbone et de l'eau apparaissent. Combien d'air faut-il ? Que se passe-t-il s'il en manque ?"
+    },
+    {
+      "type": "definition",
+      "term": "Réaction chimique",
+      "md": "Une **réaction chimique** est une transformation au cours de laquelle des corps (les **réactifs**) disparaissent et de nouveaux corps (les **produits**) apparaissent."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Conservation (Lavoisier)",
+      "md": "Au cours d'une réaction chimique, les **éléments**, la **charge électrique** et la **masse** totale se conservent."
+    },
+    {
+      "type": "explain",
+      "title": "Équilibrer une équation",
+      "md": "On ajuste les **coefficients** placés devant les formules, jamais les indices à l'intérieur des formules.\n\nCombustion du propane : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. On équilibre C, puis H, et enfin O.",
+      "simpler": "On compte les atomes de chaque sorte à gauche et à droite : les totaux doivent être égaux."
+    },
+    {
+      "type": "example",
+      "title": "Équilibrer la combustion du méthane",
+      "statement": "Équilibre CH₄ + O₂ → CO₂ + H₂O.",
+      "steps": [
+        "Carbone : 1 de chaque côté.",
+        "Hydrogène : 4 à gauche, donc 2 H₂O.",
+        "Oxygène à droite : 2 + 2 = 4, donc 2 O₂."
+      ],
+      "result": "CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+    },
+    {
+      "type": "explain",
+      "title": "Lire une équation en moles",
+      "md": "Les coefficients donnent les **proportions** en quantité de matière. 2 H₂ + O₂ → 2 H₂O signifie : 2 mol de dihydrogène réagissent avec 1 mol de dioxygène pour donner 2 mol d'eau."
+    },
+    {
+      "type": "definition",
+      "term": "Réactif limitant",
+      "md": "C'est le réactif qui est **épuisé en premier** ; il arrête la réaction. Pour le trouver, on compare les rapports **n / coefficient** : le plus petit désigne le limitant. Si les rapports sont égaux, le mélange est stœchiométrique."
+    },
+    {
+      "type": "example",
+      "title": "Fer et soufre",
+      "statement": "On chauffe 11,2 g de fer avec 8,0 g de soufre : Fe + S → FeS. (Fe = 56 g/mol, S = 32 g/mol.) Fais le bilan.",
+      "steps": [
+        "n(Fe) = 11,2/56 = 0,20 mol ; n(S) = 8,0/32 = 0,25 mol.",
+        "Coefficients 1 et 1 : le fer est limitant.",
+        "Il se forme 0,20 mol de FeS, soit 0,20 × 88 = 17,6 g.",
+        "Soufre restant : 0,05 mol, soit 1,6 g.",
+        "Contrôle des masses : 11,2 + 8,0 = 17,6 + 1,6 = 19,2 g."
+      ],
+      "result": "17,6 g de FeS et 1,6 g de soufre en excès."
+    },
+    {
+      "type": "method",
+      "title": "Faire un bilan de matière",
+      "steps": [
+        "Écrire l'équation équilibrée.",
+        "Calculer les quantités de matière initiales.",
+        "Comparer n/coefficient pour trouver le réactif limitant.",
+        "Calculer les quantités formées et restantes à partir du limitant.",
+        "Convertir en masses ou volumes et vérifier la conservation de la masse."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Pour équilibrer une équation, on modifie :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Les indices des formules",
+            "whyWrong": "Changer un indice change la nature du corps."
+          },
+          {
+            "id": "b",
+            "label": "Les coefficients"
+          },
+          {
+            "id": "c",
+            "label": "Les symboles des éléments",
+            "whyWrong": "Les éléments se conservent."
+          }
+        ],
+        "answer": "b",
+        "hint": "H₂O doit rester de l'eau.",
+        "steps": [
+          "Seuls les coefficients changent."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le réactif limitant est toujours celui qui a la plus petite masse.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Pense aux masses molaires et aux coefficients.",
+        "steps": [
+          "Il faut comparer les rapports n/coefficient."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Équilibre : N₂ + [1] H₂ → [2] NH₃.",
+        "answer": "[\"3\",\"2\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Commence par l'azote.",
+        "steps": [
+          "2 N à gauche : 2 NH₃.",
+          "6 H à droite : 3 H₂."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "2 H₂ + O₂ → 2 H₂O. Combien de moles de O₂ pour brûler 5 mol de H₂ ?",
+        "answer": "2.5",
+        "hint": "Proportion 2 pour 1.",
+        "steps": [
+          "5/2 = 2,5 mol."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire H₂ + O → H₂O.",
+      "why": "Le dioxygène existe sous forme de molécules O₂.",
+      "right": "2 H₂ + O₂ → 2 H₂O."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer les produits à partir du réactif en excès.",
+      "why": "La réaction s'arrête quand le limitant est épuisé.",
+      "right": "Tous les calculs partent du réactif limitant."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Moles de CO₂ formées par 0,5 mol de propane (O₂ en excès) ?",
+        "answer": "1.5",
+        "hint": "Multiplie par 3.",
+        "steps": [
+          "0,5 × 3 = 1,5 mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. On mélange 3 mol de CH₄ et 4 mol de O₂. Combien de moles de CH₄ restent ?",
+        "answer": "1",
+        "hint": "Cherche le limitant.",
+        "steps": [
+          "3/1 = 3 et 4/2 = 2 : O₂ limitant.",
+          "4 mol de O₂ consomment 2 mol de CH₄.",
+          "Il reste 1 mol."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qu'est un réactif limitant avec un exemple de la cuisine, puis la règle chimique.",
+      "model": "Avec 10 tranches de pain et 3 œufs, s'il faut 2 tranches et 1 œuf par sandwich, on ne fait que 3 sandwichs : les œufs limitent. En chimie, le réactif limitant est épuisé le premier ; c'est celui qui a le plus petit rapport quantité de matière sur coefficient.",
+      "checklist": [
+        "J'ai donné un exemple concret juste",
+        "J'ai dit qu'il s'épuise en premier",
+        "J'ai cité le rapport n/coefficient"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La bouteille de gaz",
+      "situation": "On brûle complètement 116 g de butane C₄H₁₀ (M = 58 g/mol). Volume molaire : 24 L/mol.",
+      "tasks": [
+        {
+          "prompt": "Équilibre : C₄H₁₀ + O₂ → CO₂ + H₂O.",
+          "points": 2,
+          "hint": "Pars de 2 molécules de butane.",
+          "answer": "**2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O**."
+        },
+        {
+          "prompt": "Calcule la quantité de matière de butane et le volume de dioxygène nécessaire.",
+          "points": 2,
+          "answer": "n = 116/58 = 2 mol. Il faut 13 mol de O₂, soit **312 L**."
+        },
+        {
+          "prompt": "L'air contient environ 1/5 de dioxygène en volume. Quel volume d'air faut-il ?",
+          "points": 1,
+          "answer": "312 × 5 = **1 560 L** d'air."
+        },
+        {
+          "prompt": "Pourquoi faut-il aérer la cuisine ?",
+          "points": 1,
+          "answer": "Si le dioxygène manque, la combustion est incomplète et produit du **monoxyde de carbone**, gaz toxique et inodore."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Réactifs disparaissent, produits apparaissent.",
+        "Conservation des éléments, de la charge et de la masse.",
+        "On équilibre avec les coefficients seulement.",
+        "Réactif limitant : plus petit rapport n/coefficient.",
+        "Tout le bilan se calcule à partir du limitant."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Loi de Lavoisier",
+          "back": "La masse totale se conserve."
+        },
+        {
+          "front": "Réactif limitant",
+          "back": "Épuisé le premier."
+        },
+        {
+          "front": "Mélange stœchiométrique",
+          "back": "Rapports n/coefficient égaux."
+        },
+        {
+          "front": "Combustion complète d'un hydrocarbure",
+          "back": "Produit CO₂ et H₂O."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "CLOZE",
+          "difficulty": 1,
+          "prompt": "[1] Mg + O₂ → [2] MgO.",
+          "answer": "[\"2\",\"2\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "2"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "2"
+                ],
+                "numeric": true
+              }
+            ]
+          },
+          "hint": "Deux O à gauche.",
+          "steps": [
+            "2 Mg + O₂ → 2 MgO."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Dans CH₄ + 2 O₂ → CO₂ + 2 H₂O, combien de moles d'eau pour 3 mol de méthane ?",
+          "answer": "6",
+          "hint": "Coefficient 2.",
+          "steps": [
+            "3 × 2 = 6 mol."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "N₂ + 3 H₂ → 2 NH₃ avec 2 mol de N₂ et 3 mol de H₂. Réactif limitant ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Le dihydrogène"
+            },
+            {
+              "id": "b",
+              "label": "Le diazote",
+              "whyWrong": "2/1 = 2 est plus grand que 3/3 = 1."
+            },
+            {
+              "id": "c",
+              "label": "Aucun",
+              "whyWrong": "Les rapports sont différents."
+            }
+          ],
+          "answer": "a",
+          "hint": "Compare n/coefficient.",
+          "steps": [
+            "H₂ : 3/3 = 1, plus petit."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Masse d'eau formée par 4 g de H₂ brûlés dans O₂ en excès (H₂ = 2, H₂O = 18 g/mol), en g ?",
+          "answer": "36",
+          "hint": "n(H₂) = n(H₂O).",
+          "steps": [
+            "n = 2 mol, m = 36 g."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Fe + S → FeS avec 5,6 g de Fe (56) et 6,4 g de S (32). Masse de soufre restant en g ?",
+          "answer": "3.2",
+          "hint": "Calcule les deux quantités de matière.",
+          "steps": [
+            "n(Fe) = 0,1 mol, n(S) = 0,2 mol.",
+            "Reste 0,1 mol de S, soit 3,2 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

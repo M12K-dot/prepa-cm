@@ -1,0 +1,370 @@
+{
+  "slug": "gce-o-math-variation-ratio",
+  "locale": "en",
+  "topicCode": "PG.MATH.VARIATION",
+  "title": "Ratio, proportion and direct, inverse and joint variation",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Number and arithmetic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Share a quantity in a given ratio",
+    "Write and solve direct, inverse and joint variation equations",
+    "Find the constant of variation and use it to predict values"
+  ],
+  "competences": [
+    "Choose between direct and inverse variation from the situation",
+    "Use the form y = kx, y = k/x or y = kxz²"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.MATH.NUM.3",
+    "F34.MATH.ALG.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A mason in Ebolowa finds that 4 workers build a wall in 6 days. How long would 8 workers take? More workers means fewer days: this is **inverse variation**. Fixing the pay per day and multiplying by days worked is **direct variation**."
+    },
+    {
+      "type": "definition",
+      "term": "Ratio and proportion",
+      "md": "A **ratio** compares quantities of the same kind: 3 : 5. To share a quantity in the ratio a : b, divide it into a + b equal parts. A **proportion** states that two ratios are equal."
+    },
+    {
+      "type": "definition",
+      "term": "Direct, inverse and joint variation",
+      "md": "- **Direct variation**: y ∝ x means y = kx; when x doubles, y doubles. The graph is a straight line through the origin.\n- **Inverse variation**: y ∝ 1/x means y = k/x, i.e. xy = k; when x doubles, y is halved.\n- **Joint variation**: y varies directly as x and as z means y = kxz (or y = kxz² when z is squared).\n\nk is the **constant of variation**."
+    },
+    {
+      "type": "explain",
+      "title": "Recognising variation from tables and graphs",
+      "md": "In a table, if y/x is the same for every pair the relation is direct (y = kx). If xy is the same, it is inverse (y = k/x). The graph of y = kx is a straight line through the origin whose gradient is k. The graph of y = k/x is a curve that never touches either axis (a hyperbola)."
+    },
+    {
+      "type": "method",
+      "title": "Solving a variation problem",
+      "steps": [
+        "Write the relation with k: y = kx, y = k/x or y = kxz.",
+        "Substitute the first pair of values and find k.",
+        "Write the equation with the value of k.",
+        "Substitute the new value and solve.",
+        "Check: does the answer move in the expected direction?"
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Ratio sharing",
+      "md": "To share 240 000 FCFA between two partners in the ratio 3 : 5, there are 3 + 5 = 8 parts. One part is 240 000 ÷ 8 = 30 000 FCFA. The shares are 3 × 30 000 = 90 000 and 5 × 30 000 = 150 000 FCFA.",
+      "simpler": "Count the parts, find one part, multiply."
+    },
+    {
+      "type": "example",
+      "title": "Direct variation",
+      "statement": "y varies directly as x. y = 12 when x = 3. Find y when x = 5.",
+      "steps": [
+        "y = kx, so 12 = 3k and k = 4.",
+        "y = 4x.",
+        "When x = 5, y = 20."
+      ],
+      "result": "y = 20."
+    },
+    {
+      "type": "example",
+      "title": "Inverse variation",
+      "statement": "y varies inversely as x. y = 6 when x = 4. Find y when x = 8.",
+      "steps": [
+        "y = k/x, so 6 = k/4 and k = 24.",
+        "y = 24/x.",
+        "When x = 8, y = 3."
+      ],
+      "result": "y = 3."
+    },
+    {
+      "type": "example",
+      "title": "Joint variation",
+      "statement": "y varies as x and as the square of z. y = 24 when x = 3 and z = 2. Find y when x = 5 and z = 3.",
+      "steps": [
+        "y = kxz², so 24 = k × 3 × 4 and k = 2.",
+        "y = 2xz².",
+        "y = 2 × 5 × 9 = 90."
+      ],
+      "result": "y = 90."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which is inverse variation?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Number of kilograms and total price at a fixed rate",
+            "whyWrong": "This is direct variation."
+          },
+          {
+            "id": "b",
+            "label": "Distance and time at a fixed speed",
+            "whyWrong": "This is direct variation."
+          },
+          {
+            "id": "c",
+            "label": "Number of workers and days to build a wall"
+          }
+        ],
+        "answer": "c",
+        "hint": "One goes up, the other goes down.",
+        "steps": [
+          "More workers take fewer days: xy is constant."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: if y varies directly as x, doubling x doubles y.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "y = kx.",
+        "steps": [
+          "y = kx, so 2x gives 2y: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Share 600 FCFA in the ratio 2 : 3. Find the larger share in FCFA.",
+        "answer": "360",
+        "hint": "5 parts.",
+        "steps": [
+          "One part = 120.",
+          "3 × 120 = 360."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "y varies directly as x and y = 20 when x = 4. Find y when x = 7.",
+        "answer": "35",
+        "hint": "Find k = 5.",
+        "steps": [
+          "k = 20/4 = 5.",
+          "y = 5 × 7 = 35."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using y = kx for the workers-and-days problem.",
+      "why": "More workers means fewer days, so the product is constant, not the ratio.",
+      "right": "Use y = k/x (or xy = k)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing y ∝ x² as y = kx.",
+      "why": "The power must be in the equation.",
+      "right": "y = kx²."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "y varies inversely as x and y = 5 when x = 6. Find y when x = 10.",
+        "answer": "3",
+        "hint": "xy = 30.",
+        "steps": [
+          "k = 5 × 6 = 30.",
+          "y = 30/10 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "y varies directly as x and inversely as z. y = 6 when x = 4 and z = 2. Find y when x = 6 and z = 4.",
+        "answer": "4.5",
+        "hint": "y = kx/z.",
+        "steps": [
+          "6 = 4k/2, so k = 3.",
+          "y = 3 × 6/4 = 4.5."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how you decide whether a situation is direct or inverse variation.",
+      "model": "Ask what happens to y when x increases. If y increases in the same proportion, the ratio y/x stays constant and it is direct variation. If y decreases in the opposite proportion, the product xy stays constant and it is inverse variation.",
+      "checklist": [
+        "Compares the changes of x and y",
+        "Mentions y/x or xy being constant",
+        "Gives an example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Building a wall",
+      "situation": "Four workers build a wall in 6 days. Assume all work at the same rate.",
+      "tasks": [
+        {
+          "prompt": "(a) Write the relation between the number of workers n and the number of days d.",
+          "answer": "Inverse: **d = k/n** with k = 4 × 6 = 24."
+        },
+        {
+          "prompt": "(b) How many days would 8 workers need?",
+          "answer": "d = 24/8 = **3 days**."
+        },
+        {
+          "prompt": "(c) How many workers are needed to finish in 2 days?",
+          "answer": "n = 24/2 = **12 workers**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A ratio a : b splits a quantity into a + b equal parts.",
+        "Direct variation: y = kx, y/x is constant.",
+        "Inverse variation: y = k/x, xy is constant.",
+        "Joint variation multiplies the variables.",
+        "Find k with the first pair of values.",
+        "Check that the answer moves in the expected direction."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Direct variation",
+          "back": "y = kx"
+        },
+        {
+          "front": "Inverse variation",
+          "back": "y = k/x"
+        },
+        {
+          "front": "Joint variation example",
+          "back": "y = kxz²"
+        },
+        {
+          "front": "Constant of variation",
+          "back": "k, found from the first pair of values"
+        },
+        {
+          "front": "Share 120 in the ratio 1 : 2",
+          "back": "40 and 80"
+        },
+        {
+          "front": "Graph of direct variation",
+          "back": "Straight line through the origin"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Share 100 in the ratio 1 : 4. Find the smaller share.",
+          "answer": "20",
+          "hint": "5 parts.",
+          "steps": [
+            "100 ÷ 5 = 20."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "y = kx with y = 15 when x = 3. Find k.",
+          "answer": "5",
+          "hint": "k = y/x.",
+          "steps": [
+            "15/3 = 5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "y = k/x with y = 4 when x = 5. Find k.",
+          "answer": "20",
+          "hint": "k = xy.",
+          "steps": [
+            "5 × 4 = 20."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "y varies directly as x². y = 18 when x = 3. Find y when x = 5.",
+          "answer": "50",
+          "hint": "k = 2.",
+          "steps": [
+            "18 = 9k, so k = 2.",
+            "y = 2 × 25 = 50."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "y varies directly as x and inversely as the square of z. y = 8 when x = 2 and z = 3. Find y when x = 5 and z = 6.",
+          "answer": "5",
+          "hint": "y = kx/z².",
+          "steps": [
+            "8 = 2k/9, so k = 36.",
+            "y = 36 × 5/36 = 5."
+          ]
+        }
+      ]
+    }
+  ]
+}

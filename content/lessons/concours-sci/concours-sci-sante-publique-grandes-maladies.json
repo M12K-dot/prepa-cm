@@ -1,0 +1,352 @@
+{
+  "slug": "concours-sci-sante-publique-grandes-maladies",
+  "locale": "fr",
+  "topicCode": "CX.CG.SANTE_PUBLIQUE",
+  "title": "Santé publique et grandes maladies",
+  "subject": "CG",
+  "exams": [
+    "IDE"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "Culture générale : santé publique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Connaître transmission et prévention des grandes maladies",
+    "Calculer prévalence et couverture vaccinale",
+    "Distinguer prévention primaire, secondaire et tertiaire"
+  ],
+  "competences": [
+    "Maîtriser : Santé publique et grandes maladies"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.CG.SANTE_PUBLIQUE"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La santé publique protège la population, pas seulement le malade. L'IDE doit connaître les grandes maladies, la prévention et quelques **indicateurs**. Contenu reconstitué : à vérifier par un enseignant ou un professionnel de santé."
+    },
+    {
+      "type": "explain",
+      "title": "Grandes maladies",
+      "md": "Le **paludisme** : parasite *Plasmodium*, transmis par la piqûre de l'**anophèle femelle** ; prévention : moustiquaire imprégnée, assainissement. Le **VIH/sida** : virus qui détruit les lymphocytes T4 ; transmission par voie sexuelle, sanguine et de la mère à l'enfant ; **pas** par la salive ni le contact simple ; prévention : préservatif, dépistage, traitement antirétroviral. Le **choléra** : bactérie transmise par l'eau et les aliments souillés ; prévention : eau potable, hygiène des mains. La **tuberculose** : bactérie (bacille de Koch), transmission par voie aérienne."
+    },
+    {
+      "type": "explain",
+      "title": "Prévention et indicateurs",
+      "md": "**Prévention primaire** : éviter la maladie (vaccination, hygiène). **Secondaire** : dépister tôt. **Tertiaire** : limiter les séquelles et les rechutes. **Prévalence = nombre de cas existants / population × 100**. **Incidence** = nouveaux cas sur une période. **Couverture vaccinale = enfants vaccinés / enfants cibles × 100**. **Létalité = décès / malades × 100**."
+    },
+    {
+      "type": "example",
+      "title": "Prévalence",
+      "statement": "Dans un village de 2 000 habitants, 100 personnes ont le paludisme.",
+      "steps": [
+        "100/2 000 × 100."
+      ],
+      "result": "Prévalence : 5 %."
+    },
+    {
+      "type": "example",
+      "title": "Couverture vaccinale",
+      "statement": "Sur 400 enfants cibles, 340 ont reçu le vaccin.",
+      "steps": [
+        "340/400 × 100."
+      ],
+      "result": "Couverture vaccinale : 85 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Prévalence (%) : 100 cas sur 2 000 habitants.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Cas/population × 100.",
+        "steps": [
+          "Cas/population × 100. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Couverture vaccinale (%) : 340 sur 400.",
+        "answer": "85",
+        "tolerance": 0,
+        "hint": "Vaccinés/cibles.",
+        "steps": [
+          "Vaccinés/cibles. Résultat : 85."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Létalité (%) : 5 décès sur 100 malades.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Décès/malades.",
+        "steps": [
+          "Décès/malades. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Cas existants pour une prévalence de 2 % dans 5 000 habitants :",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "2 % × 5 000.",
+        "steps": [
+          "2 % × 5 000. Résultat : 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Enfants non vaccinés : 400 cibles et 340 vaccinés.",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "400 − 340.",
+        "steps": [
+          "400 − 340. Résultat : 60."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire que le VIH se transmet par un simple contact.",
+      "why": "Le VIH ne se transmet ni par la poignée de main, ni par la salive, ni par les moustiques.",
+      "right": "Voies : sexuelle, sanguine, de la mère à l'enfant."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Enquête dans un district",
+      "situation": "Dans un district de 10 000 habitants, 400 personnes ont la tuberculose et 20 d'entre elles décèdent.",
+      "tasks": [
+        {
+          "prompt": "Calcule la prévalence.",
+          "points": 2,
+          "hint": "400/10 000 × 100.",
+          "answer": "4 %."
+        },
+        {
+          "prompt": "Calcule la létalité.",
+          "points": 2,
+          "hint": "20/400 × 100.",
+          "answer": "5 %."
+        },
+        {
+          "prompt": "Cite deux mesures de prévention collective.",
+          "points": 2,
+          "hint": "Vaccination et dépistage.",
+          "answer": "Vaccination des enfants, dépistage précoce et traitement."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Paludisme : anophèle femelle.",
+        "VIH : sexuelle, sanguine, mère-enfant.",
+        "Choléra : eau souillée.",
+        "Prévalence = cas/population × 100.",
+        "Vaccination = prévention primaire."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Prévalence",
+          "back": "Cas existants/population."
+        },
+        {
+          "front": "Incidence",
+          "back": "Nouveaux cas sur une période."
+        },
+        {
+          "front": "Létalité",
+          "back": "Décès/malades."
+        },
+        {
+          "front": "Prévention primaire",
+          "back": "Éviter la maladie."
+        },
+        {
+          "front": "Anophèle femelle",
+          "back": "Transmet le paludisme."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'agent du paludisme est transmis par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la mouche tsé-tsé",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'anophèle femelle"
+            },
+            {
+              "id": "c",
+              "label": "le rat",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Piqûre.",
+          "steps": [
+            "La bonne réponse est : l'anophèle femelle."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le choléra se transmet par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'air",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la piqûre de moustique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'eau et les aliments souillés"
+            }
+          ],
+          "answer": "c",
+          "hint": "Hygiène.",
+          "steps": [
+            "La bonne réponse est : l'eau et les aliments souillés."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le VIH détruit :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les lymphocytes T4"
+            },
+            {
+              "id": "b",
+              "label": "les globules rouges",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "les plaquettes",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Cellules de l'immunité.",
+          "steps": [
+            "La bonne réponse est : les lymphocytes T4."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La vaccination est une prévention :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "secondaire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "primaire"
+            },
+            {
+              "id": "c",
+              "label": "tertiaire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Elle évite la maladie.",
+          "steps": [
+            "La bonne réponse est : primaire."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Une moustiquaire imprégnée protège contre :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le choléra",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la tuberculose",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le paludisme"
+            }
+          ],
+          "answer": "c",
+          "hint": "Piqûres d'anophèle.",
+          "steps": [
+            "La bonne réponse est : le paludisme."
+          ]
+        }
+      ]
+    }
+  ]
+}

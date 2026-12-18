@@ -1,0 +1,294 @@
+{
+  "slug": "concours-admin-calculs-douaniers",
+  "locale": "fr",
+  "topicCode": "CX.MATH.DOUANE_CALCUL",
+  "title": "Calculs douaniers : valeur CAF, droits ad valorem, devises",
+  "subject": "MATH",
+  "exams": [
+    "DOUANES"
+  ],
+  "level": "Concours Douanes et Trésor (post-BAC)",
+  "series": [],
+  "chapter": "Mathématiques : calculs douaniers",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer la valeur CAF",
+    "Calculer droits de douane et TVA",
+    "Convertir des devises en FCFA"
+  ],
+  "competences": [
+    "Maîtriser : Calculs douaniers : valeur CAF, droits ad valorem, devises"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.MATH.DOUANE_CALCUL"
+  ],
+  "sources": [
+    "recon-douanes-tresor"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un importateur fait venir des marchandises : combien paiera-t-il à la douane ? Le calcul suit une chaîne simple : **valeur CAF → droits → TVA → total**."
+    },
+    {
+      "type": "explain",
+      "title": "La valeur en douane",
+      "md": "La **valeur CAF** est la valeur de la marchandise rendue au port d'arrivée : **Coût + Assurance + Fret**. Si la marchandise est facturée FOB (franco à bord), on y ajoute le **fret** et l'**assurance** : CAF = FOB + fret + assurance."
+    },
+    {
+      "type": "explain",
+      "title": "Droits et taxes",
+      "md": "Le **droit de douane ad valorem** est un pourcentage de la valeur en douane : **DD = taux × CAF**. La **TVA** s'applique sur la **CAF + droits** (+ autres taxes) au taux de **19,25 %** au Cameroun. Pour les devises : 1 euro = **655,957 FCFA** (parité fixe). Les taux de droits d'un produit sont fixés par le tarif douanier : ils sont donnés dans l'énoncé."
+    },
+    {
+      "type": "example",
+      "title": "Chaîne de calcul",
+      "statement": "FOB 5 000 000 F ; fret 400 000 F ; assurance 100 000 F ; droit de douane 20 % ; TVA 19,25 %.",
+      "steps": [
+        "CAF = 5 000 000 + 400 000 + 100 000 = 5 500 000.",
+        "DD = 20 % × 5 500 000 = 1 100 000.",
+        "Base TVA = 6 600 000 ; TVA = 19,25 % × 6 600 000."
+      ],
+      "result": "CAF 5 500 000 F ; DD 1 100 000 F ; TVA 1 270 500 F ; total des taxes 2 370 500 F."
+    },
+    {
+      "type": "example",
+      "title": "Conversion",
+      "statement": "Un colis vaut 1 000 euros.",
+      "steps": [
+        "1 000 × 655,957."
+      ],
+      "result": "655 957 FCFA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "CAF (F) : FOB 2 000 000, fret 150 000, assurance 50 000.",
+        "answer": "2200000",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 2200000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Droit de douane (F) à 10 % de 3 000 000 :",
+        "answer": "300000",
+        "tolerance": 0,
+        "hint": "10 %.",
+        "steps": [
+          "10 %. Résultat : 300000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Base de TVA (F) : CAF 5 500 000 + droits 1 100 000.",
+        "answer": "6600000",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 6600000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "TVA (F) à 19,25 % sur 1 000 000 :",
+        "answer": "192500",
+        "tolerance": 0,
+        "hint": "× 0,1925.",
+        "steps": [
+          "× 0,1925. Résultat : 192500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Valeur en FCFA de 100 euros (1 € = 655,957 F) :",
+        "answer": "65595.7",
+        "tolerance": 0.001,
+        "hint": "× 655,957.",
+        "steps": [
+          "× 655,957. Résultat : 65595.7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la TVA sur la seule valeur CAF.",
+      "why": "La TVA s'applique sur la CAF augmentée des droits de douane, pas seulement sur la CAF.",
+      "right": "Base de TVA = CAF + droits (+ autres taxes éventuelles)."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une importation",
+      "situation": "Un commerçant de Douala importe des pièces facturées 3 000 000 F FOB. Fret 250 000 F, assurance 50 000 F. Droit de douane 10 %, TVA 19,25 %.",
+      "tasks": [
+        {
+          "prompt": "Calcule la valeur CAF.",
+          "points": 2,
+          "hint": "FOB + fret + assurance.",
+          "answer": "3 300 000 F."
+        },
+        {
+          "prompt": "Calcule le droit de douane.",
+          "points": 2,
+          "hint": "10 % de la CAF.",
+          "answer": "330 000 F."
+        },
+        {
+          "prompt": "Calcule la TVA.",
+          "points": 3,
+          "hint": "19,25 % de (CAF + DD).",
+          "answer": "19,25 % × 3 630 000 = 698 775 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "CAF = FOB + fret + assurance.",
+        "DD = taux × CAF.",
+        "TVA sur CAF + droits.",
+        "TVA : 19,25 %.",
+        "1 € = 655,957 FCFA."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "CAF",
+          "back": "Coût + assurance + fret."
+        },
+        {
+          "front": "Droit ad valorem",
+          "back": "Taux × valeur en douane."
+        },
+        {
+          "front": "Base de TVA",
+          "back": "CAF + droits."
+        },
+        {
+          "front": "TVA Cameroun",
+          "back": "19,25 %."
+        },
+        {
+          "front": "1 euro",
+          "back": "655,957 FCFA."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Droit de douane (F) à 20 % de 4 000 000 :",
+          "answer": "800000",
+          "tolerance": 0,
+          "hint": "20 %.",
+          "steps": [
+            "20 %. Résultat : 800000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "CAF (F) : FOB 800 000, fret 60 000, assurance 40 000.",
+          "answer": "900000",
+          "tolerance": 0,
+          "hint": "Somme.",
+          "steps": [
+            "Somme. Résultat : 900000."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La valeur CAF comprend :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "coût seul",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "coût, assurance et fret"
+            },
+            {
+              "id": "c",
+              "label": "coût et TVA",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "C, A, F.",
+          "steps": [
+            "La bonne réponse est : coût, assurance et fret."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "TVA (F) à 19,25 % sur 2 000 000 :",
+          "answer": "385000",
+          "tolerance": 0,
+          "hint": "× 0,1925.",
+          "steps": [
+            "× 0,1925. Résultat : 385000."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Total taxes (F) : droits 300 000 et TVA 600 000.",
+          "answer": "900000",
+          "tolerance": 0,
+          "hint": "Somme.",
+          "steps": [
+            "Somme. Résultat : 900000."
+          ]
+        }
+      ]
+    }
+  ]
+}

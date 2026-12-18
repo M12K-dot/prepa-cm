@@ -1,0 +1,391 @@
+{
+  "slug": "bts-gl-algorithmique-bases",
+  "locale": "fr",
+  "topicCode": "BTS.ALGO",
+  "title": "Variables, conditions et boucles",
+  "subject": "Algorithmique",
+  "exams": [
+    "BTS_GL",
+    "BTS_RT"
+  ],
+  "level": "BTS Génie logiciel",
+  "series": [
+    "GL"
+  ],
+  "chapter": "Bases de l'algorithmique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Déclarer et affecter des variables",
+    "Écrire une condition si/sinon",
+    "Écrire une boucle et suivre une trace d'exécution"
+  ],
+  "competences": [
+    "Lire et écrire un algorithme simple",
+    "Prévoir le résultat d'un algorithme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BTS.GL.ALGO.1",
+    "BTS.GL.ALGO.2"
+  ],
+  "sources": [
+    "bts-minesup-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Avant d'écrire du code en Python ou en C, un développeur à Yaoundé pose son **algorithme** : la suite d'instructions qui résout le problème. Trois briques suffisent pour commencer : les **variables**, les **conditions** et les **boucles**."
+    },
+    {
+      "type": "definition",
+      "term": "Variable",
+      "md": "Une variable est une case mémoire **nommée** qui contient une valeur. L'**affectation** `x ← 5` range la valeur 5 dans x."
+    },
+    {
+      "type": "explain",
+      "title": "Variables et affectation",
+      "md": "On déclare une variable, puis on lui affecte une valeur avec `←`. `x ← 3` puis `x ← x + 2` donne x = 5 : on lit l'ancienne valeur (3), on ajoute 2, on range le résultat.",
+      "simpler": "Une variable, c'est une boîte avec une étiquette ; l'affectation remplace ce qu'il y a dans la boîte."
+    },
+    {
+      "type": "explain",
+      "title": "Les conditions",
+      "md": "`si condition alors … sinon …` exécute un bloc OU l'autre selon que la condition est vraie ou fausse. Exemple : `si note ≥ 10 alors afficher « admis » sinon afficher « échec »`.",
+      "more": "La condition est un test qui vaut vrai ou faux (par exemple `age ≥ 18`)."
+    },
+    {
+      "type": "explain",
+      "title": "Les boucles",
+      "md": "Une boucle répète un bloc. `pour i de 1 à n` répète n fois. `tant que condition` répète tant que la condition reste vraie. Attention à bien faire évoluer la variable, sinon la boucle ne s'arrête jamais.",
+      "simpler": "Une boucle, c'est « refais ça plusieurs fois »."
+    },
+    {
+      "type": "example",
+      "title": "Trace d'une affectation",
+      "statement": "x ← 4 ; x ← x × 3 ; que vaut x ?",
+      "steps": [
+        "x prend 4.",
+        "x ← 4 × 3 = 12."
+      ],
+      "result": "x = 12."
+    },
+    {
+      "type": "example",
+      "title": "Somme avec une boucle",
+      "statement": "s ← 0 ; pour i de 1 à 3 : s ← s + i. Que vaut s ?",
+      "steps": [
+        "i=1 : s = 0+1 = 1.",
+        "i=2 : s = 1+2 = 3.",
+        "i=3 : s = 3+3 = 6."
+      ],
+      "result": "s = 6."
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "gl-a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "x ← 7 ; x ← x + 5. Que vaut x ?",
+        "answer": "12",
+        "tolerance": 0.001,
+        "hint": "Lis puis range.",
+        "steps": [
+          "7 + 5 = 12.",
+          "x = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "gl-a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "`si note ≥ 10 alors « admis » sinon « échec »`. Avec note = 10 :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "admis"
+          },
+          {
+            "id": "b",
+            "label": "échec",
+            "whyWrong": "10 ≥ 10 est vrai."
+          }
+        ],
+        "answer": "a",
+        "hint": "Le test ≥ inclut l'égalité.",
+        "steps": [
+          "10 ≥ 10 est vrai.",
+          "Donc « admis »."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "gl-p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "s ← 0 ; pour i de 1 à 4 : s ← s + i. Valeur finale de s ?",
+        "answer": "10",
+        "tolerance": 0.001,
+        "hint": "1+2+3+4.",
+        "steps": [
+          "1+2+3+4 = 10.",
+          "s = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "gl-p2",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Ordre d'exécution : x ← 2 ; x ← x+1 ; afficher x.",
+        "answer": "aff2,inc,pr",
+        "data": {
+          "items": [
+            {
+              "id": "aff2",
+              "label": "x ← 2"
+            },
+            {
+              "id": "inc",
+              "label": "x ← x + 1"
+            },
+            {
+              "id": "pr",
+              "label": "afficher x"
+            }
+          ]
+        },
+        "hint": "De haut en bas.",
+        "steps": [
+          "On exécute ligne par ligne.",
+          "Affichage en dernier : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "gl-p3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quelle boucle répète « tant que la condition est vraie » ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "tant que"
+          },
+          {
+            "id": "b",
+            "label": "pour",
+            "whyWrong": "« pour » répète un nombre fixé de fois."
+          }
+        ],
+        "answer": "a",
+        "hint": "Boucle conditionnelle.",
+        "steps": [
+          "« tant que » teste à chaque tour.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "gl-c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "x ← 10 ; x ← x − 4. Que vaut x ?",
+        "answer": "6",
+        "tolerance": 0.001,
+        "hint": "Soustraction.",
+        "steps": [
+          "10 − 4 = 6.",
+          "x = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "gl-c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une variable sert à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "stocker une valeur nommée"
+          },
+          {
+            "id": "b",
+            "label": "afficher du texte uniquement",
+            "whyWrong": "C'est le rôle de l'affichage, pas de la variable."
+          }
+        ],
+        "answer": "a",
+        "hint": "Case mémoire.",
+        "steps": [
+          "Elle garde une valeur.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dans `tant que i < 5`, oublier d'augmenter i dans la boucle.",
+      "why": "Si i ne change jamais, la condition `i < 5` reste vraie indéfiniment : la boucle est infinie et le programme se bloque.",
+      "right": "Faire évoluer la variable de contrôle à chaque tour (par exemple `i ← i + 1`)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Variable = case mémoire nommée ; affectation `x ← valeur`.",
+        "Condition `si … alors … sinon …` : un bloc ou l'autre.",
+        "Boucle `pour` (nombre fixé) ou `tant que` (condition).",
+        "Toujours faire évoluer la variable de contrôle d'une boucle `tant que`."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Affectation",
+          "back": "Ranger une valeur dans une variable : x ← 5."
+        },
+        {
+          "front": "si … sinon …",
+          "back": "Exécute un bloc OU l'autre selon une condition vraie/fausse."
+        },
+        {
+          "front": "Boucle pour",
+          "back": "Répète un nombre connu de fois (i de 1 à n)."
+        },
+        {
+          "front": "Risque d'une boucle tant que",
+          "back": "Boucle infinie si la condition ne devient jamais fausse."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "gl-q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "x ← 3 ; x ← x × 4. x ?",
+          "answer": "12",
+          "tolerance": 0.001,
+          "hint": "3×4.",
+          "steps": [
+            "3×4=12.",
+            "x=12."
+          ]
+        },
+        {
+          "id": "gl-q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "s ← 0 ; pour i de 1 à 5 : s ← s+i. s ?",
+          "answer": "15",
+          "tolerance": 0.001,
+          "hint": "1..5.",
+          "steps": [
+            "1+2+3+4+5=15.",
+            "s=15."
+          ]
+        },
+        {
+          "id": "gl-q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "`x ← x + 1` s'appelle :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une affectation"
+            },
+            {
+              "id": "b",
+              "label": "une condition",
+              "whyWrong": "Pas de test ici."
+            }
+          ],
+          "answer": "a",
+          "hint": "On range une valeur.",
+          "steps": [
+            "C'est une affectation.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "gl-q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "note = 8, `si note ≥ 10 … sinon …` affiche :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "échec"
+            },
+            {
+              "id": "b",
+              "label": "admis",
+              "whyWrong": "8 < 10."
+            }
+          ],
+          "answer": "a",
+          "hint": "8 < 10.",
+          "steps": [
+            "Condition fausse.",
+            "Donc échec."
+          ]
+        },
+        {
+          "id": "gl-q5",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Ordre : a ← 1 ; a ← a+1 ; afficher a",
+          "answer": "i,p,f",
+          "data": {
+            "items": [
+              {
+                "id": "i",
+                "label": "a ← 1"
+              },
+              {
+                "id": "p",
+                "label": "a ← a+1"
+              },
+              {
+                "id": "f",
+                "label": "afficher a"
+              }
+            ]
+          },
+          "hint": "Ligne par ligne.",
+          "steps": [
+            "Affiche 2.",
+            "Affichage en dernier."
+          ]
+        }
+      ]
+    }
+  ]
+}

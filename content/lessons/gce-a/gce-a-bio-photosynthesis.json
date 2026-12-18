@@ -1,0 +1,467 @@
+{
+  "slug": "gce-a-bio-photosynthesis",
+  "locale": "en",
+  "topicCode": "GA.SVT.PHOTOSYNTHESIS",
+  "title": "Photosynthesis: light-dependent and light-independent reactions",
+  "subject": "SVT",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Physiology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe the pigments and the sites of the two stages of photosynthesis",
+    "Outline the light-dependent reaction and the Calvin cycle",
+    "Compare C3 and C4 plants and name limiting factors"
+  ],
+  "competences": [
+    "Track ATP, NADPH, CO₂ and RuBP through the process",
+    "Interpret limiting-factor graphs"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.BIO.PHY.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A maize field near Bafoussam and a cocoa plant under shade both make sugar from CO₂ and water using light. Photosynthesis happens in two linked stages inside the chloroplast."
+    },
+    {
+      "type": "explain",
+      "title": "The two stages",
+      "md": "The **light-dependent reaction** occurs on the thylakoid membranes. Chlorophyll absorbs light; water is split (photolysis): 2H₂O → 4H⁺ + 4e⁻ + O₂. Electrons pass along a chain, producing ATP (photophosphorylation) and reducing NADP to NADPH. The **light-independent reaction** (Calvin cycle) occurs in the stroma: CO₂ is fixed by RuBP (5C) with the enzyme rubisco to give two molecules of GP (3C). GP is reduced to TP using ATP and NADPH; most TP regenerates RuBP, the rest makes glucose and other organic molecules.",
+      "simpler": "Light makes ATP and NADPH; the Calvin cycle uses them to turn CO₂ into sugar."
+    },
+    {
+      "type": "explain",
+      "title": "C3 and C4 plants and limiting factors",
+      "md": "In C3 plants (wheat, rice, cocoa) rubisco also binds O₂ (photorespiration), which wastes energy in hot, dry conditions. C4 plants (maize, sugar cane) first fix CO₂ in mesophyll cells with PEP carboxylase into a 4-carbon acid, which is moved to bundle sheath cells where CO₂ is released near rubisco. This avoids photorespiration and is efficient at high temperature and light. The rate of photosynthesis is limited by the factor in shortest supply: light intensity, CO₂ concentration or temperature.",
+      "simpler": "C4 plants concentrate CO₂ round rubisco, so they work well in hot sunny places."
+    },
+    {
+      "type": "definition",
+      "term": "Photolysis",
+      "md": "The splitting of water using light energy, giving H⁺, electrons and oxygen."
+    },
+    {
+      "type": "definition",
+      "term": "Limiting factor",
+      "md": "The factor in shortest supply, which controls the rate of a process."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Overall equation",
+      "md": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in the presence of light and chlorophyll."
+    },
+    {
+      "type": "formula",
+      "label": "Overall equation",
+      "expr": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+    },
+    {
+      "type": "method",
+      "title": "Answering a photosynthesis question",
+      "steps": [
+        "Say which stage and where it happens.",
+        "Name the inputs and outputs (ATP, NADPH, CO₂, RuBP, GP, TP).",
+        "For a graph, identify the limiting factor on each section of the curve.",
+        "For a change in conditions, predict GP and RuBP levels."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Light switched off",
+      "statement": "A lit algal culture is suddenly darkened. Predict the change in GP and RuBP.",
+      "steps": [
+        "Light-dependent reactions stop, so ATP and NADPH fall.",
+        "GP cannot be reduced, so GP accumulates.",
+        "RuBP is not regenerated, so RuBP falls."
+      ],
+      "result": "GP rises and RuBP falls"
+    },
+    {
+      "type": "example",
+      "title": "CO₂ removed",
+      "statement": "The CO₂ supply is stopped in constant light. Predict the change.",
+      "steps": [
+        "No CO₂ to combine with RuBP, so RuBP accumulates.",
+        "Less GP is made, so GP falls."
+      ],
+      "result": "RuBP rises and GP falls"
+    },
+    {
+      "type": "example",
+      "title": "Limiting factor",
+      "statement": "On a graph the rate rises with light then levels off. Explain the plateau.",
+      "steps": [
+        "Light is no longer limiting.",
+        "Another factor such as CO₂ concentration or temperature is limiting."
+      ],
+      "result": "A different factor limits the rate"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The Calvin cycle takes place in the:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "stroma"
+          },
+          {
+            "id": "b",
+            "label": "thylakoid membrane",
+            "whyWrong": "That is for the light-dependent reaction."
+          },
+          {
+            "id": "c",
+            "label": "mitochondrial matrix",
+            "whyWrong": "That is for respiration."
+          }
+        ],
+        "answer": "a",
+        "hint": "Think of the fluid of the chloroplast.",
+        "steps": [
+          "The stroma."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: oxygen released in photosynthesis comes from water.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Photolysis.",
+        "steps": [
+          "It comes from water splitting."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Which product of the light-dependent reaction is used to reduce GP to TP?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ATP and NADPH"
+          },
+          {
+            "id": "b",
+            "label": "O₂ only",
+            "whyWrong": "Oxygen is released, not used."
+          },
+          {
+            "id": "c",
+            "label": "Glucose",
+            "whyWrong": "Glucose is a product of the cycle."
+          }
+        ],
+        "answer": "a",
+        "hint": "Reduction needs energy and reducing power.",
+        "steps": [
+          "ATP and NADPH."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many carbon atoms are in one molecule of RuBP?",
+        "answer": "5",
+        "hint": "Five-carbon sugar.",
+        "steps": [
+          "RuBP has 5 carbons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Glucose has 6 carbons and each carbon comes from one fixed CO₂. How many CO₂ must be fixed to make one glucose?",
+        "answer": "6",
+        "hint": "Six carbons, one per CO₂.",
+        "steps": [
+          "Glucose has 6 carbons, each from one CO₂."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "A maize plant (C4) is compared with a wheat plant (C3) at high temperature and strong light. Which statement is correct?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Maize has less photorespiration"
+          },
+          {
+            "id": "b",
+            "label": "Wheat concentrates CO₂ in bundle sheath cells",
+            "whyWrong": "That is C4."
+          },
+          {
+            "id": "c",
+            "label": "Both have exactly the same rate",
+            "whyWrong": "C4 is more efficient here."
+          }
+        ],
+        "answer": "a",
+        "hint": "PEP carboxylase concentrates CO₂.",
+        "steps": [
+          "Maize concentrates CO₂ near rubisco."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying the oxygen comes from CO₂.",
+      "why": "The O₂ comes from the splitting of water in the light-dependent reaction.",
+      "right": "Say photolysis of water releases O₂."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the Calvin cycle stops soon after the light is switched off.",
+      "model": "The cycle needs ATP and NADPH from the light-dependent reaction. Without light these run out, GP cannot be reduced, and RuBP is not regenerated, so the cycle halts.",
+      "checklist": [
+        "I linked the cycle to ATP and NADPH",
+        "I explained why GP accumulates",
+        "I mentioned RuBP regeneration"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Greenhouse tomatoes",
+      "situation": "A grower raises the CO₂ level in a greenhouse in strong light.",
+      "tasks": [
+        {
+          "prompt": "Explain why the rate of photosynthesis increases.",
+          "points": 2,
+          "hint": "Think of limiting factors.",
+          "answer": "CO₂ was limiting; more CO₂ is fixed by rubisco, so more GP and TP form."
+        },
+        {
+          "prompt": "Predict the effect on RuBP and GP at first.",
+          "points": 2,
+          "hint": "RuBP combines with CO₂.",
+          "answer": "More fixation uses RuBP so RuBP falls, and GP rises."
+        },
+        {
+          "prompt": "Suggest why the rate eventually stops rising.",
+          "points": 1,
+          "hint": "A plateau.",
+          "answer": "Another factor, such as light or temperature, becomes limiting."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Light-dependent site",
+          "back": "Thylakoid membranes"
+        },
+        {
+          "front": "Calvin cycle site",
+          "back": "Stroma"
+        },
+        {
+          "front": "Enzyme that fixes CO₂",
+          "back": "Rubisco"
+        },
+        {
+          "front": "C4 example",
+          "back": "Maize"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Light reaction makes ATP, NADPH and O₂ from photolysis.",
+        "Calvin cycle fixes CO₂ with RuBP to give GP, then TP.",
+        "C4 plants avoid photorespiration.",
+        "Rate is set by the limiting factor."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The first stable compound formed in the Calvin cycle has how many carbons?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3"
+            },
+            {
+              "id": "b",
+              "label": "5",
+              "whyWrong": "That is RuBP."
+            },
+            {
+              "id": "c",
+              "label": "6",
+              "whyWrong": "That is unstable and splits at once."
+            }
+          ],
+          "answer": "a",
+          "hint": "GP.",
+          "steps": [
+            "Three."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in the dark, RuBP builds up because it can no longer be regenerated.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Without light GP is not reduced, so RuBP falls.",
+          "steps": [
+            "RuBP falls."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which gas is the limiting factor if a plant is in strong light at 25 °C in a sealed bag?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "carbon dioxide"
+            },
+            {
+              "id": "b",
+              "label": "oxygen",
+              "whyWrong": "O₂ is a product."
+            },
+            {
+              "id": "c",
+              "label": "nitrogen",
+              "whyWrong": "Not used."
+            }
+          ],
+          "answer": "a",
+          "hint": "CO₂ is used up.",
+          "steps": [
+            "CO₂."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Photophosphorylation produces:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ATP"
+            },
+            {
+              "id": "b",
+              "label": "glucose",
+              "whyWrong": "That is from the Calvin cycle."
+            },
+            {
+              "id": "c",
+              "label": "rubisco",
+              "whyWrong": "An enzyme, not a product."
+            }
+          ],
+          "answer": "a",
+          "hint": "In the thylakoid.",
+          "steps": [
+            "ATP."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "In C4 plants, CO₂ is first fixed by:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "PEP carboxylase"
+            },
+            {
+              "id": "b",
+              "label": "rubisco",
+              "whyWrong": "That is for the Calvin cycle."
+            },
+            {
+              "id": "c",
+              "label": "ATP synthase",
+              "whyWrong": "That makes ATP."
+            }
+          ],
+          "answer": "a",
+          "hint": "Mesophyll cells.",
+          "steps": [
+            "PEP carboxylase."
+          ]
+        }
+      ]
+    }
+  ]
+}

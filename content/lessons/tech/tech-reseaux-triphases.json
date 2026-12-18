@@ -1,0 +1,449 @@
+{
+  "slug": "tech-reseaux-triphases",
+  "locale": "fr",
+  "topicCode": "TE.TECH.TRIPHASE",
+  "title": "Réseaux triphasés équilibrés : couplages étoile et triangle, puissances",
+  "subject": "TECH",
+  "exams": [
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Terminale F3",
+  "series": [
+    "F3"
+  ],
+  "chapter": "Électrotechnique : réseaux triphasés",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguer tensions simples et tensions composées d'un réseau triphasé",
+    "Choisir le couplage étoile ou triangle d'un récepteur à partir de sa plaque signalétique",
+    "Calculer les puissances active, réactive et apparente d'un récepteur triphasé équilibré"
+  ],
+  "competences": [
+    "Lire la plaque d'un moteur triphasé et en déduire son couplage",
+    "Calculer le courant en ligne absorbé par une machine d'atelier"
+  ],
+  "prerequisites": [
+    "TE.TECH.ALT_MONO"
+  ],
+  "syllabusRefs": [
+    "TECH.F3.TRIPHASE"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les scieries de l'Est, les ateliers de soudure de Douala ou les stations de pompage sont alimentés en **triphasé** : quatre fils (trois phases et le neutre) au lieu de deux. Ce réseau transporte davantage de puissance avec moins de cuivre et fait tourner naturellement les moteurs asynchrones.\n\nTu vas apprendre à lire un réseau 230 V / 400 V, à coupler un récepteur en étoile ou en triangle et à calculer ses puissances."
+    },
+    {
+      "type": "explain",
+      "title": "Tensions simples et tensions composées",
+      "md": "Un réseau triphasé comporte trois phases (L1, L2, L3) et souvent un neutre N.\n- Une **tension simple** V est mesurée entre une phase et le neutre.\n- Une **tension composée** U est mesurée entre deux phases.\n\nLes trois tensions simples ont la même valeur efficace et sont décalées de 120° (un tiers de période). On montre avec le diagramme de Fresnel que **U = V √3**.\n\nAu Cameroun, le réseau basse tension de distribution est noté **230 V / 400 V** : V = 230 V et U = 230 × 1,732 ≈ 400 V.",
+      "simpler": "Entre une phase et le neutre on mesure environ 230 V ; entre deux phases on mesure environ 400 V, soit √3 fois plus."
+    },
+    {
+      "type": "lab",
+      "title": "Puissance triphasée P = √3·U·I·cos φ",
+      "md": "En triphasé équilibré, la puissance active fait intervenir le facteur √3 avec la tension composée U.",
+      "params": [
+        {
+          "name": "U",
+          "label": "tension composée U (V)",
+          "min": 0,
+          "max": 600,
+          "step": 10,
+          "value": 400
+        },
+        {
+          "name": "I",
+          "label": "courant de ligne I (A)",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "value": 10
+        },
+        {
+          "name": "cosphi",
+          "label": "cos φ",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.8
+        }
+      ],
+      "outputs": [
+        {
+          "label": "P = √3·U·I·cos φ",
+          "expr": "sqrt(3)*U*I*cosphi",
+          "unit": "W",
+          "digits": 0
+        }
+      ],
+      "caption": "√3 ≈ 1,732 : c'est le lien entre tension simple et tension composée."
+    },
+    {
+      "type": "definition",
+      "term": "Couplages étoile (Y) et triangle (Δ)",
+      "md": "Un récepteur triphasé comprend trois éléments identiques (bobinages ou résistances).\n- **Étoile (Y)** : chaque élément est branché entre une phase et le point neutre. Il reçoit la tension simple V et il est traversé par le courant de ligne : J = I.\n- **Triangle (Δ)** : chaque élément est branché entre deux phases. Il reçoit la tension composée U, et le courant de ligne vaut I = J √3, où J est le courant dans un élément."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Choisir le couplage d'après la plaque signalétique",
+      "md": "La plaque d'un moteur porte deux tensions, par exemple **230 V / 400 V**. La plus petite est la tension que peut supporter **un enroulement**.\n- Si la tension composée du réseau est égale à la **plus grande** valeur de la plaque, on couple en **étoile**.\n- Si elle est égale à la **plus petite** valeur, on couple en **triangle**.\n\nExemple : moteur 230 V / 400 V sur réseau 230 V / 400 V : chaque enroulement doit recevoir 230 V, donc couplage étoile."
+    },
+    {
+      "type": "formula",
+      "label": "Puissances d'un récepteur triphasé équilibré (quel que soit le couplage)",
+      "expr": "P = √3 U I cos φ   ;   Q = √3 U I sin φ   ;   S = √3 U I",
+      "md": "U est la tension composée, I le courant de ligne et φ le déphasage propre à chaque élément du récepteur."
+    },
+    {
+      "type": "explain",
+      "title": "D'où vient le facteur √3 ?",
+      "md": "Un récepteur équilibré, c'est trois récepteurs monophasés identiques. Sa puissance active vaut donc trois fois celle d'un élément : P = 3 × (tension sur l'élément) × J × cos φ.\n\n- En étoile : P = 3 V I cos φ = 3 (U/√3) I cos φ = √3 U I cos φ.\n- En triangle : P = 3 U J cos φ = 3 U (I/√3) cos φ = √3 U I cos φ.\n\nLa même formule convient donc aux deux couplages, à condition d'utiliser les grandeurs **de ligne** U et I.",
+      "more": "Le théorème de Boucherot reste valable : pour une installation triphasée, on additionne les P et les Q de tous les récepteurs, puis S = √(P² + Q²) et I = S / (√3 U)."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un récepteur triphasé",
+      "steps": [
+        "Identifier V et U du réseau (U = V √3).",
+        "Déterminer le couplage et la tension appliquée à chaque élément (V en étoile, U en triangle).",
+        "Calculer le courant J dans un élément, puis le courant de ligne (I = J en étoile, I = J √3 en triangle).",
+        "Calculer P = √3 U I cos φ, Q = √3 U I sin φ et S = √3 U I."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Moteur d'une scierie",
+      "statement": "Un moteur triphasé de scierie à Bertoua est alimenté par un réseau 230 V / 400 V. Il absorbe un courant de ligne de 10 A avec un facteur de puissance de 0,85. Calcule ses puissances apparente et active.",
+      "steps": [
+        "S = √3 U I = 1,732 × 400 × 10 ≈ 6 928 VA.",
+        "P = S cos φ = 6 928 × 0,85 ≈ 5 889 W."
+      ],
+      "result": "S ≈ 6,93 kVA ; P ≈ 5,89 kW."
+    },
+    {
+      "type": "example",
+      "title": "Four à résistances : étoile ou triangle ?",
+      "statement": "Un four de boulangerie comporte trois résistances identiques de 50 Ω, alimentées par un réseau 230 V / 400 V. Calcule la puissance du four couplé en étoile, puis en triangle.",
+      "steps": [
+        "Étoile : chaque résistance reçoit V = 230 V ; J = 230 / 50 = 4,6 A ; P = 3 × 230 × 4,6 = 3 174 W.",
+        "Triangle : chaque résistance reçoit U = 400 V ; J = 400 / 50 = 8 A ; P = 3 × 400 × 8 = 9 600 W.",
+        "Courant de ligne en triangle : I = 8 × 1,732 ≈ 13,9 A.",
+        "Rapport : 9 600 / 3 174 ≈ 3 (exactement 3 si U = V √3 sans arrondi)."
+      ],
+      "result": "P ≈ 3,17 kW en étoile et 9,6 kW en triangle : le triangle donne environ 3 fois plus de puissance."
+    },
+    {
+      "type": "example",
+      "title": "Courant appelé par une pompe",
+      "statement": "Une pompe triphasée de 15 kW (puissance absorbée) fonctionne sous 400 V entre phases avec cos φ = 0,85. Calcule le courant de ligne.",
+      "steps": [
+        "I = P / (√3 U cos φ).",
+        "√3 U cos φ = 1,732 × 400 × 0,85 ≈ 588,9.",
+        "I = 15 000 / 588,9 ≈ 25,5 A."
+      ],
+      "result": "I ≈ 25,5 A.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La tension entre une phase et le neutre d'un réseau vaut 230 V. Quelle est la tension entre deux phases ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "230 V",
+            "whyWrong": "C'est la tension simple."
+          },
+          {
+            "id": "b",
+            "label": "environ 400 V"
+          },
+          {
+            "id": "c",
+            "label": "460 V",
+            "whyWrong": "Les tensions sont décalées de 120° : on ne les additionne pas simplement."
+          }
+        ],
+        "answer": "b",
+        "hint": "U = V √3.",
+        "steps": [
+          "U = 230 × 1,732 ≈ 398 V, arrondi à 400 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans un couplage étoile, le courant de ligne est égal au courant qui traverse chaque élément du récepteur.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "En étoile, chaque élément est en série avec un fil de ligne.",
+        "steps": [
+          "En étoile, I = J.",
+          "C'est en triangle que I = J √3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un ancien réseau a une tension simple de 127 V. Calcule sa tension composée, en V (arrondi à l'unité).",
+        "answer": "220",
+        "tolerance": 0.01,
+        "hint": "U = V √3.",
+        "steps": [
+          "U = 127 × 1,732 ≈ 220 V : c'est le réseau 127 V / 220 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un compresseur triphasé absorbe 20 A sous 400 V avec cos φ = 0,8. Calcule sa puissance active, en W.",
+        "answer": "11085",
+        "tolerance": 0.01,
+        "hint": "P = √3 U I cos φ.",
+        "steps": [
+          "P = 1,732 × 400 × 20 × 0,8 ≈ 11 085 W, soit environ 11,1 kW."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un moteur couplé en triangle a un courant de 5 A dans chaque enroulement. Calcule le courant de ligne, en A.",
+        "answer": "8.66",
+        "tolerance": 0.01,
+        "hint": "En triangle, I = J √3.",
+        "steps": [
+          "I = 5 × 1,732 ≈ 8,66 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un récepteur triphasé absorbe 10 A sous 400 V avec cos φ = 0,8. Calcule sa puissance réactive, en var (arrondi à l'unité).",
+        "answer": "4157",
+        "tolerance": 0.01,
+        "hint": "Q = √3 U I sin φ, avec sin φ = 0,6.",
+        "steps": [
+          "sin φ = √(1 − 0,64) = 0,6.",
+          "Q = 1,732 × 400 × 10 × 0,6 ≈ 4 157 var."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Coupler en triangle un moteur 230 V / 400 V sur un réseau 230 V / 400 V.",
+      "why": "En triangle, chaque enroulement recevrait 400 V alors qu'il est prévu pour 230 V : le moteur chaufferait et grillerait.",
+      "right": "Coupler en étoile : chaque enroulement reçoit alors 400 / √3 ≈ 230 V."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer P = 3 U I cos φ avec U = 400 V et I le courant de ligne.",
+      "why": "Le facteur 3 ne s'applique qu'avec la tension et le courant d'un élément ; avec les grandeurs de ligne U et I, il faut √3.",
+      "right": "P = √3 U I cos φ (grandeurs de ligne) ou P = 3 × (tension d'un élément) × J × cos φ."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Tension simple V (phase-neutre), tension composée U (phase-phase) : U = V √3.",
+        "Étoile : chaque élément reçoit V et I = J.",
+        "Triangle : chaque élément reçoit U et I = J √3.",
+        "P = √3 U I cos φ, Q = √3 U I sin φ, S = √3 U I, quel que soit le couplage.",
+        "Plaque 230 V / 400 V sur réseau 400 V entre phases : couplage étoile."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation entre tension composée et tension simple",
+          "back": "U = V √3"
+        },
+        {
+          "front": "Courant de ligne en triangle",
+          "back": "I = J √3"
+        },
+        {
+          "front": "Courant de ligne en étoile",
+          "back": "I = J"
+        },
+        {
+          "front": "Puissance active triphasée",
+          "back": "P = √3 U I cos φ"
+        },
+        {
+          "front": "Puissance apparente triphasée",
+          "back": "S = √3 U I"
+        },
+        {
+          "front": "Moteur 230/400 V sur réseau 230/400 V",
+          "back": "Couplage étoile"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un moteur porte la plaque 400 V / 690 V. Le réseau est 230 V / 400 V. Quel couplage faut-il ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Étoile",
+              "whyWrong": "Chaque enroulement ne recevrait que 230 V au lieu de 400 V : le moteur serait sous-alimenté."
+            },
+            {
+              "id": "b",
+              "label": "Triangle"
+            }
+          ],
+          "answer": "b",
+          "hint": "La plus petite tension de la plaque est celle d'un enroulement.",
+          "steps": [
+            "Un enroulement supporte 400 V.",
+            "La tension composée du réseau vaut 400 V : chaque enroulement doit être entre deux phases, donc triangle."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule la puissance apparente, en VA, d'un récepteur qui absorbe 10 A sous 400 V entre phases (arrondi à l'unité).",
+          "answer": "6928",
+          "tolerance": 0.01,
+          "hint": "S = √3 U I.",
+          "steps": [
+            "S = 1,732 × 400 × 10 ≈ 6 928 VA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Trois lampes identiques de 100 W chacune sont couplées en étoile sur un réseau 230 V / 400 V. Quelle est la puissance totale, en W ?",
+          "answer": "300",
+          "hint": "Chaque lampe reçoit sa tension nominale de 230 V.",
+          "steps": [
+            "Chaque lampe fonctionne normalement sous 230 V et consomme 100 W.",
+            "P = 3 × 100 = 300 W."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un four triphasé de 9 600 W, purement résistif, est alimenté sous 400 V. Calcule le courant de ligne, en A (une décimale).",
+          "answer": "13.9",
+          "tolerance": 0.01,
+          "hint": "I = P / (√3 U cos φ), avec cos φ = 1.",
+          "steps": [
+            "I = 9 600 / (1,732 × 400 × 1) = 9 600 / 692,8 ≈ 13,9 A."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque couplage à la tension reçue par un élément et au courant de ligne.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Étoile"
+              },
+              {
+                "id": "2",
+                "label": "Triangle"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Élément sous U ; I = J √3"
+              },
+              {
+                "id": "b",
+                "label": "Élément sous V ; I = J"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"a\"}",
+          "hint": "En étoile, chaque élément est relié au neutre.",
+          "steps": [
+            "Étoile : tension simple V, I = J.",
+            "Triangle : tension composée U, I = J √3."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : trois mêmes résistances consomment environ trois fois plus de puissance couplées en triangle que couplées en étoile sur le même réseau.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Compare les tensions reçues : U = V √3, et P varie comme le carré de la tension.",
+          "steps": [
+            "Chaque résistance reçoit √3 fois plus de tension en triangle.",
+            "P = (tension)² / R : la puissance est multipliée par (√3)² = 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

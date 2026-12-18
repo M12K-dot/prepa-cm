@@ -1,0 +1,392 @@
+{
+  "slug": "tech-bilan-fonctionnel",
+  "locale": "fr",
+  "topicCode": "CX.COMPTA.BILAN_FONCTIONNEL",
+  "title": "Bilan fonctionnel : FRNG, BFR et trésorerie nette",
+  "subject": "COMPTA",
+  "exams": [
+    "BAC_TECH",
+    "BTS",
+    "CL_TLE"
+  ],
+  "level": "Terminale CG",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Comptabilité analytique et gestion : le bilan fonctionnel",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le fonds de roulement net global (FRNG)",
+    "Calculer le besoin en fonds de roulement (BFR)",
+    "En déduire la trésorerie nette et l'interpréter"
+  ],
+  "competences": [
+    "Diagnostiquer l'équilibre financier d'une entreprise à partir de son bilan fonctionnel"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.CG.RESULTAT"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un grossiste de Bertoua a de bonnes ventes, mais son compte en banque est souvent à découvert. Est-il en difficulté ? Le **bilan fonctionnel** classe les éléments du bilan selon leur rôle (investir, exploiter, financer) pour savoir si l'entreprise finance correctement son activité."
+    },
+    {
+      "type": "definition",
+      "term": "Fonds de roulement net global (FRNG)",
+      "md": "Part des **ressources stables** (qui restent longtemps dans l'entreprise) qui reste disponible après avoir financé les **emplois stables** (les investissements). FRNG = ressources stables − emplois stables."
+    },
+    {
+      "type": "explain",
+      "title": "Ressources stables et emplois stables",
+      "md": "- **Ressources stables** : capitaux propres, amortissements et provisions durables, dettes financières (emprunts à long terme).\n- **Emplois stables** : immobilisations, évaluées en valeur **brute** (avant amortissement).\n\nLes immobilisations sont prises en valeur brute parce que les amortissements sont comptés du côté des ressources stables.",
+      "simpler": "Ce que l'entreprise a de durable moins ce qu'elle a immobilisé."
+    },
+    {
+      "type": "explain",
+      "title": "Le besoin en fonds de roulement (BFR)",
+      "md": "L'activité courante crée un décalage entre ce qu'on paie et ce qu'on encaisse. L'entreprise doit stocker (stocks) et attendre ses clients (créances), tandis que ses fournisseurs lui font crédit (dettes d'exploitation). Le **BFR** mesure ce besoin de financement : BFR = (stocks + créances d'exploitation) − dettes d'exploitation.",
+      "more": "Un BFR positif est normal pour une entreprise qui vend à crédit. Il doit être couvert par le FRNG."
+    },
+    {
+      "type": "formula",
+      "label": "FRNG",
+      "expr": "FRNG = ressources stables - emplois stables",
+      "md": "Ressources stables = capitaux propres + amortissements et provisions + dettes financières. Emplois stables = immobilisations brutes."
+    },
+    {
+      "type": "formula",
+      "label": "BFR",
+      "expr": "BFR = (stocks + créances d'exploitation) - dettes d'exploitation"
+    },
+    {
+      "type": "formula",
+      "label": "Trésorerie nette",
+      "expr": "TN = FRNG - BFR",
+      "md": "Même résultat que : trésorerie active (banque, caisse) − trésorerie passive (découverts)."
+    },
+    {
+      "type": "method",
+      "title": "Faire le diagnostic financier",
+      "steps": [
+        "Calculer les ressources stables et les emplois stables, puis le FRNG.",
+        "Calculer le BFR à partir des stocks, créances et dettes d'exploitation.",
+        "Calculer la trésorerie nette : FRNG − BFR.",
+        "Interpréter : TN positive = marge de sécurité ; TN négative = recours au découvert bancaire."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Calcul du FRNG",
+      "statement": "Capitaux propres 8 000 000 F ; amortissements 2 000 000 F ; dettes financières 5 000 000 F ; immobilisations brutes 12 000 000 F. Calcule le FRNG.",
+      "steps": [
+        "Ressources stables = 8 000 000 + 2 000 000 + 5 000 000 = 15 000 000.",
+        "FRNG = 15 000 000 − 12 000 000 = 3 000 000."
+      ],
+      "result": "FRNG = 3 000 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Calcul du BFR",
+      "statement": "Stocks 2 500 000 F ; créances clients 3 000 000 F ; dettes fournisseurs 2 000 000 F ; dettes fiscales 700 000 F. Calcule le BFR.",
+      "steps": [
+        "Actif d'exploitation = 2 500 000 + 3 000 000 = 5 500 000.",
+        "Dettes d'exploitation = 2 000 000 + 700 000 = 2 700 000.",
+        "BFR = 5 500 000 − 2 700 000 = 2 800 000."
+      ],
+      "result": "BFR = 2 800 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Trésorerie nette",
+      "statement": "Avec FRNG = 3 000 000 F et BFR = 2 800 000 F, calcule la trésorerie nette. Vérifie avec une trésorerie active de 600 000 F et une trésorerie passive de 400 000 F.",
+      "steps": [
+        "TN = 3 000 000 − 2 800 000 = 200 000.",
+        "Contrôle : 600 000 − 400 000 = 200 000."
+      ],
+      "result": "TN = 200 000 F : l'entreprise est à l'équilibre avec une petite marge."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le FRNG est égal à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ressources stables − emplois stables"
+          },
+          {
+            "id": "b",
+            "label": "stocks + créances − dettes",
+            "whyWrong": "C'est la formule du BFR."
+          },
+          {
+            "id": "c",
+            "label": "capitaux propres − dettes",
+            "whyWrong": "Ce n'est pas un calcul du bilan fonctionnel."
+          }
+        ],
+        "answer": "a",
+        "hint": "Stable moins stable.",
+        "steps": [
+          "Le FRNG compare ressources et emplois stables.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Ressources stables 15 000 000 F ; emplois stables 12 000 000 F. FRNG (en F) ?",
+        "answer": "3000000",
+        "tolerance": 0,
+        "hint": "Ressources − emplois.",
+        "steps": [
+          "15 000 000 − 12 000 000 = 3 000 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Stocks 1 500 000 F ; créances 1 000 000 F ; dettes d'exploitation 800 000 F. BFR (en F) ?",
+        "answer": "1700000",
+        "tolerance": 0,
+        "hint": "(Stocks + créances) − dettes.",
+        "steps": [
+          "1 500 000 + 1 000 000 = 2 500 000.",
+          "2 500 000 − 800 000 = 1 700 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "FRNG 2 000 000 F ; BFR 2 500 000 F. De combien le BFR dépasse-t-il le FRNG, c'est-à-dire quel est le découvert (en F) ?",
+        "answer": "500000",
+        "tolerance": 0,
+        "hint": "TN = FRNG − BFR est négative.",
+        "steps": [
+          "TN = 2 000 000 − 2 500 000 = −500 000.",
+          "Découvert de 500 000 F."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Capitaux propres 6 000 000 F ; amortissements 1 000 000 F ; dettes financières 3 000 000 F ; immobilisations brutes 8 500 000 F. FRNG (en F) ?",
+        "answer": "1500000",
+        "tolerance": 0,
+        "hint": "Additionne d'abord les ressources stables.",
+        "steps": [
+          "Ressources stables = 6 000 000 + 1 000 000 + 3 000 000 = 10 000 000.",
+          "FRNG = 10 000 000 − 8 500 000 = 1 500 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "FRNG 1 500 000 F ; stocks 1 200 000 F ; créances 900 000 F ; dettes d'exploitation 1 100 000 F. Trésorerie nette (en F) ?",
+        "answer": "500000",
+        "tolerance": 0,
+        "hint": "BFR d'abord, puis FRNG − BFR.",
+        "steps": [
+          "BFR = 1 200 000 + 900 000 − 1 100 000 = 1 000 000.",
+          "TN = 1 500 000 − 1 000 000 = 500 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre les immobilisations en valeur nette dans le calcul du FRNG tout en ajoutant les amortissements aux ressources stables.",
+      "why": "Les amortissements seraient comptés deux fois : une fois en réduisant l'emploi, une fois en augmentant les ressources. Le FRNG serait surévalué.",
+      "right": "Prendre les immobilisations en valeur brute et ajouter les amortissements aux ressources stables."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade ce que signifie une trésorerie nette négative alors que l'entreprise a un bénéfice.",
+      "model": "La trésorerie nette est la différence entre le FRNG et le BFR. Si elle est négative, les ressources stables ne suffisent pas à financer l'activité courante (stocks et créances clients moins dettes fournisseurs). L'entreprise comble le manque avec un découvert bancaire. Un bénéfice ne suffit pas : il peut rester dans les stocks ou dans les créances non encaissées. Il faut renforcer le FRNG (capital, emprunt long terme) ou réduire le BFR (stocks, délai clients).",
+      "checklist": [
+        "Définit TN = FRNG − BFR",
+        "Relie la TN négative au découvert bancaire",
+        "Propose une action : augmenter le FRNG ou réduire le BFR"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Diagnostic d'un grossiste",
+      "situation": "Un grossiste présente : capitaux propres 9 000 000 F ; amortissements 3 000 000 F ; dettes financières 4 000 000 F ; immobilisations brutes 14 000 000 F ; stocks 3 500 000 F ; créances clients 2 500 000 F ; dettes fournisseurs 3 000 000 F ; dettes fiscales et sociales 500 000 F.",
+      "tasks": [
+        {
+          "prompt": "Calcule le FRNG.",
+          "points": 2,
+          "hint": "Ressources stables − immobilisations brutes.",
+          "answer": "Ressources stables = 9 000 000 + 3 000 000 + 4 000 000 = 16 000 000 ; FRNG = 16 000 000 − 14 000 000 = 2 000 000 F."
+        },
+        {
+          "prompt": "Calcule le BFR.",
+          "points": 2,
+          "hint": "Actif d'exploitation − dettes d'exploitation.",
+          "answer": "Actif d'exploitation = 3 500 000 + 2 500 000 = 6 000 000 ; dettes = 3 000 000 + 500 000 = 3 500 000 ; BFR = 2 500 000 F."
+        },
+        {
+          "prompt": "Calcule la trésorerie nette et interprète.",
+          "points": 3,
+          "hint": "TN = FRNG − BFR.",
+          "answer": "TN = 2 000 000 − 2 500 000 = −500 000 F : le grossiste est à découvert de 500 000 F. Son FRNG ne couvre pas son BFR ; il doit le renforcer ou réduire stocks et délais clients."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "FRNG = ressources stables − emplois stables (immobilisations brutes).",
+        "BFR = (stocks + créances d'exploitation) − dettes d'exploitation.",
+        "TN = FRNG − BFR = trésorerie active − trésorerie passive.",
+        "TN négative : l'entreprise finance son activité par un découvert.",
+        "Les amortissements comptent côté ressources stables."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "FRNG",
+          "back": "Ressources stables − emplois stables."
+        },
+        {
+          "front": "BFR",
+          "back": "(Stocks + créances d'exploitation) − dettes d'exploitation."
+        },
+        {
+          "front": "Trésorerie nette",
+          "back": "FRNG − BFR."
+        },
+        {
+          "front": "Ressources stables",
+          "back": "Capitaux propres + amortissements et provisions + dettes financières."
+        },
+        {
+          "front": "TN négative",
+          "back": "L'entreprise est en découvert : le FRNG ne couvre pas le BFR."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Ressources stables 9 000 000 F ; emplois stables 7 000 000 F. FRNG (en F) ?",
+          "answer": "2000000",
+          "tolerance": 0,
+          "hint": "Ressources − emplois.",
+          "steps": [
+            "9 000 000 − 7 000 000 = 2 000 000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Stocks 800 000 F ; créances 500 000 F ; dettes d'exploitation 600 000 F. BFR (en F) ?",
+          "answer": "700000",
+          "tolerance": 0,
+          "hint": "(Stocks + créances) − dettes.",
+          "steps": [
+            "800 000 + 500 000 = 1 300 000.",
+            "1 300 000 − 600 000 = 700 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "FRNG 1 200 000 F ; BFR 900 000 F. Trésorerie nette (en F) ?",
+          "answer": "300000",
+          "tolerance": 0,
+          "hint": "FRNG − BFR.",
+          "steps": [
+            "1 200 000 − 900 000 = 300 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un BFR positif signifie que :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'activité courante a besoin d'être financée"
+            },
+            {
+              "id": "b",
+              "label": "l'entreprise est en faillite",
+              "whyWrong": "Un BFR positif est courant pour une entreprise qui vend à crédit."
+            },
+            {
+              "id": "c",
+              "label": "l'entreprise n'a aucune dette",
+              "whyWrong": "Rien à voir avec l'absence de dettes."
+            }
+          ],
+          "answer": "a",
+          "hint": "Stocks et créances dépassent les dettes d'exploitation.",
+          "steps": [
+            "Les emplois d'exploitation dépassent les dettes d'exploitation.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Trésorerie active 750 000 F ; trésorerie passive 250 000 F ; BFR 1 100 000 F. Quel est le FRNG (en F) ? (FRNG = TN + BFR)",
+          "answer": "1600000",
+          "tolerance": 0,
+          "hint": "TN d'abord.",
+          "steps": [
+            "TN = 750 000 − 250 000 = 500 000.",
+            "FRNG = 500 000 + 1 100 000 = 1 600 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "slug": "concours-admin-equations-systemes",
+  "locale": "fr",
+  "topicCode": "CX.MATH.EQUATIONS",
+  "title": "Équations, inéquations et systèmes : problèmes concrets",
+  "subject": "MATH",
+  "exams": [
+    "ENIEG",
+    "TRESOR",
+    "DOUANES",
+    "GENDARMERIE"
+  ],
+  "level": "Concours d'entrée (niveau BEPC)",
+  "series": [],
+  "chapter": "Calcul et mathématiques de concours",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Résoudre une équation et une inéquation du premier degré",
+    "Résoudre un système de deux équations à deux inconnues",
+    "Mettre un problème en équation"
+  ],
+  "competences": [
+    "Traduire un énoncé en équation ou en système puis le résoudre"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONCOURS-ADMIN.CALCUL.EQUATIONS"
+  ],
+  "sources": [
+    "concours-admin-kamerpower-enieg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché de Mokolo, 3 sacs de riz et 2 sacs de maïs coûtent 41 000 F ; 2 sacs de riz et 3 sacs de maïs coûtent 39 000 F. Quel est le prix d'un sac de chaque ? Un énoncé de concours se règle presque toujours par **une équation ou un système**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Résoudre une équation du premier degré",
+      "md": "On isole x : on fait la même opération des deux côtés. Pour ax + b = c : x = (c − b) / a. On peut vérifier en remplaçant x dans l'équation de départ."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Résoudre une inéquation",
+      "md": "On procède comme pour une équation, mais **le sens de l'inégalité change quand on multiplie ou divise par un nombre négatif**. Exemple : −2x + 6 > 0 donne −2x > −6 donc x < 3."
+    },
+    {
+      "type": "explain",
+      "title": "Résoudre un système",
+      "md": "Un système a deux inconnues (x, y) et deux équations. **Combinaison** : on additionne ou on soustrait les équations pour éliminer une inconnue. **Substitution** : on exprime une inconnue en fonction de l'autre. On calcule la première inconnue puis on la remplace pour trouver la seconde.",
+      "simpler": "On fait disparaître une inconnue, on trouve l'autre, puis on revient."
+    },
+    {
+      "type": "explain",
+      "title": "Mettre en équation",
+      "md": "1. **Choisir l'inconnue** avec son unité (x = prix d'un sac).\n2. **Traduire** chaque phrase en une relation.\n3. **Résoudre**.\n4. **Vérifier** avec l'énoncé et répondre avec une phrase.",
+      "more": "Si le problème a deux grandeurs inconnues, on pose deux inconnues et on cherche deux équations."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un système par combinaison",
+      "steps": [
+        "Ordonner les deux équations (x, y, constante).",
+        "Multiplier si besoin pour que les coefficients d'une inconnue soient opposés ou égaux.",
+        "Additionner ou soustraire pour éliminer cette inconnue.",
+        "Résoudre, puis remplacer pour trouver l'autre inconnue.",
+        "Vérifier dans les deux équations."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Équation",
+      "statement": "Résous 3x + 5 = 20.",
+      "steps": [
+        "3x = 20 − 5 = 15.",
+        "x = 15 / 3 = 5.",
+        "Vérification : 3 × 5 + 5 = 20."
+      ],
+      "result": "x = 5."
+    },
+    {
+      "type": "example",
+      "title": "Inéquation",
+      "statement": "Résous −2x + 6 > 0.",
+      "steps": [
+        "−2x > −6.",
+        "On divise par −2 : le sens change, x < 3."
+      ],
+      "result": "x < 3."
+    },
+    {
+      "type": "example",
+      "title": "Système",
+      "statement": "Résous x + y = 10 et 2x + y = 16.",
+      "steps": [
+        "On soustrait la première à la seconde : x = 6.",
+        "On remplace : 6 + y = 10 donc y = 4.",
+        "Vérification : 12 + 4 = 16."
+      ],
+      "result": "x = 6 ; y = 4."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quand on divise une inéquation par un nombre négatif :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le sens de l'inégalité change"
+          },
+          {
+            "id": "b",
+            "label": "le sens ne change pas",
+            "whyWrong": "Il change toujours avec un négatif."
+          }
+        ],
+        "answer": "a",
+        "hint": "Règle des signes.",
+        "steps": [
+          "Diviser par un négatif inverse l'ordre.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Résous 2x − 7 = 9. x = ?",
+        "answer": "8",
+        "tolerance": 0,
+        "hint": "2x = 16.",
+        "steps": [
+          "2x = 9 + 7 = 16.",
+          "x = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résous 5x + 3 = 2x + 12. x = ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "Regroupe les x.",
+        "steps": [
+          "5x − 2x = 12 − 3.",
+          "3x = 9 donc x = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Inéquation 3x − 9 ≥ 0. Plus petit entier solution ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "x ≥ 3.",
+        "steps": [
+          "3x ≥ 9 donc x ≥ 3.",
+          "Le plus petit entier est 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Système x + y = 12 et x − y = 4. x = ?",
+        "answer": "8",
+        "tolerance": 0,
+        "hint": "Additionne.",
+        "steps": [
+          "2x = 16 donc x = 8.",
+          "Vérification : y = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un père a 3 fois l'âge de son fils. Ensemble ils ont 48 ans. Âge du fils ?",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "x + 3x = 48.",
+        "steps": [
+          "4x = 48.",
+          "x = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "3r + 2m = 41 000 et 2r + 3m = 39 000. Prix r d'un sac de riz (en F) ?",
+        "answer": "9000",
+        "tolerance": 0,
+        "hint": "Multiplie par 3 et par 2.",
+        "steps": [
+          "9r + 6m = 123 000 et 4r + 6m = 78 000.",
+          "Soustraction : 5r = 45 000 donc r = 9 000.",
+          "Alors 27 000 + 2m = 41 000 donc m = 7 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de changer le sens de l'inégalité en divisant par un nombre négatif.",
+      "why": "Si −2x > −6, la division par −2 inverse l'ordre. Garder « > » donne x > 3, qui est faux.",
+      "right": "Écrire x < 3 : le sens change quand on multiplie ou divise par un négatif."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi on peut éliminer une inconnue en soustrayant deux équations.",
+      "model": "Chaque équation est une égalité vraie. Si on soustrait membre à membre deux égalités vraies, on obtient encore une égalité vraie. Quand une inconnue a le même coefficient dans les deux équations, elle disparaît à la soustraction. Il reste une équation à une inconnue que l'on résout. On remplace ensuite pour trouver l'autre inconnue.",
+      "checklist": [
+        "Dit que l'on soustrait des égalités vraies",
+        "Dit que l'inconnue disparaît",
+        "Revient chercher l'autre inconnue"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Les sacs du marché",
+      "situation": "Au marché, 3 sacs de riz et 2 sacs de maïs coûtent 41 000 F. 2 sacs de riz et 3 sacs de maïs coûtent 39 000 F.",
+      "tasks": [
+        {
+          "prompt": "Pose le système avec r le prix d'un sac de riz et m celui d'un sac de maïs.",
+          "points": 2,
+          "hint": "Une équation par achat.",
+          "answer": "3r + 2m = 41 000 et 2r + 3m = 39 000."
+        },
+        {
+          "prompt": "Résous le système.",
+          "points": 4,
+          "hint": "Multiplie par 3 et par 2.",
+          "answer": "9r + 6m = 123 000 et 4r + 6m = 78 000. Soustraction : 5r = 45 000, r = 9 000. 27 000 + 2m = 41 000, m = 7 000."
+        },
+        {
+          "prompt": "Vérifie la seconde équation.",
+          "points": 1,
+          "hint": "Remplace r et m.",
+          "answer": "2 × 9 000 + 3 × 7 000 = 18 000 + 21 000 = 39 000."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "ax + b = c donne x = (c − b)/a.",
+        "Diviser ou multiplier une inéquation par un négatif change le sens.",
+        "Système : combinaison ou substitution.",
+        "Mise en équation : inconnue, traduction, résolution, vérification.",
+        "Toujours vérifier dans l'énoncé."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Résoudre ax + b = c",
+          "back": "x = (c − b) / a."
+        },
+        {
+          "front": "Inéquation et nombre négatif",
+          "back": "Le sens de l'inégalité change."
+        },
+        {
+          "front": "Système par combinaison",
+          "back": "Additionner ou soustraire pour éliminer une inconnue."
+        },
+        {
+          "front": "Étape finale",
+          "back": "Vérifier le résultat dans l'énoncé."
+        },
+        {
+          "front": "Choisir l'inconnue",
+          "back": "La nommer avec son unité avant de mettre en équation."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "2x + 1 = 11. x = ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "2x = 10.",
+          "steps": [
+            "2x = 10.",
+            "x = 5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "x + y = 9 et y = 4. x = ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "Remplace.",
+          "steps": [
+            "x = 9 − 4 = 5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "−3x > 9 donne :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x < −3"
+            },
+            {
+              "id": "b",
+              "label": "x > −3",
+              "whyWrong": "Le sens change avec la division par −3."
+            }
+          ],
+          "answer": "a",
+          "hint": "Division par un négatif.",
+          "steps": [
+            "x < 9 / (−3) = −3.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "x + y = 20 et x − y = 6. x = ?",
+          "answer": "13",
+          "tolerance": 0,
+          "hint": "Additionne.",
+          "steps": [
+            "2x = 26 donc x = 13."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un livre et un cahier coûtent 1 500 F. Le livre coûte 1 000 F de plus que le cahier. Prix du cahier (en F) ?",
+          "answer": "250",
+          "tolerance": 0,
+          "hint": "c + (c + 1 000) = 1 500.",
+          "steps": [
+            "2c + 1 000 = 1 500.",
+            "c = 250."
+          ]
+        }
+      ]
+    }
+  ]
+}

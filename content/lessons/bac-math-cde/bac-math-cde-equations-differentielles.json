@@ -1,0 +1,491 @@
+{
+  "slug": "bac-math-cde-equations-differentielles",
+  "locale": "fr",
+  "topicCode": "FM.EQ_DIFF",
+  "title": "Équations différentielles du premier et du second ordre",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Équations différentielles",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Résoudre les équations y' = ay et y' = ay + b",
+    "Trouver la solution vérifiant une condition initiale",
+    "Utiliser une solution particulière pour résoudre y' = ay + g(x)",
+    "Résoudre y'' + ω²y = 0"
+  ],
+  "competences": [
+    "Modéliser un refroidissement ou une décharge par une équation différentielle",
+    "Chercher une solution particulière polynomiale par identification"
+  ],
+  "prerequisites": [
+    "FM.EXP",
+    "MATH.DERIVATION"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.EQD.1",
+    "BAC-MATH-CDE.EQD.2"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Bamenda, une maman sert un bol de bouillie à 80 °C dans une pièce à 20 °C. La bouillie refroidit d'autant plus vite qu'elle est chaude : sa vitesse de refroidissement est proportionnelle à l'écart avec la pièce. Cette phrase se traduit par une relation entre la température θ et sa dérivée θ' : θ' = −0,1(θ − 20). C'est une **équation différentielle**.\n\nOn ne cherche plus un nombre, mais une **fonction**. Au BAC, une partie du problème y est souvent consacrée, avec une solution particulière à trouver puis une condition initiale."
+    },
+    {
+      "type": "definition",
+      "term": "Équation différentielle et solution",
+      "md": "Une **équation différentielle** est une égalité qui relie une fonction inconnue y, sa variable x et ses dérivées y', y''… Une **solution** sur un intervalle I est une fonction dérivable sur I qui vérifie cette égalité pour tout x de I."
+    },
+    {
+      "type": "lab",
+      "title": "Solutions de y' = a·y",
+      "caption": "Chaque valeur de C donne une solution y = C·e^(ax). La condition initiale y(0) = C choisit la bonne.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "value": -0.5
+        },
+        {
+          "name": "C",
+          "label": "C = y(0)",
+          "min": -4,
+          "max": 4,
+          "step": 0.5,
+          "value": 3
+        }
+      ],
+      "plot": {
+        "xMin": -3,
+        "xMax": 5,
+        "yMin": -6,
+        "yMax": 10,
+        "curves": [
+          {
+            "expr": "C*exp(a*x)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "y(0)",
+          "expr": "C",
+          "digits": 2
+        },
+        {
+          "label": "y(2)",
+          "expr": "C*exp(2*a)",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Les équations y' = ay et y' = ay + b",
+      "md": "Soit a un réel non nul.\n\n- Les solutions de **y' = ay** sont les fonctions x ↦ C e^(ax), où C est une constante réelle quelconque.\n- Les solutions de **y' = ay + b** sont les fonctions x ↦ C e^(ax) − b/a.\n\nLa fonction constante x ↦ −b/a est la **solution constante** : elle annule y' et vérifie 0 = a(−b/a) + b.\n\nPour chaque condition initiale y(x₀) = y₀, il existe **une seule** solution : on trouve C en remplaçant.",
+      "simpler": "Une quantité qui varie proportionnellement à elle-même évolue en exponentielle. Si on ajoute une constante b, la courbe se décale et tend vers la valeur d'équilibre −b/a lorsque a < 0.",
+      "more": "Écriture à connaître sous une autre forme : y' + ky = 0 équivaut à y' = −ky, de solutions C e^(−kx)."
+    },
+    {
+      "type": "formula",
+      "label": "Solutions de y' = ay + b (a ≠ 0)",
+      "expr": "y(x) = C e^(ax) − b/a, C ∈ ℝ"
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi toutes les solutions de y' = ay sont de la forme C e^(ax)",
+      "md": "Vérification : (C e^(ax))' = aC e^(ax), donc ces fonctions sont solutions. Réciproquement, si y est une solution, posons g(x) = y(x) e^(−ax). Alors g'(x) = y'(x) e^(−ax) − a y(x) e^(−ax) = [y'(x) − a y(x)] e^(−ax) = 0. Donc g est une constante C, et y(x) = C e^(ax)."
+    },
+    {
+      "type": "method",
+      "title": "Trouver la solution qui vérifie y(x₀) = y₀",
+      "steps": [
+        "Mettre l'équation sous la forme y' = ay + b et identifier a et b.",
+        "Écrire la solution générale y(x) = C e^(ax) − b/a.",
+        "Remplacer x par x₀ et y par y₀ pour obtenir C.",
+        "Écrire la solution trouvée et vérifier qu'elle satisfait la condition initiale."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une équation sans second membre",
+      "statement": "Résous y' = 2y avec y(0) = 3.",
+      "steps": [
+        "Solutions : y(x) = C e^(2x).",
+        "y(0) = C e⁰ = C = 3."
+      ],
+      "result": "y(x) = 3 e^(2x)."
+    },
+    {
+      "type": "example",
+      "title": "Le refroidissement de la bouillie",
+      "statement": "θ' = −0,1θ + 2, t en minutes, θ(0) = 80. Détermine θ(t) puis le temps nécessaire pour que la bouillie descende à 50 °C.",
+      "steps": [
+        "a = −0,1 et b = 2, donc −b/a = 20.",
+        "θ(t) = C e^(−0,1t) + 20 ; θ(0) = C + 20 = 80, d'où C = 60.",
+        "θ(t) = 20 + 60 e^(−0,1t).",
+        "θ(t) = 50 ⇔ 60 e^(−0,1t) = 30 ⇔ e^(−0,1t) = 0,5 ⇔ −0,1t = ln 0,5 = −ln 2.",
+        "t = 10 ln 2 ≈ 6,93."
+      ],
+      "result": "θ(t) = 20 + 60 e^(−0,1t) ; la bouillie atteint 50 °C après environ 6,9 minutes."
+    },
+    {
+      "type": "explain",
+      "title": "Second membre non constant et équation y'' + ω²y = 0",
+      "md": "**Équation y' = ay + g(x).** Si p est une solution particulière, alors y est solution si et seulement si y − p est solution de y' = ay. Les solutions sont donc y(x) = C e^(ax) + p(x). Quand g est un polynôme, on cherche p polynôme de même degré et on identifie les coefficients.\n\n**Équation y'' + ω²y = 0 (ω > 0).** Ses solutions sont les fonctions x ↦ A cos(ωx) + B sin(ωx), avec A et B réels. Deux conditions (souvent y(0) et y'(0)) fixent A et B. Elle modélise les oscillations : ressort, circuit LC.",
+      "simpler": "Solution générale = solution de l'équation « sans second membre » + une solution particulière. Pour y'' + ω²y = 0, on obtient des oscillations en cosinus et sinus.",
+      "more": "Pour y'' + ω²y = 0, la condition y(0) donne A directement, et y'(0) donne ωB, car y'(x) = −Aω sin(ωx) + Bω cos(ωx)."
+    },
+    {
+      "type": "example",
+      "title": "Solution particulière polynomiale",
+      "statement": "Résous y' − 2y = −4x.",
+      "steps": [
+        "On cherche p(x) = αx + β : p'(x) − 2p(x) = α − 2αx − 2β.",
+        "Identification avec −4x : −2α = −4 et α − 2β = 0, donc α = 2 et β = 1.",
+        "p(x) = 2x + 1 ; l'équation sans second membre y' = 2y a pour solutions C e^(2x)."
+      ],
+      "result": "y(x) = C e^(2x) + 2x + 1, C ∈ ℝ.",
+      "extra": true
+    },
+    {
+      "type": "example",
+      "title": "Une oscillation",
+      "statement": "Résous y'' + 4y = 0 avec y(0) = 1 et y'(0) = 2.",
+      "steps": [
+        "ω² = 4, donc ω = 2 : y(x) = A cos(2x) + B sin(2x).",
+        "y(0) = A = 1.",
+        "y'(x) = −2A sin(2x) + 2B cos(2x), donc y'(0) = 2B = 2 et B = 1."
+      ],
+      "result": "y(x) = cos(2x) + sin(2x).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelles sont les solutions de y' = −3y ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "x ↦ C e^(3x)",
+            "whyWrong": "Le coefficient dans l'exponentielle doit être −3."
+          },
+          {
+            "id": "b",
+            "label": "x ↦ C e^(−3x)"
+          },
+          {
+            "id": "c",
+            "label": "x ↦ −3x + C",
+            "whyWrong": "Sa dérivée vaut −3, pas −3y."
+          }
+        ],
+        "answer": "b",
+        "hint": "y' = ay a pour solutions C e^(ax).",
+        "steps": [
+          "Ici a = −3 : y(x) = C e^(−3x)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "y est la solution de y' = 2y telle que y(0) = 5. Calcule y(ln 2).",
+        "answer": "20",
+        "hint": "y(x) = 5 e^(2x) ; e^(2 ln 2) = 2².",
+        "steps": [
+          "y(x) = 5 e^(2x).",
+          "y(ln 2) = 5 e^(2 ln 2) = 5 × 4 = 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Les solutions de y' = 3y − 6 sont les fonctions y(x) = C e^(3x) + [1].",
+        "answer": "[\"2\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "La constante vaut −b/a avec a = 3 et b = −6.",
+        "steps": [
+          "−b/a = −(−6)/3 = 2.",
+          "Vérification : la fonction constante 2 donne 0 = 3 × 2 − 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "La solution de y' = −y + 4 telle que y(0) = 1 s'écrit y(x) = C e^(−x) + 4. Donne la valeur de C.",
+        "answer": "-3",
+        "hint": "Remplace x par 0.",
+        "steps": [
+          "y(0) = C + 4 = 1.",
+          "C = −3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "y est la solution de y'' + 9y = 0 telle que y(0) = 2 et y'(0) = 3. Calcule y(π/6).",
+        "answer": "1",
+        "hint": "y(x) = A cos(3x) + B sin(3x).",
+        "steps": [
+          "y(0) = A = 2.",
+          "y'(0) = 3B = 3, donc B = 1.",
+          "y(π/6) = 2 cos(π/2) + sin(π/2) = 0 + 1 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la fonction y(x) = e^(2x) + 1 est solution de y' = 2y.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Calcule y' et 2y séparément.",
+        "steps": [
+          "y'(x) = 2 e^(2x).",
+          "2y(x) = 2 e^(2x) + 2.",
+          "Ils diffèrent de 2 : y n'est pas solution."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Les solutions de y' = 2y + 6 sont C e^(2x) + 3",
+      "why": "La constante vaut −b/a, pas b/a. Vérification : la fonction constante 3 donnerait 0 = 2 × 3 + 6 = 12, impossible.",
+      "right": "y(x) = C e^(2x) − 3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire la solution générale de y' = ay + g en oubliant la solution particulière : y = C e^(ax)",
+      "why": "C e^(ax) ne résout que l'équation sans second membre.",
+      "right": "y(x) = C e^(ax) + p(x), où p est une solution particulière."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "y' = ay : y(x) = C e^(ax).",
+        "y' = ay + b (a ≠ 0) : y(x) = C e^(ax) − b/a.",
+        "Une condition initiale fixe la constante C.",
+        "y' = ay + g : y = C e^(ax) + p, avec p solution particulière.",
+        "y'' + ω²y = 0 : y(x) = A cos(ωx) + B sin(ωx).",
+        "Toujours vérifier une solution en la remplaçant dans l'équation."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Solutions de y' = ay",
+          "back": "x ↦ C e^(ax), C ∈ ℝ"
+        },
+        {
+          "front": "Solutions de y' = ay + b (a ≠ 0)",
+          "back": "x ↦ C e^(ax) − b/a"
+        },
+        {
+          "front": "Solution constante de y' = ay + b",
+          "back": "x ↦ −b/a"
+        },
+        {
+          "front": "Solutions de y'' + ω²y = 0",
+          "back": "x ↦ A cos(ωx) + B sin(ωx)"
+        },
+        {
+          "front": "Structure des solutions de y' = ay + g",
+          "back": "Solution générale de y' = ay + une solution particulière"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Les solutions de y'' + 16y = 0 sont de la forme A cos(ωx) + B sin(ωx) avec ω égal à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "16",
+              "whyWrong": "16 est ω², pas ω."
+            },
+            {
+              "id": "b",
+              "label": "4"
+            },
+            {
+              "id": "c",
+              "label": "8",
+              "whyWrong": "8² = 64, pas 16."
+            }
+          ],
+          "answer": "b",
+          "hint": "ω² = 16.",
+          "steps": [
+            "ω² = 16 et ω > 0, donc ω = 4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "y' = 0,5y et y(0) = 2. Calcule y(2) à 10⁻³ près.",
+          "answer": "5.437",
+          "tolerance": 0.001,
+          "hint": "y(x) = 2 e^(0,5x).",
+          "steps": [
+            "y(x) = 2 e^(0,5x).",
+            "y(2) = 2e ≈ 5,437."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Quelle est la solution constante de y' = −2y + 8 ?",
+          "answer": "4",
+          "hint": "Une constante a une dérivée nulle.",
+          "steps": [
+            "0 = −2y + 8 ⇔ y = 4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Avec θ(t) = 20 + 60 e^(−0,1t), au bout de combien de minutes la bouillie atteint-elle 35 °C ? Donne la réponse à 10⁻² près.",
+          "answer": "13.86",
+          "tolerance": 0.001,
+          "hint": "Isole l'exponentielle puis applique ln.",
+          "steps": [
+            "20 + 60 e^(−0,1t) = 35 ⇔ e^(−0,1t) = 0,25.",
+            "−0,1t = ln 0,25 = −ln 4.",
+            "t = 10 ln 4 ≈ 13,86 minutes."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range les étapes pour résoudre y' = ay + b avec la condition y(x₀) = y₀.",
+          "data": {
+            "items": [
+              {
+                "id": "c",
+                "label": "Calculer C avec y(x₀) = y₀"
+              },
+              {
+                "id": "g",
+                "label": "Écrire y(x) = C e^(ax) − b/a"
+              },
+              {
+                "id": "i",
+                "label": "Identifier a et b"
+              },
+              {
+                "id": "v",
+                "label": "Écrire la solution et la vérifier"
+              }
+            ]
+          },
+          "answer": "i,g,c,v",
+          "hint": "On part de la forme de l'équation.",
+          "steps": [
+            "Identifier a et b.",
+            "Solution générale.",
+            "Condition initiale pour C.",
+            "Conclure et vérifier."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 5,
+          "prompt": "Vrai ou faux : p(x) = x − 1 est une solution particulière de y' − y = 2 − x.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Calcule p'(x) − p(x).",
+          "steps": [
+            "p'(x) = 1.",
+            "p'(x) − p(x) = 1 − (x − 1) = 2 − x.",
+            "p est bien une solution particulière."
+          ]
+        }
+      ]
+    }
+  ]
+}

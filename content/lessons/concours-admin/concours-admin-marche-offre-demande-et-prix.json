@@ -1,0 +1,341 @@
+{
+  "slug": "concours-admin-marche-offre-demande-et-prix",
+  "locale": "fr",
+  "topicCode": "CG.ECO.MARCHE",
+  "title": "Marché, offre, demande et élasticité",
+  "subject": "ECO",
+  "exams": [
+    "ESSEC",
+    "ISSEA",
+    "IIA",
+    "ENAM"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Économie : marché",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Lire offre et demande",
+    "Calculer le prix d'équilibre",
+    "Distinguer concurrence et monopole"
+  ],
+  "competences": [
+    "Maîtriser : Marché, offre, demande et élasticité"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.ECO.MARCHE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un marché, acheteurs et vendeurs se rencontrent. Le **prix** s'ajuste jusqu'à ce que les quantités s'équilibrent. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Offre et demande",
+      "md": "La **demande** diminue quand le prix monte (**loi de la demande**). L'**offre** augmente quand le prix monte. Le **prix d'équilibre** est celui où **offre = demande**. Exemple : D = 100 − 2p et O = 3p − 50 : on égalise 100 − 2p = 3p − 50, donc 5p = 150 et **p = 30**, quantité 40. Si le prix est **supérieur** à l'équilibre, il y a **surproduction** (offre > demande) ; s'il est **inférieur**, il y a **pénurie**."
+    },
+    {
+      "type": "explain",
+      "title": "Élasticité et structures",
+      "md": "**Élasticité-prix** = variation relative de la quantité / variation relative du prix. Un bien de **première nécessité** a une demande peu élastique ; un **bien de luxe** une demande très élastique. **Concurrence pure et parfaite** : nombreux vendeurs, produit identique, prix imposé par le marché. **Monopole** : un seul vendeur, il fixe le prix ; **oligopole** : quelques vendeurs. L'État peut **réguler** : prix plafond, subventions, lutte contre les ententes. Un **prix plafond** inférieur à l'équilibre peut provoquer une pénurie."
+    },
+    {
+      "type": "example",
+      "title": "Équilibre",
+      "statement": "D = 100 − 2p ; O = 3p − 50.",
+      "steps": [
+        "100 − 2p = 3p − 50.",
+        "5p = 150."
+      ],
+      "result": "p = 30 ; quantité = 40."
+    },
+    {
+      "type": "example",
+      "title": "Prix trop haut",
+      "statement": "Prix fixé à 40 dans le même marché.",
+      "steps": [
+        "D = 20 ; O = 70."
+      ],
+      "result": "Surproduction de 50 unités."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Prix d'équilibre : D = 100 − 2p ; O = 3p − 50.",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "5p = 150.",
+        "steps": [
+          "5p = 150. Résultat : 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quantité d'équilibre : p = 30, D = 100 − 2p.",
+        "answer": "40",
+        "tolerance": 0,
+        "hint": "100 − 60.",
+        "steps": [
+          "100 − 60. Résultat : 40."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Demande à p = 40 : D = 100 − 2p.",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "100 − 80.",
+        "steps": [
+          "100 − 80. Résultat : 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Offre à p = 40 : O = 3p − 50.",
+        "answer": "70",
+        "tolerance": 0,
+        "hint": "120 − 50.",
+        "steps": [
+          "120 − 50. Résultat : 70."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Excédent d'offre à p = 40 :",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "70 − 20.",
+        "steps": [
+          "70 − 20. Résultat : 50."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que le prix est fixé uniquement par le vendeur.",
+      "why": "En concurrence, le prix résulte de l'interaction offre-demande.",
+      "right": "Prix d'équilibre."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Marché du maïs",
+      "situation": "Sur un marché, D = 500 − 4p et O = 6p − 100 (quantités en kg, prix en F).",
+      "tasks": [
+        {
+          "prompt": "Calcule le prix d'équilibre.",
+          "points": 3,
+          "hint": "500 − 4p = 6p − 100.",
+          "answer": "p = 60 F."
+        },
+        {
+          "prompt": "Calcule la quantité échangée.",
+          "points": 2,
+          "hint": "500 − 240.",
+          "answer": "260 kg."
+        },
+        {
+          "prompt": "Que se passe-t-il à p = 80 F ?",
+          "points": 2,
+          "hint": "D = 180 ; O = 380.",
+          "answer": "Surproduction de 200 kg."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Loi de la demande.",
+        "Loi de l'offre.",
+        "Équilibre : égaliser.",
+        "Surproduction si prix trop haut.",
+        "Concurrence et monopole."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Demande",
+          "back": "Baisse quand le prix monte."
+        },
+        {
+          "front": "Offre",
+          "back": "Monte avec le prix."
+        },
+        {
+          "front": "Équilibre",
+          "back": "Offre = demande."
+        },
+        {
+          "front": "Monopole",
+          "back": "Un seul vendeur."
+        },
+        {
+          "front": "Pénurie",
+          "back": "Demande > offre."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Variation du prix (%) : de 200 F à 250 F.",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "50/200.",
+          "steps": [
+            "50/200. Résultat : 25."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Si le prix augmente, la demande en général :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "augmente",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "diminue"
+            },
+            {
+              "id": "c",
+              "label": "ne change jamais",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Loi de la demande.",
+          "steps": [
+            "La bonne réponse est : diminue."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "À l'équilibre :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "offre > demande",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "demande = 0",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "offre = demande"
+            }
+          ],
+          "answer": "c",
+          "hint": "Marché.",
+          "steps": [
+            "La bonne réponse est : offre = demande."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un monopole est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un seul vendeur"
+            },
+            {
+              "id": "b",
+              "label": "de nombreux vendeurs",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "aucun vendeur",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Structure.",
+          "steps": [
+            "La bonne réponse est : un seul vendeur."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Un prix plafond inférieur à l'équilibre provoque :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une surproduction",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "une pénurie"
+            },
+            {
+              "id": "c",
+              "label": "un équilibre parfait",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Contrôle des prix.",
+          "steps": [
+            "La bonne réponse est : une pénurie."
+          ]
+        }
+      ]
+    }
+  ]
+}

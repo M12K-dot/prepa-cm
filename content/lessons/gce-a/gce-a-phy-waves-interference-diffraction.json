@@ -1,0 +1,407 @@
+{
+  "slug": "gce-a-phy-waves-interference-diffraction",
+  "locale": "en",
+  "topicCode": "PG.APHY.WAVES",
+  "title": "Waves: interference, diffraction and stationary waves",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Waves",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use v = fλ and the principle of superposition",
+    "Analyse two-slit interference and diffraction gratings",
+    "Explain stationary waves in strings and pipes"
+  ],
+  "competences": [
+    "Link path difference to constructive and destructive interference",
+    "Find harmonics in strings and pipes"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.PHY.PG.6"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A guitarist in Yaoundé shortens the string by pressing a fret and the note rises. The same wave ideas explain the coloured patterns from a CD and the sound of a flute: superposition, interference and diffraction."
+    },
+    {
+      "type": "explain",
+      "title": "Interference and diffraction",
+      "md": "When two waves overlap, the resultant displacement is the sum of the displacements (**superposition**). For two coherent sources, there is constructive interference when the path difference is nλ and destructive when it is (n + ½)λ. In Young's double-slit experiment the fringe separation is x = λD/a. A diffraction grating with spacing d gives maxima at d sin θ = nλ.",
+      "simpler": "Crest on crest adds; crest on trough cancels."
+    },
+    {
+      "type": "explain",
+      "title": "Stationary waves",
+      "md": "Two identical waves travelling in opposite directions form a **stationary wave** with nodes (zero amplitude) and antinodes. A string fixed at both ends of length L has f = n v/2L (n = 1, 2, 3, …). A pipe open at both ends has the same series; a pipe closed at one end has f = (2n − 1)v/4L, odd harmonics only.",
+      "simpler": "Fit whole half-wavelengths between the fixed ends."
+    },
+    {
+      "type": "definition",
+      "term": "Coherent sources",
+      "md": "Sources with a constant phase difference and the same frequency."
+    },
+    {
+      "type": "definition",
+      "term": "Node and antinode",
+      "md": "A node is a point of zero amplitude on a stationary wave; an antinode is a point of maximum amplitude."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principle of superposition",
+      "md": "The resultant displacement at a point is the vector sum of the displacements of the individual waves."
+    },
+    {
+      "type": "formula",
+      "label": "Wave speed",
+      "expr": "v = fλ"
+    },
+    {
+      "type": "formula",
+      "label": "Double slit",
+      "expr": "x = λD/a"
+    },
+    {
+      "type": "formula",
+      "label": "Diffraction grating",
+      "expr": "d sin θ = nλ"
+    },
+    {
+      "type": "formula",
+      "label": "String or open pipe",
+      "expr": "f = nv/2L"
+    },
+    {
+      "type": "formula",
+      "label": "Closed pipe",
+      "expr": "f = (2n − 1)v/4L"
+    },
+    {
+      "type": "method",
+      "title": "Wave calculations",
+      "steps": [
+        "Convert wavelengths to metres and lengths to metres.",
+        "For interference use x = λD/a; for gratings find d = 1/(lines per metre).",
+        "Use sin θ ≤ 1 to find the highest order.",
+        "For stationary waves, count nodes and antinodes to find n."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Young's slits",
+      "statement": "λ = 600 nm, a = 0.50 mm, D = 2.0 m. Find the fringe separation.",
+      "steps": [
+        "x = 600×10⁻⁹ × 2.0/(0.50×10⁻³)."
+      ],
+      "result": "x = 2.4 mm"
+    },
+    {
+      "type": "example",
+      "title": "Grating",
+      "statement": "A grating has 300 lines per mm and light of 500 nm falls on it normally. Find the angle of the first maximum and the highest order.",
+      "steps": [
+        "d = 1/300 000 = 3.33×10⁻⁶ m.",
+        "sin θ = 500×10⁻⁹/3.33×10⁻⁶ = 0.15, θ = 8.6°.",
+        "n < d/λ = 6.67, so n = 6."
+      ],
+      "result": "θ = 8.6° ; highest order 6"
+    },
+    {
+      "type": "example",
+      "title": "Stationary waves",
+      "statement": "A string of length 0.65 m has v = 260 m s⁻¹. Find the first and third harmonics. Find the fundamental of a 0.30 m pipe closed at one end (v = 340 m s⁻¹).",
+      "steps": [
+        "f₁ = 260/(2 × 0.65) = 200 Hz and f₃ = 600 Hz.",
+        "f₁ = 340/(4 × 0.30) = 283 Hz."
+      ],
+      "result": "200 Hz and 600 Hz ; 283 Hz"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Constructive interference occurs when the path difference is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "nλ"
+          },
+          {
+            "id": "b",
+            "label": "(n + ½)λ",
+            "whyWrong": "That is destructive."
+          },
+          {
+            "id": "c",
+            "label": "λ/4",
+            "whyWrong": "Neither condition."
+          }
+        ],
+        "answer": "a",
+        "hint": "Waves in phase.",
+        "steps": [
+          "A whole number of wavelengths."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: coherent sources are needed to see a steady interference pattern.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "The phase difference must be constant.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A wave has f = 50 Hz and λ = 4 m. Find v in m s⁻¹.",
+        "answer": "200",
+        "hint": "fλ.",
+        "steps": [
+          "200."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "λ = 500 nm, a = 1.0 mm and D = 1.0 m. Find the fringe separation in mm.",
+        "answer": "0.5",
+        "hint": "λD/a.",
+        "steps": [
+          "500×10⁻⁹/10⁻³ = 5×10⁻⁴ m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A grating has 500 lines per mm and light of 600 nm falls on it. Find the angle of the first maximum in degrees, to 1 decimal place.",
+        "tolerance": 0.005,
+        "answer": "17.5",
+        "hint": "d = 2.0×10⁻⁶ m.",
+        "steps": [
+          "sin θ = 0.3, θ = 17.5°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A pipe closed at one end has a fundamental frequency of 85 Hz (v = 340 m s⁻¹). Find its length in metres.",
+        "answer": "1",
+        "hint": "L = v/4f.",
+        "steps": [
+          "340/340 = 1.0 m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the slit separation in mm without converting.",
+      "why": "The formula needs SI units for consistent results.",
+      "right": "Convert to metres before substituting."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how a stationary wave forms on a string.",
+      "model": "A wave travels along the string, reflects at the fixed end and returns. The two waves of equal frequency and amplitude, travelling in opposite directions, superpose and give nodes and antinodes that do not move along the string.",
+      "checklist": [
+        "I mentioned reflection",
+        "I mentioned superposition of opposite waves",
+        "I mentioned fixed nodes and antinodes"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A guitar string",
+      "situation": "A guitar string of length 0.65 m has a fundamental frequency of 200 Hz.",
+      "tasks": [
+        {
+          "prompt": "Find the speed of the waves on the string.",
+          "points": 2,
+          "hint": "f = v/2L.",
+          "answer": "v = 2Lf = 2 × 0.65 × 200 = 260 m s⁻¹."
+        },
+        {
+          "prompt": "Find the length that gives a fundamental of 250 Hz with the same tension.",
+          "points": 2,
+          "hint": "Same v.",
+          "answer": "L = v/2f = 260/500 = 0.52 m."
+        },
+        {
+          "prompt": "How many nodes (including the ends) has the third harmonic?",
+          "points": 1,
+          "hint": "n antinodes for the nth harmonic.",
+          "answer": "4 nodes and 3 antinodes."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Wave speed",
+          "back": "v = fλ"
+        },
+        {
+          "front": "Young's fringes",
+          "back": "x = λD/a"
+        },
+        {
+          "front": "Grating",
+          "back": "d sin θ = nλ"
+        },
+        {
+          "front": "Closed pipe",
+          "back": "f = (2n − 1)v/4L"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Superposition adds displacements.",
+        "Path difference nλ gives constructive interference.",
+        "Fringe spacing x = λD/a.",
+        "Stationary waves have fixed nodes and antinodes."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A narrower slit produces:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a narrower central diffraction maximum",
+              "whyWrong": "It is wider."
+            },
+            {
+              "id": "b",
+              "label": "a wider central diffraction maximum"
+            },
+            {
+              "id": "c",
+              "label": "no diffraction",
+              "whyWrong": "Diffraction is greater."
+            }
+          ],
+          "answer": "b",
+          "hint": "Think of a² sin θ = λ.",
+          "steps": [
+            "More spreading."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the fundamental frequency of an open pipe of 0.50 m (v = 340 m s⁻¹) in Hz.",
+          "answer": "340",
+          "hint": "v/2L.",
+          "steps": [
+            "340/1.0 = 340."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: stationary waves transfer energy along the string.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Energy is trapped between nodes.",
+          "steps": [
+            "There is no net transfer."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "D is doubled in a two-slit experiment. By what factor does the fringe separation change?",
+          "answer": "2",
+          "hint": "x ∝ D.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "a = 0.20 mm, x = 3.0 mm and D = 1.2 m. Find λ in nm.",
+          "answer": "500",
+          "hint": "λ = ax/D.",
+          "steps": [
+            "0.20×10⁻³ × 3.0×10⁻³/1.2 = 5.0×10⁻⁷ m."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "slug": "concours-admin-lettres-et-codes",
+  "locale": "fr",
+  "topicCode": "CG.LOGIC.LETTRES_CODES",
+  "title": "Séries de lettres et codes : rang dans l'alphabet, décalage, miroir",
+  "subject": "LOGIC",
+  "exams": [
+    "POLICE",
+    "GENDARMERIE",
+    "DOUANES",
+    "EMIA"
+  ],
+  "level": "Concours des corps en tenue (post-BAC)",
+  "series": [],
+  "chapter": "Tests psychotechniques et raisonnement logique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Associer chaque lettre à son rang dans l'alphabet",
+    "Trouver la règle d'une série de lettres",
+    "Coder et décoder avec un décalage ou un miroir"
+  ],
+  "competences": [
+    "Résoudre vite les séries de lettres et les codes des tests psychotechniques"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-ADM.LOGIC.SUITES"
+  ],
+  "sources": [
+    "concours-admin-prc-arrete-dgsn"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Aux tests psychotechniques des concours de la police ou de la gendarmerie, on trouve des questions du type : « A C E G ? » ou « Si A devient D, que devient K ? ». Il suffit de **transformer les lettres en nombres** pour retomber sur des suites de nombres."
+    },
+    {
+      "type": "definition",
+      "term": "Rang d'une lettre",
+      "md": "A = 1, B = 2, C = 3, D = 4, E = 5, F = 6, G = 7, H = 8, I = 9, J = 10, K = 11, L = 12, M = 13, N = 14, O = 15, P = 16, Q = 17, R = 18, S = 19, T = 20, U = 21, V = 22, W = 23, X = 24, Y = 25, Z = 26."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Les règles les plus fréquentes",
+      "md": "- **Pas constant** : A C E G (+2).\n- **Pas croissant** : A B D G K (+1, +2, +3, +4).\n- **Alternance** : deux séries entrelacées, par exemple A Z B Y C X.\n- **Décalage** (code de César) : chaque lettre est remplacée par la lettre située k rangs plus loin.\n- **Miroir** : A ↔ Z, B ↔ Y… la somme des rangs est 27."
+    },
+    {
+      "type": "explain",
+      "title": "Passer par les nombres",
+      "md": "On remplace chaque lettre par son rang puis on cherche la règle comme pour une suite de nombres. B E H K donne 2, 5, 8, 11 : pas de +3, donc la suite continue avec 14, soit N. Le réflexe : écrire les rangs en dessous de chaque lettre.",
+      "simpler": "Lettre en nombre, règle, nombre en lettre."
+    },
+    {
+      "type": "explain",
+      "title": "Décalage et miroir",
+      "md": "Dans un code de décalage +3, A devient D, B devient E, etc. Pour **décoder**, on décale dans l'autre sens : F devient C. Dans le miroir, le rang d'une lettre est remplacé par 27 − rang : D (4) devient W (23). Au-delà de Z, on reprend à A : X + 3 donne A.",
+      "more": "Pour vérifier un code, applique la règle à deux ou trois lettres connues."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une série de lettres",
+      "steps": [
+        "Écrire le rang de chaque lettre.",
+        "Calculer les écarts successifs.",
+        "Chercher pas constant, pas croissant ou alternance.",
+        "Calculer le rang suivant puis revenir à la lettre."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Pas constant",
+      "statement": "A C E G ? Trouve la lettre suivante.",
+      "steps": [
+        "Rangs : 1, 3, 5, 7.",
+        "Pas de +2 : suivant 9."
+      ],
+      "result": "I (rang 9)."
+    },
+    {
+      "type": "example",
+      "title": "Alternance",
+      "statement": "A Z B Y C X ? Trouve la lettre suivante.",
+      "steps": [
+        "Deux séries : A B C (+1) et Z Y X (−1).",
+        "Après X, on revient à la série 1 : D."
+      ],
+      "result": "D (rang 4)."
+    },
+    {
+      "type": "example",
+      "title": "Miroir",
+      "statement": "Quelle est la lettre miroir de D ?",
+      "steps": [
+        "Rang de D : 4.",
+        "27 − 4 = 23, soit W."
+      ],
+      "result": "W."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Rang de la lettre K ?",
+        "answer": "11",
+        "tolerance": 0,
+        "hint": "A = 1.",
+        "steps": [
+          "11."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans un miroir de l'alphabet, A correspond à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Z"
+          },
+          {
+            "id": "b",
+            "label": "B",
+            "whyWrong": "B suit A, ce n'est pas le miroir."
+          }
+        ],
+        "answer": "a",
+        "hint": "Somme 27.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Série B E H K ? Rang de la lettre suivante.",
+        "answer": "14",
+        "tolerance": 0,
+        "hint": "Pas de +3.",
+        "steps": [
+          "14 = N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Somme des rangs de la lettre B, A et C (BAC) ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "2 + 1 + 3.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Code de décalage +3. La lettre codée F, rang de la lettre d'origine ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "6 − 3.",
+        "steps": [
+          "3 = C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Série A Z B Y C X ? Rang de la lettre suivante.",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "D.",
+        "steps": [
+          "4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Série A B D G K ? Rang de la lettre suivante.",
+        "answer": "16",
+        "tolerance": 0,
+        "hint": "Pas +1, +2, +3, +4, puis +5.",
+        "steps": [
+          "11 + 5 = 16, soit P."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de revenir à A après Z dans un décalage.",
+      "why": "L'alphabet est circulaire dans un code de César : X + 3 dépasse 26. Sans le retour à A, on obtient un rang qui n'existe pas.",
+      "right": "Si le rang dépasse 26, retrancher 26."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment résoudre une série de lettres.",
+      "model": "Je remplace chaque lettre par son rang dans l'alphabet. J'obtiens une suite de nombres. Je calcule les écarts pour trouver la règle : pas constant, pas croissant ou deux séries mélangées. Je calcule le nombre suivant, puis je le retransforme en lettre.",
+      "checklist": [
+        "Transforme les lettres en rangs",
+        "Cherche la règle sur les écarts",
+        "Revient à la lettre"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Test psychotechnique",
+      "situation": "Un test comporte trois questions sur les lettres.",
+      "tasks": [
+        {
+          "prompt": "Série B E H K ?",
+          "points": 2,
+          "hint": "Pas de +3.",
+          "answer": "N."
+        },
+        {
+          "prompt": "Série A Z B Y C X ?",
+          "points": 3,
+          "hint": "Deux séries.",
+          "answer": "D."
+        },
+        {
+          "prompt": "Dans un code de décalage +3, que devient la lettre X ?",
+          "points": 3,
+          "hint": "Retour à A après Z.",
+          "answer": "24 + 3 = 27, donc 27 − 26 = 1 : A."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Remplacer les lettres par leur rang (A = 1 … Z = 26).",
+        "Chercher pas constant, croissant ou alternance.",
+        "Décalage : rang + k ; au-delà de 26, retrancher 26.",
+        "Miroir : rang' = 27 − rang.",
+        "Revenir à la lettre à la fin."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rang de A et Z",
+          "back": "1 et 26."
+        },
+        {
+          "front": "Miroir d'une lettre",
+          "back": "27 − rang."
+        },
+        {
+          "front": "Code de César +3",
+          "back": "A devient D."
+        },
+        {
+          "front": "Après Z",
+          "back": "On revient à A."
+        },
+        {
+          "front": "Série de lettres",
+          "back": "Écrire les rangs puis les écarts."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Rang de la lettre J ?",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "A = 1.",
+          "steps": [
+            "10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Série A C E G : la lettre suivante est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "I"
+            },
+            {
+              "id": "b",
+              "label": "H",
+              "whyWrong": "Le pas est de 2, pas de 1."
+            }
+          ],
+          "answer": "a",
+          "hint": "+2.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Miroir de B : rang de la lettre ?",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "27 − 2.",
+          "steps": [
+            "25 = Y."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Somme des rangs de CAMP (C, A, M, P) ?",
+          "answer": "33",
+          "tolerance": 0,
+          "hint": "3 + 1 + 13 + 16.",
+          "steps": [
+            "33."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Série A B D G K : rang de la lettre suivante ?",
+          "answer": "16",
+          "tolerance": 0,
+          "hint": "+5.",
+          "steps": [
+            "16 = P."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "slug": "concours-admin-geometrie-pythagore-thales",
+  "locale": "fr",
+  "topicCode": "CX.MATH.GEOMETRIE",
+  "title": "Géométrie : Pythagore, Thalès et repère",
+  "subject": "MATH",
+  "exams": [
+    "ENIEG",
+    "TRESOR",
+    "DOUANES",
+    "GENDARMERIE"
+  ],
+  "level": "Concours d'entrée (niveau BEPC)",
+  "series": [],
+  "chapter": "Calcul et mathématiques de concours",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Appliquer le théorème de Pythagore",
+    "Appliquer le théorème de Thalès",
+    "Calculer distance et milieu dans un repère"
+  ],
+  "competences": [
+    "Calculer une longueur inconnue dans un triangle ou un repère"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONCOURS-ADMIN.CALCUL.GEOMETRIE"
+  ],
+  "sources": [
+    "concours-admin-kamerpower-enieg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un maçon pose une échelle de 5 m contre un mur, le pied à 3 m du mur. À quelle hauteur arrive-t-elle ? Un géomètre mesure l'ombre d'un arbre pour en connaître la hauteur. Dans les deux cas, la réponse est un **théorème de géométrie**."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème de Pythagore",
+      "md": "Dans un triangle **rectangle**, le carré de l'hypoténuse (côté opposé à l'angle droit) est égal à la somme des carrés des deux autres côtés : BC² = AB² + AC² si l'angle droit est en A. Réciproque : si cette égalité est vérifiée, le triangle est rectangle."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème de Thalès",
+      "md": "Dans un triangle ABC, si M est sur (AB), N est sur (AC) et (MN) est parallèle à (BC), alors AM / AB = AN / AC = MN / BC."
+    },
+    {
+      "type": "formula",
+      "label": "Distance et milieu dans un repère orthonormé",
+      "expr": "AB = racine((xB - xA)² + (yB - yA)²) ; milieu I = ((xA + xB)/2 ; (yA + yB)/2)"
+    },
+    {
+      "type": "explain",
+      "title": "Repérer l'hypoténuse",
+      "md": "L'hypoténuse est toujours le **plus grand côté**, en face de l'angle droit. Si on la cherche, on **additionne** les carrés des deux autres côtés et on prend la racine carrée. Si on cherche un côté de l'angle droit, on **soustrait**.",
+      "simpler": "Hypoténuse inconnue : on additionne. Autre côté inconnu : on soustrait."
+    },
+    {
+      "type": "explain",
+      "title": "Quand utiliser Thalès",
+      "md": "Thalès s'utilise dès qu'il y a **deux droites parallèles** coupées par deux droites qui se coupent. On écrit les rapports de longueurs correspondantes, dans le même ordre, et on résout une égalité de fractions (produit en croix).",
+      "more": "Attention à ne pas mélanger les petits côtés (AM, AN) avec les grands (AB, AC)."
+    },
+    {
+      "type": "method",
+      "title": "Utiliser Pythagore",
+      "steps": [
+        "Repérer l'angle droit et l'hypoténuse.",
+        "Écrire l'égalité : hypoténuse² = somme des carrés des deux autres côtés.",
+        "Remplacer par les valeurs connues.",
+        "Résoudre puis prendre la racine carrée."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Hypoténuse",
+      "statement": "Un triangle rectangle a des côtés de 6 et 8. Hypoténuse ?",
+      "steps": [
+        "h² = 6² + 8² = 36 + 64 = 100.",
+        "h = 10."
+      ],
+      "result": "10."
+    },
+    {
+      "type": "example",
+      "title": "L'échelle",
+      "statement": "Une échelle de 5 m a son pied à 3 m du mur. Hauteur atteinte ?",
+      "steps": [
+        "5² = 3² + h², donc h² = 25 − 9 = 16.",
+        "h = 4."
+      ],
+      "result": "4 m."
+    },
+    {
+      "type": "example",
+      "title": "Thalès et milieu",
+      "statement": "(MN) // (BC), AM = 3, AB = 9, AC = 12. Calcule AN. Puis le milieu de A(2 ; 4) et B(8 ; 10).",
+      "steps": [
+        "AM / AB = AN / AC donc 3/9 = AN/12.",
+        "AN = 12 × 3 / 9 = 4.",
+        "Milieu : ((2 + 8)/2 ; (4 + 10)/2) = (5 ; 7)."
+      ],
+      "result": "AN = 4 ; milieu (5 ; 7)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'hypoténuse est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le côté opposé à l'angle droit"
+          },
+          {
+            "id": "b",
+            "label": "le plus petit côté",
+            "whyWrong": "C'est le plus grand."
+          }
+        ],
+        "answer": "a",
+        "hint": "En face de l'angle droit.",
+        "steps": [
+          "Opposé à l'angle droit.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Côtés de l'angle droit : 3 et 4. Hypoténuse ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "3² + 4².",
+        "steps": [
+          "9 + 16 = 25.",
+          "√25 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Hypoténuse 13, un côté 5. L'autre côté ?",
+        "answer": "12",
+        "tolerance": 0,
+        "hint": "Soustrais.",
+        "steps": [
+          "169 − 25 = 144.",
+          "√144 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "(MN) // (BC), AM = 2, AB = 6, AC = 15. AN = ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "AM/AB = AN/AC.",
+        "steps": [
+          "2/6 = AN/15.",
+          "AN = 15 × 2 / 6 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A(1 ; 2) et B(4 ; 6). Distance AB ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Pythagore dans le repère.",
+        "steps": [
+          "Écarts : 3 et 4.",
+          "AB = √(9 + 16) = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A(2 ; 4) et B(8 ; 10). Abscisse du milieu ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "(xA + xB)/2.",
+        "steps": [
+          "(2 + 8)/2 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un poteau projette une ombre de 6 m. Au même moment, un bâton de 1,5 m projette une ombre de 1 m. Hauteur du poteau (en m) ?",
+        "answer": "9",
+        "tolerance": 0,
+        "hint": "Thalès.",
+        "steps": [
+          "Hauteur / 1,5 = 6 / 1.",
+          "Hauteur = 9 m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les carrés alors qu'on cherche un côté de l'angle droit.",
+      "why": "Pythagore dit : hypoténuse² = somme des carrés. Pour un autre côté, il faut soustraire le carré connu de celui de l'hypoténuse.",
+      "right": "Hypoténuse inconnue : additionner. Côté inconnu : soustraire."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment reconnaître qu'il faut utiliser Thalès.",
+      "model": "Je regarde s'il y a deux droites parallèles coupées par deux autres droites qui se coupent en un point. Si oui, j'ai un grand triangle et un petit triangle avec les mêmes proportions. J'écris les rapports de longueurs correspondantes, par exemple AM sur AB égale AN sur AC, puis je résous par produit en croix.",
+      "checklist": [
+        "Parle de droites parallèles",
+        "Parle de deux triangles proportionnels",
+        "Écrit les rapports correspondants"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le mur et l'arbre",
+      "situation": "Une échelle de 13 m est posée contre un mur, son pied à 5 m du mur. Un arbre projette une ombre de 12 m au moment où un bâton de 2 m projette une ombre de 3 m.",
+      "tasks": [
+        {
+          "prompt": "À quelle hauteur l'échelle touche-t-elle le mur ?",
+          "points": 3,
+          "hint": "Pythagore.",
+          "answer": "h² = 13² − 5² = 169 − 25 = 144, h = 12 m."
+        },
+        {
+          "prompt": "Quelle est la hauteur de l'arbre ?",
+          "points": 3,
+          "hint": "Thalès : hauteur / 2 = 12 / 3.",
+          "answer": "Hauteur = 2 × 12 / 3 = 8 m."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pythagore : hypoténuse² = somme des carrés des deux autres côtés.",
+        "Hypoténuse cherchée : additionner ; côté cherché : soustraire.",
+        "Thalès : AM/AB = AN/AC = MN/BC avec (MN) // (BC).",
+        "Distance : racine((Δx)² + (Δy)²) ; milieu : moyennes des coordonnées.",
+        "Vérifier que l'angle droit ou les parallèles existent."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pythagore",
+          "back": "BC² = AB² + AC² si l'angle droit est en A."
+        },
+        {
+          "front": "Thalès",
+          "back": "AM/AB = AN/AC = MN/BC avec (MN) // (BC)."
+        },
+        {
+          "front": "Distance AB",
+          "back": "√((xB − xA)² + (yB − yA)²)."
+        },
+        {
+          "front": "Milieu",
+          "back": "((xA + xB)/2 ; (yA + yB)/2)."
+        },
+        {
+          "front": "Triple pythagoricien",
+          "back": "3-4-5, 5-12-13, 6-8-10."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Côtés 6 et 8. Hypoténuse ?",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "6² + 8².",
+          "steps": [
+            "36 + 64 = 100.",
+            "10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Milieu de A(0 ; 0) et B(10 ; 6). Ordonnée ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "(0 + 6)/2.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Hypoténuse 10, un côté 6. L'autre ?",
+          "answer": "8",
+          "tolerance": 0,
+          "hint": "Soustrais.",
+          "steps": [
+            "100 − 36 = 64.",
+            "8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Thalès nécessite :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "deux droites parallèles"
+            },
+            {
+              "id": "b",
+              "label": "un angle droit",
+              "whyWrong": "Cela concerne Pythagore."
+            }
+          ],
+          "answer": "a",
+          "hint": "Parallèles.",
+          "steps": [
+            "Thalès : droites parallèles.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "(MN) // (BC), AM = 4, AB = 10, BC = 15. MN = ?",
+          "answer": "6",
+          "tolerance": 0,
+          "hint": "AM/AB = MN/BC.",
+          "steps": [
+            "4/10 = MN/15.",
+            "MN = 6."
+          ]
+        }
+      ]
+    }
+  ]
+}

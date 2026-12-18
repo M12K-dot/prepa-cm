@@ -1,0 +1,381 @@
+{
+  "slug": "gce-o-amath-trigonometry-identities",
+  "locale": "en",
+  "topicCode": "GO.AMATH.TRIG",
+  "title": "Trigonometry: exact values, identities and equations",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Trigonometry and coordinate geometry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Recall the exact values of sine, cosine and tangent of 30°, 45° and 60°",
+    "Use sin²θ + cos²θ = 1 and tan θ = sin θ ÷ cos θ",
+    "Solve simple trigonometric equations for 0° ≤ θ ≤ 360°"
+  ],
+  "competences": [
+    "Use the quadrant (CAST) rule to find all solutions",
+    "Reduce a trigonometric equation to a quadratic"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.AMATH.TRG.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Surveyors measuring a hill near Mount Cameroon use angles of 30°, 45° and 60° constantly. These angles have **exact** trigonometric values that can be remembered from two simple triangles."
+    },
+    {
+      "type": "explain",
+      "title": "Exact values",
+      "md": "From an equilateral triangle of side 2 (cut in half) and a right isosceles triangle with equal sides 1:\n\n- sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3\n- sin 45° = √2/2, cos 45° = √2/2, tan 45° = 1\n- sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3\n\nAlso sin 0° = 0, cos 0° = 1, sin 90° = 1, cos 90° = 0.",
+      "simpler": "Sines go 1/2, √2/2, √3/2; cosines go the other way."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Fundamental identities",
+      "md": "For every angle θ:\n\n**sin²θ + cos²θ = 1** and **tan θ = sin θ ÷ cos θ**.\n\nHence 1 − cos²θ = sin²θ and 1 − sin²θ = cos²θ."
+    },
+    {
+      "type": "explain",
+      "title": "Signs in the four quadrants (CAST)",
+      "md": "Between 0° and 360°: in the first quadrant (0°–90°) all ratios are positive; in the second (90°–180°) only **sin** is positive; in the third (180°–270°) only **tan** is positive; in the fourth (270°–360°) only **cos** is positive.\n\nIf the acute reference angle is α: second quadrant 180° − α, third 180° + α, fourth 360° − α."
+    },
+    {
+      "type": "method",
+      "title": "Solving a trigonometric equation",
+      "steps": [
+        "Isolate the ratio, e.g. sin θ = 1/2.",
+        "Find the acute reference angle α from the exact value or a calculator.",
+        "Use the CAST rule to decide which quadrants give the sign wanted.",
+        "List the angles in the required range.",
+        "If the equation is a quadratic in sin θ or cos θ, factorise first and reject values outside −1 to 1."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Using an identity",
+      "statement": "Given sin θ = 3/5 and θ is acute, find cos θ and tan θ.",
+      "steps": [
+        "cos²θ = 1 − 9/25 = 16/25.",
+        "θ is acute, so cos θ = 4/5.",
+        "tan θ = (3/5)/(4/5) = 3/4."
+      ],
+      "result": "cos θ = 4/5 and tan θ = 3/4."
+    },
+    {
+      "type": "example",
+      "title": "A basic equation",
+      "statement": "Solve cos θ = −1/2 for 0° ≤ θ ≤ 360°.",
+      "steps": [
+        "The reference angle is 60° (cos 60° = 1/2).",
+        "Cosine is negative in the second and third quadrants.",
+        "θ = 180° − 60° = 120° and θ = 180° + 60° = 240°."
+      ],
+      "result": "θ = 120° or 240°."
+    },
+    {
+      "type": "example",
+      "title": "Quadratic form",
+      "statement": "Solve 2sin²θ + sin θ − 1 = 0 for 0° ≤ θ ≤ 360°.",
+      "steps": [
+        "Factorise: (2 sin θ − 1)(sin θ + 1) = 0.",
+        "sin θ = 1/2: θ = 30° or 150°.",
+        "sin θ = −1: θ = 270°."
+      ],
+      "result": "θ = 30°, 150° or 270°."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is sin 30°?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1/2"
+          },
+          {
+            "id": "b",
+            "label": "√3/2",
+            "whyWrong": "That is sin 60°."
+          },
+          {
+            "id": "c",
+            "label": "1",
+            "whyWrong": "That is sin 90°."
+          }
+        ],
+        "answer": "a",
+        "hint": "Half.",
+        "steps": [
+          "sin 30° = 1/2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: sin²θ + cos²θ = 1 holds for every angle θ.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pythagoras on the unit circle.",
+        "steps": [
+          "It is an identity: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the value of tan 45° + sin 30°.",
+        "answer": "1.5",
+        "hint": "1 + 1/2.",
+        "steps": [
+          "tan 45° = 1 and sin 30° = 0.5, so the sum is 1.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many solutions does sin θ = 1/2 have for 0° ≤ θ ≤ 360°?",
+        "answer": "2",
+        "hint": "First and second quadrants.",
+        "steps": [
+          "θ = 30° and 150°."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "sin²θ means sin (θ²).",
+      "why": "The square applies to the value of sin θ, not to the angle.",
+      "right": "sin²θ = (sin θ)²."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The equation tan θ = 1 has only one solution between 0° and 360°.",
+      "why": "Tangent is positive in the first and third quadrants.",
+      "right": "θ = 45° and 225°."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Solve cos θ = −1/2 for 0° < θ < 180°. Give θ in degrees.",
+        "answer": "120",
+        "hint": "Only the second quadrant.",
+        "steps": [
+          "Reference angle 60°.",
+          "θ = 180° − 60° = 120°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Solve 2sin²θ + sin θ − 1 = 0 for 0° ≤ θ ≤ 360°. How many solutions are there?",
+        "answer": "3",
+        "hint": "Factorise first.",
+        "steps": [
+          "sin θ = 1/2 gives 30° and 150°.",
+          "sin θ = −1 gives 270°.",
+          "Three solutions."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain where the exact values of sin 30° and cos 30° come from.",
+      "model": "Take an equilateral triangle of side 2 and cut it in half. This gives a right-angled triangle with hypotenuse 2, a short side 1 and a long side √3 (by Pythagoras: 4 − 1 = 3). The angle at the apex is 30°, so sin 30° = opposite/hypotenuse = 1/2 and cos 30° = adjacent/hypotenuse = √3/2.",
+      "checklist": [
+        "Starts with an equilateral triangle of side 2",
+        "Finds the √3 side with Pythagoras",
+        "Reads sine and cosine as ratios"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A ramp",
+      "situation": "A ramp rises at 30° to the horizontal and is 6 m long.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the height of the top of the ramp.",
+          "answer": "Height = 6 sin 30° = **3 m**."
+        },
+        {
+          "prompt": "(b) Find the horizontal length of the ramp, leaving the answer with a surd.",
+          "answer": "6 cos 30° = 6 × √3/2 = **3√3 m**."
+        },
+        {
+          "prompt": "(c) Check the answers with Pythagoras.",
+          "answer": "3² + (3√3)² = 9 + 27 = 36 = 6², so the lengths are correct."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Exact values of sin, cos and tan at 30°, 45° and 60° come from two special triangles.",
+        "sin²θ + cos²θ = 1 and tan θ = sin θ ÷ cos θ.",
+        "CAST: in each quadrant only certain ratios are positive.",
+        "Reference angle α gives 180° − α, 180° + α and 360° − α.",
+        "A quadratic in sin θ is factorised before solving.",
+        "Reject sin θ or cos θ outside −1 to 1."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "sin 60°",
+          "back": "√3/2"
+        },
+        {
+          "front": "cos 45°",
+          "back": "√2/2"
+        },
+        {
+          "front": "tan 30°",
+          "back": "1/√3"
+        },
+        {
+          "front": "Pythagorean identity",
+          "back": "sin²θ + cos²θ = 1"
+        },
+        {
+          "front": "tan θ in terms of sin and cos",
+          "back": "sin θ ÷ cos θ"
+        },
+        {
+          "front": "Quadrant where only tan is positive",
+          "back": "Third (180°–270°)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find cos 60°.",
+          "answer": "0.5",
+          "hint": "Exact value.",
+          "steps": [
+            "cos 60° = 1/2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "sin θ = 0.6 and θ is acute. Find cos θ.",
+          "answer": "0.8",
+          "hint": "cos²θ = 1 − 0.36.",
+          "steps": [
+            "cos²θ = 0.64.",
+            "cos θ = 0.8."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "In which quadrants is sine negative?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "First and second",
+              "whyWrong": "Sine is positive there."
+            },
+            {
+              "id": "b",
+              "label": "Second and third",
+              "whyWrong": "Sine is positive in the second."
+            },
+            {
+              "id": "c",
+              "label": "Third and fourth"
+            }
+          ],
+          "answer": "c",
+          "hint": "Below the x-axis.",
+          "steps": [
+            "Sine is negative for 180° < θ < 360°."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Solve tan θ = 1 for 180° < θ < 270°. Give θ in degrees.",
+          "answer": "225",
+          "hint": "Third quadrant.",
+          "steps": [
+            "Reference angle 45°.",
+            "θ = 180° + 45° = 225°."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Given that sin θ = 5/13 and θ is acute, find tan θ as a decimal to 3 decimal places.",
+          "answer": "0.417",
+          "hint": "cos θ = 12/13.",
+          "steps": [
+            "cos²θ = 1 − 25/169 = 144/169, cos θ = 12/13.",
+            "tan θ = 5/12 = 0.417."
+          ]
+        }
+      ]
+    }
+  ]
+}

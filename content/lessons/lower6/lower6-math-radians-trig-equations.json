@@ -1,0 +1,452 @@
+{
+  "slug": "lower6-math-radians-trig-equations",
+  "locale": "en",
+  "topicCode": "PG.AMATH.TRIG",
+  "title": "Radians, sectors and trigonometric equations",
+  "subject": "MATH",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Circular functions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Convert between degrees and radians",
+    "Calculate arc lengths and sector areas with s = rθ and A = ½r²θ",
+    "Solve trigonometric equations in a given interval, using sin²x + cos²x = 1 when needed"
+  ],
+  "competences": [
+    "Find all the solutions of a trigonometric equation in an interval using symmetry (CAST)",
+    "Turn a trigonometric equation into a quadratic in sin x or cos x"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "L6.MATH.TRI.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level",
+    "lower6-scribd-pure-maths-mechanics"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A farmer near Foumban waters a field with a rotating sprinkler. The jet reaches 12 m and sweeps an angle before turning back. What area of the field is watered? The answer is a **sector** of a circle, and its area is easiest to compute when the angle is measured in **radians**.\n\nIn this lesson you learn radian measure, the formulas for arcs and sectors, and how to solve trigonometric equations completely in a given interval."
+    },
+    {
+      "type": "definition",
+      "term": "Radian",
+      "md": "One **radian** is the angle at the centre of a circle subtended by an arc whose length equals the radius. A full turn is 2π radians, so:\n\n- π rad = 180°\n- 1 rad = 180°/π ≈ 57.3°"
+    },
+    {
+      "type": "lab",
+      "title": "Transform y = A·sin(bx + c)",
+      "caption": "A changes the amplitude, b the period (2π/b) and c shifts the graph sideways. x is in radians.",
+      "params": [
+        {
+          "name": "A",
+          "label": "amplitude A",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "c",
+          "label": "phase c",
+          "min": -3.1,
+          "max": 3.1,
+          "step": 0.1,
+          "value": 0
+        }
+      ],
+      "plot": {
+        "xMin": -6.3,
+        "xMax": 6.3,
+        "yMin": -3.5,
+        "yMax": 3.5,
+        "curves": [
+          {
+            "expr": "A*sin(b*x+c)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Period 2π/b",
+          "expr": "2*pi/b",
+          "digits": 3
+        },
+        {
+          "label": "Maximum",
+          "expr": "A",
+          "digits": 1
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Converting and using radians",
+      "md": "To convert degrees to radians, multiply by π/180. To convert radians to degrees, multiply by 180/π.\n\nUseful values: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 180° = π.\n\nWith θ in radians, the length of an arc and the area of a sector of radius r become very simple (see the formulas below). With degrees you would need extra factors θ/360.",
+      "simpler": "The radian measures an angle by how many radii fit along the arc. That is why the arc length is just r times θ.",
+      "more": "Your calculator must be in **radian mode** (RAD) whenever the angle is in radians. A wrong mode is one of the most frequent causes of lost marks."
+    },
+    {
+      "type": "formula",
+      "label": "Arc length and sector area (θ in radians)",
+      "expr": "s = rθ ;  A = ½ r² θ"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'><path d='M40 150 L200 150 A160 160 0 0 0 169.4 56 Z' fill='#dcfce7' stroke='#047857' stroke-width='2'/><path d='M80 150 A40 40 0 0 0 72.4 126.5' fill='none' stroke='#b45309' stroke-width='2'/><text x='86' y='140' font-size='13' fill='#b45309'>θ</text><text x='115' y='168' font-size='13' fill='#0f172a'>r</text><text x='96' y='96' font-size='13' fill='#0f172a'>r</text><text x='196' y='100' font-size='13' fill='#047857'>s = rθ</text><circle cx='40' cy='150' r='3' fill='#0f172a'/><text x='22' y='166' font-size='12' fill='#0f172a'>O</text></svg>",
+      "alt": "A green sector of a circle with centre O, two radii of length r, an angle θ at the centre and an arc labelled s = rθ.",
+      "caption": "A sector of radius r and angle θ: the arc is rθ and the area is ½r²θ."
+    },
+    {
+      "type": "example",
+      "title": "The sprinkler",
+      "statement": "The sprinkler waters a sector of radius 12 m and angle 1.2 rad. Find the length of the outer arc and the area watered.",
+      "steps": [
+        "s = rθ = 12 × 1.2 = 14.4 m.",
+        "A = ½ r² θ = ½ × 144 × 1.2 = 86.4 m²."
+      ],
+      "result": "Arc length 14.4 m ; area 86.4 m²."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Identities and symmetries",
+      "md": "For every x:\n\n- sin²x + cos²x = 1\n- tan x = sin x / cos x (cos x ≠ 0)\n- sin(π − x) = sin x ; cos(2π − x) = cos x ; tan(π + x) = tan x\n\n**CAST rule** (0 to 2π): in the 1st quadrant All ratios are positive, in the 2nd only Sin, in the 3rd only Tan, in the 4th only Cos."
+    },
+    {
+      "type": "explain",
+      "title": "Solving a trigonometric equation in an interval",
+      "md": "An equation like sin x = ½ has infinitely many solutions. The question always gives an interval, for example 0 ≤ x ≤ 2π.\n\n1. Find the **principal value** with the calculator (or exact values): sin⁻¹(½) = π/6.\n2. Use the CAST rule to find the other quadrant where sin is positive: the 2nd quadrant, x = π − π/6 = 5π/6.\n3. Add or subtract 2π to list every solution in the interval.\n\nIf the equation mixes sin²x and cos x, replace sin²x by 1 − cos²x to get a quadratic in cos x.",
+      "simpler": "One value from the calculator, then use the symmetry of the circle to find its twin, then make sure you stay in the interval.",
+      "more": "Values of cos x or sin x outside [−1 ; 1] give no solution. Reject them when you solve the quadratic."
+    },
+    {
+      "type": "method",
+      "title": "Quadratic trigonometric equations",
+      "steps": [
+        "Use sin²x + cos²x = 1 to keep only one ratio.",
+        "Write the equation as a quadratic in that ratio and factorise.",
+        "Reject any value outside [−1 ; 1].",
+        "For each remaining value, find all angles in the interval with CAST."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A basic equation",
+      "statement": "Solve 2 sin x = 1 for 0 ≤ x ≤ 2π.",
+      "steps": [
+        "sin x = ½, principal value x = π/6.",
+        "sin is also positive in the 2nd quadrant: x = π − π/6 = 5π/6.",
+        "Adding 2π takes both values beyond 2π."
+      ],
+      "result": "x = π/6 or x = 5π/6."
+    },
+    {
+      "type": "example",
+      "title": "Using sin²x + cos²x = 1",
+      "statement": "Solve 2 sin²x = 3 cos x for 0 ≤ x ≤ 2π.",
+      "steps": [
+        "Replace sin²x: 2(1 − cos²x) = 3 cos x.",
+        "2 cos²x + 3 cos x − 2 = 0, so (2 cos x − 1)(cos x + 2) = 0.",
+        "cos x = −2 is impossible.",
+        "cos x = ½: x = π/3, and in the 4th quadrant x = 2π − π/3 = 5π/3."
+      ],
+      "result": "x = π/3 or x = 5π/3.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Approximately how many degrees is one radian?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3.14°",
+            "whyWrong": "π ≈ 3.14 is the number of radians in 180°, not the size of 1 radian in degrees."
+          },
+          {
+            "id": "b",
+            "label": "57.3°"
+          },
+          {
+            "id": "c",
+            "label": "90°",
+            "whyWrong": "90° is π/2 ≈ 1.57 rad."
+          }
+        ],
+        "answer": "b",
+        "hint": "1 rad = 180°/π.",
+        "steps": [
+          "180 / 3.14159 ≈ 57.3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: sin²x + cos²x = 1 for every real number x.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Think of Pythagoras in the unit circle.",
+        "steps": [
+          "The point (cos x ; sin x) lies on the circle of radius 1, so cos²x + sin²x = 1 for every x."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convert 2π/3 radians to degrees.",
+        "answer": "120",
+        "hint": "Multiply by 180/π.",
+        "steps": [
+          "(2π/3) × (180/π) = 360/3 = 120°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A sector has radius 10 cm and angle 0.8 rad. Find its area in cm².",
+        "answer": "40",
+        "hint": "A = ½ r² θ.",
+        "steps": [
+          "A = ½ × 100 × 0.8 = 40 cm²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Select all the solutions of tan x = 1 for 0 ≤ x ≤ 2π.",
+        "choices": [
+          {
+            "id": "a",
+            "label": "π/4"
+          },
+          {
+            "id": "b",
+            "label": "3π/4",
+            "whyWrong": "In the 2nd quadrant tan is negative: tan(3π/4) = −1."
+          },
+          {
+            "id": "c",
+            "label": "5π/4"
+          },
+          {
+            "id": "d",
+            "label": "7π/4",
+            "whyWrong": "In the 4th quadrant tan is negative: tan(7π/4) = −1."
+          }
+        ],
+        "answer": "a,c",
+        "hint": "tan has period π.",
+        "steps": [
+          "Principal value: π/4.",
+          "tan(π + x) = tan x, so 5π/4 is also a solution.",
+          "5π/4 + π = 9π/4 > 2π."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many solutions does 2 cos²x − cos x − 1 = 0 have for 0 ≤ x ≤ 2π?",
+        "answer": "4",
+        "hint": "Factorise as a quadratic in cos x. Watch the end points of the interval.",
+        "steps": [
+          "(2 cos x + 1)(cos x − 1) = 0.",
+          "cos x = 1: x = 0 or x = 2π (both in the interval).",
+          "cos x = −½: x = 2π/3 or x = 4π/3.",
+          "Total: 4 solutions."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Solving sin x = ½ and giving only x = π/6.",
+      "why": "The calculator gives only the principal value. Sin is also positive in the 2nd quadrant, so a second solution exists in [0 ; 2π].",
+      "right": "x = π/6 or x = π − π/6 = 5π/6."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using A = ½ r² θ with θ in degrees: a sector of radius 2 and angle 60° has area ½ × 4 × 60 = 120.",
+      "why": "The formulas s = rθ and A = ½r²θ are only valid in radians. 60° = π/3 rad.",
+      "right": "A = ½ × 4 × π/3 = 2π/3 ≈ 2.09."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "π rad = 180°; multiply by π/180 to go from degrees to radians.",
+        "Arc length s = rθ and sector area A = ½r²θ, with θ in radians.",
+        "sin²x + cos²x = 1 and tan x = sin x / cos x.",
+        "CAST tells which ratios are positive in each quadrant.",
+        "Find the principal value, its symmetric partner, then all solutions in the interval."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "π radians in degrees",
+          "back": "180°"
+        },
+        {
+          "front": "Arc length (θ in radians)",
+          "back": "s = rθ"
+        },
+        {
+          "front": "Sector area (θ in radians)",
+          "back": "A = ½ r² θ"
+        },
+        {
+          "front": "Pythagorean identity",
+          "back": "sin²x + cos²x = 1"
+        },
+        {
+          "front": "If sin x = k, the second solution in [0 ; 2π] is…",
+          "back": "π − (principal value)"
+        },
+        {
+          "front": "If cos x = k, the second solution in [0 ; 2π] is…",
+          "back": "2π − (principal value)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Convert 45° to radians, to 3 decimal places.",
+          "answer": "0.785",
+          "tolerance": 0.001,
+          "hint": "45° = π/4.",
+          "steps": [
+            "45 × π/180 = π/4.",
+            "π/4 ≈ 0.785."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the length of the arc of a circle of radius 6 cm cut off by an angle of π/3 rad. Give the answer to 3 decimal places.",
+          "answer": "6.283",
+          "tolerance": 0.001,
+          "hint": "s = rθ.",
+          "steps": [
+            "s = 6 × π/3 = 2π.",
+            "2π ≈ 6.283 cm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "x is an acute angle with sin x = 3/5. What is cos x?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2/5",
+              "whyWrong": "cos x is not 1 − sin x; use the squares."
+            },
+            {
+              "id": "b",
+              "label": "4/5"
+            },
+            {
+              "id": "c",
+              "label": "−4/5",
+              "whyWrong": "x is acute, so cos x is positive."
+            }
+          ],
+          "answer": "b",
+          "hint": "cos²x = 1 − sin²x.",
+          "steps": [
+            "cos²x = 1 − 9/25 = 16/25.",
+            "x acute, so cos x = 4/5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A sector of radius 6 cm has area 27 cm². Find its angle in radians.",
+          "answer": "1.5",
+          "hint": "Rearrange A = ½ r² θ.",
+          "steps": [
+            "θ = 2A / r² = 54 / 36.",
+            "θ = 1.5 rad."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Solve 2 sin²x − sin x − 1 = 0 for 0 ≤ x ≤ 2π. Give the largest solution in radians, to 3 decimal places.",
+          "answer": "5.760",
+          "tolerance": 0.001,
+          "hint": "Factorise as a quadratic in sin x, then use CAST for the negative value.",
+          "steps": [
+            "(2 sin x + 1)(sin x − 1) = 0.",
+            "sin x = 1: x = π/2.",
+            "sin x = −½: 3rd and 4th quadrants, x = π + π/6 = 7π/6 or x = 2π − π/6 = 11π/6.",
+            "Largest: 11π/6 ≈ 5.760."
+          ]
+        }
+      ]
+    }
+  ]
+}

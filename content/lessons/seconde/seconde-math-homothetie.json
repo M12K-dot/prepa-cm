@@ -1,0 +1,402 @@
+{
+  "slug": "seconde-math-homothetie",
+  "locale": "fr",
+  "topicCode": "FM.HOMOTHETIE",
+  "title": "Homothétie du plan",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Géométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Construire l'image d'un point par une homothétie",
+    "Utiliser les propriétés de conservation (alignement, parallélisme, rapports de longueurs)",
+    "Calculer l'image d'un cercle, d'une aire, et les coordonnées d'une image"
+  ],
+  "competences": [
+    "Reconnaître et déterminer une homothétie"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.MATH.GEO.5"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un agrandissement sur photocopieuse à 200 % donne une figure de même forme, deux fois plus grande, avec un point central qui ne bouge pas. En géométrie, cette transformation s'appelle une **homothétie**."
+    },
+    {
+      "type": "definition",
+      "term": "Homothétie",
+      "md": "Soit O un point et k un réel non nul. L'**homothétie de centre O et de rapport k** associe à tout point M le point M′ défini par **vecteur OM′ = k × vecteur OM**. On note h(O, k). Le centre O est son **seul point invariant** (si k ≠ 1)."
+    },
+    {
+      "type": "explain",
+      "title": "Cas particuliers",
+      "md": "- **k = 1** : l'homothétie est l'identité.\n- **k = −1** : c'est la **symétrie centrale** de centre O.\n- **k > 0** : M′ est du même côté de O que M ; **k < 0** : de l'autre côté.\n- **|k| > 1** : agrandissement ; **|k| < 1** : réduction.",
+      "simpler": "O, M et M′ sont toujours alignés."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Conservation et rapports",
+      "md": "Une homothétie de rapport k :\n- conserve l'**alignement**, le **parallélisme**, les **angles** et le **milieu** ;\n- transforme un vecteur u⃗ en k u⃗ : A′B′ = k AB (vecteurs), donc **A′B′ = |k| AB** (longueurs) ;\n- transforme une droite en une **droite parallèle** ;\n- multiplie les **aires par k²**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Image d'un cercle",
+      "md": "L'image d'un cercle de centre Ω et de rayon R par h(O, k) est le cercle de centre Ω′ = h(Ω) et de rayon |k| R."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Composition et réciproque",
+      "md": "La réciproque de h(O, k) est h(O, 1/k). La composée h(O, k′) ∘ h(O, k) est l'homothétie h(O, k k′)."
+    },
+    {
+      "type": "formula",
+      "label": "Coordonnées de l'image",
+      "expr": "x′ = a + k (x − a) ; y′ = b + k (y − b)",
+      "md": "Pour l'homothétie de centre Ω(a ; b) et de rapport k, le point M(x ; y) a pour image M′(x′ ; y′)."
+    },
+    {
+      "type": "example",
+      "title": "Image d'un point",
+      "statement": "Soit Ω(1 ; 1) et k = 3. Détermine l'image de A(2 ; 3).",
+      "steps": [
+        "x′ = 1 + 3 (2 − 1) = 4.",
+        "y′ = 1 + 3 (3 − 1) = 7."
+      ],
+      "result": "A′(4 ; 7)."
+    },
+    {
+      "type": "example",
+      "title": "Aire et longueur",
+      "statement": "Un triangle ABC a pour aire 12 cm² et AB = 5 cm. Son image par h(O, −2) a quelle aire et quelle longueur A′B′ ?",
+      "steps": [
+        "|k| = 2 donc A′B′ = 2 × 5 = 10 cm.",
+        "L'aire est multipliée par k² = 4 : 4 × 12 = 48 cm²."
+      ],
+      "result": "A′B′ = 10 cm et aire 48 cm²."
+    },
+    {
+      "type": "example",
+      "title": "Trouver le rapport",
+      "statement": "A′ est l'image de A par h(O, k). Les points O, A, A′ sont alignés dans cet ordre, avec OA = 4 cm et OA′ = 10 cm. Trouve k.",
+      "steps": [
+        "A et A′ sont du même côté de O : k > 0.",
+        "OA′ = |k| × OA donc |k| = 10/4 = 2,5."
+      ],
+      "result": "k = 2,5."
+    },
+    {
+      "type": "explain",
+      "title": "Retrouver le centre d'une homothétie",
+      "md": "Si on connaît un point A et son image A′ ainsi que le rapport k, le centre O vérifie OA′ = k OA : il est sur la droite (AA′). Si l'on connaît deux points A, B et leurs images A′, B′, le rapport est k = A′B′/AB (avec le signe + si A′B′ et AB sont de même sens, − sinon), et le centre est l'intersection des droites (AA′) et (BB′). Si A′B′ est de même sens et de même longueur que AB, ce n'est pas une homothétie mais une translation."
+    },
+    {
+      "type": "method",
+      "title": "Construire ou déterminer une homothétie",
+      "steps": [
+        "Identifier le centre O et le rapport k (signe + valeur absolue).",
+        "Placer M′ sur la droite (OM) tel que OM′ = |k| OM, du même côté si k > 0, de l'autre si k < 0.",
+        "Pour une figure, construire l'image des sommets puis les relier ; les droites images sont parallèles aux droites initiales.",
+        "Pour trouver k, utiliser A′B′ = k AB (vecteurs)."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'homothétie de rapport −1 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La symétrie centrale"
+          },
+          {
+            "id": "b",
+            "label": "L'identité",
+            "whyWrong": "C'est le cas k = 1."
+          },
+          {
+            "id": "c",
+            "label": "Une réduction de moitié",
+            "whyWrong": "Ce serait k = 1/2."
+          }
+        ],
+        "answer": "a",
+        "hint": "OM′ = −OM.",
+        "steps": [
+          "M′ est le symétrique de M par rapport à O."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : l'image d'une droite par une homothétie est une droite parallèle.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Conservation du parallélisme.",
+        "steps": [
+          "Propriété fondamentale de l'homothétie."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "h(O, 3) : AB = 4 cm. Quelle est la longueur A′B′ en cm ?",
+        "answer": "12",
+        "hint": "|k| × AB.",
+        "steps": [
+          "3 × 4 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un cercle de rayon 2 cm a pour image par h(O, −1,5) un cercle de rayon … cm ?",
+        "answer": "3",
+        "hint": "|k| R.",
+        "steps": [
+          "1,5 × 2 = 3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que l'aire est multipliée par k.",
+      "why": "L'aire dépend de deux dimensions.",
+      "right": "L'aire est multipliée par k²."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier que le signe de k change le côté de l'image.",
+      "why": "Avec k < 0, M′ est de l'autre côté de O.",
+      "right": "Regarder le signe de k pour placer M′."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Ω(0 ; 0), k = 2, M(−3 ; 5). Abscisse de M′ ?",
+        "answer": "-6",
+        "hint": "x′ = k x.",
+        "steps": [
+          "2 × (−3) = −6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une figure d'aire 5 cm² est agrandie par une homothétie de rapport 3. Nouvelle aire en cm² ?",
+        "answer": "45",
+        "hint": "Multiplie par k².",
+        "steps": [
+          "9 × 5 = 45."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une homothétie transforme une droite en une droite parallèle.",
+      "model": "Si M et N ont pour images M′ et N′, alors M′N′ = k MN en vecteurs. Les vecteurs M′N′ et MN sont donc colinéaires : les droites (M′N′) et (MN) ont même direction, elles sont parallèles (ou confondues).",
+      "checklist": [
+        "J'ai écrit M′N′ = k MN",
+        "J'ai parlé de vecteurs colinéaires",
+        "J'ai conclu au parallélisme"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "L'agrandissement",
+      "situation": "Soit h l'homothétie de centre Ω(2 ; 1) et de rapport −2, et A(4 ; 3), B(1 ; 0).",
+      "tasks": [
+        {
+          "prompt": "Calcule les coordonnées de A′ = h(A).",
+          "points": 2,
+          "answer": "x′ = 2 + (−2)(2) = −2 ; y′ = 1 + (−2)(2) = −3, soit **A′(−2 ; −3)**."
+        },
+        {
+          "prompt": "Calcule les coordonnées de B′ = h(B).",
+          "points": 2,
+          "answer": "x′ = 2 − 2(−1) = 4 ; y′ = 1 − 2(−1) = 3, soit **B′(4 ; 3)**."
+        },
+        {
+          "prompt": "Vérifie que A′B′ = −2 AB (vecteurs).",
+          "points": 1,
+          "answer": "AB = (−3 ; −3) et A′B′ = (6 ; 6) = −2 × (−3 ; −3) : **vérifié**."
+        },
+        {
+          "prompt": "Calcule AB et A′B′.",
+          "points": 1,
+          "answer": "AB = 3√2 ; A′B′ = 2 × 3√2 = **6√2**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "h(O, k) : OM′ = k OM ; O est le seul point invariant.",
+        "k = 1 identité ; k = −1 symétrie centrale.",
+        "A′B′ = k AB (vecteurs) ; longueurs × |k| ; aires × k².",
+        "Droite → droite parallèle ; cercle → cercle de rayon |k| R.",
+        "Coordonnées : x′ = a + k (x − a)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rapport de longueurs",
+          "back": "|k|."
+        },
+        {
+          "front": "Rapport d'aires",
+          "back": "k²."
+        },
+        {
+          "front": "Homothétie de rapport −1",
+          "back": "Symétrie centrale."
+        },
+        {
+          "front": "Point invariant",
+          "back": "Le centre O."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "h(O, −3) : CD = 2 cm. Longueur C′D′ en cm ?",
+          "answer": "6",
+          "hint": "|k| × CD.",
+          "steps": [
+            "6."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une homothétie de rapport 1/2 :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Réduit la figure de moitié"
+            },
+            {
+              "id": "b",
+              "label": "L'agrandit de moitié",
+              "whyWrong": "Un rapport de 1/2 réduit."
+            },
+            {
+              "id": "c",
+              "label": "La laisse inchangée",
+              "whyWrong": "Ce serait k = 1."
+            }
+          ],
+          "answer": "a",
+          "hint": "|k| < 1.",
+          "steps": [
+            "Réduction."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Ω(1 ; 2), k = 4, M(2 ; 3). Ordonnée de M′ ?",
+          "answer": "6",
+          "hint": "y′ = 2 + 4 × (3 − 2).",
+          "steps": [
+            "6."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : l'image d'un cercle de rayon R par h(O, −2) est un cercle de rayon −2R.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Un rayon est positif.",
+          "steps": [
+            "Rayon 2R."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une figure d'aire 8 cm² a pour image une figure d'aire 72 cm². Quelle est la valeur positive de k ?",
+          "answer": "3",
+          "hint": "k² = 9.",
+          "steps": [
+            "k = 3 (ou −3)."
+          ]
+        }
+      ]
+    }
+  ]
+}

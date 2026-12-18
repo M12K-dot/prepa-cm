@@ -1,0 +1,424 @@
+{
+  "slug": "gce-a-geol-dating-fossils",
+  "locale": "en",
+  "topicCode": "GA.GEOL.DATING_FOSSILS",
+  "title": "Dating and fossils",
+  "subject": "GEOL",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Geology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Apply the principles of relative dating",
+    "Calculate ages by radiometric dating using half-life",
+    "Explain fossilisation, types of fossil and index fossils"
+  ],
+  "competences": [
+    "Order events in a geological section",
+    "Use half-lives to find an age"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.GEL.4"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "How do we know that Earth is about 4.5 billion years old, or that a rock layer is 200 million years old? Geologists combine the order of layers with the steady decay of radioactive atoms, and they use fossils to correlate rocks."
+    },
+    {
+      "type": "explain",
+      "title": "Relative and absolute dating",
+      "md": "**Relative dating** gives the order of events. The **principle of superposition**: in undisturbed beds the oldest is at the bottom. **Cross-cutting relationships**: a fault or intrusion is younger than the rocks it cuts. **Inclusions**: fragments in a rock are older than the rock containing them. **Faunal succession**: fossils change through time in a known order. **Absolute (radiometric) dating** gives an age in years. A radioactive isotope decays at a constant rate; the **half-life T** is the time for half of the atoms to decay. After n half-lives the fraction remaining is **(1/2)ⁿ**; N = N₀ × (1/2)^(t/T). Examples: **carbon-14**, half-life 5 730 years, dates organic material to about 50 000 years; **uranium-238**, half-life 4.5 billion years, dates old igneous rocks; **potassium-40** (half-life 1.25 billion years) is used for volcanic rocks.",
+      "simpler": "Order by layers; count half-lives for an age in years."
+    },
+    {
+      "type": "explain",
+      "title": "Fossils and the time scale",
+      "md": "**Fossils** are the remains or traces of ancient organisms. Fossilisation needs **rapid burial** and **hard parts** (shells, bones). Types: **body fossils** (shell, bone, wood), **moulds and casts**, **trace fossils** (footprints, burrows) and **petrification** (minerals replace the original). An **index (zone) fossil** is useful for dating and correlation if it lived for a **short time**, was **widespread**, was **abundant** and is easy to identify (ammonites, trilobites, graptolites). The **geological time scale** divides time into eons, eras and periods: the **Precambrian**, **Palaeozoic** (ancient life), **Mesozoic** (middle life, age of dinosaurs) and **Cenozoic** (recent life, mammals).",
+      "simpler": "Index fossils are short-lived, widespread and easy to identify."
+    },
+    {
+      "type": "definition",
+      "term": "Half-life",
+      "md": "The time taken for half of the radioactive atoms in a sample to decay."
+    },
+    {
+      "type": "definition",
+      "term": "Index fossil",
+      "md": "A fossil of a species that was widespread and short-lived, used to date and correlate rocks."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Principle of superposition",
+      "md": "In an undisturbed sequence of sedimentary beds, the oldest bed is at the bottom and the youngest at the top."
+    },
+    {
+      "type": "formula",
+      "label": "Radioactive decay",
+      "expr": "N = N₀ × (1/2)^(t ÷ T)"
+    },
+    {
+      "type": "formula",
+      "label": "Fraction remaining",
+      "expr": "fraction = (1/2)ⁿ after n half-lives"
+    },
+    {
+      "type": "method",
+      "title": "Dating a rock or fossil",
+      "steps": [
+        "Establish the order using superposition and cross-cutting.",
+        "Choose an isotope with a suitable half-life.",
+        "Measure the fraction of parent isotope remaining.",
+        "Find the number of half-lives (n) from (1/2)ⁿ.",
+        "Multiply n by the half-life for the age."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Carbon dating",
+      "statement": "A sample has 25% of its original carbon-14. Find its age (half-life 5 730 years).",
+      "steps": [
+        "25% = (1/2)².",
+        "n = 2; age = 2 × 5 730."
+      ],
+      "result": "11 460 years"
+    },
+    {
+      "type": "example",
+      "title": "Superposition",
+      "statement": "A fault cuts beds A, B and C (A at the bottom). Which is the oldest event?",
+      "steps": [
+        "The beds were laid down before the fault cut them.",
+        "A is oldest."
+      ],
+      "result": "Bed A is the oldest"
+    },
+    {
+      "type": "example",
+      "title": "Index fossil",
+      "statement": "Why is an ammonite a good index fossil?",
+      "steps": [
+        "Ammonite species were widespread and short-lived."
+      ],
+      "result": "It lived over a short time across wide areas"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In undisturbed beds, the oldest is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "at the bottom"
+          },
+          {
+            "id": "b",
+            "label": "at the top",
+            "whyWrong": "That is the youngest."
+          },
+          {
+            "id": "c",
+            "label": "in the middle",
+            "whyWrong": "Not a rule."
+          }
+        ],
+        "answer": "a",
+        "hint": "Superposition.",
+        "steps": [
+          "At the bottom."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a fault is younger than the rocks it cuts.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Cross-cutting.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A sample has 12.5% of its original carbon-14. How many half-lives have passed?",
+        "answer": "3",
+        "hint": "12.5% = (1/2)³.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A sample has 50% of its uranium-238 left (half-life 4.5 billion years). How old is it in billion years?",
+        "answer": "4.5",
+        "hint": "One half-life.",
+        "steps": [
+          "4.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A sample has 6.25% of its carbon-14. Find its age in years (half-life 5 730 years).",
+        "answer": "22920",
+        "hint": "6.25% = (1/2)⁴.",
+        "steps": [
+          "4 × 5 730 = 22 920."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Which feature does NOT make a good index fossil?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Long time range"
+          },
+          {
+            "id": "b",
+            "label": "Wide distribution",
+            "whyWrong": "It is useful."
+          },
+          {
+            "id": "c",
+            "label": "Abundance",
+            "whyWrong": "It is useful."
+          }
+        ],
+        "answer": "a",
+        "hint": "Short range is needed.",
+        "steps": [
+          "Long time range."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying that all radioactive atoms decay after two half-lives.",
+      "why": "After two half-lives one quarter remains; decay is exponential and never reaches zero in a finite time.",
+      "right": "Use (1/2)ⁿ."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how carbon-14 dating works.",
+      "model": "Living things take in carbon-14, and after death it decays with a half-life of 5 730 years. Measuring the fraction left tells us how many half-lives have passed, giving the age.",
+      "checklist": [
+        "I mentioned decay",
+        "I mentioned half-life",
+        "I calculated or described the fraction left"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Dating a bone",
+      "situation": "A bone has 25% of its original carbon-14.",
+      "tasks": [
+        {
+          "prompt": "How many half-lives have passed?",
+          "points": 1,
+          "hint": "25% = (1/2)².",
+          "answer": "2."
+        },
+        {
+          "prompt": "What is the age of the bone?",
+          "points": 2,
+          "hint": "Multiply.",
+          "answer": "2 × 5 730 = 11 460 years."
+        },
+        {
+          "prompt": "Why can carbon-14 not date a 100-million-year-old rock?",
+          "points": 2,
+          "hint": "Short half-life.",
+          "answer": "Almost no carbon-14 would remain, and rocks have no original carbon-14 content."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Superposition",
+          "back": "Oldest at the bottom"
+        },
+        {
+          "front": "Half-life",
+          "back": "Time for half the atoms to decay"
+        },
+        {
+          "front": "Index fossil",
+          "back": "Short-lived and widespread"
+        },
+        {
+          "front": "Carbon-14",
+          "back": "Half-life 5 730 years"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Relative dating orders events.",
+        "Half-life gives absolute ages.",
+        "Fossilisation needs rapid burial and hard parts.",
+        "Index fossils correlate rocks."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which isotope is used to date material up to about 50 000 years old?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Carbon-14"
+            },
+            {
+              "id": "b",
+              "label": "Uranium-238",
+              "whyWrong": "For very old rocks."
+            },
+            {
+              "id": "c",
+              "label": "Potassium-40",
+              "whyWrong": "For older rocks."
+            }
+          ],
+          "answer": "a",
+          "hint": "Organic remains.",
+          "steps": [
+            "Carbon-14."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "After 3 half-lives, what fraction of the parent isotope remains? Give as a decimal.",
+          "tolerance": 0.001,
+          "answer": "0.125",
+          "hint": "(1/2)³.",
+          "steps": [
+            "0.125."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a trace fossil is a footprint or burrow.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Evidence of activity.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The Mesozoic is known as the:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "age of dinosaurs"
+            },
+            {
+              "id": "b",
+              "label": "age of fishes",
+              "whyWrong": "Palaeozoic."
+            },
+            {
+              "id": "c",
+              "label": "age of mammals",
+              "whyWrong": "Cenozoic."
+            }
+          ],
+          "answer": "a",
+          "hint": "Middle life.",
+          "steps": [
+            "Age of dinosaurs."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "How many years is two half-lives of carbon-14?",
+          "answer": "11460",
+          "hint": "2 × 5 730.",
+          "steps": [
+            "11 460."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "slug": "gce-o-logic-immediate-inference",
+  "locale": "en",
+  "topicCode": "GO.LOGIC.INFERENCE",
+  "title": "Immediate inference: conversion, obversion and contraposition",
+  "subject": "LOGIC",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Inference and argument",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define immediate inference",
+    "Perform conversion, obversion and contraposition on A, E, I and O",
+    "Test validity of an inference"
+  ],
+  "competences": [
+    "State the converse, obverse and contrapositive",
+    "Avoid invalid conversions"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.LOG.INF.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "From one statement you can sometimes draw another with no extra premise: 'No cats are dogs' gives 'No dogs are cats'. Immediate inference tells you which such moves are valid."
+    },
+    {
+      "type": "definition",
+      "term": "Immediate inference",
+      "md": "An **immediate inference** draws a conclusion from **a single premise**. The three main operations are **conversion** (swap subject and predicate), **obversion** (change quality and replace the predicate by its complement) and **contraposition** (replace subject and predicate by the complements of each other). The *complement* (non-P) is everything that is not P."
+    },
+    {
+      "type": "explain",
+      "title": "Conversion and obversion",
+      "md": "**Conversion**: E → *No S is P* gives *No P is S* (valid). I → *Some S is P* gives *Some P is S* (valid). A → *All S is P* gives *Some P is S* (by limitation, per accidens). O has **no valid conversion**. **Obversion** is valid for all four: A *All S is P* → *No S is non-P*; E *No S is P* → *All S is non-P*; I *Some S is P* → *Some S is not non-P*; O *Some S is not P* → *Some S is non-P*.",
+      "simpler": "Obversion works for all."
+    },
+    {
+      "type": "explain",
+      "title": "Contraposition",
+      "md": "Contraposition gives the **contrapositive**. A *All S is P* → *All non-P is non-S* (valid, simple). O *Some S is not P* → *Some non-P is not non-S* (valid). E *No S is P* → *Some non-P is not non-S* (valid only by limitation). I has **no valid contraposition**. It is the same as converting the obverse. Check: 'All dogs are mammals' → 'All non-mammals are non-dogs'.",
+      "simpler": "A and O contrapose simply."
+    },
+    {
+      "type": "method",
+      "title": "Performing the operation",
+      "steps": [
+        "Write the proposition in standard form and identify its form (A, E, I, O).",
+        "Apply the rule for the operation (swap, change quality, or both with complements).",
+        "Check the result is allowed for that form.",
+        "State the new proposition."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Conversion",
+      "statement": "Convert 'No snakes are warm-blooded'.",
+      "steps": [
+        "It is an E proposition.",
+        "Simple conversion is valid."
+      ],
+      "result": "No warm-blooded things are snakes."
+    },
+    {
+      "type": "example",
+      "title": "Obversion",
+      "statement": "Obvert 'All students are present'.",
+      "steps": [
+        "It is an A proposition.",
+        "Change to negative and complement the predicate."
+      ],
+      "result": "No students are non-present (not absent)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which proposition has no valid conversion?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "O"
+          },
+          {
+            "id": "b",
+            "label": "E",
+            "whyWrong": "Converts simply."
+          },
+          {
+            "id": "c",
+            "label": "I",
+            "whyWrong": "Converts simply."
+          }
+        ],
+        "answer": "a",
+        "hint": "Some S is not P.",
+        "steps": [
+          "O."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: obversion is valid for A, E, I and O.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Always valid.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The converse of 'Some doctors are women' is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Some women are doctors"
+          },
+          {
+            "id": "b",
+            "label": "All women are doctors",
+            "whyWrong": "Invalid."
+          },
+          {
+            "id": "c",
+            "label": "No women are doctors",
+            "whyWrong": "Wrong."
+          }
+        ],
+        "answer": "a",
+        "hint": "I converts simply.",
+        "steps": [
+          "Some women are doctors."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The contrapositive of 'All cats are mammals' is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "All non-mammals are non-cats"
+          },
+          {
+            "id": "b",
+            "label": "All mammals are cats",
+            "whyWrong": "Invalid."
+          },
+          {
+            "id": "c",
+            "label": "No cats are mammals",
+            "whyWrong": "Wrong."
+          }
+        ],
+        "answer": "a",
+        "hint": "Complements swapped.",
+        "steps": [
+          "All non-mammals are non-cats."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "'All dogs are animals' converts to 'All animals are dogs'.",
+      "why": "Simple conversion of A is invalid; only 'Some animals are dogs' follows.",
+      "right": "Convert A by limitation."
+    },
+    {
+      "type": "mistake",
+      "wrong": "'Some S is not P' converts to 'Some P is not S'.",
+      "why": "O has no valid conversion; the result may be false.",
+      "right": "No conversion for O."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The obverse of 'No S is P' is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "All S is P",
+            "whyWrong": "Not the obverse."
+          },
+          {
+            "id": "b",
+            "label": "All S is non-P"
+          },
+          {
+            "id": "c",
+            "label": "Some S is non-P",
+            "whyWrong": "Weaker."
+          }
+        ],
+        "answer": "b",
+        "hint": "Change quality, complement predicate.",
+        "steps": [
+          "All S is non-P."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "The contrapositive of 'Some S is not P' is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Some P is not S",
+            "whyWrong": "Wrong."
+          },
+          {
+            "id": "b",
+            "label": "All non-P is non-S",
+            "whyWrong": "Wrong form."
+          },
+          {
+            "id": "c",
+            "label": "Some non-P is not non-S"
+          }
+        ],
+        "answer": "c",
+        "hint": "O contraposes simply.",
+        "steps": [
+          "Some non-P is not non-S."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why 'All S is P' cannot be converted simply.",
+      "model": "From 'All dogs are animals' we cannot conclude that all animals are dogs, since animals include cats and birds. Only 'Some animals are dogs' is guaranteed, which is conversion by limitation.",
+      "checklist": [
+        "Counter-example",
+        "Valid only for some"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Operations",
+      "situation": "Take the proposition 'No fish are mammals'.",
+      "tasks": [
+        {
+          "prompt": "(a) Which form is it?",
+          "answer": "**E**."
+        },
+        {
+          "prompt": "(b) State its converse.",
+          "answer": "**No mammals are fish.**"
+        },
+        {
+          "prompt": "(c) State its obverse.",
+          "answer": "**All fish are non-mammals.**"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Immediate inference uses one premise.",
+        "Conversion: A by limitation; E and I simple; O none.",
+        "Obversion valid for all forms.",
+        "Contraposition: A and O simple; E by limitation; I none.",
+        "Complement means non-P.",
+        "Check validity before concluding."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Conversion",
+          "back": "Swap subject and predicate"
+        },
+        {
+          "front": "Obversion",
+          "back": "Change quality, complement predicate"
+        },
+        {
+          "front": "Contraposition",
+          "back": "Complement and swap subject and predicate"
+        },
+        {
+          "front": "Complement",
+          "back": "Everything that is not the term"
+        },
+        {
+          "front": "Limitation",
+          "back": "Valid weaker result, A to I"
+        },
+        {
+          "front": "No conversion",
+          "back": "O proposition"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The obverse of 'All S is P' is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "No S is non-P"
+            },
+            {
+              "id": "b",
+              "label": "No S is P",
+              "whyWrong": "Not valid."
+            },
+            {
+              "id": "c",
+              "label": "All P is S",
+              "whyWrong": "Conversion."
+            }
+          ],
+          "answer": "a",
+          "hint": "Change quality.",
+          "steps": [
+            "No S is non-P."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The converse of 'No S is P' is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "No P is S"
+            },
+            {
+              "id": "b",
+              "label": "All P is S",
+              "whyWrong": "Wrong quality."
+            },
+            {
+              "id": "c",
+              "label": "Some P is S",
+              "whyWrong": "Wrong."
+            }
+          ],
+          "answer": "a",
+          "hint": "Simple.",
+          "steps": [
+            "No P is S."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: contraposition of I is valid.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "No valid contraposition.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "'Some students are girls' converts to",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Some girls are students"
+            },
+            {
+              "id": "b",
+              "label": "All girls are students",
+              "whyWrong": "Invalid."
+            },
+            {
+              "id": "c",
+              "label": "Some girls are not students",
+              "whyWrong": "Wrong."
+            }
+          ],
+          "answer": "a",
+          "hint": "Simple.",
+          "steps": [
+            "Some girls are students."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Contraposition of A gives",
+          "choices": [
+            {
+              "id": "a",
+              "label": "All non-P is non-S"
+            },
+            {
+              "id": "b",
+              "label": "All P is S",
+              "whyWrong": "Invalid."
+            },
+            {
+              "id": "c",
+              "label": "Some non-P is S",
+              "whyWrong": "Wrong."
+            }
+          ],
+          "answer": "a",
+          "hint": "Complements.",
+          "steps": [
+            "All non-P is non-S."
+          ]
+        }
+      ]
+    }
+  ]
+}

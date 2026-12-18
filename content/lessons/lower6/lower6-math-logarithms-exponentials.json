@@ -1,0 +1,473 @@
+{
+  "slug": "lower6-math-logarithms-exponentials",
+  "locale": "en",
+  "topicCode": "GA.MATH.LOG_EXP",
+  "title": "Logarithms and exponential equations",
+  "subject": "MATH",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Exponential and logarithmic functions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Convert between exponential form and logarithmic form",
+    "Use the laws of logarithms and the change of base formula",
+    "Solve equations of the form aˣ = b and simple logarithmic equations"
+  ],
+  "competences": [
+    "Check that the solutions of a logarithmic equation lie in the domain of the logarithm",
+    "Model growth problems (population, savings) with exponentials and solve them with logarithms"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "L6.MATH.CAL.2"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level",
+    "lower6-scribd-pure-maths-mechanics"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Mme Ngo deposits 200 000 FCFA in a savings account in Yaoundé at 5 % compound interest per year. After how many years will she have more than 300 000 FCFA? The unknown is in the **exponent**: 200 000 × 1.05ⁿ > 300 000.\n\nTo bring an exponent down, you need **logarithms**. This lesson gives you the definition, the laws, and the methods to solve exponential and logarithmic equations."
+    },
+    {
+      "type": "definition",
+      "term": "Logarithm to base a",
+      "md": "Let a > 0, a ≠ 1 and x > 0. The **logarithm of x to base a** is the power to which a must be raised to give x:\n\n- log_a x = y  ⇔  aʸ = x\n\nThe logarithm to base e (e ≈ 2.71828) is the **natural logarithm**, written ln x. The logarithm to base 10 is written lg x or log x."
+    },
+    {
+      "type": "lab",
+      "title": "y = aˣ and its inverse y = logₐ(x)",
+      "caption": "The two graphs are reflections of each other in the line y = x.",
+      "params": [
+        {
+          "name": "a",
+          "label": "base a",
+          "min": 1.2,
+          "max": 5,
+          "step": 0.1,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": -3,
+        "xMax": 6,
+        "yMin": -3,
+        "yMax": 6,
+        "curves": [
+          {
+            "expr": "a^x",
+            "label": "aˣ"
+          },
+          {
+            "expr": "ln(x)/ln(a)",
+            "label": "logₐ x"
+          },
+          {
+            "expr": "x",
+            "label": "y = x"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "logₐ(10)",
+          "expr": "ln(10)/ln(a)",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Reading a logarithm",
+      "md": "log₂ 8 asks: *2 to what power gives 8?* Since 2³ = 8, log₂ 8 = 3.\n\nSome values follow directly from the definition:\n\n- log_a 1 = 0, because a⁰ = 1\n- log_a a = 1, because a¹ = a\n- log_a (aⁿ) = n and a^(log_a x) = x\n\nThe logarithm of 0 or of a negative number is **not defined**: no power of a positive base is zero or negative.",
+      "simpler": "A logarithm is just an exponent. log₁₀ 1000 = 3 because 1000 has three zeros: 10³.",
+      "more": "The functions x ↦ aˣ and x ↦ log_a x are inverse functions. Their graphs are reflections of each other in the line y = x."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 225'><line x1='15' y1='170' x2='235' y2='170' stroke='#475569'/><line x1='70' y1='222' x2='70' y2='5' stroke='#475569'/><line x1='20' y1='220' x2='220' y2='20' stroke='#94a3b8' stroke-dasharray='4 4'/><polyline points='20,166.6 45,160.8 70,145 82.5,128.8 95,102 107.5,58 115,18.8' fill='none' stroke='#047857' stroke-width='2.5'/><polyline points='75,210.2 79.2,195 95,170 138,145 182,132.5 221,125' fill='none' stroke='#d97706' stroke-width='2.5'/><text x='142' y='30' font-size='12' fill='#047857'>y = eˣ</text><text x='180' y='110' font-size='12' fill='#d97706'>y = ln x</text><text x='196' y='40' font-size='12' fill='#64748b'>y = x</text><circle cx='70' cy='145' r='3' fill='#047857'/><circle cx='95' cy='170' r='3' fill='#d97706'/><text x='40' y='142' font-size='11' fill='#047857'>(0,1)</text><text x='92' y='186' font-size='11' fill='#d97706'>(1,0)</text></svg>",
+      "alt": "Graphs of y = eˣ in green, passing through (0, 1), and y = ln x in orange, passing through (1, 0). They are symmetric about the dashed line y = x.",
+      "caption": "eˣ and ln x are inverse functions: each graph is the reflection of the other in y = x."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Laws of logarithms",
+      "md": "For a > 0, a ≠ 1, x > 0, y > 0 and any real n:\n\n- log_a (xy) = log_a x + log_a y\n- log_a (x/y) = log_a x − log_a y\n- log_a (xⁿ) = n log_a x"
+    },
+    {
+      "type": "formula",
+      "label": "Change of base",
+      "expr": "log_a x = ln x / ln a = log_b x / log_b a",
+      "md": "Use it to evaluate any logarithm with the ln key of a calculator."
+    },
+    {
+      "type": "proof",
+      "title": "Proof of the product law",
+      "md": "Let p = log_a x and q = log_a y, so x = aᵖ and y = a^q. Then xy = aᵖ × a^q = a^(p + q). By definition, log_a (xy) = p + q = log_a x + log_a y."
+    },
+    {
+      "type": "explain",
+      "title": "Solving exponential equations",
+      "md": "To solve aˣ = b (with b > 0), take the logarithm of both sides:\n\n- ln(aˣ) = ln b, so x ln a = ln b, so x = ln b / ln a.\n\nIf the equation contains a²ˣ and aˣ, put y = aˣ: a²ˣ = (aˣ)² = y², and you get a quadratic in y. Reject any negative value of y, because aˣ > 0 always.",
+      "simpler": "Taking logs turns a power into a multiplication, which you already know how to undo.",
+      "more": "For a logarithmic equation, combine the logs into one, rewrite in exponential form, solve, and then **check every solution** in the original equation: each log must have a positive argument."
+    },
+    {
+      "type": "method",
+      "title": "Solving a logarithmic equation",
+      "steps": [
+        "Write the domain: every argument of a log must be positive.",
+        "Combine the logs into a single log using the laws.",
+        "Rewrite log_a (expression) = k as expression = aᵏ.",
+        "Solve the resulting equation.",
+        "Reject solutions outside the domain."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Using the laws",
+      "statement": "Evaluate log₂ 8 + log₂ 4 − log₂ 2 without a calculator.",
+      "steps": [
+        "log₂ 8 = 3, log₂ 4 = 2 and log₂ 2 = 1.",
+        "3 + 2 − 1 = 4.",
+        "Check with the laws: log₂ (8 × 4 / 2) = log₂ 16 = 4."
+      ],
+      "result": "The value is 4."
+    },
+    {
+      "type": "example",
+      "title": "Exponential equation",
+      "statement": "Solve 3ˣ = 20, giving x to 3 decimal places.",
+      "steps": [
+        "Take ln of both sides: x ln 3 = ln 20.",
+        "x = ln 20 / ln 3 = 2.99573 / 1.09861.",
+        "x ≈ 2.72683."
+      ],
+      "result": "x ≈ 2.727."
+    },
+    {
+      "type": "example",
+      "title": "Population growth",
+      "statement": "A town in the North West Region has a population modelled by P = 500 000 e^(0.03t), where t is in years. After how many years will the population have doubled?",
+      "steps": [
+        "Doubling: 500 000 e^(0.03t) = 1 000 000, so e^(0.03t) = 2.",
+        "Take ln: 0.03t = ln 2 ≈ 0.693147.",
+        "t = 0.693147 / 0.03 ≈ 23.1."
+      ],
+      "result": "The population doubles after about 23.1 years.",
+      "extra": true
+    },
+    {
+      "type": "example",
+      "title": "Logarithmic equation with a rejected root",
+      "statement": "Solve log₂ (x + 1) + log₂ (x − 1) = 3.",
+      "steps": [
+        "Domain: x + 1 > 0 and x − 1 > 0, so x > 1.",
+        "Combine: log₂ [(x + 1)(x − 1)] = 3, so x² − 1 = 2³ = 8.",
+        "x² = 9, so x = 3 or x = −3.",
+        "x = −3 is not in the domain: reject it."
+      ],
+      "result": "x = 3."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which expression is equal to log_a (xy)?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "log_a x × log_a y",
+            "whyWrong": "The log of a product is a sum of logs, not a product of logs."
+          },
+          {
+            "id": "b",
+            "label": "log_a x + log_a y"
+          },
+          {
+            "id": "c",
+            "label": "y log_a x",
+            "whyWrong": "This is the law for a power, log_a (xʸ)."
+          }
+        ],
+        "answer": "b",
+        "hint": "Exponents add when powers are multiplied.",
+        "steps": [
+          "aᵖ × a^q = a^(p+q), so the log of a product is the sum of the logs."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: ln(a + b) = ln a + ln b for all positive a and b.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Try a = b = 1.",
+        "steps": [
+          "With a = b = 1: ln 2 ≈ 0.693, but ln 1 + ln 1 = 0.",
+          "The law concerns ln(ab), not ln(a + b)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the value of log₃ 81.",
+        "answer": "4",
+        "hint": "3 to what power gives 81?",
+        "steps": [
+          "3⁴ = 81.",
+          "So log₃ 81 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Solve 5ˣ = 40. Give x to 3 decimal places.",
+        "answer": "2.292",
+        "tolerance": 0.001,
+        "hint": "x = ln 40 / ln 5.",
+        "steps": [
+          "x ln 5 = ln 40.",
+          "x = 3.68888 / 1.60944 ≈ 2.29203.",
+          "x ≈ 2.292."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Using the change of base, log₄ 8 = [1] (give a decimal).",
+        "answer": "[\"1.5\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "1.5"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Write 4 and 8 as powers of 2.",
+        "steps": [
+          "log₄ 8 = log₂ 8 / log₂ 4 = 3 / 2.",
+          "log₄ 8 = 1.5. Check: 4^1.5 = (√4)³ = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Solve log₃ x + log₃ (x − 6) = 3.",
+        "answer": "9",
+        "hint": "Combine the logs, then write the equation in exponential form. Check the domain x > 6.",
+        "steps": [
+          "Domain: x > 6.",
+          "log₃ [x(x − 6)] = 3, so x² − 6x = 27.",
+          "x² − 6x − 27 = 0, so (x − 9)(x + 3) = 0.",
+          "x = −3 is rejected; x = 9."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "log₂ (x + 1) + log₂ (x − 1) = 3 gives x = 3 or x = −3.",
+      "why": "For x = −3, the arguments x + 1 = −2 and x − 1 = −4 are negative: the logs do not exist. Combining the logs hides the domain.",
+      "right": "Always check the domain at the end: only x = 3 is a solution."
+    },
+    {
+      "type": "mistake",
+      "wrong": "ln(x²) = (ln x)²",
+      "why": "The power law brings the exponent of x in front of the log: ln(x²) = 2 ln x. (ln x)² is the square of the log, a different quantity. For x = e: ln(e²) = 2 but (ln e)² = 1.",
+      "right": "ln(xⁿ) = n ln x"
+    },
+    {
+      "type": "summary",
+      "points": [
+        "log_a x = y means aʸ = x, with a > 0, a ≠ 1 and x > 0.",
+        "log_a (xy) = log_a x + log_a y ; log_a (x/y) = log_a x − log_a y ; log_a (xⁿ) = n log_a x.",
+        "Change of base: log_a x = ln x / ln a.",
+        "aˣ = b gives x = ln b / ln a.",
+        "In a logarithmic equation, check that every solution keeps the arguments positive."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "log_a x = y means…",
+          "back": "aʸ = x"
+        },
+        {
+          "front": "log_a 1 and log_a a",
+          "back": "0 and 1"
+        },
+        {
+          "front": "log_a (xⁿ)",
+          "back": "n log_a x"
+        },
+        {
+          "front": "Change of base formula",
+          "back": "log_a x = ln x / ln a"
+        },
+        {
+          "front": "Solution of aˣ = b",
+          "back": "x = ln b / ln a (b > 0)"
+        },
+        {
+          "front": "Domain of ln x",
+          "back": "x > 0"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find log₁₀ 0.001.",
+          "answer": "-3",
+          "hint": "Write 0.001 as a power of 10.",
+          "steps": [
+            "0.001 = 10⁻³.",
+            "log₁₀ 0.001 = −3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "For x > 0, simplify 2 ln x − ln(x² / e).",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0",
+              "whyWrong": "ln(x²/e) = 2 ln x − ln e = 2 ln x − 1, so 1 remains."
+            },
+            {
+              "id": "b",
+              "label": "1"
+            },
+            {
+              "id": "c",
+              "label": "2 ln x",
+              "whyWrong": "The terms in ln x cancel completely."
+            }
+          ],
+          "answer": "b",
+          "hint": "Expand ln(x²/e) with the quotient and power laws.",
+          "steps": [
+            "ln(x²/e) = 2 ln x − 1.",
+            "2 ln x − (2 ln x − 1) = 1."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Solve 2^(2x) − 5 × 2ˣ + 4 = 0. Give the non-zero solution.",
+          "answer": "2",
+          "hint": "Put y = 2ˣ.",
+          "steps": [
+            "y² − 5y + 4 = 0, so (y − 1)(y − 4) = 0.",
+            "y = 1 gives 2ˣ = 1, x = 0.",
+            "y = 4 gives 2ˣ = 4, x = 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Mme Ngo deposits 200 000 FCFA at 5 % compound interest per year. What is the smallest whole number of years n after which her savings exceed 300 000 FCFA?",
+          "answer": "9",
+          "hint": "Solve 1.05ⁿ > 1.5 with logarithms.",
+          "steps": [
+            "200 000 × 1.05ⁿ > 300 000, so 1.05ⁿ > 1.5.",
+            "n > ln 1.5 / ln 1.05 = 0.405465 / 0.048790 ≈ 8.31.",
+            "The smallest whole number is n = 9.",
+            "Check: 1.05⁸ ≈ 1.477 < 1.5 and 1.05⁹ ≈ 1.551 > 1.5."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Put in order the steps to solve 3ˣ = 20.",
+          "data": {
+            "items": [
+              {
+                "id": "d",
+                "label": "Divide: x = ln 20 / ln 3"
+              },
+              {
+                "id": "t",
+                "label": "Take ln of both sides: ln(3ˣ) = ln 20"
+              },
+              {
+                "id": "c",
+                "label": "Use a calculator: x ≈ 2.727"
+              },
+              {
+                "id": "p",
+                "label": "Apply the power law: x ln 3 = ln 20"
+              }
+            ]
+          },
+          "answer": "t,p,d,c",
+          "hint": "First take logs, last use the calculator.",
+          "steps": [
+            "ln(3ˣ) = ln 20.",
+            "x ln 3 = ln 20.",
+            "x = ln 20 / ln 3.",
+            "x ≈ 2.727."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "slug": "gce-a-phy-photoelectric-effect",
+  "locale": "en",
+  "topicCode": "GA.PHY.PHOTOELECTRIC",
+  "title": "Photoelectric effect and photons",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Modern physics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use E = hf = hc/λ",
+    "Apply Einstein's photoelectric equation",
+    "Explain why the observations require the photon model"
+  ],
+  "competences": [
+    "Convert between joules and electronvolts",
+    "Interpret a graph of maximum kinetic energy against frequency"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.PHY.MOD.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Light sensors that switch street lamps on at dusk in Yaoundé rely on light releasing electrons. Surprisingly, very bright red light may release none from a metal while faint ultraviolet does. Data: h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C."
+    },
+    {
+      "type": "explain",
+      "title": "Photons",
+      "md": "Light of frequency f delivers energy in packets (photons) of energy hf. One electron absorbs one photon. Intensity at a given frequency measures the **number** of photons per second, not the energy of each.",
+      "simpler": "Colour sets the size of each packet; brightness sets how many packets arrive."
+    },
+    {
+      "type": "explain",
+      "title": "Escaping the metal",
+      "md": "An electron needs at least the work function φ to escape. If hf < φ, no emission occurs, however intense the light. If hf > φ, the surplus appears as kinetic energy, at most hf − φ, and emission is practically instantaneous.",
+      "simpler": "Pay the exit fee; keep the change as speed."
+    },
+    {
+      "type": "definition",
+      "term": "Work function φ",
+      "md": "The minimum energy needed to remove an electron from the surface of a metal."
+    },
+    {
+      "type": "definition",
+      "term": "Threshold frequency f₀",
+      "md": "The minimum frequency causing emission: hf₀ = φ."
+    },
+    {
+      "type": "definition",
+      "term": "Stopping potential V_s",
+      "md": "The reverse p.d. that just stops the most energetic electrons: eV_s = KE_max."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Einstein's photoelectric equation",
+      "md": "hf = φ + KE_max."
+    },
+    {
+      "type": "formula",
+      "label": "Photon energy",
+      "expr": "E = hf = hc/λ"
+    },
+    {
+      "type": "formula",
+      "label": "Maximum kinetic energy",
+      "expr": "KE_max = hf − φ = eV_s"
+    },
+    {
+      "type": "formula",
+      "label": "Electronvolt",
+      "expr": "1 eV = 1.60 × 10⁻¹⁹ J"
+    },
+    {
+      "type": "method",
+      "title": "Solving a photoelectric problem",
+      "steps": [
+        "Find the photon energy hf or hc/λ in joules.",
+        "Put the work function in the same unit.",
+        "Check whether hf ≥ φ.",
+        "Subtract to get KE_max.",
+        "KE_max in eV is numerically the stopping potential in volts."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Sodium surface",
+      "statement": "Light of wavelength 400 nm falls on sodium (φ = 2.30 eV). Find KE_max and V_s.",
+      "steps": [
+        "E = hc/λ = 4.97×10⁻¹⁹ J = 3.11 eV.",
+        "KE_max = 3.11 − 2.30 = 0.81 eV."
+      ],
+      "result": "KE_max ≈ 0.81 eV, V_s ≈ 0.81 V"
+    },
+    {
+      "type": "example",
+      "title": "Threshold frequency",
+      "statement": "Find f₀ for a metal with φ = 4.5 eV.",
+      "steps": [
+        "φ = 4.5×1.60×10⁻¹⁹ = 7.2×10⁻¹⁹ J.",
+        "f₀ = φ/h."
+      ],
+      "result": "f₀ ≈ 1.09 × 10¹⁵ Hz"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The intensity of light above threshold is increased at fixed frequency. What happens?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Electrons leave faster",
+            "whyWrong": "Photon energy is unchanged, so KE_max is unchanged."
+          },
+          {
+            "id": "b",
+            "label": "More electrons leave per second, with the same maximum kinetic energy"
+          },
+          {
+            "id": "c",
+            "label": "The threshold frequency falls",
+            "whyWrong": "f₀ depends only on the metal."
+          }
+        ],
+        "answer": "b",
+        "hint": "More photons, same energy each.",
+        "steps": [
+          "The emission rate rises; KE_max does not."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: light below the threshold frequency can eject electrons if it is intense enough.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "One electron, one photon.",
+        "steps": [
+          "Each photon has too little energy."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the energy of a photon of frequency 6.0 × 10¹⁴ Hz, in units of 10⁻¹⁹ J.",
+        "tolerance": 0.005,
+        "answer": "3.98",
+        "hint": "E = hf.",
+        "steps": [
+          "6.63×6.0×10⁻²⁰ = 3.98×10⁻¹⁹ J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A photon of 3.5 eV strikes a metal with φ = 2.0 eV. Find KE_max in eV.",
+        "answer": "1.5",
+        "hint": "Subtract.",
+        "steps": [
+          "3.5 − 2.0 = 1.5 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Photons of 5.0 eV strike a metal with φ = 4.2 eV. Find the stopping potential in volts.",
+        "answer": "0.8",
+        "hint": "eV_s = KE_max.",
+        "steps": [
+          "KE_max = 0.8 eV, so V_s = 0.8 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Find the threshold wavelength in nm for φ = 2.0 eV.",
+        "tolerance": 0.005,
+        "answer": "622",
+        "hint": "λ₀ = hc/φ.",
+        "steps": [
+          "φ = 3.2×10⁻¹⁹ J.",
+          "λ₀ = 1.989×10⁻²⁵/3.2×10⁻¹⁹ = 6.22×10⁻⁷ m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Subtracting a work function in eV from a photon energy in J.",
+      "why": "The two numbers are in different units.",
+      "right": "Convert both to J or both to eV."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the wave model fails to explain the photoelectric effect.",
+      "model": "A wave would let energy build up, so any frequency should eventually eject electrons, with a delay, and brighter light should give faster electrons. Instead there is a threshold frequency, no delay, and KE_max depends on frequency only.",
+      "checklist": [
+        "I gave the threshold observation",
+        "I mentioned the absence of delay",
+        "I said KE_max does not depend on intensity"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Laser on a photocell",
+      "situation": "A 2.0 mW laser of wavelength 500 nm illuminates a metal with φ = 2.2 eV.",
+      "tasks": [
+        {
+          "prompt": "Find the number of photons per second.",
+          "points": 3,
+          "hint": "Power / photon energy.",
+          "answer": "E = 3.98×10⁻¹⁹ J; N = 2.0×10⁻³/E ≈ 5.0×10¹⁵ s⁻¹."
+        },
+        {
+          "prompt": "Find KE_max in joules.",
+          "points": 2,
+          "hint": "Convert φ to joules.",
+          "answer": "3.98×10⁻¹⁹ − 3.52×10⁻¹⁹ ≈ 4.6×10⁻²⁰ J."
+        },
+        {
+          "prompt": "Find the greatest possible photocurrent.",
+          "points": 2,
+          "hint": "Charge per second.",
+          "answer": "If each photon ejects one electron: I = Ne ≈ 8.0×10⁻⁴ A."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Photon energy",
+          "back": "hf = hc/λ"
+        },
+        {
+          "front": "Einstein's equation",
+          "back": "hf = φ + KE_max"
+        },
+        {
+          "front": "Threshold frequency",
+          "back": "f₀ = φ/h"
+        },
+        {
+          "front": "Stopping potential",
+          "back": "eV_s = KE_max"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Light energy comes in photons hf.",
+        "One photon gives its energy to one electron.",
+        "No emission below f₀.",
+        "Intensity changes the rate, frequency changes KE_max."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The gradient of a graph of KE_max (J) against frequency is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "h"
+            },
+            {
+              "id": "b",
+              "label": "φ",
+              "whyWrong": "φ is related to the intercept."
+            },
+            {
+              "id": "c",
+              "label": "e",
+              "whyWrong": "e links V_s to energy."
+            }
+          ],
+          "answer": "a",
+          "hint": "KE_max = hf − φ.",
+          "steps": [
+            "Gradient h for every metal."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "The intercept of that graph on the KE_max axis is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "−φ"
+            },
+            {
+              "id": "b",
+              "label": "f₀",
+              "whyWrong": "f₀ is the intercept on the frequency axis."
+            },
+            {
+              "id": "c",
+              "label": "h",
+              "whyWrong": "h is the gradient."
+            }
+          ],
+          "answer": "a",
+          "hint": "Set f = 0.",
+          "steps": [
+            "KE_max = −φ."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "The stopping potential is 1.2 V. Find KE_max in eV.",
+          "answer": "1.2",
+          "hint": "Definition of the eV.",
+          "steps": [
+            "1.2 eV."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: above the threshold frequency, emission starts practically without delay.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "No energy build-up is needed.",
+          "steps": [
+            "A single photon suffices."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "The wavelength of light is halved. By what factor does the photon energy change?",
+          "answer": "2",
+          "hint": "E = hc/λ.",
+          "steps": [
+            "E doubles."
+          ]
+        }
+      ]
+    }
+  ]
+}

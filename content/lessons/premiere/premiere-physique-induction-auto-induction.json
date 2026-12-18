@@ -1,0 +1,413 @@
+{
+  "slug": "premiere-physique-induction-auto-induction",
+  "locale": "fr",
+  "topicCode": "FS.PHY.INDUCTION",
+  "title": "Induction électromagnétique et auto-induction",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Physique : électricité et optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculer un flux magnétique et la fem induite",
+    "Appliquer la loi de Lenz pour trouver le sens du courant induit",
+    "Utiliser l'auto-induction : e = −L di/dt et l'énergie ½ L i²"
+  ],
+  "competences": [
+    "Prévoir la fem induite dans un circuit soumis à un flux variable"
+  ],
+  "prerequisites": [
+    "FS.PHY.CHAMP_MAG"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.1.INDUCTION"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La dynamo d'un vélo allume la lampe quand la roue tourne ; les alternateurs d'une centrale produisent l'électricité du Cameroun. Dans les deux cas, **aucune pile** : l'électricité naît de la **variation d'un flux magnétique**. C'est l'induction électromagnétique."
+    },
+    {
+      "type": "formula",
+      "label": "Flux magnétique",
+      "expr": "Φ = B S cos α",
+      "md": "Φ en weber (Wb) ; B en T ; S aire de la spire en m² ; α angle entre B⃗ et la normale à la spire. Φ est maximal si B⃗ est perpendiculaire à la spire (α = 0)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de Faraday",
+      "md": "Quand le flux Φ à travers un circuit varie, il apparaît une **force électromotrice induite** : **e = −ΔΦ/Δt** (valeur instantanée e = −dΦ/dt). Pour une bobine de N spires, Φ est le flux total NΦ₁. Si le circuit est fermé, il est parcouru par un **courant induit**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de Lenz",
+      "md": "Le sens du courant induit est tel que ses **effets s'opposent à la cause** qui lui donne naissance (variation du flux). C'est le signe « − » de la loi de Faraday."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi le signe « − »",
+      "md": "Si on approche le pôle nord d'un aimant d'une bobine, le flux augmente. Le courant induit crée un champ qui **repousse** l'aimant : la face de la bobine tournée vers l'aimant devient un pôle nord. En l'éloignant, la bobine l'attire. Sans cette opposition, l'énergie ne serait pas conservée.",
+      "simpler": "L'induction freine toujours ce qui la provoque."
+    },
+    {
+      "type": "formula",
+      "label": "Fem d'une tige mobile",
+      "expr": "e = B L v",
+      "md": "Une tige de longueur L, qui se déplace à la vitesse v perpendiculairement à B⃗ (et perpendiculairement à elle-même), est le siège d'une fem de valeur e = B L v."
+    },
+    {
+      "type": "definition",
+      "term": "Auto-induction",
+      "md": "Une bobine parcourue par un courant variable crée un flux variable à travers elle-même : il apparaît une fem d'**auto-induction** **e = −L di/dt**. **L** est l'**inductance** de la bobine, en **henry (H)**. Pour un solénoïde long : **L = μ₀ N² S / ℓ**."
+    },
+    {
+      "type": "formula",
+      "label": "Énergie emmagasinée dans une bobine",
+      "expr": "E = ½ L i²",
+      "md": "E en joules, L en henrys, i en ampères. L'énergie est stockée dans le champ magnétique."
+    },
+    {
+      "type": "example",
+      "title": "Fem induite par variation de B",
+      "statement": "Une spire de surface 0,010 m², perpendiculaire à B⃗, voit B passer de 0 à 0,50 T en 0,10 s. Calcule la fem moyenne.",
+      "steps": [
+        "Φ initial = 0 ; Φ final = 0,50 × 0,010 = 5,0 × 10⁻³ Wb.",
+        "ΔΦ = 5,0 × 10⁻³ Wb ; e = −ΔΦ/Δt = −5,0 × 10⁻³/0,10 = −0,050 V."
+      ],
+      "result": "|e| = 0,050 V (le signe traduit la loi de Lenz)."
+    },
+    {
+      "type": "example",
+      "title": "Tige mobile",
+      "statement": "Une tige de 0,50 m se déplace à 2,0 m/s perpendiculairement à B = 0,20 T. Calcule la fem.",
+      "steps": [
+        "e = B L v = 0,20 × 0,50 × 2,0 = 0,20 V."
+      ],
+      "result": "e = 0,20 V."
+    },
+    {
+      "type": "example",
+      "title": "Auto-induction",
+      "statement": "Une bobine d'inductance 0,10 H est parcourue par un courant qui varie de 50 A/s. Calcule la fem d'auto-induction, puis l'énergie emmagasinée pour i = 2,0 A.",
+      "steps": [
+        "|e| = L |di/dt| = 0,10 × 50 = 5,0 V.",
+        "E = ½ L i² = ½ × 0,10 × 4,0 = 0,20 J."
+      ],
+      "result": "|e| = 5,0 V ; E = 0,20 J."
+    },
+    {
+      "type": "explain",
+      "title": "Comment faire varier le flux",
+      "md": "Le flux Φ = B S cos α peut varier de trois façons : en changeant **B** (on approche un aimant, on fait varier le courant d'un électroaimant), en changeant la **surface S** (une tige glissant sur des rails agrandit le circuit), ou en changeant **l'angle α** (une bobine qui tourne dans un champ fixe : c'est le principe de l'**alternateur**). Dans chaque cas, il apparaît une fem induite ; dans un alternateur, elle est alternative parce que l'angle varie périodiquement."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème d'induction",
+      "steps": [
+        "Écrire le flux Φ = B S cos α (× N pour une bobine).",
+        "Calculer ΔΦ entre deux instants, puis e = −ΔΦ/Δt.",
+        "Donner le sens du courant induit avec la loi de Lenz (opposition à la variation de flux).",
+        "Pour une bobine, utiliser e = −L di/dt et E = ½ L i²."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité de l'inductance ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le henry"
+          },
+          {
+            "id": "b",
+            "label": "Le weber",
+            "whyWrong": "C'est l'unité du flux."
+          },
+          {
+            "id": "c",
+            "label": "Le tesla",
+            "whyWrong": "C'est l'unité du champ."
+          }
+        ],
+        "answer": "a",
+        "hint": "Symbole H.",
+        "steps": [
+          "L s'exprime en henry."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un champ magnétique constant à travers un circuit immobile induit une fem.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le flux ne varie pas.",
+        "steps": [
+          "Il faut une variation de flux."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "B = 0,30 T, S = 0,020 m², α = 0. Flux Φ en mWb ?",
+        "answer": "6",
+        "hint": "Φ = B S.",
+        "steps": [
+          "0,30 × 0,020 = 6,0 × 10⁻³ Wb = 6 mWb."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Énergie d'une bobine de 0,40 H parcourue par 3,0 A, en J ?",
+        "answer": "1.8",
+        "hint": "E = ½ L i².",
+        "steps": [
+          "½ × 0,40 × 9 = 1,8 J."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire e = ΔΦ/Δt sans le signe.",
+      "why": "Le signe traduit la loi de Lenz (sens du courant induit).",
+      "right": "e = −ΔΦ/Δt ; pour une valeur absolue, utiliser |e|."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser qu'il y a induction tant qu'il y a un champ.",
+      "why": "Il faut que le flux varie.",
+      "right": "Chercher ce qui varie : B, S ou α."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un flux passe de 8,0 mWb à 2,0 mWb en 0,030 s. Valeur absolue de la fem en V ?",
+        "answer": "0.2",
+        "hint": "|ΔΦ|/Δt.",
+        "steps": [
+          "6 × 10⁻³/0,03 = 0,2 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un courant passe de 0 à 4,0 A en 0,020 s dans une bobine de 0,050 H. Valeur absolue de la fem moyenne en V ?",
+        "answer": "10",
+        "hint": "L Δi/Δt.",
+        "steps": [
+          "0,050 × 4/0,02 = 10 V."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique avec tes mots la loi de Lenz en prenant l'exemple d'un aimant qu'on approche d'une bobine.",
+      "model": "Quand j'approche l'aimant, le flux dans la bobine augmente. Le courant induit crée un champ qui s'oppose à cette augmentation : la bobine repousse l'aimant. Si je l'éloigne, le courant s'inverse et la bobine l'attire. Le courant induit s'oppose toujours à la variation qui l'a produit.",
+      "checklist": [
+        "J'ai parlé de la variation de flux",
+        "J'ai dit que le courant induit s'oppose à la cause",
+        "J'ai donné le sens de la force (répulsion en approchant)"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La bobine de l'alternateur",
+      "situation": "Une bobine plate de 200 spires, de surface 50 cm² par spire, est perpendiculaire à un champ B qui passe de 0,10 T à 0,50 T en 0,020 s.",
+      "tasks": [
+        {
+          "prompt": "Calcule la variation de flux à travers la bobine.",
+          "points": 3,
+          "hint": "Surface en m² : 50 cm² = 50 × 10⁻⁴ m².",
+          "answer": "ΔΦ = N S ΔB = 200 × 50 × 10⁻⁴ × 0,40 = **0,40 Wb**."
+        },
+        {
+          "prompt": "Calcule la valeur absolue de la fem moyenne.",
+          "points": 2,
+          "answer": "|e| = 0,40/0,020 = **20 V**."
+        },
+        {
+          "prompt": "Si la bobine est fermée sur une résistance de 10 Ω, quelle est l'intensité moyenne ?",
+          "points": 1,
+          "answer": "I = e/R = 20/10 = **2,0 A**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Φ = B S cos α (Wb).",
+        "Faraday : e = −ΔΦ/Δt.",
+        "Lenz : le courant induit s'oppose à la variation de flux.",
+        "Tige mobile : e = B L v.",
+        "Auto-induction : e = −L di/dt ; E = ½ L i²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité du flux magnétique",
+          "back": "Le weber (Wb)."
+        },
+        {
+          "front": "Loi de Faraday",
+          "back": "e = −dΦ/dt."
+        },
+        {
+          "front": "Unité de l'inductance",
+          "back": "Le henry (H)."
+        },
+        {
+          "front": "Énergie d'une bobine",
+          "back": "½ L i²."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Φ passe de 0 à 0,02 Wb en 0,5 s. |e| en V ?",
+          "answer": "0.04",
+          "hint": "ΔΦ/Δt.",
+          "steps": [
+            "0,04 V."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quand on éloigne l'aimant de la bobine, la bobine :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L'attire"
+            },
+            {
+              "id": "b",
+              "label": "Le repousse",
+              "whyWrong": "C'est en l'approchant."
+            },
+            {
+              "id": "c",
+              "label": "Reste neutre",
+              "whyWrong": "Le flux varie."
+            }
+          ],
+          "answer": "a",
+          "hint": "Opposition à la diminution du flux.",
+          "steps": [
+            "Elle l'attire (loi de Lenz)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "e = B L v avec B = 0,5 T, L = 0,4 m, v = 3 m/s. e en V ?",
+          "answer": "0.6",
+          "hint": "B L v.",
+          "steps": [
+            "0,6 V."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une bobine plus longue pour le même nombre de spires a une inductance plus petite.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "L = μ₀ N² S/ℓ.",
+          "steps": [
+            "ℓ est au dénominateur."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "L = 0,2 H, i = 5 A. Énergie en J ?",
+          "answer": "2.5",
+          "hint": "½ L i².",
+          "steps": [
+            "2,5 J."
+          ]
+        }
+      ]
+    }
+  ]
+}

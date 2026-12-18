@@ -1,0 +1,406 @@
+{
+  "slug": "bac-pc-circuit-rlc-regime-sinusoidal",
+  "locale": "fr",
+  "topicCode": "FS.PHY.ALTERNATIF",
+  "title": "Régime sinusoïdal et circuit RLC série",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Caractériser une tension sinusoïdale (période, fréquence, valeur efficace, phase)",
+    "Calculer l'impédance et la phase d'un circuit RLC série",
+    "Décrire la résonance d'intensité"
+  ],
+  "competences": [
+    "Exploiter la construction de Fresnel pour un circuit RLC série"
+  ],
+  "prerequisites": [
+    "PHY.ELECTRICITE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.RLC"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La prise du réseau camerounais délivre une tension **sinusoïdale** de valeur efficace 220 V et de fréquence 50 Hz. Et quand tu choisis une station de radio, tu règles un circuit **RLC** sur sa **résonance**."
+    },
+    {
+      "type": "explain",
+      "title": "Tension sinusoïdale",
+      "md": "u(t) = U_m cos(ωt + φ), avec **ω = 2πf = 2π/T**.\n\n- U_m : amplitude (valeur maximale) ;\n- **valeur efficace** U = U_m/√2 : celle qu'affiche un voltmètre en alternatif.",
+      "simpler": "La tension monte et descend régulièrement ; la valeur efficace est la tension continue qui chaufferait autant une résistance."
+    },
+    {
+      "type": "definition",
+      "term": "Impédance",
+      "md": "Pour un dipôle en régime sinusoïdal, **Z = U/I = U_m/I_m**, en ohms."
+    },
+    {
+      "type": "formula",
+      "label": "Dipôles élémentaires",
+      "expr": "Résistor : Z = R, u en phase avec i. Bobine pure : Z = Lω, u en avance de π/2 sur i. Condensateur : Z = 1/(Cω), u en retard de π/2 sur i."
+    },
+    {
+      "type": "formula",
+      "label": "RLC série (r de la bobine incluse dans R)",
+      "expr": "Z = √(R² + (Lω − 1/(Cω))²) ; tan φ = (Lω − 1/(Cω))/R ; cos φ = R/Z",
+      "md": "φ est le déphasage de u par rapport à i : i = I_m cos ωt, u = U_m cos(ωt + φ)."
+    },
+    {
+      "type": "explain",
+      "title": "Inductif ou capacitif",
+      "md": "- Lω > 1/(Cω) : φ > 0, circuit **inductif**, u en avance sur i.\n- Lω < 1/(Cω) : φ < 0, circuit **capacitif**.\n- Lω = 1/(Cω) : **résonance**.",
+      "simpler": "La bobine et le condensateur tirent en sens opposés ; le plus fort impose le signe du déphasage."
+    },
+    {
+      "type": "formula",
+      "label": "Résonance d'intensité",
+      "expr": "LCω₀² = 1 ; f₀ = 1/(2π√(LC))",
+      "md": "À la résonance : Z = R (minimale), I = U/R (maximale), φ = 0."
+    },
+    {
+      "type": "formula",
+      "label": "Facteur de qualité et puissance",
+      "expr": "Q = Lω₀/R = 1/(RCω₀) ; Δf = f₀/Q ; P = U I cos φ = R I²",
+      "md": "À la résonance U_C = Q U : surtension possible. P en watts."
+    },
+    {
+      "type": "method",
+      "title": "Construction de Fresnel",
+      "steps": [
+        "Prendre l'intensité comme origine des phases (axe horizontal).",
+        "Tracer U_R = RI horizontalement.",
+        "Tracer U_L = LωI vers le haut et U_C = I/(Cω) vers le bas.",
+        "Additionner les vecteurs : la résultante est U.",
+        "Lire U² = U_R² + (U_L − U_C)² et tan φ = (U_L − U_C)/U_R."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Impédance d'un circuit",
+      "statement": "R = 30 Ω, Lω = 80 Ω, 1/(Cω) = 40 Ω, U = 100 V. Calcule Z, I et φ.",
+      "steps": [
+        "Z = √(30² + 40²) = 50 Ω.",
+        "I = U/Z = 2,0 A.",
+        "tan φ = 40/30, φ ≈ 53°."
+      ],
+      "result": "Z = 50 Ω, I = 2,0 A, φ ≈ +53° (inductif)."
+    },
+    {
+      "type": "example",
+      "title": "Fréquence de résonance",
+      "statement": "L = 0,10 H et C = 10 µF. Calcule f₀.",
+      "steps": [
+        "LC = 10⁻⁶ s².",
+        "√(LC) = 10⁻³ s.",
+        "f₀ = 1/(2π × 10⁻³)."
+      ],
+      "result": "f₀ ≈ 159 Hz."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La valeur efficace d'une tension sinusoïdale d'amplitude U_m est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "U_m/√2"
+          },
+          {
+            "id": "b",
+            "label": "U_m √2",
+            "whyWrong": "C'est l'inverse."
+          },
+          {
+            "id": "c",
+            "label": "U_m/2",
+            "whyWrong": "Pas de moyenne arithmétique ici."
+          }
+        ],
+        "answer": "a",
+        "hint": "Racine de 2.",
+        "steps": [
+          "U = U_m/√2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Réseau 220 V efficaces. Amplitude en volts ?",
+        "tolerance": 0.01,
+        "answer": "311",
+        "hint": "U_m = U√2.",
+        "steps": [
+          "220 × 1,414 = 311 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Impédance d'une bobine pure L = 0,50 H à ω = 400 rad/s (en Ω) ?",
+        "answer": "200",
+        "hint": "Z = Lω.",
+        "steps": [
+          "0,5 × 400 = 200 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "R = 60 Ω, Lω = 100 Ω, 1/(Cω) = 20 Ω. Z en Ω ?",
+        "answer": "100",
+        "hint": "√(R² + X²).",
+        "steps": [
+          "X = 80 : √(3600 + 6400) = 100 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "U = 12 V, R = 24 Ω, circuit à la résonance. Puissance moyenne en W ?",
+        "answer": "6",
+        "hint": "I = U/R.",
+        "steps": [
+          "I = 0,5 A ; P = 24 × 0,25 = 6 W."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : dans un RLC série, la tension efficace totale est U_R + U_L + U_C.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Les tensions sont déphasées.",
+        "steps": [
+          "On additionne des vecteurs : U² = U_R² + (U_L − U_C)²."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les impédances : Z = R + Lω + 1/(Cω)",
+      "why": "Les tensions ne sont pas en phase.",
+      "right": "Z = √(R² + (Lω − 1/(Cω))²)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer Lω avec la fréquence f au lieu de ω",
+      "why": "Il manque le facteur 2π.",
+      "right": "ω = 2πf."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qui se passe à la résonance.",
+      "model": "La tension aux bornes de la bobine et celle aux bornes du condensateur sont opposées. À la fréquence f₀ elles ont la même valeur et se compensent. Il ne reste que la résistance : l'impédance est minimale, le courant maximal et en phase avec la tension.",
+      "checklist": [
+        "u_L et u_C opposées",
+        "Lω = 1/(Cω)",
+        "Z = R minimale",
+        "u et i en phase"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Récepteur radio",
+      "situation": "Un circuit RLC série a R = 10 Ω, L = 2,0 mH, C = 500 nF, alimenté sous U = 1,0 V.",
+      "tasks": [
+        {
+          "prompt": "Calculer la fréquence de résonance.",
+          "points": 2,
+          "hint": "f₀ = 1/(2π√(LC)).",
+          "answer": "LC = 10⁻⁹ s² ; f₀ ≈ 5,03 × 10³ Hz."
+        },
+        {
+          "prompt": "Calculer I à la résonance et le facteur de qualité.",
+          "points": 2,
+          "hint": "Q = Lω₀/R.",
+          "answer": "I = 0,10 A ; ω₀ ≈ 3,16 × 10⁴ rad/s ; Q ≈ 6,3."
+        },
+        {
+          "prompt": "Calculer la tension aux bornes du condensateur.",
+          "points": 1,
+          "hint": "U_C = QU.",
+          "answer": "U_C ≈ 6,3 V, supérieure à la tension d'alimentation."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "U = U_m/√2 ; ω = 2πf.",
+        "Z = U/I.",
+        "Z(RLC) = √(R² + (Lω − 1/(Cω))²).",
+        "tan φ = (Lω − 1/(Cω))/R.",
+        "Résonance : LCω₀² = 1, Z = R, φ = 0.",
+        "P = UI cos φ = RI²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Impédance d'un RLC série",
+          "back": "√(R² + (Lω − 1/(Cω))²)"
+        },
+        {
+          "front": "Fréquence de résonance",
+          "back": "f₀ = 1/(2π√(LC))"
+        },
+        {
+          "front": "Facteur de qualité",
+          "back": "Q = Lω₀/R"
+        },
+        {
+          "front": "Puissance moyenne",
+          "back": "P = UI cos φ"
+        },
+        {
+          "front": "Phase dans un condensateur",
+          "back": "u en retard de π/2 sur i"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Période d'une tension de 50 Hz, en ms ?",
+          "answer": "20",
+          "hint": "T = 1/f.",
+          "steps": [
+            "1/50 = 0,020 s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Si Lω < 1/(Cω), le circuit est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "capacitif"
+            },
+            {
+              "id": "b",
+              "label": "inductif",
+              "whyWrong": "Il faudrait Lω plus grand."
+            },
+            {
+              "id": "c",
+              "label": "à la résonance",
+              "whyWrong": "Il faudrait l'égalité."
+            }
+          ],
+          "answer": "a",
+          "hint": "Le condensateur l'emporte.",
+          "steps": [
+            "φ < 0 : capacitif."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "R = 50 Ω, Z = 100 Ω. cos φ ?",
+          "answer": "0.5",
+          "hint": "R/Z.",
+          "steps": [
+            "50/100 = 0,5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On multiplie C par 4. La fréquence de résonance est multipliée par ?",
+          "answer": "0.5",
+          "hint": "f₀ varie en 1/√C.",
+          "steps": [
+            "1/√4 = 0,5."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : à la résonance l'impédance du RLC série est maximale.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Le courant est maximal.",
+          "steps": [
+            "Z = R, valeur minimale."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "slug": "bac-pc-solutions-tampons",
+  "locale": "fr",
+  "topicCode": "PF.CHI.TAMPONS",
+  "title": "Solutions tampons",
+  "subject": "CHI",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Chimie des solutions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir une solution tampon et ses propriétés",
+    "Utiliser la relation de Henderson pH = pKa + log([A⁻]/[AH])",
+    "Préparer un tampon de pH donné"
+  ],
+  "competences": [
+    "Expliquer pourquoi le pH du sang reste voisin de 7,4"
+  ],
+  "prerequisites": [
+    "CHI.ACIDE_BASE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.CHI.T.TAMPONS"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le pH du sang humain reste entre 7,35 et 7,45 malgré les aliments acides, l'effort physique ou la respiration. Un écart durable peut être mortel. Ce miracle repose sur des **solutions tampons**."
+    },
+    {
+      "type": "definition",
+      "term": "Solution tampon",
+      "md": "Solution dont le **pH varie peu** par ajout modéré d'un acide ou d'une base, ou par dilution."
+    },
+    {
+      "type": "explain",
+      "title": "Composition",
+      "md": "Un tampon contient un **acide faible AH** et sa **base conjuguée A⁻** en quantités voisines (ex. acide éthanoïque / éthanoate de sodium).\n\n- Ajout d'acide H₃O⁺ : consommé par A⁻ (A⁻ + H₃O⁺ → AH + H₂O).\n- Ajout de base HO⁻ : consommé par AH (AH + HO⁻ → A⁻ + H₂O).",
+      "simpler": "L'un des deux constituants absorbe le coup, l'autre reste en réserve."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi le pH varie peu",
+      "md": "Dans un tampon, A⁻ et AH sont tous deux présents en quantités importantes. Un ajout d'acide ou de base ne modifie que **légèrement** leur rapport [A⁻]/[AH], et le pH ne dépend que de ce rapport (pH = pKa + log[A⁻]/[AH]).\n\nUn ajout d'acide fort n'est pas compensé s'il épuise A⁻ : le tampon est alors **saturé**.",
+      "simpler": "Les deux réserves absorbent les chocs ; tant qu'aucune n'est vide, le pH bouge à peine."
+    },
+    {
+      "type": "formula",
+      "label": "Relation de Henderson",
+      "expr": "pH = pKa + log([A⁻]/[AH])",
+      "md": "Valable si AH et A⁻ ne réagissent pas notablement avec l'eau. Si [A⁻] = [AH], pH = pKa."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Propriétés d'un tampon",
+      "md": "- Le pH dépend du **rapport** [A⁻]/[AH], non des concentrations absolues : la **dilution** modérée ne change pas le pH.\n- Pouvoir tampon maximal quand [A⁻] = [AH], pH = pKa.\n- Efficace pour pH = pKa ± 1.\n- L'ajout d'un acide ou d'une base fait varier le pH de peu, tant qu'on n'épuise pas un des constituants."
+    },
+    {
+      "type": "method",
+      "title": "Préparer un tampon de pH donné",
+      "steps": [
+        "Choisir un couple dont le pKa est voisin du pH voulu (± 1).",
+        "Calculer le rapport r = [A⁻]/[AH] = 10^(pH − pKa).",
+        "Choisir la concentration totale souhaitée.",
+        "Répartir entre AH et A⁻ ; mélanger les volumes ou ajouter une base forte sur l'acide pour former A⁻.",
+        "Contrôler au pH-mètre."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Tampon éthanoïque",
+      "statement": "pKa(CH₃COOH/CH₃COO⁻) = 4,75. On mélange 100 mL d'acide à 0,10 mol/L et 100 mL d'éthanoate à 0,20 mol/L. Calcule le pH.",
+      "steps": [
+        "Après mélange (200 mL) : [AH] = 0,050 ; [A⁻] = 0,10 mol/L.",
+        "pH = 4,75 + log(0,10/0,050) = 4,75 + log 2."
+      ],
+      "result": "pH = 4,75 + 0,30 = 5,05."
+    },
+    {
+      "type": "example",
+      "title": "Ajout d'acide",
+      "statement": "On ajoute 1,0 mL d'acide fort à 0,10 mol/L (n = 1,0 × 10⁻⁴ mol) à 100 mL d'un tampon où n(AH) = n(A⁻) = 1,0 × 10⁻² mol. Calcule le nouveau pH (pKa = 4,75).",
+      "steps": [
+        "A⁻ + H₃O⁺ → AH : n(A⁻) = 9,9 × 10⁻³ ; n(AH) = 1,01 × 10⁻².",
+        "pH = 4,75 + log(9,9/10,1) = 4,75 − 0,009."
+      ],
+      "result": "pH ≈ 4,74 : variation de 0,01 unité seulement."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un tampon est constitué :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "d'un acide faible et de sa base conjuguée"
+          },
+          {
+            "id": "b",
+            "label": "d'un acide fort et d'une base forte",
+            "whyWrong": "Ils se neutralisent totalement."
+          },
+          {
+            "id": "c",
+            "label": "d'eau pure",
+            "whyWrong": "Le pH varie énormément."
+          }
+        ],
+        "answer": "a",
+        "hint": "Couple acido-basique.",
+        "steps": [
+          "AH et A⁻."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "[A⁻] = [AH], pKa = 4,8. pH ?",
+        "answer": "4.8",
+        "hint": "Henderson.",
+        "steps": [
+          "log 1 = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "pKa = 9,2, [A⁻]/[AH] = 10. pH ?",
+        "answer": "10.2",
+        "hint": "log 10 = 1.",
+        "steps": [
+          "9,2 + 1 = 10,2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "pKa = 7,2, pH voulu = 6,9. Rapport [A⁻]/[AH] ? (3 décimales)",
+        "tolerance": 0.01,
+        "answer": "0.501",
+        "hint": "10^(pH − pKa).",
+        "steps": [
+          "10^(−0,3) ≈ 0,501."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "On dilue un tampon 10 fois avec de l'eau. De combien le pH change-t-il (en unités) ?",
+        "answer": "0",
+        "hint": "Le rapport ne change pas.",
+        "steps": [
+          "Aucun changement en première approximation."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : le pH d'un tampon est maximalement stable quand [A⁻] = [AH].",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pouvoir tampon.",
+        "steps": [
+          "pH = pKa : les deux réserves sont symétriques."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la relation de Henderson avec des quantités de matière sans mélange cohérent",
+      "why": "Le rapport des concentrations égale le rapport des quantités dans le même volume.",
+      "right": "On peut remplacer [ ] par n si les deux sont dans le même volume."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire qu'un tampon garde un pH constant quoi qu'on ajoute",
+      "why": "Il se sature quand un des constituants est épuisé.",
+      "right": "Le pH varie peu tant qu'aucun constituant n'est épuisé."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment un tampon neutralise à la fois un acide et une base ajoutés.",
+      "model": "A⁻ capte les ions H₃O⁺ ajoutés et se transforme en AH ; AH cède un proton aux ions HO⁻ ajoutés et se transforme en A⁻. Comme le pH ne dépend que du rapport A⁻/AH, un petit changement de ce rapport ne déplace presque pas le pH.",
+      "checklist": [
+        "A⁻ capte H₃O⁺",
+        "AH neutralise HO⁻",
+        "Le pH dépend du rapport",
+        "Réserve limitée"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Fabriquer un tampon",
+      "situation": "On veut un tampon de pH 4,45 avec l'acide éthanoïque (pKa 4,75) et l'éthanoate de sodium, de concentration totale 0,10 mol/L dans 1 L.",
+      "tasks": [
+        {
+          "prompt": "Calculer le rapport [A⁻]/[AH].",
+          "points": 2,
+          "hint": "10^(pH − pKa).",
+          "answer": "10^(−0,30) ≈ 0,50."
+        },
+        {
+          "prompt": "Calculer [AH] et [A⁻].",
+          "points": 2,
+          "hint": "[AH] + [A⁻] = 0,10.",
+          "answer": "[AH] ≈ 0,067 ; [A⁻] ≈ 0,033 mol/L."
+        },
+        {
+          "prompt": "Peut-on utiliser le couple NH₄⁺/NH₃ (pKa 9,2) ?",
+          "points": 1,
+          "hint": "pH voulu ± 1.",
+          "answer": "Non : pKa trop éloigné du pH."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Tampon : acide faible + base conjuguée en quantités voisines.",
+        "pH = pKa + log([A⁻]/[AH]).",
+        "Dilution modérée : pH inchangé.",
+        "Pouvoir tampon max : [A⁻] = [AH].",
+        "Zone efficace : pKa ± 1.",
+        "Ajout d'acide : A⁻ → AH ; ajout de base : AH → A⁻."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation de Henderson",
+          "back": "pH = pKa + log([A⁻]/[AH])"
+        },
+        {
+          "front": "pH si [A⁻] = [AH]",
+          "back": "pH = pKa"
+        },
+        {
+          "front": "Effet d'une dilution modérée",
+          "back": "pH quasi inchangé"
+        },
+        {
+          "front": "Zone d'efficacité",
+          "back": "pKa ± 1"
+        },
+        {
+          "front": "Constituants d'un tampon",
+          "back": "acide faible + base conjuguée"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "pKa = 6,4 et [A⁻]/[AH] = 1. pH ?",
+          "answer": "6.4",
+          "hint": "log 1 = 0.",
+          "steps": [
+            "6,4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "pKa = 4,75, [AH] = 0,10 et [A⁻] = 0,01 mol/L. pH ?",
+          "answer": "3.75",
+          "hint": "log(0,1) = −1.",
+          "steps": [
+            "3,75."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Quel couple convient pour un tampon de pH ≈ 7,4 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "H₂PO₄⁻/HPO₄²⁻ (pKa 7,2)"
+            },
+            {
+              "id": "b",
+              "label": "CH₃COOH/CH₃COO⁻ (pKa 4,75)",
+              "whyWrong": "pKa trop éloigné."
+            },
+            {
+              "id": "c",
+              "label": "NH₄⁺/NH₃ (pKa 9,2)",
+              "whyWrong": "pKa trop éloigné."
+            }
+          ],
+          "answer": "a",
+          "hint": "pKa proche du pH.",
+          "steps": [
+            "7,2 est proche de 7,4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "À l'ajout de n(H₃O⁺) = 0,002 mol sur n(A⁻) = 0,05 mol et n(AH) = 0,05 mol, quelle est la nouvelle n(AH) ?",
+          "answer": "0.052",
+          "hint": "A⁻ + H₃O⁺ → AH.",
+          "steps": [
+            "0,052 mol."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : un tampon ne change jamais de pH.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Capacité limitée.",
+          "steps": [
+            "Il résiste à de petites variations."
+          ]
+        }
+      ]
+    }
+  ]
+}

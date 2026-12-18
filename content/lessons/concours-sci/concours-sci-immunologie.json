@@ -1,0 +1,393 @@
+{
+  "slug": "concours-sci-immunologie",
+  "locale": "fr",
+  "topicCode": "CS.SVT.IMMUNITE",
+  "title": "Immunologie : défenses de l'organisme, anticorps, vaccin et VIH",
+  "subject": "SVT",
+  "exams": [
+    "FMSB",
+    "FASA",
+    "ENS_SCIENCES"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Physiologie : immunité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Distinguer immunité innée et adaptative",
+    "Décrire les réponses humorale et cellulaire",
+    "Comparer vaccin et sérum",
+    "Expliquer l'effet du VIH sur l'immunité"
+  ],
+  "competences": [
+    "Répondre aux QCM d'immunologie de médecine"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.SVT.PHYSIO"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Chaque jour, des microbes essaient d'entrer dans ton corps. Pourtant, tu tombes rarement malade. Le **système immunitaire** reconnaît ce qui n'est pas « soi » et le détruit. Comprendre ce mécanisme, c'est comprendre les vaccins et le SIDA."
+    },
+    {
+      "type": "definition",
+      "term": "Antigène et anticorps",
+      "md": "Un **antigène** est une molécule étrangère reconnue par le système immunitaire (microbe, toxine, greffon). Un **anticorps** est une protéine (immunoglobuline) fabriquée contre un antigène précis ; il s'y fixe et forme un complexe immun, ensuite éliminé par les phagocytes."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Deux niveaux de défense",
+      "md": "- **Immunité innée** (non spécifique, immédiate) : barrières (peau, muqueuses), inflammation, **phagocytose** par les macrophages.\n- **Immunité adaptative** (spécifique, plus lente, avec mémoire) : **lymphocytes B** (réponse humorale, anticorps) et **lymphocytes T** (réponse cellulaire)."
+    },
+    {
+      "type": "explain",
+      "title": "Les deux réponses spécifiques",
+      "md": "Dans la **réponse humorale**, un lymphocyte B reconnaît l'antigène, se multiplie et se transforme en **plasmocytes** qui sécrètent des anticorps. Dans la **réponse cellulaire**, les lymphocytes **T cytotoxiques (LT8)** détruisent les cellules infectées. Les **LT4 auxiliaires** coordonnent les deux réponses en sécrétant des messagers chimiques (interleukines).",
+      "simpler": "B : fabriquent les anticorps. LT8 : tuent les cellules infectées. LT4 : donnent les ordres."
+    },
+    {
+      "type": "explain",
+      "title": "La mémoire immunitaire",
+      "md": "Au premier contact avec un antigène, la **réponse primaire** est lente (environ une semaine) et faible. Des **cellules mémoire** persistent ensuite. Au second contact, la **réponse secondaire** est plus rapide et plus forte. Le **vaccin** (antigène atténué ou inactivé) provoque cette mémoire sans maladie : c'est une protection **durable**. Le **sérum** apporte des anticorps tout faits : protection **immédiate mais temporaire**.",
+      "more": "Les rappels de vaccin entretiennent la mémoire."
+    },
+    {
+      "type": "explain",
+      "title": "Le VIH et le SIDA",
+      "md": "Le virus VIH infecte les **lymphocytes T4** et les détruit. Sans LT4, la coordination de l'immunité s'effondre : le malade devient vulnérable aux **maladies opportunistes**. Le stade SIDA est atteint quand le nombre de LT4 tombe très bas (moins de 200 par mm³ de sang dans les définitions classiques). Les antirétroviraux bloquent la multiplication du virus sans le guérir.",
+      "more": "Transmission : rapports sexuels non protégés, sang, de la mère à l'enfant."
+    },
+    {
+      "type": "method",
+      "title": "Choisir entre vaccin et sérum",
+      "steps": [
+        "Personne exposée mais pas encore malade : vaccin pour une protection durable.",
+        "Maladie grave ou exposition immédiate : sérum pour une action immédiate.",
+        "Rappeler que le vaccin met du temps à agir."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Réponse secondaire",
+      "statement": "Après une première injection, le taux d'anticorps est de 20 unités ; après le rappel, il atteint 200.",
+      "steps": [
+        "200/20 = 10."
+      ],
+      "result": "Le taux est multiplié par 10 : la réponse secondaire est bien plus forte."
+    },
+    {
+      "type": "example",
+      "title": "Baisse des LT4",
+      "statement": "Un patient passe de 1 000 à 250 LT4 par mm³.",
+      "steps": [
+        "Baisse = (1 000 − 250)/1 000 = 0,75."
+      ],
+      "result": "Baisse de 75 % : le patient s'approche du stade SIDA."
+    },
+    {
+      "type": "example",
+      "title": "Morsure et sérum",
+      "statement": "Une personne mordue par un serpent venimeux est soignée.",
+      "steps": [
+        "Il faut agir tout de suite : on injecte des anticorps (sérum antivenimeux)."
+      ],
+      "result": "Sérum : action immédiate, mais pas de mémoire."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Les anticorps sont produits par :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "les plasmocytes"
+          },
+          {
+            "id": "b",
+            "label": "les plaquettes",
+            "whyWrong": "Les plaquettes servent à la coagulation."
+          }
+        ],
+        "answer": "a",
+        "hint": "Dérivés des lymphocytes B.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le vaccin donne une protection :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "durable, grâce à la mémoire"
+          },
+          {
+            "id": "b",
+            "label": "immédiate mais temporaire",
+            "whyWrong": "C'est le sérum."
+          }
+        ],
+        "answer": "a",
+        "hint": "Cellules mémoire.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Taux d'anticorps : 20 unités à la 1re injection, 200 au rappel. Facteur de multiplication :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "200/20.",
+        "steps": [
+          "10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "LT4 : de 800 à 200 par mm³. Baisse en % :",
+        "answer": "75",
+        "tolerance": 0,
+        "hint": "(800 − 200)/800.",
+        "steps": [
+          "75 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Couverture vaccinale (%) : 360 enfants vaccinés sur 400.",
+        "answer": "90",
+        "tolerance": 0,
+        "hint": "360/400 × 100.",
+        "steps": [
+          "90 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Sur 200 anticorps produits, 40 sont dirigés contre l'antigène A. Pourcentage :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "40/200.",
+        "steps": [
+          "20 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un taux de 5 unités après 10 jours (réponse primaire) passe à 80 en 3 jours (réponse secondaire). Facteur de multiplication :",
+        "answer": "16",
+        "tolerance": 0,
+        "hint": "80/5.",
+        "steps": [
+          "16."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que le VIH détruit les globules rouges.",
+      "why": "Le VIH s'attaque aux lymphocytes T4, qui coordonnent l'immunité. Les globules rouges transportent l'oxygène et ne sont pas la cible.",
+      "right": "VIH : destruction des LT4, d'où l'immunodéficience."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi une seconde infection est moins grave que la première.",
+      "model": "Après le premier contact, des cellules mémoire persistent. Au second contact avec le même antigène, elles réagissent plus vite et plus fort : la réponse secondaire produit rapidement beaucoup d'anticorps et elle élimine le microbe avant la maladie.",
+      "checklist": [
+        "Cite la mémoire immunitaire",
+        "Compare réponse primaire et secondaire",
+        "Parle de la rapidité"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Comparer vaccin et sérum",
+      "situation": "Un enfant est vacciné contre le tétanos. Un autre, déjà blessé, reçoit un sérum antitétanique.",
+      "tasks": [
+        {
+          "prompt": "Quel traitement donne une protection durable ?",
+          "points": 2,
+          "hint": "Mémoire.",
+          "answer": "Le vaccin."
+        },
+        {
+          "prompt": "Quel traitement est immédiat mais temporaire ?",
+          "points": 2,
+          "hint": "Anticorps tout faits.",
+          "answer": "Le sérum."
+        },
+        {
+          "prompt": "Pourquoi faut-il des rappels de vaccin ?",
+          "points": 2,
+          "hint": "Entretenir la mémoire.",
+          "answer": "Pour maintenir un taux suffisant de cellules mémoire et d'anticorps."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Antigène : étranger ; anticorps : protéine spécifique.",
+        "Innée : immédiate ; adaptative : spécifique et avec mémoire.",
+        "B → plasmocytes → anticorps ; LT8 tuent les cellules infectées ; LT4 coordonnent.",
+        "Vaccin : durable ; sérum : immédiat mais temporaire.",
+        "VIH : détruit les LT4."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Plasmocyte",
+          "back": "Fabrique des anticorps."
+        },
+        {
+          "front": "LT4",
+          "back": "Coordonnent, cibles du VIH."
+        },
+        {
+          "front": "LT8",
+          "back": "Détruisent les cellules infectées."
+        },
+        {
+          "front": "Vaccin",
+          "back": "Protection durable."
+        },
+        {
+          "front": "Sérum",
+          "back": "Protection immédiate et temporaire."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La phagocytose appartient à l'immunité :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "innée"
+            },
+            {
+              "id": "b",
+              "label": "adaptative uniquement",
+              "whyWrong": "Elle est immédiate et non spécifique."
+            }
+          ],
+          "answer": "a",
+          "hint": "Macrophages.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Taux d'anticorps : 10 puis 100. Facteur :",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "100/10.",
+          "steps": [
+            "10."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Couverture vaccinale (%) : 450 vaccinés sur 500.",
+          "answer": "90",
+          "tolerance": 0,
+          "hint": "450/500.",
+          "steps": [
+            "90 %."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "LT4 : de 1 000 à 500 par mm³. Baisse (%) :",
+          "answer": "50",
+          "tolerance": 0,
+          "hint": "500/1 000.",
+          "steps": [
+            "50 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Seuil classique de LT4 définissant le SIDA (par mm³) :",
+          "answer": "200",
+          "tolerance": 0,
+          "hint": "Moins de 200.",
+          "steps": [
+            "200 par mm³."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "slug": "bac-pc-dipoles-commandes-capteurs",
+  "locale": "fr",
+  "topicCode": "PF.PHY.CAPTEURS",
+  "title": "Dipôles commandés et capteurs",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Électronique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire thermistance CTN et photorésistance LDR",
+    "Calculer la tension de sortie d'un diviseur de tension à capteur",
+    "Utiliser un transistor en commutation"
+  ],
+  "competences": [
+    "Concevoir un montage détecteur de température ou de lumière"
+  ],
+  "prerequisites": [
+    "PHY.ELECTRICITE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.CAPTEURS"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'éclairage public s'allume tout seul à la tombée de la nuit, et le chauffe-eau se coupe quand l'eau est assez chaude. Dans les deux cas, un **capteur** change de résistance, et un **transistor** commande l'appareil."
+    },
+    {
+      "type": "definition",
+      "term": "Capteur",
+      "md": "Dipôle dont une grandeur électrique (résistance) varie avec une grandeur physique : température, éclairement, pression."
+    },
+    {
+      "type": "explain",
+      "title": "Thermistance CTN et photorésistance LDR",
+      "md": "- **CTN** (coefficient de température négatif) : sa résistance **diminue quand la température augmente**.\n- **LDR** (photorésistance) : sa résistance **diminue quand l'éclairement augmente** (de plusieurs MΩ dans l'obscurité à quelques centaines d'ohms en pleine lumière).",
+      "simpler": "Plus il fait chaud (CTN) ou clair (LDR), plus le courant passe facilement.",
+      "more": "Une CTN n'est pas linéaire : on utilise une table ou une courbe d'étalonnage R = f(θ)."
+    },
+    {
+      "type": "formula",
+      "label": "Pont diviseur de tension",
+      "expr": "U_s = E × R₂ / (R₁ + R₂)",
+      "md": "U_s est mesurée aux bornes de R₂ ; E est la tension d'alimentation. Si R₂ est un capteur, U_s « code » la grandeur mesurée."
+    },
+    {
+      "type": "explain",
+      "title": "Le transistor en commutation",
+      "md": "Un transistor bipolaire NPN a trois bornes : base B, collecteur C, émetteur E. Courant de base **I_B**, de collecteur **I_C**.\n\n- **Régime bloqué** : I_B = 0, I_C = 0, interrupteur ouvert.\n- **Régime linéaire** : I_C = β I_B (β = gain en courant).\n- **Régime saturé** : I_B > I_C/β, U_CE ≈ 0, interrupteur fermé.\n\nLa tension base-émetteur de conduction vaut U_BE ≈ 0,7 V.",
+      "simpler": "Un petit courant de base commande un gros courant de collecteur, comme un robinet de grande taille piloté par un petit levier.",
+      "more": "Pour commander une lampe ou un relais, on impose I_B assez grand pour saturer le transistor."
+    },
+    {
+      "type": "formula",
+      "label": "Courant de base et saturation",
+      "expr": "I_B = (U_commande − 0,7) / R_B ; saturation si I_B ≥ I_C(sat) / β"
+    },
+    {
+      "type": "method",
+      "title": "Dimensionner une commande par transistor",
+      "steps": [
+        "Calculer I_C nécessaire (courant de la lampe : P/U).",
+        "Calculer I_B minimal = I_C/β, puis prévoir une marge (×2).",
+        "Calculer R_B = (U_commande − 0,7)/I_B.",
+        "Choisir la valeur normalisée immédiatement inférieure.",
+        "Vérifier que U_s du capteur dépasse bien le seuil 0,7 V quand il le faut."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Détecteur de chaleur",
+      "statement": "E = 5,0 V, R₁ = 10 kΩ en série avec une CTN qui vaut 10 kΩ à 25 °C et 5,0 kΩ à 40 °C. U_s est mesurée aux bornes de la CTN. Calcule U_s dans les deux cas.",
+      "steps": [
+        "À 25 °C : U_s = 5 × 10/(10 + 10) = 2,5 V.",
+        "À 40 °C : U_s = 5 × 5/(10 + 5) = 1,67 V."
+      ],
+      "result": "U_s passe de 2,5 V à 1,67 V : elle diminue quand la température augmente."
+    },
+    {
+      "type": "example",
+      "title": "Lumière automatique",
+      "statement": "Lampe 12 V ; 0,60 A ; transistor β = 100 ; commande 5,0 V. Calcule R_B pour saturer le transistor.",
+      "steps": [
+        "I_C = 0,60 A donc I_B ≥ 0,60/100 = 6,0 mA.",
+        "Avec marge ×2 : I_B = 12 mA.",
+        "R_B = (5,0 − 0,7)/0,012 ≈ 358 Ω."
+      ],
+      "result": "R_B ≈ 330 Ω (valeur normalisée inférieure) : I_B ≈ 13 mA."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quand l'éclairement augmente, la résistance d'une LDR :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "diminue"
+          },
+          {
+            "id": "b",
+            "label": "augmente",
+            "whyWrong": "C'est l'inverse."
+          },
+          {
+            "id": "c",
+            "label": "reste constante",
+            "whyWrong": "Ce n'est pas un capteur dans ce cas."
+          }
+        ],
+        "answer": "a",
+        "hint": "Plus de lumière, plus de porteurs.",
+        "steps": [
+          "Diminue."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "E = 6 V, R₁ = R₂ = 3 kΩ. U_s aux bornes de R₂ en V ?",
+        "answer": "3",
+        "hint": "Pont diviseur.",
+        "steps": [
+          "6 × 3/6 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "β = 200 et I_B = 0,5 mA. I_C en régime linéaire (mA) ?",
+        "answer": "100",
+        "hint": "β I_B.",
+        "steps": [
+          "100 mA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "U_commande = 5,7 V et R_B = 1,0 kΩ. I_B en mA ?",
+        "answer": "5",
+        "hint": "(U − 0,7)/R_B.",
+        "steps": [
+          "5/1000 = 5 mA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "β = 50 ; il faut I_C = 0,25 A. I_B minimal en mA pour saturer ?",
+        "answer": "5",
+        "hint": "I_C/β.",
+        "steps": [
+          "0,25/50 = 5 mA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : un transistor saturé se comporte comme un interrupteur fermé.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "U_CE ≈ 0.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire I_C = β I_B pour un transistor saturé",
+      "why": "En saturation, I_C est imposé par le circuit : I_C < β I_B.",
+      "right": "Saturé : I_B > I_C/β."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la chute de 0,7 V dans le calcul de R_B",
+      "why": "La tension aux bornes de R_B n'est pas U_commande.",
+      "right": "R_B = (U_commande − 0,7)/I_B."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment un transistor permet à un petit capteur de commander une grosse lampe.",
+      "model": "Le capteur fournit un très petit courant de base. Le transistor le multiplie par β pour laisser passer un courant de collecteur beaucoup plus grand, celui de la lampe. Quand le courant de base est assez grand, le transistor est saturé et la lampe est alimentée comme avec un interrupteur fermé.",
+      "checklist": [
+        "Petit courant de base",
+        "Amplification β",
+        "Saturation = interrupteur fermé",
+        "Capteur = commande"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Éclairage automatique",
+      "situation": "Un montage commande une lampe de 12 V, 0,50 A par un transistor de gain β = 100. La commande est fournie par un pont diviseur de 5,0 V : R₁ = 4,7 kΩ en série avec une LDR (R₂). La LDR vaut 20 kΩ la nuit et 1,0 kΩ le jour.",
+      "tasks": [
+        {
+          "prompt": "Calculer U_s la nuit et le jour (aux bornes de la LDR).",
+          "points": 2,
+          "hint": "Pont diviseur.",
+          "answer": "Nuit : 5 × 20/24,7 ≈ 4,05 V ; jour : 5 × 1/5,7 ≈ 0,88 V."
+        },
+        {
+          "prompt": "Dans quel cas le transistor peut-il conduire si la commande est prise à U_s ?",
+          "points": 1,
+          "hint": "Seuil 0,7 V.",
+          "answer": "Dans les deux cas U_s > 0,7 V : il faut permuter R₁ et LDR pour obtenir une commande élevée seulement la nuit."
+        },
+        {
+          "prompt": "Calculer I_B minimal pour saturer.",
+          "points": 1,
+          "hint": "I_C/β.",
+          "answer": "I_B = 0,50/100 = 5 mA."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "CTN : R diminue quand θ augmente ; LDR : R diminue avec l'éclairement.",
+        "Pont diviseur : U_s = E R₂/(R₁ + R₂).",
+        "Transistor : bloqué, linéaire (I_C = βI_B), saturé.",
+        "Conduction : U_BE ≈ 0,7 V.",
+        "Saturation : I_B ≥ I_C/β, U_CE ≈ 0.",
+        "R_B = (U − 0,7)/I_B."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "CTN",
+          "back": "R diminue quand la température augmente"
+        },
+        {
+          "front": "LDR",
+          "back": "R diminue quand l'éclairement augmente"
+        },
+        {
+          "front": "Pont diviseur",
+          "back": "U_s = E R₂/(R₁ + R₂)"
+        },
+        {
+          "front": "Transistor linéaire",
+          "back": "I_C = β I_B"
+        },
+        {
+          "front": "Condition de saturation",
+          "back": "I_B ≥ I_C/β"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "E = 12 V, R₁ = 1 kΩ, R₂ = 3 kΩ. U_s en V ?",
+          "answer": "9",
+          "hint": "12 × 3/4.",
+          "steps": [
+            "9."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un transistor bloqué est équivalent à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un interrupteur ouvert"
+            },
+            {
+              "id": "b",
+              "label": "un interrupteur fermé",
+              "whyWrong": "C'est la saturation."
+            },
+            {
+              "id": "c",
+              "label": "une résistance nulle",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "I_B = 0.",
+          "steps": [
+            "Ouvert."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "β = 80, I_B = 2 mA. I_C en mA (linéaire) ?",
+          "answer": "160",
+          "hint": "βI_B.",
+          "steps": [
+            "160."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "U = 4,7 V ; I_B = 1 mA. R_B en kΩ ?",
+          "answer": "4",
+          "hint": "(4,7 − 0,7)/1 mA.",
+          "steps": [
+            "4 kΩ."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la résistance d'une CTN augmente quand la température augmente.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Négatif.",
+          "steps": [
+            "Elle diminue."
+          ]
+        }
+      ]
+    }
+  ]
+}

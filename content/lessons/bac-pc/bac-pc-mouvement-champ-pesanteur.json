@@ -1,0 +1,479 @@
+{
+  "slug": "bac-pc-mouvement-champ-pesanteur",
+  "locale": "fr",
+  "topicCode": "PHY.MECANIQUE",
+  "title": "Mouvement d'un projectile dans le champ de pesanteur uniforme",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Lois de Newton et applications",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Établir les équations horaires du mouvement d'un projectile à partir du théorème du centre d'inertie",
+    "En déduire l'équation de la trajectoire, la flèche et la portée",
+    "Traiter la chute libre verticale et le lancer horizontal comme cas particuliers"
+  ],
+  "competences": [
+    "Intégrer un vecteur accélération constant pour obtenir vitesse et position",
+    "Exploiter les équations horaires pour répondre à une question concrète (temps de vol, distance, hauteur)"
+  ],
+  "prerequisites": [
+    "PHY.CINEMATIQUE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.PESANTEUR"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au stade Ahmadou-Ahidjo, un attaquant frappe un coup franc : le ballon monte, redescend et décrit une belle courbe. Au marché, une mangue se détache et tombe tout droit. Ces deux mouvements obéissent à la même loi : l'objet n'est soumis qu'à son poids (on néglige l'air).\n\nDans cette leçon, tu appliques le théorème du centre d'inertie à un projectile et tu obtiens des formules qui permettent de prévoir **où** et **quand** il retombe."
+    },
+    {
+      "type": "explain",
+      "title": "Le champ de pesanteur uniforme",
+      "md": "Au voisinage du sol, dans une région de quelques centaines de mètres, le champ de pesanteur g⃗ a partout la **même direction (verticale), le même sens (vers le bas) et la même valeur** : on dit qu'il est uniforme. Au Cameroun on prend g ≈ 9,8 N/kg (soit 9,8 m/s²).\n\nUn objet soumis à son seul poids est en **chute libre**, même s'il monte au début de son mouvement.",
+      "simpler": "Chute libre veut dire « seulement le poids », pas forcément « tomber tout droit »."
+    },
+    {
+      "type": "lab",
+      "title": "Lancer d'un projectile",
+      "caption": "Sans frottement, la trajectoire est une parabole. À vitesse égale, la portée est maximale pour 45°.",
+      "params": [
+        {
+          "name": "v",
+          "label": "vitesse v₀",
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "value": 15,
+          "unit": "m/s"
+        },
+        {
+          "name": "a",
+          "label": "angle α",
+          "min": 10,
+          "max": 80,
+          "step": 5,
+          "value": 45,
+          "unit": "°"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 95,
+        "yMin": 0,
+        "yMax": 50,
+        "curves": [
+          {
+            "expr": "x*tan(a*pi/180) - 9.8*x^2/(2*v^2*cos(a*pi/180)^2)"
+          }
+        ],
+        "xLabel": "x (m)",
+        "yLabel": "y (m)"
+      },
+      "outputs": [
+        {
+          "label": "Portée",
+          "expr": "v^2*sin(2*a*pi/180)/9.8",
+          "digits": 1,
+          "unit": "m"
+        },
+        {
+          "label": "Hauteur maximale",
+          "expr": "v^2*sin(a*pi/180)^2/(2*9.8)",
+          "digits": 1,
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Accélération d'un projectile",
+      "md": "Dans le référentiel terrestre supposé galiléen, si les frottements de l'air sont négligés, le TCI donne m g⃗ = m a⃗, donc **a⃗ = g⃗** : l'accélération est indépendante de la masse."
+    },
+    {
+      "type": "explain",
+      "title": "Des équations horaires à la trajectoire",
+      "md": "On prend un repère (O, x, z) : O au point de lancement, Ox horizontal, Oz vertical vers le haut. Le projectile part de O avec une vitesse v⃗0 faisant l'angle α avec l'horizontale.\n\n- Accélération : aₓ = 0 et a_z = −g.\n- Vitesse (en intégrant) : vₓ = v0 cos α (constante) et v_z = −g t + v0 sin α.\n- Position (en intégrant encore) : x = (v0 cos α) t et z = −½ g t² + (v0 sin α) t.\n\nLe mouvement projeté sur l'horizontale est **uniforme** ; projeté sur la verticale, il est **uniformément varié**. En éliminant t entre x et z, on obtient l'équation de la trajectoire, qui est une **parabole**.",
+      "more": "Si le lancement a lieu à une hauteur h au-dessus du sol, on ajoute simplement h à z : z = −½ g t² + (v0 sin α) t + h."
+    },
+    {
+      "type": "formula",
+      "label": "Équation de la trajectoire",
+      "expr": "z = − g x² / (2 v0² cos² α) + x tan α"
+    },
+    {
+      "type": "definition",
+      "term": "Flèche et portée",
+      "md": "La **flèche** est l'altitude maximale atteinte par le projectile (au sommet, v_z = 0). La **portée** est la distance horizontale entre le point de lancement et le point où le projectile revient à la même altitude."
+    },
+    {
+      "type": "formula",
+      "label": "Flèche et portée (retour à l'altitude de départ)",
+      "expr": "z_max = v0² sin² α / (2g)   ;   x_P = v0² sin(2α) / g",
+      "md": "La portée est maximale pour α = 45°. Deux angles complémentaires (par exemple 30° et 60°) donnent la même portée."
+    },
+    {
+      "type": "proof",
+      "title": "Obtenir la flèche",
+      "md": "Au sommet S, v_z = 0, soit −g t_S + v0 sin α = 0, donc t_S = v0 sin α / g. On remplace dans z : z_S = −½ g (v0 sin α / g)² + v0 sin α × v0 sin α / g = −v0² sin² α / (2g) + v0² sin² α / g = v0² sin² α / (2g)."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 160'><line x1='20' y1='140' x2='250' y2='140' stroke='#475569'/><line x1='30' y1='150' x2='30' y2='10' stroke='#475569'/><path d='M30 140 Q 130 -20 230 140' fill='none' stroke='#047857' stroke-width='2.5'/><line x1='30' y1='140' x2='70' y2='100' stroke='#d97706' stroke-width='2'/><text x='72' y='98' font-size='12' fill='#d97706'>v0</text><line x1='130' y1='60' x2='130' y2='140' stroke='#64748b' stroke-dasharray='4 3'/><text x='134' y='100' font-size='12' fill='#0f172a'>flèche</text><text x='120' y='155' font-size='12' fill='#0f172a'>portée</text><text x='238' y='136' font-size='12'>x</text><text x='34' y='18' font-size='12'>z</text></svg>",
+      "alt": "Parabole verte partant de l'origine avec une vitesse initiale inclinée, montant jusqu'à un sommet puis redescendant au même niveau ; la hauteur du sommet est la flèche et la distance horizontale totale est la portée.",
+      "caption": "Trajectoire parabolique d'un projectile lancé depuis le sol."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter les équations horaires",
+      "steps": [
+        "Choisir le repère et l'origine des dates (t = 0 au lancement).",
+        "Écrire les conditions initiales : position et composantes de v⃗0.",
+        "Écrire a⃗ = g⃗, puis intégrer deux fois pour obtenir v(t) et x(t), z(t).",
+        "Traduire la question en condition : « au sommet » ⇒ v_z = 0 ; « au sol » ⇒ z = 0 ; « à la verticale de… » ⇒ x connu.",
+        "Résoudre pour t, puis calculer la grandeur demandée."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Un coup franc",
+      "statement": "Un ballon est frappé depuis le sol avec une vitesse v0 = 20 m/s faisant un angle α = 30° avec l'horizontale. On néglige l'air ; g = 9,8 m/s². Calcule la flèche, la portée et la durée du vol.",
+      "steps": [
+        "Flèche : z_max = v0² sin² α / (2g) = 400 × 0,25 / 19,6 = 100 / 19,6 ≈ 5,1 m.",
+        "Portée : x_P = v0² sin(2α) / g = 400 × sin 60° / 9,8 = 400 × 0,866 / 9,8 ≈ 35 m.",
+        "Durée du vol : z = 0 pour t = 2 v0 sin α / g = 2 × 20 × 0,5 / 9,8 ≈ 2,0 s."
+      ],
+      "result": "Flèche ≈ 5,1 m, portée ≈ 35 m, durée ≈ 2,0 s."
+    },
+    {
+      "type": "example",
+      "title": "La mangue qui tombe",
+      "statement": "Une mangue se détache sans vitesse initiale d'une branche située à 5,0 m du sol. Calcule la durée de chute et la vitesse à l'arrivée au sol (g = 9,8 m/s²).",
+      "steps": [
+        "Axe vertical orienté vers le bas, origine à la branche : z = ½ g t².",
+        "Au sol, z = 5,0 m : t = √(2 × 5,0 / 9,8) = √1,02 ≈ 1,0 s.",
+        "v = g t, ou directement v = √(2 g h) = √(2 × 9,8 × 5,0) = √98 ≈ 9,9 m/s."
+      ],
+      "result": "t ≈ 1,0 s et v ≈ 9,9 m/s."
+    },
+    {
+      "type": "example",
+      "title": "Bille lancée horizontalement depuis une table",
+      "statement": "Une bille quitte le bord d'une table de hauteur 1,25 m avec une vitesse horizontale de 3,0 m/s. À quelle distance du pied de la table touche-t-elle le sol ? (g = 9,8 m/s²)",
+      "steps": [
+        "Ici α = 0 : x = v0 t et la chute verticale est z = ½ g t² (axe vers le bas).",
+        "Durée de chute : t = √(2 × 1,25 / 9,8) = √0,255 ≈ 0,505 s.",
+        "x = 3,0 × 0,505 ≈ 1,5 m."
+      ],
+      "result": "La bille touche le sol à environ 1,5 m du pied de la table.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "On néglige l'air. Quel est le vecteur accélération d'un ballon pendant son vol, à la montée comme à la descente ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Il est nul au sommet de la trajectoire",
+            "whyWrong": "Au sommet, c'est seulement v_z qui est nul ; l'accélération vaut toujours g⃗."
+          },
+          {
+            "id": "b",
+            "label": "Il est égal à g⃗ : vertical, vers le bas, de valeur g"
+          },
+          {
+            "id": "c",
+            "label": "Il est dirigé dans le sens de la vitesse",
+            "whyWrong": "La vitesse change de direction, mais l'accélération reste verticale."
+          }
+        ],
+        "answer": "b",
+        "hint": "Quelle est la seule force appliquée ?",
+        "steps": [
+          "Seul le poids agit : m g⃗ = m a⃗.",
+          "Donc a⃗ = g⃗ pendant tout le vol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : en l'absence de frottement, la composante horizontale de la vitesse d'un projectile reste constante.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Que vaut aₓ ?",
+        "steps": [
+          "aₓ = 0, donc vₓ ne varie pas : vₓ = v0 cos α."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un objet est lâché sans vitesse initiale. Quelle est sa vitesse, en m/s, après 2,0 s de chute libre ? (g = 9,8 m/s²)",
+        "answer": "19.6",
+        "tolerance": 0.01,
+        "hint": "v = g t.",
+        "steps": [
+          "v = 9,8 × 2,0 = 19,6 m/s ≈ 20 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une balle est lancée verticalement vers le haut à 14 m/s. Quelle hauteur maximale, en m, atteint-elle au-dessus du point de lancement ? (g = 9,8 m/s²)",
+        "answer": "10",
+        "hint": "C'est la flèche avec α = 90° : v0² / (2g).",
+        "steps": [
+          "z_max = 14² / (2 × 9,8) = 196 / 19,6 = 10 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un projectile est lancé depuis le sol à 15 m/s sous un angle de 45°. Calcule sa portée en m (g = 9,8 m/s²).",
+        "answer": "22.96",
+        "tolerance": 0.02,
+        "hint": "x_P = v0² sin(2α) / g, et sin 90° = 1.",
+        "steps": [
+          "x_P = 15² × sin 90° / 9,8 = 225 / 9,8 ≈ 23 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Dans le champ de pesanteur uniforme, le mouvement projeté sur l'axe horizontal est [1] ; le mouvement projeté sur l'axe vertical est uniformément [2].",
+        "answer": "[\"uniforme\",\"varié\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "uniforme",
+                "rectiligne uniforme"
+              ]
+            },
+            {
+              "accept": [
+                "varié",
+                "accéléré"
+              ]
+            }
+          ]
+        },
+        "hint": "Regarde aₓ et a_z.",
+        "steps": [
+          "aₓ = 0 : vitesse horizontale constante, mouvement uniforme.",
+          "a_z = −g constante non nulle : mouvement uniformément varié."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Au sommet de la trajectoire, la vitesse du ballon est nulle. »",
+      "why": "Au sommet, seule la composante verticale v_z s'annule. La composante horizontale v0 cos α est toujours là (sauf lancer vertical).",
+      "right": "Au sommet : v_z = 0 et v = vₓ = v0 cos α."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la formule de la portée quand le point d'arrivée n'est pas à l'altitude de départ.",
+      "why": "x_P = v0² sin(2α) / g suppose que le projectile retombe à la même altitude. Sinon, il faut résoudre z(t) = altitude d'arrivée.",
+      "right": "En cas de doute, repartir des équations horaires."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sans frottement, a⃗ = g⃗ quelle que soit la masse.",
+        "x = (v0 cos α) t ; z = −½ g t² + (v0 sin α) t.",
+        "La trajectoire est une parabole : z = −g x² / (2 v0² cos² α) + x tan α.",
+        "Flèche : v0² sin² α / (2g) ; portée : v0² sin(2α) / g, maximale à 45°.",
+        "Chute libre sans vitesse initiale : z = ½ g t² et v = √(2gh)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Accélération d'un projectile (air négligé)",
+          "back": "a⃗ = g⃗ : verticale, vers le bas, 9,8 m/s²."
+        },
+        {
+          "front": "Équations horaires (départ en O)",
+          "back": "x = (v0 cos α) t ; z = −½ g t² + (v0 sin α) t"
+        },
+        {
+          "front": "Flèche",
+          "back": "z_max = v0² sin² α / (2g)"
+        },
+        {
+          "front": "Portée (même altitude)",
+          "back": "x_P = v0² sin(2α) / g ; maximale pour α = 45°"
+        },
+        {
+          "front": "Vitesse après une chute de hauteur h sans vitesse initiale",
+          "back": "v = √(2gh)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un caillou est lâché du haut d'un pont, 19,6 m au-dessus de l'eau. Combien de secondes dure la chute ? (g = 9,8 m/s², air négligé)",
+          "answer": "2",
+          "hint": "h = ½ g t².",
+          "steps": [
+            "t² = 2h / g = 39,2 / 9,8 = 4,0.",
+            "t = 2,0 s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour une vitesse initiale donnée, sous quel angle faut-il lancer un projectile depuis le sol pour qu'il aille le plus loin possible ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "30°",
+              "whyWrong": "sin 60° < 1 : ce n'est pas le maximum."
+            },
+            {
+              "id": "b",
+              "label": "45°"
+            },
+            {
+              "id": "c",
+              "label": "90°",
+              "whyWrong": "À 90°, l'objet monte et redescend sur place : portée nulle."
+            }
+          ],
+          "answer": "b",
+          "hint": "sin(2α) est maximal quand 2α = 90°.",
+          "steps": [
+            "x_P = v0² sin(2α) / g est maximal si sin(2α) = 1, soit α = 45°."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un projectile est lancé depuis le sol à 12 m/s sous un angle de 60°. Calcule sa flèche en m (g = 9,8 m/s², 2 chiffres significatifs).",
+          "answer": "5.5",
+          "tolerance": 0.02,
+          "hint": "sin 60° = √3/2, donc sin² 60° = 0,75.",
+          "steps": [
+            "z_max = 12² × 0,75 / (2 × 9,8) = 108 / 19,6 ≈ 5,5 m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une balle roule hors d'un toit de 4,9 m de haut avec une vitesse horizontale de 5,0 m/s. À quelle distance horizontale, en m, du bord touche-t-elle le sol ? (g = 9,8 m/s²)",
+          "answer": "5",
+          "hint": "Calcule d'abord la durée de chute avec h = ½ g t².",
+          "steps": [
+            "t = √(2 × 4,9 / 9,8) = √1,0 = 1,0 s.",
+            "x = v0 t = 5,0 × 1,0 = 5,0 m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle est la forme de la trajectoire d'un projectile lancé obliquement, air négligé ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un arc de cercle",
+              "whyWrong": "Un mouvement circulaire exige une accélération qui change de direction ; ici a⃗ est constant."
+            },
+            {
+              "id": "b",
+              "label": "Une droite",
+              "whyWrong": "Ce n'est le cas que pour un lancer vertical."
+            },
+            {
+              "id": "c",
+              "label": "Une parabole"
+            }
+          ],
+          "answer": "c",
+          "hint": "z est un polynôme du second degré en x.",
+          "steps": [
+            "En éliminant t, on obtient z = A x² + B x : c'est une parabole."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Lancé depuis le sol sous un angle de 30°, un ballon a une portée de 35 m. Sous quel autre angle (en degrés, entre 0 et 90) faut-il le lancer, avec la même vitesse, pour obtenir exactement la même portée ?",
+          "answer": "60",
+          "hint": "sin(2α) = sin(180° − 2α).",
+          "steps": [
+            "La portée dépend de sin(2α).",
+            "sin(2 × 30°) = sin 60° = sin 120° = sin(2 × 60°).",
+            "Donc α' = 90° − 30° = 60°."
+          ]
+        }
+      ]
+    }
+  ]
+}

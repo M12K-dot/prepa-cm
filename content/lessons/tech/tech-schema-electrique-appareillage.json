@@ -1,0 +1,389 @@
+{
+  "slug": "tech-schema-electrique-appareillage",
+  "locale": "fr",
+  "topicCode": "TE.TECH.SCHEMA",
+  "title": "Schéma électrique et appareillage de commande et de protection",
+  "subject": "TECH",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F3",
+  "series": [
+    "F3"
+  ],
+  "chapter": "Électrotechnique : schémas et appareillage",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Lire un schéma de puissance et un schéma de commande",
+    "Associer chaque appareil à sa fonction",
+    "Calculer le courant d'un moteur pour choisir la protection"
+  ],
+  "competences": [
+    "Analyser un schéma de démarrage direct d'un moteur triphasé"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F3.SCHEMA"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation",
+    "tech-cameroon-tribune-bac-tech-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un moteur de pompe ne démarre pas en branchant simplement des fils. Il faut un **sectionneur** pour isoler, des **fusibles** contre les courts-circuits, un **relais thermique** contre les surcharges et un **contacteur** pour commander. Le schéma électrique décrit tout cela avec des symboles normalisés."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les appareils à connaître",
+      "md": "- **Sectionneur (Q)** : isole le circuit, ne coupe pas en charge.\n- **Fusible / disjoncteur** : protège contre le **court-circuit**.\n- **Relais thermique (F)** : protège contre la **surcharge**.\n- **Contacteur (KM)** : commande à distance la puissance (contacts de puissance et auxiliaires).\n- **Bouton poussoir** : marche (S2, NO) et arrêt (S1, NF)."
+    },
+    {
+      "type": "explain",
+      "title": "Deux schémas complémentaires",
+      "md": "Le **schéma de puissance** montre le trajet du courant fort : réseau triphasé, sectionneur, fusibles, contacts du contacteur, relais thermique, moteur. Le **schéma de commande** montre le circuit à faible énergie : arrêt, marche, bobine du contacteur. Les deux sont reliés par la **bobine KM**, qui ferme les contacts de puissance.",
+      "simpler": "Puissance : le chemin du courant du moteur. Commande : les boutons qui pilotent la bobine."
+    },
+    {
+      "type": "explain",
+      "title": "Le démarrage direct avec auto-maintien",
+      "md": "Quand on appuie sur S2 (marche), la bobine KM est alimentée et le contacteur se ferme. Un contact auxiliaire de KM, placé **en parallèle sur S2**, maintient la bobine alimentée quand on relâche : c'est l'**auto-maintien**. L'appui sur S1 (arrêt) ou le déclenchement du relais thermique coupe la bobine.",
+      "more": "Les repères sont normalisés : Q1 sectionneur, F1 fusibles, F2 relais thermique, KM1 contacteur, M1 moteur."
+    },
+    {
+      "type": "formula",
+      "label": "Courant d'un moteur triphasé",
+      "expr": "I = P_u / (√3 · U · cos φ · η)",
+      "md": "P_u : puissance utile (W). U : tension entre phases (V). cos φ : facteur de puissance. η : rendement."
+    },
+    {
+      "type": "method",
+      "title": "Choisir les protections",
+      "steps": [
+        "Calculer le courant nominal I du moteur.",
+        "Régler le relais thermique sur I.",
+        "Choisir des fusibles de calibre supérieur à I (courant de démarrage).",
+        "Vérifier que la section des câbles supporte I."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Courant d'un moteur",
+      "statement": "Moteur triphasé 5,5 kW, 400 V, cos φ = 0,85, η = 0,9.",
+      "steps": [
+        "√3 × 400 × 0,85 × 0,9 ≈ 530.",
+        "I = 5 500 / 530."
+      ],
+      "result": "I ≈ 10,4 A."
+    },
+    {
+      "type": "example",
+      "title": "Lecture du schéma",
+      "statement": "Le moteur ne s'arrête pas quand on lâche S2 : il tourne tout seul.",
+      "steps": [
+        "Le contact auxiliaire de KM est en parallèle sur S2."
+      ],
+      "result": "C'est normal : c'est l'auto-maintien. On arrête avec S1."
+    },
+    {
+      "type": "example",
+      "title": "Panne de surcharge",
+      "statement": "Le moteur est bloqué par un corps étranger et s'arrête.",
+      "steps": [
+        "Le courant augmente, le relais thermique F2 s'échauffe.",
+        "Son contact NF s'ouvre et coupe la bobine."
+      ],
+      "result": "Le contacteur retombe : le moteur est protégé."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le relais thermique protège contre :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la surcharge"
+          },
+          {
+            "id": "b",
+            "label": "le court-circuit",
+            "whyWrong": "C'est le rôle du fusible."
+          }
+        ],
+        "answer": "a",
+        "hint": "Échauffement prolongé.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le bouton d'arrêt S1 est un contact :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "normalement fermé (NF)"
+          },
+          {
+            "id": "b",
+            "label": "normalement ouvert (NO)",
+            "whyWrong": "Un NO ne couperait pas la bobine à l'appui."
+          }
+        ],
+        "answer": "a",
+        "hint": "Il coupe à l'appui.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Courant (A) d'un récepteur monophasé de 2 300 W sous 230 V (cos φ = 1) :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "P/U.",
+        "steps": [
+          "10 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Courant (A) d'une résistance triphasée 6 kW, 400 V (cos φ = 1, √3 ≈ 1,73) :",
+        "answer": "8.67",
+        "tolerance": 0.1,
+        "hint": "6 000/(1,73 × 400).",
+        "steps": [
+          "I ≈ 8,67 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Moteur triphasé 5,5 kW, 400 V, cos φ = 0,85, η = 0,9. I (A) (√3 ≈ 1,73) :",
+        "answer": "10.4",
+        "tolerance": 0.2,
+        "hint": "√3 × 400 × 0,85 × 0,9 ≈ 530.",
+        "steps": [
+          "I = 5 500/530 ≈ 10,4 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Moteur 3 kW, rendement 0,8. Puissance absorbée (kW) :",
+        "answer": "3.75",
+        "tolerance": 0.01,
+        "hint": "P_u/η.",
+        "steps": [
+          "3/0,8 = 3,75 kW."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un moteur de 10 A est protégé par un fusible de 16 A. Marge (%) par rapport au courant nominal :",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "(16 − 10)/10.",
+        "steps": [
+          "60 %."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Placer le bouton marche en série avec l'auto-maintien.",
+      "why": "Le contact d'auto-maintien doit être en **parallèle** sur le bouton marche. En série, il faudrait que le contacteur soit déjà fermé pour qu'il se ferme : le montage ne démarre jamais.",
+      "right": "Contact auxiliaire de KM en parallèle sur S2 ; S1 (NF) en série devant la bobine."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade le rôle de l'auto-maintien.",
+      "model": "Le bouton marche n'est fermé que tant qu'on appuie dessus. Un contact auxiliaire du contacteur, en parallèle sur ce bouton, alimente la bobine après le relâchement. Le moteur continue donc de tourner jusqu'à l'appui sur le bouton d'arrêt.",
+      "checklist": [
+        "Parle du contact auxiliaire",
+        "Dis qu'il est en parallèle sur S2",
+        "Cite l'arrêt avec S1"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Démarrage direct d'une pompe",
+      "situation": "Une pompe est entraînée par un moteur triphasé 400 V de puissance utile 7,5 kW, cos φ = 0,85, η = 0,9 (√3 ≈ 1,73).",
+      "tasks": [
+        {
+          "prompt": "Cite les appareils du circuit de puissance dans l'ordre.",
+          "points": 3,
+          "hint": "Du réseau au moteur.",
+          "answer": "Sectionneur Q1, fusibles F1, contacts du contacteur KM1, relais thermique F2, moteur M1."
+        },
+        {
+          "prompt": "Calcule le courant nominal.",
+          "points": 3,
+          "hint": "P/(√3·U·cos φ·η).",
+          "answer": "I = 7 500/530 ≈ 14,2 A."
+        },
+        {
+          "prompt": "Sur quelle valeur règle-t-on le relais thermique ?",
+          "points": 2,
+          "hint": "Courant nominal.",
+          "answer": "≈ 14 A."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sectionneur : isoler ; fusible : court-circuit ; relais thermique : surcharge.",
+        "Contacteur KM : commande à distance de la puissance.",
+        "Schéma de puissance et schéma de commande.",
+        "Auto-maintien : contact de KM en parallèle sur S2.",
+        "I = P/(√3·U·cos φ·η)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relais thermique",
+          "back": "Protège contre la surcharge."
+        },
+        {
+          "front": "Fusible",
+          "back": "Protège contre le court-circuit."
+        },
+        {
+          "front": "Contacteur",
+          "back": "Commande de puissance à distance."
+        },
+        {
+          "front": "S1 (arrêt)",
+          "back": "NF, en série devant la bobine."
+        },
+        {
+          "front": "Auto-maintien",
+          "back": "Contact de KM en parallèle sur S2."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le sectionneur sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "isoler le circuit"
+            },
+            {
+              "id": "b",
+              "label": "protéger contre la surcharge",
+              "whyWrong": "C'est le relais thermique."
+            }
+          ],
+          "answer": "a",
+          "hint": "Consignation.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Courant (A) : 1 150 W sous 230 V (cos φ = 1).",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "P/U.",
+          "steps": [
+            "5 A."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Puissance absorbée (kW) d'un moteur de 4,5 kW de rendement 0,9 :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "4,5/0,9.",
+          "steps": [
+            "5 kW."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Moteur 3 kW, 230 V monophasé, cos φ = 0,75, η = 1. Courant (A) :",
+          "answer": "17.4",
+          "tolerance": 0.1,
+          "hint": "3 000/(230 × 0,75).",
+          "steps": [
+            "≈ 17,4 A."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Relais thermique réglé à 11 A sur un moteur dont I_nominal = 10 A. Écart relatif (%) :",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "(11 − 10)/10.",
+          "steps": [
+            "10 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

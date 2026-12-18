@@ -1,0 +1,287 @@
+{
+  "slug": "concours-admin-pourcentages-taux-indices",
+  "locale": "fr",
+  "topicCode": "CG.MATH.POURCENTAGES",
+  "title": "Pourcentages, taux d'évolution et indices",
+  "subject": "MATH",
+  "exams": [
+    "ESSEC",
+    "ISSEA",
+    "IFORD",
+    "IIA",
+    "POLICE",
+    "GENDARMERIE",
+    "DOUANES",
+    "EMIA",
+    "EAMAU"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Mathématiques : pourcentages",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer un taux d'évolution",
+    "Composer des évolutions successives",
+    "Utiliser un indice en base 100"
+  ],
+  "competences": [
+    "Maîtriser : Pourcentages, taux d'évolution et indices"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.MATH.POURCENTAGES"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Prix, salaires, populations : tout varie en **pourcentage**. Le bon réflexe est le **coefficient multiplicateur** : il rend les calculs rapides et sûrs."
+    },
+    {
+      "type": "explain",
+      "title": "Taux et coefficient",
+      "md": "**Taux d'évolution t = (valeur finale − valeur initiale) / valeur initiale**. **Coefficient multiplicateur k = 1 + t**. Hausse de 20 % : k = 1,2 ; baisse de 15 % : k = 0,85. **Évolutions successives** : on multiplie les coefficients : +20 % puis −20 % donne 1,2 × 0,8 = 0,96, soit −4 %."
+    },
+    {
+      "type": "explain",
+      "title": "Réciproque et indices",
+      "md": "L'**évolution réciproque** est celle qui ramène à la valeur initiale : coefficient 1/k. Après +25 % (k = 1,25), il faut −20 % (1/1,25 = 0,8). Un **indice en base 100** compare une valeur à une valeur de référence : indice = valeur / valeur de base × 100."
+    },
+    {
+      "type": "example",
+      "title": "Évolutions successives",
+      "statement": "Un prix passe de 10 000 F à 12 000 F, puis baisse de 10 %.",
+      "steps": [
+        "Taux de la hausse : 2 000/10 000 = 20 %.",
+        "Coefficient total : 1,2 × 0,9 = 1,08."
+      ],
+      "result": "Prix final 10 800 F ; évolution globale +8 %."
+    },
+    {
+      "type": "example",
+      "title": "Réciproque",
+      "statement": "Quelle baisse compense une hausse de 25 % ?",
+      "steps": [
+        "k = 1,25 ; 1/1,25 = 0,8.",
+        "t = 0,8 − 1 = −0,2."
+      ],
+      "result": "Une baisse de 20 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Coefficient multiplicateur d'une hausse de 20 % :",
+        "answer": "1.2",
+        "tolerance": 0,
+        "hint": "1 + 0,2.",
+        "steps": [
+          "1 + 0,2. Résultat : 1.2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Coefficient d'une baisse de 15 % :",
+        "answer": "0.85",
+        "tolerance": 0,
+        "hint": "1 − 0,15.",
+        "steps": [
+          "1 − 0,15. Résultat : 0.85."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Taux d'évolution (%) de 8 000 à 10 000 :",
+        "answer": "25",
+        "tolerance": 0,
+        "hint": "2 000/8 000.",
+        "steps": [
+          "2 000/8 000. Résultat : 25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Évolution globale (%) : +20 % puis −20 % :",
+        "answer": "-4",
+        "tolerance": 0.001,
+        "hint": "1,2 × 0,8 = 0,96.",
+        "steps": [
+          "1,2 × 0,8 = 0,96. Résultat : -4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prix final (F) : 20 000 F augmenté de 10 % :",
+        "answer": "22000",
+        "tolerance": 0,
+        "hint": "× 1,1.",
+        "steps": [
+          "× 1,1. Résultat : 22000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les taux d'évolutions successives.",
+      "why": "Les taux portent sur des bases différentes : +20 % puis −20 % ne donne pas 0 %.",
+      "right": "Multiplier les coefficients : 1,2 × 0,8 = 0,96, soit −4 %."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Évolution d'un salaire",
+      "situation": "Un salaire de 150 000 F augmente de 8 %, puis de 5 %.",
+      "tasks": [
+        {
+          "prompt": "Calcule le salaire après la première hausse.",
+          "points": 2,
+          "hint": "× 1,08.",
+          "answer": "162 000 F."
+        },
+        {
+          "prompt": "Calcule le salaire final.",
+          "points": 2,
+          "hint": "× 1,05.",
+          "answer": "170 100 F."
+        },
+        {
+          "prompt": "Calcule l'évolution globale.",
+          "points": 3,
+          "hint": "1,08 × 1,05.",
+          "answer": "+13,4 %."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "t = (finale − initiale)/initiale.",
+        "k = 1 + t.",
+        "Successives : produit des coefficients.",
+        "Réciproque : 1/k.",
+        "Indice = valeur/base × 100."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Taux",
+          "back": "(finale − initiale)/initiale."
+        },
+        {
+          "front": "Coefficient",
+          "back": "1 + t."
+        },
+        {
+          "front": "Évolutions successives",
+          "back": "On multiplie les coefficients."
+        },
+        {
+          "front": "Réciproque",
+          "back": "Coefficient 1/k."
+        },
+        {
+          "front": "Indice base 100",
+          "back": "Valeur/base × 100."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Indice en base 100 d'une valeur de 150 par rapport à 120 :",
+          "answer": "125",
+          "tolerance": 0,
+          "hint": "150/120 × 100.",
+          "steps": [
+            "150/120 × 100. Résultat : 125."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Baisse (%) compensant une hausse de 25 % :",
+          "answer": "-20",
+          "tolerance": 0.001,
+          "hint": "1/1,25 − 1.",
+          "steps": [
+            "1/1,25 − 1. Résultat : -20."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Prix initial (F) avant une hausse de 25 % donnant 50 000 F :",
+          "answer": "40000",
+          "tolerance": 0,
+          "hint": "50 000/1,25.",
+          "steps": [
+            "50 000/1,25. Résultat : 40000."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Évolution globale (%) : +10 % puis +10 % :",
+          "answer": "21",
+          "tolerance": 0.001,
+          "hint": "1,1 × 1,1 = 1,21.",
+          "steps": [
+            "1,1 × 1,1 = 1,21. Résultat : 21."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "20 % de 450 :",
+          "answer": "90",
+          "tolerance": 0,
+          "hint": "450 × 0,2.",
+          "steps": [
+            "450 × 0,2. Résultat : 90."
+          ]
+        }
+      ]
+    }
+  ]
+}

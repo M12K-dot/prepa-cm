@@ -1,0 +1,387 @@
+{
+  "slug": "concours-sci-chimie-organique",
+  "locale": "fr",
+  "topicCode": "CS.CHI.ORGANIQUE",
+  "title": "Chimie organique : isomérie, fonctions, estérification et acides α-aminés",
+  "subject": "CHI",
+  "exams": [
+    "FMSB",
+    "FASA",
+    "ENSTP",
+    "ENS_SCIENCES",
+    "ENSAI",
+    "COLTECH"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Chimie organique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Reconnaître les fonctions organiques usuelles",
+    "Dénombrer des isomères de constitution",
+    "Calculer l'avancement d'une estérification à l'équilibre",
+    "Décrire un acide α-aminé et la chiralité"
+  ],
+  "competences": [
+    "Résoudre un QCM de chimie organique au concours de médecine"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.CHI.ORGA"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un même nombre d'atomes peut donner des molécules différentes. Le butane et le méthylpropane ont la même formule C₄H₁₀ mais des propriétés différentes. Au concours, on te demande de **reconnaître une fonction**, de **compter des isomères** et de **calculer un rendement d'estérification**."
+    },
+    {
+      "type": "definition",
+      "term": "Isomères de constitution",
+      "md": "Molécules de même formule brute mais de formules développées différentes (enchaînement des atomes différent). Exemple : C₄H₁₀ a 2 isomères, le butane et le méthylpropane."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Fonctions à connaître",
+      "md": "- Alcool : –OH.\n- Aldéhyde : –CHO (en bout de chaîne). Cétone : C=O au milieu de la chaîne.\n- Acide carboxylique : –COOH.\n- Ester : –COO– (R–COO–R').\n- Amine : –NH₂."
+    },
+    {
+      "type": "explain",
+      "title": "Compter les isomères",
+      "md": "On part de la chaîne la plus longue, puis on déplace ou on ramifie. C₅H₁₂ : pentane, 2-méthylbutane, 2,2-diméthylpropane, soit **3** isomères. C₄H₁₀O (alcools) : butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol, soit **4** isomères.",
+      "simpler": "On allonge la chaîne principale, puis on place les ramifications une à une."
+    },
+    {
+      "type": "explain",
+      "title": "L'estérification",
+      "md": "acide + alcool ⇌ ester + eau. La réaction est **lente, limitée et athermique**. Avec un mélange équimolaire d'acide et d'alcool primaire, on obtient à l'équilibre **67 % d'ester** (2/3). Un catalyseur (H₂SO₄) accélère sans changer le rendement. Un excès d'un réactif ou l'élimination de l'eau augmente le rendement.",
+      "more": "La réaction inverse s'appelle l'hydrolyse de l'ester."
+    },
+    {
+      "type": "formula",
+      "label": "Acide α-aminé",
+      "expr": "R–CH(NH₂)–COOH",
+      "md": "Le carbone α porte le groupe amine et le groupe acide. R = H : glycine. R = CH₃ : alanine."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Chiralité",
+      "md": "Un carbone **asymétrique** est lié à quatre groupes tous différents. Une molécule avec un seul carbone asymétrique existe sous deux formes images l'une de l'autre dans un miroir : les **énantiomères**. La glycine (R = H) n'a pas de carbone asymétrique."
+    },
+    {
+      "type": "example",
+      "title": "Isomères de C₅H₁₂",
+      "statement": "Combien d'isomères pour C₅H₁₂ ?",
+      "steps": [
+        "Chaîne de 5 carbones : pentane.",
+        "Chaîne de 4 carbones et 1 méthyle : 2-méthylbutane.",
+        "Chaîne de 3 carbones et 2 méthyles : 2,2-diméthylpropane."
+      ],
+      "result": "3 isomères."
+    },
+    {
+      "type": "example",
+      "title": "Rendement d'estérification",
+      "statement": "On mélange 0,6 mol d'acide éthanoïque et 0,6 mol d'éthanol. Quelle quantité d'ester à l'équilibre ?",
+      "steps": [
+        "Mélange équimolaire, alcool primaire : rendement 2/3.",
+        "n(ester) = 0,6 × 2/3 = 0,4 mol."
+      ],
+      "result": "0,4 mol d'ester."
+    },
+    {
+      "type": "example",
+      "title": "Masse molaire d'un ester",
+      "statement": "Calcule M de l'éthanoate d'éthyle CH₃COOC₂H₅ (C = 12, H = 1, O = 16).",
+      "steps": [
+        "Formule brute : C₄H₈O₂.",
+        "M = 4 × 12 + 8 × 1 + 2 × 16 = 88."
+      ],
+      "result": "M = 88 g/mol."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le groupe –COOH caractérise :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un acide carboxylique"
+          },
+          {
+            "id": "b",
+            "label": "un ester",
+            "whyWrong": "Un ester est –COO– relié à deux groupes carbonés."
+          }
+        ],
+        "answer": "a",
+        "hint": "Pense à l'acide éthanoïque.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre d'isomères de C₄H₁₀ :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "Butane et méthylpropane.",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Nombre d'isomères de C₅H₁₂ :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "Pentane, 2-méthylbutane, 2,2-diméthylpropane.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "M de l'éthanoate d'éthyle C₄H₈O₂ (C = 12, H = 1, O = 16) :",
+        "answer": "88",
+        "tolerance": 0,
+        "hint": "4×12 + 8 + 32.",
+        "steps": [
+          "88 g/mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On mélange 0,9 mol d'acide et 0,9 mol d'alcool primaire. n(ester) à l'équilibre (mol) :",
+        "answer": "0.6",
+        "tolerance": 0.01,
+        "hint": "× 2/3.",
+        "steps": [
+          "0,9 × 2/3 = 0,6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre d'alcools isomères de formule C₄H₁₀O :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "Butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol.",
+        "steps": [
+          "4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Avec 1,5 mol d'acide et 1,5 mol d'alcool primaire, quelle masse d'éthanoate d'éthyle (M = 88 g/mol) à l'équilibre ?",
+        "answer": "88",
+        "tolerance": 0,
+        "hint": "n = 1,5 × 2/3 = 1 mol.",
+        "steps": [
+          "n = 1 mol, m = 88 g."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire qu'on obtient 100 % d'ester en mélangeant une mole d'acide et une mole d'alcool.",
+      "why": "L'estérification est limitée : l'eau formée réagit avec l'ester (hydrolyse) et on atteint un équilibre.",
+      "right": "Rendement 67 % pour un mélange équimolaire d'alcool primaire ; on le dépasse avec un excès de réactif ou en éliminant l'eau."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi l'estérification n'est jamais totale.",
+      "model": "L'estérification et l'hydrolyse se produisent en même temps : l'ester formé réagit avec l'eau pour redonner acide et alcool. Quand les deux vitesses sont égales, on a un équilibre. Avec un mélange équimolaire, il reste 1/3 des réactifs.",
+      "checklist": [
+        "Cite la réaction inverse",
+        "Parle d'équilibre",
+        "Donne 67 %"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Synthèse d'un ester",
+      "situation": "On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol avec quelques gouttes d'acide sulfurique.",
+      "tasks": [
+        {
+          "prompt": "Écris l'équation de la réaction.",
+          "points": 2,
+          "hint": "Acide + alcool.",
+          "answer": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O."
+        },
+        {
+          "prompt": "Quel est le rôle de H₂SO₄ ?",
+          "points": 1,
+          "hint": "Vitesse ou rendement ?",
+          "answer": "Catalyseur : il accélère la réaction sans changer le rendement."
+        },
+        {
+          "prompt": "Quelle quantité d'ester à l'équilibre ?",
+          "points": 2,
+          "hint": "Mélange équimolaire.",
+          "answer": "2/3 mol ≈ 0,67 mol."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Isomères : même formule brute, enchaînement différent.",
+        "Fonctions : –OH, –CHO, C=O, –COOH, –COO–, –NH₂.",
+        "Estérification : lente, limitée, athermique ; 67 % en mélange équimolaire.",
+        "Acide α-aminé : R–CH(NH₂)–COOH.",
+        "Carbone asymétrique : deux énantiomères."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Isomères de C₄H₁₀",
+          "back": "2 : butane et méthylpropane."
+        },
+        {
+          "front": "Estérification",
+          "back": "acide + alcool ⇌ ester + eau."
+        },
+        {
+          "front": "Rendement équimolaire (alcool primaire)",
+          "back": "67 %."
+        },
+        {
+          "front": "Glycine",
+          "back": "R = H, pas de carbone asymétrique."
+        },
+        {
+          "front": "Rôle de H₂SO₄",
+          "back": "Catalyseur."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Nombre d'isomères de C₄H₁₀ :",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "Butane, méthylpropane.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'estérification est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "lente et limitée"
+            },
+            {
+              "id": "b",
+              "label": "rapide et totale",
+              "whyWrong": "C'est l'inverse : lente et limitée."
+            }
+          ],
+          "answer": "a",
+          "hint": "Équilibre.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Nombre d'isomères de C₅H₁₂ :",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "Trois.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "n(ester) pour 0,3 mol d'acide + 0,3 mol d'alcool primaire (mol) :",
+          "answer": "0.2",
+          "tolerance": 0.01,
+          "hint": "× 2/3.",
+          "steps": [
+            "0,3 × 2/3 = 0,2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Nombre de carbones asymétriques de l'alanine CH₃–CH(NH₂)–COOH :",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "Quatre groupes différents sur le carbone α.",
+          "steps": [
+            "1."
+          ]
+        }
+      ]
+    }
+  ]
+}

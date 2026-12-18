@@ -1,0 +1,422 @@
+{
+  "slug": "bac-pc-dosages-acido-basiques-redox",
+  "locale": "fr",
+  "topicCode": "FS.CHI.DOSAGE",
+  "title": "Dosages acido-basiques et d'oxydoréduction",
+  "subject": "CHI",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Chimie des solutions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire l'équation support d'un dosage et la relation à l'équivalence",
+    "Exploiter une courbe pH = f(V) et choisir un indicateur coloré",
+    "Réaliser un dosage d'oxydoréduction (manganimétrie)"
+  ],
+  "competences": [
+    "Déterminer la concentration d'un produit courant (vinaigre, eau oxygénée)"
+  ],
+  "prerequisites": [
+    "CHI.ACIDE_BASE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.CHI.T.DOSAGE",
+    "BAC-PC.CHI.1.DOSAGE_REDOX"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'étiquette d'un vinaigre vendu au marché Mokolo indique « 6° ». Est-ce vrai ? Le **dosage** répond : on fait réagir l'espèce inconnue avec une solution de concentration connue jusqu'à les avoir mélangées dans les proportions exactes."
+    },
+    {
+      "type": "definition",
+      "term": "Dosage (titrage) et équivalence",
+      "md": "Détermination d'une concentration par une réaction **totale, rapide et unique**. À l'**équivalence**, les réactifs ont été introduits dans les proportions stœchiométriques de l'équation. La solution versée à la burette est le **titrant**."
+    },
+    {
+      "type": "formula",
+      "label": "Dosage acide fort – base forte",
+      "expr": "H₃O⁺ + HO⁻ → 2 H₂O ; à l'équivalence C_a V_a = C_b V_bE",
+      "md": "Pour un monoacide et une monobase. À 25 °C, pH_E = 7."
+    },
+    {
+      "type": "explain",
+      "title": "Acide faible dosé par base forte",
+      "md": "Équation : AH + HO⁻ → A⁻ + H₂O ; relation C_a V_a = C_b V_bE.\n\n- à l'équivalence la solution contient la base conjuguée A⁻ : **pH_E > 7** ;\n- à la **demi-équivalence** (V = V_bE/2), [AH] = [A⁻] et **pH = pKa**.\n\nPour une base faible dosée par un acide fort : pH_E < 7.",
+      "simpler": "À mi-chemin, la moitié de l'acide est devenue sa base : les deux sont à égalité."
+    },
+    {
+      "type": "method",
+      "title": "Repérer l'équivalence sur pH = f(V)",
+      "steps": [
+        "Repérer le saut de pH.",
+        "Tracer deux tangentes parallèles de part et d'autre du saut.",
+        "Tracer la parallèle équidistante : elle coupe la courbe au point E.",
+        "Lire V_E et pH_E (ou prendre le maximum de la courbe dérivée dpH/dV)."
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Choix de l'indicateur coloré",
+      "md": "La **zone de virage** de l'indicateur doit contenir pH_E.\n\n- Hélianthine : 3,1 – 4,4.\n- Bleu de bromothymol : 6,0 – 7,6.\n- Phénolphtaléine : 8,2 – 10,0."
+    },
+    {
+      "type": "explain",
+      "title": "Dosage d'oxydoréduction : manganimétrie",
+      "md": "Le permanganate MnO₄⁻ (violet) oxyde les ions Fe²⁺ en milieu acide :\n\n**MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O**.\n\nL'équivalence se repère à la **persistance d'une teinte rose** (un très léger excès de MnO₄⁻). On acidifie avec l'acide sulfurique.",
+      "simpler": "Tant qu'il reste du fer(II), la couleur violette disparaît ; quand elle reste, c'est fini."
+    },
+    {
+      "type": "formula",
+      "label": "Relation à l'équivalence (redox)",
+      "expr": "n(MnO₄⁻) versé / 1 = n(Fe²⁺) initial / 5, soit C_red V_red = 5 C_ox V_E",
+      "md": "Valable pour Fe²⁺/MnO₄⁻. Toujours relire les coefficients de l'équation."
+    },
+    {
+      "type": "example",
+      "title": "Vinaigre",
+      "statement": "On dilue 10 fois un vinaigre. 10,0 mL de la solution diluée sont dosés par de la soude à 0,100 mol/L : V_E = 10,2 mL. Calcule la concentration du vinaigre en acide éthanoïque.",
+      "steps": [
+        "C_diluée = C_b V_E / V_a = 0,100 × 10,2 / 10,0 = 0,102 mol/L.",
+        "Vinaigre : × 10 = 1,02 mol/L.",
+        "Masse par litre : 1,02 × 60 = 61,2 g/L."
+      ],
+      "result": "C = 1,02 mol/L, soit environ 6,1 g pour 100 mL : l'étiquette 6° est cohérente."
+    },
+    {
+      "type": "example",
+      "title": "Fer(II) par le permanganate",
+      "statement": "20,0 mL d'une solution de Fe²⁺ exigent 16,0 mL de KMnO₄ à 0,0200 mol/L. Calcule [Fe²⁺].",
+      "steps": [
+        "n(MnO₄⁻) = 0,0200 × 16,0 × 10⁻³ = 3,20 × 10⁻⁴ mol.",
+        "n(Fe²⁺) = 5 × 3,20 × 10⁻⁴ = 1,60 × 10⁻³ mol.",
+        "C = n/V = 1,60 × 10⁻³ / 20,0 × 10⁻³."
+      ],
+      "result": "[Fe²⁺] = 8,00 × 10⁻² mol/L."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "À l'équivalence d'un dosage acide faible – base forte, la solution est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "basique"
+          },
+          {
+            "id": "b",
+            "label": "neutre",
+            "whyWrong": "Vrai seulement pour fort-fort."
+          },
+          {
+            "id": "c",
+            "label": "acide",
+            "whyWrong": "A⁻ est une base."
+          }
+        ],
+        "answer": "a",
+        "hint": "Quelle espèce reste ?",
+        "steps": [
+          "A⁻ est basique : pH_E > 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "20,0 mL de HCl dosés par NaOH 0,10 mol/L, V_E = 15,0 mL. C_a en mol/L ?",
+        "answer": "0.075",
+        "hint": "C_a V_a = C_b V_E.",
+        "steps": [
+          "0,10 × 15 / 20 = 0,075."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "V_E = 12,0 mL. À quel volume (mL) lit-on le pKa ?",
+        "answer": "6",
+        "hint": "Demi-équivalence.",
+        "steps": [
+          "V_E/2 = 6,0 mL."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "10,0 mL de Fe²⁺ dosés par KMnO₄ 0,010 mol/L, V_E = 12,0 mL. [Fe²⁺] en mol/L ?",
+        "answer": "0.06",
+        "hint": "Facteur 5.",
+        "steps": [
+          "5 × 0,010 × 12 / 10 = 0,060."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Pour doser un acide éthanoïque par la soude, quel indicateur ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "phénolphtaléine"
+          },
+          {
+            "id": "b",
+            "label": "hélianthine",
+            "whyWrong": "Elle vire bien avant l'équivalence."
+          },
+          {
+            "id": "c",
+            "label": "aucun ne convient",
+            "whyWrong": "pH_E ≈ 8-9 est dans une zone de virage."
+          }
+        ],
+        "answer": "a",
+        "hint": "pH_E > 7.",
+        "steps": [
+          "Zone 8,2 – 10,0 contient pH_E."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : à l'équivalence, les concentrations des deux solutions de départ sont égales.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Regarde la relation.",
+        "steps": [
+          "Ce sont les quantités de matière qui sont dans les proportions stœchiométriques."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la dilution",
+      "why": "Le résultat du dosage concerne la solution diluée.",
+      "right": "Multiplier par le facteur de dilution pour revenir au produit initial."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire C_ox V_ox = C_red V_red en manganimétrie",
+      "why": "Un ion MnO₄⁻ consomme 5 ions Fe²⁺.",
+      "right": "C_red V_red = 5 C_ox V_E."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi ajouter de l'eau dans le bécher ne change pas V_E.",
+      "model": "L'équivalence dépend de la quantité de matière de l'espèce à doser. L'eau ajoutée change les concentrations dans le bécher mais pas ce nombre de moles : il faut le même volume de titrant. La courbe de pH peut en revanche être légèrement déformée.",
+      "checklist": [
+        "Quantité de matière inchangée",
+        "V_E identique",
+        "Concentrations modifiées",
+        "Pipette précise pour la prise d'essai"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Courbe de dosage",
+      "situation": "On dose 10,0 mL d'un monoacide AH par NaOH à 0,10 mol/L. V_E = 10,0 mL ; à V = 5,0 mL, pH = 4,8 ; à l'équivalence pH = 8,7.",
+      "tasks": [
+        {
+          "prompt": "L'acide est-il fort ou faible ? Justifier.",
+          "points": 1,
+          "hint": "Regarde pH_E.",
+          "answer": "Faible, car pH_E > 7."
+        },
+        {
+          "prompt": "Calculer la concentration de l'acide.",
+          "points": 2,
+          "hint": "Relation à l'équivalence.",
+          "answer": "C_a = 0,10 mol/L."
+        },
+        {
+          "prompt": "Donner le pKa du couple.",
+          "points": 1,
+          "hint": "5,0 mL = demi-équivalence.",
+          "answer": "pKa = 4,8."
+        },
+        {
+          "prompt": "Écrire l'équation de la réaction.",
+          "points": 1,
+          "hint": "AH et HO⁻.",
+          "answer": "AH + HO⁻ → A⁻ + H₂O."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Réaction de dosage : totale, rapide, unique.",
+        "Fort-fort : pH_E = 7 à 25 °C.",
+        "Faible-fort : pH_E > 7 ; pKa à la demi-équivalence.",
+        "Indicateur : zone de virage contenant pH_E.",
+        "MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O.",
+        "Ne pas oublier la dilution."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Équivalence",
+          "back": "réactifs en proportions stœchiométriques"
+        },
+        {
+          "front": "Demi-équivalence (acide faible)",
+          "back": "pH = pKa"
+        },
+        {
+          "front": "Phénolphtaléine",
+          "back": "zone de virage 8,2 – 10,0"
+        },
+        {
+          "front": "Repère de fin en manganimétrie",
+          "back": "teinte rose persistante"
+        },
+        {
+          "front": "Relation Fe²⁺ / MnO₄⁻",
+          "back": "C_red V_red = 5 C_ox V_E"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "10,0 mL de NaOH dosés par HCl 0,20 mol/L, V_E = 8,0 mL. C_b en mol/L ?",
+          "answer": "0.16",
+          "hint": "C_a V_E = C_b V_b.",
+          "steps": [
+            "0,20 × 8/10 = 0,16."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "pH_E d'un dosage acide fort – base forte à 25 °C ?",
+          "answer": "7",
+          "hint": "Seuls spectateurs et eau.",
+          "steps": [
+            "pH = 7."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Une base faible dosée par un acide fort a un pH_E :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "inférieur à 7"
+            },
+            {
+              "id": "b",
+              "label": "égal à 7",
+              "whyWrong": "L'acide conjugué reste."
+            },
+            {
+              "id": "c",
+              "label": "supérieur à 7",
+              "whyWrong": "L'espèce formée est acide."
+            }
+          ],
+          "answer": "a",
+          "hint": "Quelle espèce se forme ?",
+          "steps": [
+            "L'acide conjugué BH⁺."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "n(MnO₄⁻) versé = 2,0 × 10⁻⁴ mol. n(Fe²⁺) = ? × 10⁻³ mol",
+          "answer": "1",
+          "hint": "× 5.",
+          "steps": [
+            "5 × 2,0 × 10⁻⁴ = 1,0 × 10⁻³."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la burette contient la solution titrante.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Définition.",
+          "steps": [
+            "Le titrant est versé à la burette."
+          ]
+        }
+      ]
+    }
+  ]
+}

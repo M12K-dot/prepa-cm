@@ -1,0 +1,435 @@
+{
+  "slug": "bepc-sci-vitesse-mouvement",
+  "locale": "fr",
+  "topicCode": "PHY.FORCES_MVT",
+  "title": "Mouvement et vitesse moyenne",
+  "subject": "PHY",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Mécanique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Décrire un mouvement par sa trajectoire et sa vitesse",
+    "Calculer une vitesse moyenne avec v = d / t",
+    "Convertir km/h et m/s"
+  ],
+  "competences": [
+    "Calculer une distance, une durée ou une vitesse et vérifier l'unité"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.MEC.2"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un bus quitte Yaoundé à 7 h et arrive à Douala en milieu de matinée. Un passager demande : « On roule vite ? » Pour répondre, il faut deux mesures : la **distance** parcourue et la **durée** du trajet."
+    },
+    {
+      "type": "definition",
+      "term": "Mouvement et trajectoire",
+      "md": "Un objet est **en mouvement** si sa position change au cours du temps **par rapport à un référentiel** (un objet de référence, comme la route). La **trajectoire** est la ligne formée par les positions successives : **rectiligne**, **circulaire** ou **courbe**."
+    },
+    {
+      "type": "explain",
+      "title": "Le mouvement dépend du référentiel",
+      "md": "Un voyageur assis dans le bus est **immobile** par rapport au bus mais **en mouvement** par rapport à la route. Il faut donc toujours préciser « par rapport à quoi ».\n\nLe mouvement est **uniforme** si la vitesse reste constante, **accéléré** si elle augmente, **ralenti** si elle diminue.",
+      "simpler": "On ne dit jamais « il bouge » sans dire par rapport à quoi."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse moyenne",
+      "expr": "v = d / t    donc    d = v × t    et    t = d / v",
+      "md": "d en mètres (m) ou kilomètres (km), t en secondes (s) ou heures (h), v en m/s ou km/h. Les unités doivent être cohérentes : km avec h, m avec s."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Convertir km/h et m/s",
+      "md": "Pour passer de **km/h à m/s**, on **divise par 3,6**. Pour passer de **m/s à km/h**, on **multiplie par 3,6**. Exemple : 36 km/h = 10 m/s."
+    },
+    {
+      "type": "lab",
+      "title": "Vitesse moyenne et conversion en m/s",
+      "md": "v = d / t ; pour passer de km/h à m/s, on divise par 3,6. Les valeurs par défaut sont celles de l'exemple du bus (280 km en 4 h).",
+      "params": [
+        {
+          "name": "d",
+          "label": "Distance parcourue d",
+          "unit": "km",
+          "min": 10,
+          "max": 500,
+          "step": 10,
+          "value": 280
+        },
+        {
+          "name": "t",
+          "label": "Durée t",
+          "unit": "h",
+          "min": 0.5,
+          "max": 10,
+          "step": 0.5,
+          "value": 4
+        }
+      ],
+      "plot": {
+        "xMin": 0.5,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 300,
+        "xLabel": "durée (h)",
+        "yLabel": "vitesse (km/h)",
+        "curves": [
+          {
+            "expr": "d/x",
+            "label": "v = d / t"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Vitesse moyenne",
+          "expr": "d/t",
+          "unit": "km/h",
+          "digits": 1
+        },
+        {
+          "label": "Vitesse en m/s",
+          "expr": "d/t/3.6",
+          "unit": "m/s",
+          "digits": 1
+        }
+      ],
+      "caption": "Pour la même distance, une durée plus longue donne une vitesse plus petite."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse moyenne et vitesse à chaque instant",
+      "md": "Un bus qui roule de Yaoundé à Douala accélère, ralentit, s'arrête aux péages. Sa **vitesse moyenne** est la vitesse constante qu'il aurait eue pour faire le même trajet dans le même temps : **distance totale ÷ durée totale**. Le **compteur de vitesse** indique, lui, la vitesse à l'instant considéré.\n\nPour calculer une vitesse moyenne, on divise toujours par la durée **totale**, arrêts compris.",
+      "simpler": "La vitesse moyenne, c'est la vitesse « lissée » sur tout le trajet."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice de vitesse",
+      "steps": [
+        "Relever v, d ou t, avec leurs unités.",
+        "Convertir pour que les unités soient cohérentes (min en h : ÷ 60).",
+        "Choisir la relation : v = d / t, d = v × t ou t = d / v.",
+        "Calculer.",
+        "Donner le résultat avec l'unité et vérifier qu'il est plausible."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Calculer une vitesse moyenne",
+      "statement": "Un bus parcourt 280 km en 4 h. Calcule sa vitesse moyenne.",
+      "steps": [
+        "v = d / t = 280 / 4.",
+        "v = 70 km/h."
+      ],
+      "result": "La vitesse moyenne est de 70 km/h."
+    },
+    {
+      "type": "example",
+      "title": "Calculer une durée",
+      "statement": "Une moto roule à 60 km/h. Combien de temps met-elle pour 150 km ?",
+      "steps": [
+        "t = d / v = 150 / 60.",
+        "t = 2,5 h, soit 2 h 30 min."
+      ],
+      "result": "Elle met 2 h 30 min."
+    },
+    {
+      "type": "example",
+      "title": "Convertir une vitesse",
+      "statement": "Un cycliste roule à 54 km/h. Exprime sa vitesse en m/s.",
+      "steps": [
+        "54 / 3,6 = 15."
+      ],
+      "result": "54 km/h = 15 m/s.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer 150 / 60 avec d en km et t = 90 min.",
+      "why": "On mélange des heures et des minutes : 150 / 90 ne donne pas des km/h.",
+      "right": "Convertir 90 min = 1,5 h, puis 150 / 1,5 = 100 km/h."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire qu'une vitesse moyenne est la vitesse à chaque instant.",
+      "why": "La vitesse moyenne est un rapport entre la distance totale et la durée totale ; le véhicule a pu s'arrêter ou accélérer.",
+      "right": "v = d / t donne la vitesse moyenne sur tout le trajet."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une vitesse de 72 km/h n'est pas « 72 m/s ».",
+      "model": "Les unités sont différentes : 72 km/h signifie 72 000 m en 3 600 s, soit **20 m/s**. Le facteur de conversion est 3,6. Dire 72 m/s serait 3,6 fois trop rapide.",
+      "checklist": [
+        "J'ai parlé de l'unité",
+        "J'ai cité le facteur 3,6",
+        "J'ai donné la valeur en m/s"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le voyage de Mme Tabi",
+      "situation": "Mme Tabi voyage de Bafoussam à Douala, soit environ **210 km**. Le bus part à **8 h** et arrive à **11 h**. Un taxi-brousse, qui roule à **70 km/h** en moyenne, ferait le même trajet.",
+      "tasks": [
+        {
+          "prompt": "Calcule la durée du voyage en bus, puis sa vitesse moyenne.",
+          "points": 2,
+          "answer": "t = 11 h − 8 h = 3 h ; v = 210 / 3 = **70 km/h**."
+        },
+        {
+          "prompt": "Exprime cette vitesse en m/s (arrondie au dixième).",
+          "points": 2,
+          "answer": "70 / 3,6 ≈ **19,4 m/s**."
+        },
+        {
+          "prompt": "Un camion roule à 50 km/h sur le même trajet. Combien de temps met-il ?",
+          "points": 2,
+          "hint": "t = d / v.",
+          "answer": "t = 210 / 50 = 4,2 h, soit **4 h 12 min**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un passager assis dans un bus qui roule est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "immobile par rapport au bus et en mouvement par rapport à la route"
+          },
+          {
+            "id": "b",
+            "label": "immobile par rapport à tout",
+            "whyWrong": "Tout dépend du référentiel."
+          },
+          {
+            "id": "c",
+            "label": "en mouvement par rapport au bus",
+            "whyWrong": "Il ne change pas de place dans le bus."
+          }
+        ],
+        "answer": "a",
+        "hint": "Précise toujours le référentiel.",
+        "steps": [
+          "Le mouvement est relatif au référentiel."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un véhicule parcourt 180 km en 3 h. Quelle est sa vitesse moyenne en km/h ?",
+        "answer": "60",
+        "hint": "v = d / t.",
+        "steps": [
+          "180 / 3 = 60 km/h."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convertis 36 km/h en m/s.",
+        "answer": "10",
+        "hint": "Divise par 3,6.",
+        "steps": [
+          "36 / 3,6 = 10 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un coureur court à 5 m/s pendant 12 minutes. Quelle distance parcourt-il, en mètres ?",
+        "answer": "3600",
+        "hint": "Convertis 12 min en secondes.",
+        "steps": [
+          "12 min = 720 s.",
+          "d = 5 × 720 = 3 600 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : pour passer de m/s à km/h, on multiplie par 3,6.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "1 m/s = 3,6 km/h.",
+        "steps": [
+          "Oui : 10 m/s = 36 km/h."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un mouvement se décrit par rapport à un référentiel.",
+        "La trajectoire peut être rectiligne, circulaire ou courbe.",
+        "v = d / t ; d = v × t ; t = d / v.",
+        "km/h ÷ 3,6 = m/s ; m/s × 3,6 = km/h.",
+        "Toujours rendre les unités cohérentes avant de calculer."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule de la vitesse moyenne ?",
+          "back": "v = d / t."
+        },
+        {
+          "front": "Convertir km/h en m/s ?",
+          "back": "Diviser par 3,6."
+        },
+        {
+          "front": "Convertir m/s en km/h ?",
+          "back": "Multiplier par 3,6."
+        },
+        {
+          "front": "Durée connaissant d et v ?",
+          "back": "t = d / v."
+        },
+        {
+          "front": "Qu'est-ce que la trajectoire ?",
+          "back": "La ligne des positions successives de l'objet."
+        },
+        {
+          "front": "Mouvement uniforme ?",
+          "back": "Mouvement à vitesse constante."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Distance, en km, parcourue à 80 km/h pendant 2 h ?",
+          "answer": "160",
+          "hint": "d = v × t.",
+          "steps": [
+            "80 × 2 = 160 km."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convertis 20 m/s en km/h.",
+          "answer": "72",
+          "hint": "Multiplie par 3,6.",
+          "steps": [
+            "20 × 3,6 = 72 km/h."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un train parcourt 90 km en 45 min. Quelle est sa vitesse moyenne en km/h ?",
+          "answer": "120",
+          "hint": "45 min = 0,75 h.",
+          "steps": [
+            "90 / 0,75 = 120 km/h."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un mouvement est uniforme lorsque :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la vitesse est constante"
+            },
+            {
+              "id": "b",
+              "label": "la trajectoire est un cercle",
+              "whyWrong": "La forme de la trajectoire ne décide pas de l'uniformité."
+            },
+            {
+              "id": "c",
+              "label": "l'objet s'arrête",
+              "whyWrong": "C'est le repos."
+            }
+          ],
+          "answer": "a",
+          "hint": "Constante.",
+          "steps": [
+            "Vitesse constante."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : on peut mélanger km et secondes dans v = d / t sans conversion.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Cohérence des unités.",
+          "steps": [
+            "Il faut des unités cohérentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

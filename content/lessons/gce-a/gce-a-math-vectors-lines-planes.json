@@ -1,0 +1,395 @@
+{
+  "slug": "gce-a-math-vectors-lines-planes",
+  "locale": "en",
+  "topicCode": "GA.MATH.VECTORS_3D",
+  "title": "Vectors, lines and planes in space",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Pure Mathematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate magnitudes, scalar products and angles in three dimensions",
+    "Write vector equations of lines and Cartesian equations of planes",
+    "Find intersections and perpendicular distances"
+  ],
+  "competences": [
+    "Choose direction and normal vectors",
+    "Check that a point satisfies an equation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PURE.6"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "An engineer fixing a cable from a mast to a sloping roof needs lengths and angles in **three dimensions**. Vectors turn this geometry into short calculations. Vectors are written here as (x, y, z)."
+    },
+    {
+      "type": "explain",
+      "title": "Lines",
+      "md": "A line through the point a with direction d is r = a + λd. Each value of the parameter λ gives one point. Two lines in space may intersect, be parallel, or be **skew** (neither).",
+      "simpler": "Start at one point and walk any distance along one direction."
+    },
+    {
+      "type": "explain",
+      "title": "Planes",
+      "md": "A plane is fixed by a point and a **normal** vector n perpendicular to it: r·n = d. With n = (a, b, c) this is ax + by + cz = d.",
+      "simpler": "The numbers in front of x, y, z point straight out of the plane."
+    },
+    {
+      "type": "definition",
+      "term": "Scalar product",
+      "md": "a·b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Perpendicular and parallel",
+      "md": "Non-zero vectors are perpendicular if a·b = 0, and parallel if one is a scalar multiple of the other."
+    },
+    {
+      "type": "formula",
+      "label": "Magnitude",
+      "expr": "|a| = √(a₁² + a₂² + a₃²)"
+    },
+    {
+      "type": "formula",
+      "label": "Angle between two vectors",
+      "expr": "cos θ = a·b / (|a||b|)"
+    },
+    {
+      "type": "formula",
+      "label": "Distance from (x₀, y₀, z₀) to ax + by + cz = d",
+      "expr": "|ax₀ + by₀ + cz₀ − d| / √(a² + b² + c²)"
+    },
+    {
+      "type": "formula",
+      "label": "Angle between a line and a plane",
+      "expr": "sin φ = |d·n| / (|d||n|)"
+    },
+    {
+      "type": "method",
+      "title": "Line meets plane",
+      "steps": [
+        "Write the coordinates of a general point of the line in terms of λ.",
+        "Substitute them into the equation of the plane.",
+        "Solve for λ.",
+        "Substitute λ back to get the point, and verify it in the plane equation."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Angle between vectors",
+      "statement": "Find the angle between a = (1, 2, 2) and b = (2, −1, 2).",
+      "steps": [
+        "a·b = 2 − 2 + 4 = 4.",
+        "|a| = 3 and |b| = 3.",
+        "cos θ = 4/9."
+      ],
+      "result": "θ ≈ 63.6°"
+    },
+    {
+      "type": "example",
+      "title": "Intersection",
+      "statement": "Find where r = (1, 0, 2) + λ(1, 1, −1) meets 2x + y + z = 9.",
+      "steps": [
+        "Point: (1 + λ, λ, 2 − λ).",
+        "2 + 2λ + λ + 2 − λ = 9.",
+        "4 + 2λ = 9, so λ = 2.5."
+      ],
+      "result": "(3.5, 2.5, −0.5)"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Two non-zero vectors are perpendicular when:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a·b = 0"
+          },
+          {
+            "id": "b",
+            "label": "a·b = 1",
+            "whyWrong": "A scalar product of 1 says nothing special."
+          },
+          {
+            "id": "c",
+            "label": "|a| = |b|",
+            "whyWrong": "Equal lengths do not fix the angle."
+          }
+        ],
+        "answer": "a",
+        "hint": "cos 90° = ?",
+        "steps": [
+          "cos 90° = 0 so a·b = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "A normal vector to the plane 3x − y + 2z = 5 is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "(3, −1, 2)"
+          },
+          {
+            "id": "b",
+            "label": "(3, −1, 5)",
+            "whyWrong": "The constant 5 is not a component."
+          },
+          {
+            "id": "c",
+            "label": "(1, 3, 0)",
+            "whyWrong": "This is parallel to the plane, not normal."
+          }
+        ],
+        "answer": "a",
+        "hint": "Read the coefficients.",
+        "steps": [
+          "(3, −1, 2)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the magnitude of (2, 3, 6).",
+        "answer": "7",
+        "hint": "Square, add, square-root.",
+        "steps": [
+          "√49 = 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "(3, 1, −2) is perpendicular to (1, 4, k). Find k.",
+        "answer": "3.5",
+        "hint": "Scalar product zero.",
+        "steps": [
+          "3 + 4 − 2k = 0, k = 3.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the distance from (1, 1, 1) to the plane 2x + 2y + z = 11.",
+        "answer": "2",
+        "hint": "Use the distance formula.",
+        "steps": [
+          "|5 − 11|/3 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Find the angle in degrees between a line with direction (1, 0, 1) and the plane z = 0.",
+        "answer": "45",
+        "hint": "Use sine, with n = (0, 0, 1).",
+        "steps": [
+          "sin φ = 1/√2, φ = 45°."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using cos for the angle between a line and a plane.",
+      "why": "d·n/(|d||n|) gives the cosine of the angle with the normal; the angle with the plane is its complement.",
+      "right": "sin φ = |d·n| / (|d||n|)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain what it means for two lines to be skew and how you would test it.",
+      "model": "Skew lines are not parallel and do not meet. Check that the directions are not multiples; then equate the coordinates, solve two equations for the two parameters and show the third equation fails.",
+      "checklist": [
+        "I checked the directions",
+        "I used two different parameters",
+        "I tested the third equation"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A sloping face",
+      "situation": "A plane passes through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3). O is the origin.",
+      "tasks": [
+        {
+          "prompt": "Show that the plane is 6x + 3y + 2z = 6.",
+          "points": 2,
+          "hint": "Substitute each point.",
+          "answer": "A gives 6 = 6, B gives 3×2 = 6, C gives 2×3 = 6; three non-collinear points fix the plane."
+        },
+        {
+          "prompt": "Find the distance from O to the plane.",
+          "points": 2,
+          "hint": "|n| = 7.",
+          "answer": "6/√49 = 6/7."
+        },
+        {
+          "prompt": "Find the foot of the perpendicular from O.",
+          "points": 3,
+          "hint": "Move from O along the normal.",
+          "answer": "t(6, 3, 2) with 49t = 6: (36/49, 18/49, 12/49)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Equation of a line",
+          "back": "r = a + λd"
+        },
+        {
+          "front": "Equation of a plane",
+          "back": "r·n = d"
+        },
+        {
+          "front": "a·b",
+          "back": "a₁b₁ + a₂b₂ + a₃b₃ = |a||b|cos θ"
+        },
+        {
+          "front": "Skew lines",
+          "back": "Not parallel and not intersecting"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Dot product gives angles and perpendicularity.",
+        "Line: point plus direction.",
+        "Plane: point plus normal.",
+        "Substitute the line into the plane to intersect.",
+        "Distance formula uses the normal length."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the distance between (1, 2, 3) and (4, 6, 3).",
+          "answer": "5",
+          "hint": "Magnitude of the difference.",
+          "steps": [
+            "√(9 + 16) = 5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Lines with directions (1, 2, −1) and (−2, −4, 2) are:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "perpendicular",
+              "whyWrong": "Their scalar product is −12, not 0."
+            },
+            {
+              "id": "b",
+              "label": "parallel or the same line"
+            },
+            {
+              "id": "c",
+              "label": "certainly skew",
+              "whyWrong": "Skew lines cannot have parallel directions."
+            }
+          ],
+          "answer": "b",
+          "hint": "Is one direction a multiple of the other?",
+          "steps": [
+            "The second is −2 times the first."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in three dimensions, two non-parallel lines must intersect.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Think of a bridge over a road.",
+          "steps": [
+            "They may be skew."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "On r = (2, 1, 0) + λ(1, −1, 3), find the x-coordinate of the point where z = 6.",
+          "answer": "4",
+          "hint": "Find λ from z.",
+          "steps": [
+            "3λ = 6, λ = 2, x = 4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Find the acute angle in degrees between the planes x + y = 1 and y + z = 1.",
+          "answer": "60",
+          "hint": "Use the normals.",
+          "steps": [
+            "cos θ = 1/(√2·√2) = 0.5."
+          ]
+        }
+      ]
+    }
+  ]
+}

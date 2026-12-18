@@ -1,0 +1,407 @@
+{
+  "slug": "gce-o-chem-redox-electrolysis",
+  "locale": "en",
+  "topicCode": "GO.CHEM.REDOX",
+  "title": "Redox, electrolysis and the halogens",
+  "subject": "CHI",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Redox and electrolysis",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define oxidation and reduction in terms of electron transfer and oxidation number",
+    "Predict the products at each electrode in electrolysis",
+    "Use Q = It and the Faraday constant for simple calculations",
+    "Describe the properties and displacement reactions of the halogens"
+  ],
+  "competences": [
+    "Identify the oxidising and reducing agent in a reaction",
+    "Write half-equations for electrode reactions"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.CHEM.RED.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Rust on a roof in Douala, the charging of a battery and the shiny copper plating on a jewellery piece all involve the same idea: **electrons moving from one species to another**. Chemists call these reactions redox reactions."
+    },
+    {
+      "type": "definition",
+      "term": "Oxidation and reduction",
+      "md": "**Oxidation** is loss of electrons (or an increase in oxidation number). **Reduction** is gain of electrons (or a decrease in oxidation number). Remember **OIL RIG**: Oxidation Is Loss, Reduction Is Gain. Both happen together, so the reaction is called **redox**."
+    },
+    {
+      "type": "explain",
+      "title": "Oxidation numbers",
+      "md": "Rules: an uncombined element is 0; a simple ion has its charge (Na⁺ = +1); oxygen is usually −2 and hydrogen +1; the numbers in a neutral compound add up to 0. For example in Fe₂O₃: 2x + 3(−2) = 0, so iron is +3. An **oxidising agent** is reduced (it takes electrons); a **reducing agent** is oxidised (it gives electrons).",
+      "simpler": "The agent is named for what it does to the other substance."
+    },
+    {
+      "type": "explain",
+      "title": "Electrolysis",
+      "md": "Electrolysis is the decomposition of a molten or dissolved ionic compound by electricity. Positive ions (cations) move to the **cathode** (negative electrode) and are **reduced**. Negative ions (anions) move to the **anode** (positive electrode) and are **oxidised**. In molten lead(II) bromide: cathode Pb²⁺ + 2e⁻ → Pb; anode 2Br⁻ → Br₂ + 2e⁻. In concentrated brine, hydrogen forms at the cathode, chlorine at the anode and NaOH is left in solution.",
+      "simpler": "Cathode: cations are reduced. Anode: anions are oxidised."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Quantity of electricity",
+      "md": "**Q = I × t** (charge in coulombs = current in amperes × time in seconds). One mole of electrons carries about **96 500 C** (the Faraday constant). Ions of charge n⁺ need n moles of electrons per mole of metal."
+    },
+    {
+      "type": "explain",
+      "title": "The halogens",
+      "md": "Group 7: fluorine (pale yellow gas), chlorine (greenish-yellow gas), bromine (red-brown liquid), iodine (grey-black solid). Reactivity **decreases down the group**. A more reactive halogen displaces a less reactive one from its salt: Cl₂ + 2KBr → 2KCl + Br₂. Halogens are oxidising agents; they gain one electron to form halide ions.",
+      "simpler": "Chlorine beats bromine, bromine beats iodine."
+    },
+    {
+      "type": "method",
+      "title": "Predicting electrolysis products",
+      "steps": [
+        "List the ions present (include H⁺ and OH⁻ from water if in solution).",
+        "Cations go to the cathode; anions go to the anode.",
+        "At the cathode, the less reactive element is discharged (H₂ if the metal is above hydrogen).",
+        "At the anode, halide ions are discharged in preference to OH⁻ when concentrated; otherwise oxygen forms.",
+        "Write the half-equations and check that the electrons balance."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Oxidation number",
+      "statement": "Find the oxidation number of manganese in KMnO₄.",
+      "steps": [
+        "K is +1 and four O atoms contribute −8.",
+        "1 + x − 8 = 0.",
+        "x = +7."
+      ],
+      "result": "Mn is +7."
+    },
+    {
+      "type": "example",
+      "title": "Redox in a reaction",
+      "statement": "In Zn + CuSO₄ → ZnSO₄ + Cu, identify what is oxidised and what is the oxidising agent.",
+      "steps": [
+        "Zn goes from 0 to +2: it loses electrons, so it is oxidised.",
+        "Cu²⁺ goes from +2 to 0: it is reduced, so Cu²⁺ is the oxidising agent."
+      ],
+      "result": "Zinc is oxidised; Cu²⁺ is the oxidising agent."
+    },
+    {
+      "type": "example",
+      "title": "Faraday calculation",
+      "statement": "How much copper is deposited by 9 650 C? (Cu = 63.5)",
+      "steps": [
+        "Moles of electrons = 9 650 ÷ 96 500 = 0.10.",
+        "Cu²⁺ + 2e⁻ → Cu, so moles Cu = 0.05.",
+        "Mass = 0.05 × 63.5 = 3.175 g."
+      ],
+      "result": "3.175 g of copper."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: oxidation is the gain of electrons.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "OIL RIG.",
+        "steps": [
+          "Oxidation is loss: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "At which electrode does reduction take place in electrolysis?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Cathode"
+          },
+          {
+            "id": "b",
+            "label": "Anode",
+            "whyWrong": "Oxidation occurs at the anode."
+          },
+          {
+            "id": "c",
+            "label": "Salt bridge",
+            "whyWrong": "That is not an electrode."
+          }
+        ],
+        "answer": "a",
+        "hint": "Negative electrode.",
+        "steps": [
+          "Cations gain electrons at the cathode."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the oxidation number of chromium in K₂Cr₂O₇.",
+        "answer": "6",
+        "hint": "2(+1) + 2x + 7(−2) = 0.",
+        "steps": [
+          "2 + 2x − 14 = 0.",
+          "x = +6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A current of 2 A flows for 10 minutes. Find the charge in coulombs.",
+        "answer": "1200",
+        "hint": "Convert minutes to seconds.",
+        "steps": [
+          "t = 600 s.",
+          "Q = 2 × 600 = 1 200 C."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Anode is always the negative electrode.",
+      "why": "In electrolysis the anode is positive (it attracts anions). Do not confuse it with a cell that generates electricity.",
+      "right": "Electrolysis: anode positive, cathode negative."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chlorine can displace fluoride from sodium fluoride.",
+      "why": "Fluorine is more reactive than chlorine, so it is chlorine that is displaced by fluorine, not the other way round.",
+      "right": "A halogen displaces only the halides below it in the group."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many moles of electrons are needed to deposit 1 mole of aluminium (Al³⁺)?",
+        "answer": "3",
+        "hint": "Charge on the ion.",
+        "steps": [
+          "Al³⁺ + 3e⁻ → Al."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Find the mass of silver (Ag = 108) deposited by 0.5 A for 1930 s (F = 96 500 C/mol).",
+        "answer": "1.08",
+        "hint": "Q first.",
+        "steps": [
+          "Q = 0.5 × 1930 = 965 C.",
+          "Moles e⁻ = 965 ÷ 96 500 = 0.01.",
+          "Ag⁺ + e⁻ → Ag: 0.01 mol × 108 = 1.08 g."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why oxidation and reduction always happen together.",
+      "model": "Electrons do not exist alone in a reaction. When one substance loses electrons (oxidation), another substance must accept them (reduction). So the electrons lost by the reducing agent equal the electrons gained by the oxidising agent.",
+      "checklist": [
+        "Electrons are transferred",
+        "One loses and one gains",
+        "Totals are equal"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Electrolysis of molten lead(II) bromide",
+      "situation": "Molten PbBr₂ is electrolysed with inert electrodes.",
+      "tasks": [
+        {
+          "prompt": "(a) Name the product at the cathode and write the half-equation.",
+          "answer": "**Lead**: Pb²⁺ + 2e⁻ → Pb."
+        },
+        {
+          "prompt": "(b) Name the product at the anode and write the half-equation.",
+          "answer": "**Bromine**: 2Br⁻ → Br₂ + 2e⁻."
+        },
+        {
+          "prompt": "(c) State which ion is oxidised.",
+          "answer": "The **bromide ion**, since it loses electrons."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "OIL RIG: oxidation is loss of electrons, reduction is gain.",
+        "Oxidation number rises on oxidation and falls on reduction.",
+        "Electrolysis: cations to the cathode (reduced), anions to the anode (oxidised).",
+        "Q = It; one mole of electrons is about 96 500 C.",
+        "Halogens: reactivity falls down group 7; a more reactive halogen displaces a less reactive one.",
+        "Halogens are oxidising agents."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "OIL RIG",
+          "back": "Oxidation Is Loss, Reduction Is Gain (of electrons)"
+        },
+        {
+          "front": "Cathode in electrolysis",
+          "back": "Negative; reduction"
+        },
+        {
+          "front": "Anode in electrolysis",
+          "back": "Positive; oxidation"
+        },
+        {
+          "front": "Q formula",
+          "back": "Q = I × t"
+        },
+        {
+          "front": "Faraday constant",
+          "back": "About 96 500 C per mole of electrons"
+        },
+        {
+          "front": "Colour of bromine",
+          "back": "Red-brown liquid"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "In Cl₂ + 2KBr → 2KCl + Br₂, the substance reduced is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "chlorine"
+            },
+            {
+              "id": "b",
+              "label": "bromide ion",
+              "whyWrong": "It is oxidised."
+            },
+            {
+              "id": "c",
+              "label": "potassium",
+              "whyWrong": "Unchanged."
+            }
+          ],
+          "answer": "a",
+          "hint": "Cl goes 0 to −1.",
+          "steps": [
+            "Cl₂ gains electrons."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the oxidation number of sulfur in H₂SO₄.",
+          "answer": "6",
+          "hint": "2(+1) + x + 4(−2) = 0.",
+          "steps": [
+            "x = +6."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The colour of iodine at room temperature is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "greenish-yellow gas",
+              "whyWrong": "That is chlorine."
+            },
+            {
+              "id": "b",
+              "label": "red-brown liquid",
+              "whyWrong": "That is bromine."
+            },
+            {
+              "id": "c",
+              "label": "grey-black solid"
+            }
+          ],
+          "answer": "c",
+          "hint": "Solid at the bottom of the group.",
+          "steps": [
+            "Iodine is a grey-black solid."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the charge in coulombs when 0.5 A flows for 2 hours.",
+          "answer": "3600",
+          "hint": "t = 7 200 s.",
+          "steps": [
+            "0.5 × 7 200 = 3 600 C."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Find the mass of copper (Cu = 63.5) deposited by 19 300 C.",
+          "answer": "6.35",
+          "hint": "Mol e⁻ first.",
+          "steps": [
+            "19 300 ÷ 96 500 = 0.2 mol e⁻.",
+            "0.1 mol Cu = 6.35 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

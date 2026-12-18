@@ -1,0 +1,498 @@
+{
+  "slug": "concours-sci-stoechiometrie",
+  "locale": "fr",
+  "topicCode": "CS.CHI.STOECHIO",
+  "title": "Stœchiométrie et concentrations : réactif limitant, rendement, solutions commerciales",
+  "subject": "CHI",
+  "exams": [
+    "FMSB",
+    "ENS_SCIENCES",
+    "ENSTP",
+    "ENSAI",
+    "ENSET"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Chimie générale",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Identifier le réactif limitant et faire un bilan de matière en une ligne",
+    "Calculer un rendement et une masse de produit à partir de quantités industrielles",
+    "Passer d'un pourcentage massique et d'une densité à une concentration molaire"
+  ],
+  "competences": [
+    "Enchaîner m → n → n(produit) → m sans écrire de tableau d'avancement complet",
+    "Préparer une solution par dissolution ou par dilution d'une solution commerciale"
+  ],
+  "prerequisites": [
+    "CHI.MOLE"
+  ],
+  "syllabusRefs": [
+    "CONC-SCI.CHI.STOECHIO"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une bouteille de gaz domestique de 12,5 kg, comme celles qu'on achète dans les stations de Douala, contient principalement du butane. Combien de dioxyde de carbone sa combustion rejette-t-elle ? Cette question est un **bilan stœchiométrique**, l'exercice de base des concours de médecine et d'ingénieurs.\n\nAu concours, il faut aller vite : pas de tableau d'avancement détaillé quand une proportion suffit. Cette leçon te donne une chaîne de calcul unique et les pièges classiques, dont le passage d'une solution commerciale à une concentration."
+    },
+    {
+      "type": "explain",
+      "title": "La chaîne de calcul m → n → n → m",
+      "md": "Tout bilan suit le même chemin :\n\n1. convertir les données en **quantités de matière** : n = m / M, n = V / V_m (gaz), n = C × V (solution) ;\n2. utiliser les **coefficients stœchiométriques** de l'équation équilibrée : pour a A + b B → c C, on a n(C) formé = (c / a) × n(A) consommé ;\n3. reconvertir en masse, volume ou concentration.\n\nLe **réactif limitant** est celui pour lequel le rapport n_i / ν_i (quantité initiale divisée par son coefficient) est le plus petit. C'est lui qui fixe la quantité de produit.",
+      "simpler": "Une recette demande 2 œufs pour 1 tasse de farine. Avec 6 œufs et 2 tasses, tu fais 2 gâteaux : la farine limite. En chimie, on compare de la même façon chaque quantité divisée par son coefficient.",
+      "more": "Le volume molaire d'un gaz dépend de la température et de la pression : 22,4 L/mol à 0 °C sous 1 atm, 22,7 L/mol à 0 °C sous 1 bar, et environ 24 L/mol vers 20 °C. Utilise toujours la valeur donnée par l'énoncé."
+    },
+    {
+      "type": "lab",
+      "title": "De la masse à la concentration",
+      "md": "n = m/M donne les moles ; c = n/V donne la concentration. Le labo enchaîne les deux.",
+      "params": [
+        {
+          "name": "m",
+          "label": "masse m (g)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "value": 10
+        },
+        {
+          "name": "M",
+          "label": "masse molaire M (g/mol)",
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "value": 40
+        },
+        {
+          "name": "V",
+          "label": "volume V (L)",
+          "min": 0.1,
+          "max": 5,
+          "step": 0.1,
+          "value": 1
+        }
+      ],
+      "outputs": [
+        {
+          "label": "n = m/M",
+          "expr": "m/M",
+          "unit": "mol",
+          "digits": 3
+        },
+        {
+          "label": "c = n/V",
+          "expr": "m/(M*V)",
+          "unit": "mol/L",
+          "digits": 3
+        }
+      ],
+      "caption": "Diviser par un plus grand volume dilue la solution (c baisse)."
+    },
+    {
+      "type": "definition",
+      "term": "Rendement",
+      "md": "Rapport entre la quantité de produit réellement obtenue et la quantité maximale (théorique) que l'on obtiendrait si la réaction du réactif limitant était totale : r = n_obtenu / n_théorique, souvent exprimé en %."
+    },
+    {
+      "type": "explain",
+      "title": "Solutions : dilution et solutions commerciales",
+      "md": "**Concentrations.** Concentration molaire C = n / V (mol/L) ; concentration massique C_m = m / V (g/L) ; lien : C_m = C × M.\n\n**Dilution.** La quantité de soluté se conserve : C₁ V₁ = C₂ V₂.\n\n**Solution commerciale.** L'étiquette donne le pourcentage massique P (en %) et la densité d. Un litre de solution pèse 1 000 d grammes, dont la fraction P/100 est du soluté. D'où :\n\n- C = 1 000 × d × (P / 100) / M = 10 × d × P / M (P en %, M en g/mol)",
+      "simpler": "Pèse un litre de solution (1 000 × d grammes), prends le pourcentage de soluté, et convertis cette masse en moles."
+    },
+    {
+      "type": "formula",
+      "label": "Concentration d'une solution commerciale",
+      "expr": "C = 10 × d × P / M",
+      "md": "P en pourcentage massique, d densité (sans unité), M en g/mol, C en mol/L."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Conservation de la matière",
+      "md": "Au cours d'une réaction chimique, les éléments et les charges se conservent. Une équation doit donc être **équilibrée** avant tout calcul : les coefficients stœchiométriques expriment les proportions en quantités de matière, pas en masses."
+    },
+    {
+      "type": "method",
+      "title": "Bilan de matière express",
+      "steps": [
+        "Équilibre l'équation (vérifie chaque élément).",
+        "Convertis toutes les données en moles.",
+        "Divise chaque quantité de réactif par son coefficient : le plus petit rapport désigne le réactif limitant.",
+        "Applique les proportions stœchiométriques à partir du limitant.",
+        "Multiplie par le rendement s'il est donné, puis reconvertis dans l'unité demandée."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Le CO₂ d'une bouteille de gaz",
+      "statement": "On brûle complètement 12,5 kg de butane C₄H₁₀ (M = 58 g/mol). Quelle masse de CO₂ (M = 44 g/mol) est rejetée ?",
+      "steps": [
+        "Équation : 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.",
+        "n(butane) = 12 500 / 58 ≈ 215,5 mol.",
+        "n(CO₂) = (8/2) × 215,5 ≈ 862 mol.",
+        "m(CO₂) = 862 × 44 ≈ 37 900 g."
+      ],
+      "result": "Environ 37,9 kg de CO₂, soit trois fois la masse de gaz brûlé."
+    },
+    {
+      "type": "example",
+      "title": "Réactif limitant",
+      "statement": "On chauffe 5,6 g de fer (M = 56 g/mol) avec 4,0 g de soufre (M = 32 g/mol). Réaction : Fe + S → FeS. Quelle masse de FeS (M = 88 g/mol) obtient-on au maximum ?",
+      "steps": [
+        "n(Fe) = 5,6 / 56 = 0,10 mol ; n(S) = 4,0 / 32 = 0,125 mol.",
+        "Coefficients égaux à 1 : le plus petit rapport est celui du fer, réactif limitant.",
+        "n(FeS) = 0,10 mol, donc m = 0,10 × 88 = 8,8 g.",
+        "Il reste 0,025 mol de soufre, soit 0,8 g."
+      ],
+      "result": "8,8 g de FeS, avec 0,8 g de soufre en excès."
+    },
+    {
+      "type": "example",
+      "title": "Diluer l'acide chlorhydrique commercial",
+      "statement": "L'acide chlorhydrique commercial a P = 37 % et d = 1,19 (M(HCl) = 36,5 g/mol). Quel volume prélever pour préparer 500 mL de solution à 0,10 mol/L ?",
+      "steps": [
+        "C₀ = 10 × 1,19 × 37 / 36,5 ≈ 12,1 mol/L.",
+        "n à prélever : 0,10 × 0,500 = 0,050 mol.",
+        "V₀ = 0,050 / 12,1 ≈ 4,1 × 10⁻³ L."
+      ],
+      "result": "Prélever environ 4,1 mL d'acide commercial et compléter à 500 mL avec de l'eau distillée (en versant l'acide dans l'eau).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle quantité de matière contiennent 9 g d'eau (M = 18 g/mol) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "162 mol",
+            "whyWrong": "On divise la masse par la masse molaire, on ne multiplie pas."
+          },
+          {
+            "id": "b",
+            "label": "0,5 mol"
+          },
+          {
+            "id": "c",
+            "label": "2 mol",
+            "whyWrong": "C'est M/m, l'inverse de la bonne relation."
+          },
+          {
+            "id": "d",
+            "label": "9 mol",
+            "whyWrong": "Une masse en grammes n'est pas une quantité en moles."
+          }
+        ],
+        "answer": "b",
+        "hint": "n = m / M.",
+        "steps": [
+          "n = 9 / 18 = 0,5 mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le réactif limitant est toujours celui dont la masse initiale est la plus petite.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Dans l'exemple fer-soufre, quel réactif avait la plus petite masse ?",
+        "steps": [
+          "On compare les rapports n/ν, pas les masses.",
+          "Avec 5,6 g de fer et 4,0 g de soufre, le soufre a la plus petite masse mais c'est le fer qui limite."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "On complète 10 mL d'une solution à 1,0 mol/L jusqu'à 250 mL avec de l'eau. Calcule la nouvelle concentration en mol/L.",
+        "answer": "0.04",
+        "hint": "C₁ V₁ = C₂ V₂.",
+        "steps": [
+          "C₂ = 1,0 × 10 / 250 = 0,04 mol/L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Le sérum physiologique contient 9 g/L de chlorure de sodium (M = 58,5 g/mol). Calcule sa concentration molaire en mol/L, à 0,001 près.",
+        "answer": "0.154",
+        "tolerance": 0.01,
+        "hint": "C = C_m / M.",
+        "steps": [
+          "C = 9 / 58,5 ≈ 0,154 mol/L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On fait réagir 10 g de calcaire CaCO₃ (M = 100 g/mol) avec un excès d'acide chlorhydrique : CaCO₃ + 2 HCl → CaCl₂ + CO₂ + H₂O. Quel volume de CO₂ se dégage, en litres (V_m = 24 L/mol) ?",
+        "answer": "2.4",
+        "hint": "L'acide est en excès : le calcaire est limitant.",
+        "steps": [
+          "n(CaCO₃) = 10 / 100 = 0,10 mol.",
+          "n(CO₂) = 0,10 mol.",
+          "V = 0,10 × 24 = 2,4 L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une estérification part de 0,50 mol d'acide éthanoïque et 0,50 mol d'éthanol. On obtient 0,33 mol d'ester. Calcule le rendement en %.",
+        "answer": "66",
+        "tolerance": 0.01,
+        "hint": "Quantité théorique = quantité du réactif limitant (coefficients 1).",
+        "steps": [
+          "n_théorique = 0,50 mol.",
+          "r = 0,33 / 0,50 = 0,66, soit 66 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "On fait réagir 4 mol de H₂ avec 3 mol de O₂ : 2 H₂ + O₂ → 2 H₂O. En fin de réaction totale :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "O₂ est limitant ; il se forme 6 mol d'eau",
+            "whyWrong": "Rapports : 4/2 = 2 pour H₂ et 3/1 = 3 pour O₂ ; le plus petit est celui de H₂."
+          },
+          {
+            "id": "b",
+            "label": "H₂ est limitant ; il se forme 4 mol d'eau et il reste 1 mol de O₂"
+          },
+          {
+            "id": "c",
+            "label": "H₂ est limitant ; il se forme 4 mol d'eau et il reste 2 mol de O₂",
+            "whyWrong": "4 mol de H₂ consomment 2 mol de O₂ : il en reste 3 − 2 = 1."
+          },
+          {
+            "id": "d",
+            "label": "Le mélange est stœchiométrique",
+            "whyWrong": "Il faudrait n(H₂) = 2 n(O₂), soit 6 mol de H₂."
+          }
+        ],
+        "answer": "b",
+        "hint": "Compare n(H₂)/2 et n(O₂)/1.",
+        "steps": [
+          "n(H₂)/2 = 2 ; n(O₂)/1 = 3 : H₂ est limitant.",
+          "4 mol de H₂ consomment 2 mol de O₂ et forment 4 mol d'eau.",
+          "Il reste 1 mol de O₂."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer les coefficients de l'équation aux masses : « 2 g de H₂ réagissent avec 1 g de O₂ ».",
+      "why": "Les coefficients stœchiométriques donnent des proportions en moles. En masse, 4 g de H₂ réagissent avec 32 g de O₂.",
+      "right": "Toujours convertir en moles avant d'utiliser les coefficients."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la concentration d'une solution commerciale avec P = 37 au lieu de 0,37 dans C = 1 000 × d × P / M.",
+      "why": "On obtient une valeur cent fois trop grande. Il faut choisir une forme et s'y tenir : 1 000 × d × (P/100) / M ou 10 × d × P / M.",
+      "right": "C = 10 × d × P / M avec P en %."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "n = m/M = V/V_m = C × V : tout convertir en moles d'abord.",
+        "Réactif limitant : plus petit rapport n_i / ν_i.",
+        "Les coefficients stœchiométriques sont des proportions en moles, jamais en masses.",
+        "Rendement : r = n_obtenu / n_théorique.",
+        "Dilution : C₁V₁ = C₂V₂ ; C_m = C × M.",
+        "Solution commerciale : C = 10 × d × P / M."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Critère du réactif limitant",
+          "back": "Plus petit rapport quantité initiale / coefficient stœchiométrique"
+        },
+        {
+          "front": "Relation de dilution",
+          "back": "C₁ V₁ = C₂ V₂"
+        },
+        {
+          "front": "Lien entre concentrations massique et molaire",
+          "back": "C_m = C × M"
+        },
+        {
+          "front": "Concentration d'une solution commerciale",
+          "back": "C = 10 × d × P / M (P en %)"
+        },
+        {
+          "front": "Définition du rendement",
+          "back": "n_obtenu / n_théorique"
+        },
+        {
+          "front": "Combustion complète du butane",
+          "back": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule la masse molaire du glucose C₆H₁₂O₆ en g/mol (C = 12, H = 1, O = 16).",
+          "answer": "180",
+          "hint": "Additionne les masses molaires atomiques.",
+          "steps": [
+            "6 × 12 + 12 × 1 + 6 × 16 = 72 + 12 + 96 = 180 g/mol."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Quelle masse de soude NaOH (M = 40 g/mol), en grammes, faut-il dissoudre pour préparer 250 mL de solution à 0,20 mol/L ?",
+          "answer": "2",
+          "hint": "n = C × V, puis m = n × M.",
+          "steps": [
+            "n = 0,20 × 0,250 = 0,050 mol.",
+            "m = 0,050 × 40 = 2,0 g."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'acide sulfurique commercial a P = 98 % et d = 1,84 (M = 98 g/mol). Sa concentration molaire vaut environ :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1,84 mol/L",
+              "whyWrong": "Il manque le facteur 1 000 g/L lié au litre de solution."
+            },
+            {
+              "id": "b",
+              "label": "18,4 mol/L"
+            },
+            {
+              "id": "c",
+              "label": "184 mol/L",
+              "whyWrong": "Le pourcentage a été pris égal à 98 au lieu de 0,98 dans 1 000 × d × P / M."
+            },
+            {
+              "id": "d",
+              "label": "10 mol/L",
+              "whyWrong": "Calcule 10 × 1,84 × 98 / 98."
+            }
+          ],
+          "answer": "b",
+          "hint": "C = 10 × d × P / M.",
+          "steps": [
+            "C = 10 × 1,84 × 98 / 98 = 18,4 mol/L."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Quelle masse de dioxygène (M = 32 g/mol), en grammes, faut-il pour brûler complètement 58 g de butane (M = 58 g/mol) ?",
+          "answer": "208",
+          "hint": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.",
+          "steps": [
+            "n(butane) = 1 mol.",
+            "n(O₂) = 13/2 × 1 = 6,5 mol.",
+            "m = 6,5 × 32 = 208 g."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Dans un haut fourneau : Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. On traite 1,0 tonne de Fe₂O₃ (M = 160 g/mol) avec un rendement de 80 %. Quelle masse de fer (M = 56 g/mol) obtient-on, en kilogrammes ?",
+          "answer": "560",
+          "tolerance": 0.01,
+          "hint": "Chaque mole de Fe₂O₃ donne 2 moles de Fe.",
+          "steps": [
+            "n(Fe₂O₃) = 1,0 × 10⁶ / 160 = 6 250 mol.",
+            "n(Fe) théorique = 12 500 mol, soit 700 kg.",
+            "Avec 80 % : 0,80 × 700 = 560 kg."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : en mélangeant des volumes égaux de deux solutions de glucose à 0,20 mol/L et 0,40 mol/L, on obtient une solution à 0,30 mol/L.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Additionne les quantités de matière, puis divise par le volume total.",
+          "steps": [
+            "Pour V de chaque : n = 0,20V + 0,40V = 0,60V.",
+            "Volume total 2V : C = 0,60V / 2V = 0,30 mol/L."
+          ]
+        }
+      ]
+    }
+  ]
+}

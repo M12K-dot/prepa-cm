@@ -1,0 +1,417 @@
+{
+  "slug": "gce-a-chem-organic-nomenclature-isomerism",
+  "locale": "en",
+  "topicCode": "GA.CHI.ORGANIC",
+  "title": "Organic chemistry: nomenclature, functional groups and isomerism",
+  "subject": "CHI",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Organic chemistry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Name and draw simple organic compounds by IUPAC rules",
+    "Identify functional groups and general formulas",
+    "Distinguish structural and stereoisomers and deduce formulas from data"
+  ],
+  "competences": [
+    "Derive an empirical and molecular formula",
+    "Predict the type of reaction"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.CHEM.ORG.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Cooking gas, palm oil, alcohol in hand sanitiser and plastic bags are all organic compounds. Carbon atoms form chains, so a few rules of naming and a few functional groups organise thousands of substances."
+    },
+    {
+      "type": "explain",
+      "title": "Naming and functional groups",
+      "md": "The stem gives the number of carbons: meth-, eth-, prop-, but-, pent-, hex-. The longest chain is numbered to give the lowest numbers to the functional group, then to branches. Groups: alkane (C–C), alkene (C=C), alcohol (–OH), aldehyde (–CHO), ketone (C=O inside the chain), carboxylic acid (–COOH), haloalkane (–X). General formulas: alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ.",
+      "simpler": "Count the longest chain, find the group, number the carbons."
+    },
+    {
+      "type": "explain",
+      "title": "Isomerism",
+      "md": "Isomers have the same molecular formula but different structures. **Structural**: chain (C₄H₁₀ is butane or 2-methylpropane), position (propan-1-ol and propan-2-ol) and functional group (ethanol and methoxymethane, C₂H₆O). **Stereoisomers**: geometric (cis/trans, around C=C with two different groups on each carbon) and optical (a carbon with four different groups, a chiral centre).",
+      "simpler": "Same atoms, different arrangement."
+    },
+    {
+      "type": "definition",
+      "term": "Functional group",
+      "md": "An atom or group of atoms that gives an organic compound its characteristic reactions."
+    },
+    {
+      "type": "definition",
+      "term": "Empirical formula",
+      "md": "The simplest whole-number ratio of atoms of each element in a compound."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Typical reactions",
+      "md": "Alkanes: free-radical substitution with halogens in UV light. Alkenes: electrophilic addition (bromine water is decolourised). Primary alcohols: oxidation to aldehydes then carboxylic acids (acidified dichromate)."
+    },
+    {
+      "type": "formula",
+      "label": "Alkane",
+      "expr": "CₙH₂ₙ₊₂"
+    },
+    {
+      "type": "formula",
+      "label": "Alkene or cycloalkane",
+      "expr": "CₙH₂ₙ"
+    },
+    {
+      "type": "formula",
+      "label": "Molecular formula",
+      "expr": "(empirical formula)ₓ, with x = M / M(empirical)"
+    },
+    {
+      "type": "method",
+      "title": "Finding a molecular formula",
+      "steps": [
+        "Divide each percentage by the relative atomic mass.",
+        "Divide all results by the smallest.",
+        "Round to whole numbers to get the empirical formula.",
+        "Divide the molar mass by the empirical formula mass to get x.",
+        "Multiply the empirical formula by x."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Naming",
+      "statement": "Name CH₃CH(CH₃)CH₂CH₃ and say whether CH₃CH=CHCH₃ shows geometric isomerism.",
+      "steps": [
+        "The longest chain has 4 carbons with a methyl on carbon 2: 2-methylbutane.",
+        "Each carbon of C=C in but-2-ene has H and CH₃, so cis and trans exist."
+      ],
+      "result": "2-methylbutane ; but-2-ene has cis/trans isomers"
+    },
+    {
+      "type": "example",
+      "title": "Hydrocarbon data",
+      "statement": "A hydrocarbon is 85.7 % C and 14.3 % H by mass, with M = 56. Find its formula.",
+      "steps": [
+        "C: 85.7/12 = 7.14. H: 14.3/1 = 14.3.",
+        "Ratio 1 : 2, so CH₂ (mass 14).",
+        "56/14 = 4."
+      ],
+      "result": "C₄H₈"
+    },
+    {
+      "type": "example",
+      "title": "Combustion",
+      "statement": "0.10 mol of propane burns completely. Find the volume of carbon dioxide at room conditions (molar volume 24 dm³ mol⁻¹).",
+      "steps": [
+        "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+        "n(CO₂) = 0.30 mol.",
+        "V = 0.30 × 24."
+      ],
+      "result": "7.2 dm³"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The general formula of the alkenes is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "CₙH₂ₙ₊₂",
+            "whyWrong": "That is alkanes."
+          },
+          {
+            "id": "b",
+            "label": "CₙH₂ₙ"
+          },
+          {
+            "id": "c",
+            "label": "CₙH₂ₙ₋₂",
+            "whyWrong": "That is alkynes."
+          }
+        ],
+        "answer": "b",
+        "hint": "One double bond.",
+        "steps": [
+          "CₙH₂ₙ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: but-1-ene shows cis–trans isomerism.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "One carbon of C=C has two hydrogens.",
+        "steps": [
+          "Geometric isomerism needs two different groups on each carbon of C=C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "An alkane has 8 carbon atoms. How many hydrogen atoms does it have?",
+        "answer": "18",
+        "hint": "2n + 2.",
+        "steps": [
+          "2 × 8 + 2 = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many structural isomers does C₄H₁₀ have?",
+        "answer": "2",
+        "hint": "Butane and its branched isomer.",
+        "steps": [
+          "Butane and 2-methylpropane: 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A hydrocarbon has empirical formula CH₂ and M = 84. Find the number of carbon atoms in a molecule.",
+        "answer": "6",
+        "hint": "84/14.",
+        "steps": [
+          "x = 6, so C₆H₁₂."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many chiral centres has lactic acid, CH₃CH(OH)COOH?",
+        "answer": "1",
+        "hint": "Look for four different groups.",
+        "steps": [
+          "Only C-2 has H, OH, CH₃ and COOH."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Choosing a chain that is not the longest.",
+      "why": "The name depends on the longest continuous chain.",
+      "right": "Count carefully in every direction before naming."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between structural isomers and stereoisomers.",
+      "model": "Structural isomers have different connections between the atoms. Stereoisomers have the same connections but a different arrangement of atoms in space.",
+      "checklist": [
+        "I said both have the same molecular formula",
+        "I mentioned different connections for structural isomers",
+        "I mentioned different spatial arrangement for stereoisomers"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Unknown compound",
+      "situation": "A compound X contains 54.5 % C, 9.1 % H and 36.4 % O by mass, and its molar mass is 88 g mol⁻¹.",
+      "tasks": [
+        {
+          "prompt": "Find its empirical formula.",
+          "points": 3,
+          "hint": "Divide by the smallest.",
+          "answer": "C: 54.5/12 = 4.54; H: 9.1/1 = 9.1; O: 36.4/16 = 2.275. Ratio 2 : 4 : 1, so C₂H₄O."
+        },
+        {
+          "prompt": "Find its molecular formula.",
+          "points": 2,
+          "hint": "88/44.",
+          "answer": "Empirical mass 44, so x = 2 and the formula is C₄H₈O₂."
+        },
+        {
+          "prompt": "Name two isomers of X with different functional groups.",
+          "points": 2,
+          "hint": "Acid and ester.",
+          "answer": "Butanoic acid (carboxylic acid) and ethyl ethanoate (ester)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Alkane formula",
+          "back": "CₙH₂ₙ₊₂"
+        },
+        {
+          "front": "Alkene test",
+          "back": "Decolourises bromine water"
+        },
+        {
+          "front": "Chiral centre",
+          "back": "Carbon with four different groups"
+        },
+        {
+          "front": "Empirical formula",
+          "back": "Simplest whole-number ratio of atoms"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Name from the longest chain and the functional group.",
+        "Alkanes: CₙH₂ₙ₊₂; alkenes: CₙH₂ₙ.",
+        "Isomers share a formula but not a structure.",
+        "Cis/trans needs two different groups on each C=C carbon.",
+        "Combustion data give empirical formulas."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The functional group of an alcohol is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "–COOH",
+              "whyWrong": "That is a carboxylic acid."
+            },
+            {
+              "id": "b",
+              "label": "–OH"
+            },
+            {
+              "id": "c",
+              "label": "–CHO",
+              "whyWrong": "That is an aldehyde."
+            }
+          ],
+          "answer": "b",
+          "hint": "Hydroxyl.",
+          "steps": [
+            "–OH."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the volume of CO₂ in dm³ from the complete combustion of 0.10 mol of ethane, at room conditions (24 dm³ mol⁻¹).",
+          "tolerance": 0.005,
+          "answer": "4.8",
+          "hint": "C₂H₆ gives 2CO₂.",
+          "steps": [
+            "n(CO₂) = 0.20 mol, V = 0.20 × 24 = 4.8 dm³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: isomers have the same molecular formula.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Definition.",
+          "steps": [
+            "That is what makes them isomers."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "How many hydrogen atoms has an alkene with 6 carbon atoms?",
+          "answer": "12",
+          "hint": "2n.",
+          "steps": [
+            "C₆H₁₂."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "The reaction of an alkene with bromine water is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "free-radical substitution",
+              "whyWrong": "That is the reaction of alkanes in UV light."
+            },
+            {
+              "id": "b",
+              "label": "electrophilic addition"
+            },
+            {
+              "id": "c",
+              "label": "elimination",
+              "whyWrong": "Elimination forms an alkene; it does not consume one."
+            }
+          ],
+          "answer": "b",
+          "hint": "Double bond opens.",
+          "steps": [
+            "Electrophilic addition."
+          ]
+        }
+      ]
+    }
+  ]
+}

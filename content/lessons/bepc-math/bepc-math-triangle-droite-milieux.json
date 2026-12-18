@@ -1,0 +1,378 @@
+{
+  "slug": "bepc-math-triangle-droite-milieux",
+  "locale": "fr",
+  "topicCode": "FM.TRIANGLE_4E",
+  "title": "Le triangle : angles, inégalité triangulaire et droite des milieux",
+  "subject": "MATH",
+  "exams": [
+    "CL_4E",
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Géométrie plane",
+  "order": 22,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Utiliser la somme des angles",
+    "Vérifier l'inégalité triangulaire",
+    "Appliquer la droite des milieux"
+  ],
+  "competences": [
+    "Calculer un angle ou une longueur dans un triangle",
+    "Justifier avec la propriété"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.4"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour fixer une poutre de toit, un charpentier relie trois bois : il doit savoir si trois longueurs donnent un triangle, et quelles mesures relient ses côtés et ses angles."
+    },
+    {
+      "type": "definition",
+      "term": "Somme des angles",
+      "md": "Dans un triangle, la **somme des trois angles est égale à 180°**."
+    },
+    {
+      "type": "definition",
+      "term": "Inégalité triangulaire",
+      "md": "Dans un triangle, **chaque côté est plus petit que la somme des deux autres**. Trois longueurs forment un triangle si la plus grande est **inférieure** à la somme des deux autres."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Droite des milieux",
+      "md": "Dans un triangle ABC, si I est le milieu de [AB] et J le milieu de [AC], alors **(IJ) // (BC)** et **IJ = BC / 2**."
+    },
+    {
+      "type": "explain",
+      "title": "Triangles particuliers",
+      "md": "**Isocèle** : deux côtés égaux et deux angles égaux. **Équilatéral** : trois côtés égaux, angles de 60°. **Rectangle** : un angle droit (les deux autres sont complémentaires). Médiane : joint un sommet au milieu du côté opposé ; hauteur : perpendiculaire au côté opposé.",
+      "simpler": "Isocèle, équilatéral, rectangle."
+    },
+    {
+      "type": "explain",
+      "title": "Utiliser la droite des milieux",
+      "md": "Pour prouver un parallélisme ou calculer une longueur, repérer les **deux milieux** puis conclure : le segment qui les joint est parallèle au troisième côté et mesure sa moitié.",
+      "more": "Le triangle formé par les trois milieux a des côtés moitiés : son périmètre est la moitié de celui du grand triangle."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice",
+      "steps": [
+        "Faire un schéma codé.",
+        "Identifier la propriété.",
+        "Écrire les données.",
+        "Calculer.",
+        "Conclure."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Angle manquant",
+      "statement": "Deux angles : 50° et 60°. Le troisième ?",
+      "steps": [
+        "180 − 110 = 70."
+      ],
+      "result": "70°."
+    },
+    {
+      "type": "example",
+      "title": "Inégalité",
+      "statement": "Un triangle de côtés 3, 4 et 8 existe-t-il ?",
+      "steps": [
+        "3 + 4 = 7 < 8."
+      ],
+      "result": "Non."
+    },
+    {
+      "type": "example",
+      "title": "Droite des milieux",
+      "statement": "BC = 12, I et J milieux de [AB] et [AC]. IJ ?",
+      "steps": [
+        "IJ = 12 / 2 = 6."
+      ],
+      "result": "6.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de vérifier le plus grand côté.",
+      "why": "On teste la plus grande longueur par rapport à la somme des deux autres.",
+      "right": "Plus grand < somme des deux autres."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la droite des milieux sans les deux milieux.",
+      "why": "Il faut deux milieux.",
+      "right": "Prouver les deux milieux."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment savoir si trois baguettes de 5, 6 et 12 cm peuvent former un triangle.",
+      "model": "On compare le plus grand côté à la somme des deux autres : 5 + 6 = 11 est inférieur à 12, donc on ne peut pas former de triangle.",
+      "checklist": [
+        "Plus grand côté",
+        "Somme des deux autres",
+        "Conclusion"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La ferme de toit",
+      "situation": "Le triangle ABC a **AB = 8 m**, **AC = 10 m**, **BC = 12 m**. I, J, K sont les milieux de [AB], [AC], [BC].",
+      "tasks": [
+        {
+          "prompt": "Calcule IJ.",
+          "points": 2,
+          "answer": "IJ = 12 / 2 = **6 m**."
+        },
+        {
+          "prompt": "Calcule le périmètre de IJK.",
+          "points": 2,
+          "answer": "Périmètre de ABC = 30 m ; IJK = **15 m**."
+        },
+        {
+          "prompt": "Les droites (IJ) et (BC) sont-elles parallèles ?",
+          "points": 2,
+          "answer": "**Oui**, droite des milieux."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La somme des angles est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "180°"
+          },
+          {
+            "id": "b",
+            "label": "90°"
+          },
+          {
+            "id": "c",
+            "label": "360°"
+          }
+        ],
+        "answer": "a",
+        "hint": "Triangle.",
+        "steps": [
+          "180°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Angles 50° et 60° : troisième ?",
+        "answer": "70",
+        "hint": "180 − 110.",
+        "steps": [
+          "70."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "BC = 12 : IJ (milieux) ?",
+        "answer": "6",
+        "hint": "÷ 2.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Côtés 8, 10, 12 : périmètre du triangle des milieux ?",
+        "answer": "15",
+        "hint": "30 ÷ 2.",
+        "steps": [
+          "15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 3, 4, 8 forment un triangle.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "3+4 < 8.",
+        "steps": [
+          "Non."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Somme des angles : 180°.",
+        "Inégalité triangulaire.",
+        "Droite des milieux : parallèle et moitié."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Somme des angles ?",
+          "back": "180°."
+        },
+        {
+          "front": "Inégalité triangulaire ?",
+          "back": "Chaque côté < somme des deux autres."
+        },
+        {
+          "front": "Droite des milieux ?",
+          "back": "IJ // BC et IJ = BC/2."
+        },
+        {
+          "front": "Angles du triangle équilatéral ?",
+          "back": "60° chacun."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un triangle équilatéral a des angles de :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "60°"
+            },
+            {
+              "id": "b",
+              "label": "90°"
+            },
+            {
+              "id": "c",
+              "label": "45°"
+            }
+          ],
+          "answer": "a",
+          "hint": "Trois égaux.",
+          "steps": [
+            "60°."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Angles 90° et 35° : troisième ?",
+          "answer": "55",
+          "hint": "180 − 125.",
+          "steps": [
+            "55."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "BC = 18 : IJ ?",
+          "answer": "9",
+          "hint": "÷ 2.",
+          "steps": [
+            "9."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les triangles possibles.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3, 4, 5"
+            },
+            {
+              "id": "b",
+              "label": "2, 2, 10"
+            },
+            {
+              "id": "c",
+              "label": "5, 5, 5"
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Inégalité.",
+          "steps": [
+            "2+2 < 10."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : IJ est parallèle à BC.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Milieux.",
+          "steps": [
+            "Oui."
+          ]
+        }
+      ]
+    }
+  ]
+}

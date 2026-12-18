@@ -1,0 +1,393 @@
+{
+  "slug": "seconde-chimie-volume-molaire-gaz-parfaits",
+  "locale": "fr",
+  "topicCode": "PF.CHI.VOLUME_MOLAIRE",
+  "title": "Volume molaire, loi d'Avogadro-Ampère et gaz parfaits",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Chimie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Énoncer la loi d'Avogadro-Ampère",
+    "Utiliser le volume molaire pour passer du volume à la quantité de matière",
+    "Appliquer l'équation d'état des gaz parfaits"
+  ],
+  "competences": [
+    "Calculer un volume de gaz formé ou consommé dans une réaction"
+  ],
+  "prerequisites": [
+    "CHI.MOLE"
+  ],
+  "syllabusRefs": [
+    "CL2.PC.CHI.3"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand on verse du vinaigre sur du bicarbonate dans une cuisine de Garoua, des bulles de gaz apparaissent. Combien de litres de gaz obtient-on ? Les gaz se mesurent en **volume**, mais les équations de réaction se lisent en **moles**. Il faut un pont entre les deux."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi d'Avogadro-Ampère",
+      "md": "Dans les mêmes conditions de température et de pression, des volumes égaux de gaz différents contiennent **le même nombre de molécules**, donc la même quantité de matière."
+    },
+    {
+      "type": "definition",
+      "term": "Volume molaire",
+      "md": "Le **volume molaire** Vm est le volume occupé par **une mole** de gaz, dans des conditions données de température et de pression. Il s'exprime en L/mol. Il ne dépend **pas de la nature** du gaz."
+    },
+    {
+      "type": "formula",
+      "label": "Quantité de matière d'un gaz",
+      "expr": "n = V / Vm",
+      "md": "V et Vm dans la même unité de volume."
+    },
+    {
+      "type": "explain",
+      "title": "Valeurs à connaître",
+      "md": "- À **0 °C** et sous **1 atm** (1,013 × 10⁵ Pa) : Vm = **22,4 L/mol**.\n- À **20 °C** et sous 1 atm : Vm ≈ **24 L/mol**.\n\nLe volume molaire augmente avec la température et diminue quand la pression augmente. L'énoncé donne en général Vm : c'est la donnée à utiliser.",
+      "simpler": "Chauffer un gaz le dilate : une mole prend plus de place."
+    },
+    {
+      "type": "formula",
+      "label": "Équation d'état du gaz parfait",
+      "expr": "P × V = n × R × T",
+      "md": "P en pascals, V en m³, n en mol, T en kelvins (T = θ + 273), R ≈ 8,31 J/(mol·K)."
+    },
+    {
+      "type": "explain",
+      "title": "Densité d'un gaz par rapport à l'air",
+      "md": "La **densité** d'un gaz par rapport à l'air vaut **d = M/29**, où M est la masse molaire du gaz en g/mol et 29 g/mol la masse molaire moyenne de l'air. Un gaz de densité supérieure à 1 (CO₂, d ≈ 1,5) descend au fond d'un récipient ; de densité inférieure à 1 (H₂) il monte."
+    },
+    {
+      "type": "example",
+      "title": "Quantité et volume",
+      "statement": "Quel volume occupent 2,5 mol de gaz à 20 °C sous 1 atm (Vm = 24 L/mol) ?",
+      "steps": [
+        "V = n × Vm.",
+        "V = 2,5 × 24 = 60 L."
+      ],
+      "result": "60 L."
+    },
+    {
+      "type": "example",
+      "title": "Équation des gaz parfaits",
+      "statement": "0,50 mol de gaz à 27 °C sous 1,0 × 10⁵ Pa. Quel volume en litres ? (R = 8,31 J/(mol·K))",
+      "steps": [
+        "T = 27 + 273 = 300 K.",
+        "V = nRT/P = 0,50 × 8,31 × 300 / 1,0 × 10⁵ = 1,25 × 10⁻² m³.",
+        "1 m³ = 1 000 L, donc V ≈ 12,5 L."
+      ],
+      "result": "Environ 12,5 L."
+    },
+    {
+      "type": "method",
+      "title": "Calculer un volume de gaz dans une réaction",
+      "steps": [
+        "Écrire l'équation équilibrée.",
+        "Calculer la quantité de matière du réactif donné.",
+        "En déduire celle du gaz avec les coefficients.",
+        "Multiplier par Vm pour obtenir le volume."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "À 0 °C et sous 1 atm, une mole de gaz occupe environ :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "22,4 L"
+          },
+          {
+            "id": "b",
+            "label": "24 L",
+            "whyWrong": "C'est la valeur à 20 °C."
+          },
+          {
+            "id": "c",
+            "label": "1 L",
+            "whyWrong": "Une mole de gaz occupe un grand volume."
+          }
+        ],
+        "answer": "a",
+        "hint": "Valeur de référence.",
+        "steps": [
+          "Vm = 22,4 L/mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le volume molaire dépend de la nature du gaz.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Loi d'Avogadro-Ampère.",
+        "steps": [
+          "Dans les mêmes conditions, c'est la même valeur pour tous les gaz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quantité de matière contenue dans 48 L de gaz avec Vm = 24 L/mol, en mol ?",
+        "answer": "2",
+        "hint": "n = V/Vm.",
+        "steps": [
+          "48/24 = 2 mol."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Densité du dioxyde de carbone (M = 44 g/mol) par rapport à l'air ? (un chiffre après la virgule)",
+        "answer": "1.5",
+        "tolerance": 0.02,
+        "hint": "d = M/29.",
+        "steps": [
+          "44/29 ≈ 1,5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser T = 27 dans PV = nRT.",
+      "why": "La température doit être en kelvins.",
+      "right": "T = 27 + 273 = 300 K."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer Vm = 22,4 L/mol alors que l'énoncé donne Vm = 24 L/mol.",
+      "why": "Le volume molaire dépend des conditions : on prend celui de l'énoncé.",
+      "right": "Utiliser la valeur donnée."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Volume de dihydrogène à Vm = 24 L/mol dans 4 g de H₂ (M = 2 g/mol), en L ?",
+        "answer": "48",
+        "hint": "Calcule n puis V.",
+        "steps": [
+          "n = 2 mol ; V = 48 L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "On veut 6,0 L de CO₂ (Vm = 24 L/mol) par action d'un acide sur CaCO₃ (M = 100 g/mol) : CaCO₃ + 2 H⁺ → Ca²⁺ + H₂O + CO₂. Masse de CaCO₃ nécessaire, en g ?",
+        "answer": "25",
+        "hint": "n(CaCO₃) = n(CO₂).",
+        "steps": [
+          "n(CO₂) = 6,0/24 = 0,25 mol.",
+          "m = 0,25 × 100 = 25 g."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une mole d'hydrogène et une mole de dioxyde de carbone occupent le même volume mais n'ont pas la même masse.",
+      "model": "Dans les mêmes conditions, les molécules d'un gaz sont très espacées : le volume dépend surtout du nombre de molécules, pas de leur taille ni de leur masse. Une mole contient toujours le même nombre de molécules, donc même volume ; mais une molécule de CO₂ est plus lourde que celle de H₂, donc la masse molaire est plus grande.",
+      "checklist": [
+        "J'ai parlé du même nombre de molécules",
+        "J'ai dit que le volume ne dépend pas de la nature du gaz",
+        "J'ai distingué masse et volume"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le gaz du bicarbonate",
+      "situation": "On verse un excès d'acide sur 10 g de carbonate de calcium CaCO₃ (M = 100 g/mol). Équation : CaCO₃ + 2 H₃O⁺ → Ca²⁺ + 3 H₂O + CO₂. Volume molaire : 24 L/mol.",
+      "tasks": [
+        {
+          "prompt": "Calcule la quantité de matière de CaCO₃.",
+          "points": 1,
+          "answer": "n = 10/100 = **0,10 mol**."
+        },
+        {
+          "prompt": "Déduis-en la quantité de CO₂ formée.",
+          "points": 1,
+          "answer": "Coefficients 1 et 1 : **0,10 mol**."
+        },
+        {
+          "prompt": "Calcule le volume de gaz recueilli.",
+          "points": 2,
+          "answer": "V = 0,10 × 24 = **2,4 L**."
+        },
+        {
+          "prompt": "Quelle masse de CO₂ cela représente-t-il (M = 44 g/mol) ?",
+          "points": 1,
+          "answer": "m = 0,10 × 44 = **4,4 g**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Avogadro-Ampère : même volume, mêmes conditions, même quantité de matière.",
+        "n = V/Vm.",
+        "Vm = 22,4 L/mol à 0 °C, 1 atm ; environ 24 L/mol à 20 °C.",
+        "PV = nRT avec T en kelvins.",
+        "d = M/29 pour un gaz par rapport à l'air."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Loi d'Avogadro-Ampère",
+          "back": "Même volume de gaz, mêmes conditions : même quantité de matière."
+        },
+        {
+          "front": "Vm à 0 °C, 1 atm",
+          "back": "22,4 L/mol."
+        },
+        {
+          "front": "Gaz parfait",
+          "back": "PV = nRT."
+        },
+        {
+          "front": "Densité par rapport à l'air",
+          "back": "d = M/29."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Volume de 3 mol de gaz (Vm = 24 L/mol) en L ?",
+          "answer": "72",
+          "hint": "V = n Vm.",
+          "steps": [
+            "72 L."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Quantité de gaz dans 11,2 L à 0 °C, 1 atm, en mol ?",
+          "answer": "0.5",
+          "hint": "Vm = 22,4.",
+          "steps": [
+            "11,2/22,4 = 0,5 mol."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Convertis 25 °C en kelvins :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "25 K",
+              "whyWrong": "Il faut ajouter 273."
+            },
+            {
+              "id": "b",
+              "label": "298 K"
+            },
+            {
+              "id": "c",
+              "label": "248 K",
+              "whyWrong": "On ne soustrait pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "T = θ + 273.",
+          "steps": [
+            "298 K."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Quel volume en L occupent 0,20 mol de gaz à 0 °C sous 1 atm ? (un chiffre après la virgule)",
+          "answer": "4.5",
+          "tolerance": 0.02,
+          "hint": "Vm = 22,4.",
+          "steps": [
+            "0,20 × 22,4 = 4,48 ≈ 4,5 L."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 4,
+          "prompt": "Vrai ou faux : un gaz de densité 2 par rapport à l'air a une masse molaire de 58 g/mol.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "M = 29 d.",
+          "steps": [
+            "29 × 2 = 58 g/mol."
+          ]
+        }
+      ]
+    }
+  ]
+}

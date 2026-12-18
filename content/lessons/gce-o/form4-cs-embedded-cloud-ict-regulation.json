@@ -1,0 +1,440 @@
+{
+  "slug": "form4-cs-embedded-cloud-ict-regulation",
+  "locale": "en",
+  "topicCode": "PG.CS.CLOUD_EMBEDDED",
+  "title": "Embedded systems, cloud computing and ICT regulation",
+  "subject": "INFO",
+  "exams": [
+    "FORM_4"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Digital society",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define embedded systems and give examples",
+    "Explain cloud computing, its benefits and risks",
+    "Explain why ICT is regulated"
+  ],
+  "competences": [
+    "Distinguish an embedded system from a general-purpose computer",
+    "Choose cloud or local storage for a need"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "F34.CS.DIG.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A microwave oven, an ATM and a car's engine controller all contain tiny computers you never see. Meanwhile your photos may live on servers far away. Both ideas shape modern ICT, and laws guide how they are used."
+    },
+    {
+      "type": "definition",
+      "term": "Embedded system",
+      "md": "An **embedded system** is a small computer built into a device to perform a **dedicated task**, usually with a fixed program (firmware) and little or no user programming. Examples: washing machine, microwave, digital watch, ATM, traffic light, pacemaker, car engine control unit (ECU), smart meter."
+    },
+    {
+      "type": "explain",
+      "title": "Embedded vs general-purpose",
+      "md": "A **general-purpose computer** (laptop) can run many programs. An embedded system does **one job**, is often small, cheap and low-power, and works in real time with **sensors** (input), a **microcontroller** (processing) and **actuators** (output), for example a heater switched on when a thermostat senses cold.",
+      "simpler": "Input, process, output for one task."
+    },
+    {
+      "type": "explain",
+      "title": "Cloud computing",
+      "md": "**Cloud computing** means using servers on the **Internet** to store data or run software instead of your own computer. Types: storage (Google Drive), software as a service (web e-mail, online documents), and platforms. **Benefits**: access from anywhere, automatic backup, pay for what you use, easy sharing, no big hardware purchase. **Risks**: needs Internet, privacy and security of data, dependence on the provider, possible data loss if the provider fails.",
+      "simpler": "Servers on the Internet."
+    },
+    {
+      "type": "explain",
+      "title": "ICT regulation",
+      "md": "Governments make laws and agencies to protect users: **data protection and privacy**, **cybercrime** (hacking, fraud, identity theft), **licensing of telecoms operators**, **consumer protection** and **intellectual property**. In Cameroon, the ministry in charge of posts and telecommunications and the national ICT agency (ANTIC) oversee the sector, and a 2010 law covers cybersecurity and cybercrime (details to be checked). Users must also follow acceptable-use rules at school and work.",
+      "simpler": "Laws protect users and data."
+    },
+    {
+      "type": "method",
+      "title": "Deciding where to store data",
+      "steps": [
+        "List how sensitive the data is.",
+        "Check if Internet access is reliable.",
+        "Decide on backups.",
+        "Choose cloud for sharing and backup, local for privacy and offline access, or both."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Embedded or not",
+      "statement": "Is a smartphone an embedded system?",
+      "steps": [
+        "A phone runs many apps and can be reprogrammed.",
+        "It is a general-purpose device even though small."
+      ],
+      "result": "No, it is general-purpose; a washing-machine controller is embedded."
+    },
+    {
+      "type": "example",
+      "title": "Cloud use",
+      "statement": "Name one benefit of storing school work in the cloud.",
+      "steps": [
+        "Files are saved off the device.",
+        "They are available on any device."
+      ],
+      "result": "Access from anywhere and automatic backup."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which is an embedded system?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The controller in a microwave oven"
+          },
+          {
+            "id": "b",
+            "label": "A laptop",
+            "whyWrong": "General-purpose."
+          },
+          {
+            "id": "c",
+            "label": "A desktop PC",
+            "whyWrong": "General-purpose."
+          }
+        ],
+        "answer": "a",
+        "hint": "One dedicated task.",
+        "steps": [
+          "Microwave controller."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: cloud storage keeps data on remote servers.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Internet-based.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "A key risk of cloud computing is",
+        "choices": [
+          {
+            "id": "a",
+            "label": "loss of access without Internet"
+          },
+          {
+            "id": "b",
+            "label": "no access from anywhere",
+            "whyWrong": "That is a benefit."
+          },
+          {
+            "id": "c",
+            "label": "no backups ever",
+            "whyWrong": "Often automatic."
+          }
+        ],
+        "answer": "a",
+        "hint": "Needs connection.",
+        "steps": [
+          "Internet dependence."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A cloud plan costs 500 FCFA per GB per month. Find the monthly cost of 20 GB.",
+        "answer": "10000",
+        "hint": "Multiply.",
+        "steps": [
+          "500 × 20 = 10 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "An embedded system is always a large computer.",
+      "why": "Embedded systems are usually small, with a limited task.",
+      "right": "Small, dedicated."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Data in the cloud is automatically safe from everything.",
+      "why": "It still needs strong passwords and a trustworthy provider; breaches can happen.",
+      "right": "Cloud needs security too."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "A thermostat has a sensor, a microcontroller and a heater switch. The switch is the",
+        "choices": [
+          {
+            "id": "a",
+            "label": "actuator"
+          },
+          {
+            "id": "b",
+            "label": "sensor",
+            "whyWrong": "Detects temperature."
+          },
+          {
+            "id": "c",
+            "label": "firmware",
+            "whyWrong": "The program."
+          }
+        ],
+        "answer": "a",
+        "hint": "Output.",
+        "steps": [
+          "Actuator."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A plan offers 15 GB free and charges 600 FCFA per extra GB. Find the cost for 25 GB.",
+        "answer": "6000",
+        "hint": "10 extra GB.",
+        "steps": [
+          "25 − 15 = 10.",
+          "10 × 600 = 6 000."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why laws on cybercrime are needed.",
+      "model": "Online fraud, hacking and identity theft harm people and businesses across borders. Laws define offences, protect personal data and let police and courts act, which builds trust in digital services.",
+      "checklist": [
+        "Protect users",
+        "Define offences",
+        "Build trust"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A smart home",
+      "situation": "A family installs an automatic gate and a cloud photo backup.",
+      "tasks": [
+        {
+          "prompt": "(a) Name the type of system in the gate.",
+          "answer": "**Embedded system**."
+        },
+        {
+          "prompt": "(b) Give one benefit of cloud backup.",
+          "answer": "**Photos survive if the phone is lost** or are accessible anywhere."
+        },
+        {
+          "prompt": "(c) Give one risk of cloud storage.",
+          "answer": "**Privacy or security breach**, or dependence on Internet."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Embedded systems do one dedicated job inside a device.",
+        "Sensor, microcontroller, actuator.",
+        "Cloud: storage and software on remote servers.",
+        "Benefits: access, backup, sharing.",
+        "Risks: Internet dependence, security.",
+        "ICT is regulated to protect data and users."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Embedded system",
+          "back": "Dedicated computer inside a device"
+        },
+        {
+          "front": "Firmware",
+          "back": "Fixed program in a device"
+        },
+        {
+          "front": "Actuator",
+          "back": "Output part, e.g. motor or heater"
+        },
+        {
+          "front": "Cloud computing",
+          "back": "Using remote servers over the Internet"
+        },
+        {
+          "front": "Cybercrime",
+          "back": "Crime using computers or networks"
+        },
+        {
+          "front": "Data protection",
+          "back": "Rules protecting personal data"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A pacemaker contains",
+          "choices": [
+            {
+              "id": "a",
+              "label": "an embedded system"
+            },
+            {
+              "id": "b",
+              "label": "a laptop",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "a web server",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Dedicated.",
+          "steps": [
+            "Embedded."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Cloud storage is accessed through the",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Internet"
+            },
+            {
+              "id": "b",
+              "label": "USB stick",
+              "whyWrong": "Local."
+            },
+            {
+              "id": "c",
+              "label": "printer",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Remote.",
+          "steps": [
+            "Internet."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: embedded systems are usually reprogrammed by the user.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "Fixed firmware.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A device uses 2 W for 10 hours. Find the energy in watt-hours.",
+          "answer": "20",
+          "hint": "Power × time.",
+          "steps": [
+            "20 Wh."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Why must companies protect customers' personal data?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "It is required by law and builds trust"
+            },
+            {
+              "id": "b",
+              "label": "It makes computers faster",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "It is optional always",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Regulation.",
+          "steps": [
+            "Law and trust."
+          ]
+        }
+      ]
+    }
+  ]
+}

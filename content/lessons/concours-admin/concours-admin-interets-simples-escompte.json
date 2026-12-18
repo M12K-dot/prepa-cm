@@ -1,0 +1,295 @@
+{
+  "slug": "concours-admin-interets-simples-escompte",
+  "locale": "fr",
+  "topicCode": "CG.MATH.FIN_SIMPLE",
+  "title": "Intérêts simples et escompte",
+  "subject": "MATH",
+  "exams": [
+    "ESSEC",
+    "IIA",
+    "ISSEA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Mathématiques financières",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer un intérêt simple",
+    "Calculer une valeur acquise",
+    "Calculer un escompte et une valeur nette"
+  ],
+  "competences": [
+    "Maîtriser : Intérêts simples et escompte"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.MATH.FIN_SIMPLE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Prêter ou emprunter de l'argent sur une courte période : les **intérêts simples** se calculent en proportion du temps. L'**escompte** concerne le paiement d'un effet de commerce avant son échéance."
+    },
+    {
+      "type": "explain",
+      "title": "L'intérêt simple",
+      "md": "**I = C × t × n** avec C le capital, t le taux **annuel** (en décimal) et n la durée **en années**. Si la durée est en mois : n = mois/12 ; en jours : n = jours/360 (année commerciale). **Valeur acquise A = C + I**. Exemple : 200 000 F à 6 % pendant 9 mois : I = 200 000 × 0,06 × 9/12 = 9 000 F."
+    },
+    {
+      "type": "explain",
+      "title": "L'escompte commercial",
+      "md": "Si un effet de valeur nominale V est payé n jours avant l'échéance au taux t : **escompte e = V × t × n / 360** (t en décimal) ou V × t(%) × n / 36 000. **Valeur actuelle commerciale = V − e**. Exemple : V = 500 000 F, 12 %, 60 jours : e = 500 000 × 12 × 60 / 36 000 = 10 000 F ; valeur nette = 490 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Intérêt simple",
+      "statement": "200 000 F placés à 6 % pendant 9 mois.",
+      "steps": [
+        "n = 9/12 = 0,75 an.",
+        "I = 200 000 × 0,06 × 0,75."
+      ],
+      "result": "I = 9 000 F ; A = 209 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Escompte",
+      "statement": "Effet de 500 000 F, escompté à 12 % à 60 jours de l'échéance.",
+      "steps": [
+        "e = 500 000 × 12 × 60/36 000 = 10 000."
+      ],
+      "result": "Escompte 10 000 F ; valeur nette 490 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Intérêt (F) : 100 000 F à 5 % pendant 1 an.",
+        "answer": "5000",
+        "tolerance": 0,
+        "hint": "100 000 × 0,05.",
+        "steps": [
+          "100 000 × 0,05. Résultat : 5000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Durée en années : 6 mois.",
+        "answer": "0.5",
+        "tolerance": 0,
+        "hint": "6/12.",
+        "steps": [
+          "6/12. Résultat : 0.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Intérêt (F) : 200 000 F, 6 %, 9 mois.",
+        "answer": "9000",
+        "tolerance": 0,
+        "hint": "200 000 × 0,06 × 0,75.",
+        "steps": [
+          "200 000 × 0,06 × 0,75. Résultat : 9000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Valeur acquise (F) : 200 000 F + 9 000 F d'intérêt.",
+        "answer": "209000",
+        "tolerance": 0,
+        "hint": "C + I.",
+        "steps": [
+          "C + I. Résultat : 209000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Escompte (F) : 500 000 F, 12 %, 60 jours.",
+        "answer": "10000",
+        "tolerance": 0,
+        "hint": "V × t × n/36 000.",
+        "steps": [
+          "V × t × n/36 000. Résultat : 10000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mélanger années et mois dans la formule.",
+      "why": "Si t est annuel, la durée doit être en années : 9 mois = 0,75 an, pas 9.",
+      "right": "Convertir la durée dans l'unité du taux."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un prêt à court terme",
+      "situation": "Un commerçant emprunte 400 000 F à 9 % pendant 8 mois.",
+      "tasks": [
+        {
+          "prompt": "Calcule les intérêts.",
+          "points": 3,
+          "hint": "400 000 × 0,09 × 8/12.",
+          "answer": "24 000 F."
+        },
+        {
+          "prompt": "Calcule la somme à rembourser.",
+          "points": 2,
+          "hint": "C + I.",
+          "answer": "424 000 F."
+        },
+        {
+          "prompt": "Que deviennent les intérêts pour 4 mois ?",
+          "points": 2,
+          "hint": "Proportionnel.",
+          "answer": "12 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "I = C × t × n, n en années.",
+        "A = C + I.",
+        "Escompte e = V × t × n/360.",
+        "Valeur nette = V − e.",
+        "Même unité pour t et n."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Intérêt simple",
+          "back": "I = C × t × n."
+        },
+        {
+          "front": "Valeur acquise",
+          "back": "A = C + I."
+        },
+        {
+          "front": "Escompte",
+          "back": "V × t × n/360."
+        },
+        {
+          "front": "Valeur nette",
+          "back": "V − escompte."
+        },
+        {
+          "front": "Année commerciale",
+          "back": "360 jours."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Valeur nette (F) : effet de 500 000 F, escompte de 10 000 F.",
+          "answer": "490000",
+          "tolerance": 0,
+          "hint": "V − e.",
+          "steps": [
+            "V − e. Résultat : 490000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Intérêt (F) : 300 000 F, 4 %, 3 mois.",
+          "answer": "3000",
+          "tolerance": 0,
+          "hint": "300 000 × 0,04 × 0,25.",
+          "steps": [
+            "300 000 × 0,04 × 0,25. Résultat : 3000."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Escompte (F) : 360 000 F, 10 %, 30 jours.",
+          "answer": "3000",
+          "tolerance": 0,
+          "hint": "360 000 × 0,1 × 30/360.",
+          "steps": [
+            "360 000 × 0,1 × 30/360. Résultat : 3000."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Capital (F) rapportant 6 000 F en un an à 5 % :",
+          "answer": "120000",
+          "tolerance": 0,
+          "hint": "6 000/0,05.",
+          "steps": [
+            "6 000/0,05. Résultat : 120000."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'année commerciale compte :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "360 jours"
+            },
+            {
+              "id": "b",
+              "label": "365 jours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "300 jours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Convention.",
+          "steps": [
+            "La bonne réponse est : 360 jours."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "slug": "seconde-physique-optique-reflexion-refraction",
+  "locale": "fr",
+  "topicCode": "PHY.OPTIQUE",
+  "title": "Propagation de la lumière, réflexion et réfraction",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Énoncer la propagation rectiligne de la lumière et expliquer les ombres",
+    "Appliquer les lois de la réflexion",
+    "Appliquer la loi de la réfraction de Snell-Descartes"
+  ],
+  "competences": [
+    "Construire un rayon réfléchi ou réfracté",
+    "Calculer un angle de réfraction"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.LUMIERE"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une ombre se forme derrière un arbre, une cuillère semble brisée dans un verre d'eau, un miroir renvoie ton image. Trois phénomènes, un seul objet d'étude : la lumière et son trajet."
+    },
+    {
+      "type": "definition",
+      "term": "Propagation rectiligne",
+      "md": "Dans un milieu **transparent et homogène**, la lumière se propage **en ligne droite**, à la vitesse d'environ **300 000 km/s** dans le vide. Un faisceau est représenté par des **rayons**. Un milieu peut être transparent, translucide ou opaque."
+    },
+    {
+      "type": "explain",
+      "title": "Ombre et pénombre",
+      "md": "Un objet **opaque** éclairé par une **source ponctuelle** donne une **ombre** nette (zone sans lumière). Avec une **source étendue**, on observe une zone d'**ombre** entourée d'une zone de **pénombre** (partiellement éclairée). Les éclipses de Soleil et de Lune sont des ombres à l'échelle astronomique."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Lois de la réflexion",
+      "md": "1) Le rayon réfléchi est dans le **plan d'incidence** (plan contenant le rayon incident et la normale). 2) L'angle de réflexion est égal à l'angle d'incidence : **r = i**. Les angles sont mesurés par rapport à la **normale** à la surface."
+    },
+    {
+      "type": "explain",
+      "title": "La réfraction",
+      "md": "Quand la lumière passe d'un milieu transparent à un autre, elle **change de direction** : c'est la **réfraction**. L'indice de réfraction n caractérise un milieu : air ≈ 1, eau ≈ 1,33, verre ≈ 1,5. Plus n est grand, plus le rayon se rapproche de la normale."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Loi de Snell-Descartes",
+      "md": "**n₁ sin i₁ = n₂ sin i₂**, avec le rayon réfracté dans le plan d'incidence. Si n₂ > n₁, le rayon se rapproche de la normale. Un rayon qui arrive sous incidence normale (i = 0) n'est pas dévié."
+    },
+    {
+      "type": "example",
+      "title": "Réflexion",
+      "statement": "Un rayon fait un angle d'incidence de 35° avec la normale. Que valent l'angle de réflexion et l'angle entre le rayon réfléchi et le miroir ?",
+      "steps": [
+        "r = i = 35°.",
+        "Angle avec le miroir = 90° − 35° = 55°."
+      ],
+      "result": "r = 35° ; 55° avec le miroir."
+    },
+    {
+      "type": "example",
+      "title": "Réfraction air-verre",
+      "statement": "Un rayon passe de l'air (n = 1) au verre (n = 1,5) avec i = 30°. Calcule r.",
+      "steps": [
+        "sin r = sin 30° / 1,5 = 0,5 / 1,5 = 0,3333.",
+        "r = arcsin(0,3333) ≈ 19,5°."
+      ],
+      "result": "r ≈ 19,5°."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice d'optique",
+      "steps": [
+        "Tracer la normale.",
+        "Repérer les angles par rapport à la normale.",
+        "Appliquer r = i ou la loi de Snell-Descartes.",
+        "Vérifier que l'angle trouvé est cohérent."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans l'air, la lumière se propage :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "En ligne droite"
+          },
+          {
+            "id": "b",
+            "label": "En courbe",
+            "whyWrong": "Non."
+          },
+          {
+            "id": "c",
+            "label": "En zigzag",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "a",
+        "hint": "Milieu homogène.",
+        "steps": [
+          "En ligne droite."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : angle de réflexion = angle d'incidence.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "r = i.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Angle d'incidence 50° : angle de réflexion en degrés ?",
+        "answer": "50",
+        "hint": "r = i.",
+        "steps": [
+          "50°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Quand la lumière passe de l'air à l'eau, le rayon :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "S'éloigne de la normale",
+            "whyWrong": "Cas inverse."
+          },
+          {
+            "id": "b",
+            "label": "Reste identique",
+            "whyWrong": "Seulement si i = 0."
+          },
+          {
+            "id": "c",
+            "label": "Se rapproche de la normale"
+          }
+        ],
+        "answer": "c",
+        "hint": "n eau > n air.",
+        "steps": [
+          "Se rapproche."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mesurer les angles avec la surface.",
+      "why": "On mesure par rapport à la normale.",
+      "right": "Toujours tracer la normale."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier que r = i ne vaut que pour la réflexion.",
+      "why": "Pour la réfraction, i et r diffèrent.",
+      "right": "Utiliser n₁ sin i₁ = n₂ sin i₂."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Rayon air (n = 1) vers verre (n = 1,5), i = 30° : angle de réfraction en degrés ? (arrondi à 0,1)",
+        "answer": "19.5",
+        "tolerance": 0.01,
+        "hint": "sin r = 0,3333.",
+        "steps": [
+          "19,5°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Rayon air vers eau (n = 1,33), i = 45° : sin r (3 décimales) ?",
+        "answer": "0.532",
+        "tolerance": 0.01,
+        "hint": "sin 45° ≈ 0,7071 ; 0,7071/1,33.",
+        "steps": [
+          "0,532."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une paille semble brisée dans un verre d'eau.",
+      "model": "La lumière change de direction en passant de l'eau à l'air : c'est la réfraction. Notre œil voit la paille là où les rayons semblent venir, d'où l'impression qu'elle est brisée.",
+      "checklist": [
+        "J'ai parlé de la réfraction",
+        "J'ai parlé du changement de milieu",
+        "J'ai parlé de l'œil qui place l'image autrement"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Lumière dans une vitre",
+      "situation": "Un rayon lumineux arrive dans l'air sur une plaque de verre (n = 1,5) sous un angle d'incidence de 60°.",
+      "tasks": [
+        {
+          "prompt": "Calcule sin r.",
+          "points": 2,
+          "answer": "sin 60° = 0,866 ; sin r = 0,866 / 1,5 ≈ **0,577**."
+        },
+        {
+          "prompt": "Calcule r en degrés.",
+          "points": 2,
+          "answer": "r = arcsin(0,577) ≈ **35,3°**."
+        },
+        {
+          "prompt": "Le rayon se rapproche-t-il ou s'éloigne-t-il de la normale ?",
+          "points": 1,
+          "answer": "Il se **rapproche** (r < i)."
+        },
+        {
+          "prompt": "Quel angle de réflexion ?",
+          "points": 1,
+          "answer": "**60°** (réflexion)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Propagation rectiligne dans un milieu transparent et homogène.",
+        "Ombre et pénombre.",
+        "Réflexion : r = i.",
+        "Réfraction : n₁ sin i₁ = n₂ sin i₂."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Normale",
+          "back": "Perpendiculaire à la surface au point d'incidence."
+        },
+        {
+          "front": "Loi de la réflexion",
+          "back": "r = i."
+        },
+        {
+          "front": "Indice de l'eau",
+          "back": "≈ 1,33."
+        },
+        {
+          "front": "Snell-Descartes",
+          "back": "n₁ sin i₁ = n₂ sin i₂."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La pénombre apparaît avec :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Une source ponctuelle",
+              "whyWrong": "Ombre nette."
+            },
+            {
+              "id": "b",
+              "label": "Une source étendue"
+            },
+            {
+              "id": "c",
+              "label": "Aucune source",
+              "whyWrong": "Pas de lumière."
+            }
+          ],
+          "answer": "b",
+          "hint": "Taille de la source.",
+          "steps": [
+            "Source étendue."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : sous incidence normale, le rayon n'est pas dévié.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "i = 0.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "i = 25° : angle de réflexion en degrés ?",
+          "answer": "25",
+          "hint": "r = i.",
+          "steps": [
+            "25°."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Indice de l'air :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1,5",
+              "whyWrong": "Verre."
+            },
+            {
+              "id": "b",
+              "label": "1,33",
+              "whyWrong": "Eau."
+            },
+            {
+              "id": "c",
+              "label": "Environ 1"
+            }
+          ],
+          "answer": "c",
+          "hint": "Référence.",
+          "steps": [
+            "1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'angle d'incidence est mesuré :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Avec la normale"
+            },
+            {
+              "id": "b",
+              "label": "Avec la surface",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Avec l'horizon",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "Normale.",
+          "steps": [
+            "Avec la normale."
+          ]
+        }
+      ]
+    }
+  ]
+}

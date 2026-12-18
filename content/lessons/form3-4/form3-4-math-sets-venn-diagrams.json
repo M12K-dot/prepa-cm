@@ -1,0 +1,415 @@
+{
+  "slug": "form3-4-math-sets-venn-diagrams",
+  "locale": "en",
+  "topicCode": "GO.MATH.SETS",
+  "title": "Sets and Venn diagrams with two sets",
+  "subject": "MATH",
+  "exams": [
+    "FORM_3",
+    "FORM_4"
+  ],
+  "level": "Form 3",
+  "series": [],
+  "chapter": "Sets",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Use set notation: elements, subsets, union, intersection and complement",
+    "Represent two sets in a Venn diagram and read numbers from it",
+    "Solve word problems with the formula n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+  ],
+  "competences": [
+    "Fill in a Venn diagram starting from the intersection",
+    "Find an unknown number of elements from a survey"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "F34.MATH.SET.1"
+  ],
+  "sources": [
+    "form3-4-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In a Form 3 class at a school in Limbe, some students play football, some play handball, some play both and a few play neither. How many play only football? How many play no sport at all?\n\nQuestions like these are answered quickly with **sets** and **Venn diagrams**. The key idea is simple: never count the same person twice."
+    },
+    {
+      "type": "hotspots",
+      "title": "The four regions of a Venn diagram",
+      "svg": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"400\" height=\"300\" fill=\"#fff\"/><rect x=\"15\" y=\"20\" width=\"370\" height=\"260\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"150\" r=\"95\" fill=\"#0f766e\" fill-opacity=\"0.25\" stroke=\"#0f766e\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"150\" r=\"95\" fill=\"#d97706\" fill-opacity=\"0.25\" stroke=\"#d97706\" stroke-width=\"2\"/></svg>",
+      "alt": "A rectangle containing two overlapping circles, giving four separate regions.",
+      "points": [
+        {
+          "x": 27.5,
+          "y": 50,
+          "label": "Only F",
+          "md": "In F but not in H: **n(F) − n(F ∩ H)** = 25 − 8 = 17 students play only football."
+        },
+        {
+          "x": 51.3,
+          "y": 50,
+          "label": "F ∩ H",
+          "md": "The overlap: in **both** sets. 8 students play both sports."
+        },
+        {
+          "x": 75,
+          "y": 50,
+          "label": "Only H",
+          "md": "In H but not in F: **n(H) − n(F ∩ H)** = 18 − 8 = 10 students play only handball."
+        },
+        {
+          "x": 12.5,
+          "y": 15,
+          "label": "Neither (F ∪ H)′",
+          "md": "Inside the universal set but outside both circles: 40 − 35 = 5 students."
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Set, element, universal set",
+      "md": "A **set** is a well-defined collection of objects called **elements**. We write sets with curly brackets: A = {2, 4, 6, 8}.\n\n- 4 ∈ A means \"4 is an element of A\"; 5 ∉ A means \"5 is not an element of A\".\n- n(A) is the **number of elements** of A. Here n(A) = 4.\n- The **universal set** U contains all the elements under discussion.\n- The **empty set** ∅ = { } has no element."
+    },
+    {
+      "type": "explain",
+      "title": "Subset, intersection, union and complement",
+      "md": "Let U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {1, 2, 3, 4} and B = {3, 4, 5, 6}.\n\n- **Subset**: C ⊂ A if every element of C is in A. For example {1, 2} ⊂ A.\n- **Intersection** A ∩ B: elements in **both** A and B. A ∩ B = {3, 4}.\n- **Union** A ∪ B: elements in A **or** B (or both), each listed once. A ∪ B = {1, 2, 3, 4, 5, 6}.\n- **Complement** A′: elements of U that are **not** in A. A′ = {5, 6, 7, 8}.",
+      "simpler": "∩ looks like a bridge between the two sets: what they share. ∪ looks like a cup that holds everything from both. The dash in A′ means \"not A\".",
+      "more": "The empty set is a subset of every set, and every set is a subset of itself. A set with k elements has 2ᵏ subsets: {a, b} has 4 subsets, namely ∅, {a}, {b} and {a, b}."
+    },
+    {
+      "type": "explain",
+      "title": "Reading a Venn diagram",
+      "md": "A Venn diagram draws U as a rectangle and each set as a circle inside it. Two overlapping circles create **four regions**:\n\n1. the overlap: A ∩ B (in both);\n2. A only: in A but not in B, written A ∩ B′;\n3. B only: in B but not in A, written A′ ∩ B;\n4. outside both circles: (A ∪ B)′ (in neither).\n\nThe four regions together make up U, and no element belongs to two regions.",
+      "simpler": "Each person or object sits in exactly one of the four regions. Fill the regions, then add them up."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Number of elements in a union",
+      "md": "For any two finite sets A and B:\n\n**n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**\n\nWe subtract n(A ∩ B) because the elements in the overlap were counted once in n(A) and once again in n(B)."
+    },
+    {
+      "type": "method",
+      "title": "Solving a two-set problem",
+      "steps": [
+        "Draw the rectangle U and two overlapping circles, labelled A and B.",
+        "Write the number for the intersection first (or call it x if it is unknown).",
+        "A only = n(A) − n(A ∩ B); B only = n(B) − n(A ∩ B).",
+        "Neither = n(U) − n(A ∪ B).",
+        "Check that the four regions add up to n(U)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Sports in a Limbe class",
+      "statement": "In a class of 40 students, 25 play football (F), 18 play handball (H) and 8 play both. How many play only football, only handball, and neither?",
+      "steps": [
+        "Intersection: n(F ∩ H) = 8.",
+        "Only football: 25 − 8 = 17.",
+        "Only handball: 18 − 8 = 10.",
+        "At least one sport: n(F ∪ H) = 25 + 18 − 8 = 35.",
+        "Neither: 40 − 35 = 5.",
+        "Check: 17 + 8 + 10 + 5 = 40."
+      ],
+      "result": "17 play only football, 10 only handball and 5 play neither."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180'><rect x='10' y='10' width='280' height='160' fill='none' stroke='#475569' stroke-width='2'/><text x='18' y='30' font-size='14' fill='#475569'>U = 40</text><circle cx='120' cy='95' r='60' fill='#047857' fill-opacity='0.15' stroke='#047857' stroke-width='2'/><circle cx='190' cy='95' r='60' fill='#d97706' fill-opacity='0.15' stroke='#d97706' stroke-width='2'/><text x='85' y='45' font-size='14' fill='#047857'>F</text><text x='210' y='45' font-size='14' fill='#d97706'>H</text><text x='88' y='100' font-size='18' fill='#0f172a'>17</text><text x='148' y='100' font-size='18' fill='#0f172a'>8</text><text x='205' y='100' font-size='18' fill='#0f172a'>10</text><text x='262' y='160' font-size='18' fill='#0f172a'>5</text></svg>",
+      "alt": "Rectangle U equal to 40 containing two overlapping circles F and H. Region F only holds 17, the overlap holds 8, H only holds 10 and the outside region holds 5.",
+      "caption": "Start with the overlap (8), then fill the rest: 17 + 8 + 10 + 5 = 40."
+    },
+    {
+      "type": "example",
+      "title": "Finding an unknown intersection",
+      "statement": "At a market in Bamenda, each of 50 traders sells plantain, beans or both. 30 sell plantain and 28 sell beans. How many sell both?",
+      "steps": [
+        "Let x be the number selling both.",
+        "Every trader sells at least one item, so n(P ∪ B) = 50.",
+        "50 = 30 + 28 − x.",
+        "x = 58 − 50 = 8."
+      ],
+      "result": "8 traders sell both; 22 sell only plantain and 20 only beans.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A = {1, 2, 3, 4} and B = {3, 4, 5}. What is A ∩ B?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "{1, 2, 3, 4, 5}",
+            "whyWrong": "That is the union A ∪ B."
+          },
+          {
+            "id": "b",
+            "label": "{3, 4}"
+          },
+          {
+            "id": "c",
+            "label": "{1, 2}",
+            "whyWrong": "These are the elements of A that are not in B."
+          }
+        ],
+        "answer": "b",
+        "hint": "Intersection means elements in both sets.",
+        "steps": [
+          "3 and 4 are the only elements that belong to both A and B.",
+          "A ∩ B = {3, 4}."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the empty set is a subset of every set.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Is there any element of ∅ that is missing from A?",
+        "steps": [
+          "∅ has no element, so none of its elements can be outside A.",
+          "Hence ∅ ⊂ A for every set A: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "n(A) = 12, n(B) = 9 and n(A ∩ B) = 4. Find n(A ∪ B).",
+        "answer": "17",
+        "hint": "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        "steps": [
+          "n(A ∪ B) = 12 + 9 − 4.",
+          "n(A ∪ B) = 17."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MULTI",
+        "difficulty": 2,
+        "prompt": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} and A is the set of even numbers in U. Which of these numbers belong to A′?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "2"
+          },
+          {
+            "id": "b",
+            "label": "3"
+          },
+          {
+            "id": "c",
+            "label": "7"
+          },
+          {
+            "id": "d",
+            "label": "10"
+          }
+        ],
+        "answer": "b,c",
+        "hint": "A′ contains the elements of U that are not even.",
+        "steps": [
+          "A = {2, 4, 6, 8, 10}.",
+          "A′ = {1, 3, 5, 7, 9}.",
+          "Among the choices, 3 and 7 are in A′."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "25 play football and 18 play handball, so 25 + 18 = 43 students play a sport.",
+      "why": "The 8 students who play both have been counted twice, once with football and once with handball. The total can even exceed the class size, which is impossible.",
+      "right": "n(F ∪ H) = 25 + 18 − 8 = 35 students play at least one sport."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing n(F) = 25 inside the \"football only\" region of the Venn diagram.",
+      "why": "The 25 footballers include those who also play handball. The \"only\" region excludes the overlap.",
+      "right": "Football only = 25 − 8 = 17; the circle F as a whole contains 17 + 8 = 25."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "In a survey of 60 people in Buea, 35 drink tea, 30 drink coffee and 10 drink neither. How many drink both tea and coffee?",
+        "answer": "15",
+        "hint": "First find how many drink at least one of the two.",
+        "steps": [
+          "At least one: 60 − 10 = 50.",
+          "50 = 35 + 30 − x.",
+          "x = 65 − 50 = 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many subsets does the set {mango, pawpaw, guava} have?",
+        "answer": "8",
+        "hint": "A set with k elements has 2ᵏ subsets. Do not forget ∅ and the set itself.",
+        "steps": [
+          "k = 3, so 2³ = 8 subsets.",
+          "They are ∅, three with one fruit, three with two fruits, and the whole set."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A ∩ B: elements in both sets; A ∪ B: elements in at least one set; A′: elements of U not in A.",
+        "Two overlapping circles create four regions: A only, both, B only, neither.",
+        "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        "Fill a Venn diagram starting with the intersection.",
+        "Always check that the four regions add up to n(U)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "A ∩ B",
+          "back": "Intersection: elements in both A and B"
+        },
+        {
+          "front": "A ∪ B",
+          "back": "Union: elements in A or B or both, each counted once"
+        },
+        {
+          "front": "A′",
+          "back": "Complement: elements of U that are not in A"
+        },
+        {
+          "front": "n(A ∪ B)",
+          "back": "n(A) + n(B) − n(A ∩ B)"
+        },
+        {
+          "front": "Number of subsets of a set with k elements",
+          "back": "2ᵏ"
+        },
+        {
+          "front": "Number in neither set",
+          "back": "n(U) − n(A ∪ B)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A = {a, e, i, o, u}. Find n(A).",
+          "answer": "5",
+          "hint": "Count the elements.",
+          "steps": [
+            "A has the five elements a, e, i, o and u.",
+            "n(A) = 5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which description matches the region A ∩ B′?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Elements in A but not in B"
+            },
+            {
+              "id": "b",
+              "label": "Elements in both A and B",
+              "whyWrong": "That is A ∩ B."
+            },
+            {
+              "id": "c",
+              "label": "Elements in neither A nor B",
+              "whyWrong": "That is (A ∪ B)′."
+            }
+          ],
+          "answer": "a",
+          "hint": "B′ means \"not in B\".",
+          "steps": [
+            "A ∩ B′ = in A and not in B.",
+            "It is the \"A only\" region."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "In a class of 45 pupils, 20 are in the French club, 15 in the debate club and 7 in both. How many are in neither club?",
+          "answer": "17",
+          "hint": "Find the number in at least one club first.",
+          "steps": [
+            "At least one: 20 + 15 − 7 = 28.",
+            "Neither: 45 − 28 = 17."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "n(B) = 18 and n(A ∩ B) = 6. How many elements are in B only?",
+          "answer": "12",
+          "hint": "Remove the overlap from B.",
+          "steps": [
+            "B only = n(B) − n(A ∩ B).",
+            "18 − 6 = 12."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "n(U) = 34, n(A) = x + 10, n(B) = 2x, n(A ∩ B) = x and 4 elements are in neither set. Find x.",
+          "answer": "10",
+          "hint": "Write n(A ∪ B) in terms of x, then add the 4 elements outside.",
+          "steps": [
+            "n(A ∪ B) = (x + 10) + 2x − x = 2x + 10.",
+            "2x + 10 + 4 = 34.",
+            "2x = 20, so x = 10.",
+            "Check: n(A) = 20, n(B) = 20, both 10, union 30, plus 4 gives 34."
+          ]
+        }
+      ]
+    }
+  ]
+}

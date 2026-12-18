@@ -1,0 +1,398 @@
+{
+  "slug": "bac-pc-effet-compton",
+  "locale": "fr",
+  "topicCode": "PF.PHY.COMPTON",
+  "title": "Effet Compton",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Physique moderne",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire la diffusion d'un photon X sur un électron",
+    "Utiliser la relation de Compton λ' − λ = λ_C(1 − cos θ)",
+    "Faire le bilan d'énergie de la collision"
+  ],
+  "competences": [
+    "Calculer l'énergie transférée à l'électron lors d'une diffusion Compton"
+  ],
+  "prerequisites": [
+    "FS.PHY.PHOTON"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.COMPTON"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'effet photoélectrique prouve que la lumière échange son énergie par paquets. L'**effet Compton** va plus loin : un photon X heurte un électron et rebondit comme une bille, en lui cédant de l'énergie **et de la quantité de mouvement**. Cette expérience confirme que le photon est une vraie particule."
+    },
+    {
+      "type": "definition",
+      "term": "Diffusion Compton",
+      "md": "Collision entre un photon (X ou γ) de longueur d'onde λ et un électron quasi libre au repos. Le photon est **diffusé** avec une longueur d'onde plus grande λ' et l'électron est éjecté."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Photon : énergie et quantité de mouvement",
+      "md": "E = hν = hc/λ ; **p = h/λ** (norme de la quantité de mouvement)."
+    },
+    {
+      "type": "explain",
+      "title": "Conservation",
+      "md": "Dans le choc, l'énergie totale et la quantité de mouvement du système {photon + électron} se conservent. Comme l'électron reçoit de l'énergie, le photon diffusé en a moins : E' < E, donc **λ' > λ**.",
+      "simpler": "Le photon perd de l'énergie comme une bille qui en frappe une autre.",
+      "more": "L'écart λ' − λ est indépendant de la longueur d'onde incidente λ : il ne dépend que de l'angle."
+    },
+    {
+      "type": "formula",
+      "label": "Relation de Compton",
+      "expr": "λ' − λ = (h/(m_e c)) (1 − cos θ)",
+      "md": "θ : angle de diffusion du photon. λ_C = h/(m_e c) = 2,43 × 10⁻¹² m (longueur d'onde de Compton de l'électron)."
+    },
+    {
+      "type": "explain",
+      "title": "Cas particuliers",
+      "md": "- θ = 0 : λ' = λ (pas de choc) ;\n- θ = 90° : Δλ = λ_C = 2,43 pm ;\n- θ = 180° (rétrodiffusion) : Δλ = 2 λ_C = 4,86 pm, décalage **maximal**.",
+      "simpler": "Plus le photon repart en arrière, plus il a cédé d'énergie."
+    },
+    {
+      "type": "formula",
+      "label": "Bilan d'énergie",
+      "expr": "E_c(électron) = hc (1/λ − 1/λ')",
+      "md": "hc = 1240 eV·nm = 1,24 keV·nm."
+    },
+    {
+      "type": "method",
+      "title": "Traiter un problème Compton",
+      "steps": [
+        "Convertir les longueurs d'onde en mètres (ou nm).",
+        "Calculer Δλ = λ_C(1 − cos θ) puis λ' = λ + Δλ.",
+        "Calculer E = hc/λ et E' = hc/λ' en eV.",
+        "Énergie de l'électron : E_c = E − E'.",
+        "Vérifier E' < E et E_c > 0."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Photon X à 90°",
+      "statement": "Un photon de λ = 10,0 pm est diffusé à 90°. Calcule λ' et l'énergie cédée à l'électron.",
+      "steps": [
+        "Δλ = 2,43 × (1 − cos 90°) = 2,43 pm ; λ' = 12,43 pm.",
+        "E = 1240 eV·nm/0,0100 nm = 124 000 eV ; E' = 1240/0,01243 ≈ 99 760 eV.",
+        "E_c = 124 000 − 99 760 ≈ 24 200 eV."
+      ],
+      "result": "λ' = 12,43 pm ; l'électron reçoit environ 24 keV."
+    },
+    {
+      "type": "example",
+      "title": "Rétrodiffusion",
+      "statement": "Quelle est la longueur d'onde maximale du photon diffusé si λ = 5,00 pm ?",
+      "steps": [
+        "θ = 180° : cos θ = −1, Δλ = 2 × 2,43 = 4,86 pm.",
+        "λ'max = 5,00 + 4,86."
+      ],
+      "result": "λ'max = 9,86 pm."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Après la diffusion Compton, la longueur d'onde du photon :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "augmente"
+          },
+          {
+            "id": "b",
+            "label": "diminue",
+            "whyWrong": "Il perd de l'énergie."
+          },
+          {
+            "id": "c",
+            "label": "reste identique",
+            "whyWrong": "Seulement pour θ = 0."
+          }
+        ],
+        "answer": "a",
+        "hint": "E' < E.",
+        "steps": [
+          "λ' > λ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "θ = 90°. Δλ en pm ? (λ_C = 2,43 pm)",
+        "answer": "2.43",
+        "hint": "1 − cos 90° = 1.",
+        "steps": [
+          "2,43 pm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "θ = 180°. Δλ en pm ?",
+        "answer": "4.86",
+        "hint": "1 − (−1) = 2.",
+        "steps": [
+          "2 × 2,43."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Photon de 20,0 pm diffusé à 180°. λ' en pm ?",
+        "answer": "24.86",
+        "hint": "λ + 2λ_C.",
+        "steps": [
+          "20 + 4,86."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Δλ = 1,215 pm. Quel est cos θ ? (λ_C = 2,43 pm)",
+        "answer": "0.5",
+        "hint": "1 − cos θ = Δλ/λ_C = 0,5.",
+        "steps": [
+          "cos θ = 0,5, θ = 60°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : le décalage Compton dépend de la longueur d'onde du photon incident.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Δλ ne dépend que de θ.",
+        "steps": [
+          "Seul θ intervient."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser la conservation de l'énergie seule",
+      "why": "Il faut aussi la quantité de mouvement pour obtenir la relation entre θ et Δλ.",
+      "right": "Deux lois de conservation : énergie et quantité de mouvement."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre λ_C avec la longueur d'onde du photon",
+      "why": "λ_C = h/(m_e c) est une constante de l'électron.",
+      "right": "Δλ = λ_C(1 − cos θ)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi l'effet Compton montre que le photon a une quantité de mouvement.",
+      "model": "Si le photon n'avait qu'une énergie, la conservation de la quantité de mouvement n'aurait aucun sens dans le choc. Or l'électron est éjecté dans une direction qui équilibre la déviation du photon : cela exige que le photon porte une quantité de mouvement p = h/λ.",
+      "checklist": [
+        "Collision comme avec une bille",
+        "Conservation de p",
+        "p = h/λ",
+        "Photon = particule"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Diffusion d'un rayon X",
+      "situation": "Un photon X de λ = 0,0711 nm est diffusé à 90° par un électron au repos. (h = 6,63 × 10⁻³⁴ J·s, c = 3,00 × 10⁸ m/s, m_e = 9,11 × 10⁻³¹ kg)",
+      "tasks": [
+        {
+          "prompt": "Calculer λ_C = h/(m_e c).",
+          "points": 1,
+          "hint": "Constante.",
+          "answer": "λ_C ≈ 2,43 × 10⁻¹² m."
+        },
+        {
+          "prompt": "Calculer λ'.",
+          "points": 1,
+          "hint": "Δλ pour 90°.",
+          "answer": "λ' = 0,0711 + 0,00243 = 0,0735 nm."
+        },
+        {
+          "prompt": "Calculer l'énergie cinétique transmise à l'électron en eV.",
+          "points": 3,
+          "hint": "hc(1/λ − 1/λ').",
+          "answer": "E = 17 440 eV ; E' = 16 860 eV ; E_c ≈ 580 eV."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Photon : E = hc/λ ; p = h/λ.",
+        "Conservation de l'énergie et de la quantité de mouvement.",
+        "λ' − λ = λ_C(1 − cos θ).",
+        "λ_C = h/(m_e c) = 2,43 pm.",
+        "Décalage maximal à 180° : 2λ_C.",
+        "Le décalage ne dépend pas de λ."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation de Compton",
+          "back": "λ' − λ = (h/m_e c)(1 − cos θ)"
+        },
+        {
+          "front": "Longueur d'onde de Compton",
+          "back": "2,43 pm"
+        },
+        {
+          "front": "Quantité de mouvement du photon",
+          "back": "p = h/λ"
+        },
+        {
+          "front": "Décalage maximal",
+          "back": "θ = 180°, Δλ = 4,86 pm"
+        },
+        {
+          "front": "hc",
+          "back": "1240 eV·nm"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Δλ pour θ = 90° en pm ?",
+          "answer": "2.43",
+          "hint": "λ_C.",
+          "steps": [
+            "2,43."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Énergie d'un photon de 0,1 nm en eV ?",
+          "answer": "12400",
+          "hint": "1240/0,1.",
+          "steps": [
+            "12 400 eV."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Quelle constante apparaît dans la relation de Compton ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "h/(m_e c)"
+            },
+            {
+              "id": "b",
+              "label": "h c",
+              "whyWrong": "C'est un produit d'énergie."
+            },
+            {
+              "id": "c",
+              "label": "m_e c²",
+              "whyWrong": "Énergie de masse."
+            }
+          ],
+          "answer": "a",
+          "hint": "Longueur.",
+          "steps": [
+            "λ_C."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "θ = 60°. Δλ en pm ?",
+          "answer": "1.215",
+          "hint": "λ_C × 0,5.",
+          "steps": [
+            "1,215 pm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : à θ = 0, le décalage est maximal.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "cos 0 = 1.",
+          "steps": [
+            "Δλ = 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

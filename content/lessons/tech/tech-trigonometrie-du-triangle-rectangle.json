@@ -1,0 +1,299 @@
+{
+  "slug": "tech-trigonometrie-du-triangle-rectangle",
+  "locale": "fr",
+  "topicCode": "TE.MATH.TRIGO_RECT",
+  "title": "Trigonométrie dans le triangle rectangle",
+  "subject": "MATH",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "CL_1ERE"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4",
+    "G1"
+  ],
+  "chapter": "Maths : trigonométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Utiliser sin, cos, tan",
+    "Calculer un côté ou un angle",
+    "Appliquer Pythagore"
+  ],
+  "competences": [
+    "Maîtriser : Trigonométrie dans le triangle rectangle"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.TRIGO_RECT"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une échelle appuyée à un mur, une rampe, une toiture : tous ces problèmes cachent un **triangle rectangle**. La trigonométrie relie ses **angles** et ses **côtés**."
+    },
+    {
+      "type": "explain",
+      "title": "Les rapports",
+      "md": "Dans un triangle rectangle, l'**hypoténuse** est le côté opposé à l'angle droit. Pour un angle aigu α : **sin α = côté opposé / hypoténuse**, **cos α = côté adjacent / hypoténuse**, **tan α = côté opposé / côté adjacent**. Moyen mnémotechnique : **SOH CAH TOA**. **Pythagore** : hypoténuse² = a² + b². Un triangle 3-4-5 est rectangle : 9 + 16 = 25."
+    },
+    {
+      "type": "explain",
+      "title": "Valeurs et calculs",
+      "md": "Valeurs à connaître : **sin 30° = 0,5** ; **cos 60° = 0,5** ; **sin 45° = cos 45° ≈ 0,707** ; **tan 45° = 1** ; **cos 30° = sin 60° ≈ 0,866**. Pour trouver un côté : **opposé = hypoténuse × sin α**. Une échelle de 5 m forme 60° avec le sol : hauteur = 5 × sin 60° ≈ 4,33 m. Pour trouver un angle on utilise la fonction **réciproque** (arcsin, arccos, arctan) de la calculatrice, en **degrés**."
+    },
+    {
+      "type": "example",
+      "title": "Hauteur d'une échelle",
+      "statement": "Échelle de 5 m, angle de 60° avec le sol.",
+      "steps": [
+        "Hauteur = 5 × sin 60°.",
+        "sin 60° ≈ 0,866."
+      ],
+      "result": "Hauteur ≈ 4,33 m."
+    },
+    {
+      "type": "example",
+      "title": "Pythagore",
+      "statement": "Triangle rectangle de côtés 6 et 8.",
+      "steps": [
+        "Hypoténuse² = 36 + 64."
+      ],
+      "result": "Hypoténuse = 10."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "sin 30° :",
+        "answer": "0.5",
+        "tolerance": 0,
+        "hint": "Valeur usuelle.",
+        "steps": [
+          "Valeur usuelle. Résultat : 0.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "cos 60° :",
+        "answer": "0.5",
+        "tolerance": 0,
+        "hint": "Valeur usuelle.",
+        "steps": [
+          "Valeur usuelle. Résultat : 0.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "tan 45° :",
+        "answer": "1",
+        "tolerance": 0,
+        "hint": "Valeur usuelle.",
+        "steps": [
+          "Valeur usuelle. Résultat : 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Hypoténuse d'un triangle rectangle de côtés 3 et 4 :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "√25.",
+        "steps": [
+          "√25. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Hypoténuse d'un triangle de côtés 6 et 8 :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "√100.",
+        "steps": [
+          "√100. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculatrice en radians.",
+      "why": "Sin 30 doit donner 0,5 en degrés ; en radians le résultat est faux.",
+      "right": "Vérifier le mode DEG."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Rampe d'accès",
+      "situation": "Une rampe de 6 m de long monte avec un angle de 30°.",
+      "tasks": [
+        {
+          "prompt": "Quelle hauteur atteint-elle ?",
+          "points": 2,
+          "hint": "6 × sin 30°.",
+          "answer": "3 m."
+        },
+        {
+          "prompt": "Quelle distance horizontale ? (cos 30° ≈ 0,866)",
+          "points": 3,
+          "hint": "6 × 0,866.",
+          "answer": "≈ 5,2 m."
+        },
+        {
+          "prompt": "Vérifie avec Pythagore.",
+          "points": 3,
+          "hint": "3² + 5,2² ≈ 36.",
+          "answer": "9 + 27,04 ≈ 36 : correct."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "SOH CAH TOA.",
+        "Pythagore.",
+        "sin 30° = 0,5.",
+        "tan 45° = 1.",
+        "Calculatrice en degrés."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "sin",
+          "back": "Opposé/hypoténuse."
+        },
+        {
+          "front": "cos",
+          "back": "Adjacent/hypoténuse."
+        },
+        {
+          "front": "tan",
+          "back": "Opposé/adjacent."
+        },
+        {
+          "front": "Pythagore",
+          "back": "h² = a² + b²."
+        },
+        {
+          "front": "Mode DEG",
+          "back": "Angles en degrés."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Côté opposé à 30° dans un triangle d'hypoténuse 10 :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "10 × 0,5.",
+          "steps": [
+            "10 × 0,5. Résultat : 5."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Côté adjacent à 60° dans un triangle d'hypoténuse 10 :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "10 × 0,5.",
+          "steps": [
+            "10 × 0,5. Résultat : 5."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Hauteur (m) de l'échelle de 5 m à 60° (arrondi au centième) :",
+          "answer": "4.33",
+          "tolerance": 0.01,
+          "hint": "5 × 0,866.",
+          "steps": [
+            "5 × 0,866. Résultat : 4.33."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "tan α avec opposé 3 et adjacent 4 :",
+          "answer": "0.75",
+          "tolerance": 0,
+          "hint": "3/4.",
+          "steps": [
+            "3/4. Résultat : 0.75."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "SOH signifie :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "sinus = opposé/hypoténuse"
+            },
+            {
+              "id": "b",
+              "label": "sinus = adjacent/hypoténuse",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "sinus = opposé/adjacent",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Mnémotechnique.",
+          "steps": [
+            "La bonne réponse est : sinus = opposé/hypoténuse."
+          ]
+        }
+      ]
+    }
+  ]
+}

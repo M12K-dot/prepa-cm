@@ -1,0 +1,399 @@
+{
+  "slug": "tech-transmissions-engrenages-poulies",
+  "locale": "fr",
+  "topicCode": "TE.TECH.MECA",
+  "title": "Transmissions de puissance : engrenages et poulies-courroie",
+  "subject": "TECH",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F1, F4",
+  "series": [
+    "F1",
+    "F4"
+  ],
+  "chapter": "Mécanique : transmission du mouvement",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le rapport de transmission d'un engrenage ou d'un système poulies-courroie",
+    "Calculer la vitesse de sortie d'un train à plusieurs étages",
+    "Relier couple et vitesse pour un rendement de 1"
+  ],
+  "competences": [
+    "Dimensionner un réducteur simple à partir des nombres de dents"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F1.TRANSMISSIONS"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un moteur tourne à 1 500 tr/min, mais le tambour d'un treuil doit tourner à 500 tr/min en développant un grand couple. Pour y arriver, on utilise un **réducteur** : engrenages ou poulies-courroie. Il suffit de connaître les nombres de dents ou les diamètres pour tout calculer."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 150'><circle cx='66' cy='82' r='26' fill='#dbeafe' stroke='#1d4ed8' stroke-width='4' stroke-dasharray='5 4'/><circle cx='66' cy='82' r='4' fill='#1d4ed8'/><circle cx='150' cy='82' r='52' fill='#dcfce7' stroke='#047857' stroke-width='5' stroke-dasharray='6 5'/><circle cx='150' cy='82' r='5' fill='#047857'/><text x='38' y='26' font-size='11' fill='#1d4ed8'>moteur</text><text x='38' y='40' font-size='12' fill='#1d4ed8'>Z1 = 20</text><text x='18' y='128' font-size='11' fill='#1d4ed8'>1500 tr/min</text><text x='236' y='44' font-size='11' text-anchor='middle' fill='#047857'>sortie</text><text x='236' y='60' font-size='12' text-anchor='middle' fill='#047857'>Z2 = 60</text><text x='236' y='128' font-size='11' text-anchor='middle' fill='#047857'>500 tr/min</text><text x='150' y='146' font-size='12' text-anchor='middle' fill='#0f172a'>r = Z1/Z2 = n2/n1 = 1/3</text></svg>",
+      "alt": "Deux roues dentées en prise : un petit pignon moteur (Z1 = 20 dents, 1500 tr/min) entraîne une grande roue (Z2 = 60 dents, 500 tr/min). Le rapport de transmission est r = Z1/Z2 = n2/n1 = 1/3.",
+      "caption": "Rapport r = Z1/Z2 = n2/n1. Les deux roues tournent en sens inverses ; la grande roue tourne plus lentement mais avec plus de couple."
+    },
+    {
+      "type": "definition",
+      "term": "Rapport de transmission",
+      "md": "Rapport r = n_sortie / n_entrée. Si r < 1, le mécanisme est un **réducteur** (la sortie tourne moins vite) ; si r > 1, un **multiplicateur**."
+    },
+    {
+      "type": "formula",
+      "label": "Engrenage",
+      "expr": "r = n2 / n1 = Z1 / Z2",
+      "md": "Z1 : nombre de dents de la roue menante (entrée) ; Z2 : roue menée (sortie)."
+    },
+    {
+      "type": "formula",
+      "label": "Poulies-courroie",
+      "expr": "r = n2 / n1 = d1 / d2",
+      "md": "d1 et d2 sont les diamètres des poulies motrice et réceptrice."
+    },
+    {
+      "type": "formula",
+      "label": "Module et entraxe",
+      "expr": "m = d / Z ; entraxe a = m (Z1 + Z2) / 2",
+      "md": "Deux roues dentées engrenées ont le même module m."
+    },
+    {
+      "type": "explain",
+      "title": "Train à plusieurs étages",
+      "md": "Quand deux étages se suivent, les rapports se **multiplient** : r_total = r1 × r2. Un réducteur à deux étages est ainsi bien plus compact qu'un seul grand engrenage pour obtenir un grand rapport de réduction.",
+      "simpler": "Chaque étage divise la vitesse : on multiplie les rapports."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse, couple et puissance",
+      "md": "La puissance ne se crée pas : P = C × ω. Avec un rendement de 1, ce que le réducteur fait perdre en vitesse, il le fait gagner en couple. Si r = 1/3, la vitesse est divisée par 3 et le couple est multiplié par 3. Avec un rendement η < 1, le couple de sortie est un peu plus petit.",
+      "more": "C2 = C1 × η / r."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une transmission",
+      "steps": [
+        "Repérer l'entrée (menante) et la sortie (menée).",
+        "Calculer r = Z1/Z2 ou d1/d2.",
+        "Multiplier les rapports pour un train à plusieurs étages.",
+        "Calculer n2 = r × n1 et, avec η = 1, C2 = C1/r."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Un étage",
+      "statement": "Z1 = 20, Z2 = 60, n1 = 1 500 tr/min. Calcule r et n2.",
+      "steps": [
+        "r = 20/60 = 1/3.",
+        "n2 = 1 500/3 = 500 tr/min."
+      ],
+      "result": "r = 1/3 ; n2 = 500 tr/min."
+    },
+    {
+      "type": "example",
+      "title": "Poulies",
+      "statement": "d1 = 100 mm, d2 = 200 mm, n1 = 1 000 tr/min. n2 ?",
+      "steps": [
+        "r = 100/200 = 0,5.",
+        "n2 = 500 tr/min."
+      ],
+      "result": "500 tr/min."
+    },
+    {
+      "type": "example",
+      "title": "Deux étages",
+      "statement": "Étage 1 : 20/60 ; étage 2 : 15/45 ; n1 = 1 800 tr/min. n2 ?",
+      "steps": [
+        "r1 = 1/3 ; r2 = 1/3.",
+        "r_total = 1/9.",
+        "n2 = 1 800/9 = 200 tr/min."
+      ],
+      "result": "200 tr/min."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Pour un engrenage, le rapport de transmission est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Z1 / Z2 (menante sur menée)"
+          },
+          {
+            "id": "b",
+            "label": "Z2 / Z1",
+            "whyWrong": "C'est l'inverse."
+          }
+        ],
+        "answer": "a",
+        "hint": "r = n2/n1 = Z1/Z2.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Module m = 2 mm, Z = 30 dents. Diamètre primitif d (en mm) ?",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "d = m × Z.",
+        "steps": [
+          "60."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Z1 = 20, Z2 = 60, n1 = 1 500. n2 (tr/min) ?",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "n1 × Z1/Z2.",
+        "steps": [
+          "500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Poulies d1 = 100, d2 = 200, n1 = 1 000 tr/min. n2 ?",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "n1 × d1/d2.",
+        "steps": [
+          "500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "m = 2, Z1 = 20, Z2 = 60. Entraxe (mm) ?",
+        "answer": "80",
+        "tolerance": 0,
+        "hint": "m(Z1+Z2)/2.",
+        "steps": [
+          "2 × 80 / 2 = 80."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Deux étages 1/3 et 1/3, n1 = 1 800 tr/min. n2 ?",
+        "answer": "200",
+        "tolerance": 0,
+        "hint": "1 800/9.",
+        "steps": [
+          "200."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Réducteur de rapport 1/3, rendement 1, C1 = 10 N·m. C2 (N·m) ?",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "C2 = C1/r.",
+        "steps": [
+          "30."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Inverser entrée et sortie : r = Z2/Z1.",
+      "why": "Le rapport r = n2/n1 se calcule comme Z1/Z2, avec 1 la roue motrice. Avec Z2/Z1, on trouve une vitesse de sortie plus grande alors que le mécanisme réduit.",
+      "right": "Menante au numérateur : r = Z1/Z2."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi un réducteur augmente le couple.",
+      "model": "La puissance transmise P = C × ω ne change pas, au rendement près. Si la vitesse de sortie est divisée par 3, le couple doit être multiplié par 3 pour que P reste la même. Le réducteur échange donc de la vitesse contre du couple.",
+      "checklist": [
+        "Cite P = C × ω",
+        "Parle de la vitesse divisée",
+        "Conclut sur le couple multiplié"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Réducteur de treuil",
+      "situation": "Un moteur de 1 800 tr/min et de couple 10 N·m entraîne un tambour par deux engrenages : 20 dents sur 60 dents, puis 15 dents sur 45 dents. On néglige les pertes.",
+      "tasks": [
+        {
+          "prompt": "Calcule le rapport de chaque étage.",
+          "points": 2,
+          "hint": "Z1/Z2.",
+          "answer": "r1 = 1/3 ; r2 = 1/3."
+        },
+        {
+          "prompt": "Calcule le rapport total et la vitesse du tambour.",
+          "points": 3,
+          "hint": "Multiplie.",
+          "answer": "r = 1/9 ; n = 200 tr/min."
+        },
+        {
+          "prompt": "Calcule le couple sur le tambour.",
+          "points": 3,
+          "hint": "C2 = C1/r.",
+          "answer": "C = 10 × 9 = 90 N·m."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "r = n2/n1 = Z1/Z2 (engrenage) ou d1/d2 (poulies).",
+        "r < 1 : réducteur.",
+        "Étages en série : on multiplie les rapports.",
+        "Rendement 1 : C2 = C1/r.",
+        "Module m = d/Z ; entraxe a = m(Z1 + Z2)/2."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Rapport d'un engrenage",
+          "back": "Z1 / Z2."
+        },
+        {
+          "front": "Rapport poulies-courroie",
+          "back": "d1 / d2."
+        },
+        {
+          "front": "Module",
+          "back": "m = d / Z."
+        },
+        {
+          "front": "Entraxe",
+          "back": "m (Z1 + Z2) / 2."
+        },
+        {
+          "front": "Deux étages",
+          "back": "r = r1 × r2."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Z1 = 10, Z2 = 40. Rapport r ?",
+          "answer": "0.25",
+          "tolerance": 0,
+          "hint": "10/40.",
+          "steps": [
+            "0,25."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un réducteur diminue :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la vitesse"
+            },
+            {
+              "id": "b",
+              "label": "le couple",
+              "whyWrong": "Il l'augmente."
+            }
+          ],
+          "answer": "a",
+          "hint": "r < 1.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Poulies d1 = 80, d2 = 160, n1 = 1 200 tr/min. n2 ?",
+          "answer": "600",
+          "tolerance": 0,
+          "hint": "Moitié.",
+          "steps": [
+            "600."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Module 3, Z = 20. Diamètre primitif (mm) ?",
+          "answer": "60",
+          "tolerance": 0,
+          "hint": "m × Z.",
+          "steps": [
+            "60."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "r = 1/4, C1 = 5 N·m, rendement 1. C2 (N·m) ?",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "C1/r.",
+          "steps": [
+            "20."
+          ]
+        }
+      ]
+    }
+  ]
+}

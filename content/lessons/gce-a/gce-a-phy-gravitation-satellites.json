@@ -1,0 +1,410 @@
+{
+  "slug": "gce-a-phy-gravitation-satellites",
+  "locale": "en",
+  "topicCode": "PG.APHY.GRAVITATION",
+  "title": "Gravitation: Newton's law, field and satellites",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Fields",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use Newton's law of gravitation and field strength",
+    "Calculate orbital speed and period of a satellite",
+    "Describe a geostationary orbit"
+  ],
+  "competences": [
+    "Use the inverse-square relationship",
+    "Apply circular-motion ideas to orbits"
+  ],
+  "prerequisites": [
+    "PG.APHY.CIRCULAR"
+  ],
+  "syllabusRefs": [
+    "GCE-A.PHY.PG.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A satellite orbiting 36 000 km above Cameroon carries TV signals and appears fixed in the sky. Newton's law of gravitation and circular motion explain why. Data: G = 6.67 × 10⁻¹¹ N m² kg⁻², M_Earth = 5.97 × 10²⁴ kg, R_Earth = 6.37 × 10⁶ m."
+    },
+    {
+      "type": "explain",
+      "title": "Newton's law and the field",
+      "md": "Two point masses attract with F = GMm/r². The **gravitational field strength** at distance r from a mass M is g = GM/r² (force per unit mass), directed towards M. The gravitational potential is V = −GM/r.",
+      "simpler": "Double the distance and the force becomes a quarter."
+    },
+    {
+      "type": "explain",
+      "title": "Satellite orbits",
+      "md": "For a circular orbit, gravity supplies the centripetal force: GMm/r² = mv²/r, so v = √(GM/r) and, using T = 2πr/v, T² = 4π²r³/(GM): T² ∝ r³ (Kepler's third law). A **geostationary** satellite orbits above the equator with T = 24 h, so it stays above the same point.",
+      "simpler": "Higher orbits are slower and take longer."
+    },
+    {
+      "type": "definition",
+      "term": "Gravitational field strength",
+      "md": "The force per unit mass on a small test mass: g = F/m."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Newton's law of gravitation",
+      "md": "Every point mass attracts every other with a force proportional to the product of the masses and inversely proportional to the square of their separation."
+    },
+    {
+      "type": "formula",
+      "label": "Force",
+      "expr": "F = G M m / r²"
+    },
+    {
+      "type": "formula",
+      "label": "Field strength",
+      "expr": "g = G M / r²"
+    },
+    {
+      "type": "formula",
+      "label": "Orbital speed",
+      "expr": "v = √(GM/r)"
+    },
+    {
+      "type": "formula",
+      "label": "Kepler's third law",
+      "expr": "T² = 4π² r³ / (G M)"
+    },
+    {
+      "type": "formula",
+      "label": "Potential and escape speed",
+      "expr": "V = −GM/r ; v_esc = √(2GM/R)"
+    },
+    {
+      "type": "method",
+      "title": "Satellite problems",
+      "steps": [
+        "Radius r is measured from the centre of the Earth: add R to the altitude.",
+        "Equate gravity with mv²/r.",
+        "Find v from √(GM/r), then T = 2πr/v.",
+        "For geostationary use T = 24 h and solve r³."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Surface field",
+      "statement": "Find g at the Earth's surface.",
+      "steps": [
+        "g = 6.67×10⁻¹¹ × 5.97×10²⁴ / (6.37×10⁶)²",
+        "= 3.98×10¹⁴ / 4.06×10¹³."
+      ],
+      "result": "g ≈ 9.81 m s⁻²"
+    },
+    {
+      "type": "example",
+      "title": "Low orbit",
+      "statement": "A satellite orbits 400 km above the surface. Find its speed and period.",
+      "steps": [
+        "r = 6.77×10⁶ m.",
+        "v = √(3.98×10¹⁴/6.77×10⁶) = 7.67×10³ m s⁻¹.",
+        "T = 2πr/v = 5.55×10³ s."
+      ],
+      "result": "v ≈ 7.7 km s⁻¹, T ≈ 92 min"
+    },
+    {
+      "type": "example",
+      "title": "Geostationary orbit",
+      "statement": "Find the orbital radius for T = 86 400 s.",
+      "steps": [
+        "r³ = GMT²/4π² = 3.98×10¹⁴ × 7.47×10⁹ / 39.5 = 7.53×10²².",
+        "r = 4.22×10⁷ m."
+      ],
+      "result": "r ≈ 4.22×10⁷ m, altitude ≈ 3.6×10⁷ m"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "If the distance between two masses doubles, the gravitational force:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "halves",
+            "whyWrong": "It is an inverse-square law."
+          },
+          {
+            "id": "b",
+            "label": "falls to a quarter"
+          },
+          {
+            "id": "c",
+            "label": "doubles",
+            "whyWrong": "It falls with distance."
+          }
+        ],
+        "answer": "b",
+        "hint": "1/r².",
+        "steps": [
+          "1/4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: at a height of one Earth radius above the surface, g is about one quarter of its surface value.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "r becomes 2R.",
+        "steps": [
+          "g ∝ 1/r²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find g in m s⁻² at a height of 2R above the surface (r = 3R). Use 9.81 m s⁻² at the surface, to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "1.09",
+        "hint": "Divide by 9.",
+        "steps": [
+          "9.81/9 = 1.09."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the force between masses of 1000 kg and 2000 kg, 10 m apart, in units of 10⁻⁶ N to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "1.33",
+        "hint": "GMm/r².",
+        "steps": [
+          "6.67×10⁻¹¹ × 2×10⁶/100 = 1.33×10⁻⁶ N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the orbital speed in m s⁻¹ at r = 7.0 × 10⁶ m, to 3 significant figures.",
+        "tolerance": 0.005,
+        "answer": "7540",
+        "hint": "√(GM/r).",
+        "steps": [
+          "√(3.98×10¹⁴/7×10⁶) = 7540."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A satellite's orbital radius is multiplied by 4. By what factor is its period multiplied?",
+        "answer": "8",
+        "hint": "T² ∝ r³.",
+        "steps": [
+          "4^1.5 = 8."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the altitude as r.",
+      "why": "In GM/r² the distance is measured from the centre of the Earth.",
+      "right": "r = R + altitude."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a satellite in orbit does not fall to the Earth.",
+      "model": "It is falling, but it also moves sideways so fast that the Earth's surface curves away at the same rate. Gravity provides exactly the centripetal force for the circular path.",
+      "checklist": [
+        "I said gravity supplies the centripetal force",
+        "I mentioned the sideways speed",
+        "I did not say there is no gravity in space"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A television satellite",
+      "situation": "A communications satellite is in a geostationary orbit (T = 24 h = 86 400 s).",
+      "tasks": [
+        {
+          "prompt": "Find its orbital radius.",
+          "points": 3,
+          "hint": "T² = 4π²r³/GM.",
+          "answer": "r³ = GMT²/4π² = 7.53×10²², r = 4.22×10⁷ m."
+        },
+        {
+          "prompt": "Find its speed from v = 2πr/T.",
+          "points": 2,
+          "hint": "Distance over time.",
+          "answer": "v = 2π × 4.22×10⁷ / 86 400 ≈ 3.07×10³ m s⁻¹."
+        },
+        {
+          "prompt": "Check with v = √(GM/r).",
+          "points": 1,
+          "hint": "Compare.",
+          "answer": "√(3.98×10¹⁴/4.22×10⁷) = 3.07×10³ m s⁻¹: the same."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Newton's law",
+          "back": "F = GMm/r²"
+        },
+        {
+          "front": "Field strength",
+          "back": "g = GM/r²"
+        },
+        {
+          "front": "Orbital speed",
+          "back": "√(GM/r)"
+        },
+        {
+          "front": "Kepler III",
+          "back": "T² ∝ r³"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Inverse-square force and field.",
+        "Orbits: gravity = centripetal force.",
+        "v falls and T rises with r.",
+        "Geostationary: T = 24 h over the equator."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the gravitational potential at the Earth's surface in MJ kg⁻¹ to 1 decimal place.",
+          "tolerance": 0.005,
+          "answer": "-62.5",
+          "hint": "−GM/R.",
+          "steps": [
+            "−3.98×10¹⁴/6.37×10⁶ = −6.25×10⁷ J kg⁻¹."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the orbital speed of a satellite is independent of the satellite's mass.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "m cancels in GMm/r² = mv²/r.",
+          "steps": [
+            "v = √(GM/r)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "The radius of an orbit is doubled. Find the factor by which the period is multiplied, to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "2.83",
+          "hint": "2^1.5.",
+          "steps": [
+            "2.83."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A geostationary satellite:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "orbits above the equator with a 24-hour period"
+            },
+            {
+              "id": "b",
+              "label": "orbits over the poles",
+              "whyWrong": "A polar orbit is not geostationary."
+            },
+            {
+              "id": "c",
+              "label": "has zero weight",
+              "whyWrong": "Gravity still acts on it."
+            }
+          ],
+          "answer": "a",
+          "hint": "It looks fixed in the sky.",
+          "steps": [
+            "Above the equator, T = 24 h."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the escape speed from the Earth in km s⁻¹ to 1 decimal place.",
+          "tolerance": 0.005,
+          "answer": "11.2",
+          "hint": "√(2GM/R).",
+          "steps": [
+            "√(2 × 6.25×10⁷) = 1.12×10⁴ m s⁻¹."
+          ]
+        }
+      ]
+    }
+  ]
+}

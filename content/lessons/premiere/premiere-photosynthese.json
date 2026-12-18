@@ -1,0 +1,557 @@
+{
+  "slug": "premiere-photosynthese",
+  "locale": "fr",
+  "topicCode": "FS.SVT.PHOTOSYNTHESE",
+  "title": "La photosynthèse : chloroplaste, deux phases et facteurs limitants",
+  "subject": "SVT",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Nutrition et métabolisme",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Écrire l'équation globale de la photosynthèse et localiser ses étapes dans le chloroplaste",
+    "Distinguer la phase photochimique et la phase non photochimique, avec leurs réactifs et produits",
+    "Interpréter des expériences historiques et des courbes montrant l'effet des facteurs limitants"
+  ],
+  "competences": [
+    "Exploiter des résultats expérimentaux (isotopes, chloroplastes isolés) pour établir l'origine de l'oxygène",
+    "Lire une courbe d'intensité photosynthétique et identifier le facteur limitant"
+  ],
+  "prerequisites": [
+    "FS.SVT.RESPI_FERM"
+  ],
+  "syllabusRefs": [
+    "CL1.SVT.PHOTOSYNTHESE"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026",
+    "premiere-sujet-probatoire-d-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans les plantations de l'Est et du Centre, les cacaoyers poussent à l'ombre de grands arbres, tandis que le maïs de l'Adamaoua réclame le plein soleil. Toutes ces plantes fabriquent leur propre matière organique à partir de trois ingrédients très simples : la **lumière**, le **dioxyde de carbone** de l'air et l'**eau** du sol.\n\nCe processus, la **photosynthèse**, nourrit presque toute la vie sur Terre et rejette le dioxygène que nous respirons. Voyons où et comment il se déroule."
+    },
+    {
+      "type": "explain",
+      "title": "Le bilan global",
+      "md": "Dans les cellules chlorophylliennes, en présence de lumière, la plante fabrique des glucides (glucose, puis amidon) à partir de CO₂ et d'H₂O, et rejette du O₂.\n\nLe bilan global s'écrit :\n\n6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O (lumière, chlorophylle)\n\nOn écrit souvent la forme simplifiée 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂. La forme avec 12 H₂O montre mieux que **tout le dioxygène vient de l'eau** (12 molécules d'eau fournissent les 12 atomes O des 6 O₂).",
+      "simpler": "La plante est une petite usine solaire : elle prend du CO₂ et de l'eau, utilise l'énergie de la lumière, fabrique du sucre et rejette de l'oxygène.",
+      "more": "La photosynthèse convertit l'énergie lumineuse en énergie chimique stockée dans les liaisons du glucose. La respiration fait l'inverse : elle libère cette énergie."
+    },
+    {
+      "type": "hotspots",
+      "title": "Le chloroplaste",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#f8fafc'/><ellipse cx='200' cy='150' rx='180' ry='110' fill='#dcfce7' stroke='#15803d' stroke-width='3'/><ellipse cx='200' cy='150' rx='168' ry='98' fill='#ecfccb' stroke='#15803d' stroke-width='3'/><rect x='72' y='95' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='72' y='106' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='72' y='117' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='72' y='128' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='72' y='139' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='172' y='140' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='172' y='151' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='172' y='162' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='172' y='173' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='172' y='184' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='267' y='100' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='267' y='111' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='267' y='122' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='267' y='133' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><rect x='267' y='144' width='56' height='9' rx='4' fill='#15803d' stroke='#15803d' stroke-width='2'/><path d='M128 125L172 168M228 168L267 130' fill='none' stroke='#15803d' stroke-width='5' stroke-linecap='round'/><circle cx='150' cy='205' r='14' fill='#fff' stroke='#a16207' stroke-width='2'/><path d='M245 215q10 -18 22 0t-12 8' fill='none' stroke='#b91c1c' stroke-width='2' stroke-linecap='round'/></svg>",
+      "alt": "Un organite ovale à double enveloppe contenant des piles de disques reliées entre elles, un grain clair et un petit filament.",
+      "points": [
+        {
+          "x": 50,
+          "y": 14,
+          "label": "Enveloppe (double membrane)",
+          "md": "Elle délimite le chloroplaste et contrôle les échanges avec le cytoplasme."
+        },
+        {
+          "x": 25,
+          "y": 41,
+          "label": "Granum (pile de thylakoïdes)",
+          "md": "Les membranes des thylakoïdes portent la chlorophylle : siège de la **phase photochimique** (O₂, ATP, composés réduits)."
+        },
+        {
+          "x": 37.5,
+          "y": 49,
+          "label": "Lamelle reliant les grana",
+          "md": "Thylakoïde allongé qui relie les piles."
+        },
+        {
+          "x": 75,
+          "y": 68.3,
+          "label": "Stroma",
+          "md": "Liquide interne : siège de la **phase chimique** (cycle de Calvin), qui fixe le CO₂."
+        },
+        {
+          "x": 37.5,
+          "y": 68.3,
+          "label": "Grain d'amidon",
+          "md": "Mise en réserve des glucides fabriqués."
+        },
+        {
+          "x": 63.7,
+          "y": 71.7,
+          "label": "ADN du chloroplaste",
+          "md": "Le chloroplaste possède son propre ADN."
+        }
+      ]
+    },
+    {
+      "type": "lab",
+      "title": "Lumière et CO₂ : le facteur limitant",
+      "md": "Modèle simplifié (unités arbitraires). Augmente la lumière : la courbe plafonne. Augmente le CO₂ : le plafond monte.",
+      "params": [
+        {
+          "name": "c",
+          "label": "Teneur en CO₂",
+          "unit": "%",
+          "min": 0.01,
+          "max": 0.2,
+          "step": 0.01,
+          "value": 0.04
+        },
+        {
+          "name": "l",
+          "label": "Éclairement",
+          "unit": "u.a.",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "value": 30
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 100,
+        "yMin": 0,
+        "yMax": 100,
+        "xLabel": "éclairement (u.a.)",
+        "yLabel": "intensité photosynthétique",
+        "curves": [
+          {
+            "expr": "100*c/(c+0.04)*x/(x+15)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Intensité à cet éclairement",
+          "expr": "100*c/(c+0.04)*l/(l+15)",
+          "digits": 1,
+          "unit": "u.a."
+        },
+        {
+          "label": "Plafond permis par le CO₂",
+          "expr": "100*c/(c+0.04)",
+          "digits": 1,
+          "unit": "u.a."
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Chloroplaste",
+      "md": "Organite des cellules chlorophylliennes, entouré de deux membranes. Il contient des sacs aplatis, les **thylakoïdes**, dont la membrane porte les pigments (chlorophylles, caroténoïdes), baignant dans un liquide, le **stroma**. C'est le siège de la photosynthèse."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 170'><ellipse cx='150' cy='85' rx='135' ry='70' fill='#dcfce7' stroke='#047857' stroke-width='2.5'/><ellipse cx='150' cy='85' rx='127' ry='62' fill='none' stroke='#047857'/><rect x='70' y='60' width='40' height='8' rx='4' fill='#15803d'/><rect x='70' y='70' width='40' height='8' rx='4' fill='#15803d'/><rect x='70' y='80' width='40' height='8' rx='4' fill='#15803d'/><rect x='170' y='85' width='40' height='8' rx='4' fill='#15803d'/><rect x='170' y='95' width='40' height='8' rx='4' fill='#15803d'/><rect x='170' y='105' width='40' height='8' rx='4' fill='#15803d'/><text x='55' y='110' font-size='11' fill='#0f172a'>thylakoïdes :</text><text x='55' y='123' font-size='11' fill='#0f172a'>phase photochimique</text><text x='150' y='50' font-size='11' fill='#0f172a'>stroma : phase</text><text x='150' y='63' font-size='11' fill='#0f172a'>non photochimique</text></svg>",
+      "alt": "Schéma d'un chloroplaste ovale à double membrane ; des empilements de thylakoïdes verts, siège de la phase photochimique, baignent dans le stroma, siège de la phase non photochimique.",
+      "caption": "Les deux phases de la photosynthèse ont lieu dans deux compartiments du chloroplaste."
+    },
+    {
+      "type": "explain",
+      "title": "Deux phases complémentaires",
+      "md": "**1. Phase photochimique** (dans les **thylakoïdes**, uniquement à la lumière) :\n\n- les pigments captent l'énergie lumineuse ;\n- l'eau est décomposée : c'est la **photolyse de l'eau** ; elle libère du **O₂**, des protons et des électrons ;\n- il se forme des composés riches en énergie : l'**ATP** et un transporteur réduit (noté RH₂ ou NADPH).\n\n**2. Phase non photochimique** (dans le **stroma**) :\n\n- le **CO₂** est fixé sur une molécule à 5 carbones (le ribulose bisphosphate), grâce à une enzyme, la rubisco ;\n- en utilisant l'ATP et le RH₂ de la phase photochimique, le carbone est **réduit** en glucides (trioses, puis glucose et amidon) : c'est le **cycle de Calvin**.",
+      "simpler": "Phase 1 : la lumière casse l'eau, libère l'oxygène et « recharge des batteries » (ATP, RH₂). Phase 2 : ces batteries servent à transformer le CO₂ en sucre.",
+      "more": "La phase non photochimique n'utilise pas directement la lumière, mais elle s'arrête très vite à l'obscurité, car elle n'est plus alimentée en ATP et en RH₂."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Couplage des deux phases",
+      "md": "- La phase photochimique fournit l'**ATP** et le **RH₂** nécessaires à la phase non photochimique.\n- La phase non photochimique régénère l'ADP et le R (forme oxydée), indispensables à la phase photochimique.\n- Les deux phases sont donc **interdépendantes** : si l'une s'arrête, l'autre s'arrête aussi."
+    },
+    {
+      "type": "example",
+      "title": "D'où vient le dioxygène ? L'expérience des isotopes",
+      "statement": "On cultive des algues chlorophylliennes à la lumière. Lot 1 : eau marquée à l'oxygène 18 (H₂¹⁸O) et CO₂ normal. Lot 2 : eau normale et CO₂ marqué (C¹⁸O₂). Seul le dioxygène dégagé par le lot 1 contient de l'oxygène 18. Interprète.",
+      "steps": [
+        "Lot 1 : le marquage de l'eau se retrouve dans le O₂ rejeté.",
+        "Lot 2 : le marquage du CO₂ ne se retrouve pas dans le O₂ rejeté.",
+        "Le dioxygène provient donc de la décomposition de l'eau, pas du CO₂."
+      ],
+      "result": "Le O₂ rejeté par la photosynthèse provient de la photolyse de l'eau ; l'oxygène du CO₂ se retrouve dans les glucides (et dans l'eau formée)."
+    },
+    {
+      "type": "explain",
+      "title": "Les facteurs qui limitent la photosynthèse",
+      "md": "On mesure l'**intensité photosynthétique** par le volume de O₂ dégagé (ou de CO₂ absorbé) par unité de temps. Elle dépend notamment de :\n\n- l'**intensité lumineuse** ;\n- la **concentration en CO₂** ;\n- la **température** (activité des enzymes du stroma).\n\nQuand on augmente un facteur, l'intensité augmente puis atteint un **plateau** : un autre facteur est devenu **limitant**. Le facteur limitant est celui dont la valeur, trop faible, freine le processus.",
+      "simpler": "C'est comme une chaîne de fabrication : on va aussi vite que le poste le plus lent. Augmenter la lumière ne sert à rien si c'est le CO₂ qui manque."
+    },
+    {
+      "type": "method",
+      "title": "Lire une courbe de photosynthèse",
+      "steps": [
+        "Identifier la grandeur mesurée (O₂ dégagé, CO₂ absorbé) et le facteur qui varie en abscisse.",
+        "Repérer la partie croissante : ce facteur est limitant.",
+        "Repérer le plateau : un autre facteur est devenu limitant.",
+        "Comparer plusieurs courbes : si le plateau monte quand on augmente un second facteur, c'est lui qui limitait.",
+        "Conclure par une phrase avec les valeurs lues."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Lumière et CO₂ chez une plante aquatique",
+      "statement": "On mesure le O₂ dégagé par une plante aquatique selon l'intensité lumineuse, avec deux teneurs en CO₂ dans l'eau. Avec peu de CO₂, le dégagement augmente puis plafonne à 20 unités. Avec beaucoup de CO₂, il augmente puis plafonne à 45 unités. Interprète.",
+      "steps": [
+        "Aux faibles éclairements, les deux courbes montent ensemble : la lumière est limitante.",
+        "Avec peu de CO₂, le plateau apparaît à 20 unités : augmenter la lumière n'agit plus, le CO₂ est devenu limitant.",
+        "Avec plus de CO₂, le plateau est plus haut (45 unités), ce qui confirme que le CO₂ limitait."
+      ],
+      "result": "La lumière limite aux faibles éclairements ; aux forts éclairements, c'est la teneur en CO₂ qui limite.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Où se déroule la phase photochimique de la photosynthèse ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Dans les thylakoïdes"
+          },
+          {
+            "id": "b",
+            "label": "Dans le stroma",
+            "whyWrong": "Le stroma est le siège de la phase non photochimique (fixation du CO₂)."
+          },
+          {
+            "id": "c",
+            "label": "Dans les mitochondries",
+            "whyWrong": "Les mitochondries sont le siège de la respiration cellulaire."
+          }
+        ],
+        "answer": "a",
+        "hint": "Cette phase a besoin des pigments.",
+        "steps": [
+          "Les pigments sont dans la membrane des thylakoïdes : c'est là que la lumière est captée et l'eau photolysée."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le dioxygène rejeté lors de la photosynthèse provient du dioxyde de carbone.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Rappelle-toi l'expérience avec l'oxygène 18.",
+        "steps": [
+          "Quand l'eau est marquée, le O₂ est marqué ; quand le CO₂ est marqué, il ne l'est pas.",
+          "Le O₂ provient de la photolyse de l'eau."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien de molécules de CO₂ faut-il fixer pour fabriquer une molécule de glucose C₆H₁₂O₆ ?",
+        "answer": "6",
+        "hint": "Compte les atomes de carbone du glucose.",
+        "steps": [
+          "Le glucose contient 6 atomes de carbone.",
+          "Chaque CO₂ apporte 1 carbone : il en faut 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque élément à la phase de la photosynthèse concernée.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "Photolyse de l'eau"
+            },
+            {
+              "id": "2",
+              "label": "Fixation du CO₂ par la rubisco"
+            },
+            {
+              "id": "3",
+              "label": "Libération de O₂"
+            },
+            {
+              "id": "4",
+              "label": "Formation de glucides"
+            }
+          ],
+          "right": [
+            {
+              "id": "p",
+              "label": "Phase photochimique (thylakoïdes)"
+            },
+            {
+              "id": "n",
+              "label": "Phase non photochimique (stroma)"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"p\",\"2\":\"n\",\"3\":\"p\",\"4\":\"n\"}",
+        "hint": "Tout ce qui concerne l'eau et la lumière : phase photochimique.",
+        "steps": [
+          "Photolyse de l'eau et libération de O₂ : phase photochimique.",
+          "Fixation du CO₂ et formation de glucides : phase non photochimique."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Des chloroplastes isolés, placés à la lumière dans une solution sans CO₂ mais contenant un accepteur d'électrons, dégagent du O₂. Que montre cette expérience ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le dégagement de O₂ peut se faire sans fixation de CO₂ : il dépend de la photolyse de l'eau"
+          },
+          {
+            "id": "b",
+            "label": "Le CO₂ est inutile à la photosynthèse",
+            "whyWrong": "Sans CO₂, aucun glucide n'est fabriqué ; l'expérience montre seulement que la production de O₂ est indépendante de la fixation du CO₂."
+          },
+          {
+            "id": "c",
+            "label": "Les chloroplastes respirent",
+            "whyWrong": "La respiration consomme du O₂ ; ici, il y a dégagement."
+          }
+        ],
+        "answer": "a",
+        "hint": "Quel réactif manque, et que se passe-t-il quand même ?",
+        "steps": [
+          "Il n'y a pas de CO₂, pourtant du O₂ est libéré.",
+          "La production de O₂ relève donc de la phase photochimique (photolyse de l'eau), à condition qu'un accepteur récupère les électrons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une plante fabrique 90 g de glucose (M = 180 g/mol). Quelle masse de O₂ (M = 32 g/mol) rejette-t-elle, d'après le bilan de la photosynthèse ?",
+        "answer": "96",
+        "hint": "1 mol de glucose formée ↔ 6 mol de O₂ rejetées.",
+        "steps": [
+          "n(glucose) = 90 / 180 = 0,5 mol.",
+          "n(O₂) = 6 × 0,5 = 3 mol.",
+          "m(O₂) = 3 × 32 = 96 g."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "La phase non photochimique est une « phase obscure » : elle se déroule la nuit.",
+      "why": "Elle n'utilise pas directement la lumière, mais elle a besoin en permanence de l'ATP et du RH₂ produits à la lumière. Dans la nature, elle se déroule le jour, en même temps que la phase photochimique.",
+      "right": "La phase non photochimique fonctionne à la lumière, couplée à la phase photochimique ; à l'obscurité, elle s'arrête rapidement."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Sur une courbe qui atteint un plateau, conclure que la lumière est toujours le facteur limitant.",
+      "why": "Le plateau signifie justement que la lumière n'est plus limitante : un autre facteur (CO₂, température) freine désormais.",
+      "right": "Partie croissante : le facteur en abscisse est limitant ; plateau : un autre facteur est limitant."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Bilan : 6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O, en présence de lumière et de chlorophylle.",
+        "Phase photochimique (thylakoïdes) : capture de la lumière, photolyse de l'eau, O₂, ATP et RH₂.",
+        "Phase non photochimique (stroma) : fixation du CO₂ et synthèse des glucides avec l'ATP et le RH₂.",
+        "Le O₂ rejeté provient de l'eau.",
+        "Lumière, CO₂ et température peuvent être des facteurs limitants."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Siège de la phase photochimique",
+          "back": "La membrane des thylakoïdes du chloroplaste"
+        },
+        {
+          "front": "Siège de la phase non photochimique",
+          "back": "Le stroma du chloroplaste"
+        },
+        {
+          "front": "Origine du O₂ rejeté",
+          "back": "La photolyse de l'eau"
+        },
+        {
+          "front": "Produits de la phase photochimique utilisés ensuite",
+          "back": "ATP et transporteur réduit RH₂ (NADPH)"
+        },
+        {
+          "front": "Facteur limitant",
+          "back": "Facteur dont la valeur insuffisante freine l'intensité photosynthétique"
+        },
+        {
+          "front": "Couleurs les plus absorbées par la chlorophylle",
+          "back": "Le bleu et le rouge (le vert est surtout réfléchi)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel est le principal pigment qui capte la lumière pour la photosynthèse ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L'hémoglobine",
+              "whyWrong": "C'est le pigment respiratoire du sang."
+            },
+            {
+              "id": "b",
+              "label": "La chlorophylle"
+            },
+            {
+              "id": "c",
+              "label": "La mélanine",
+              "whyWrong": "C'est un pigment de la peau."
+            }
+          ],
+          "answer": "b",
+          "hint": "Il donne leur couleur verte aux feuilles.",
+          "steps": [
+            "La chlorophylle, dans les thylakoïdes, capte l'énergie lumineuse."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : à l'obscurité, la fixation du CO₂ s'arrête rapidement faute d'ATP et de RH₂.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "D'où viennent l'ATP et le RH₂ ?",
+          "steps": [
+            "L'ATP et le RH₂ sont produits par la phase photochimique, qui exige la lumière.",
+            "À l'obscurité, leurs réserves s'épuisent en peu de temps et la fixation du CO₂ s'arrête."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Lesquels de ces facteurs peuvent limiter l'intensité de la photosynthèse ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L'intensité lumineuse"
+            },
+            {
+              "id": "b",
+              "label": "La concentration en CO₂"
+            },
+            {
+              "id": "c",
+              "label": "La température"
+            },
+            {
+              "id": "d",
+              "label": "La couleur du pot de la plante",
+              "whyWrong": "Le pot ne modifie ni la lumière reçue par les feuilles, ni le CO₂, ni la température."
+            }
+          ],
+          "answer": "a,b,c",
+          "hint": "Pense aux réactifs, à l'énergie et aux enzymes.",
+          "steps": [
+            "La lumière fournit l'énergie, le CO₂ est un réactif, la température agit sur les enzymes du stroma."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pourquoi les feuilles apparaissent-elles vertes ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Parce que la chlorophylle absorbe surtout le vert",
+              "whyWrong": "C'est l'inverse : la lumière verte est peu absorbée."
+            },
+            {
+              "id": "b",
+              "label": "Parce que la chlorophylle absorbe surtout le bleu et le rouge et renvoie le vert"
+            },
+            {
+              "id": "c",
+              "label": "Parce que la photosynthèse produit de la lumière verte",
+              "whyWrong": "La photosynthèse consomme de la lumière, elle n'en produit pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "On voit la couleur qui n'est pas absorbée.",
+          "steps": [
+            "Les chlorophylles absorbent fortement le bleu et le rouge.",
+            "Le vert est peu absorbé : il est réfléchi ou transmis, et c'est lui qui arrive à nos yeux."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une plante absorbe 264 g de CO₂ (M = 44 g/mol), entièrement utilisés pour fabriquer du glucose. Quelle masse de glucose (M = 180 g/mol) obtient-on, en g ?",
+          "answer": "180",
+          "hint": "6 mol de CO₂ donnent 1 mol de glucose.",
+          "steps": [
+            "n(CO₂) = 264 / 44 = 6 mol.",
+            "n(glucose) = 6 / 6 = 1 mol.",
+            "m = 1 × 180 = 180 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

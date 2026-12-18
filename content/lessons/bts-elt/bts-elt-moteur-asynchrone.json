@@ -1,0 +1,414 @@
+{
+  "slug": "bts-elt-moteur-asynchrone",
+  "locale": "fr",
+  "topicCode": "BTS.ELT_MACHINES",
+  "title": "Le moteur asynchrone triphasé",
+  "subject": "Électrotechnique",
+  "exams": [
+    "BTS_ELT",
+    "BTS_EL",
+    "BTS_MECA"
+  ],
+  "level": "BTS Électrotechnique",
+  "series": [
+    "ELT"
+  ],
+  "chapter": "Machines électriques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire le principe du moteur asynchrone",
+    "Calculer la vitesse de synchronisme",
+    "Calculer le glissement"
+  ],
+  "competences": [
+    "Exploiter les grandeurs d'une machine asynchrone",
+    "Relier fréquence, pôles et vitesse"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BTS.ELT.MACH.1",
+    "BTS.ELT.MACH.2"
+  ],
+  "sources": [
+    "bts-minesup-offre-formation",
+    "bts-minesup-communique-filieres-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans une usine de Douala, la plupart des pompes, ventilateurs et convoyeurs sont entraînés par un **moteur asynchrone triphasé** : robuste, peu coûteux, facile à entretenir. Le technicien BTS doit savoir calculer sa vitesse et son glissement."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 150'><circle cx='80' cy='78' r='52' fill='#eef2ff' stroke='#6366f1' stroke-width='2'/><circle cx='80' cy='78' r='28' fill='#fde68a' stroke='#b45309' stroke-width='2'/><text x='80' y='82' font-size='11' text-anchor='middle' fill='#b45309'>rotor</text><circle cx='80' cy='30' r='6' fill='#ef4444'/><text x='80' y='20' font-size='11' text-anchor='middle' fill='#ef4444'>U</text><circle cx='38' cy='102' r='6' fill='#22c55e'/><text x='24' y='106' font-size='11' fill='#22c55e'>V</text><circle cx='122' cy='102' r='6' fill='#3b82f6'/><text x='130' y='106' font-size='11' fill='#3b82f6'>W</text><path d='M80 18 A60 60 0 0 1 140 78' fill='none' stroke='#0f172a' stroke-width='1.5'/><path d='M140 78 l-9 -2 l3 9 z' fill='#0f172a'/><text x='214' y='40' font-size='11' text-anchor='middle' fill='#0f172a'>champ tournant (ns)</text><text x='214' y='72' font-size='13' text-anchor='middle' fill='#1d4ed8'>ns = 60 f / p</text><text x='214' y='96' font-size='13' text-anchor='middle' fill='#b45309'>g = (ns − n)/ns</text><text x='214' y='118' font-size='12' text-anchor='middle' fill='#334155'>n inférieure à ns</text></svg>",
+      "alt": "Coupe d'un moteur asynchrone : un stator (couronne bleue) portant trois enroulements U, V, W, et un rotor (cercle jaune) au centre. Les trois phases créent un champ tournant à la vitesse de synchronisme ns ; le rotor tourne un peu moins vite (n), d'où le glissement g = (ns − n)/ns, avec ns = 60 f / p.",
+      "caption": "Les trois phases créent un champ tournant à ns = 60 f / p ; le rotor suit à n, légèrement plus lente. Glissement g = (ns − n)/ns."
+    },
+    {
+      "type": "explain",
+      "title": "Principe",
+      "md": "Le stator, alimenté en triphasé (réseau 50 Hz au Cameroun), crée un **champ tournant**. Ce champ entraîne le rotor, qui tourne un peu **moins vite** que lui — d'où le nom « asynchrone ».",
+      "simpler": "Le champ magnétique tourne et « tire » le rotor derrière lui, toujours légèrement en retard."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse de synchronisme (tr/min)",
+      "expr": "ns = 60 * f / p",
+      "md": "f = fréquence du réseau (Hz), p = nombre de paires de pôles."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse de synchronisme",
+      "md": "La vitesse du champ tournant est `ns = 60 × f / p` (en tr/min), avec f la fréquence et p le nombre de **paires** de pôles. À 50 Hz et 2 paires de pôles : ns = 60 × 50 / 2 = 1500 tr/min.",
+      "more": "On parle de paires de pôles : un moteur « 4 pôles » a p = 2."
+    },
+    {
+      "type": "explain",
+      "title": "Le glissement",
+      "md": "Le rotor tourne à la vitesse n, inférieure à ns. Le **glissement** `g = (ns − n) / ns` mesure ce retard (souvent 2 à 5 %). À l'arrêt g = 1 ; au synchronisme g = 0 (jamais atteint en charge).",
+      "simpler": "Le glissement dit de combien le rotor est en retard sur le champ."
+    },
+    {
+      "type": "lab",
+      "title": "Vitesse et glissement du moteur asynchrone",
+      "md": "Règle la fréquence (comme avec un variateur), le nombre de paires de pôles et le glissement.",
+      "params": [
+        {
+          "name": "f",
+          "label": "Fréquence d'alimentation",
+          "unit": "Hz",
+          "min": 10,
+          "max": 60,
+          "step": 5,
+          "value": 50
+        },
+        {
+          "name": "p",
+          "label": "Paires de pôles",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "value": 2
+        },
+        {
+          "name": "g",
+          "label": "Glissement",
+          "unit": "%",
+          "min": 0,
+          "max": 10,
+          "step": 0.5,
+          "value": 4
+        }
+      ],
+      "plot": {
+        "xMin": 10,
+        "xMax": 60,
+        "yMin": 0,
+        "yMax": 3600,
+        "xLabel": "f (Hz)",
+        "yLabel": "tr/min",
+        "curves": [
+          {
+            "expr": "60*x/p",
+            "label": "synchronisme ns"
+          },
+          {
+            "expr": "60*x/p*(1-g/100)",
+            "label": "rotor n"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Vitesse de synchronisme ns",
+          "expr": "60*f/p",
+          "unit": "tr/min",
+          "digits": 0
+        },
+        {
+          "label": "Vitesse du rotor n",
+          "expr": "60*f/p*(1-g/100)",
+          "unit": "tr/min",
+          "digits": 0
+        }
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Vitesse de synchronisme",
+      "statement": "Moteur 50 Hz, 2 paires de pôles. Vitesse de synchronisme ?",
+      "steps": [
+        "ns = 60 × f / p.",
+        "ns = 60 × 50 / 2 = 1500."
+      ],
+      "result": "ns = 1500 tr/min."
+    },
+    {
+      "type": "example",
+      "title": "Calcul du glissement",
+      "statement": "ns = 1500 tr/min, le rotor tourne à 1440 tr/min. Glissement ?",
+      "steps": [
+        "g = (ns − n) / ns.",
+        "g = (1500 − 1440) / 1500 = 60/1500 = 0,04."
+      ],
+      "result": "g = 0,04 soit 4 %."
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "elt-a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "f = 50 Hz, p = 1 paire de pôles. Vitesse de synchronisme (tr/min) ?",
+        "answer": "3000",
+        "tolerance": 0.001,
+        "hint": "ns = 60 f / p.",
+        "steps": [
+          "60 × 50 / 1 = 3000.",
+          "ns = 3000 tr/min."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "elt-a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "ns = 1500, n = 1470 tr/min. Glissement (valeur décimale, ex 0.02) ?",
+        "answer": "0.02",
+        "tolerance": 0.01,
+        "hint": "(ns-n)/ns.",
+        "steps": [
+          "(1500−1470)/1500 = 30/1500.",
+          "g = 0,02."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "elt-p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f = 50 Hz, p = 3 paires de pôles. ns (tr/min) ?",
+        "answer": "1000",
+        "tolerance": 0.001,
+        "hint": "60 f / p.",
+        "steps": [
+          "60 × 50 / 3 = 1000.",
+          "ns = 1000 tr/min."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "elt-p2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Le rotor d'un moteur asynchrone tourne :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un peu moins vite que le champ"
+          },
+          {
+            "id": "b",
+            "label": "exactement à la vitesse du champ",
+            "whyWrong": "Ce serait synchrone, pas asynchrone."
+          }
+        ],
+        "answer": "a",
+        "hint": "D'où « asynchrone ».",
+        "steps": [
+          "Toujours en retard.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "elt-p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ns = 3000, g = 0,03. Vitesse du rotor n (tr/min) ? (n = ns(1−g))",
+        "answer": "2910",
+        "tolerance": 0.001,
+        "hint": "n = ns(1−g).",
+        "steps": [
+          "n = 3000 × 0,97.",
+          "n = 2910 tr/min."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "elt-c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La vitesse de synchronisme dépend de :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la fréquence et le nombre de paires de pôles"
+          },
+          {
+            "id": "b",
+            "label": "la couleur du moteur",
+            "whyWrong": "Aucune influence."
+          }
+        ],
+        "answer": "a",
+        "hint": "ns = 60 f / p.",
+        "steps": [
+          "f et p.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "elt-c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "À l'arrêt, le rotor est immobile (n = 0). Glissement g ?",
+        "answer": "1",
+        "tolerance": 0.001,
+        "hint": "g = (ns−0)/ns.",
+        "steps": [
+          "g = ns/ns = 1.",
+          "g = 1."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre nombre de pôles et nombre de paires de pôles dans ns = 60 f / p.",
+      "why": "p désigne les PAIRES de pôles. Un moteur à 4 pôles a p = 2. Utiliser 4 au lieu de 2 divise la vitesse par deux et donne un résultat faux.",
+      "right": "Convertir d'abord : nombre de pôles / 2 = nombre de paires p, puis appliquer ns = 60 f / p."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Le moteur asynchrone : champ tournant au stator, rotor légèrement en retard.",
+        "Vitesse de synchronisme : ns = 60 f / p (p = paires de pôles).",
+        "Glissement : g = (ns − n) / ns, en général 2 à 5 %.",
+        "À l'arrêt g = 1 ; au synchronisme g = 0."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vitesse de synchronisme",
+          "back": "ns = 60 × f / p (tr/min)."
+        },
+        {
+          "front": "Glissement",
+          "back": "g = (ns − n) / ns."
+        },
+        {
+          "front": "p dans la formule",
+          "back": "Nombre de PAIRES de pôles (4 pôles → p = 2)."
+        },
+        {
+          "front": "Pourquoi « asynchrone »",
+          "back": "Le rotor tourne un peu moins vite que le champ."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "elt-q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f=50 Hz, p=2. ns (tr/min) ?",
+          "answer": "1500",
+          "tolerance": 0.001,
+          "hint": "60 f/p.",
+          "steps": [
+            "60×50/2=1500.",
+            "1500 tr/min."
+          ]
+        },
+        {
+          "id": "elt-q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "ns=1000, n=960. g (ex 0.04) ?",
+          "answer": "0.04",
+          "tolerance": 0.01,
+          "hint": "(ns-n)/ns.",
+          "steps": [
+            "40/1000=0,04.",
+            "g=0,04."
+          ]
+        },
+        {
+          "id": "elt-q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Au synchronisme, le glissement vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0"
+            },
+            {
+              "id": "b",
+              "label": "1",
+              "whyWrong": "1, c'est à l'arrêt."
+            }
+          ],
+          "answer": "a",
+          "hint": "ns = n.",
+          "steps": [
+            "Au synchronisme n = ns.",
+            "g = (ns − ns)/ns = 0 ; réponse a."
+          ]
+        },
+        {
+          "id": "elt-q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "ns=1500, g=0,04. n (tr/min) ?",
+          "answer": "1440",
+          "tolerance": 0.001,
+          "hint": "ns(1−g).",
+          "steps": [
+            "1500×0,96=1440.",
+            "n=1440."
+          ]
+        },
+        {
+          "id": "elt-q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f=50, p=4. ns (tr/min) ?",
+          "answer": "750",
+          "tolerance": 0.001,
+          "hint": "60 f/p.",
+          "steps": [
+            "60×50/4=750.",
+            "ns=750."
+          ]
+        }
+      ]
+    }
+  ]
+}

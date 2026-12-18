@@ -1,0 +1,387 @@
+{
+  "slug": "tech-complexes-forme-algebrique-module",
+  "locale": "fr",
+  "topicCode": "CX.MATH.COMPLEXES_TECH",
+  "title": "Nombres complexes : forme algébrique, module, argument",
+  "subject": "MATH",
+  "exams": [
+    "BT",
+    "BAC_TECH",
+    "PROBATOIRE_TECH"
+  ],
+  "level": "Première et Terminale techniques",
+  "series": [
+    "F2",
+    "F3"
+  ],
+  "chapter": "Nombres complexes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer avec la forme algébrique",
+    "Calculer module et conjugué",
+    "Passer à la forme trigonométrique"
+  ],
+  "competences": [
+    "Effectuer des calculs sur les nombres complexes (somme, produit, quotient, module)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.BT.COMPLEXES"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "En électricité, une tension alternative se représente par un nombre complexe : sa partie réelle et sa partie imaginaire donnent l'amplitude et le déphasage. Les nombres complexes servent à calculer avec des grandeurs sinusoïdales."
+    },
+    {
+      "type": "definition",
+      "term": "Nombre complexe",
+      "md": "Un nombre complexe s'écrit z = a + bi avec a et b réels et i² = −1. a est la **partie réelle**, b la **partie imaginaire**. Le **conjugué** de z est z̄ = a − bi. Le **module** est |z| = √(a² + b²)."
+    },
+    {
+      "type": "formula",
+      "label": "Produit d'un complexe par son conjugué",
+      "expr": "z × z̄ = a² + b² = |z|²",
+      "md": "Le résultat est un réel positif ; il sert à diviser."
+    },
+    {
+      "type": "explain",
+      "title": "Les opérations",
+      "md": "- **Somme** : on additionne les parties réelles et les parties imaginaires.\n- **Produit** : on développe comme un produit de polynômes, puis on remplace i² par −1.\n- **Quotient** : on multiplie haut et bas par le conjugué du dénominateur.",
+      "simpler": "On calcule comme avec des lettres, avec la règle i² = −1."
+    },
+    {
+      "type": "explain",
+      "title": "Forme trigonométrique",
+      "md": "Un complexe z = a + bi non nul s'écrit z = r (cos θ + i sin θ), avec r = |z| et θ un **argument** : cos θ = a/r et sin θ = b/r. Pour 1 + i : r = √2 et θ = 45° (π/4).",
+      "more": "Pour le produit, les modules se multiplient et les arguments s'additionnent."
+    },
+    {
+      "type": "method",
+      "title": "Diviser deux complexes",
+      "steps": [
+        "Écrire le quotient z₁/z₂.",
+        "Multiplier haut et bas par le conjugué de z₂.",
+        "Développer le numérateur en remplaçant i² par −1.",
+        "Le dénominateur devient |z₂|², un réel.",
+        "Séparer partie réelle et partie imaginaire."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Produit",
+      "statement": "Calcule (2 + 3i)(1 − i).",
+      "steps": [
+        "= 2 − 2i + 3i − 3i².",
+        "= 2 + i + 3.",
+        "= 5 + i."
+      ],
+      "result": "5 + i."
+    },
+    {
+      "type": "example",
+      "title": "Quotient",
+      "statement": "Calcule (1 + 2i)/(1 − i).",
+      "steps": [
+        "Multiplier par (1 + i) : (1 + 2i)(1 + i) = 1 + i + 2i + 2i² = −1 + 3i.",
+        "Dénominateur : (1 − i)(1 + i) = 2.",
+        "Résultat : (−1 + 3i)/2."
+      ],
+      "result": "(−1 + 3i)/2."
+    },
+    {
+      "type": "example",
+      "title": "Module et argument",
+      "statement": "Module de 3 + 4i et forme trigonométrique de 1 + i.",
+      "steps": [
+        "|3 + 4i| = √(9 + 16) = 5.",
+        "|1 + i| = √2 ; cos θ = sin θ = √2/2, donc θ = 45°.",
+        "1 + i = √2 (cos 45° + i sin 45°)."
+      ],
+      "result": "5 ; √2 (cos 45° + i sin 45°)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le nombre i vérifie :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "i² = −1"
+          },
+          {
+            "id": "b",
+            "label": "i² = 1",
+            "whyWrong": "i est imaginaire : son carré est −1."
+          }
+        ],
+        "answer": "a",
+        "hint": "Définition de i.",
+        "steps": [
+          "i² = −1.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Partie réelle de (2 + 3i) + (1 − i) ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "2 + 1.",
+        "steps": [
+          "Partie réelle : 3 ; partie imaginaire : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Partie réelle de (1 + 2i)(3 − i) ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Développe.",
+        "steps": [
+          "3 − i + 6i − 2i² = 3 + 5i + 2.",
+          "= 5 + 5i : partie réelle 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Module de 6 + 8i ?",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "√(36 + 64).",
+        "steps": [
+          "√100 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Partie imaginaire de (2 + 3i)(1 − i) ?",
+        "answer": "1",
+        "tolerance": 0,
+        "hint": "Résultat 5 + i.",
+        "steps": [
+          "= 5 + i : partie imaginaire 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "z = 3 + 4i. Calcule z × z̄.",
+        "answer": "25",
+        "tolerance": 0,
+        "hint": "|z|².",
+        "steps": [
+          "9 + 16 = 25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Argument de 1 + i en degrés (entre 0 et 90) ?",
+        "answer": "45",
+        "tolerance": 0,
+        "hint": "cos θ = sin θ.",
+        "steps": [
+          "Les parties réelle et imaginaire sont égales : θ = 45°."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Remplacer i² par 1 au lieu de −1.",
+      "why": "i est défini par i² = −1. Avec +1, tous les produits donnent une partie réelle fausse.",
+      "right": "Toujours remplacer i² par −1."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi on multiplie par le conjugué pour diviser deux complexes.",
+      "model": "Le produit d'un complexe par son conjugué est un réel : (a + bi)(a − bi) = a² + b². En multipliant le numérateur et le dénominateur par le conjugué du dénominateur, on rend le dénominateur réel sans changer la valeur de la fraction. Il reste à séparer partie réelle et partie imaginaire au numérateur.",
+      "checklist": [
+        "Dit que z × z̄ est réel",
+        "Multiplie haut et bas",
+        "Sépare partie réelle et imaginaire"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Calculs avec deux complexes",
+      "situation": "Soient z₁ = 3 + 4i et z₂ = 1 − 2i.",
+      "tasks": [
+        {
+          "prompt": "Calcule z₁ + z₂ et |z₁|.",
+          "points": 2,
+          "hint": "Somme et module.",
+          "answer": "z₁ + z₂ = 4 + 2i ; |z₁| = 5."
+        },
+        {
+          "prompt": "Calcule z₁ × z₂.",
+          "points": 3,
+          "hint": "i² = −1.",
+          "answer": "3 − 6i + 4i − 8i² = 3 − 2i + 8 = 11 − 2i."
+        },
+        {
+          "prompt": "Calcule z₁ / z₂.",
+          "points": 3,
+          "hint": "Conjugué de z₂.",
+          "answer": "(3 + 4i)(1 + 2i)/5 = (3 + 6i + 4i − 8)/5 = (−5 + 10i)/5 = −1 + 2i."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "z = a + bi ; i² = −1.",
+        "Conjugué : a − bi ; module : √(a² + b²) ; z z̄ = |z|².",
+        "Produit : développer et remplacer i² par −1.",
+        "Quotient : multiplier par le conjugué du dénominateur.",
+        "Forme trigonométrique : z = r(cos θ + i sin θ) avec r = |z|."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "i²",
+          "back": "−1."
+        },
+        {
+          "front": "Conjugué de a + bi",
+          "back": "a − bi."
+        },
+        {
+          "front": "Module de a + bi",
+          "back": "√(a² + b²)."
+        },
+        {
+          "front": "z × z̄",
+          "back": "|z|², réel positif."
+        },
+        {
+          "front": "Produit en forme trigonométrique",
+          "back": "Modules multipliés, arguments additionnés."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Partie réelle du conjugué de 4 − 5i ?",
+          "answer": "4",
+          "tolerance": 0,
+          "hint": "Le conjugué est 4 + 5i.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le module de 3 + 4i vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "5"
+            },
+            {
+              "id": "b",
+              "label": "7",
+              "whyWrong": "Ce n'est pas la somme 3 + 4."
+            }
+          ],
+          "answer": "a",
+          "hint": "√(9 + 16).",
+          "steps": [
+            "√25 = 5.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Module de 5 + 12i ?",
+          "answer": "13",
+          "tolerance": 0,
+          "hint": "√(25 + 144).",
+          "steps": [
+            "√169 = 13."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "(2 + i)(2 − i) = ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "|z|².",
+          "steps": [
+            "4 + 1 = 5."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Partie imaginaire de (1 + i)² ?",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "(1 + i)² = 1 + 2i + i².",
+          "steps": [
+            "= 1 + 2i − 1 = 2i.",
+            "Partie imaginaire 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

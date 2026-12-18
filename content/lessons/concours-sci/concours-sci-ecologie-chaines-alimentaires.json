@@ -1,0 +1,339 @@
+{
+  "slug": "concours-sci-ecologie-chaines-alimentaires",
+  "locale": "fr",
+  "topicCode": "CX.SVT.ECOLOGIE",
+  "title": "Écologie : chaînes alimentaires et écosystèmes",
+  "subject": "SVT",
+  "exams": [
+    "IDE",
+    "EAUX_FORETS"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "SVT : écologie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer biotope et biocénose",
+    "Construire une chaîne alimentaire",
+    "Calculer le transfert d'énergie"
+  ],
+  "competences": [
+    "Maîtriser : Écologie : chaînes alimentaires et écosystèmes"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.SVT.ECOLOGIE"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un étang, une forêt, un champ : chaque milieu est un **écosystème**. La question de concours : qui mange qui, et combien d'énergie passe d'un maillon à l'autre ?"
+    },
+    {
+      "type": "explain",
+      "title": "L'écosystème",
+      "md": "Un **écosystème** = un **biotope** (le milieu : sol, eau, climat) + une **biocénose** (les êtres vivants). Les **producteurs** (plantes vertes, autotrophes) fabriquent de la matière organique par photosynthèse. Les **consommateurs** (herbivores, carnivores) mangent d'autres êtres vivants. Les **décomposeurs** (bactéries, champignons) recyclent la matière morte en sels minéraux."
+    },
+    {
+      "type": "explain",
+      "title": "Chaînes et énergie",
+      "md": "Une **chaîne alimentaire** : herbe → criquet → oiseau → serpent (4 niveaux trophiques). Les flèches vont de la proie vers le prédateur. À chaque transfert, environ **10 % seulement** de l'énergie passe au niveau suivant (le reste est perdu en chaleur et en déchets) : 10 000 kJ chez le producteur donnent 1 000 kJ au consommateur de 1ᵉʳ ordre, puis 100 kJ au 2ᵉ ordre. C'est pourquoi les chaînes sont courtes."
+    },
+    {
+      "type": "example",
+      "title": "Transfert d'énergie",
+      "statement": "Producteur : 5 000 kJ ; règle des 10 %.",
+      "steps": [
+        "Consommateur 1 : 10 % × 5 000 = 500 kJ.",
+        "Consommateur 2 : 10 % × 500 = 50 kJ."
+      ],
+      "result": "500 kJ puis 50 kJ."
+    },
+    {
+      "type": "example",
+      "title": "Rendement",
+      "statement": "Un niveau reçoit 1 000 kJ et en transmet 100 kJ.",
+      "steps": [
+        "100/1 000 = 0,10."
+      ],
+      "result": "Rendement de 10 % ; 900 kJ sont perdus."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie du consommateur 1 (kJ) : producteur 5 000 kJ, règle des 10 %.",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "10 %.",
+        "steps": [
+          "10 %. Résultat : 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie du consommateur 2 (kJ) : producteur 5 000 kJ.",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "10 % de 500.",
+        "steps": [
+          "10 % de 500. Résultat : 50."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Énergie (kJ) du producteur pour 100 kJ chez le consommateur 2 :",
+        "answer": "10000",
+        "tolerance": 0,
+        "hint": "× 10 deux fois.",
+        "steps": [
+          "× 10 deux fois. Résultat : 10000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Rendement (%) : 100 kJ transmis sur 1 000 kJ.",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "Rapport.",
+        "steps": [
+          "Rapport. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Niveaux trophiques de herbe → criquet → oiseau → serpent :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "Compter.",
+        "steps": [
+          "Compter. Résultat : 4."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Inverser le sens des flèches.",
+      "why": "Une flèche signifie « est mangé par » : de la proie vers le prédateur.",
+      "right": "herbe → criquet signifie que le criquet mange l'herbe."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une chaîne de savane",
+      "situation": "Chaîne : herbe → antilope → lion. L'herbe fournit 20 000 kJ.",
+      "tasks": [
+        {
+          "prompt": "Quelle énergie reçoit l'antilope ?",
+          "points": 2,
+          "hint": "10 %.",
+          "answer": "2 000 kJ."
+        },
+        {
+          "prompt": "Quelle énergie reçoit le lion ?",
+          "points": 2,
+          "hint": "10 % de 2 000.",
+          "answer": "200 kJ."
+        },
+        {
+          "prompt": "Pourquoi les chaînes sont-elles courtes ?",
+          "points": 2,
+          "hint": "Pertes à chaque niveau.",
+          "answer": "Parce que 90 % de l'énergie est perdue à chaque transfert."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Écosystème = biotope + biocénose.",
+        "Producteurs, consommateurs, décomposeurs.",
+        "Flèche : de la proie au prédateur.",
+        "10 % d'énergie transmise.",
+        "Chaînes courtes à cause des pertes."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Biotope",
+          "back": "Milieu non vivant."
+        },
+        {
+          "front": "Biocénose",
+          "back": "Êtres vivants du milieu."
+        },
+        {
+          "front": "Producteur",
+          "back": "Plante verte autotrophe."
+        },
+        {
+          "front": "Décomposeur",
+          "back": "Bactéries, champignons."
+        },
+        {
+          "front": "Règle des 10 %",
+          "back": "10 % de l'énergie passe au niveau suivant."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un producteur est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un herbivore",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "un champignon",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une plante verte"
+            }
+          ],
+          "answer": "c",
+          "hint": "Autotrophe.",
+          "steps": [
+            "La bonne réponse est : une plante verte."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Les décomposeurs sont :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les bactéries et les champignons"
+            },
+            {
+              "id": "b",
+              "label": "les herbivores",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "les plantes",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Recyclent la matière morte.",
+          "steps": [
+            "La bonne réponse est : les bactéries et les champignons."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Biotope + biocénose =",
+          "choices": [
+            {
+              "id": "a",
+              "label": "population",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "écosystème"
+            },
+            {
+              "id": "c",
+              "label": "espèce",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Milieu + êtres vivants.",
+          "steps": [
+            "La bonne réponse est : écosystème."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Énergie perdue (kJ) : 1 000 kJ reçus, 100 kJ transmis.",
+          "answer": "900",
+          "tolerance": 0,
+          "hint": "Différence.",
+          "steps": [
+            "Différence. Résultat : 900."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Dans une chaîne alimentaire, la flèche va :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "de la proie vers le prédateur"
+            },
+            {
+              "id": "b",
+              "label": "du prédateur vers la proie",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "de la plante vers le sol",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Est mangé par.",
+          "steps": [
+            "La bonne réponse est : de la proie vers le prédateur."
+          ]
+        }
+      ]
+    }
+  ]
+}

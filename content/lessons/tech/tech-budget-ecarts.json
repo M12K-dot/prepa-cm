@@ -1,0 +1,395 @@
+{
+  "slug": "tech-budget-ecarts",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.BUDGET",
+  "title": "Gestion budgétaire : calcul et analyse des écarts",
+  "subject": "COMPTA",
+  "exams": [
+    "BAC_TECH",
+    "BTS",
+    "HND"
+  ],
+  "level": "Terminale CG",
+  "series": [
+    "CG"
+  ],
+  "chapter": "Comptabilité analytique et gestion : le budget",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer un écart entre réalisé et prévu",
+    "Décomposer l'écart sur chiffre d'affaires en écart sur quantité et écart sur prix",
+    "Dire si un écart est favorable ou défavorable"
+  ],
+  "competences": [
+    "Analyser les écarts entre budget et réalisations d'un mois"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.CG.BUDGET"
+  ],
+  "sources": [
+    "tech-minesec-programmes-stt-cg"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une boulangerie de Garoua prévoit de vendre 1 000 pains spéciaux à 500 F. Le mois passe : elle en vend 1 100, mais à 480 F. A-t-elle fait mieux que prévu ? Le **contrôle budgétaire** compare le prévu au réalisé et cherche les causes des différences."
+    },
+    {
+      "type": "definition",
+      "term": "Budget et écart",
+      "md": "Le **budget** est la prévision chiffrée d'une période. L'**écart** est la différence entre le réalisé et le prévu : écart = réalisé − prévu."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Écart favorable ou défavorable",
+      "md": "- Pour un **produit** (chiffre d'affaires, vente) : écart **favorable** si réalisé > prévu.\n- Pour une **charge** (coût, dépense) : écart **favorable** si réalisé < prévu.\nUn écart favorable améliore le résultat ; un écart défavorable le dégrade."
+    },
+    {
+      "type": "formula",
+      "label": "Écart sur chiffre d'affaires",
+      "expr": "Écart total = CA réel - CA prévu = écart sur quantité + écart sur prix",
+      "md": "Écart sur quantité = (Q réelle − Q prévue) × prix prévu ; écart sur prix = (prix réel − prix prévu) × Q réelle."
+    },
+    {
+      "type": "formula",
+      "label": "Taux d'écart",
+      "expr": "Taux = écart / budget × 100"
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi décomposer l'écart",
+      "md": "Un écart global ne dit pas **pourquoi** le résultat s'écarte du budget. Séparer l'effet des **quantités** de celui des **prix** permet d'agir : réagir sur la politique de prix, sur les volumes de vente ou sur les coûts.",
+      "simpler": "On cherche si l'écart vient de ce qu'on a vendu plus ou de ce qu'on a vendu moins cher."
+    },
+    {
+      "type": "explain",
+      "title": "Écart sur charges",
+      "md": "Pour une charge, on compare le coût réel au coût budgété. Un dépassement de 10 % du budget d'achats est un écart défavorable de 10 %. L'analyse cherche si le dépassement vient d'un prix d'achat plus élevé ou de quantités consommées plus grandes.",
+      "more": "On s'intéresse d'abord aux écarts les plus importants en valeur ou en pourcentage."
+    },
+    {
+      "type": "method",
+      "title": "Analyser un écart sur chiffre d'affaires",
+      "steps": [
+        "Calculer le CA prévu (Q prévue × prix prévu) et le CA réel (Q réelle × prix réel).",
+        "Calculer l'écart total.",
+        "Calculer l'écart sur quantité avec le prix prévu.",
+        "Calculer l'écart sur prix avec la quantité réelle.",
+        "Vérifier : somme des deux = écart total ; conclure favorable ou défavorable."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Écart sur CA",
+      "statement": "Prévu : 1 000 pains à 500 F. Réel : 1 100 pains à 480 F. Calcule les écarts.",
+      "steps": [
+        "CA prévu = 500 000 F ; CA réel = 1 100 × 480 = 528 000 F.",
+        "Écart total = +28 000 F (favorable).",
+        "Écart sur quantité = (1 100 − 1 000) × 500 = +50 000 F.",
+        "Écart sur prix = (480 − 500) × 1 100 = −22 000 F.",
+        "Contrôle : 50 000 − 22 000 = 28 000."
+      ],
+      "result": "+28 000 F favorable, dont +50 000 sur quantité et −22 000 sur prix."
+    },
+    {
+      "type": "example",
+      "title": "Écart sur charge",
+      "statement": "Budget d'achats : 300 000 F ; réalisé : 330 000 F. Écart et taux ?",
+      "steps": [
+        "Écart = 330 000 − 300 000 = +30 000 F.",
+        "Taux = 30 000 / 300 000 × 100 = 10 %.",
+        "C'est une charge qui dépasse le budget : défavorable."
+      ],
+      "result": "Écart défavorable de 30 000 F, soit 10 %."
+    },
+    {
+      "type": "example",
+      "title": "Produit en dessous du budget",
+      "statement": "Ventes budgétées 800 000 F ; réalisées 760 000 F. Écart ?",
+      "steps": [
+        "Écart = 760 000 − 800 000 = −40 000 F.",
+        "Pour un produit, réalisé < prévu : défavorable."
+      ],
+      "result": "Écart défavorable de 40 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Pour une charge, un réalisé inférieur au budget est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un écart favorable"
+          },
+          {
+            "id": "b",
+            "label": "un écart défavorable",
+            "whyWrong": "On dépense moins que prévu : c'est favorable."
+          }
+        ],
+        "answer": "a",
+        "hint": "On dépense moins.",
+        "steps": [
+          "Moins de charges améliore le résultat.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Budget 500 000 F ; réalisé 520 000 F. Écart (réalisé − prévu, en F) ?",
+        "answer": "20000",
+        "tolerance": 0,
+        "hint": "Soustrais.",
+        "steps": [
+          "520 000 − 500 000 = 20 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Prévu : 1 000 u à 500 F. Réel : 1 100 u à 480 F. Écart total sur CA (en F) ?",
+        "answer": "28000",
+        "tolerance": 0,
+        "hint": "CA réel − CA prévu.",
+        "steps": [
+          "528 000 − 500 000 = 28 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Mêmes données. Écart sur quantité (en F) ?",
+        "answer": "50000",
+        "tolerance": 0,
+        "hint": "(Qr − Qp) × prix prévu.",
+        "steps": [
+          "100 × 500 = 50 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Mêmes données. Écart sur prix (en F) ?",
+        "answer": "-22000",
+        "tolerance": 0,
+        "hint": "(pr − pp) × Q réelle.",
+        "steps": [
+          "(480 − 500) × 1 100 = −22 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Budget 300 000 F ; écart +30 000 F. Taux d'écart (en %) ?",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "Écart / budget × 100.",
+        "steps": [
+          "30 000 / 300 000 × 100 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Ventes budgétées 800 000 F ; réalisées 760 000 F. Montant de l'écart défavorable (en F) ?",
+        "answer": "40000",
+        "tolerance": 0,
+        "hint": "Valeur absolue.",
+        "steps": [
+          "800 000 − 760 000 = 40 000 de moins que prévu."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Décomposer l'écart avec la quantité réelle pour l'écart sur quantité.",
+      "why": "L'écart sur quantité isole l'effet du volume : il se calcule avec le prix prévu. Utiliser la quantité réelle dans les deux écarts compte deux fois la même interaction et ne retombe plus sur l'écart total.",
+      "right": "Écart sur quantité × prix prévu ; écart sur prix × quantité réelle ; la somme donne l'écart total."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi un écart favorable pour une charge est un montant réalisé inférieur au budget.",
+      "model": "Une charge est une dépense. Si on dépense moins que prévu, le résultat augmente, donc l'écart est favorable. Pour un produit, c'est l'inverse : réaliser plus que prévu améliore le résultat. Le sens favorable ou défavorable dépend donc de la nature de l'élément, charge ou produit.",
+      "checklist": [
+        "Dit qu'une charge moindre améliore le résultat",
+        "Oppose produit et charge",
+        "Parle du sens de l'écart"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Boulangerie de Garoua",
+      "situation": "Budget : 1 000 pains à 500 F. Réalisé : 1 100 pains à 480 F. Budget d'achats de farine : 200 000 F ; réalisé : 230 000 F.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'écart total sur chiffre d'affaires.",
+          "points": 2,
+          "hint": "CA réel − CA prévu.",
+          "answer": "528 000 − 500 000 = +28 000 F, favorable."
+        },
+        {
+          "prompt": "Décompose cet écart.",
+          "points": 3,
+          "hint": "Quantité puis prix.",
+          "answer": "Quantité : +50 000 F ; prix : −22 000 F ; somme +28 000 F."
+        },
+        {
+          "prompt": "Calcule l'écart et le taux sur les achats de farine, puis conclus.",
+          "points": 3,
+          "hint": "Écart / budget.",
+          "answer": "Écart = +30 000 F ; taux = 15 % ; charge supérieure au budget donc défavorable."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Écart = réalisé − prévu.",
+        "Produit : favorable si réalisé > prévu ; charge : favorable si réalisé < prévu.",
+        "Écart CA = écart sur quantité (prix prévu) + écart sur prix (quantité réelle).",
+        "Taux d'écart = écart / budget × 100.",
+        "Analyser les écarts pour agir sur les volumes, les prix ou les coûts."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Écart",
+          "back": "Réalisé − prévu."
+        },
+        {
+          "front": "Écart sur quantité",
+          "back": "(Qr − Qp) × prix prévu."
+        },
+        {
+          "front": "Écart sur prix",
+          "back": "(pr − pp) × quantité réelle."
+        },
+        {
+          "front": "Charge réalisée inférieure au budget",
+          "back": "Écart favorable."
+        },
+        {
+          "front": "Taux d'écart",
+          "back": "Écart / budget × 100."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Budget 100 000 F ; réalisé 90 000 F. Écart (en F) ?",
+          "answer": "-10000",
+          "tolerance": 0,
+          "hint": "Réalisé − prévu.",
+          "steps": [
+            "90 000 − 100 000 = −10 000."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un CA réalisé supérieur au CA prévu est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "favorable"
+            },
+            {
+              "id": "b",
+              "label": "défavorable",
+              "whyWrong": "Plus de produits améliore le résultat."
+            }
+          ],
+          "answer": "a",
+          "hint": "Produit.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Prévu : 200 u à 100 F ; réel : 250 u à 100 F. Écart sur quantité (en F) ?",
+          "answer": "5000",
+          "tolerance": 0,
+          "hint": "50 × 100.",
+          "steps": [
+            "(250 − 200) × 100 = 5 000."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Budget 400 000 F ; écart 20 000 F. Taux (en %) ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "Écart / budget × 100.",
+          "steps": [
+            "5 %."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Prévu : 100 u à 50 F ; réel : 100 u à 60 F. Écart sur prix (en F) ?",
+          "answer": "1000",
+          "tolerance": 0,
+          "hint": "(60 − 50) × 100.",
+          "steps": [
+            "1 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

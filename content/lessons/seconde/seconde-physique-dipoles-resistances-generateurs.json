@@ -1,0 +1,431 @@
+{
+  "slug": "seconde-physique-dipoles-resistances-generateurs",
+  "locale": "fr",
+  "topicCode": "FX.PHY.DIPOLES",
+  "title": "Dipôles électriques : résistances, associations et générateurs",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Physique : électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Appliquer la loi d'Ohm",
+    "Calculer la résistance équivalente d'une association en série ou en dérivation",
+    "Déterminer la tension et l'intensité dans un circuit avec générateur"
+  ],
+  "competences": [
+    "Analyser un circuit simple et prévoir les grandeurs électriques"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.PC.ELE.1"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans une case de Bafia équipée d'un panneau solaire, on branche deux lampes à une batterie. Si une lampe grille, l'autre reste-t-elle allumée ? Cela dépend de la façon dont elles sont **associées**."
+    },
+    {
+      "type": "definition",
+      "term": "Dipôle passif et dipôle actif",
+      "md": "Un **dipôle** est un composant à deux bornes. Un **dipôle passif** (conducteur ohmique, lampe) reçoit de l'énergie électrique. Un **dipôle actif** (pile, batterie, générateur) en fournit."
+    },
+    {
+      "type": "hotspots",
+      "title": "Un circuit électrique simple",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 49.894897 38\"><image href=\"/dc-assets/physique-chimie/circuit-electrique-simple.svg\" width=\"49.894897\" height=\"38\"/></svg>",
+      "alt": "Schéma d'un circuit en une seule boucle : une pile avec ses bornes + et −, un interrupteur représenté ouvert, une lampe et les fils qui les relient.",
+      "points": [
+        {
+          "x": 50,
+          "y": 22.8,
+          "label": "Pile (générateur)",
+          "md": "Elle fournit l'énergie électrique : c'est un **dipôle actif**."
+        },
+        {
+          "x": 38.4,
+          "y": 10.7,
+          "label": "Borne −",
+          "md": "Borne négative de la pile. Le courant conventionnel **y revient** après avoir traversé la lampe."
+        },
+        {
+          "x": 58.4,
+          "y": 10.7,
+          "label": "Borne +",
+          "md": "Borne positive de la pile. Le courant conventionnel **en sort**."
+        },
+        {
+          "x": 88.2,
+          "y": 52.9,
+          "label": "Interrupteur",
+          "md": "Dessiné **ouvert** : la boucle est coupée, aucun courant ne circule et la lampe est éteinte. Fermé, il laisse passer le courant."
+        },
+        {
+          "x": 51.3,
+          "y": 79.6,
+          "label": "Lampe",
+          "md": "Elle reçoit l'énergie électrique et la transforme en lumière et en chaleur : c'est un **dipôle passif** (récepteur)."
+        },
+        {
+          "x": 12.6,
+          "y": 51.2,
+          "label": "Fils de connexion",
+          "md": "Ils relient les dipôles. Il faut une **boucle fermée** contenant le générateur pour que le courant circule."
+        },
+        {
+          "x": 75,
+          "y": 22.8,
+          "label": "Sens du courant",
+          "md": "Hors du générateur, le courant conventionnel va de la borne **+** vers la borne **−**. Dans cette boucle unique, les dipôles sont l'un à la suite de l'autre : c'est une association en **série**."
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "Loi d'Ohm",
+      "expr": "U = R × I",
+      "md": "U en volts, R en ohms (Ω), I en ampères. Valable pour un conducteur ohmique : la tension est proportionnelle à l'intensité."
+    },
+    {
+      "type": "explain",
+      "title": "Association en série",
+      "md": "Les dipôles sont placés l'un à la suite de l'autre, sans nœud entre eux.\n\n- **L'intensité est la même** dans tous les dipôles.\n- **Les tensions s'ajoutent** : U = U₁ + U₂.\n- **Résistance équivalente : Req = R₁ + R₂.**\n\nSi un dipôle est coupé, tout le circuit s'arrête.",
+      "simpler": "Comme des wagons d'un même train : si l'un est bloqué, le train s'arrête."
+    },
+    {
+      "type": "explain",
+      "title": "Association en dérivation (parallèle)",
+      "md": "Les dipôles sont reliés aux mêmes deux nœuds.\n\n- **La tension est la même** aux bornes de chaque branche.\n- **Les intensités s'ajoutent** : I = I₁ + I₂ (loi des nœuds).\n- **1/Req = 1/R₁ + 1/R₂**, soit Req = R₁R₂/(R₁ + R₂) pour deux résistances.\n\nLa résistance équivalente est **plus petite** que la plus petite des résistances."
+    },
+    {
+      "type": "formula",
+      "label": "Générateur",
+      "expr": "U = E − r × I",
+      "md": "E : force électromotrice (V) ; r : résistance interne (Ω). À vide (I = 0), U = E."
+    },
+    {
+      "type": "formula",
+      "label": "Puissance et énergie",
+      "expr": "P = U × I ; P = R × I² ; E = P × t",
+      "md": "P en watts, t en secondes, énergie en joules. Dans un conducteur ohmique, toute la puissance reçue est dissipée par effet Joule."
+    },
+    {
+      "type": "example",
+      "title": "Deux résistances",
+      "statement": "R₁ = 100 Ω et R₂ = 150 Ω. Calcule Req en série puis en dérivation.",
+      "steps": [
+        "Série : 100 + 150 = 250 Ω.",
+        "Dérivation : (100 × 150)/(100 + 150) = 15 000/250 = 60 Ω.",
+        "60 Ω est bien inférieur à 100 Ω."
+      ],
+      "result": "250 Ω en série ; 60 Ω en dérivation."
+    },
+    {
+      "type": "example",
+      "title": "Pile et conducteur ohmique",
+      "statement": "Une pile (E = 9 V, r = 1 Ω) alimente un conducteur ohmique de 8 Ω. Calcule I, U et la puissance dissipée dans le conducteur.",
+      "steps": [
+        "Résistance totale : 8 + 1 = 9 Ω, donc I = 9/9 = 1 A.",
+        "U = E − rI = 9 − 1 = 8 V (= 8 × 1).",
+        "P = U × I = 8 W."
+      ],
+      "result": "I = 1 A, U = 8 V, P = 8 W."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un circuit",
+      "steps": [
+        "Dessiner le schéma et orienter les tensions.",
+        "Repérer les associations série et dérivation, puis calculer la résistance équivalente.",
+        "Appliquer la loi d'Ohm pour trouver l'intensité principale.",
+        "Retrouver chaque tension ou intensité avec les lois des nœuds et des mailles.",
+        "Vérifier avec un bilan de puissance."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans un montage en série, quelle grandeur est la même dans tous les dipôles ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La tension",
+            "whyWrong": "Les tensions s'ajoutent en série."
+          },
+          {
+            "id": "b",
+            "label": "L'intensité"
+          },
+          {
+            "id": "c",
+            "label": "La résistance",
+            "whyWrong": "Chaque dipôle a sa propre résistance."
+          }
+        ],
+        "answer": "b",
+        "hint": "Le courant n'a qu'un chemin.",
+        "steps": [
+          "L'intensité est la même."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la résistance équivalente de deux résistances en dérivation est plus grande que chacune d'elles.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Le courant dispose de plusieurs chemins.",
+        "steps": [
+          "Elle est plus petite que la plus petite."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un conducteur ohmique de 20 Ω est traversé par 0,3 A. Tension à ses bornes en V ?",
+        "answer": "6",
+        "hint": "U = R I.",
+        "steps": [
+          "20 × 0,3 = 6 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Trois résistances de 10 Ω, 20 Ω et 30 Ω sont en série. Req en Ω ?",
+        "answer": "60",
+        "hint": "On additionne.",
+        "steps": [
+          "10 + 20 + 30 = 60 Ω."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour deux résistances de 6 Ω en dérivation, écrire Req = 12 Ω.",
+      "why": "On a additionné comme en série.",
+      "right": "1/Req = 1/6 + 1/6 = 1/3 : Req = 3 Ω."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser R = 2 kΩ comme 2 Ω dans U = RI.",
+      "why": "Il faut convertir : 1 kΩ = 1 000 Ω.",
+      "right": "R = 2 000 Ω."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Deux résistances de 30 Ω et 60 Ω en dérivation sous 12 V (générateur idéal). Intensité totale en A ?",
+        "answer": "0.6",
+        "hint": "Calcule le courant dans chaque branche.",
+        "steps": [
+          "I₁ = 12/30 = 0,4 A ; I₂ = 12/60 = 0,2 A.",
+          "I = 0,6 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une batterie (E = 12 V, r = 0,5 Ω) débite 4 A. Quelle est sa tension aux bornes en V ?",
+        "answer": "10",
+        "hint": "U = E − rI.",
+        "steps": [
+          "U = 12 − 0,5 × 4 = 10 V."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi, dans une maison, les lampes sont montées en dérivation.",
+      "model": "En dérivation, chaque lampe reçoit la même tension du secteur et peut fonctionner indépendamment : si l'une grille, les autres restent allumées. En série, la tension se partagerait et une lampe coupée éteindrait tout.",
+      "checklist": [
+        "J'ai dit que la tension est la même pour chaque lampe",
+        "J'ai dit que les lampes fonctionnent indépendamment",
+        "J'ai comparé avec le montage en série"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Guirlande et batterie",
+      "situation": "Un électricien branche deux conducteurs ohmiques R₁ = 20 Ω et R₂ = 40 Ω en série aux bornes d'un générateur idéal de 12 V.",
+      "tasks": [
+        {
+          "prompt": "Calcule la résistance équivalente et l'intensité.",
+          "points": 1,
+          "answer": "Req = **60 Ω** ; I = 12/60 = **0,2 A**."
+        },
+        {
+          "prompt": "Calcule les tensions U₁ et U₂ et vérifie la loi d'additivité.",
+          "points": 2,
+          "answer": "U₁ = 20 × 0,2 = **4 V** ; U₂ = 40 × 0,2 = **8 V** ; 4 + 8 = 12 V."
+        },
+        {
+          "prompt": "Calcule la puissance fournie par le générateur.",
+          "points": 1,
+          "answer": "P = 12 × 0,2 = **2,4 W** (= 20 × 0,04 + 40 × 0,04)."
+        },
+        {
+          "prompt": "On remplace le montage par les deux résistances en dérivation. Calcule l'intensité débitée.",
+          "points": 2,
+          "answer": "Req = 20 × 40/60 ≈ 13,3 Ω ; I = 12/13,3 = **0,9 A** (= 0,6 + 0,3)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Loi d'Ohm : U = R I.",
+        "Série : même I, tensions additionnées, Req = ΣR.",
+        "Dérivation : même U, intensités additionnées, 1/Req = Σ1/R.",
+        "Générateur : U = E − rI.",
+        "Puissance : P = U I ; effet Joule P = R I²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Résistance équivalente en série",
+          "back": "Req = R₁ + R₂."
+        },
+        {
+          "front": "Loi des nœuds",
+          "back": "La somme des intensités qui arrivent égale celle qui part."
+        },
+        {
+          "front": "Tension d'un générateur à vide",
+          "back": "U = E."
+        },
+        {
+          "front": "Puissance dissipée dans un conducteur ohmique",
+          "back": "P = R I²."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "I = 2 A, R = 5 Ω. Tension en V ?",
+          "answer": "10",
+          "hint": "U = R I.",
+          "steps": [
+            "5 × 2 = 10 V."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Deux résistances de 12 Ω en dérivation : Req en Ω ?",
+          "answer": "6",
+          "hint": "Deux résistances égales.",
+          "steps": [
+            "12/2 = 6 Ω."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Dans un montage en dérivation, quelle grandeur est la même pour toutes les branches ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La tension"
+            },
+            {
+              "id": "b",
+              "label": "L'intensité",
+              "whyWrong": "Elle se répartit entre les branches."
+            },
+            {
+              "id": "c",
+              "label": "La puissance",
+              "whyWrong": "Elle dépend de chaque branche."
+            }
+          ],
+          "answer": "a",
+          "hint": "Même deux nœuds.",
+          "steps": [
+            "La tension entre les deux nœuds est commune."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un récepteur de 100 Ω est traversé par 0,2 A pendant 10 s. Énergie dissipée en J ?",
+          "answer": "40",
+          "hint": "E = R I² t.",
+          "steps": [
+            "P = 100 × 0,04 = 4 W ; E = 40 J."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Pile E = 6 V, r = 2 Ω, résistance de 10 Ω. Intensité en A ?",
+          "answer": "0.5",
+          "hint": "I = E/(R + r).",
+          "steps": [
+            "6/12 = 0,5 A."
+          ]
+        }
+      ]
+    }
+  ]
+}

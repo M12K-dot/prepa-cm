@@ -1,0 +1,467 @@
+{
+  "slug": "premiere-equations-trigonometriques",
+  "locale": "fr",
+  "topicCode": "FM.EQ_TRIGO",
+  "title": "Équations trigonométriques et transformation de a cos x + b sin x",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Trigonométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Résoudre dans ℝ les équations cos x = cos a, sin x = sin a et tan x = tan a",
+    "Placer les solutions sur le cercle trigonométrique et les compter dans un intervalle",
+    "Écrire a cos x + b sin x sous la forme r cos(x − φ) pour résoudre une équation"
+  ],
+  "competences": [
+    "Reconnaître une valeur remarquable (π/6, π/4, π/3) pour ramener une équation à une forme de référence",
+    "Sélectionner les solutions appartenant à un intervalle donné"
+  ],
+  "prerequisites": [
+    "MATH.TRIGO"
+  ],
+  "syllabusRefs": [
+    "CL1.MATH.TRIGO_EQ"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Garoua, la hauteur du soleil dans le ciel varie au cours de la journée comme une fonction sinus. Se demander « à quelle heure le soleil atteint-il telle hauteur ? », c'est résoudre une **équation trigonométrique**.\n\nLa difficulté : un cosinus ou un sinus reprend les mêmes valeurs encore et encore. Une telle équation a donc en général **une infinité de solutions**, qu'il faut toutes décrire. Le cercle trigonométrique est ton meilleur allié."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi deux familles de solutions",
+      "md": "Sur le cercle trigonométrique, le cosinus d'un angle est l'**abscisse** du point associé, et le sinus son **ordonnée**.\n\n- Une droite verticale x = c (avec −1 < c < 1) coupe le cercle en **deux points symétriques par rapport à l'axe des abscisses** : les angles a et −a ont le même cosinus.\n- Une droite horizontale y = c coupe le cercle en **deux points symétriques par rapport à l'axe des ordonnées** : les angles a et π − a ont le même sinus.\n\nComme un tour complet vaut 2π, on ajoute 2kπ (k entier relatif) à chaque solution.",
+      "simpler": "Pour le cosinus, on regarde « en haut et en bas » du cercle : a et −a. Pour le sinus, on regarde « à gauche et à droite » : a et π − a. Puis on fait autant de tours qu'on veut.",
+      "more": "Si c > 1 ou c < −1, les équations cos x = c et sin x = c n'ont aucune solution, car cosinus et sinus restent entre −1 et 1. Pour c = 1 ou c = −1, les deux familles se confondent en une seule."
+    },
+    {
+      "type": "lab",
+      "title": "La sinusoïde a·sin(bx)",
+      "md": "a règle l'amplitude, b la fréquence. La période vaut 2π/b (x en radians).",
+      "params": [
+        {
+          "name": "a",
+          "label": "amplitude a",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "fréquence b",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": -6.3,
+        "xMax": 6.3,
+        "yMin": -3,
+        "yMax": 3,
+        "xLabel": "x (rad)",
+        "yLabel": "y",
+        "curves": [
+          {
+            "expr": "a*sin(b*x)",
+            "label": "y = a·sin(bx)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "période 2π/b",
+          "expr": "2*pi/b",
+          "digits": 2
+        }
+      ],
+      "caption": "Plus b est grand, plus la courbe oscille vite (période courte)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les trois équations de référence",
+      "md": "Pour tout réel a et k entier relatif (k ∈ ℤ) :\n\n- cos x = cos a ⇔ x = a + 2kπ **ou** x = −a + 2kπ\n- sin x = sin a ⇔ x = a + 2kπ **ou** x = π − a + 2kπ\n- tan x = tan a ⇔ x = a + kπ (avec x ≠ π/2 + kπ)"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'><line x1='20' y1='100' x2='220' y2='100' stroke='#475569'/><line x1='120' y1='15' x2='120' y2='185' stroke='#475569'/><circle cx='120' cy='100' r='70' fill='none' stroke='#047857' stroke-width='2'/><line x1='155' y1='15' x2='155' y2='185' stroke='#d97706' stroke-width='2' stroke-dasharray='5 4'/><line x1='120' y1='100' x2='155' y2='39' stroke='#0f172a'/><line x1='120' y1='100' x2='155' y2='161' stroke='#0f172a'/><circle cx='155' cy='39' r='4' fill='#0f172a'/><circle cx='155' cy='161' r='4' fill='#0f172a'/><text x='162' y='36' font-size='12' fill='#0f172a'>π/3</text><text x='162' y='170' font-size='12' fill='#0f172a'>−π/3</text><text x='146' y='115' font-size='11' fill='#d97706'>1/2</text></svg>",
+      "alt": "Cercle trigonométrique ; une droite verticale d'abscisse 1/2 coupe le cercle en deux points, associés aux angles π/3 et −π/3.",
+      "caption": "cos x = 1/2 : deux points du cercle, donc deux familles de solutions."
+    },
+    {
+      "type": "example",
+      "title": "Résoudre cos x = 1/2",
+      "statement": "Résous dans ℝ l'équation cos x = 1/2, puis donne ses solutions dans [0 ; 2π[.",
+      "steps": [
+        "On reconnaît une valeur remarquable : 1/2 = cos(π/3).",
+        "cos x = cos(π/3) ⇔ x = π/3 + 2kπ ou x = −π/3 + 2kπ, k ∈ ℤ.",
+        "Dans [0 ; 2π[ : avec k = 0, x = π/3 ; la famille −π/3 + 2kπ donne, avec k = 1, x = 5π/3."
+      ],
+      "result": "S = {π/3 + 2kπ ; −π/3 + 2kπ, k ∈ ℤ} ; dans [0 ; 2π[ : π/3 et 5π/3."
+    },
+    {
+      "type": "example",
+      "title": "Une équation avec un angle double",
+      "statement": "Résous dans ℝ l'équation sin 2x = √2/2.",
+      "steps": [
+        "√2/2 = sin(π/4), donc sin 2x = sin(π/4).",
+        "2x = π/4 + 2kπ ou 2x = π − π/4 + 2kπ = 3π/4 + 2kπ.",
+        "On divise **tout** par 2, y compris 2kπ : x = π/8 + kπ ou x = 3π/8 + kπ."
+      ],
+      "result": "S = {π/8 + kπ ; 3π/8 + kπ, k ∈ ℤ}."
+    },
+    {
+      "type": "explain",
+      "title": "Transformer a cos x + b sin x",
+      "md": "Une équation comme √3 cos x + sin x = 1 mélange cosinus et sinus. On la transforme en un **seul cosinus**.\n\nOn pose r = √(a² + b²). Alors (a/r)² + (b/r)² = 1 : il existe un angle φ tel que cos φ = a/r et sin φ = b/r. Avec la formule cos(x − φ) = cos x cos φ + sin x sin φ, on obtient :\n\na cos x + b sin x = r (cos φ cos x + sin φ sin x) = r cos(x − φ).",
+      "simpler": "On sort le nombre r en facteur pour que ce qui reste ressemble exactement à la formule de cos(x − φ)."
+    },
+    {
+      "type": "formula",
+      "label": "Transformation de a cos x + b sin x",
+      "expr": "a cos x + b sin x = r cos(x − φ), avec r = √(a² + b²), cos φ = a/r, sin φ = b/r",
+      "md": "Conséquence utile : a cos x + b sin x prend toutes ses valeurs entre −r et r ; son maximum vaut r."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre a cos x + b sin x = c",
+      "steps": [
+        "Calculer r = √(a² + b²).",
+        "Trouver φ tel que cos φ = a/r et sin φ = b/r.",
+        "Réécrire l'équation : r cos(x − φ) = c, soit cos(x − φ) = c/r.",
+        "Si |c/r| > 1, il n'y a pas de solution ; sinon, reconnaître c/r comme cos α.",
+        "Résoudre x − φ = α + 2kπ ou x − φ = −α + 2kπ, puis isoler x."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Résoudre √3 cos x + sin x = 1",
+      "statement": "Résous dans ℝ l'équation √3 cos x + sin x = 1.",
+      "steps": [
+        "a = √3, b = 1 : r = √(3 + 1) = 2.",
+        "cos φ = √3/2 et sin φ = 1/2, donc φ = π/6.",
+        "L'équation devient 2 cos(x − π/6) = 1, soit cos(x − π/6) = 1/2 = cos(π/3).",
+        "x − π/6 = π/3 + 2kπ ou x − π/6 = −π/3 + 2kπ.",
+        "x = π/2 + 2kπ ou x = −π/6 + 2kπ.",
+        "Vérification avec x = π/2 : √3 × 0 + 1 = 1. Avec x = −π/6 : √3 × √3/2 − 1/2 = 3/2 − 1/2 = 1."
+      ],
+      "result": "S = {π/2 + 2kπ ; −π/6 + 2kπ, k ∈ ℤ}.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelles sont les solutions de sin x = sin a ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "x = a + 2kπ ou x = −a + 2kπ",
+            "whyWrong": "Ce sont les solutions de cos x = cos a."
+          },
+          {
+            "id": "b",
+            "label": "x = a + 2kπ ou x = π − a + 2kπ"
+          },
+          {
+            "id": "c",
+            "label": "x = a + kπ",
+            "whyWrong": "C'est la forme des solutions de tan x = tan a."
+          }
+        ],
+        "answer": "b",
+        "hint": "Les angles a et π − a ont la même ordonnée sur le cercle.",
+        "steps": [
+          "Une droite horizontale coupe le cercle en deux points symétriques par rapport à l'axe des ordonnées.",
+          "Ces points sont associés à a et π − a, à 2kπ près."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : l'équation sin x = 2 n'a aucune solution dans ℝ.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Entre quelles valeurs le sinus est-il compris ?",
+        "steps": [
+          "Pour tout réel x, −1 ≤ sin x ≤ 1.",
+          "2 > 1 : aucune valeur de x ne convient."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "sin x = sin(π/5) ⇔ x = π/5 + 2kπ ou x = [1]π/5 + 2kπ, k ∈ ℤ.",
+        "answer": "[\"4\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Calcule π − π/5.",
+        "steps": [
+          "π − π/5 = 5π/5 − π/5 = 4π/5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On écrit 3 cos x + 4 sin x = r cos(x − φ). Donne la valeur de r.",
+        "answer": "5",
+        "hint": "r = √(a² + b²).",
+        "steps": [
+          "r = √(3² + 4²) = √(9 + 16) = √25 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien l'équation sin 2x = 0 a-t-elle de solutions dans l'intervalle [0 ; 2π[ ?",
+        "answer": "4",
+        "hint": "sin X = 0 ⇔ X = kπ. Pose X = 2x.",
+        "steps": [
+          "sin 2x = 0 ⇔ 2x = kπ ⇔ x = kπ/2.",
+          "Dans [0 ; 2π[ : 0, π/2, π, 3π/2.",
+          "Il y a 4 solutions."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Résous cos x + sin x = 1 dans [0 ; 2π[. Donne la plus grande solution, en degrés.",
+        "answer": "90",
+        "hint": "cos x + sin x = √2 cos(x − π/4).",
+        "steps": [
+          "r = √2, cos φ = sin φ = √2/2, donc φ = π/4.",
+          "√2 cos(x − π/4) = 1 ⇔ cos(x − π/4) = √2/2 = cos(π/4).",
+          "x − π/4 = π/4 + 2kπ ou x − π/4 = −π/4 + 2kπ, donc x = π/2 + 2kπ ou x = 2kπ.",
+          "Dans [0 ; 2π[ : x = 0 et x = π/2.",
+          "La plus grande est π/2, soit 90°."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "cos x = 1/2 ⇔ x = π/3 + 2kπ (une seule famille).",
+      "why": "On oublie le second point d'intersection du cercle avec la droite x = 1/2 : l'angle −π/3 a aussi pour cosinus 1/2.",
+      "right": "cos x = 1/2 ⇔ x = π/3 + 2kπ ou x = −π/3 + 2kπ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "sin 2x = sin(π/4) ⇔ x = π/8 + 2kπ ou x = 3π/8 + 2kπ.",
+      "why": "En divisant 2x = π/4 + 2kπ par 2, il faut aussi diviser 2kπ : on obtient kπ, pas 2kπ. Sinon, on perd la moitié des solutions (par exemple 9π/8).",
+      "right": "x = π/8 + kπ ou x = 3π/8 + kπ."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "cos x = cos a ⇔ x = a + 2kπ ou x = −a + 2kπ.",
+        "sin x = sin a ⇔ x = a + 2kπ ou x = π − a + 2kπ.",
+        "tan x = tan a ⇔ x = a + kπ.",
+        "a cos x + b sin x = r cos(x − φ), avec r = √(a² + b²), cos φ = a/r, sin φ = b/r.",
+        "Pour des solutions dans un intervalle, on donne des valeurs à k et on garde celles qui conviennent."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Solutions de cos x = cos a",
+          "back": "x = a + 2kπ ou x = −a + 2kπ, k ∈ ℤ"
+        },
+        {
+          "front": "Solutions de sin x = sin a",
+          "back": "x = a + 2kπ ou x = π − a + 2kπ, k ∈ ℤ"
+        },
+        {
+          "front": "Solutions de tan x = tan a",
+          "back": "x = a + kπ, k ∈ ℤ"
+        },
+        {
+          "front": "r dans a cos x + b sin x = r cos(x − φ)",
+          "back": "r = √(a² + b²)"
+        },
+        {
+          "front": "Valeurs remarquables : cos(π/3), sin(π/6), cos(π/4)",
+          "back": "1/2 ; 1/2 ; √2/2"
+        },
+        {
+          "front": "Quand cos x = c n'a-t-elle pas de solution ?",
+          "back": "Quand c < −1 ou c > 1."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Donne, en degrés, la solution de tan x = 1 dans l'intervalle ]−90° ; 90°[.",
+          "answer": "45",
+          "hint": "tan 45° = 1.",
+          "steps": [
+            "tan x = tan 45° ⇔ x = 45° + k × 180°.",
+            "Dans ]−90° ; 90°[, seule x = 45° convient."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelles sont les solutions dans ℝ de sin x = −1/2 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x = −π/6 + 2kπ ou x = 7π/6 + 2kπ"
+            },
+            {
+              "id": "b",
+              "label": "x = −π/6 + 2kπ ou x = π/6 + 2kπ",
+              "whyWrong": "π/6 a pour sinus +1/2, pas −1/2."
+            },
+            {
+              "id": "c",
+              "label": "x = π/3 + 2kπ ou x = −π/3 + 2kπ",
+              "whyWrong": "Ce sont les solutions de cos x = 1/2."
+            }
+          ],
+          "answer": "a",
+          "hint": "−1/2 = sin(−π/6) ; calcule π − (−π/6).",
+          "steps": [
+            "sin x = sin(−π/6).",
+            "x = −π/6 + 2kπ ou x = π − (−π/6) + 2kπ = 7π/6 + 2kπ."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Combien l'équation cos x = 0 a-t-elle de solutions dans [0 ; 2π[ ?",
+          "answer": "2",
+          "hint": "Les points du cercle d'abscisse 0 sont en haut et en bas.",
+          "steps": [
+            "cos x = 0 ⇔ x = π/2 + kπ.",
+            "Dans [0 ; 2π[ : π/2 et 3π/2, soit 2 solutions."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque équation à ses solutions (k ∈ ℤ).",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "cos x = √2/2"
+              },
+              {
+                "id": "2",
+                "label": "sin x = 1"
+              },
+              {
+                "id": "3",
+                "label": "tan x = √3"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "x = π/3 + kπ"
+              },
+              {
+                "id": "b",
+                "label": "x = π/4 + 2kπ ou x = −π/4 + 2kπ"
+              },
+              {
+                "id": "c",
+                "label": "x = π/2 + 2kπ"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "√2/2 = cos(π/4), 1 = sin(π/2), √3 = tan(π/3).",
+          "steps": [
+            "cos x = cos(π/4) : x = ±π/4 + 2kπ.",
+            "sin x = 1 : les deux familles se confondent, x = π/2 + 2kπ.",
+            "tan x = tan(π/3) : x = π/3 + kπ."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Quelle est la valeur maximale de f(x) = 6 cos x + 8 sin x ?",
+          "answer": "10",
+          "hint": "Écris f(x) = r cos(x − φ).",
+          "steps": [
+            "r = √(36 + 64) = √100 = 10.",
+            "f(x) = 10 cos(x − φ) et cos(x − φ) ≤ 1.",
+            "Le maximum est 10, atteint quand x = φ + 2kπ."
+          ]
+        }
+      ]
+    }
+  ]
+}

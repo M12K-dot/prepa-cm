@@ -1,0 +1,382 @@
+{
+  "slug": "concours-sci-fluides-chaleur",
+  "locale": "fr",
+  "topicCode": "CS.PHY.FLUIDES_THERMO",
+  "title": "Fluides et chaleur : pression, Archimède, débit et calorimétrie",
+  "subject": "PHY",
+  "exams": [
+    "FMSB",
+    "ENSTP",
+    "ENSP",
+    "IUT",
+    "ENSET"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Fluides et thermique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer une pression hydrostatique et une poussée d'Archimède",
+    "Appliquer la conservation du débit",
+    "Calculer une quantité de chaleur et une température d'équilibre"
+  ],
+  "competences": [
+    "Résoudre un exercice de fluides ou de calorimétrie"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.PHY.FLUIDES"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pourquoi un bateau flotte-t-il ? Pourquoi un tuyau étroit fait-il jaillir l'eau plus vite ? Combien d'énergie pour chauffer une casserole d'eau ? Trois idées suffisent : la **pression**, la **conservation du débit** et la **chaleur échangée**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Pression et poussée d'Archimède",
+      "md": "- Pression : P = F/S (en pascal).\n- Pression due à une hauteur h de liquide : **ΔP = ρ·g·h** (ρ en kg/m³, g ≈ 10 m/s²).\n- Poussée d'Archimède : **Π = ρ_fluide · V_immergé · g**, dirigée vers le haut."
+    },
+    {
+      "type": "formula",
+      "label": "Conservation du débit",
+      "expr": "Q = S₁·v₁ = S₂·v₂",
+      "md": "Le débit Q en m³/s se conserve : si la section diminue, la vitesse augmente."
+    },
+    {
+      "type": "explain",
+      "title": "Flotter ou couler",
+      "md": "Un corps flotte si la poussée d'Archimède qui s'exerce sur lui égale son poids. Un corps moins dense que l'eau flotte (bois, glace). Un corps plus dense coule. La poussée dépend du volume immergé et de la masse volumique du fluide, pas de la masse du corps.",
+      "simpler": "On compare les masses volumiques : plus léger que l'eau, ça flotte."
+    },
+    {
+      "type": "explain",
+      "title": "La calorimétrie",
+      "md": "Pour chauffer une masse m d'une substance de capacité thermique massique c de θ₁ à θ₂ : **Q = m·c·(θ₂ − θ₁)**. Pour un changement d'état à température constante : **Q = m·L**. Dans un calorimètre isolé, la chaleur perdue par le corps chaud est gagnée par le corps froid, d'où la température d'équilibre.",
+      "more": "Pour l'eau : c = 4 180 J/(kg·K) ; glace : chaleur latente de fusion L ≈ 334 kJ/kg."
+    },
+    {
+      "type": "method",
+      "title": "Température d'équilibre",
+      "steps": [
+        "Écrire Q perdue = Q gagnée.",
+        "Remplacer par m·c·ΔT avec θ inconnu.",
+        "Résoudre.",
+        "Vérifier que θ est entre les deux températures initiales."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Pression hydrostatique",
+      "statement": "Calcule la pression due à 5 m d'eau (ρ = 1 000 kg/m³, g = 10).",
+      "steps": [
+        "ΔP = 1 000 × 10 × 5."
+      ],
+      "result": "50 000 Pa (0,5 bar)."
+    },
+    {
+      "type": "example",
+      "title": "Débit",
+      "statement": "Un tuyau de 20 cm² de section est traversé à 2 m/s. Quel débit ?",
+      "steps": [
+        "S = 20·10⁻⁴ m² ; Q = 20·10⁻⁴ × 2."
+      ],
+      "result": "Q = 4·10⁻³ m³/s soit 4 L/s."
+    },
+    {
+      "type": "example",
+      "title": "Chauffer de l'eau",
+      "statement": "Quelle chaleur pour chauffer 2 kg d'eau de 20 °C à 80 °C ?",
+      "steps": [
+        "Q = 2 × 4 180 × 60."
+      ],
+      "result": "Q = 501 600 J."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La poussée d'Archimède est dirigée :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "vers le haut"
+          },
+          {
+            "id": "b",
+            "label": "vers le bas",
+            "whyWrong": "Elle s'oppose au poids."
+          }
+        ],
+        "answer": "a",
+        "hint": "Elle fait flotter.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pression (Pa) due à 2 m d'eau (ρ = 1 000, g = 10) :",
+        "answer": "20000",
+        "tolerance": 0,
+        "hint": "ρgh.",
+        "steps": [
+          "20 000 Pa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Poussée (N) sur un volume de 2 L d'eau déplacé (ρ = 1 000, g = 10) :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "2 L = 2·10⁻³ m³.",
+        "steps": [
+          "Π = 1 000 × 2·10⁻³ × 10 = 20 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Débit (L/s) : section 10 cm², vitesse 3 m/s.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "10·10⁻⁴ × 3 = 3·10⁻³ m³/s.",
+        "steps": [
+          "3 L/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Q (kJ) pour chauffer 0,5 kg d'eau de 20 °C à 60 °C (c = 4 200 J/(kg·K)) :",
+        "answer": "84",
+        "tolerance": 0,
+        "hint": "m·c·Δθ.",
+        "steps": [
+          "0,5 × 4 200 × 40 = 84 000 J = 84 kJ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On mélange 1 kg d'eau à 80 °C et 1 kg d'eau à 20 °C. Température d'équilibre (°C) :",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "Masses égales : moyenne.",
+        "steps": [
+          "50 °C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Chaleur (kJ) pour fondre 0,5 kg de glace à 0 °C (L = 334 kJ/kg) :",
+        "answer": "167",
+        "tolerance": 0,
+        "hint": "m·L.",
+        "steps": [
+          "0,5 × 334 = 167 kJ."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer Q = m·c·Δθ pendant un changement d'état.",
+      "why": "Pendant la fusion, la température reste constante : Δθ = 0 et la formule donnerait zéro alors que de la chaleur est échangée.",
+      "right": "Utiliser Q = m·L pour le changement d'état, et Q = m·c·Δθ séparément pour le chauffage."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi l'eau jaillit plus vite à la sortie d'un tuyau rétréci.",
+      "model": "Le débit Q = S·v se conserve dans le tuyau. Quand la section S diminue, la vitesse v doit augmenter pour garder le même débit. C'est ce qui arrive quand on pince le bout d'un tuyau d'arrosage.",
+      "checklist": [
+        "Cite le débit Q = S·v",
+        "Dis que Q est constant",
+        "Conclus : S petit, v grand"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un plongeur et une casserole",
+      "situation": "Un plongeur est à 10 m sous la surface d'un lac (ρ = 1 000 kg/m³, g = 10 m/s²). Par ailleurs, on chauffe 1 kg d'eau de 20 °C à 100 °C (c = 4 200 J/(kg·K)).",
+      "tasks": [
+        {
+          "prompt": "Quelle pression due à l'eau à 10 m ?",
+          "points": 2,
+          "hint": "ρgh.",
+          "answer": "10⁵ Pa soit 1 bar."
+        },
+        {
+          "prompt": "Quelle chaleur pour chauffer l'eau ?",
+          "points": 3,
+          "hint": "m·c·Δθ.",
+          "answer": "1 × 4 200 × 80 = 336 000 J."
+        },
+        {
+          "prompt": "Combien de temps avec un chauffage de 2 000 W ?",
+          "points": 3,
+          "hint": "t = Q/P.",
+          "answer": "168 s."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "ΔP = ρ·g·h.",
+        "Π = ρ_fluide·V_immergé·g.",
+        "Q = S·v se conserve.",
+        "Q = m·c·Δθ ; Q = m·L.",
+        "Équilibre : chaleur perdue = chaleur gagnée."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pression hydrostatique",
+          "back": "ρ·g·h."
+        },
+        {
+          "front": "Poussée d'Archimède",
+          "back": "ρ_fluide·V·g, vers le haut."
+        },
+        {
+          "front": "Débit",
+          "back": "Q = S·v."
+        },
+        {
+          "front": "Chaleur sensible",
+          "back": "m·c·Δθ."
+        },
+        {
+          "front": "Chaleur latente",
+          "back": "m·L."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Pression (Pa) à 3 m d'eau (ρ = 1 000, g = 10) :",
+          "answer": "30000",
+          "tolerance": 0,
+          "hint": "ρgh.",
+          "steps": [
+            "30 000 Pa."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un corps moins dense que l'eau :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "flotte"
+            },
+            {
+              "id": "b",
+              "label": "coule",
+              "whyWrong": "Sa poussée dépasse son poids."
+            }
+          ],
+          "answer": "a",
+          "hint": "Pense au bois.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Débit (L/s) : section 50 cm², vitesse 2 m/s.",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "50·10⁻⁴ × 2 = 10⁻² m³/s.",
+          "steps": [
+            "10 L/s."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Q (kJ) pour chauffer 2 kg d'eau de 10 °C à 30 °C (c = 4 200) :",
+          "answer": "168",
+          "tolerance": 0,
+          "hint": "2 × 4 200 × 20.",
+          "steps": [
+            "168 kJ."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Température d'équilibre (°C) : 2 kg d'eau à 90 °C et 1 kg d'eau à 30 °C.",
+          "answer": "70",
+          "tolerance": 0,
+          "hint": "(2×90 + 1×30)/3.",
+          "steps": [
+            "210/3 = 70 °C."
+          ]
+        }
+      ]
+    }
+  ]
+}

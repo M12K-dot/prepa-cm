@@ -1,0 +1,313 @@
+{
+  "slug": "tech-fabrication-tournage-fraisage-coupe",
+  "locale": "fr",
+  "topicCode": "CX.TECH.FABRICATION",
+  "title": "Fabrication mécanique : tournage, fraisage, conditions de coupe",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Brevet de technicien (BT)",
+  "series": [
+    "F3",
+    "F4"
+  ],
+  "chapter": "Technologie : fabrication",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer vitesse de coupe et fréquence de rotation",
+    "Calculer un temps d'usinage",
+    "Distinguer tournage et fraisage"
+  ],
+  "competences": [
+    "Maîtriser : Fabrication mécanique : tournage, fraisage, conditions de coupe"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.TECH.FABRICATION"
+  ],
+  "sources": [
+    "recon-bt"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "En atelier, la machine doit tourner à la bonne vitesse : trop vite, l'outil brûle ; trop lent, la pièce est mal finie. Les **conditions de coupe** se calculent."
+    },
+    {
+      "type": "explain",
+      "title": "Tournage",
+      "md": "En **tournage**, la pièce tourne et l'outil avance. **Vitesse de coupe Vc = π × D × N / 1000** (Vc en m/min, D en mm, N en tr/min). On en déduit **N = 1000 × Vc / (π × D)**. L'**avance f** (mm par tour) et la **profondeur de passe** ap complètent les paramètres. **Temps d'usinage Tm = L / (f × N)** (en minutes, L en mm)."
+    },
+    {
+      "type": "explain",
+      "title": "Fraisage",
+      "md": "En **fraisage**, c'est l'**outil** (la fraise) qui tourne et la pièce avance. L'**avance de table** : **Vf = fz × z × N** (fz : avance par dent en mm, z : nombre de dents, N en tr/min). Le **temps d'usinage** : Tm = L / Vf. La vitesse de coupe se calcule de la même façon, avec le diamètre de la fraise."
+    },
+    {
+      "type": "example",
+      "title": "Tournage",
+      "statement": "Pièce de diamètre 50 mm tournant à 400 tr/min.",
+      "steps": [
+        "Vc = π × 50 × 400 / 1000."
+      ],
+      "result": "Vc ≈ 62,8 m/min."
+    },
+    {
+      "type": "example",
+      "title": "Fraisage",
+      "statement": "Fraise à 4 dents, fz = 0,05 mm, N = 500 tr/min ; longueur à usiner 200 mm.",
+      "steps": [
+        "Vf = 0,05 × 4 × 500 = 100 mm/min.",
+        "Tm = 200/100."
+      ],
+      "result": "Vf = 100 mm/min ; Tm = 2 min."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Vc (m/min), D = 50 mm et N = 400 tr/min (valeur approchée).",
+        "answer": "62.83",
+        "tolerance": 0.01,
+        "hint": "πDN/1000.",
+        "steps": [
+          "πDN/1000. Résultat : 62.83."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "N (tr/min), Vc = 60 m/min et D = 40 mm (valeur approchée).",
+        "answer": "477.46",
+        "tolerance": 0.01,
+        "hint": "1000 Vc/(πD).",
+        "steps": [
+          "1000 Vc/(πD). Résultat : 477.46."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Tm (min) : L = 120 mm, f = 0,2 mm/tr, N = 300 tr/min.",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "L/(fN).",
+        "steps": [
+          "L/(fN). Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Vf (mm/min) : fz = 0,05, z = 4, N = 500.",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "fz × z × N.",
+        "steps": [
+          "fz × z × N. Résultat : 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Tm (min) : L = 200 mm, Vf = 100 mm/min.",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "L/Vf.",
+        "steps": [
+          "L/Vf. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer N avec D en mètres.",
+      "why": "Dans Vc = πDN/1000, D est en millimètres et Vc en m/min.",
+      "right": "Garder D en mm."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un arbre à tourner",
+      "situation": "On tourne un arbre de diamètre 40 mm sur une longueur de 150 mm avec Vc = 60 m/min et f = 0,25 mm/tr.",
+      "tasks": [
+        {
+          "prompt": "Quelle fréquence de rotation ?",
+          "points": 3,
+          "hint": "1000 Vc/(πD).",
+          "answer": "N ≈ 477 tr/min."
+        },
+        {
+          "prompt": "Quelle vitesse d'avance en mm/min ?",
+          "points": 2,
+          "hint": "f × N.",
+          "answer": "≈ 119 mm/min."
+        },
+        {
+          "prompt": "Quel temps d'usinage ?",
+          "points": 3,
+          "hint": "L/(f N).",
+          "answer": "≈ 1,26 min."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Vc = πDN/1000 (D en mm).",
+        "N = 1000 Vc/(πD).",
+        "Tournage : Tm = L/(fN).",
+        "Fraisage : Vf = fz × z × N.",
+        "Tournage : pièce ; fraisage : outil."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vc",
+          "back": "π D N / 1000."
+        },
+        {
+          "front": "N",
+          "back": "1000 Vc/(π D)."
+        },
+        {
+          "front": "Tm tournage",
+          "back": "L/(f × N)."
+        },
+        {
+          "front": "Vf fraisage",
+          "back": "fz × z × N."
+        },
+        {
+          "front": "Tournage",
+          "back": "La pièce tourne."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Vc (m/min), D = 100 mm et N = 300 tr/min (valeur approchée).",
+          "answer": "94.25",
+          "tolerance": 0.01,
+          "hint": "πDN/1000.",
+          "steps": [
+            "πDN/1000. Résultat : 94.25."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Profondeur de passe (mm) : diamètre 50 → 46 mm en une passe.",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "(50 − 46)/2.",
+          "steps": [
+            "(50 − 46)/2. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "N (tr/min), Vc = 100 m/min et D = 100 mm (valeur approchée).",
+          "answer": "318.31",
+          "tolerance": 0.01,
+          "hint": "1000 Vc/(πD).",
+          "steps": [
+            "1000 Vc/(πD). Résultat : 318.31."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "En fraisage, ce qui tourne est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'outil"
+            },
+            {
+              "id": "b",
+              "label": "la pièce",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la table et la pièce",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "La fraise.",
+          "steps": [
+            "La bonne réponse est : l'outil."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "En tournage, ce qui tourne est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'outil",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la pièce"
+            },
+            {
+              "id": "c",
+              "label": "le banc",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Le mandrin entraîne la pièce.",
+          "steps": [
+            "La bonne réponse est : la pièce."
+          ]
+        }
+      ]
+    }
+  ]
+}

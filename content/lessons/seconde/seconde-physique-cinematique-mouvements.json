@@ -1,0 +1,471 @@
+{
+  "slug": "seconde-physique-cinematique-mouvements",
+  "locale": "fr",
+  "topicCode": "PHY.CINEMATIQUE",
+  "title": "Cinématique : vitesse, accélération et mouvements rectilignes",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E",
+    "PROBATOIRE_TI"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Physique : mouvements et forces",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Définir référentiel, trajectoire, vitesse moyenne et accélération moyenne",
+    "Utiliser les équations du mouvement rectiligne uniforme et uniformément varié",
+    "Résoudre un problème de freinage ou de chute libre"
+  ],
+  "competences": [
+    "Choisir le bon modèle de mouvement et appliquer ses équations horaires"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.MOUVEMENT"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une moto roule à 90 km/h sur la route de Bafoussam : « 90 km/h » n'a de sens que par rapport à la route. Si tu es assis derrière le conducteur, tu es immobile par rapport à lui. Pour décrire un mouvement, il faut donc **choisir un référentiel**."
+    },
+    {
+      "type": "definition",
+      "term": "Référentiel et trajectoire",
+      "md": "Un **référentiel** est un objet (ou un repère d'espace et de temps) par rapport auquel on décrit le mouvement. La **trajectoire** est l'ensemble des positions successives d'un point mobile : rectiligne, circulaire, curviligne."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse moyenne",
+      "expr": "v = d / Δt",
+      "md": "d en m, Δt en s, v en m/s. Conversion : 1 m/s = 3,6 km/h."
+    },
+    {
+      "type": "formula",
+      "label": "Accélération moyenne",
+      "expr": "a = Δv / Δt",
+      "md": "Variation de la vitesse par unité de temps, en m/s². Si a est de signe contraire à v, le mobile **ralentit**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Mouvement rectiligne uniforme (MRU)",
+      "md": "La vitesse est constante (a = 0) : **x = x₀ + v t**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Mouvement rectiligne uniformément varié (MRUV)",
+      "md": "L'accélération est constante : **v = v₀ + a t** ; **x = x₀ + v₀ t + ½ a t²** ; **v² − v₀² = 2 a (x − x₀)**. Si a et v ont le même signe, le mouvement est **accéléré** ; sinon **retardé**."
+    },
+    {
+      "type": "lab",
+      "title": "Mouvement rectiligne uniformément varié",
+      "md": "v = v₀ + a t et x = v₀ t + ½ a t². Les valeurs par défaut sont celles de l'exemple « Freinage » : v₀ = 20 m/s (72 km/h), a = −4,0 m/s², t = 5,0 s → arrêt après 50 m.",
+      "params": [
+        {
+          "name": "v0",
+          "label": "Vitesse initiale v₀",
+          "unit": "m/s",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "value": 20
+        },
+        {
+          "name": "a",
+          "label": "Accélération a",
+          "unit": "m/s²",
+          "min": -10,
+          "max": 10,
+          "step": 0.5,
+          "value": -4
+        },
+        {
+          "name": "t",
+          "label": "Instant t",
+          "unit": "s",
+          "min": 0,
+          "max": 10,
+          "step": 0.5,
+          "value": 5
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": -60,
+        "yMax": 200,
+        "xLabel": "t (s)",
+        "yLabel": "x (m) ou v (m/s)",
+        "curves": [
+          {
+            "expr": "v0*x+0.5*a*x^2",
+            "label": "position x (x₀ = 0)"
+          },
+          {
+            "expr": "v0+a*x",
+            "label": "vitesse v"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Vitesse v à l'instant t",
+          "expr": "v0+a*t",
+          "unit": "m/s",
+          "digits": 1
+        },
+        {
+          "label": "Distance parcourue x",
+          "expr": "v0*t+0.5*a*t^2",
+          "unit": "m",
+          "digits": 1
+        }
+      ],
+      "caption": "Si a et v ont le même signe, le mouvement est accéléré ; sinon il est retardé. Au-delà de l'arrêt (v = 0), la voiture de l'exemple ne recule pas : le modèle n'est valable que jusqu'à l'arrêt."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Chute libre",
+      "md": "Un corps soumis seulement à son poids, lâché sans vitesse initiale, a un mouvement rectiligne uniformément accéléré d'accélération **g ≈ 9,8 m/s²** (on prend souvent g = 10 m/s²) : v = g t ; h = ½ g t²."
+    },
+    {
+      "type": "example",
+      "title": "Freinage",
+      "statement": "Une voiture roule à 72 km/h et freine avec une accélération constante pour s'arrêter en 5,0 s. Calcule a puis la distance d'arrêt.",
+      "steps": [
+        "72 km/h = 20 m/s.",
+        "a = (0 − 20)/5,0 = −4,0 m/s².",
+        "d = v₀ t + ½ a t² = 20 × 5 − 2 × 25 = 100 − 50 = 50 m."
+      ],
+      "result": "a = −4,0 m/s² ; distance d'arrêt = 50 m."
+    },
+    {
+      "type": "example",
+      "title": "Chute libre",
+      "statement": "Un fruit tombe d'un arbre de 45 m de haut sans vitesse initiale. (g = 10 m/s²) Calcule la durée de chute et la vitesse à l'arrivée.",
+      "steps": [
+        "h = ½ g t² donc t = √(2h/g) = √(2 × 45/10) = √9 = 3,0 s.",
+        "v = g t = 10 × 3,0 = 30 m/s."
+      ],
+      "result": "t = 3,0 s ; v = 30 m/s = 108 km/h."
+    },
+    {
+      "type": "explain",
+      "title": "Lire une courbe v(t)",
+      "md": "Sur le graphique de la vitesse en fonction du temps, une **droite horizontale** correspond à un MRU ; une **droite inclinée** correspond à un MRUV, dont la **pente** est l'accélération a ; l'**aire sous la courbe** entre deux instants est la **distance parcourue**. Par exemple, une voiture qui passe de 0 à 20 m/s en 10 s parcourt l'aire d'un triangle : ½ × 10 × 20 = 100 m."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse moyenne et vitesse instantanée",
+      "md": "La vitesse moyenne v = d/Δt est calculée sur un intervalle de temps. La **vitesse instantanée** est la vitesse à un instant donné : c'est celle qu'indique le compteur d'une moto. On l'approche par la vitesse moyenne sur un intervalle très court. Dans un MRU, vitesse moyenne et vitesse instantanée sont égales ; dans un MRUV, la vitesse instantanée change à chaque instant : v = v₀ + a t."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème de cinématique",
+      "steps": [
+        "Choisir le référentiel, l'axe orienté et l'origine des temps.",
+        "Reconnaître le mouvement : v constante (MRU) ou a constante (MRUV).",
+        "Écrire les équations horaires avec les conditions initiales (x₀, v₀).",
+        "Convertir les unités (km/h en m/s) et calculer.",
+        "Vérifier le signe de a (freinage : a < 0 si l'axe est dans le sens du mouvement)."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un mobile passe de 10 m/s à 30 m/s en 5 s. Son accélération moyenne vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "4 m/s²"
+          },
+          {
+            "id": "b",
+            "label": "6 m/s²",
+            "whyWrong": "Tu as divisé 30 par 5 au lieu de la variation."
+          },
+          {
+            "id": "c",
+            "label": "2 m/s²",
+            "whyWrong": "Tu as divisé 10 par 5."
+          }
+        ],
+        "answer": "a",
+        "hint": "a = Δv/Δt.",
+        "steps": [
+          "(30 − 10)/5 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans un MRU, l'accélération est nulle.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "La vitesse est constante.",
+        "steps": [
+          "a = Δv/Δt = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convertis 54 km/h en m/s.",
+        "answer": "15",
+        "hint": "Divise par 3,6.",
+        "steps": [
+          "54/3,6 = 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un coureur parcourt 400 m en 50 s. Vitesse moyenne en m/s ?",
+        "answer": "8",
+        "hint": "v = d/Δt.",
+        "steps": [
+          "8 m/s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser des km/h avec des secondes dans les formules.",
+      "why": "Les unités ne sont pas cohérentes.",
+      "right": "Tout convertir en m/s et en s."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre vitesse nulle et accélération nulle.",
+      "why": "Au sommet d'un lancer vertical, v = 0 mais a = −g.",
+      "right": "L'accélération est une variation de vitesse, pas la vitesse elle-même."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un mobile part du repos avec a = 2,0 m/s². Distance parcourue en 6,0 s, en m ?",
+        "answer": "36",
+        "hint": "x = ½ a t².",
+        "steps": [
+          "½ × 2 × 36 = 36 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une voiture à 25 m/s freine avec a = −5,0 m/s². Distance d'arrêt en m ?",
+        "answer": "62.5",
+        "hint": "v² − v₀² = 2 a d.",
+        "steps": [
+          "0 − 625 = −10 d, donc d = 62,5 m."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi la distance de freinage est beaucoup plus grande quand on double la vitesse.",
+      "model": "La distance d'arrêt vérifie v₀² = 2 |a| d, donc d = v₀²/(2|a|). Elle est proportionnelle au carré de la vitesse : si on double v₀, la distance est multipliée par 4. C'est pourquoi il faut ralentir près des écoles.",
+      "checklist": [
+        "J'ai écrit d = v₀²/(2|a|)",
+        "J'ai dit que d est proportionnelle à v₀²",
+        "J'ai conclu que doubler la vitesse multiplie d par 4"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le mototaxi et le piéton",
+      "situation": "Un mototaxi roule à 54 km/h quand le conducteur voit un piéton traverser à 30 m devant lui. Il freine avec a = −5,0 m/s² après un temps de réaction de 0,80 s pendant lequel la vitesse reste constante.",
+      "tasks": [
+        {
+          "prompt": "Convertis la vitesse en m/s.",
+          "points": 1,
+          "answer": "54/3,6 = **15 m/s**."
+        },
+        {
+          "prompt": "Calcule la distance parcourue pendant le temps de réaction.",
+          "points": 1,
+          "answer": "d₁ = 15 × 0,80 = **12 m**."
+        },
+        {
+          "prompt": "Calcule la distance de freinage.",
+          "points": 2,
+          "answer": "d₂ = v₀²/(2|a|) = 225/10 = **22,5 m**."
+        },
+        {
+          "prompt": "Le mototaxi s'arrête-t-il avant le piéton ?",
+          "points": 2,
+          "answer": "d₁ + d₂ = 34,5 m > 30 m : **il dépasse de 4,5 m la position du piéton : il le heurte** (à vitesse non nulle)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "v = d/Δt ; a = Δv/Δt.",
+        "MRU : x = x₀ + v t.",
+        "MRUV : v = v₀ + a t ; x = ½ a t² + v₀ t + x₀ ; v² − v₀² = 2 a Δx.",
+        "Chute libre : a = g ≈ 9,8 m/s².",
+        "Distance d'arrêt proportionnelle à v₀²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité de l'accélération",
+          "back": "m/s²."
+        },
+        {
+          "front": "Conversion km/h → m/s",
+          "back": "Diviser par 3,6."
+        },
+        {
+          "front": "Équation sans le temps",
+          "back": "v² − v₀² = 2 a (x − x₀)."
+        },
+        {
+          "front": "MRU",
+          "back": "Vitesse constante, accélération nulle."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Convertis 108 km/h en m/s.",
+          "answer": "30",
+          "hint": "÷ 3,6.",
+          "steps": [
+            "30."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un mobile à 4 m/s accélère à 2 m/s² pendant 5 s. Vitesse finale en m/s ?",
+          "answer": "14",
+          "hint": "v = v₀ + a t.",
+          "steps": [
+            "4 + 10 = 14."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Dans la chute libre sans vitesse initiale, la distance parcourue est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Proportionnelle au carré du temps"
+            },
+            {
+              "id": "b",
+              "label": "Proportionnelle au temps",
+              "whyWrong": "Ce serait un MRU."
+            },
+            {
+              "id": "c",
+              "label": "Constante",
+              "whyWrong": "Le corps tombe."
+            }
+          ],
+          "answer": "a",
+          "hint": "h = ½ g t².",
+          "steps": [
+            "Varie comme t²."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : si a et v sont de signes contraires, le mobile ralentit.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Mouvement retardé.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un caillou lâché met 2,0 s à tomber (g = 10 m/s²). Hauteur de chute en m ?",
+          "answer": "20",
+          "hint": "h = ½ g t².",
+          "steps": [
+            "½ × 10 × 4 = 20 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

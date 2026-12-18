@@ -1,0 +1,475 @@
+{
+  "slug": "gce-o-phy-specific-heat-latent-heat",
+  "locale": "en",
+  "topicCode": "GO.PHY.THERMAL",
+  "title": "Specific heat capacity and specific latent heat",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Thermal physics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Define specific heat capacity and specific latent heat precisely, with their units",
+    "Use Q = mcΔθ and Q = mL in calculations, including electrical heating and mixtures",
+    "Explain everyday applications such as the cooling of car engines by water"
+  ],
+  "competences": [
+    "Combine electrical energy (Pt) with heat equations to find times, temperatures or heat capacities",
+    "State and explain why temperature stays constant during a change of state"
+  ],
+  "prerequisites": [
+    "GO.PHY.MEASURE",
+    "GO.PHY.FORCES_ENERGY"
+  ],
+  "syllabusRefs": [
+    "GCE-O.PHY.THE.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-subject-report-2023"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "On the beach at Kribi, the sand burns your feet at midday while the sea water stays pleasantly cool. A taxi driver in Douala tops up his radiator with water, not oil, to cool the engine. And a pot of water on the fire takes a long time to boil, then much longer to boil away.\n\nAll these observations are explained by two quantities: **specific heat capacity** and **specific latent heat**. The GCE examiners' reports note that many candidates lose marks because their definitions are imprecise; learn them word for word."
+    },
+    {
+      "type": "explain",
+      "title": "Heat, temperature and heat capacity",
+      "md": "**Temperature** measures how hot a body is (in °C or K). **Heat** is energy transferred because of a temperature difference (in joules).\n\nThe same quantity of heat does not raise the temperature of every substance by the same amount. To raise the temperature of 1 kg of water by 1 °C you need about 4 200 J; for 1 kg of copper, only about 400 J. Water has a **high specific heat capacity**: it warms up and cools down slowly.\n\nThe energy needed depends on three things: the **mass** m, the **material** (its specific heat capacity c) and the **temperature change** Δθ.",
+      "simpler": "Some materials are \"hungry\" for heat: they need a lot of energy to get warmer. Water is one of the hungriest common substances, sand is not.",
+      "more": "A change of 1 °C is the same size as a change of 1 K, so the unit J/(kg °C) is equal to J/(kg K). Temperature changes can be used in either scale."
+    },
+    {
+      "type": "lab",
+      "title": "Heat energy Q = mcΔT",
+      "md": "Q is the heat needed to raise a mass m by a temperature change ΔT. c is the specific heat capacity of the material.",
+      "params": [
+        {
+          "name": "m",
+          "label": "mass m (kg)",
+          "min": 0.1,
+          "max": 5,
+          "step": 0.1,
+          "value": 1
+        },
+        {
+          "name": "c",
+          "label": "specific heat c (J/kg·K)",
+          "min": 100,
+          "max": 5000,
+          "step": 100,
+          "value": 4200
+        },
+        {
+          "name": "dT",
+          "label": "temp change ΔT (K)",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "value": 20
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 100,
+        "yMin": 0,
+        "yMax": 200000,
+        "xLabel": "ΔT (K)",
+        "yLabel": "Q (J)",
+        "curves": [
+          {
+            "expr": "m*c*x",
+            "label": "Q = mcΔT"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Q = mcΔT",
+          "expr": "m*c*dT",
+          "unit": "J",
+          "digits": 0
+        }
+      ],
+      "caption": "Water's high c (4200) means it needs a lot of heat to warm up."
+    },
+    {
+      "type": "definition",
+      "term": "Specific heat capacity",
+      "md": "The specific heat capacity c of a substance is the quantity of heat energy required to **change the temperature of a unit mass (1 kg)** of the substance **by one unit (1 K or 1 °C)**. Unit: **J/(kg K)** or J kg⁻¹ K⁻¹. For water, c ≈ 4 200 J/(kg K)."
+    },
+    {
+      "type": "formula",
+      "label": "Heat needed for a temperature change",
+      "expr": "Q = m × c × Δθ",
+      "md": "Q in J, m in kg, c in J/(kg K), Δθ = final temperature − initial temperature."
+    },
+    {
+      "type": "explain",
+      "title": "Changes of state and latent heat",
+      "md": "When ice melts at 0 °C or water boils at 100 °C (at normal pressure), the temperature **stays constant** even though heat is still being supplied. The energy is used to **break the bonds** between molecules (and to push back the atmosphere when a gas forms), not to increase their kinetic energy. This hidden energy is called **latent heat**.\n\n- **Fusion**: solid ↔ liquid.\n- **Vaporisation**: liquid ↔ gas.\n\nThe same energy is released when the substance changes back: steam condensing on your skin releases its latent heat, which is why a steam burn is more severe than a burn by boiling water.",
+      "simpler": "During melting or boiling, the heat does not make the substance hotter: it is used to pull the particles apart."
+    },
+    {
+      "type": "definition",
+      "term": "Specific latent heat",
+      "md": "The specific latent heat L of a substance is the quantity of heat energy required to **change the state of a unit mass (1 kg)** of the substance **without a change in temperature**. Unit: **J/kg**. Water: L(fusion) ≈ 3.34 × 10⁵ J/kg; L(vaporisation) ≈ 2.26 × 10⁶ J/kg."
+    },
+    {
+      "type": "formula",
+      "label": "Heat for a change of state",
+      "expr": "Q = m × L",
+      "md": "With electrical heating and no heat loss: P × t = mcΔθ or P × t = mL."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principle of mixtures (no heat loss)",
+      "md": "When hot and cold bodies are mixed in an insulated container, **heat lost by the hot body = heat gained by the cold body**, until they reach the same final temperature."
+    },
+    {
+      "type": "method",
+      "title": "Solving a heat problem",
+      "steps": [
+        "List the data and convert: grams to kilograms, minutes to seconds, kW to W.",
+        "Decide whether there is a temperature change (mcΔθ), a change of state (mL), or both.",
+        "If electrical heating is used, write energy supplied = P × t (or V × I × t).",
+        "Write the energy equation (supplied = absorbed, or lost = gained) and solve.",
+        "Give the answer with its unit and state any assumption (no heat loss)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Heating water for cooking",
+      "statement": "Calculate the heat needed to raise the temperature of 2.0 kg of water from 25 °C to 100 °C. (c = 4 200 J/(kg K))",
+      "steps": [
+        "Δθ = 100 − 25 = 75 K.",
+        "Q = 2.0 × 4 200 × 75.",
+        "2 × 4 200 = 8 400 and 8 400 × 75 = 630 000 J."
+      ],
+      "result": "Q = 630 000 J = 6.3 × 10⁵ J."
+    },
+    {
+      "type": "example",
+      "title": "How long does the kettle take?",
+      "statement": "A 2 000 W electric kettle contains 1.5 kg of water at 20 °C. Assuming no heat loss, how long does it take to bring the water to 100 °C?",
+      "steps": [
+        "Q = 1.5 × 4 200 × 80 = 504 000 J.",
+        "Energy supplied = P × t, so t = Q / P.",
+        "t = 504 000 / 2 000 = 252 s (4 min 12 s)."
+      ],
+      "result": "About 252 s; in reality a little longer because some heat is lost to the surroundings."
+    },
+    {
+      "type": "example",
+      "title": "Measuring the specific heat capacity of aluminium",
+      "statement": "A 50 W heater is placed in a 0.50 kg aluminium block for 180 s. The temperature rises by 20 °C. Calculate the specific heat capacity of aluminium.",
+      "steps": [
+        "Energy supplied = 50 × 180 = 9 000 J.",
+        "c = Q / (mΔθ) = 9 000 / (0.50 × 20).",
+        "c = 9 000 / 10 = 900 J/(kg K)."
+      ],
+      "result": "c ≈ 900 J/(kg K); the true value is slightly lower because some heat escapes, which makes the measured value too high.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which statement defines the specific heat capacity of a substance?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The heat needed to change the temperature of 1 kg of the substance by 1 K"
+          },
+          {
+            "id": "b",
+            "label": "The heat needed to melt 1 kg of the substance",
+            "whyWrong": "That is the specific latent heat of fusion."
+          },
+          {
+            "id": "c",
+            "label": "The temperature of the substance per kilogram",
+            "whyWrong": "Temperature is not a quantity of heat and is not \"per kilogram\"."
+          }
+        ],
+        "answer": "a",
+        "hint": "Key words: unit mass, one unit of temperature change.",
+        "steps": [
+          "c = heat per unit mass per unit temperature change, in J/(kg K)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: while pure water is boiling at normal pressure, its temperature stays constant even though heat is supplied.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Where does the energy go during a change of state?",
+        "steps": [
+          "The energy is used as latent heat to separate the molecules.",
+          "The temperature stays at the boiling point until all the water has turned to steam."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "How much heat, in joules, is needed to raise the temperature of 1.0 kg of water by 10 °C? (c = 4 200 J/(kg K))",
+        "answer": "42000",
+        "hint": "Q = mcΔθ.",
+        "steps": [
+          "Q = 1.0 × 4 200 × 10 = 42 000 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A copper pot of mass 500 g is heated from 20 °C to 70 °C. Calculate the heat absorbed, in joules. (c of copper = 400 J/(kg K))",
+        "answer": "10000",
+        "hint": "Convert 500 g into kilograms.",
+        "steps": [
+          "m = 0.5 kg; Δθ = 50 K.",
+          "Q = 0.5 × 400 × 50 = 10 000 J."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"Specific heat capacity is the heat needed to raise the temperature of a substance.\"",
+      "why": "This incomplete definition omits \"unit mass\" and \"by one unit\" (1 K). Examiners give no mark for it.",
+      "right": "Specific heat capacity is the heat required to change the temperature of a unit mass of a substance by one unit (1 K)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How much heat, in joules, is needed to melt 200 g of ice already at 0 °C? (Specific latent heat of fusion of ice = 3.4 × 10⁵ J/kg)",
+        "answer": "68000",
+        "hint": "Q = mL with m in kg.",
+        "steps": [
+          "m = 0.2 kg.",
+          "Q = 0.2 × 340 000 = 68 000 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Why is water used as the coolant in car radiators?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Because it has a high specific heat capacity, so it absorbs a lot of heat for a small rise in temperature"
+          },
+          {
+            "id": "b",
+            "label": "Because it is a good conductor of electricity",
+            "whyWrong": "Electrical conduction has nothing to do with cooling an engine."
+          },
+          {
+            "id": "c",
+            "label": "Because it has a low specific heat capacity and heats up quickly",
+            "whyWrong": "A coolant that heats up quickly would soon be too hot to cool the engine."
+          }
+        ],
+        "answer": "a",
+        "hint": "The examiners expect the second half of the explanation too.",
+        "steps": [
+          "Water has a high specific heat capacity.",
+          "So it absorbs much heat from the engine with only a small increase in its own temperature (and it is cheap and available)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using Q = mcΔθ to find the heat needed to boil away water already at 100 °C.",
+      "why": "There is no temperature change during boiling (Δθ = 0); the energy is latent heat.",
+      "right": "Use Q = mL with the specific latent heat of vaporisation."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Specific heat capacity: heat to change the temperature of 1 kg by 1 K; Q = mcΔθ; unit J/(kg K).",
+        "Specific latent heat: heat to change the state of 1 kg without temperature change; Q = mL; unit J/kg.",
+        "During melting and boiling the temperature stays constant.",
+        "Electrical heating without losses: Pt = mcΔθ or Pt = mL.",
+        "In a mixture without losses: heat lost by the hot body = heat gained by the cold body."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Specific heat capacity of water",
+          "back": "About 4 200 J/(kg K)"
+        },
+        {
+          "front": "Formula for heat with a temperature change",
+          "back": "Q = mcΔθ"
+        },
+        {
+          "front": "Formula for heat during a change of state",
+          "back": "Q = mL"
+        },
+        {
+          "front": "Unit of specific latent heat",
+          "back": "J/kg"
+        },
+        {
+          "front": "Why is a steam burn worse than a boiling-water burn?",
+          "back": "Steam releases its latent heat of vaporisation when it condenses on the skin, in addition to the heat of the hot water."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "What is the SI unit of specific heat capacity?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "J/kg",
+              "whyWrong": "J/kg is the unit of specific latent heat."
+            },
+            {
+              "id": "b",
+              "label": "J/(kg K)"
+            },
+            {
+              "id": "c",
+              "label": "J/K",
+              "whyWrong": "J/K is the unit of heat capacity of a whole object, not per kilogram."
+            }
+          ],
+          "answer": "b",
+          "hint": "Per kilogram and per kelvin.",
+          "steps": [
+            "c = Q / (mΔθ): joules divided by kilograms and kelvins."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "8 400 J of heat is given to 0.50 kg of water. By how many degrees does its temperature rise? (c = 4 200 J/(kg K))",
+          "answer": "4",
+          "hint": "Δθ = Q / (mc).",
+          "steps": [
+            "Δθ = 8 400 / (0.50 × 4 200) = 8 400 / 2 100 = 4 °C."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A 1 000 W heater warms 0.50 kg of water from 30 °C to 100 °C. Assuming no heat loss, how long does it take, in seconds? (c = 4 200 J/(kg K))",
+          "answer": "147",
+          "hint": "t = mcΔθ / P.",
+          "steps": [
+            "Q = 0.50 × 4 200 × 70 = 147 000 J.",
+            "t = 147 000 / 1 000 = 147 s."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each situation with the main mode of heat transfer.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "The handle of a metal spoon in hot pepper soup becomes hot"
+              },
+              {
+                "id": "2",
+                "label": "A cool sea breeze blows onto the beach at Limbe during the day"
+              },
+              {
+                "id": "3",
+                "label": "The Sun warms the Earth across empty space"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Radiation"
+              },
+              {
+                "id": "b",
+                "label": "Conduction"
+              },
+              {
+                "id": "c",
+                "label": "Convection"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Which mode needs no medium at all?",
+          "steps": [
+            "Heat travels along the solid spoon: conduction.",
+            "Warm air rises over the land and cooler sea air replaces it: convection.",
+            "Energy crosses a vacuum: radiation."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "2.0 kg of water at 80 °C is mixed with 3.0 kg of water at 20 °C in an insulated container. Find the final temperature, in °C.",
+          "answer": "44",
+          "hint": "Heat lost by the hot water = heat gained by the cold water; c cancels.",
+          "steps": [
+            "2.0 × c × (80 − θ) = 3.0 × c × (θ − 20).",
+            "160 − 2θ = 3θ − 60.",
+            "220 = 5θ, so θ = 44 °C."
+          ]
+        }
+      ]
+    }
+  ]
+}

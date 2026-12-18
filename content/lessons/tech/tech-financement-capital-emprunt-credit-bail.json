@@ -1,0 +1,314 @@
+{
+  "slug": "tech-financement-capital-emprunt-credit-bail",
+  "locale": "fr",
+  "topicCode": "CX.COMPTA.FINANCEMENT",
+  "title": "Modes de financement : capital, emprunt, crédit-bail",
+  "subject": "COMPTA",
+  "exams": [
+    "BAC_TECH",
+    "BTS"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "F4",
+    "G1"
+  ],
+  "chapter": "Gestion : financement",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Comparer les modes de financement",
+    "Construire un tableau d'amortissement constant",
+    "Calculer le coût total d'un crédit-bail"
+  ],
+  "competences": [
+    "Maîtriser : Modes de financement : capital, emprunt, crédit-bail"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.COMPTA.FINANCEMENT"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une entreprise qui investit doit trouver l'argent : **capitaux propres**, **emprunt** ou **crédit-bail**. Chaque mode a un coût et des obligations."
+    },
+    {
+      "type": "explain",
+      "title": "Les modes de financement",
+      "md": "Les **capitaux propres** viennent des associés (capital, réserves) : pas de remboursement. L'**emprunt** doit être remboursé avec des intérêts ; il est dit à **amortissement constant** si on rembourse chaque année la même part de capital (capital / durée). Le **crédit-bail** (leasing) est une location avec option d'achat : on paie des **redevances**, puis on peut acheter le bien à une valeur résiduelle."
+    },
+    {
+      "type": "explain",
+      "title": "Calculs",
+      "md": "Emprunt de 1 000 000 F sur 4 ans à 10 %, amortissement constant : amortissement = 250 000 F par an ; intérêt de l'année = taux × capital restant dû ; **annuité = amortissement + intérêt**. Année 1 : 100 000 + 250 000 = 350 000 F ; année 2 : capital restant 750 000, intérêt 75 000, annuité 325 000 F. **Autonomie financière = capitaux propres / dettes financières** : plus elle est grande, plus l'entreprise est indépendante."
+    },
+    {
+      "type": "example",
+      "title": "Tableau d'emprunt",
+      "statement": "1 000 000 F, 4 ans, 10 %, amortissement constant.",
+      "steps": [
+        "Amortissement = 250 000 F.",
+        "Intérêt année 1 = 10 % × 1 000 000 = 100 000.",
+        "Année 2 : 10 % × 750 000 = 75 000."
+      ],
+      "result": "Annuité 1 : 350 000 F ; annuité 2 : 325 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Crédit-bail",
+      "statement": "12 redevances de 90 000 F, puis option d'achat de 100 000 F.",
+      "steps": [
+        "12 × 90 000 = 1 080 000.",
+        "Ajouter l'option : + 100 000."
+      ],
+      "result": "Coût total : 1 180 000 F si l'option est levée."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Amortissement annuel (F) : 1 000 000 F sur 4 ans.",
+        "answer": "250000",
+        "tolerance": 0,
+        "hint": "Capital/durée.",
+        "steps": [
+          "Capital/durée. Résultat : 250000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Intérêt année 1 (F) : 10 % de 1 000 000.",
+        "answer": "100000",
+        "tolerance": 0,
+        "hint": "Taux × capital.",
+        "steps": [
+          "Taux × capital. Résultat : 100000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Annuité année 1 (F) :",
+        "answer": "350000",
+        "tolerance": 0,
+        "hint": "Amortissement + intérêt.",
+        "steps": [
+          "Amortissement + intérêt. Résultat : 350000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Intérêt année 2 (F) : capital restant 750 000, 10 %.",
+        "answer": "75000",
+        "tolerance": 0,
+        "hint": "Taux × restant.",
+        "steps": [
+          "Taux × restant. Résultat : 75000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Total des intérêts sur 4 ans (F) : 100 000 + 75 000 + 50 000 + 25 000.",
+        "answer": "250000",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 250000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre amortissement du capital et annuité.",
+      "why": "L'annuité contient les intérêts en plus du remboursement du capital.",
+      "right": "Annuité = amortissement du capital + intérêts."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Choisir un financement",
+      "situation": "Une entreprise veut acheter une machine à 1 200 000 F. Elle compare un emprunt à 8 % sur 3 ans (amortissement constant) et un crédit-bail.",
+      "tasks": [
+        {
+          "prompt": "Quel est l'amortissement annuel de l'emprunt ?",
+          "points": 2,
+          "hint": "1 200 000/3.",
+          "answer": "400 000 F."
+        },
+        {
+          "prompt": "Quel est l'intérêt de l'année 1 ?",
+          "points": 2,
+          "hint": "8 % × 1 200 000.",
+          "answer": "96 000 F."
+        },
+        {
+          "prompt": "Quelle est l'annuité de l'année 1 ?",
+          "points": 2,
+          "hint": "400 000 + 96 000.",
+          "answer": "496 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Trois modes : propres, emprunt, crédit-bail.",
+        "Annuité = capital remboursé + intérêts.",
+        "Intérêt = taux × capital restant.",
+        "Crédit-bail : redevances + option.",
+        "Autonomie = propres/dettes."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Capitaux propres",
+          "back": "Apports des associés."
+        },
+        {
+          "front": "Amortissement constant",
+          "back": "Capital/durée chaque année."
+        },
+        {
+          "front": "Annuité",
+          "back": "Amortissement + intérêts."
+        },
+        {
+          "front": "Crédit-bail",
+          "back": "Location avec option d'achat."
+        },
+        {
+          "front": "Autonomie financière",
+          "back": "Capitaux propres/dettes."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Coût total d'un crédit-bail (F) : 12 × 90 000 + option 100 000.",
+          "answer": "1180000",
+          "tolerance": 0,
+          "hint": "Somme.",
+          "steps": [
+            "Somme. Résultat : 1180000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Capital restant dû après 2 ans (F) :",
+          "answer": "500000",
+          "tolerance": 0,
+          "hint": "1 000 000 − 2 × 250 000.",
+          "steps": [
+            "1 000 000 − 2 × 250 000. Résultat : 500000."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Autonomie financière : capitaux propres 6 000 000, dettes 3 000 000.",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "Rapport.",
+          "steps": [
+            "Rapport. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le crédit-bail est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un emprunt bancaire sans bien",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "un apport des associés",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une location avec option d'achat"
+            }
+          ],
+          "answer": "c",
+          "hint": "Redevances.",
+          "steps": [
+            "La bonne réponse est : une location avec option d'achat."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Le financement par capitaux propres :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ne se rembourse pas"
+            },
+            {
+              "id": "b",
+              "label": "se rembourse en annuités",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "est une location",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Apport des associés.",
+          "steps": [
+            "La bonne réponse est : ne se rembourse pas."
+          ]
+        }
+      ]
+    }
+  ]
+}

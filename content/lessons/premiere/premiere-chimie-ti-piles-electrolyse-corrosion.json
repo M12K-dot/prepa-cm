@@ -1,0 +1,429 @@
+{
+  "slug": "premiere-chimie-ti-piles-electrolyse-corrosion",
+  "locale": "fr",
+  "topicCode": "FX.CHI.TI_ELECTROCHIMIE",
+  "title": "Chimie TI : piles, électrolyse et corrosion (reconstitué à vérifier)",
+  "subject": "CHI",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_TI"
+  ],
+  "level": "Première",
+  "series": [
+    "TI"
+  ],
+  "chapter": "Chimie générale et industrielle",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire le fonctionnement d'une pile (exemple Daniell)",
+    "Appliquer la loi de Faraday à une électrolyse",
+    "Expliquer la corrosion du fer et sa protection"
+  ],
+  "competences": [
+    "Calculer une masse déposée par électrolyse"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.CHITI.1"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une pile alimente une lampe, une électrolyse dépose du cuivre sur une pièce, et la rouille ronge le fer. Trois phénomènes d'une même famille : les réactions d'oxydoréduction avec échange d'électrons."
+    },
+    {
+      "type": "definition",
+      "term": "Oxydoréduction",
+      "md": "Une **oxydation** est une perte d'électrons, une **réduction** un gain d'électrons. Un **couple redox** Ox/Red est lié par la demi-équation Ox + n e⁻ = Red. Dans une **pile**, la réaction spontanée produit un courant ; dans une **électrolyse**, un courant impose une réaction non spontanée."
+    },
+    {
+      "type": "explain",
+      "title": "La pile Daniell",
+      "md": "Elle associe le couple Zn²⁺/Zn (électrode de zinc) et Cu²⁺/Cu (électrode de cuivre) reliés par un **pont salin**. Le zinc, plus réducteur, s'oxyde : **Zn → Zn²⁺ + 2 e⁻** (**anode**, pôle −). Le cuivre se dépose : **Cu²⁺ + 2 e⁻ → Cu** (**cathode**, pôle +). Bilan : Zn + Cu²⁺ → Zn²⁺ + Cu. Les électrons circulent de l'anode vers la cathode dans le fil, le courant en sens inverse."
+    },
+    {
+      "type": "formula",
+      "label": "Force électromotrice",
+      "expr": "E = E°(pôle +) − E°(pôle −)",
+      "md": "Avec E°(Cu²⁺/Cu) = +0,34 V et E°(Zn²⁺/Zn) = −0,76 V : E = 1,10 V."
+    },
+    {
+      "type": "explain",
+      "title": "Électrolyse et loi de Faraday",
+      "md": "L'**électrolyse** impose une réaction par un générateur. À la cathode il y a une **réduction** (dépôt de métal), à l'anode une **oxydation**. La masse déposée vérifie **m = M × I × t / (n × F)**, avec M la masse molaire du métal (g/mol), I l'intensité (A), t la durée (s), n le nombre d'électrons échangés par atome et **F = 96 500 C/mol**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Corrosion et protection",
+      "md": "La **corrosion** du fer est son oxydation en présence d'eau et de dioxygène : **Fe → Fe²⁺ + 2 e⁻**, avec formation de rouille. Protections : **peinture ou vernis**, **galvanisation** (couche de zinc), **anode sacrificielle** (métal plus réducteur, comme le zinc ou le magnésium, relié au fer), alliages (acier inoxydable)."
+    },
+    {
+      "type": "example",
+      "title": "Masse de cuivre",
+      "statement": "On électrolyse une solution de Cu²⁺ avec I = 2 A pendant 1 930 s (M(Cu) = 63,5 g/mol, n = 2). Calcule la masse déposée.",
+      "steps": [
+        "Q = I t = 2 × 1 930 = 3 860 C.",
+        "m = 63,5 × 3 860 / (2 × 96 500) = 63,5 × 0,02.",
+        "m = 1,27 g."
+      ],
+      "result": "1,27 g."
+    },
+    {
+      "type": "example",
+      "title": "Fem de la pile",
+      "statement": "Calcule la fem de la pile Daniell.",
+      "steps": [
+        "E = 0,34 − (−0,76) = 1,10 V."
+      ],
+      "result": "1,10 V."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une pile ou une électrolyse",
+      "steps": [
+        "Identifier les couples et le pôle +.",
+        "Écrire les demi-équations.",
+        "Calculer fem ou masse (Faraday).",
+        "Vérifier le sens des électrons."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "À la cathode a lieu :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Une réduction"
+          },
+          {
+            "id": "b",
+            "label": "Une oxydation",
+            "whyWrong": "Anode."
+          },
+          {
+            "id": "c",
+            "label": "Une combustion",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "a",
+        "hint": "Gain d'électrons.",
+        "steps": [
+          "Une réduction."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le zinc s'oxyde dans la pile Daniell.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Plus réducteur.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pile Cu/Zn : fem avec E°(Cu²⁺/Cu) = 0,34 V et E°(Zn²⁺/Zn) = −0,76 V, en V ?",
+        "answer": "1.1",
+        "tolerance": 0.01,
+        "hint": "0,34 + 0,76.",
+        "steps": [
+          "1,10 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Charge Q (en C) pour I = 3 A pendant 100 s ?",
+        "answer": "300",
+        "hint": "I × t.",
+        "steps": [
+          "300 C."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre anode et cathode.",
+      "why": "Anode : oxydation ; cathode : réduction.",
+      "right": "Oxydation à l'anode."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier n dans la formule de Faraday.",
+      "why": "Le nombre d'électrons change la masse.",
+      "right": "Utiliser m = M I t / (n F)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "I = 1 A, t = 9 650 s, Cu (n = 2, M = 63,5) : masse en g ?",
+        "answer": "3.175",
+        "tolerance": 0.01,
+        "hint": "n e = 9650/96500 = 0,1 ; m = 0,05 × 63,5.",
+        "steps": [
+          "3,175 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quelle protection utilise un métal plus réducteur que le fer ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La peinture seule",
+            "whyWrong": "Barrière."
+          },
+          {
+            "id": "b",
+            "label": "L'anode sacrificielle"
+          },
+          {
+            "id": "c",
+            "label": "Le chauffage",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "b",
+        "hint": "Zinc ou magnésium.",
+        "steps": [
+          "L'anode sacrificielle."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment la galvanisation protège l'acier.",
+      "model": "Une couche de zinc recouvre le fer. Elle isole le fer de l'air et de l'eau, et même rayée le zinc, plus réducteur, s'oxyde à la place du fer.",
+      "checklist": [
+        "J'ai parlé de la couche de zinc",
+        "J'ai dit que le zinc s'oxyde à la place du fer",
+        "J'ai parlé de la protection contre l'air et l'eau"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Nickelage d'une pièce",
+      "situation": "On dépose du nickel (Ni²⁺ + 2 e⁻ → Ni, M = 58,7 g/mol) avec I = 5 A pendant 1 930 s.",
+      "tasks": [
+        {
+          "prompt": "Calcule Q.",
+          "points": 2,
+          "answer": "Q = 5 × 1 930 = **9 650 C**."
+        },
+        {
+          "prompt": "Quantité d'électrons ?",
+          "points": 2,
+          "answer": "9 650/96 500 = **0,1 mol**."
+        },
+        {
+          "prompt": "Quantité de nickel ?",
+          "points": 2,
+          "answer": "0,1/2 = **0,05 mol**."
+        },
+        {
+          "prompt": "Masse de nickel ?",
+          "points": 2,
+          "answer": "0,05 × 58,7 = **2,935 g**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Oxydation : perte d'électrons ; réduction : gain.",
+        "Pile Daniell : anode Zn (−), cathode Cu (+), fem 1,10 V.",
+        "Faraday : m = M I t / (n F), F = 96 500 C/mol.",
+        "Corrosion : Fe → Fe²⁺ + 2 e⁻ ; protections : peinture, zinc, anode sacrificielle."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Anode",
+          "back": "Oxydation."
+        },
+        {
+          "front": "Cathode",
+          "back": "Réduction."
+        },
+        {
+          "front": "F",
+          "back": "96 500 C/mol."
+        },
+        {
+          "front": "Galvanisation",
+          "back": "Dépôt de zinc sur l'acier."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le pôle + d'une pile Daniell est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Le cuivre"
+            },
+            {
+              "id": "b",
+              "label": "Le zinc",
+              "whyWrong": "Pôle −."
+            },
+            {
+              "id": "c",
+              "label": "Le pont salin",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "Cathode.",
+          "steps": [
+            "Le cuivre."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la rouille est une oxydation du fer.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Corrosion.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Q pour I = 2 A, t = 50 s ?",
+          "answer": "100",
+          "hint": "I t.",
+          "steps": [
+            "100 C."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'électrolyse impose :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Une réaction spontanée",
+              "whyWrong": "Pile."
+            },
+            {
+              "id": "b",
+              "label": "Aucune réaction",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Une réaction non spontanée"
+            }
+          ],
+          "answer": "c",
+          "hint": "Générateur.",
+          "steps": [
+            "Non spontanée."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le pont salin sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Produire du zinc",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Fermer le circuit et équilibrer les charges"
+            },
+            {
+              "id": "c",
+              "label": "Chauffer",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Ions.",
+          "steps": [
+            "Fermer le circuit."
+          ]
+        }
+      ]
+    }
+  ]
+}

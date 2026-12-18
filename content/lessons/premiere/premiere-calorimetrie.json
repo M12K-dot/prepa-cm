@@ -1,0 +1,459 @@
+{
+  "slug": "premiere-calorimetrie",
+  "locale": "fr",
+  "topicCode": "FS.PHY.CALORIMETRIE",
+  "title": "Calorimétrie : quantité de chaleur et changements d'état",
+  "subject": "PHY",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Énergie thermique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer la quantité de chaleur échangée lors d'une variation de température",
+    "Calculer la chaleur échangée lors d'un changement d'état grâce à la chaleur latente",
+    "Déterminer une température d'équilibre ou une capacité thermique par un bilan calorimétrique"
+  ],
+  "competences": [
+    "Écrire un bilan d'échanges thermiques dans un système isolé (somme des chaleurs nulle)",
+    "Interpréter le palier de température lors d'un changement d'état"
+  ],
+  "prerequisites": [
+    "PHY.ENERGIE"
+  ],
+  "syllabusRefs": [
+    "CL1.PHY.CALOR"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Maroua, en mars, il fait souvent plus de 40 °C. Pour rafraîchir sa bouteille de jus de bissap, Hamadou y jette des glaçons. Combien de glaçons faut-il ? Pourquoi les glaçons refroidissent-ils autant, alors qu'ils sont à 0 °C seulement ?\n\nLa **calorimétrie** est la partie de la physique qui mesure les échanges de chaleur. Dans cette leçon, on utilise : c(eau) = 4180 J·kg⁻¹·°C⁻¹ ; chaleur latente de fusion de la glace L_f = 3,34 × 10⁵ J/kg ; chaleur latente de vaporisation de l'eau L_v = 2,26 × 10⁶ J/kg."
+    },
+    {
+      "type": "explain",
+      "title": "Chaleur et variation de température",
+      "md": "La chaleur Q est une énergie transférée d'un corps chaud vers un corps froid. Pour faire varier la température d'un corps de masse m de θi à θf, sans changement d'état :\n\nQ = m × c × (θf − θi)\n\noù c est la **capacité thermique massique** du matériau (en J·kg⁻¹·°C⁻¹). C'est l'énergie qu'il faut pour élever de 1 °C la température de 1 kg de ce matériau.\n\n- Q > 0 : le corps **reçoit** de la chaleur (il se réchauffe).\n- Q < 0 : le corps **cède** de la chaleur (il se refroidit).",
+      "simpler": "Plus il y a de matière (m) et plus l'écart de température est grand, plus il faut d'énergie. L'eau a un c très grand : elle est longue à chauffer et longue à refroidir.",
+      "more": "Le produit C = m × c est la **capacité thermique** du corps (en J/°C). On l'utilise pour un récipient comme le vase d'un calorimètre, dont on ne connaît pas toujours la masse ni le matériau."
+    },
+    {
+      "type": "formula",
+      "label": "Chaleur sans changement d'état",
+      "expr": "Q = m c (θf − θi) = C (θf − θi)"
+    },
+    {
+      "type": "example",
+      "title": "Chauffer l'eau du thé",
+      "statement": "Calcule l'énergie nécessaire pour porter 2 kg d'eau de 25 °C à 100 °C (sans la faire bouillir).",
+      "steps": [
+        "Q = m c (θf − θi) = 2 × 4180 × (100 − 25).",
+        "4180 × 75 = 313 500.",
+        "Q = 2 × 313 500 = 627 000 J."
+      ],
+      "result": "Q = 627 000 J, soit 627 kJ."
+    },
+    {
+      "type": "explain",
+      "title": "Changement d'état : le palier de température",
+      "md": "Quand on chauffe de la glace pure, sa température monte jusqu'à 0 °C, puis **reste à 0 °C** tant qu'il reste de la glace : toute l'énergie reçue sert à casser l'ordre du solide. C'est un **palier**.\n\nL'énergie nécessaire pour changer d'état une masse m d'un corps pur, à température constante, est :\n\nQ = m × L\n\noù L est la **chaleur latente** du changement d'état (en J/kg). Pour la fusion ou la vaporisation, Q > 0 ; pour la solidification ou la liquéfaction, Q < 0.",
+      "simpler": "Pendant la fonte, la chaleur ne fait pas monter le thermomètre : elle est « cachée » (latente) dans le changement d'état. C'est pour cela qu'un glaçon refroidit beaucoup : il absorbe énormément de chaleur en fondant."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 170'><line x1='40' y1='150' x2='270' y2='150' stroke='#475569'/><line x1='40' y1='160' x2='40' y2='10' stroke='#475569'/><text x='230' y='166' font-size='11' fill='#0f172a'>temps</text><text x='4' y='18' font-size='11' fill='#0f172a'>θ (°C)</text><polyline points='40,140 70,110 130,110 160,50 230,50' fill='none' stroke='#047857' stroke-width='2.5'/><line x1='36' y1='110' x2='44' y2='110' stroke='#475569'/><text x='16' y='114' font-size='11' fill='#0f172a'>0</text><line x1='36' y1='50' x2='44' y2='50' stroke='#475569'/><text x='10' y='54' font-size='11' fill='#0f172a'>100</text><text x='78' y='103' font-size='11' fill='#d97706'>fusion</text><text x='168' y='43' font-size='11' fill='#d97706'>ébullition</text></svg>",
+      "alt": "Courbe de la température en fonction du temps quand on chauffe de la glace : montée jusqu'à 0 °C, palier horizontal pendant la fusion, montée jusqu'à 100 °C, nouveau palier pendant l'ébullition.",
+      "caption": "Pendant un changement d'état d'un corps pur, la température reste constante."
+    },
+    {
+      "type": "lab",
+      "title": "Des glaçons dans le bissap",
+      "md": "Jus assimilé à de l'eau (c = 4,18 J·g⁻¹·°C⁻¹), glace à 0 °C (L = 334 J·g⁻¹), pertes négligées.",
+      "params": [
+        {
+          "name": "m",
+          "label": "Masse de jus",
+          "unit": "g",
+          "min": 100,
+          "max": 500,
+          "step": 10,
+          "value": 250
+        },
+        {
+          "name": "t",
+          "label": "Température du jus",
+          "unit": "°C",
+          "min": 5,
+          "max": 45,
+          "step": 1,
+          "value": 30
+        },
+        {
+          "name": "g",
+          "label": "Masse de glace",
+          "unit": "g",
+          "min": 0,
+          "max": 300,
+          "step": 10,
+          "value": 50
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 300,
+        "yMin": 0,
+        "yMax": 45,
+        "xLabel": "glace (g)",
+        "yLabel": "θ finale (°C)",
+        "curves": [
+          {
+            "expr": "((m*4.18*t-x*334)/((m+x)*4.18)+abs((m*4.18*t-x*334)/((m+x)*4.18)))/2",
+            "label": "température finale"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Température finale",
+          "expr": "((m*4.18*t-g*334)/((m+g)*4.18)+abs((m*4.18*t-g*334)/((m+g)*4.18)))/2",
+          "unit": "°C",
+          "digits": 1
+        },
+        {
+          "label": "Glace qui fond",
+          "expr": "(g+m*4.18*t/334-abs(g-m*4.18*t/334))/2",
+          "unit": "g",
+          "digits": 0
+        }
+      ],
+      "caption": "Quand la courbe atteint 0 °C, il reste de la glace non fondue."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principe des échanges de chaleur",
+      "md": "Dans un **système isolé** (calorimètre parfait), la somme algébrique des quantités de chaleur échangées entre ses parties est nulle :\n\n**Q₁ + Q₂ + … + Qₙ = 0**\n\nAutrement dit, la chaleur cédée par les corps chauds est entièrement reçue par les corps froids."
+    },
+    {
+      "type": "method",
+      "title": "Faire un bilan calorimétrique",
+      "steps": [
+        "Lister tous les corps du système (eaux, glace, vase du calorimètre…) avec masse, température initiale et capacité.",
+        "Vérifier s'il y a un changement d'état (glace qui fond, eau qui bout).",
+        "Écrire la chaleur échangée par chaque corps, avec θf comme température finale commune.",
+        "Écrire la somme des chaleurs égale à 0.",
+        "Résoudre l'équation, puis vérifier que θf est comprise entre la plus basse et la plus haute température initiale."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Mélange d'eau chaude et d'eau froide",
+      "statement": "Dans un calorimètre de capacité négligeable, on mélange 300 g d'eau à 80 °C et 200 g d'eau à 20 °C. Calcule la température d'équilibre θ.",
+      "steps": [
+        "Eau chaude : Q₁ = 0,3 × 4180 × (θ − 80).",
+        "Eau froide : Q₂ = 0,2 × 4180 × (θ − 20).",
+        "Q₁ + Q₂ = 0 ; on simplifie par 4180 : 0,3(θ − 80) + 0,2(θ − 20) = 0.",
+        "0,3θ − 24 + 0,2θ − 4 = 0, soit 0,5θ = 28.",
+        "θ = 56 °C."
+      ],
+      "result": "θ = 56 °C, bien comprise entre 20 °C et 80 °C."
+    },
+    {
+      "type": "example",
+      "title": "Un glaçon dans le jus de bissap",
+      "statement": "Hamadou met 50 g de glace à 0 °C dans 250 g de jus à 30 °C (on assimile le jus à de l'eau ; pertes négligées). Calcule la température finale.",
+      "steps": [
+        "Chaleur pour fondre toute la glace : 0,05 × 3,34 × 10⁵ = 16 700 J.",
+        "Chaleur que le jus peut céder en descendant à 0 °C : 0,25 × 4180 × 30 = 31 350 J > 16 700 J : toute la glace fond.",
+        "Bilan : 0,25 × 4180 × (θ − 30) + 16 700 + 0,05 × 4180 × (θ − 0) = 0.",
+        "1045(θ − 30) + 16 700 + 209θ = 0, soit 1254θ = 31 350 − 16 700 = 14 650.",
+        "θ = 14 650 / 1254 ≈ 11,7 °C."
+      ],
+      "result": "La boisson se stabilise vers 11,7 °C.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que fait la température d'un corps pur pendant qu'il fond ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Elle augmente régulièrement",
+            "whyWrong": "L'énergie reçue sert au changement d'état, pas à la hausse de température."
+          },
+          {
+            "id": "b",
+            "label": "Elle reste constante"
+          },
+          {
+            "id": "c",
+            "label": "Elle diminue",
+            "whyWrong": "Le corps reçoit de la chaleur ; sa température ne baisse pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "Pense au palier de la courbe de chauffage.",
+        "steps": [
+          "Pendant un changement d'état d'un corps pur, la température reste constante : c'est le palier."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans un bilan calorimétrique, un corps qui se refroidit a une quantité de chaleur Q négative.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Regarde le signe de θf − θi.",
+        "steps": [
+          "Le corps se refroidit : θf < θi, donc θf − θi < 0.",
+          "Q = m c (θf − θi) < 0 : il cède de la chaleur."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quelle quantité de chaleur (en J) faut-il pour élever de 20 °C la température de 0,5 kg d'eau ?",
+        "answer": "41800",
+        "hint": "Q = m c Δθ.",
+        "steps": [
+          "Q = 0,5 × 4180 × 20 = 41 800 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Quelle énergie (en J) faut-il pour vaporiser 0,2 kg d'eau déjà à 100 °C ?",
+        "answer": "452000",
+        "hint": "Q = m L_v.",
+        "steps": [
+          "Q = 0,2 × 2,26 × 10⁶ = 452 000 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On mélange 1 kg d'eau à 60 °C et 1 kg d'eau à 20 °C (pertes négligées). Température d'équilibre en °C ?",
+        "answer": "40",
+        "hint": "Masses égales : la température finale est la moyenne.",
+        "steps": [
+          "1 × c × (θ − 60) + 1 × c × (θ − 20) = 0.",
+          "2θ = 80, θ = 40 °C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un calorimètre contient 200 g d'eau ; l'ensemble est à 20 °C. On ajoute 100 g d'eau à 50 °C. L'équilibre s'établit à 28 °C. Calcule la capacité thermique C du calorimètre (en J/°C).",
+        "answer": "313.5",
+        "tolerance": 0.01,
+        "hint": "Le calorimètre se réchauffe de 20 °C à 28 °C comme l'eau froide.",
+        "steps": [
+          "Eau chaude : 0,1 × 4180 × (28 − 50) = −9196 J.",
+          "Eau froide : 0,2 × 4180 × (28 − 20) = 6688 J.",
+          "Calorimètre : C × (28 − 20) = 8C.",
+          "−9196 + 6688 + 8C = 0, donc 8C = 2508.",
+          "C = 313,5 J/°C."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mélanger 100 g de glace à 0 °C dans de l'eau et écrire seulement 0,1 × 4180 × (θ − 0) pour la glace.",
+      "why": "On oublie la chaleur de fusion : la glace doit d'abord fondre (Q = m L_f) avant que l'eau obtenue se réchauffe. L'oubli fausse complètement la température finale.",
+      "right": "Glace : Q = m L_f + m c_eau (θ − 0)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser les masses en grammes avec c = 4180 J·kg⁻¹·°C⁻¹.",
+      "why": "c est donné par kilogramme. 300 g doit s'écrire 0,3 kg, sinon le résultat est 1000 fois trop grand.",
+      "right": "Convertir toutes les masses en kg avant de calculer."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sans changement d'état : Q = m c (θf − θi).",
+        "Changement d'état d'un corps pur : Q = m L, à température constante.",
+        "Q > 0 : chaleur reçue ; Q < 0 : chaleur cédée.",
+        "Système isolé : la somme des chaleurs échangées est nulle.",
+        "Toujours vérifier si la glace fond entièrement avant d'écrire le bilan."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Chaleur sans changement d'état",
+          "back": "Q = m c (θf − θi)"
+        },
+        {
+          "front": "Chaleur de changement d'état",
+          "back": "Q = m L (L : chaleur latente, en J/kg)"
+        },
+        {
+          "front": "Capacité thermique massique de l'eau",
+          "back": "c ≈ 4180 J·kg⁻¹·°C⁻¹"
+        },
+        {
+          "front": "Principe des échanges dans un calorimètre",
+          "back": "Σ Q = 0 (système isolé)"
+        },
+        {
+          "front": "Capacité thermique d'un corps",
+          "back": "C = m c, en J/°C"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule la capacité thermique C (en J/°C) de 3 kg d'eau.",
+          "answer": "12540",
+          "hint": "C = m c.",
+          "steps": [
+            "C = 3 × 4180 = 12 540 J/°C."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quelle est l'unité de la chaleur latente L ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "J/kg"
+            },
+            {
+              "id": "b",
+              "label": "J·kg⁻¹·°C⁻¹",
+              "whyWrong": "C'est l'unité de la capacité thermique massique c."
+            },
+            {
+              "id": "c",
+              "label": "J/°C",
+              "whyWrong": "C'est l'unité de la capacité thermique C."
+            }
+          ],
+          "answer": "a",
+          "hint": "Q = m L, avec Q en J et m en kg.",
+          "steps": [
+            "L = Q / m s'exprime en J/kg."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "On mélange 2 kg d'eau à 10 °C et 1 kg d'eau à 70 °C (pertes négligées). Température d'équilibre en °C ?",
+          "answer": "30",
+          "hint": "2(θ − 10) + 1(θ − 70) = 0.",
+          "steps": [
+            "2θ − 20 + θ − 70 = 0.",
+            "3θ = 90, θ = 30 °C."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "On chauffe régulièrement de la glace à −10 °C jusqu'à obtenir de la vapeur. Range les étapes dans l'ordre.",
+          "data": {
+            "items": [
+              {
+                "id": "v",
+                "label": "Vaporisation à 100 °C"
+              },
+              {
+                "id": "g",
+                "label": "Échauffement de la glace jusqu'à 0 °C"
+              },
+              {
+                "id": "l",
+                "label": "Échauffement de l'eau liquide jusqu'à 100 °C"
+              },
+              {
+                "id": "f",
+                "label": "Fusion à 0 °C"
+              }
+            ]
+          },
+          "answer": "g,f,l,v",
+          "hint": "Deux montées de température séparées par deux paliers.",
+          "steps": [
+            "La glace se réchauffe jusqu'à 0 °C.",
+            "Elle fond à 0 °C (palier).",
+            "L'eau liquide se réchauffe jusqu'à 100 °C.",
+            "L'eau bout à 100 °C (palier)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Quelle énergie (en J) faut-il pour transformer 1 kg de glace à 0 °C en eau liquide à 20 °C ?",
+          "answer": "417600",
+          "hint": "D'abord la fusion, puis l'échauffement de l'eau obtenue.",
+          "steps": [
+            "Fusion : 1 × 3,34 × 10⁵ = 334 000 J.",
+            "Échauffement : 1 × 4180 × 20 = 83 600 J.",
+            "Total : 334 000 + 83 600 = 417 600 J."
+          ]
+        }
+      ]
+    }
+  ]
+}

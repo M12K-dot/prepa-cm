@@ -1,0 +1,386 @@
+{
+  "slug": "bepc-math-homothetie",
+  "locale": "fr",
+  "topicCode": "FM.HOMOTHETIE",
+  "title": "La homothétie : agrandir et réduire une figure",
+  "subject": "MATH",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Géométrie plane",
+  "order": 20,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Construire le transformé d'un point par une homothétie",
+    "Utiliser le rapport k sur les longueurs, les aires et les volumes",
+    "Reconnaître les propriétés conservées"
+  ],
+  "competences": [
+    "Calculer les dimensions d'une figure agrandie ou réduite",
+    "Utiliser k² pour les aires"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.7"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur une photo agrandie, tout garde la même forme, seule la taille change. Pour passer d'un plan de maison à la maison réelle, on multiplie toutes les longueurs par le même nombre. Ce procédé s'appelle la **homothétie**."
+    },
+    {
+      "type": "definition",
+      "term": "Homothétie",
+      "md": "L'**homothétie de centre O et de rapport k** (k ≠ 0) transforme tout point M en un point M' tel que **O, M, M' sont alignés** et **OM' = |k| × OM**. Si **k > 0**, M' est du **même côté** de O que M ; si **k < 0**, M' est de l'**autre côté**."
+    },
+    {
+      "type": "definition",
+      "term": "Agrandissement, réduction",
+      "md": "Si **|k| > 1**, la figure est **agrandie** ; si **|k| < 1**, elle est **réduite** ; si |k| = 1, elle a la même taille (k = 1 : figure identique ; k = −1 : symétrie centrale)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Effet sur longueurs, aires et volumes",
+      "md": "Une homothétie de rapport k :\n- **conserve** les angles, le parallélisme et l'alignement ;\n- multiplie les **longueurs** par **|k|** ;\n- multiplie les **aires** par **k²** ;\n- multiplie les **volumes** par **|k|³**."
+    },
+    {
+      "type": "explain",
+      "title": "Construire le transformé",
+      "md": "Pour construire M' à partir de M avec le centre O et le rapport k :\n1. Tracer la droite (OM).\n2. Mesurer OM, calculer **OM' = |k| × OM**.\n3. Placer M' sur (OM) : du même côté de O si k > 0, de l'autre côté si k < 0.\n\nPour une figure, on transforme ses sommets puis on les relie.",
+      "simpler": "On tire sur la droite (OM) : on étire ou on rétrécit la distance au centre."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi k² pour les aires ?",
+      "md": "Une aire est un produit de **deux** longueurs : si chaque longueur est multipliée par k, l'aire l'est par k × k = **k²**. Pour un volume (trois dimensions), c'est k × k × k = **k³**.\n\nExemple : on agrandit un carré de côté 2 cm avec k = 3. Le côté devient 6 cm, l'aire passe de 4 à 36 cm² : 4 × 3² = 36.",
+      "more": "Avec k = 0,5 (réduction de moitié), l'aire est multipliée par 0,25 : quatre fois plus petite."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice sur la homothétie",
+      "steps": [
+        "Lire le centre O et le rapport k (avec son signe).",
+        "Longueur : multiplier par |k|.",
+        "Aire : multiplier par k². Volume : multiplier par |k|³.",
+        "Pour placer un point : le placer sur (OM) à la distance |k|·OM, du bon côté de O.",
+        "Donner le résultat avec son unité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Longueur transformée",
+      "statement": "Une homothétie de rapport 3 transforme A et B en A' et B'. AB = 4 cm. Calcule A'B'.",
+      "steps": [
+        "A'B' = |k| × AB = 3 × 4 = 12 cm."
+      ],
+      "result": "A'B' = 12 cm."
+    },
+    {
+      "type": "example",
+      "title": "Rapport négatif",
+      "statement": "Avec O pour centre et k = −2, on a OM = 3 cm. Où est M' ?",
+      "steps": [
+        "OM' = |−2| × 3 = 6 cm.",
+        "k < 0 : M' est de l'autre côté de O par rapport à M."
+      ],
+      "result": "M' est à 6 cm de O, de l'autre côté de M."
+    },
+    {
+      "type": "example",
+      "title": "Agrandir un rectangle",
+      "statement": "Un rectangle de 6 cm sur 4 cm est agrandi avec k = 2,5. Calcule ses nouvelles dimensions, son aire, et compare.",
+      "steps": [
+        "Dimensions : 6 × 2,5 = 15 cm ; 4 × 2,5 = 10 cm.",
+        "Aire : 15 × 10 = 150 cm² ; avant : 24 cm².",
+        "150 / 24 = 6,25 = 2,5²."
+      ],
+      "result": "15 cm × 10 cm ; l'aire est multipliée par 6,25.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Multiplier l'aire par k.",
+      "why": "L'aire dépend de deux dimensions : elle est multipliée par k².",
+      "right": "Aire × k² ; volume × |k|³."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Trouver une longueur négative avec k = −2.",
+      "why": "Une longueur est toujours positive : le signe de k indique seulement le côté du centre.",
+      "right": "Longueurs × |k|."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi, quand on double toutes les longueurs d'un carré, son aire est multipliée par 4.",
+      "model": "Quand on double toutes les longueurs, k = 2. Une aire se calcule avec deux dimensions, donc elle est multipliée par k², soit 2² = 4. Par exemple, un carré de côté 3 a une aire de 9 ; avec un côté de 6, l'aire est 36 = 4 × 9.",
+      "checklist": [
+        "Rapport k cité",
+        "Aire × k²",
+        "Exemple chiffré"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "L'agrandissement d'une affiche",
+      "situation": "Un graphiste de Yaoundé agrandit une affiche rectangulaire de **20 cm sur 30 cm** avec un rapport **k = 2,5**.",
+      "tasks": [
+        {
+          "prompt": "Calcule les dimensions de la nouvelle affiche.",
+          "points": 2,
+          "answer": "20 × 2,5 = **50 cm** ; 30 × 2,5 = **75 cm**."
+        },
+        {
+          "prompt": "Calcule l'aire avant et après.",
+          "points": 2,
+          "answer": "Avant : 20 × 30 = **600 cm²** ; après : 50 × 75 = **3 750 cm²**."
+        },
+        {
+          "prompt": "Vérifie le rapport des aires.",
+          "points": 2,
+          "answer": "3 750 / 600 = 6,25 = 2,5² : **c'est bien k²**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Si |k| > 1, la homothétie est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "un agrandissement"
+          },
+          {
+            "id": "b",
+            "label": "une réduction"
+          },
+          {
+            "id": "c",
+            "label": "une symétrie"
+          }
+        ],
+        "answer": "a",
+        "hint": "Plus grand que 1.",
+        "steps": [
+          "Agrandissement."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "k = 3 et AB = 4 cm. Calcule A'B' en cm.",
+        "answer": "12",
+        "hint": "|k| × AB.",
+        "steps": [
+          "3 × 4 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "k = −2 et OM = 5 cm. Calcule OM' en cm.",
+        "answer": "10",
+        "hint": "Distance : |k| × OM.",
+        "steps": [
+          "2 × 5 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un triangle d'aire 6 cm² est agrandi avec k = 3. Calcule la nouvelle aire en cm².",
+        "answer": "54",
+        "hint": "Aire × k².",
+        "steps": [
+          "6 × 9 = 54."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : une homothétie conserve les angles.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "La forme est conservée.",
+        "steps": [
+          "Les angles sont conservés."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "OM' = |k| × OM avec O, M, M' alignés.",
+        "k > 0 : même côté de O ; k < 0 : côté opposé.",
+        "Longueurs × |k| ; aires × k² ; volumes × |k|³.",
+        "Angles, parallélisme et alignement sont conservés.",
+        "|k| > 1 agrandit ; |k| < 1 réduit."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Effet de k sur les longueurs ?",
+          "back": "Multipliées par |k|."
+        },
+        {
+          "front": "Effet de k sur les aires ?",
+          "back": "Multipliées par k²."
+        },
+        {
+          "front": "Effet de k sur les volumes ?",
+          "back": "Multipliés par |k|³."
+        },
+        {
+          "front": "k = −1 donne ?",
+          "back": "Une symétrie centrale."
+        },
+        {
+          "front": "Que conserve une homothétie ?",
+          "back": "Les angles, le parallélisme, l'alignement."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une réduction correspond à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "|k| < 1"
+            },
+            {
+              "id": "b",
+              "label": "|k| > 1"
+            },
+            {
+              "id": "c",
+              "label": "k = 1"
+            }
+          ],
+          "answer": "a",
+          "hint": "Moins grand que 1.",
+          "steps": [
+            "|k| < 1."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "k = 4. Une aire de 5 cm² devient (cm²) ?",
+          "answer": "80",
+          "hint": "5 × 16.",
+          "steps": [
+            "80."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "k = 2. Un volume de 10 cm³ devient (cm³) ?",
+          "answer": "80",
+          "hint": "10 × 2³.",
+          "steps": [
+            "10 × 8 = 80."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les grandeurs conservées par une homothétie.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Les angles"
+            },
+            {
+              "id": "b",
+              "label": "Les longueurs"
+            },
+            {
+              "id": "c",
+              "label": "Le parallélisme"
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Les longueurs changent.",
+          "steps": [
+            "Les longueurs sont multipliées par |k|."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : avec k = 0,5, la figure est réduite.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "|k| < 1.",
+          "steps": [
+            "Réduction de moitié."
+          ]
+        }
+      ]
+    }
+  ]
+}

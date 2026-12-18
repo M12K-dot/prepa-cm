@@ -1,0 +1,340 @@
+{
+  "slug": "bepc-math-equations-inequations",
+  "locale": "fr",
+  "topicCode": "MATH.EQUATIONS",
+  "title": "Équations, équations produit nul et inéquations du premier degré",
+  "subject": "MATH",
+  "exams": ["BEPC", "CL_3E", "CL_4E"],
+  "level": "3e",
+  "series": [],
+  "chapter": "Équations, inéquations et systèmes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Résoudre une équation du premier degré à une inconnue",
+    "Résoudre une équation produit nul après avoir factorisé",
+    "Résoudre une inéquation du premier degré et représenter ses solutions"
+  ],
+  "competences": [
+    "Mettre en équation ou en inéquation une situation de la vie courante",
+    "Vérifier une solution et l'interpréter dans le contexte du problème"
+  ],
+  "prerequisites": ["MATH.CALC_LITT", "PF.MATH.RELATIFS_4E"],
+  "syllabusRefs": ["BEPC-MATH.EQ.1", "BEPC-MATH.EQ.2", "BEPC-MATH.EQ.4"],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Ali a 2 000 FCFA pour la récréation au lycée de Garoua. Il veut un jus à 300 FCFA et autant de beignets à 50 FCFA que possible. Combien de beignets peut-il acheter ? En notant x le nombre de beignets, il faut 50x + 300 ≤ 2 000 : c'est une **inéquation**.\n\nAu BEPC, équations et inéquations apparaissent partout : dans la partie numérique, en géométrie (trouver une longueur) et dans les situations de vie. Cette leçon te donne une méthode sûre pour chacune."
+    },
+    {
+      "type": "lab",
+      "title": "Combien de beignets avec l'argent d'Ali ?",
+      "md": "La droite montre la dépense pour x beignets. Tant qu'elle reste **sous** le budget, l'inéquation est vraie.",
+      "params": [
+        {
+          "name": "p",
+          "label": "Prix d'un beignet",
+          "min": 25,
+          "max": 200,
+          "step": 25,
+          "value": 50,
+          "unit": "FCFA"
+        },
+        {
+          "name": "j",
+          "label": "Prix du jus",
+          "min": 0,
+          "max": 1000,
+          "step": 50,
+          "value": 300,
+          "unit": "FCFA"
+        },
+        {
+          "name": "b",
+          "label": "Budget",
+          "min": 500,
+          "max": 3000,
+          "step": 100,
+          "value": 2000,
+          "unit": "FCFA"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 60,
+        "yMin": 0,
+        "yMax": 3000,
+        "xLabel": "beignets",
+        "yLabel": "FCFA",
+        "curves": [
+          {
+            "expr": "p*x+j",
+            "label": "Dépense"
+          },
+          {
+            "expr": "b",
+            "label": "Budget"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Valeur limite de x : (budget − jus) / prix",
+          "expr": "(b-j)/p",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Résoudre une équation du premier degré",
+      "md": "Une **équation** est une égalité qui contient une inconnue, souvent x. **Résoudre**, c'est trouver toutes les valeurs de x qui rendent l'égalité vraie.\n\nOn transforme l'équation en équations équivalentes avec deux règles :\n\n- on peut **ajouter ou soustraire** le même nombre aux deux membres ;\n- on peut **multiplier ou diviser** les deux membres par un même nombre **non nul**.\n\nBut : isoler x. Exemple : 3x − 7 = 2x + 5 → 3x − 2x = 5 + 7 → x = 12.",
+      "simpler": "Une équation est une balance en équilibre : tout ce que tu fais d'un côté, tu le fais de l'autre, et la balance reste équilibrée.",
+      "more": "Une équation du premier degré peut avoir une solution, aucune solution (par exemple 0x = 5) ou une infinité de solutions (0x = 0)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Équation produit nul",
+      "md": "Un produit de facteurs est nul **si et seulement si** l'un au moins des facteurs est nul.\n\nAinsi, A × B = 0 équivaut à A = 0 ou B = 0."
+    },
+    {
+      "type": "example",
+      "title": "Équation avec parenthèses",
+      "statement": "Résous 5(x − 2) = 2x + 11.",
+      "steps": [
+        "On développe : 5x − 10 = 2x + 11.",
+        "On regroupe les x à gauche : 5x − 2x = 11 + 10, soit 3x = 21.",
+        "On divise par 3 : x = 7.",
+        "Vérification : 5(7 − 2) = 25 et 2 × 7 + 11 = 25."
+      ],
+      "result": "La solution est 7."
+    },
+    {
+      "type": "example",
+      "title": "Factoriser puis utiliser le produit nul",
+      "statement": "Résous x² − 9 = 0.",
+      "steps": [
+        "On factorise avec a² − b² : x² − 9 = (x − 3)(x + 3).",
+        "(x − 3)(x + 3) = 0 équivaut à x − 3 = 0 ou x + 3 = 0.",
+        "x = 3 ou x = −3."
+      ],
+      "result": "L'équation a deux solutions : −3 et 3."
+    },
+    {
+      "type": "explain",
+      "title": "Résoudre une inéquation du premier degré",
+      "md": "Une **inéquation** utilise <, >, ≤ ou ≥. On applique les mêmes règles que pour les équations, avec **une seule différence** :\n\n- si l'on multiplie ou divise les deux membres par un nombre **négatif**, on **change le sens** de l'inégalité.\n\nExemple : −2x + 5 ≤ 11 → −2x ≤ 6 → x ≥ −3 (on a divisé par −2, donc ≤ devient ≥). L'ensemble des solutions est l'intervalle [−3 ; +∞[.",
+      "simpler": "On a 2 < 5. Multiplions par −1 : −2 et −5. Or −2 > −5. Le sens s'est retourné : c'est pour cela qu'on change le symbole.",
+      "more": "Le crochet est tourné vers le nombre quand celui-ci est solution (≤ ou ≥) et tourné vers l'extérieur quand il ne l'est pas (< ou >)."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 70'><line x1='10' y1='35' x2='290' y2='35' stroke='#475569' stroke-width='1.5'/><line x1='10' y1='35' x2='110' y2='35' stroke='#dc2626' stroke-width='3' stroke-dasharray='6 4'/><line x1='110' y1='35' x2='290' y2='35' stroke='#047857' stroke-width='4'/><text x='104' y='28' font-size='18' fill='#047857'>[</text><line x1='110' y1='30' x2='110' y2='40' stroke='#0f172a'/><text x='100' y='58' font-size='12' fill='#0f172a'>−3</text><line x1='170' y1='30' x2='170' y2='40' stroke='#0f172a'/><text x='167' y='58' font-size='12' fill='#0f172a'>0</text><text x='200' y='22' font-size='12' fill='#047857'>solutions</text></svg>",
+      "alt": "Droite graduée : la partie à partir de −3 vers la droite est en vert et le crochet en −3 est tourné vers les solutions ; la partie à gauche de −3 est barrée en rouge.",
+      "caption": "Les solutions de −2x + 5 ≤ 11 forment l'intervalle [−3 ; +∞[."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème par une équation ou une inéquation",
+      "steps": [
+        "Choisis l'inconnue et écris clairement ce qu'elle représente.",
+        "Traduis l'énoncé en équation ou en inéquation.",
+        "Résous en justifiant chaque étape.",
+        "Vérifie et réponds par une phrase, en tenant compte du contexte (un nombre de beignets est un entier positif)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Les beignets d'Ali",
+      "statement": "Ali dispose de 2 000 FCFA. Il achète un jus à 300 FCFA et x beignets à 50 FCFA l'un. Quel est le nombre maximal de beignets ?",
+      "steps": [
+        "Inéquation : 50x + 300 ≤ 2 000.",
+        "50x ≤ 1 700.",
+        "x ≤ 34 (on divise par 50, nombre positif : le sens ne change pas).",
+        "Vérification : 34 × 50 + 300 = 2 000 FCFA."
+      ],
+      "result": "Ali peut acheter au plus 34 beignets.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la solution de 4x + 3 = 19 ?",
+        "choices": [
+          { "id": "a", "label": "x = 5,5", "whyWrong": "Tu as ajouté 3 au lieu de le soustraire : (19 + 3) / 4 = 5,5." },
+          { "id": "b", "label": "x = 4" },
+          { "id": "c", "label": "x = 12", "whyWrong": "Tu as soustrait 4 au lieu de diviser par 4." }
+        ],
+        "answer": "b",
+        "hint": "Soustrais 3, puis divise par 4.",
+        "steps": ["4x = 19 − 3 = 16.", "x = 16 / 4 = 4."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : quand on divise les deux membres d'une inéquation par −3, le sens de l'inégalité ne change pas.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Que se passe-t-il quand on divise par un nombre négatif ?",
+        "steps": ["Diviser par un nombre négatif change le sens de l'inégalité.", "Exemple : −3x < 6 donne x > −2."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résous 7x − 4 = 3x + 20. Donne la solution.",
+        "answer": "6",
+        "hint": "Regroupe les x d'un côté et les nombres de l'autre.",
+        "steps": ["7x − 3x = 20 + 4.", "4x = 24.", "x = 6."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Les solutions de (x − 5)(3x + 12) = 0 sont x = [1] (la solution positive) et x = [2] (la solution négative).",
+        "answer": "[\"5\",\"-4\"]",
+        "data": { "blanks": [{ "accept": ["5"], "numeric": true }, { "accept": ["-4"], "numeric": true }] },
+        "hint": "Un produit est nul si l'un des facteurs est nul.",
+        "steps": ["x − 5 = 0 donne x = 5.", "3x + 12 = 0 donne 3x = −12, donc x = −4."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "−2x ≤ 6 donc x ≤ −3",
+      "why": "On a divisé par −2, un nombre négatif : il fallait changer le sens de l'inégalité. Test : x = 0 vérifie −2 × 0 ≤ 6, mais 0 ≤ −3 est faux.",
+      "right": "−2x ≤ 6 donc x ≥ −3"
+    },
+    {
+      "type": "mistake",
+      "wrong": "x² = 9 donc x = 3",
+      "why": "On oublie une solution : (−3)² = 9 aussi. En factorisant x² − 9 = (x − 3)(x + 3), on voit bien les deux solutions.",
+      "right": "x² = 9 donc x = 3 ou x = −3"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Résous 3(x + 2) − 2(x − 1) = 15.",
+        "answer": "7",
+        "hint": "Développe avec soin : −2 × (−1) = +2.",
+        "steps": ["3x + 6 − 2x + 2 = 15.", "x + 8 = 15.", "x = 7."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Quel est le plus grand nombre entier solution de l'inéquation 3 − 2x > −8 ?",
+        "answer": "5",
+        "hint": "Isole x, sans oublier de changer le sens quand tu divises par −2.",
+        "steps": ["−2x > −8 − 3, soit −2x > −11.", "On divise par −2 : x < 5,5.", "Le plus grand entier strictement inférieur à 5,5 est 5."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "On isole x en faisant la même opération sur les deux membres.",
+        "A × B = 0 équivaut à A = 0 ou B = 0 : il faut d'abord factoriser.",
+        "Dans une inéquation, multiplier ou diviser par un négatif change le sens.",
+        "On écrit les solutions d'une inéquation sous forme d'intervalle et on les représente sur une droite graduée.",
+        "On vérifie toujours la solution et on l'interprète dans le contexte."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Règle du produit nul", "back": "A × B = 0 équivaut à A = 0 ou B = 0." },
+        { "front": "Quand change-t-on le sens d'une inéquation ?", "back": "Quand on multiplie ou divise les deux membres par un nombre négatif." },
+        { "front": "Solutions de x ≥ 2 en intervalle", "back": "[2 ; +∞[" },
+        { "front": "Solutions de x < −1 en intervalle", "back": "]−∞ ; −1[" },
+        { "front": "Solutions de x² = 25", "back": "x = 5 ou x = −5" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Résous x / 4 = 3.",
+          "answer": "12",
+          "hint": "Multiplie les deux membres par 4.",
+          "steps": ["x = 3 × 4 = 12."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quel est l'ensemble des solutions de 2x − 1 < 5 ?",
+          "choices": [
+            { "id": "a", "label": "]−∞ ; 3]", "whyWrong": "L'inégalité est stricte : 3 n'est pas solution, le crochet doit être ouvert." },
+            { "id": "b", "label": "]3 ; +∞[", "whyWrong": "On a divisé par 2, nombre positif : le sens ne change pas." },
+            { "id": "c", "label": "]−∞ ; 3[" }
+          ],
+          "answer": "c",
+          "hint": "2x < 6.",
+          "steps": ["2x < 6.", "x < 3.", "S = ]−∞ ; 3[."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Calcule la somme des deux solutions de (2x + 1)(x − 3) = 0.",
+          "answer": "2.5",
+          "hint": "Trouve chaque solution, puis additionne.",
+          "steps": ["2x + 1 = 0 donne x = −0,5.", "x − 3 = 0 donne x = 3.", "Somme : −0,5 + 3 = 2,5."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un père a 38 ans et son fils 8 ans. Dans combien d'années l'âge du père sera-t-il le triple de celui du fils ?",
+          "answer": "7",
+          "hint": "Dans x années : 38 + x = 3(8 + x).",
+          "steps": ["38 + x = 24 + 3x.", "38 − 24 = 3x − x, soit 14 = 2x.", "x = 7.", "Vérification : 45 = 3 × 15."]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Quelles sont les solutions de (x − 1)² − 16 = 0 ?",
+          "choices": [
+            { "id": "a", "label": "5 et −3" },
+            { "id": "b", "label": "17 seulement", "whyWrong": "(x − 1)² = 16 ne donne pas x − 1 = 16." },
+            { "id": "c", "label": "5 seulement", "whyWrong": "Tu as oublié la solution négative : x − 1 = −4." }
+          ],
+          "answer": "a",
+          "hint": "Factorise a² − b² avec a = x − 1 et b = 4.",
+          "steps": ["(x − 1 − 4)(x − 1 + 4) = 0, soit (x − 5)(x + 3) = 0.", "x = 5 ou x = −3."]
+        }
+      ]
+    }
+  ]
+}

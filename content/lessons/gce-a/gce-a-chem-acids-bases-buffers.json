@@ -1,0 +1,429 @@
+{
+  "slug": "gce-a-chem-acids-bases-buffers",
+  "locale": "en",
+  "topicCode": "GA.CHI.ACIDS_BUFFERS",
+  "title": "Acids, bases, pH and buffer solutions",
+  "subject": "CHI",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Physical chemistry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate the pH of strong and weak acids and strong bases",
+    "Use Ka and pKa",
+    "Explain how a buffer works and calculate its pH"
+  ],
+  "competences": [
+    "State the approximations used",
+    "Choose an indicator for a titration"
+  ],
+  "prerequisites": [
+    "GA.CHI.EQUILIBRIUM",
+    "GA.MATH.LOG_EXP"
+  ],
+  "syllabusRefs": [
+    "GCE-A.CHEM.PHY.5"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Human blood stays close to pH 7.4 although meals and exercise release acids. This stability comes from **buffer solutions**. Data at 25 °C: Kw = 1.0 × 10⁻¹⁴ mol² dm⁻⁶."
+    },
+    {
+      "type": "explain",
+      "title": "Brønsted–Lowry acids and bases",
+      "md": "An acid is a proton donor, a base a proton acceptor. Removing H⁺ from an acid gives its **conjugate base**. A strong acid is fully ionised in water; a weak acid only partly.",
+      "simpler": "Acid gives H⁺, base takes H⁺."
+    },
+    {
+      "type": "explain",
+      "title": "How a buffer works",
+      "md": "A weak acid HA with its salt contains large amounts of HA and A⁻. Added H⁺ is removed by A⁻ (A⁻ + H⁺ → HA). Added OH⁻ is removed by HA (HA + OH⁻ → A⁻ + H₂O). The ratio changes little, so pH changes little.",
+      "simpler": "One partner mops up acid, the other mops up base."
+    },
+    {
+      "type": "definition",
+      "term": "pH",
+      "md": "pH = −log₁₀[H⁺], with [H⁺] in mol dm⁻³."
+    },
+    {
+      "type": "definition",
+      "term": "Acid dissociation constant",
+      "md": "Ka = [H⁺][A⁻]/[HA]; pKa = −log₁₀Ka."
+    },
+    {
+      "type": "definition",
+      "term": "Buffer solution",
+      "md": "A solution that resists changes of pH when small amounts of acid or alkali are added."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Weak-acid approximations",
+      "md": "For a weak acid alone: [H⁺] = [A⁻] and [HA] ≈ initial concentration c."
+    },
+    {
+      "type": "formula",
+      "label": "Weak acid",
+      "expr": "[H⁺] = √(Ka c)"
+    },
+    {
+      "type": "formula",
+      "label": "Ionic product of water",
+      "expr": "Kw = [H⁺][OH⁻]"
+    },
+    {
+      "type": "formula",
+      "label": "Buffer (Henderson–Hasselbalch)",
+      "expr": "pH = pKa + log₁₀([A⁻]/[HA])"
+    },
+    {
+      "type": "method",
+      "title": "Finding a pH",
+      "steps": [
+        "Identify: strong acid, weak acid, strong base or buffer.",
+        "Strong acid: [H⁺] from the stoichiometry. Strong base: find [OH⁻], then [H⁺] = Kw/[OH⁻].",
+        "Weak acid: [H⁺] = √(Ka c).",
+        "Buffer: find the moles of HA and A⁻ after any reaction, then use the ratio.",
+        "Take −log₁₀ and give 2 decimal places."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Weak acid",
+      "statement": "Find the pH of 0.10 mol dm⁻³ ethanoic acid (Ka = 1.8 × 10⁻⁵ mol dm⁻³).",
+      "steps": [
+        "[H⁺] = √(1.8×10⁻⁵×0.10) = 1.34×10⁻³.",
+        "pH = −log(1.34×10⁻³)."
+      ],
+      "result": "pH = 2.87"
+    },
+    {
+      "type": "example",
+      "title": "Strong base",
+      "statement": "Find the pH of 0.050 mol dm⁻³ NaOH.",
+      "steps": [
+        "[H⁺] = 1.0×10⁻¹⁴/0.050 = 2.0×10⁻¹³."
+      ],
+      "result": "pH = 12.70"
+    },
+    {
+      "type": "example",
+      "title": "Buffer",
+      "statement": "A buffer contains 0.20 mol dm⁻³ ethanoic acid and 0.30 mol dm⁻³ sodium ethanoate. Find its pH.",
+      "steps": [
+        "pKa = 4.74 (4.745).",
+        "pH = 4.745 + log(1.5) = 4.745 + 0.176."
+      ],
+      "result": "pH = 4.92"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The conjugate base of H₂PO₄⁻ is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "H₃PO₄",
+            "whyWrong": "That is its conjugate acid."
+          },
+          {
+            "id": "b",
+            "label": "HPO₄²⁻"
+          },
+          {
+            "id": "c",
+            "label": "PO₄³⁻",
+            "whyWrong": "Two protons would have been removed."
+          }
+        ],
+        "answer": "b",
+        "hint": "Remove one H⁺.",
+        "steps": [
+          "HPO₄²⁻."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a weak acid is the same thing as a dilute acid.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Strength concerns ionisation.",
+        "steps": [
+          "Weak: partly ionised. Dilute: low concentration."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the pH of 0.010 mol dm⁻³ HCl.",
+        "answer": "2",
+        "hint": "Fully ionised.",
+        "steps": [
+          "−log(0.010) = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the pH of 0.0010 mol dm⁻³ NaOH at 25 °C.",
+        "answer": "11",
+        "hint": "Use Kw.",
+        "steps": [
+          "[H⁺] = 10⁻¹¹, pH = 11."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the pH of 0.20 mol dm⁻³ of a weak acid with Ka = 6.3 × 10⁻⁵ (2 decimal places).",
+        "tolerance": 0.005,
+        "answer": "2.45",
+        "hint": "√(Ka c).",
+        "steps": [
+          "[H⁺] = 3.55×10⁻³, pH = 2.45."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A buffer has equal concentrations of a weak acid (Ka = 1.8 × 10⁻⁵) and its salt. Find the pH (2 decimal places).",
+        "tolerance": 0.002,
+        "answer": "4.74",
+        "hint": "log 1 = 0.",
+        "steps": [
+          "pH = pKa = 4.74."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using [H⁺] = c for a weak acid.",
+      "why": "A weak acid is only slightly ionised.",
+      "right": "[H⁺] = √(Ka c)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Putting the ratio upside down in the buffer equation.",
+      "why": "More salt (base) must raise the pH.",
+      "right": "pH = pKa + log([A⁻]/[HA])."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain to a classmate how an ethanoate buffer resists added acid.",
+      "model": "There is a large reserve of ethanoate ions. They combine with added H⁺ to form ethanoic acid. The ratio [A⁻]/[HA] changes only slightly, so the pH hardly moves.",
+      "checklist": [
+        "I named the species that reacts",
+        "I wrote or described the equation",
+        "I linked it to the ratio"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Partial neutralisation",
+      "situation": "25.0 cm³ of 0.100 mol dm⁻³ NaOH is added to 50.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (Ka = 1.8 × 10⁻⁵).",
+      "tasks": [
+        {
+          "prompt": "Find the pH of the mixture.",
+          "points": 3,
+          "hint": "Half of the acid is neutralised.",
+          "answer": "Acid 0.00500 mol, NaOH 0.00250 mol: HA = A⁻ = 0.00250 mol, so pH = pKa = 4.74."
+        },
+        {
+          "prompt": "0.00050 mol of HCl is then added. Find the new pH.",
+          "points": 3,
+          "hint": "H⁺ converts A⁻ into HA.",
+          "answer": "A⁻ = 0.0020, HA = 0.0030: pH = 4.745 + log(2/3) = 4.57."
+        },
+        {
+          "prompt": "Is the pH at the equivalence point above, below or equal to 7? Why?",
+          "points": 2,
+          "hint": "Which species is left?",
+          "answer": "Above 7: ethanoate ions react with water to give OH⁻."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "pH",
+          "back": "−log₁₀[H⁺]"
+        },
+        {
+          "front": "Ka",
+          "back": "[H⁺][A⁻]/[HA]"
+        },
+        {
+          "front": "Weak acid [H⁺]",
+          "back": "√(Ka c)"
+        },
+        {
+          "front": "Buffer pH",
+          "back": "pKa + log([A⁻]/[HA])"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Strong acids ionise fully, weak acids partly.",
+        "Use Kw for alkalis.",
+        "[H⁺] = √(Ka c) for a weak acid.",
+        "A buffer holds both HA and A⁻.",
+        "At half-neutralisation pH = pKa."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which mixture is a buffer?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "HCl and NaCl",
+              "whyWrong": "A strong acid and its salt do not buffer."
+            },
+            {
+              "id": "b",
+              "label": "CH₃COOH and CH₃COONa"
+            },
+            {
+              "id": "c",
+              "label": "NaOH and NaCl",
+              "whyWrong": "A strong base and a neutral salt do not buffer."
+            }
+          ],
+          "answer": "b",
+          "hint": "Weak acid plus its salt.",
+          "steps": [
+            "Ethanoic acid / ethanoate."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A solution has pH 3. Find [H⁺] in mol dm⁻³.",
+          "answer": "0.001",
+          "hint": "[H⁺] = 10^(−pH).",
+          "steps": [
+            "10⁻³ mol dm⁻³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A suitable indicator for a weak acid–strong base titration is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "methyl orange",
+              "whyWrong": "It changes in acid pH, before the equivalence point."
+            },
+            {
+              "id": "b",
+              "label": "phenolphthalein"
+            },
+            {
+              "id": "c",
+              "label": "no indicator can work",
+              "whyWrong": "The pH jump is clear in the alkaline range."
+            }
+          ],
+          "answer": "b",
+          "hint": "The end point is alkaline.",
+          "steps": [
+            "Phenolphthalein changes around pH 8 to 10."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: pure water hotter than 25 °C has pH below 7 but is still neutral.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Kw increases with temperature.",
+          "steps": [
+            "[H⁺] = [OH⁻] both increase."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A strong acid of pH 2 is diluted ten times. Find the new pH.",
+          "answer": "3",
+          "hint": "[H⁺] is divided by 10.",
+          "steps": [
+            "pH rises by 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "slug": "seconde-chimie-introduction-chimie-organique-analyse-elementaire",
+  "locale": "fr",
+  "topicCode": "PF.CHI.ORGA_INTRO",
+  "title": "Introduction à la chimie organique et analyse élémentaire",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Chimie organique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir la chimie organique et les familles de composés",
+    "Identifier C, H et N par des tests",
+    "Déterminer une formule brute à partir d'une composition centésimale"
+  ],
+  "competences": [
+    "Exploiter des pourcentages massiques pour trouver une formule"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.CHI.2.ORGA"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le pétrole, le sucre, le plastique, l'alcool : tous ces corps ont en commun l'élément carbone. L'étude des composés du carbone est la chimie organique. Pour connaître un composé, on commence par savoir de quoi il est fait."
+    },
+    {
+      "type": "definition",
+      "term": "Chimie organique",
+      "md": "La **chimie organique** étudie les composés du **carbone** (le plus souvent associé à H, O, N). Un composé **organique** contient du carbone ; les composés **minéraux** (eau, sels) n'en contiennent généralement pas."
+    },
+    {
+      "type": "explain",
+      "title": "Le carbone et les familles",
+      "md": "Le carbone est **tétravalent** : il forme 4 liaisons. Les atomes de carbone se lient en **chaînes**. On distingue : **hydrocarbures** (C et H), composés **oxygénés** (alcools, acides), composés **azotés** (amines)."
+    },
+    {
+      "type": "explain",
+      "title": "Analyse élémentaire qualitative",
+      "md": "- **Carbone** : par combustion, il donne du **dioxyde de carbone** qui **trouble l'eau de chaux**.\n- **Hydrogène** : la combustion donne de l'**eau**, qui bleuit le **sulfate de cuivre anhydre** (blanc → bleu).\n- **Azote** : chauffage avec la chaux sodée, libération d'**ammoniac** qui bleuit le papier pH humide."
+    },
+    {
+      "type": "explain",
+      "title": "Analyse quantitative et formule brute",
+      "md": "On mesure les **masses** de CO₂ et H₂O formées par la combustion d'une masse connue de composé, d'où les **pourcentages massiques** de C, H et O. Pour un composé CxHyOz de masse molaire M : **x = M × %C / (100 × 12)**, **y = M × %H / (100 × 1)**, **z = M × %O / (100 × 16)**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Formule brute",
+      "md": "La **formule brute** indique la nature et le nombre d'atomes de chaque élément dans une molécule (par exemple C₂H₆O). Elle se déduit de la composition centésimale et de la masse molaire."
+    },
+    {
+      "type": "example",
+      "title": "Formule brute de l'éthanol",
+      "statement": "Composé de M = 46 g/mol : 52,2 % C, 13,0 % H, 34,8 % O. Détermine la formule brute.",
+      "steps": [
+        "x = 46 × 52,2 / (100 × 12) ≈ 2.",
+        "y = 46 × 13,0 / 100 ≈ 6.",
+        "z = 46 × 34,8 / (100 × 16) ≈ 1."
+      ],
+      "result": "C₂H₆O."
+    },
+    {
+      "type": "example",
+      "title": "Interpréter un test",
+      "statement": "Une combustion trouble l'eau de chaux et bleuit le sulfate de cuivre anhydre. Que contient le composé ?",
+      "steps": [
+        "L'eau de chaux troublée prouve le carbone.",
+        "Le sulfate de cuivre bleui prouve l'hydrogène."
+      ],
+      "result": "Du carbone et de l'hydrogène."
+    },
+    {
+      "type": "method",
+      "title": "Trouver une formule brute",
+      "steps": [
+        "Écrire les pourcentages (ou masses).",
+        "Calculer le nombre d'atomes de chaque élément avec M.",
+        "Arrondir à l'entier.",
+        "Écrire CxHyOz et vérifier la masse molaire."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le carbone est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Tétravalent"
+          },
+          {
+            "id": "b",
+            "label": "Monovalent",
+            "whyWrong": "Un hydrogène."
+          },
+          {
+            "id": "c",
+            "label": "Bivalent",
+            "whyWrong": "Oxygène."
+          }
+        ],
+        "answer": "a",
+        "hint": "4 liaisons.",
+        "steps": [
+          "Tétravalent."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : l'eau de chaux se trouble avec le dioxyde de carbone.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Test du carbone.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel test montre la présence d'hydrogène ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L'eau de chaux se trouble",
+            "whyWrong": "Carbone."
+          },
+          {
+            "id": "b",
+            "label": "Le sulfate de cuivre anhydre bleuit"
+          },
+          {
+            "id": "c",
+            "label": "Le papier pH rougit",
+            "whyWrong": "Autre."
+          }
+        ],
+        "answer": "b",
+        "hint": "Eau formée.",
+        "steps": [
+          "Le sulfate de cuivre."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Pour M = 78 g/mol et %H = 7,7, nombre d'atomes H (entier) ?",
+        "answer": "6",
+        "hint": "78 × 7,7 / 100.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre formule brute et formule développée.",
+      "why": "La brute donne seulement les nombres d'atomes.",
+      "right": "Brute : C₂H₆O ; développée : les liaisons."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de diviser par la masse atomique.",
+      "why": "Le nombre d'atomes = masse de l'élément / masse atomique.",
+      "right": "x = masse de C / 12."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Composé de M = 30 g/mol avec 80 % C et 20 % H : nombre de C ?",
+        "answer": "2",
+        "hint": "30 × 80 / (100 × 12).",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Même composé : nombre de H ?",
+        "answer": "6",
+        "hint": "30 × 20 / 100.",
+        "steps": [
+          "6 : formule C₂H₆."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment on prouve qu'un composé contient du carbone et de l'hydrogène.",
+      "model": "On le brûle. Le gaz produit trouble l'eau de chaux, donc c'est du CO₂ et il y avait du carbone. Les gouttelettes d'eau bleuissent le sulfate de cuivre anhydre, donc il y avait de l'hydrogène.",
+      "checklist": [
+        "J'ai parlé de la combustion",
+        "J'ai parlé du CO₂ et de l'eau de chaux",
+        "J'ai parlé de l'eau et du sulfate de cuivre"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un composé inconnu",
+      "situation": "Un composé a M = 58 g/mol et contient 62,1 % de C, 10,3 % de H et 27,6 % de O.",
+      "tasks": [
+        {
+          "prompt": "Calcule x (carbone).",
+          "points": 2,
+          "answer": "x = 58 × 62,1 / (100 × 12) ≈ **3**."
+        },
+        {
+          "prompt": "Calcule y (hydrogène).",
+          "points": 2,
+          "answer": "y = 58 × 10,3 / 100 ≈ **6**."
+        },
+        {
+          "prompt": "Calcule z (oxygène).",
+          "points": 2,
+          "answer": "z = 58 × 27,6 / (100 × 16) ≈ **1**."
+        },
+        {
+          "prompt": "Quelle est la formule brute ?",
+          "points": 1,
+          "answer": "**C₃H₆O**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Chimie organique : composés du carbone.",
+        "C tétravalent ; familles : hydrocarbures, oxygénés, azotés.",
+        "Tests : eau de chaux (C), sulfate de cuivre anhydre (H).",
+        "Formule brute à partir de la composition et de M."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Eau de chaux",
+          "back": "Se trouble avec le CO₂."
+        },
+        {
+          "front": "Sulfate de cuivre anhydre",
+          "back": "Blanc, bleuit avec l'eau."
+        },
+        {
+          "front": "Formule brute",
+          "back": "Nombre d'atomes de chaque élément."
+        },
+        {
+          "front": "Tétravalent",
+          "back": "Quatre liaisons."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un composé organique contient du :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Fer uniquement",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Sodium uniquement",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Carbone"
+            }
+          ],
+          "answer": "c",
+          "hint": "Définition.",
+          "steps": [
+            "Carbone."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : l'eau est un composé organique.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Pas de carbone.",
+          "steps": [
+            "Non."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "M = 44 g/mol, 81,8 % C : nombre de C (entier) ?",
+          "answer": "3",
+          "hint": "44 × 81,8 / 1200.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'ammoniac bleuit :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L'eau de chaux",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Le papier pH humide"
+            },
+            {
+              "id": "c",
+              "label": "Le sulfate de cuivre",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Test de N.",
+          "steps": [
+            "Le papier pH."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un hydrocarbure contient :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Seulement C et H"
+            },
+            {
+              "id": "b",
+              "label": "C, H et O",
+              "whyWrong": "Oxygéné."
+            },
+            {
+              "id": "c",
+              "label": "Seulement O",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "Définition.",
+          "steps": [
+            "C et H."
+          ]
+        }
+      ]
+    }
+  ]
+}

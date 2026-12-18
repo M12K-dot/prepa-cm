@@ -1,0 +1,394 @@
+{
+  "slug": "gce-a-phy-uniform-circular-motion",
+  "locale": "en",
+  "topicCode": "PG.APHY.CIRCULAR",
+  "title": "Uniform circular motion",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use angular speed, period and linear speed",
+    "Calculate centripetal acceleration and force",
+    "Analyse a car on a bend and a body in a vertical circle"
+  ],
+  "competences": [
+    "Identify which real force provides the centripetal force",
+    "Avoid the idea of a ‘centrifugal force’ acting on the body"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.PHY.PG.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A taxi takes a sharp bend on the road to Dschang; passengers slide towards the outside of the curve. Their inertia is the reason, and the force that turns the car is friction from the road. Take g = 9.8 m s⁻²."
+    },
+    {
+      "type": "explain",
+      "title": "Motion on a circle",
+      "md": "A body on a circle of radius r with period T has angular speed ω = 2π/T and speed v = ωr. The speed is constant but the direction is not, so the velocity changes: there is an acceleration directed **towards the centre**, a = v²/r = ω²r.",
+      "simpler": "Speed constant, direction always changing, so acceleration points inwards."
+    },
+    {
+      "type": "explain",
+      "title": "Centripetal force",
+      "md": "By Newton's second law the resultant force towards the centre is F = mv²/r = mω²r. It is not a new force: it is supplied by tension, friction, gravity or a normal reaction, whichever acts towards the centre.",
+      "simpler": "Centripetal describes the job, not the type of force."
+    },
+    {
+      "type": "definition",
+      "term": "Angular speed",
+      "md": "The angle turned per unit time, ω = Δθ/Δt, in rad s⁻¹."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Newton's second law for circular motion",
+      "md": "The resultant force towards the centre equals mv²/r."
+    },
+    {
+      "type": "formula",
+      "label": "Speed and angular speed",
+      "expr": "v = ωr, ω = 2π/T = 2πf"
+    },
+    {
+      "type": "formula",
+      "label": "Acceleration",
+      "expr": "a = v²/r = ω²r"
+    },
+    {
+      "type": "formula",
+      "label": "Centripetal force",
+      "expr": "F = mv²/r = mω²r"
+    },
+    {
+      "type": "method",
+      "title": "Circular motion problems",
+      "steps": [
+        "Identify the circle and its centre.",
+        "List the forces and find their component towards the centre.",
+        "Set this resultant equal to mv²/r.",
+        "Solve for the unknown."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Stone on a string",
+      "statement": "A 0.20 kg stone moves on a horizontal circle of radius 0.50 m at 4.0 m s⁻¹. Find a and the tension.",
+      "steps": [
+        "a = 16/0.5 = 32 m s⁻².",
+        "T = ma = 0.20 × 32."
+      ],
+      "result": "a = 32 m s⁻², T = 6.4 N"
+    },
+    {
+      "type": "example",
+      "title": "Car on a bend",
+      "statement": "A bend has radius 50 m and μ = 0.5. Find the greatest speed without skidding.",
+      "steps": [
+        "Friction supplies the force: μmg = mv²/r.",
+        "v² = 0.5 × 9.8 × 50 = 245."
+      ],
+      "result": "v ≈ 15.7 m s⁻¹"
+    },
+    {
+      "type": "example",
+      "title": "Vertical circle",
+      "statement": "A bucket on a string of 0.80 m is whirled in a vertical circle. Find the least speed at the top.",
+      "steps": [
+        "At the minimum, T = 0 and weight supplies the force: mg = mv²/r.",
+        "v² = 9.8 × 0.80 = 7.84."
+      ],
+      "result": "v = 2.80 m s⁻¹"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In uniform circular motion the acceleration is directed:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "along the velocity",
+            "whyWrong": "That would change the speed."
+          },
+          {
+            "id": "b",
+            "label": "towards the centre"
+          },
+          {
+            "id": "c",
+            "label": "outwards from the centre",
+            "whyWrong": "There is no outward force on the body."
+          }
+        ],
+        "answer": "b",
+        "hint": "The velocity direction changes.",
+        "steps": [
+          "Towards the centre."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a body moving at constant speed in a circle has constant velocity.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Velocity is a vector.",
+        "steps": [
+          "Its direction changes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find ω in rad s⁻¹ for a period of 2.0 s, to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "3.14",
+        "hint": "2π/T.",
+        "steps": [
+          "π = 3.14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the acceleration in m s⁻² for v = 6 m s⁻¹ and r = 3 m.",
+        "answer": "12",
+        "hint": "v²/r.",
+        "steps": [
+          "36/3 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 2.0 kg mass moves on a circle of radius 0.40 m with ω = 5.0 rad s⁻¹. Find the centripetal force in N.",
+        "answer": "20",
+        "hint": "mω²r.",
+        "steps": [
+          "2 × 25 × 0.4 = 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the maximum speed in m s⁻¹ round a bend of radius 30 m with μ = 0.4, to 1 decimal place.",
+        "tolerance": 0.005,
+        "answer": "10.8",
+        "hint": "v² = μgr.",
+        "steps": [
+          "v² = 0.4 × 9.8 × 30 = 117.6.",
+          "v = 10.8."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Drawing a centrifugal force on the body in an inertial frame.",
+      "why": "There is no outward force; the body tends to go straight on.",
+      "right": "Show only real forces and take the resultant towards the centre."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a passenger seems pushed outwards when a car turns.",
+      "model": "The body tends to continue in a straight line because of inertia. The car turns and the door pushes the passenger inwards. The ‘push outwards’ is just the passenger's inertia.",
+      "checklist": [
+        "I used inertia",
+        "I named the inward force on the passenger",
+        "I avoided an outward force"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "The fairground rotor",
+      "situation": "In a rotor ride, a rider stands against the wall of a cylinder of radius 2.0 m. The cylinder spins, and the floor drops away. The coefficient of friction between the rider and the wall is 0.40.",
+      "tasks": [
+        {
+          "prompt": "State which force provides the centripetal force and which supports the weight.",
+          "points": 2,
+          "hint": "Look at the directions.",
+          "answer": "The normal reaction of the wall provides the centripetal force; friction supports the weight."
+        },
+        {
+          "prompt": "Find the least angular speed.",
+          "points": 3,
+          "hint": "Combine the two equations.",
+          "answer": "μN = mg and N = mω²r, so ω² = g/(μr) = 9.8/0.8 = 12.25, ω = 3.5 rad s⁻¹."
+        },
+        {
+          "prompt": "Convert it to revolutions per minute.",
+          "points": 1,
+          "hint": "1 rev = 2π rad.",
+          "answer": "3.5 × 60/2π = 33 rev min⁻¹."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "v and ω",
+          "back": "v = ωr"
+        },
+        {
+          "front": "a",
+          "back": "v²/r = ω²r"
+        },
+        {
+          "front": "F",
+          "back": "mv²/r"
+        },
+        {
+          "front": "Minimum speed at the top of a vertical circle",
+          "back": "√(gr)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Constant speed, changing velocity.",
+        "Acceleration is towards the centre.",
+        "F = mv²/r is the resultant inward force.",
+        "Name the real force that provides it."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The centripetal force is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a separate force added to the free-body diagram",
+              "whyWrong": "It is the resultant, not an extra force."
+            },
+            {
+              "id": "b",
+              "label": "the resultant force towards the centre"
+            },
+            {
+              "id": "c",
+              "label": "the reaction to the weight",
+              "whyWrong": "Not related."
+            }
+          ],
+          "answer": "b",
+          "hint": "Newton's second law.",
+          "steps": [
+            "The resultant towards the centre."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find v in m s⁻¹ for r = 2 m and ω = 3 rad s⁻¹.",
+          "answer": "6",
+          "hint": "ωr.",
+          "steps": [
+            "6."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: at the lowest speed at the top of a vertical circle the tension is zero.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Weight alone supplies the force.",
+          "steps": [
+            "mg = mv²/r."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find a in m s⁻² for r = 0.5 m and ω = 4 rad s⁻¹.",
+          "answer": "8",
+          "hint": "ω²r.",
+          "steps": [
+            "16 × 0.5 = 8."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A 1000 kg car moves at 20 m s⁻¹ on a bend of radius 40 m. Find the centripetal force in N.",
+          "answer": "10000",
+          "hint": "mv²/r.",
+          "steps": [
+            "1000 × 400/40 = 10 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

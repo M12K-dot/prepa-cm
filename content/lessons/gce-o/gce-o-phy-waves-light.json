@@ -1,0 +1,404 @@
+{
+  "slug": "gce-o-phy-waves-light",
+  "locale": "en",
+  "topicCode": "GO.PHY.WAVES",
+  "title": "Waves, reflection and refraction of light",
+  "subject": "PHY",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Waves, light and sound",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe transverse and longitudinal waves and use v = fλ",
+    "State and apply the laws of reflection and refraction",
+    "Explain total internal reflection and the critical angle",
+    "Order the regions of the electromagnetic spectrum"
+  ],
+  "competences": [
+    "Calculate refractive index and critical angle",
+    "Link each electromagnetic region to a use and a hazard"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.PHY.WAV.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A stick standing in a clear stream near Kribi seems bent at the surface, and a radio brings a voice from far away. Both are wave behaviour."
+    },
+    {
+      "type": "definition",
+      "term": "Wave, wavelength, frequency, period, amplitude",
+      "md": "A **wave** transfers energy without transferring matter.\n- **Wavelength** λ: distance between two successive points in phase (crest to crest).\n- **Frequency** f: number of waves per second (Hz).\n- **Period** T = 1/f.\n- **Amplitude**: maximum displacement from the rest position."
+    },
+    {
+      "type": "explain",
+      "title": "Transverse and longitudinal",
+      "md": "- **Transverse**: vibration perpendicular to the direction of travel (water ripples, light, all electromagnetic waves).\n- **Longitudinal**: vibration parallel to the direction of travel, giving compressions and rarefactions (sound).",
+      "simpler": "Shake a rope up and down: transverse. Push and pull a spring along its length: longitudinal."
+    },
+    {
+      "type": "formula",
+      "label": "Wave equation",
+      "expr": "v = fλ",
+      "md": "v in m/s, f in Hz, λ in m."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Laws of reflection",
+      "md": "The incident ray, the reflected ray and the normal lie in the same plane, and the angle of incidence equals the angle of reflection. Angles are measured **from the normal**. A plane mirror gives an image that is virtual, upright, same size, laterally inverted and as far behind the mirror as the object is in front."
+    },
+    {
+      "type": "explain",
+      "title": "Refraction",
+      "md": "Light changes speed when it enters another medium, so it changes direction unless it enters along the normal. Entering a denser medium (air to glass) it slows and bends **towards** the normal; leaving, it bends away. The frequency does not change.\n\nRefractive index n = sin i / sin r (light from air into the medium) = speed in air / speed in medium = real depth / apparent depth (viewed from nearly above)."
+    },
+    {
+      "type": "definition",
+      "term": "Critical angle and total internal reflection",
+      "md": "The **critical angle** c is the angle of incidence in the denser medium for which the angle of refraction is 90°: sin c = 1/n (medium to air).\n\n**Total internal reflection** occurs when light travels from a denser to a less dense medium **and** the angle of incidence exceeds c. Used in optical fibres and prism periscopes."
+    },
+    {
+      "type": "explain",
+      "title": "The electromagnetic spectrum",
+      "md": "In order of **increasing frequency** (decreasing wavelength): radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. All travel at 3 × 10⁸ m/s in a vacuum.\n\nUses: radio (broadcasting), microwaves (mobile phones, cooking), infrared (remote controls, heaters), visible (vision, fibres), ultraviolet (detecting forged notes, sterilising), X-rays (imaging bones), gamma (cancer treatment, sterilising instruments). High-frequency radiation can damage cells."
+    },
+    {
+      "type": "method",
+      "title": "Solving a refraction problem",
+      "steps": [
+        "Draw the boundary and the normal.",
+        "Measure all angles from the normal.",
+        "Decide which side is denser.",
+        "Apply n = sin(angle in air) / sin(angle in medium).",
+        "If light goes from dense to less dense, compare i with the critical angle before applying the formula."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Using v = fλ",
+      "statement": "A water wave has frequency 5 Hz and wavelength 0.4 m. Find its speed and period.",
+      "steps": [
+        "v = fλ = 5 × 0.4 = 2 m/s.",
+        "T = 1/f = 0.2 s."
+      ],
+      "result": "2 m/s and 0.2 s."
+    },
+    {
+      "type": "example",
+      "title": "Refractive index and critical angle",
+      "statement": "Light passes from air into glass of refractive index 1.5 at an angle of incidence of 60°. Find the angle of refraction and the critical angle of the glass.",
+      "steps": [
+        "sin r = sin 60° / 1.5 = 0.866/1.5 = 0.577.",
+        "r ≈ 35.3°.",
+        "sin c = 1/1.5 = 0.667, so c ≈ 41.8°."
+      ],
+      "result": "r ≈ 35°; c ≈ 42°."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which of these is a longitudinal wave?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Sound in air"
+          },
+          {
+            "id": "b",
+            "label": "Light",
+            "whyWrong": "Light is transverse."
+          },
+          {
+            "id": "c",
+            "label": "Water ripple",
+            "whyWrong": "Ripples are treated as transverse."
+          }
+        ],
+        "answer": "a",
+        "hint": "Look for compressions and rarefactions.",
+        "steps": [
+          "Air particles vibrate along the direction of travel."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the frequency of light changes when it passes from air into water.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Which quantity is fixed by the source?",
+        "steps": [
+          "The speed and wavelength change.",
+          "The frequency stays the same: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A ray strikes a plane mirror making 35° with the mirror surface. Find the angle of reflection in degrees.",
+        "answer": "55",
+        "hint": "Measure from the normal.",
+        "steps": [
+          "i = 90 − 35 = 55°.",
+          "r = i = 55°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A radio station broadcasts at 100 MHz. Speed of radio waves is 3 × 10⁸ m/s. Find the wavelength in m.",
+        "answer": "3",
+        "hint": "λ = v/f.",
+        "steps": [
+          "3 × 10⁸ / 1 × 10⁸ = 3 m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Measuring the angle of incidence between the ray and the surface.",
+      "why": "All optical angles are measured from the normal.",
+      "right": "Draw the normal first, then measure from it."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Total internal reflection can happen when light goes from air into glass at a large angle.",
+      "why": "It requires light to start in the denser medium.",
+      "right": "TIR: dense to less dense, with i greater than the critical angle."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A pool is 2.0 m deep. Water has refractive index 4/3. Find the apparent depth in m when viewed from above.",
+        "answer": "1.5",
+        "hint": "n = real depth / apparent depth.",
+        "steps": [
+          "Apparent depth = 2.0 ÷ 4/3 = 1.5 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Light travels at 3 × 10⁸ m/s in air and 2 × 10⁸ m/s in a block. Find the refractive index of the block.",
+        "answer": "1.5",
+        "hint": "Ratio of speeds.",
+        "steps": [
+          "n = 3 × 10⁸ / 2 × 10⁸ = 1.5."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how an optical fibre keeps light inside it, even when it bends gently.",
+      "model": "The fibre core is optically denser than its coating. Light travelling in the core hits the boundary at an angle of incidence larger than the critical angle, so it is totally internally reflected. This repeats along the fibre. Gentle bends keep the angle above the critical angle.",
+      "checklist": [
+        "Says core is denser than cladding",
+        "Uses the term critical angle",
+        "Describes repeated total internal reflection"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Light in a glass prism",
+      "situation": "A right-angled isosceles prism of refractive index 1.5 is used in a periscope. A ray enters one short face at 90° to it and reaches the long face.",
+      "tasks": [
+        {
+          "prompt": "(a) What is the angle of incidence on the long face?",
+          "answer": "**45°**: the ray enters undeviated and meets the long face at 45° to its normal."
+        },
+        {
+          "prompt": "(b) Find the critical angle of the glass.",
+          "answer": "sin c = 1/1.5, c ≈ **41.8°**."
+        },
+        {
+          "prompt": "(c) State what happens at the long face and why.",
+          "answer": "**Total internal reflection**: the light is in the denser medium and 45° > 41.8°. The ray is turned through 90°.",
+          "hint": "Compare (a) with (b)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Waves carry energy, not matter.",
+        "v = fλ and T = 1/f.",
+        "Angle of incidence = angle of reflection, measured from the normal.",
+        "n = sin i / sin r; light bends towards the normal on entering a denser medium.",
+        "sin c = 1/n; TIR needs dense to less dense and i > c.",
+        "EM spectrum: radio, microwave, infrared, visible, ultraviolet, X, gamma."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Wave equation",
+          "back": "v = fλ"
+        },
+        {
+          "front": "Longitudinal wave",
+          "back": "Vibration parallel to direction of travel"
+        },
+        {
+          "front": "Refractive index",
+          "back": "sin i / sin r = speed in air / speed in medium"
+        },
+        {
+          "front": "Critical angle",
+          "back": "sin c = 1/n"
+        },
+        {
+          "front": "Two conditions for TIR",
+          "back": "Dense to less dense; i greater than c"
+        },
+        {
+          "front": "Highest-frequency EM radiation",
+          "back": "Gamma rays"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A wave has period 0.25 s. Find its frequency in Hz.",
+          "answer": "4",
+          "hint": "f = 1/T.",
+          "steps": [
+            "1/0.25 = 4 Hz."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which has the longest wavelength?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "X-rays",
+              "whyWrong": "X-rays have very short wavelength."
+            },
+            {
+              "id": "b",
+              "label": "Ultraviolet",
+              "whyWrong": "Ultraviolet is shorter than visible light."
+            },
+            {
+              "id": "c",
+              "label": "Radio waves"
+            }
+          ],
+          "answer": "c",
+          "hint": "Start of the spectrum list.",
+          "steps": [
+            "Radio waves have the lowest frequency and longest wavelength."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An object is 30 cm in front of a plane mirror. How far, in cm, is it from its image?",
+          "answer": "60",
+          "hint": "The image is as far behind.",
+          "steps": [
+            "30 + 30 = 60 cm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A wave travels at 340 m/s with wavelength 0.5 m. Find its frequency in Hz.",
+          "answer": "680",
+          "hint": "f = v/λ.",
+          "steps": [
+            "340/0.5 = 680 Hz."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "A material has critical angle 30°. What is its refractive index?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0.5",
+              "whyWrong": "n is the reciprocal of sin c."
+            },
+            {
+              "id": "b",
+              "label": "2"
+            },
+            {
+              "id": "c",
+              "label": "1.5",
+              "whyWrong": "sin 30° is 0.5, not 0.667."
+            }
+          ],
+          "answer": "b",
+          "hint": "n = 1/sin c.",
+          "steps": [
+            "n = 1/0.5 = 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

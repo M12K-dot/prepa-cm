@@ -1,0 +1,330 @@
+{
+  "slug": "tech-coniques-ellipse-hyperbole-parabole",
+  "locale": "fr",
+  "topicCode": "CX.MATH.CONIQUES",
+  "title": "Coniques : ellipse, hyperbole, parabole",
+  "subject": "MATH",
+  "exams": [
+    "BT",
+    "BAC_TECH",
+    "CL_TLE"
+  ],
+  "level": "Brevet de technicien (BT)",
+  "series": [
+    "F4",
+    "F3"
+  ],
+  "chapter": "Mathématiques : coniques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Reconnaître une conique",
+    "Calculer foyers et excentricité",
+    "Écrire les asymptotes d'une hyperbole"
+  ],
+  "competences": [
+    "Maîtriser : Coniques : ellipse, hyperbole, parabole"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.MATH.CONIQUES"
+  ],
+  "sources": [
+    "recon-bt"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les coniques sont des courbes obtenues en coupant un cône : **ellipse**, **hyperbole**, **parabole**. On les retrouve dans les antennes, les ponts, les trajectoires. Trois équations à connaître."
+    },
+    {
+      "type": "explain",
+      "title": "Ellipse et hyperbole",
+      "md": "**Ellipse** : x²/a² + y²/b² = 1 (a > b). Foyers (±c ; 0) avec **c² = a² − b²**. Excentricité **e = c/a < 1**. **Hyperbole** : x²/a² − y²/b² = 1. Foyers (±c ; 0) avec **c² = a² + b²**, **e = c/a > 1**, asymptotes **y = ±(b/a)x**."
+    },
+    {
+      "type": "explain",
+      "title": "Parabole",
+      "md": "La parabole d'équation **y² = 2px** a pour foyer F(p/2 ; 0) et pour directrice x = −p/2 ; son excentricité est e = 1. La parabole y = ax² a pour foyer (0 ; 1/(4a)). Tout point de la parabole est à égale distance du foyer et de la directrice."
+    },
+    {
+      "type": "example",
+      "title": "Ellipse",
+      "statement": "x²/25 + y²/9 = 1.",
+      "steps": [
+        "a = 5 ; b = 3.",
+        "c² = 25 − 9 = 16, c = 4.",
+        "e = 4/5."
+      ],
+      "result": "Foyers (±4 ; 0) ; e = 0,8."
+    },
+    {
+      "type": "example",
+      "title": "Parabole",
+      "statement": "y² = 8x.",
+      "steps": [
+        "2p = 8, p = 4.",
+        "Foyer (p/2 ; 0) = (2 ; 0) ; directrice x = −2."
+      ],
+      "result": "Foyer (2 ; 0) ; directrice x = −2."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "x²/25 + y²/9 = 1 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "une hyperbole",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "une ellipse"
+          },
+          {
+            "id": "c",
+            "label": "une parabole",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "Somme de carrés.",
+        "steps": [
+          "La bonne réponse est : une ellipse."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "x²/9 − y²/16 = 1 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "une ellipse",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "b",
+            "label": "une parabole",
+            "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+          },
+          {
+            "id": "c",
+            "label": "une hyperbole"
+          }
+        ],
+        "answer": "c",
+        "hint": "Différence de carrés.",
+        "steps": [
+          "La bonne réponse est : une hyperbole."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "c pour l'ellipse x²/25 + y²/9 = 1 :",
+        "answer": "4",
+        "tolerance": 0,
+        "hint": "√(25 − 9).",
+        "steps": [
+          "√(25 − 9). Résultat : 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "c pour l'hyperbole x²/9 − y²/16 = 1 :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "√(9 + 16).",
+        "steps": [
+          "√(9 + 16). Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Excentricité de l'ellipse a = 5, c = 4 :",
+        "answer": "0.8",
+        "tolerance": 0,
+        "hint": "c/a.",
+        "steps": [
+          "c/a. Résultat : 0.8."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser c² = a² − b² pour une hyperbole.",
+      "why": "Pour l'hyperbole, c² = a² + b² (on additionne) ; la différence est réservée à l'ellipse.",
+      "right": "Ellipse : a² − b². Hyperbole : a² + b²."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Étude d'une ellipse",
+      "situation": "Une voûte a pour équation x²/100 + y²/36 = 1 (unités en mètres).",
+      "tasks": [
+        {
+          "prompt": "Donne a et b.",
+          "points": 1,
+          "hint": "Racines.",
+          "answer": "a = 10, b = 6."
+        },
+        {
+          "prompt": "Calcule c.",
+          "points": 2,
+          "hint": "a² − b².",
+          "answer": "c = 8."
+        },
+        {
+          "prompt": "Calcule l'excentricité.",
+          "points": 2,
+          "hint": "c/a.",
+          "answer": "e = 0,8."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Ellipse : e < 1 ; hyperbole : e > 1 ; parabole : e = 1.",
+        "Ellipse : c² = a² − b².",
+        "Hyperbole : c² = a² + b².",
+        "Asymptotes y = ±(b/a)x.",
+        "Parabole : foyer et directrice symétriques."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ellipse",
+          "back": "x²/a² + y²/b² = 1 ; c² = a² − b²."
+        },
+        {
+          "front": "Hyperbole",
+          "back": "x²/a² − y²/b² = 1 ; c² = a² + b²."
+        },
+        {
+          "front": "Asymptotes",
+          "back": "y = ±(b/a)x."
+        },
+        {
+          "front": "Parabole y² = 2px",
+          "back": "Foyer (p/2 ; 0)."
+        },
+        {
+          "front": "Excentricité",
+          "back": "e = c/a."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Abscisse du foyer de y² = 8x :",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "p/2 avec p = 4.",
+          "steps": [
+            "p/2 avec p = 4. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Pente positive des asymptotes de x²/9 − y²/16 = 1 :",
+          "answer": "1.3333",
+          "tolerance": 0.001,
+          "hint": "b/a = 4/3.",
+          "steps": [
+            "b/a = 4/3. Résultat : 1.3333."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Excentricité de l'hyperbole a = 3, c = 5 (valeur approchée à 0,01) :",
+          "answer": "1.67",
+          "tolerance": 0.005,
+          "hint": "5/3.",
+          "steps": [
+            "5/3. Résultat : 1.67."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'excentricité de la parabole vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1"
+            },
+            {
+              "id": "b",
+              "label": "0",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "2",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Égale distance foyer-directrice.",
+          "steps": [
+            "La bonne réponse est : 1."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Directrice de y² = 8x : x = ",
+          "answer": "-2",
+          "tolerance": 0,
+          "hint": "−p/2.",
+          "steps": [
+            "−p/2. Résultat : -2."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "slug": "form3-4-math-indices-standard-form",
+  "locale": "en",
+  "topicCode": "GO.MATH.NUMBERS",
+  "title": "Laws of indices and standard form",
+  "subject": "MATH",
+  "exams": [
+    "FORM_3",
+    "FORM_4"
+  ],
+  "level": "Form 3",
+  "series": [],
+  "chapter": "Numbers",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Use the laws of indices to simplify products, quotients and powers of powers",
+    "Give the value of a zero or negative index",
+    "Write very large and very small numbers in standard form and calculate with them"
+  ],
+  "competences": [
+    "Simplify expressions such as 2³ × 2⁴ or x⁷ ÷ x² without a calculator",
+    "Convert between ordinary numbers and standard form A × 10ⁿ with 1 ≤ A < 10"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "F34.MATH.NUM.1"
+  ],
+  "sources": [
+    "form3-4-camgceb-ordinary-level",
+    "form3-4-cgr-math-f1-f2"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A cocoa cooperative in Kumba sells 120 000 kg of beans in a season. A grain of pollen measures about 0.000 03 m across. Writing and comparing such numbers with all their zeros is slow and easy to get wrong.\n\nIn this lesson you learn the **laws of indices**, which let you multiply and divide powers quickly, and **standard form**, the short way scientists and engineers write very large and very small numbers."
+    },
+    {
+      "type": "explain",
+      "title": "What an index means",
+      "md": "In 2⁵, the number 2 is the **base** and 5 is the **index** (or power, or exponent). The index tells you how many times the base is multiplied by itself:\n\n- 2⁵ = 2 × 2 × 2 × 2 × 2 = 32\n- 10³ = 10 × 10 × 10 = 1 000\n- a⁴ = a × a × a × a\n\nRead 2⁵ as \"2 to the power 5\".",
+      "simpler": "The small number on top counts the factors. 3⁴ means four 3s multiplied together: 3 × 3 × 3 × 3 = 81.",
+      "more": "Be careful with signs: (−3)² = (−3) × (−3) = 9, but −3² means −(3²) = −9. The brackets decide what the index applies to."
+    },
+    {
+      "type": "lab",
+      "title": "Powers and growth: y = a^x",
+      "md": "Change the base a. For a > 1 the curve grows faster and faster (exponential). This is the idea behind standard form for large numbers.",
+      "params": [
+        {
+          "name": "a",
+          "label": "base a",
+          "min": 1,
+          "max": 3,
+          "step": 0.25,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 4,
+        "yMin": 0,
+        "yMax": 20,
+        "xLabel": "x",
+        "yLabel": "y = a^x",
+        "curves": [
+          {
+            "expr": "a^x",
+            "label": "y = a^x"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "a squared",
+          "expr": "a^2",
+          "digits": 2
+        },
+        {
+          "label": "a cubed",
+          "expr": "a^3",
+          "digits": 2
+        }
+      ],
+      "caption": "a^x means a multiplied by itself x times; a^0 = 1 for every base."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "The three main laws of indices",
+      "md": "For any base a ≠ 0 and whole numbers m and n:\n\n1. **Multiplication**: aᵐ × aⁿ = aᵐ⁺ⁿ (add the indices)\n2. **Division**: aᵐ ÷ aⁿ = aᵐ⁻ⁿ (subtract the indices)\n3. **Power of a power**: (aᵐ)ⁿ = aᵐˣⁿ (multiply the indices)\n\nThese laws only work when the **bases are the same**."
+    },
+    {
+      "type": "proof",
+      "title": "Why we add the indices",
+      "md": "2³ × 2⁴ = (2 × 2 × 2) × (2 × 2 × 2 × 2). Count the factors: 3 + 4 = 7 factors of 2. So 2³ × 2⁴ = 2⁷ = 128.\n\nIn the same way, 5⁶ ÷ 5⁴ = (5 × 5 × 5 × 5 × 5 × 5) / (5 × 5 × 5 × 5). Four 5s cancel, leaving 5 × 5 = 5², so we subtract 6 − 4 = 2."
+    },
+    {
+      "type": "definition",
+      "term": "Zero and negative indices",
+      "md": "For any a ≠ 0:\n\n- a⁰ = 1\n- a⁻ⁿ = 1 / aⁿ\n\nExamples: 7⁰ = 1, 2⁻³ = 1/2³ = 1/8 = 0.125, 10⁻² = 1/100 = 0.01."
+    },
+    {
+      "type": "explain",
+      "title": "Where a⁰ = 1 comes from",
+      "md": "Use the division law on a number divided by itself: 4³ ÷ 4³ = 4³⁻³ = 4⁰. But any non-zero number divided by itself equals 1. So 4⁰ must be 1.\n\nSimilarly, 2² ÷ 2⁵ = 2²⁻⁵ = 2⁻³. Writing it out, (2 × 2) / (2 × 2 × 2 × 2 × 2) = 1 / (2 × 2 × 2) = 1/8. So 2⁻³ = 1/8.",
+      "simpler": "A negative index does not make the number negative. It means \"one over\": 3⁻² = 1/9, a small positive number."
+    },
+    {
+      "type": "example",
+      "title": "Simplifying with the laws",
+      "statement": "Simplify: (a) 3² × 3⁵  (b) x⁹ ÷ x³  (c) (2²)³  (d) 6a⁴ × 2a³",
+      "steps": [
+        "(a) Same base 3: add the indices, 2 + 5 = 7, so 3⁷.",
+        "(b) Same base x: subtract the indices, 9 − 3 = 6, so x⁶.",
+        "(c) Power of a power: multiply, 2 × 3 = 6, so 2⁶ = 64.",
+        "(d) Multiply the numbers 6 × 2 = 12, then the powers a⁴ × a³ = a⁷."
+      ],
+      "result": "(a) 3⁷ = 2 187  (b) x⁶  (c) 64  (d) 12a⁷"
+    },
+    {
+      "type": "definition",
+      "term": "Standard form",
+      "md": "A number is in **standard form** when it is written as **A × 10ⁿ**, where **1 ≤ A < 10** and n is a whole number (positive, zero or negative).\n\n- 4 500 000 = 4.5 × 10⁶\n- 0.000 72 = 7.2 × 10⁻⁴\n- 3.9 = 3.9 × 10⁰"
+    },
+    {
+      "type": "method",
+      "title": "Writing a number in standard form",
+      "steps": [
+        "Place the decimal point just after the first non-zero digit to get A (between 1 and 10).",
+        "Count how many places the decimal point has moved.",
+        "If the original number is 10 or more, the point moved left: n is positive.",
+        "If the original number is less than 1, the point moved right: n is negative.",
+        "Write A × 10ⁿ and check by multiplying back."
+      ]
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 150'><text x='20' y='40' font-size='22' fill='#0f172a' font-family='monospace'>3 4 5 0 0 0 .</text><path d='M150 50 Q 100 80 40 50' fill='none' stroke='#d97706' stroke-width='2'/><polygon points='40,50 50,48 46,57' fill='#d97706'/><text x='60' y='88' font-size='13' fill='#d97706'>point moves 5 places left</text><text x='20' y='125' font-size='20' fill='#047857'>345 000 = 3.45 × 10⁵</text></svg>",
+      "alt": "The digits of 345 000 with an orange arrow showing the decimal point moving five places to the left, giving 3.45 × 10 to the power 5.",
+      "caption": "Moving the point 5 places left makes the number 10⁵ times smaller, so we multiply by 10⁵ to keep its value."
+    },
+    {
+      "type": "example",
+      "title": "Large and small numbers in standard form",
+      "statement": "A mobile money operator in Douala records 2 380 000 transfers in one day. A grain of pollen is 0.000 03 m wide. Write both numbers in standard form.",
+      "steps": [
+        "2 380 000: put the point after the 2 to get A = 2.38.",
+        "The point moved 6 places to the left, so n = 6: 2.38 × 10⁶.",
+        "0.000 03: put the point after the 3 to get A = 3.",
+        "The point moved 5 places to the right, so n = −5: 3 × 10⁻⁵."
+      ],
+      "result": "2 380 000 = 2.38 × 10⁶ and 0.000 03 m = 3 × 10⁻⁵ m."
+    },
+    {
+      "type": "example",
+      "title": "Calculating in standard form",
+      "statement": "A trader in Bamenda sells 4 × 10³ bags of rice at 2.5 × 10⁴ FCFA each. Find the total income in standard form.",
+      "steps": [
+        "Multiply the numbers: 4 × 2.5 = 10.",
+        "Multiply the powers of ten: 10³ × 10⁴ = 10⁷.",
+        "Total = 10 × 10⁷. But 10 is not between 1 and 10 (it must be less than 10).",
+        "10 × 10⁷ = 1 × 10¹ × 10⁷ = 1 × 10⁸."
+      ],
+      "result": "Total income = 1 × 10⁸ FCFA (100 000 000 FCFA).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which expression is equal to 5⁴ × 5³?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "5¹²",
+            "whyWrong": "You multiplied the indices. For a product with the same base, add them."
+          },
+          {
+            "id": "b",
+            "label": "5⁷"
+          },
+          {
+            "id": "c",
+            "label": "25⁷",
+            "whyWrong": "The base stays 5; only the indices are combined."
+          }
+        ],
+        "answer": "b",
+        "hint": "Same base, multiplication: what happens to the indices?",
+        "steps": [
+          "aᵐ × aⁿ = aᵐ⁺ⁿ.",
+          "4 + 3 = 7, so 5⁴ × 5³ = 5⁷."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: 2⁻³ is a negative number.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Write 2⁻³ as a fraction.",
+        "steps": [
+          "2⁻³ = 1/2³ = 1/8.",
+          "1/8 = 0.125 is positive, so the statement is false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate (3²)³ ÷ 3⁴.",
+        "answer": "9",
+        "hint": "First (3²)³ = 3⁶, then use the division law.",
+        "steps": [
+          "(3²)³ = 3²ˣ³ = 3⁶.",
+          "3⁶ ÷ 3⁴ = 3⁶⁻⁴ = 3².",
+          "3² = 9."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Write 72 000 in standard form: 72 000 = [1] × 10 to the power [2].",
+        "answer": "[\"7.2\",\"4\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "7.2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Put the decimal point after the first digit and count the places it moves.",
+        "steps": [
+          "A = 7.2 (between 1 and 10).",
+          "From 72 000 to 7.2 the point moves 4 places left.",
+          "72 000 = 7.2 × 10⁴."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "3² × 3⁴ = 9⁶ or 3² × 3⁴ = 3⁸",
+      "why": "The base never changes when you multiply powers of the same base, and the indices are added, not multiplied. Multiplying the indices is the rule for a power of a power (aᵐ)ⁿ only.",
+      "right": "3² × 3⁴ = 3²⁺⁴ = 3⁶ = 729"
+    },
+    {
+      "type": "mistake",
+      "wrong": "45 × 10³ is in standard form.",
+      "why": "In standard form the number A must satisfy 1 ≤ A < 10. Here A = 45 is too big.",
+      "right": "45 × 10³ = 4.5 × 10 × 10³ = 4.5 × 10⁴"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each number with its standard form.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "0.006"
+            },
+            {
+              "id": "2",
+              "label": "60 000"
+            },
+            {
+              "id": "3",
+              "label": "0.6"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "6 × 10⁻¹"
+            },
+            {
+              "id": "b",
+              "label": "6 × 10⁻³"
+            },
+            {
+              "id": "c",
+              "label": "6 × 10⁴"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+        "hint": "Numbers less than 1 have a negative power of ten.",
+        "steps": [
+          "0.006: point moves 3 places right, 6 × 10⁻³.",
+          "60 000: point moves 4 places left, 6 × 10⁴.",
+          "0.6: point moves 1 place right, 6 × 10⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "(6 × 10⁵) ÷ (1.5 × 10²) = k × 10³. Find k.",
+        "answer": "4",
+        "hint": "Divide the numbers, then divide the powers of ten.",
+        "steps": [
+          "6 ÷ 1.5 = 4.",
+          "10⁵ ÷ 10² = 10³.",
+          "The result is 4 × 10³, so k = 4."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐˣⁿ, only for the same base.",
+        "a⁰ = 1 and a⁻ⁿ = 1/aⁿ for a ≠ 0; a negative index gives a small positive number.",
+        "Standard form is A × 10ⁿ with 1 ≤ A < 10.",
+        "Large numbers have a positive n, numbers below 1 have a negative n.",
+        "To calculate in standard form, work on the A parts and the powers of ten separately, then adjust A."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "aᵐ × aⁿ",
+          "back": "aᵐ⁺ⁿ (add the indices)"
+        },
+        {
+          "front": "aᵐ ÷ aⁿ",
+          "back": "aᵐ⁻ⁿ (subtract the indices)"
+        },
+        {
+          "front": "(aᵐ)ⁿ",
+          "back": "aᵐˣⁿ (multiply the indices)"
+        },
+        {
+          "front": "a⁰ for a ≠ 0",
+          "back": "1"
+        },
+        {
+          "front": "a⁻ⁿ",
+          "back": "1/aⁿ"
+        },
+        {
+          "front": "Condition on A in standard form A × 10ⁿ",
+          "back": "1 ≤ A < 10"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Evaluate 2⁵ × 2⁻².",
+          "answer": "8",
+          "hint": "Add the indices: 5 + (−2).",
+          "steps": [
+            "2⁵ × 2⁻² = 2⁵⁻² = 2³.",
+            "2³ = 8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which of these numbers is written in standard form?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0.5 × 10³",
+              "whyWrong": "0.5 is less than 1."
+            },
+            {
+              "id": "b",
+              "label": "12 × 10⁻²",
+              "whyWrong": "12 is not less than 10."
+            },
+            {
+              "id": "c",
+              "label": "9.04 × 10⁻²"
+            }
+          ],
+          "answer": "c",
+          "hint": "Check that the first number is at least 1 and less than 10.",
+          "steps": [
+            "Only 9.04 satisfies 1 ≤ A < 10.",
+            "A negative power of ten is allowed."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "0.000 56 = 5.6 × 10ⁿ. Find n.",
+          "answer": "-4",
+          "hint": "Count how many places the point moves to the right.",
+          "steps": [
+            "From 0.000 56 to 5.6 the point moves 4 places to the right.",
+            "The number is less than 1, so n is negative: n = −4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "(4 × 10³) × (5 × 10⁴) = A × 10ⁿ in standard form. Find n.",
+          "answer": "8",
+          "hint": "4 × 5 = 20 is not between 1 and 10: adjust.",
+          "steps": [
+            "4 × 5 = 20 and 10³ × 10⁴ = 10⁷.",
+            "20 × 10⁷ = 2 × 10¹ × 10⁷ = 2 × 10⁸.",
+            "So n = 8."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Find x if 2ˣ × 2³ = 2⁻¹ × 2¹⁰.",
+          "answer": "6",
+          "hint": "Simplify both sides to a single power of 2, then compare the indices.",
+          "steps": [
+            "Left side: 2ˣ⁺³.",
+            "Right side: 2⁻¹⁺¹⁰ = 2⁹.",
+            "x + 3 = 9, so x = 6."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "slug": "gce-o-amath-quadratic-roots",
+  "locale": "en",
+  "topicCode": "GO.AMATH.QUAD",
+  "title": "Roots of quadratics and quadratic inequalities",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Algebra",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Use the sum and product of the roots of ax² + bx + c = 0",
+    "Use the discriminant to decide the nature of the roots",
+    "Form a quadratic equation from given roots",
+    "Solve quadratic inequalities"
+  ],
+  "competences": [
+    "Find expressions such as α² + β² without solving the equation",
+    "Find an unknown coefficient from a condition on the roots"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.AMATH.ALG.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A builder in Bafoussam knows a rectangular plot has an area of 30 m² and a perimeter of 22 m. Its sides satisfy a quadratic equation. Often we need facts about the roots (their sum, product or whether they exist) **without solving the equation**."
+    },
+    {
+      "type": "definition",
+      "term": "Quadratic equation and roots",
+      "md": "A quadratic equation has the form **ax² + bx + c = 0** with a ≠ 0. Its **roots** (solutions) α and β are the values of x that satisfy it. The expression b² − 4ac is the **discriminant**, written Δ."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Sum and product of roots",
+      "md": "For ax² + bx + c = 0 with roots α and β:\n\n**α + β = −b/a** and **αβ = c/a**.\n\nEquivalently, the equation can be written x² − (α + β)x + αβ = 0."
+    },
+    {
+      "type": "explain",
+      "title": "Nature of the roots",
+      "md": "The quadratic formula is x = (−b ± √Δ)/(2a). So:\n\n- **Δ > 0**: two distinct real roots.\n- **Δ = 0**: two equal (repeated) real roots.\n- **Δ < 0**: no real roots (the curve does not meet the x-axis).\n\nAlso, if Δ is a perfect square and a, b, c are integers, the roots are rational.",
+      "simpler": "Δ under the square root decides everything: positive gives two, zero gives one, negative gives none."
+    },
+    {
+      "type": "explain",
+      "title": "Quadratic inequalities",
+      "md": "To solve ax² + bx + c > 0 (or < 0): find the roots, sketch the parabola, then read the answer from the sketch. For a > 0 the curve is a **U** shape: it is **below** the x-axis **between** the roots and **above** it **outside** the roots. So (x − p)(x − q) < 0 with p < q gives p < x < q, while (x − p)(x − q) > 0 gives x < p or x > q."
+    },
+    {
+      "type": "method",
+      "title": "Symmetric expressions of the roots",
+      "steps": [
+        "Write α + β = −b/a and αβ = c/a.",
+        "Rewrite the required expression using these sums, for example α² + β² = (α + β)² − 2αβ.",
+        "Substitute the two values.",
+        "Simplify without finding α and β."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Sum and product",
+      "statement": "The roots of 2x² − 3x − 5 = 0 are α and β. Find α + β and αβ, then check by solving.",
+      "steps": [
+        "a = 2, b = −3, c = −5.",
+        "α + β = 3/2 and αβ = −5/2.",
+        "Δ = 9 + 40 = 49, so x = (3 ± 7)/4 = 5/2 or −1.",
+        "Check: 5/2 + (−1) = 3/2 and 5/2 × (−1) = −5/2."
+      ],
+      "result": "α + β = 3/2 and αβ = −5/2."
+    },
+    {
+      "type": "example",
+      "title": "An inequality",
+      "statement": "Solve x² − x − 6 < 0.",
+      "steps": [
+        "Factorise: (x − 3)(x + 2) < 0.",
+        "The roots are −2 and 3.",
+        "The curve is below the axis between the roots."
+      ],
+      "result": "−2 < x < 3."
+    },
+    {
+      "type": "example",
+      "title": "Equal roots",
+      "statement": "Find k such that x² + kx + 9 = 0 has equal roots.",
+      "steps": [
+        "Equal roots mean Δ = 0.",
+        "k² − 4 × 1 × 9 = 0, so k² = 36.",
+        "k = 6 or k = −6."
+      ],
+      "result": "k = ±6."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the sum of the roots of x² − 5x + 6 = 0?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "−5",
+            "whyWrong": "The sum is −b/a, and b = −5, so the sign flips."
+          },
+          {
+            "id": "b",
+            "label": "6",
+            "whyWrong": "6 is the product."
+          },
+          {
+            "id": "c",
+            "label": "5"
+          }
+        ],
+        "answer": "c",
+        "hint": "−b/a.",
+        "steps": [
+          "−(−5)/1 = 5.",
+          "The roots are 2 and 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: if Δ < 0 the quadratic has no real roots.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Square roots of negatives are not real.",
+        "steps": [
+          "√Δ is not real when Δ < 0: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the discriminant of 3x² − 2x − 1.",
+        "answer": "16",
+        "hint": "b² − 4ac.",
+        "steps": [
+          "4 − 4 × 3 × (−1) = 4 + 12 = 16."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the product of the roots of 2x² − 7x + 3 = 0.",
+        "answer": "1.5",
+        "hint": "c/a.",
+        "steps": [
+          "3/2 = 1.5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The sum of the roots of x² + 4x + 1 = 0 is 4.",
+      "why": "The sum is −b/a. Forgetting the minus sign gives the wrong sign.",
+      "right": "Sum = −4."
+    },
+    {
+      "type": "mistake",
+      "wrong": "(x − 3)(x + 2) < 0 gives x < 3 or x > −2.",
+      "why": "A product is negative when one factor is positive and the other negative, which happens only between the roots.",
+      "right": "−2 < x < 3."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "α and β are the roots of x² − 4x + 1 = 0. Find α² + β².",
+        "answer": "14",
+        "hint": "(α + β)² − 2αβ.",
+        "steps": [
+          "α + β = 4 and αβ = 1.",
+          "16 − 2 = 14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "2x² + kx + 8 = 0 has equal roots and k > 0. Find k.",
+        "answer": "8",
+        "hint": "Δ = 0.",
+        "steps": [
+          "k² − 64 = 0.",
+          "k = 8 (taking k > 0)."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how the discriminant tells you how many times a parabola meets the x-axis.",
+      "model": "The roots are the x-values where y = 0. The quadratic formula contains √Δ. If Δ is positive there are two different values, so the curve crosses the axis twice. If Δ is zero both roots are the same, so the curve just touches the axis. If Δ is negative the root does not exist among real numbers, so the curve never reaches the axis.",
+      "checklist": [
+        "Links roots to meeting the axis",
+        "Describes the three cases of Δ",
+        "Uses the formula's square root"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A quadratic in disguise",
+      "situation": "The equation x² − 6x + k = 0 has roots α and β.",
+      "tasks": [
+        {
+          "prompt": "(a) Write α + β and αβ.",
+          "answer": "**α + β = 6** and **αβ = k**."
+        },
+        {
+          "prompt": "(b) Given that α = 2β, find α, β and k.",
+          "answer": "3β = 6 so β = 2, α = 4, and k = αβ = **8**."
+        },
+        {
+          "prompt": "(c) Find the set of values of k for which the equation has real roots.",
+          "answer": "Δ = 36 − 4k ≥ 0, so **k ≤ 9**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sum of roots = −b/a; product = c/a.",
+        "Equation from roots: x² − (sum)x + product = 0.",
+        "Δ = b² − 4ac: positive two roots, zero equal roots, negative none.",
+        "α² + β² = (α + β)² − 2αβ.",
+        "For a > 0, the quadratic is negative between its roots.",
+        "Check each answer by substituting back."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Discriminant",
+          "back": "b² − 4ac"
+        },
+        {
+          "front": "Sum of roots",
+          "back": "−b/a"
+        },
+        {
+          "front": "Product of roots",
+          "back": "c/a"
+        },
+        {
+          "front": "Equal roots condition",
+          "back": "Δ = 0"
+        },
+        {
+          "front": "α² + β² in terms of sum and product",
+          "back": "(α + β)² − 2αβ"
+        },
+        {
+          "front": "Equation with roots 2 and 3",
+          "back": "x² − 5x + 6 = 0"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the sum of the roots of 2x² − 7x + 3 = 0.",
+          "answer": "3.5",
+          "hint": "−b/a.",
+          "steps": [
+            "−(−7)/2 = 3.5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "x² + 2x + 5 = 0 has",
+          "choices": [
+            {
+              "id": "a",
+              "label": "no real roots"
+            },
+            {
+              "id": "b",
+              "label": "two distinct real roots",
+              "whyWrong": "Δ = 4 − 20 < 0."
+            },
+            {
+              "id": "c",
+              "label": "equal roots",
+              "whyWrong": "Δ is not zero."
+            }
+          ],
+          "answer": "a",
+          "hint": "Compute Δ.",
+          "steps": [
+            "Δ = 4 − 20 = −16 < 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Roots 2 and −5. Find the coefficient of x in x² + bx + c = 0 with these roots.",
+          "answer": "3",
+          "hint": "x² − (sum)x + product.",
+          "steps": [
+            "Sum = −3, so −(sum) = 3.",
+            "The equation is x² + 3x − 10 = 0."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "How many integers satisfy x² − x − 6 < 0?",
+          "answer": "4",
+          "hint": "−2 < x < 3.",
+          "steps": [
+            "The integers are −1, 0, 1, 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "The roots of x² − 5x + 3 = 0 are α and β. Find α² + β².",
+          "answer": "19",
+          "hint": "25 − 2 × 3.",
+          "steps": [
+            "α + β = 5 and αβ = 3.",
+            "25 − 6 = 19."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "slug": "bepc-sci-codage-binaire-information",
+  "locale": "fr",
+  "topicCode": "FS.INFO.CODAGE",
+  "title": "Le codage de l'information : le binaire",
+  "subject": "INFO",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Informatique (reconstitué, à vérifier)",
+  "order": 26,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Expliquer pourquoi l'ordinateur utilise le binaire",
+    "Convertir un nombre binaire en décimal et inversement",
+    "Calculer le nombre de valeurs codées sur n bits"
+  ],
+  "competences": [
+    "Utiliser les puissances de 2",
+    "Passer du binaire au décimal en justifiant"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.INFO.3"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un ordinateur ne comprend ni les lettres, ni les images, ni la musique : il ne connaît que deux états, **courant qui passe** ou **courant qui ne passe pas**. Pourtant il affiche des photos et des messages. Tout est codé avec seulement deux chiffres : **0 et 1**."
+    },
+    {
+      "type": "definition",
+      "term": "Bit et octet",
+      "md": "Un **bit** (binary digit) est un chiffre binaire : **0 ou 1**. Un **octet** est un groupe de **8 bits**. Sur n bits, on peut coder **2ⁿ valeurs** différentes."
+    },
+    {
+      "type": "definition",
+      "term": "Système binaire",
+      "md": "Le **système binaire** est un système de numération en **base 2**. Chaque position a un poids qui est une **puissance de 2** : 1, 2, 4, 8, 16, 32, 64, 128… en partant de la droite."
+    },
+    {
+      "type": "formula",
+      "label": "Nombre de valeurs sur n bits",
+      "expr": "2ⁿ valeurs",
+      "md": "1 bit : 2 valeurs ; 2 bits : 4 ; 3 bits : 8 ; 8 bits (un octet) : 256 valeurs (de 0 à 255)."
+    },
+    {
+      "type": "explain",
+      "title": "Du binaire au décimal",
+      "md": "On additionne les poids des positions où il y a un **1**.\n\nExemple : **1011** = 1×8 + 0×4 + 1×2 + 1×1 = 8 + 2 + 1 = **11**.\n\nTableau des poids : 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1.",
+      "simpler": "On additionne les poids des 1."
+    },
+    {
+      "type": "explain",
+      "title": "Du décimal au binaire",
+      "md": "On divise successivement par 2 et on note les **restes**. On lit les restes **de bas en haut**.\n\nExemple : 25 → 25/2 = 12 reste **1** ; 12/2 = 6 reste **0** ; 6/2 = 3 reste **0** ; 3/2 = 1 reste **1** ; 1/2 = 0 reste **1**. En lisant de bas en haut : **11001**.\n\nContrôle : 16 + 8 + 1 = 25.",
+      "more": "Les lettres sont codées par des nombres (code ASCII) : A = 65, B = 66. Une image est codée par les valeurs de ses pixels."
+    },
+    {
+      "type": "method",
+      "title": "Convertir",
+      "steps": [
+        "Binaire → décimal : écrire les poids sous chaque chiffre, additionner ceux où il y a 1.",
+        "Décimal → binaire : diviser par 2 jusqu'à 0, noter les restes.",
+        "Lire les restes de bas en haut.",
+        "Vérifier en reconvertissant."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Binaire vers décimal",
+      "statement": "Convertis 1101 en décimal.",
+      "steps": [
+        "1×8 + 1×4 + 0×2 + 1×1.",
+        "8 + 4 + 1 = 13."
+      ],
+      "result": "1101₂ = 13."
+    },
+    {
+      "type": "example",
+      "title": "Décimal vers binaire",
+      "statement": "Convertis 22 en binaire.",
+      "steps": [
+        "22/2 = 11 reste 0 ; 11/2 = 5 reste 1 ; 5/2 = 2 reste 1 ; 2/2 = 1 reste 0 ; 1/2 = 0 reste 1.",
+        "Restes de bas en haut : 10110.",
+        "Contrôle : 16 + 4 + 2 = 22."
+      ],
+      "result": "22 = 10110₂."
+    },
+    {
+      "type": "example",
+      "title": "Combien de bits ?",
+      "statement": "Combien de bits faut-il pour coder 100 couleurs différentes ?",
+      "steps": [
+        "2⁶ = 64 < 100 ; 2⁷ = 128 ≥ 100."
+      ],
+      "result": "7 bits.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lire les restes de haut en bas.",
+      "why": "L'ordre est inversé : le premier reste est le chiffre de poids le plus faible.",
+      "right": "Lire de bas en haut."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire qu'un octet vaut 10 bits.",
+      "why": "Un octet compte 8 bits.",
+      "right": "1 octet = 8 bits, soit 256 valeurs."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi les ordinateurs utilisent le binaire.",
+      "model": "Un ordinateur est fait de composants électroniques qui n'ont que deux états fiables, allumé ou éteint. On les note 1 et 0. Toute information (nombres, lettres, images, sons) est codée par des suites de 0 et de 1, groupées en octets de 8 bits.",
+      "checklist": [
+        "Deux états",
+        "0 et 1",
+        "Bit et octet"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Les couleurs d'un logiciel de dessin",
+      "situation": "Un logiciel de dessin utilise **5 bits** pour coder chaque couleur. Un pixel de l'image est stocké sur **1 octet**.",
+      "tasks": [
+        {
+          "prompt": "Combien de couleurs peut-on coder avec 5 bits ?",
+          "points": 2,
+          "answer": "2⁵ = **32 couleurs**."
+        },
+        {
+          "prompt": "Combien de valeurs différentes un octet peut-il coder ?",
+          "points": 2,
+          "answer": "2⁸ = **256**."
+        },
+        {
+          "prompt": "Écris 13 en binaire.",
+          "points": 2,
+          "hint": "Divisions par 2.",
+          "answer": "**1101** (8 + 4 + 1)."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelles valeurs peut prendre un bit ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "0 ou 1"
+          },
+          {
+            "id": "b",
+            "label": "0 à 9"
+          },
+          {
+            "id": "c",
+            "label": "1 à 8"
+          }
+        ],
+        "answer": "a",
+        "hint": "Binaire.",
+        "steps": [
+          "0 ou 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convertis 1011 (binaire) en décimal.",
+        "answer": "11",
+        "hint": "8 + 2 + 1.",
+        "steps": [
+          "8 + 0 + 2 + 1 = 11."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convertis 25 en binaire.",
+        "answer": "11001",
+        "hint": "Divisions par 2.",
+        "steps": [
+          "25 → 11001."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien de bits faut-il au minimum pour coder 100 valeurs différentes ?",
+        "answer": "7",
+        "hint": "Cherche 2ⁿ ≥ 100.",
+        "steps": [
+          "2⁷ = 128 ≥ 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un octet est composé de 8 bits.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Octet.",
+        "steps": [
+          "1 octet = 8 bits."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un bit vaut 0 ou 1 ; un octet = 8 bits.",
+        "Sur n bits : 2ⁿ valeurs.",
+        "Binaire → décimal : additionner les poids (puissances de 2) des 1.",
+        "Décimal → binaire : divisions par 2, restes lus de bas en haut.",
+        "Texte, images et sons sont codés par des nombres."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Qu'est-ce qu'un bit ?",
+          "back": "Un chiffre binaire : 0 ou 1."
+        },
+        {
+          "front": "Combien de bits dans un octet ?",
+          "back": "8 bits."
+        },
+        {
+          "front": "Valeurs sur 8 bits ?",
+          "back": "256 (de 0 à 255)."
+        },
+        {
+          "front": "Poids des positions ?",
+          "back": "1, 2, 4, 8, 16, 32, 64, 128…"
+        },
+        {
+          "front": "Décimal → binaire ?",
+          "back": "Divisions par 2, restes lus de bas en haut."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le système binaire est en base :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2"
+            },
+            {
+              "id": "b",
+              "label": "10"
+            },
+            {
+              "id": "c",
+              "label": "8"
+            }
+          ],
+          "answer": "a",
+          "hint": "Deux chiffres.",
+          "steps": [
+            "Base 2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "1101 (binaire) vaut en décimal ?",
+          "answer": "13",
+          "hint": "8 + 4 + 1.",
+          "steps": [
+            "13."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Combien de valeurs sur 3 bits ?",
+          "answer": "8",
+          "hint": "2³.",
+          "steps": [
+            "8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les chiffres du binaire.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0"
+            },
+            {
+              "id": "b",
+              "label": "1"
+            },
+            {
+              "id": "c",
+              "label": "2"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Deux chiffres.",
+          "steps": [
+            "Seuls 0 et 1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : 10110 (binaire) vaut 22.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "16 + 4 + 2.",
+          "steps": [
+            "22."
+          ]
+        }
+      ]
+    }
+  ]
+}

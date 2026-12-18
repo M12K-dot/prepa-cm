@@ -1,0 +1,421 @@
+{
+  "slug": "gce-a-fmath-polar-coordinates-conics",
+  "locale": "en",
+  "topicCode": "GA.MATH.FM_POLAR_CONICS",
+  "title": "Polar coordinates and conic sections",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Further Mathematics: Pure",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Convert between polar and Cartesian coordinates",
+    "Sketch polar curves and find areas with ½∫r² dθ",
+    "Use the standard equations of the parabola, ellipse and hyperbola"
+  ],
+  "competences": [
+    "Find foci, directrices, eccentricity and asymptotes",
+    "Choose correct limits for an area"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.FM.PUR.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Satellite dishes are paraboloids and planets move on ellipses. Polar coordinates describe curves such as spirals and cardioids simply, and conics describe the shapes of orbits and mirrors."
+    },
+    {
+      "type": "explain",
+      "title": "Polar coordinates",
+      "md": "A point is given by (r, θ): the distance r from the origin and the angle θ from the positive x-axis. Conversion: x = r cos θ, y = r sin θ, r² = x² + y², tan θ = y/x (check the quadrant). The area enclosed by the curve r = f(θ) between θ = α and θ = β is A = ½ ∫ r² dθ. Examples: r = a is a circle; r = a(1 + cos θ) is a cardioid.",
+      "simpler": "Distance and angle instead of x and y."
+    },
+    {
+      "type": "explain",
+      "title": "Conics",
+      "md": "Parabola y² = 4ax: focus (a, 0), directrix x = −a, e = 1. Ellipse x²/a² + y²/b² = 1 (a > b): e = c/a with c² = a² − b², foci (±ae, 0), directrices x = ±a/e. Hyperbola x²/a² − y²/b² = 1: b² = a²(e² − 1), foci (±ae, 0), asymptotes y = ±(b/a)x. Every conic is the locus of a point whose distance from the focus equals e times its distance from the directrix. In polar form with the focus at the pole: r = l/(1 + e cos θ).",
+      "simpler": "Eccentricity e: 0 < e < 1 ellipse, e = 1 parabola, e > 1 hyperbola."
+    },
+    {
+      "type": "definition",
+      "term": "Eccentricity",
+      "md": "The constant ratio e = PF/PM of the distance from a point on the conic to the focus and to the directrix."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Area in polar form",
+      "md": "A = ½ ∫ from α to β of r² dθ."
+    },
+    {
+      "type": "formula",
+      "label": "Conversion",
+      "expr": "x = r cos θ, y = r sin θ, r² = x² + y²"
+    },
+    {
+      "type": "formula",
+      "label": "Area",
+      "expr": "A = ½ ∫ r² dθ"
+    },
+    {
+      "type": "formula",
+      "label": "Parabola",
+      "expr": "y² = 4ax, focus (a, 0), directrix x = −a"
+    },
+    {
+      "type": "formula",
+      "label": "Ellipse",
+      "expr": "x²/a² + y²/b² = 1, b² = a²(1 − e²)"
+    },
+    {
+      "type": "formula",
+      "label": "Hyperbola",
+      "expr": "x²/a² − y²/b² = 1, b² = a²(e² − 1)"
+    },
+    {
+      "type": "method",
+      "title": "Polar and conic problems",
+      "steps": [
+        "For conversions use x = r cos θ, y = r sin θ.",
+        "For area, find the limits where the curve starts and ends, then integrate ½ r².",
+        "For a conic, compare with the standard form to read a and b.",
+        "Find e from the relevant relation, then the foci and directrices."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Conversion",
+      "statement": "Convert (r, θ) = (4, π/3) to Cartesian coordinates.",
+      "steps": [
+        "x = 4 cos 60° = 2.",
+        "y = 4 sin 60° = 2√3 ≈ 3.46."
+      ],
+      "result": "(2, 3.46)"
+    },
+    {
+      "type": "example",
+      "title": "Cardioid area",
+      "statement": "Find the area of r = 2(1 + cos θ) for 0 ≤ θ ≤ 2π.",
+      "steps": [
+        "A = ½ ∫ 4(1 + cos θ)² dθ = 2 ∫ (1 + 2 cos θ + cos²θ) dθ.",
+        "Over 0 to 2π: 2(2π + 0 + π) = 6π."
+      ],
+      "result": "6π ≈ 18.85"
+    },
+    {
+      "type": "example",
+      "title": "Ellipse",
+      "statement": "For x²/25 + y²/9 = 1 find e and the foci.",
+      "steps": [
+        "a² = 25, b² = 9, c² = 16, c = 4.",
+        "e = 4/5; foci (±4, 0)."
+      ],
+      "result": "e = 0.8; foci (±4, 0)"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In polar coordinates, x equals:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "r cos θ"
+          },
+          {
+            "id": "b",
+            "label": "r sin θ",
+            "whyWrong": "That is y."
+          },
+          {
+            "id": "c",
+            "label": "r tan θ",
+            "whyWrong": "No."
+          }
+        ],
+        "answer": "a",
+        "hint": "Adjacent side.",
+        "steps": [
+          "r cos θ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a conic with eccentricity 1 is a parabola.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "PF = PM.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the focal distance a for the parabola y² = 12x.",
+        "answer": "3",
+        "hint": "4a = 12.",
+        "steps": [
+          "a = 3, focus (3, 0)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find r for the Cartesian point (3, 4).",
+        "answer": "5",
+        "hint": "√(9+16).",
+        "steps": [
+          "5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the eccentricity of x²/9 − y²/16 = 1 to 2 decimal places.",
+        "tolerance": 0.005,
+        "answer": "1.67",
+        "hint": "b² = a²(e² − 1).",
+        "steps": [
+          "16 = 9(e² − 1), e² = 25/9, e = 5/3 = 1.67."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the area enclosed by r = θ for 0 ≤ θ ≤ π, to 2 decimal places (A = ½ ∫ θ² dθ = π³/6).",
+        "tolerance": 0.005,
+        "answer": "5.17",
+        "hint": "½ × π³/3.",
+        "steps": [
+          "π³ = 31.006, so A = 5.168."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the wrong limits for the area, for example integrating a cardioid from 0 to π and calling it the full area.",
+      "why": "The curve is traced fully only from 0 to 2π, so 0 to π gives half the area.",
+      "right": "Check the range that traces the curve once, or use symmetry carefully."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how eccentricity classifies the conics.",
+      "model": "Eccentricity is the ratio of the distance to the focus over the distance to the directrix. If e < 1 the conic is an ellipse, if e = 1 a parabola and if e > 1 a hyperbola.",
+      "checklist": [
+        "I defined eccentricity",
+        "I stated the three cases",
+        "I linked each case to a conic"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A satellite dish",
+      "situation": "A dish cross-section is the parabola y² = 8x (units in metres).",
+      "tasks": [
+        {
+          "prompt": "Find the focus and directrix.",
+          "points": 2,
+          "hint": "Compare with y² = 4ax.",
+          "answer": "4a = 8, so a = 2: focus (2, 0), directrix x = −2."
+        },
+        {
+          "prompt": "Find the width of the dish at x = 2 (the latus rectum).",
+          "points": 2,
+          "hint": "Substitute x = 2.",
+          "answer": "y² = 16, so y = ±4 and the width is 8 m."
+        },
+        {
+          "prompt": "Describe the position of the receiver.",
+          "points": 1,
+          "hint": "Parallel rays meet there.",
+          "answer": "At the focus, 2 m from the vertex along the axis."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "x in polar",
+          "back": "r cos θ"
+        },
+        {
+          "front": "Polar area",
+          "back": "½ ∫ r² dθ"
+        },
+        {
+          "front": "Ellipse e",
+          "back": "c/a, c² = a² − b²"
+        },
+        {
+          "front": "Hyperbola asymptotes",
+          "back": "y = ±(b/a)x"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "x = r cos θ, y = r sin θ.",
+        "Area = ½ ∫ r² dθ over the correct limits.",
+        "e < 1 ellipse, e = 1 parabola, e > 1 hyperbola.",
+        "Foci, directrices and asymptotes come from a, b and e."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The polar equation r = 3 represents:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a circle of radius 3"
+            },
+            {
+              "id": "b",
+              "label": "a straight line",
+              "whyWrong": "No."
+            },
+            {
+              "id": "c",
+              "label": "a spiral",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Constant distance.",
+          "steps": [
+            "A circle."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the area of r = 2 (full circle) with A = ½ ∫ r² dθ over 0 to 2π, to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "12.57",
+          "hint": "4π.",
+          "steps": [
+            "½ × 4 × 2π = 4π = 12.57."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: an ellipse always has eccentricity greater than 1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "It is between 0 and 1.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the eccentricity of x²/4 + y² = 1 to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "0.87",
+          "hint": "c² = 4 − 1 = 3.",
+          "steps": [
+            "e = √3/2 = 0.866."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The asymptotes of x²/4 − y²/9 = 1 are:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "y = ±(3/2)x"
+            },
+            {
+              "id": "b",
+              "label": "y = ±(2/3)x",
+              "whyWrong": "Inverted."
+            },
+            {
+              "id": "c",
+              "label": "y = ±x",
+              "whyWrong": "Not equal."
+            }
+          ],
+          "answer": "a",
+          "hint": "b/a.",
+          "steps": [
+            "±3x/2."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "slug": "lower6-math-differentiation-rules",
+  "locale": "en",
+  "topicCode": "PG.AMATH.DIFF",
+  "title": "Differentiation: product, quotient and chain rules",
+  "subject": "MATH",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Differentiation",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Differentiate xⁿ, eˣ, ln x, sin x and cos x and combinations of them",
+    "Apply the product, quotient and chain rules correctly",
+    "Use derivatives to find a gradient or a rate of change at a given point"
+  ],
+  "competences": [
+    "Recognise the structure of an expression (product, quotient, composite) before differentiating",
+    "Simplify a derivative by factorising common terms"
+  ],
+  "prerequisites": [
+    "GA.MATH.LOG_EXP"
+  ],
+  "syllabusRefs": [
+    "L6.MATH.CAL.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level",
+    "lower6-scribd-pure-maths-mechanics"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "An oil spill spreads on the Wouri estuary near Douala. Its radius grows with time, and its area depends on its radius. How fast is the **area** growing at a given moment? To answer, you must differentiate a function *inside* another function.\n\nIn Form 5 you differentiated simple polynomials. In Lower Sixth you learn the three rules that let you differentiate almost anything: the **product rule**, the **quotient rule** and the **chain rule**."
+    },
+    {
+      "type": "explain",
+      "title": "Standard derivatives",
+      "md": "The derivative dy/dx gives the gradient of the curve y = f(x) at each point. You must know these results by heart (x in radians for sin and cos):\n\n- d/dx (xⁿ) = n xⁿ⁻¹ for any real n\n- d/dx (eˣ) = eˣ\n- d/dx (ln x) = 1/x, for x > 0\n- d/dx (sin x) = cos x\n- d/dx (cos x) = −sin x\n\nA constant factor stays: d/dx (k f(x)) = k f'(x), and a sum is differentiated term by term.",
+      "simpler": "Think of these five results as your alphabet. Every harder derivative is a word built from them with the three rules of this lesson.",
+      "more": "The result for sin x is only true when x is measured in radians. In degrees, d/dx (sin x°) = (π/180) cos x°, which is why calculus always uses radians."
+    },
+    {
+      "type": "lab",
+      "title": "Tangent to y = x² at x = a",
+      "caption": "The gradient of the tangent is the derivative 2a. Move a and watch the tangent turn.",
+      "params": [
+        {
+          "name": "a",
+          "label": "point a",
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": -4,
+        "xMax": 4,
+        "yMin": -2,
+        "yMax": 10,
+        "curves": [
+          {
+            "expr": "x^2",
+            "label": "y = x²"
+          },
+          {
+            "expr": "2*a*(x-a)+a^2",
+            "label": "tangent"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Gradient dy/dx = 2a",
+          "expr": "2*a",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Composite function",
+      "md": "A function of the form y = f(g(x)) is a **composite function**: an inner function u = g(x) is fed into an outer function y = f(u). Example: y = (3x² + 1)⁵ has inner u = 3x² + 1 and outer y = u⁵."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "The three rules",
+      "md": "Let u and v be differentiable functions of x.\n\n- **Product rule**: d/dx (uv) = u'v + uv'\n- **Quotient rule**: d/dx (u/v) = (u'v − uv') / v², where v ≠ 0\n- **Chain rule**: if y = f(u) and u = g(x), then dy/dx = (dy/du) × (du/dx)"
+    },
+    {
+      "type": "formula",
+      "label": "Chain rule, useful special cases",
+      "expr": "d/dx [g(x)]ⁿ = n g'(x) [g(x)]ⁿ⁻¹ ;  d/dx e^g(x) = g'(x) e^g(x) ;  d/dx ln g(x) = g'(x) / g(x)"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 120'><rect x='10' y='40' width='60' height='36' rx='6' fill='#e0f2fe' stroke='#0369a1'/><text x='40' y='63' font-size='14' text-anchor='middle' fill='#0f172a'>x</text><rect x='130' y='40' width='60' height='36' rx='6' fill='#dcfce7' stroke='#047857'/><text x='160' y='63' font-size='14' text-anchor='middle' fill='#0f172a'>u = g(x)</text><rect x='250' y='40' width='60' height='36' rx='6' fill='#fef3c7' stroke='#b45309'/><text x='280' y='63' font-size='14' text-anchor='middle' fill='#0f172a'>y = f(u)</text><line x1='70' y1='58' x2='128' y2='58' stroke='#475569' stroke-width='2'/><line x1='190' y1='58' x2='248' y2='58' stroke='#475569' stroke-width='2'/><text x='99' y='30' font-size='12' text-anchor='middle' fill='#047857'>du/dx</text><text x='219' y='30' font-size='12' text-anchor='middle' fill='#b45309'>dy/du</text><text x='160' y='105' font-size='13' text-anchor='middle' fill='#0f172a'>dy/dx = dy/du × du/dx</text></svg>",
+      "alt": "Three boxes in a row: x, then u = g(x), then y = f(u). The first arrow is labelled du/dx, the second dy/du. Below: dy/dx = dy/du × du/dx.",
+      "caption": "The chain rule multiplies the rates of change along the chain."
+    },
+    {
+      "type": "explain",
+      "title": "Choosing the right rule",
+      "md": "Before differentiating, look at the **last operation** you would do if you computed the value of the expression with a calculator:\n\n- last operation is a multiplication of two functions of x → product rule;\n- last operation is a division by a function of x → quotient rule;\n- last operation is applying a function (power, exp, ln, sin…) to an expression in x → chain rule.\n\nMany expressions need two rules. For y = x² e³ˣ, the product rule is used first, and the chain rule is used inside it to differentiate e³ˣ.",
+      "simpler": "Ask: what is the outside layer of the expression? Deal with the outside first, then the inside.",
+      "more": "A quotient u/v can also be written u × v⁻¹ and differentiated with the product and chain rules. Both methods give the same answer; the quotient rule is just faster."
+    },
+    {
+      "type": "proof",
+      "title": "Why the quotient rule follows from the other two",
+      "md": "Write y = u × v⁻¹. By the chain rule, d/dx (v⁻¹) = −v' v⁻². By the product rule, y' = u' v⁻¹ + u × (−v' v⁻²) = u'/v − uv'/v² = (u'v − uv') / v²."
+    },
+    {
+      "type": "method",
+      "title": "Differentiating a complicated expression",
+      "steps": [
+        "Identify the outside structure: product, quotient or composite.",
+        "Name the parts: write u = …, v = … (or the inner function g(x)).",
+        "Differentiate each part separately, using the chain rule where needed.",
+        "Substitute into the rule.",
+        "Simplify, usually by taking out common factors."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Product rule",
+      "statement": "Differentiate y = (2x + 1)(x² − 3).",
+      "steps": [
+        "u = 2x + 1, so u' = 2 ; v = x² − 3, so v' = 2x.",
+        "dy/dx = u'v + uv' = 2(x² − 3) + (2x + 1)(2x).",
+        "= 2x² − 6 + 4x² + 2x."
+      ],
+      "result": "dy/dx = 6x² + 2x − 6."
+    },
+    {
+      "type": "example",
+      "title": "Chain rule with a power",
+      "statement": "Differentiate y = (3x² + 1)⁵.",
+      "steps": [
+        "Inner function u = 3x² + 1, du/dx = 6x.",
+        "Outer function y = u⁵, dy/du = 5u⁴.",
+        "dy/dx = 5u⁴ × 6x = 30x(3x² + 1)⁴."
+      ],
+      "result": "dy/dx = 30x(3x² + 1)⁴."
+    },
+    {
+      "type": "example",
+      "title": "Quotient rule",
+      "statement": "Differentiate y = x / (x² + 1).",
+      "steps": [
+        "u = x, u' = 1 ; v = x² + 1, v' = 2x.",
+        "dy/dx = [1 × (x² + 1) − x × 2x] / (x² + 1)².",
+        "Numerator: x² + 1 − 2x² = 1 − x²."
+      ],
+      "result": "dy/dx = (1 − x²) / (x² + 1)²."
+    },
+    {
+      "type": "example",
+      "title": "Rate of change: the oil spill",
+      "statement": "The radius of a circular oil spill is r = 2t + 1 metres, t minutes after it is noticed. Find the rate at which its area A = πr² is increasing when t = 2.",
+      "steps": [
+        "dA/dr = 2πr and dr/dt = 2.",
+        "Chain rule: dA/dt = dA/dr × dr/dt = 2πr × 2 = 4πr.",
+        "At t = 2, r = 2(2) + 1 = 5 m.",
+        "dA/dt = 4π × 5 = 20π ≈ 62.8."
+      ],
+      "result": "The area increases at 20π ≈ 62.8 m² per minute.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "What is the derivative of y = sin(3x)?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "cos(3x)",
+            "whyWrong": "You forgot to multiply by the derivative of the inner function 3x."
+          },
+          {
+            "id": "b",
+            "label": "3cos(3x)"
+          },
+          {
+            "id": "c",
+            "label": "−3cos(3x)",
+            "whyWrong": "The derivative of sin is cos, with no minus sign."
+          }
+        ],
+        "answer": "b",
+        "hint": "Inner function u = 3x, outer function sin u.",
+        "steps": [
+          "dy/du = cos u and du/dx = 3.",
+          "dy/dx = 3cos(3x)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the derivative of a product uv is u'v'.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Test with u = v = x.",
+        "steps": [
+          "With u = v = x, uv = x², whose derivative is 2x.",
+          "But u'v' = 1 × 1 = 1 ≠ 2x. The correct rule is u'v + uv'."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f(x) = (x² + 1)³. Calculate f'(1).",
+        "answer": "24",
+        "hint": "Chain rule: n g'(x) [g(x)]ⁿ⁻¹ with g(x) = x² + 1.",
+        "steps": [
+          "f'(x) = 3 × 2x × (x² + 1)² = 6x(x² + 1)².",
+          "f'(1) = 6 × 1 × 2² = 24."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "For y = (2x − 1) / (x + 2), the derivative simplifies to dy/dx = [1] / (x + 2)².",
+        "answer": "[\"5\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "5"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Quotient rule with u = 2x − 1 and v = x + 2.",
+        "steps": [
+          "u' = 2, v' = 1.",
+          "Numerator: 2(x + 2) − (2x − 1)(1) = 2x + 4 − 2x + 1 = 5.",
+          "dy/dx = 5 / (x + 2)²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "g(x) = x² ln x for x > 0. Calculate g'(e), correct to 3 decimal places.",
+        "answer": "8.155",
+        "tolerance": 0.001,
+        "hint": "Product rule, with d/dx (ln x) = 1/x.",
+        "steps": [
+          "g'(x) = 2x ln x + x² × (1/x) = 2x ln x + x.",
+          "g'(e) = 2e × 1 + e = 3e.",
+          "3e ≈ 3 × 2.71828 = 8.155."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the gradient of the curve y = ln(x² + 3) at the point where x = 1.",
+        "answer": "0.5",
+        "hint": "d/dx ln g(x) = g'(x) / g(x).",
+        "steps": [
+          "dy/dx = 2x / (x² + 3).",
+          "At x = 1: 2 / 4 = 0.5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "d/dx (3x² + 1)⁵ = 5(3x² + 1)⁴",
+      "why": "The inner function 3x² + 1 also changes with x. Its derivative 6x must multiply the result: that is the chain rule.",
+      "right": "d/dx (3x² + 1)⁵ = 5 × 6x × (3x² + 1)⁴ = 30x(3x² + 1)⁴"
+    },
+    {
+      "type": "mistake",
+      "wrong": "d/dx (u/v) = (uv' − u'v) / v²",
+      "why": "The order in the numerator matters because of the minus sign. Swapping the terms gives the opposite of the correct derivative.",
+      "right": "d/dx (u/v) = (u'v − uv') / v² : the derivative of the top comes first."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Standard results: (xⁿ)' = nxⁿ⁻¹, (eˣ)' = eˣ, (ln x)' = 1/x, (sin x)' = cos x, (cos x)' = −sin x.",
+        "Product rule: (uv)' = u'v + uv'.",
+        "Quotient rule: (u/v)' = (u'v − uv') / v².",
+        "Chain rule: dy/dx = dy/du × du/dx; never forget the derivative of the inner function.",
+        "Identify the outside structure first, then differentiate the parts."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Product rule",
+          "back": "d/dx (uv) = u'v + uv'"
+        },
+        {
+          "front": "Quotient rule",
+          "back": "d/dx (u/v) = (u'v − uv') / v²"
+        },
+        {
+          "front": "Chain rule",
+          "back": "dy/dx = dy/du × du/dx"
+        },
+        {
+          "front": "d/dx e^g(x)",
+          "back": "g'(x) e^g(x)"
+        },
+        {
+          "front": "d/dx ln g(x)",
+          "back": "g'(x) / g(x)"
+        },
+        {
+          "front": "d/dx cos x",
+          "back": "−sin x (x in radians)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f(x) = 4x³ − 2x. Calculate f'(2).",
+          "answer": "46",
+          "hint": "Differentiate term by term.",
+          "steps": [
+            "f'(x) = 12x² − 2.",
+            "f'(2) = 48 − 2 = 46."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "What is the derivative of y = e^(x²)?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "e^(x²)",
+              "whyWrong": "The chain rule requires the factor 2x from the inner function x²."
+            },
+            {
+              "id": "b",
+              "label": "2x e^(x²)"
+            },
+            {
+              "id": "c",
+              "label": "x² e^(x² − 1)",
+              "whyWrong": "The power rule does not apply to an exponential."
+            }
+          ],
+          "answer": "b",
+          "hint": "d/dx e^g(x) = g'(x) e^g(x).",
+          "steps": [
+            "g(x) = x², g'(x) = 2x.",
+            "dy/dx = 2x e^(x²)."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "h(x) = x / (x + 1). Calculate h'(1).",
+          "answer": "0.25",
+          "hint": "Quotient rule, then substitute x = 1.",
+          "steps": [
+            "h'(x) = [1 × (x + 1) − x × 1] / (x + 1)² = 1 / (x + 1)².",
+            "h'(1) = 1 / 4 = 0.25."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Match each function with its derivative.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "sin(2x)"
+              },
+              {
+                "id": "2",
+                "label": "ln(5x)"
+              },
+              {
+                "id": "3",
+                "label": "e^(−x)"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "−e^(−x)"
+              },
+              {
+                "id": "b",
+                "label": "2cos(2x)"
+              },
+              {
+                "id": "c",
+                "label": "1/x"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "For ln(5x), g'(x)/g(x) = 5/(5x).",
+          "steps": [
+            "d/dx sin(2x) = 2cos(2x).",
+            "d/dx ln(5x) = 5/(5x) = 1/x.",
+            "d/dx e^(−x) = −e^(−x)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "The curve y = x² e^(−x) has two points where dy/dx = 0. One is at x = 0. Give the x-coordinate of the other.",
+          "answer": "2",
+          "hint": "Product rule, then factorise by x e^(−x).",
+          "steps": [
+            "dy/dx = 2x e^(−x) − x² e^(−x) = x e^(−x)(2 − x).",
+            "e^(−x) is never 0, so x = 0 or x = 2.",
+            "The other point is at x = 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

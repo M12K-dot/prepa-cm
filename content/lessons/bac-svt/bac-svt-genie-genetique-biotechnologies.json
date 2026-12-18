@@ -1,0 +1,417 @@
+{
+  "slug": "bac-svt-genie-genetique-biotechnologies",
+  "locale": "fr",
+  "topicCode": "FS.SVT.GENIE_GEN",
+  "title": "Génie génétique et biotechnologies",
+  "subject": "SVT",
+  "exams": [
+    "BAC_D"
+  ],
+  "level": "Terminale",
+  "series": [
+    "D"
+  ],
+  "chapter": "Génétique et applications",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire les étapes de fabrication d'un ADN recombinant",
+    "Expliquer la PCR et l'électrophorèse",
+    "Discuter les applications et enjeux des OGM"
+  ],
+  "competences": [
+    "Interpréter un document sur un transfert de gène ou un gel d'électrophorèse"
+  ],
+  "prerequisites": [
+    "SVT.GENETIQUE"
+  ],
+  "syllabusRefs": [
+    "BAC-SVT.TLE.GENIE_GEN"
+  ],
+  "sources": [
+    "bac-svt-dres-sud-bac-d-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'insuline dont les diabétiques ont besoin n'est plus extraite du pancréas de porcs : elle est fabriquée par des **bactéries** à qui on a transféré le gène humain. Cette transformation du vivant s'appelle le **génie génétique**."
+    },
+    {
+      "type": "definition",
+      "term": "Génie génétique",
+      "md": "Ensemble de techniques qui permettent d'**isoler, modifier et transférer des gènes** d'un organisme à un autre. Un organisme qui reçoit un gène étranger est un **organisme génétiquement modifié (OGM)** ; le gène transféré s'appelle un **transgène**."
+    },
+    {
+      "type": "explain",
+      "title": "Outils du généticien",
+      "md": "- **Enzymes de restriction** : coupent l'ADN à des séquences précises (EcoRI reconnaît GAATTC et coupe entre G et A), en laissant souvent des « bouts collants ».\n- **ADN ligase** : recolle des fragments d'ADN.\n- **Vecteur** : molécule qui transporte le gène, par exemple un **plasmide** bactérien.\n- **Gène de résistance** à un antibiotique : permet de sélectionner les bactéries transformées.",
+      "simpler": "Les enzymes de restriction sont des ciseaux, la ligase la colle, le plasmide un camion.",
+      "more": "Une même enzyme de restriction doit couper le plasmide et l'ADN contenant le gène pour que les bouts collants s'apparient."
+    },
+    {
+      "type": "explain",
+      "title": "Fabriquer un ADN recombinant",
+      "md": "1. Isoler le gène d'intérêt (par exemple le gène de l'insuline humaine).\n2. Couper l'ADN donneur et le plasmide avec la **même enzyme de restriction**.\n3. Mélanger : les extrémités complémentaires s'apparient ; la **ligase** soude les fragments.\n4. Introduire le plasmide recombinant dans une bactérie (**transformation**).\n5. Cultiver sur un milieu avec antibiotique : seules les bactéries transformées survivent.\n6. La bactérie exprime le gène et fabrique la protéine.",
+      "simpler": "On colle le gène voulu dans un plasmide, on le met dans la bactérie, et la bactérie travaille comme une usine."
+    },
+    {
+      "type": "formula",
+      "label": "Amplification par PCR",
+      "expr": "nombre de copies après n cycles = 2ⁿ × (nombre initial de molécules)",
+      "md": "Chaque cycle comporte : dénaturation (≈ 94 °C), hybridation des amorces (≈ 55 °C), élongation par l'ADN polymérase (≈ 72 °C)."
+    },
+    {
+      "type": "explain",
+      "title": "Électrophorèse sur gel",
+      "md": "Les fragments d'ADN, chargés **négativement**, migrent dans un champ électrique vers le pôle **+**. Les **petits** fragments migrent plus loin que les grands. On compare avec un marqueur de tailles.",
+      "simpler": "Comme une course dans la boue : les petits coureurs avancent plus vite.",
+      "more": "Utilisée pour l'empreinte génétique, le diagnostic de maladies et la paternité."
+    },
+    {
+      "type": "method",
+      "title": "Interpréter un transfert de gène",
+      "steps": [
+        "Identifier le gène d'intérêt, le vecteur et l'enzyme utilisée.",
+        "Vérifier que la même enzyme a coupé donneur et vecteur.",
+        "Suivre la sélection par antibiotique.",
+        "Conclure sur le caractère exprimé (protéine produite).",
+        "Discuter bénéfices et risques."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "PCR",
+      "statement": "Une solution contient 1 molécule d'ADN cible. Combien de copies après 10 cycles de PCR ?",
+      "steps": [
+        "Chaque cycle double le nombre de molécules.",
+        "2¹⁰ = 1024."
+      ],
+      "result": "1 024 copies."
+    },
+    {
+      "type": "example",
+      "title": "Insuline recombinante",
+      "statement": "Explique en trois étapes comment obtenir de l'insuline humaine avec des bactéries.",
+      "steps": [
+        "Le gène de l'insuline est isolé puis inséré dans un plasmide avec enzyme de restriction et ligase.",
+        "Le plasmide est introduit dans E. coli ; les bactéries transformées sont sélectionnées avec un antibiotique.",
+        "Les bactéries multiplient le plasmide et fabriquent l'insuline, récoltée et purifiée."
+      ],
+      "result": "Les bactéries transformées deviennent des usines à insuline humaine."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle enzyme soude deux fragments d'ADN ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "l'ADN ligase"
+          },
+          {
+            "id": "b",
+            "label": "l'enzyme de restriction",
+            "whyWrong": "Elle coupe."
+          },
+          {
+            "id": "c",
+            "label": "l'ADN polymérase",
+            "whyWrong": "Elle synthétise un brin."
+          }
+        ],
+        "answer": "a",
+        "hint": "Colle.",
+        "steps": [
+          "ADN ligase."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre de copies après 5 cycles à partir d'une molécule ?",
+        "answer": "32",
+        "hint": "2ⁿ.",
+        "steps": [
+          "2⁵ = 32."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un plasmide de 4 000 pb coupé par une enzyme en 1 site. Combien de fragments ?",
+        "answer": "1",
+        "hint": "Molécule circulaire.",
+        "steps": [
+          "Un seul fragment linéaire."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un plasmide de 5 000 pb est coupé en deux endroits. Fragments de 1 200 pb et ? pb",
+        "answer": "3800",
+        "hint": "Total − 1200.",
+        "steps": [
+          "3 800."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Lors d'une électrophorèse, le fragment le plus proche du pôle + est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le plus petit"
+          },
+          {
+            "id": "b",
+            "label": "le plus grand",
+            "whyWrong": "Il migre moins."
+          },
+          {
+            "id": "c",
+            "label": "le plus chargé positivement",
+            "whyWrong": "L'ADN est négatif."
+          }
+        ],
+        "answer": "a",
+        "hint": "Taille.",
+        "steps": [
+          "Le plus petit migre le plus."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : une bactérie transformée par un plasmide à gène de résistance survit sur un milieu avec antibiotique.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Sélection.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que toute enzyme de restriction convient",
+      "why": "Les bouts collants doivent être complémentaires.",
+      "right": "Même enzyme pour le gène et le vecteur."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que l'ADN migre vers le pôle −",
+      "why": "L'ADN est chargé négativement.",
+      "right": "Migration vers le pôle +."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique avec tes mots comment une bactérie peut fabriquer une protéine humaine.",
+      "model": "Le code génétique est universel : une bactérie lit les gènes humains comme les siens. On insère le gène humain dans un plasmide, on introduit le plasmide dans la bactérie ; elle copie le gène et fabrique la protéine correspondante.",
+      "checklist": [
+        "Code génétique universel",
+        "Plasmide recombinant",
+        "Sélection des bactéries transformées",
+        "Production de la protéine"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Transgénèse et coton Bt",
+      "situation": "Le coton Bt contient un gène de la bactérie Bacillus thuringiensis qui code une protéine toxique pour les chenilles.",
+      "tasks": [
+        {
+          "prompt": "Quel est le transgène ?",
+          "points": 1,
+          "hint": "Gène transféré.",
+          "answer": "Le gène de la toxine Bt."
+        },
+        {
+          "prompt": "Quel est l'intérêt de cet OGM ?",
+          "points": 2,
+          "hint": "Ravageurs.",
+          "answer": "Il protège la plante des chenilles et réduit les insecticides."
+        },
+        {
+          "prompt": "Citer deux limites ou débats.",
+          "points": 2,
+          "hint": "Risques.",
+          "answer": "Résistance des insectes, effets sur l'environnement, dépendance aux semences, étiquetage."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Génie génétique : isoler, modifier, transférer des gènes.",
+        "Ciseaux : enzymes de restriction ; colle : ligase.",
+        "Plasmide : vecteur ; antibiotique : sélection.",
+        "PCR : 2ⁿ copies après n cycles.",
+        "Électrophorèse : ADN négatif, migre vers + ; petits fragments plus loin.",
+        "OGM : bénéfices et risques à discuter."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Enzyme de restriction",
+          "back": "coupe l'ADN à une séquence précise"
+        },
+        {
+          "front": "ADN ligase",
+          "back": "recolle des fragments"
+        },
+        {
+          "front": "PCR après n cycles",
+          "back": "2ⁿ copies"
+        },
+        {
+          "front": "Migration de l'ADN",
+          "back": "vers le pôle +"
+        },
+        {
+          "front": "OGM",
+          "back": "organisme portant un transgène"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Copies après 8 cycles ?",
+          "answer": "256",
+          "hint": "2⁸.",
+          "steps": [
+            "256."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le rôle du plasmide est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "de transporter le gène"
+            },
+            {
+              "id": "b",
+              "label": "de couper l'ADN",
+              "whyWrong": "Enzyme de restriction."
+            },
+            {
+              "id": "c",
+              "label": "de sélectionner les bactéries",
+              "whyWrong": "Rôle du gène de résistance."
+            }
+          ],
+          "answer": "a",
+          "hint": "Vecteur.",
+          "steps": [
+            "Vecteur."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la température d'élongation de la PCR est voisine de 72 °C.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Cours.",
+          "steps": [
+            "Vrai."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Combien de fragments obtient-on en coupant un ADN linéaire en 3 sites ?",
+          "answer": "4",
+          "hint": "n + 1.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : les petits fragments d'ADN migrent plus lentement.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Gel.",
+          "steps": [
+            "Ils migrent plus vite."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "slug": "concours-admin-finances-publiques-monnaie-cemac",
+  "locale": "fr",
+  "topicCode": "CX.CG.FINANCES_PUBLIQUES",
+  "title": "Finances publiques, monnaie et CEMAC",
+  "subject": "CG",
+  "exams": [
+    "TRESOR",
+    "DOUANES"
+  ],
+  "level": "Concours Douanes et Trésor (post-BAC)",
+  "series": [],
+  "chapter": "Culture générale : finances publiques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Lire un budget (recettes, dépenses, solde)",
+    "Calculer des ratios simples",
+    "Situer la CEMAC, la BEAC et le FCFA"
+  ],
+  "competences": [
+    "Maîtriser : Finances publiques, monnaie et CEMAC"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.CG.FINANCES_PUBLIQUES"
+  ],
+  "sources": [
+    "recon-douanes-tresor"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'État vit d'un **budget** voté chaque année. Au concours du Trésor ou des Douanes, on vérifie que tu sais lire un budget, calculer un solde et situer la monnaie commune."
+    },
+    {
+      "type": "explain",
+      "title": "Le budget",
+      "md": "Le **budget de l'État** (loi de finances) prévoit les **recettes** (impôts, droits de douane, recettes pétrolières, emprunts) et les **dépenses** (salaires, fonctionnement, investissement, dette). **Solde = recettes − dépenses** : un solde négatif est un **déficit**. La **pression fiscale = recettes fiscales / PIB × 100**. Le **taux d'endettement = dette / PIB × 100**. Le **Trésor public** encaisse et paie ; la **douane** perçoit les droits à l'importation."
+    },
+    {
+      "type": "explain",
+      "title": "Monnaie et CEMAC",
+      "md": "La **CEMAC** (Communauté économique et monétaire de l'Afrique centrale) regroupe six États : **Cameroun, Centrafrique, Congo, Gabon, Guinée équatoriale, Tchad**. Sa monnaie est le **franc CFA (FCFA)**, émis par la **BEAC** (Banque des États de l'Afrique centrale, siège à Yaoundé). Le FCFA a une parité fixe avec l'euro : **1 euro = 655,957 FCFA**."
+    },
+    {
+      "type": "example",
+      "title": "Solde budgétaire",
+      "statement": "Recettes : 4 500 milliards F ; dépenses : 4 800 milliards F.",
+      "steps": [
+        "Solde = 4 500 − 4 800."
+      ],
+      "result": "Solde = −300 milliards F : déficit."
+    },
+    {
+      "type": "example",
+      "title": "Pression fiscale",
+      "statement": "Recettes fiscales 2 000 milliards F ; PIB 20 000 milliards F.",
+      "steps": [
+        "2 000/20 000 × 100."
+      ],
+      "result": "Pression fiscale : 10 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Solde (milliards F) : recettes 4 500, dépenses 4 800.",
+        "answer": "-300",
+        "tolerance": 0,
+        "hint": "Recettes − dépenses.",
+        "steps": [
+          "Recettes − dépenses. Résultat : -300."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pression fiscale (%) : 2 000 sur un PIB de 20 000.",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "Rapport × 100.",
+        "steps": [
+          "Rapport × 100. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Taux d'endettement (%) : dette 9 000 sur PIB 20 000.",
+        "answer": "45",
+        "tolerance": 0,
+        "hint": "Rapport × 100.",
+        "steps": [
+          "Rapport × 100. Résultat : 45."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Valeur de 10 euros en FCFA (1 € = 655,957 F) :",
+        "answer": "6559.57",
+        "tolerance": 0.001,
+        "hint": "× 655,957.",
+        "steps": [
+          "× 655,957. Résultat : 6559.57."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre d'États membres de la CEMAC :",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "Compter.",
+        "steps": [
+          "Compter. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre déficit et dette.",
+      "why": "Le déficit est le solde d'une année ; la dette est le cumul des emprunts non remboursés.",
+      "right": "Déficit = flux annuel ; dette = stock."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un budget simplifié",
+      "situation": "Un État prévoit 5 000 milliards F de recettes et 5 400 milliards F de dépenses. Son PIB est de 25 000 milliards F et ses recettes fiscales sont de 3 000 milliards F.",
+      "tasks": [
+        {
+          "prompt": "Calcule le solde.",
+          "points": 2,
+          "hint": "Recettes − dépenses.",
+          "answer": "−400 milliards F (déficit)."
+        },
+        {
+          "prompt": "Calcule la pression fiscale.",
+          "points": 2,
+          "hint": "3 000/25 000 × 100.",
+          "answer": "12 %."
+        },
+        {
+          "prompt": "Le déficit en pourcentage du PIB ?",
+          "points": 3,
+          "hint": "400/25 000 × 100.",
+          "answer": "1,6 %."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Solde = recettes − dépenses.",
+        "Pression fiscale = recettes fiscales/PIB.",
+        "Six États dans la CEMAC.",
+        "BEAC émet le FCFA.",
+        "1 € = 655,957 F."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Solde budgétaire",
+          "back": "Recettes − dépenses."
+        },
+        {
+          "front": "Déficit",
+          "back": "Solde négatif."
+        },
+        {
+          "front": "Pression fiscale",
+          "back": "Recettes fiscales/PIB."
+        },
+        {
+          "front": "BEAC",
+          "back": "Banque centrale de la CEMAC."
+        },
+        {
+          "front": "1 euro",
+          "back": "655,957 FCFA."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'institution qui émet le FCFA de la CEMAC est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la BCEAO",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le FMI",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la BEAC"
+            }
+          ],
+          "answer": "c",
+          "hint": "Siège à Yaoundé.",
+          "steps": [
+            "La bonne réponse est : la BEAC."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un solde négatif s'appelle :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un déficit"
+            },
+            {
+              "id": "b",
+              "label": "un excédent",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une dette",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Dépenses supérieures aux recettes.",
+          "steps": [
+            "La bonne réponse est : un déficit."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le budget est voté par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le gouvernement seul",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le Parlement (loi de finances)"
+            },
+            {
+              "id": "c",
+              "label": "la BEAC",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Loi de finances.",
+          "steps": [
+            "La bonne réponse est : le Parlement (loi de finances)."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Dépenses (milliards F) : recettes 3 000 et excédent de 200.",
+          "answer": "2800",
+          "tolerance": 0,
+          "hint": "Recettes − solde.",
+          "steps": [
+            "Recettes − solde. Résultat : 2800."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La parité du FCFA est fixée avec :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'euro"
+            },
+            {
+              "id": "b",
+              "label": "le dollar",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le yen",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "655,957 F pour 1 euro.",
+          "steps": [
+            "La bonne réponse est : l'euro."
+          ]
+        }
+      ]
+    }
+  ]
+}

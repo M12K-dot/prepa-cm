@@ -1,0 +1,513 @@
+{
+  "slug": "concours-sci-integrales-rapides",
+  "locale": "fr",
+  "topicCode": "CS.MATH.INTEGRALES_RAPIDES",
+  "title": "Intégrales rapides : formes reconnaissables, parité, intégration par parties",
+  "subject": "MATH",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Analyse en temps limité",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Reconnaître en quelques secondes une forme u'uⁿ, u'/u, u'eᵘ ou u'/√u",
+    "Exploiter la parité et l'interprétation géométrique pour calculer une intégrale sans primitive",
+    "Mener une intégration par parties courte et calculer une valeur moyenne"
+  ],
+  "competences": [
+    "Choisir la méthode la plus rapide parmi primitive directe, parité, aire connue ou intégration par parties",
+    "Contrôler un résultat par le signe et l'ordre de grandeur"
+  ],
+  "prerequisites": [
+    "MATH.INTEGRALES",
+    "FM.LN",
+    "FM.EXP"
+  ],
+  "syllabusRefs": [
+    "CONC-SCI.MATH.INTEGRALES"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une ingénieure de l'ENSTP doit estimer le volume de terre à déplacer pour une route entre Bafoussam et Dschang : derrière ce calcul se cache une intégrale. Au concours, on ne te demandera pas un chantier, mais des intégrales à calculer **vite et sans erreur**.\n\nLa clé est de **ne pas calculer quand ce n'est pas nécessaire** : une fonction impaire sur un intervalle symétrique donne 0, un quart de disque a une aire connue, et beaucoup de fonctions sont la dérivée d'une composée qu'on reconnaît d'un coup d'œil."
+    },
+    {
+      "type": "explain",
+      "title": "Reconnaître une dérivée de composée",
+      "md": "La plupart des intégrales de QCM se ramènent à une des formes suivantes, où u est une fonction dérivable :\n\n- u' uⁿ a pour primitive uⁿ⁺¹ / (n + 1) (n ≠ −1)\n- u' / u a pour primitive ln|u|\n- u' eᵘ a pour primitive eᵘ\n- u' / √u a pour primitive 2√u (u > 0)\n- cos(ax + b) a pour primitive sin(ax + b) / a, et sin(ax + b) a pour primitive −cos(ax + b) / a\n\nLe réflexe : repère la « fonction intérieure » u, dérive-la mentalement, et regarde si u' (à une constante près) est en facteur.",
+      "simpler": "Si tu vois une fonction et, à côté, la dérivée de ce qu'il y a à l'intérieur, l'intégrale est presque faite.",
+      "more": "Si u' n'apparaît qu'à une constante près, ajuste : 2x/(x² + 1) donne ln(x² + 1), et x/(x² + 1) donne (1/2) ln(x² + 1)."
+    },
+    {
+      "type": "lab",
+      "title": "Aire sous la parabole y = a·x²",
+      "md": "L'intégrale mesure l'aire sous la courbe. Pour f(x) = a·x², l'aire de 0 à 1 vaut a/3.",
+      "params": [
+        {
+          "name": "a",
+          "label": "coefficient a",
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 2,
+        "yMin": 0,
+        "yMax": 16,
+        "xLabel": "x",
+        "yLabel": "y = a·x²",
+        "curves": [
+          {
+            "expr": "a*x^2",
+            "label": "y = a·x²"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "∫₀¹ a·x² dx = a/3",
+          "expr": "a/3",
+          "digits": 3
+        }
+      ],
+      "caption": "Doubler a double l'aire : l'intégrale est linéaire en a."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Parité et intervalles symétriques",
+      "md": "Soit f continue sur [−a ; a] :\n\n- si f est **impaire**, ∫ de −a à a de f(x) dx = 0 ;\n- si f est **paire**, ∫ de −a à a de f(x) dx = 2 ∫ de 0 à a de f(x) dx.\n\nUn polynôme se découpe en partie paire (puissances paires) et partie impaire (puissances impaires) : seule la partie paire contribue."
+    },
+    {
+      "type": "explain",
+      "title": "Aires connues et intégration par parties",
+      "md": "**Aires connues.** La courbe de y = √(R² − x²) est le demi-cercle supérieur de centre O et de rayon R. Donc ∫ de 0 à R de √(R² − x²) dx est l'aire d'un **quart de disque** : πR²/4.\n\n**Intégration par parties.** Elle sert quand on intègre un produit « polynôme × exponentielle », « polynôme × sinus » ou quand ln x apparaît seul :\n\n- ∫ de a à b de u v' = [u v] de a à b − ∫ de a à b de u' v\n\nOn choisit u = le polynôme (ou ln x), qui se simplifie en dérivant.",
+      "simpler": "Pour un produit, on dérive le morceau qui devient plus simple et on intègre l'autre."
+    },
+    {
+      "type": "formula",
+      "label": "Valeur moyenne de f sur [a ; b]",
+      "expr": "μ = (1 / (b − a)) × ∫ de a à b de f(x) dx",
+      "md": "Utile en physique : intensité moyenne, vitesse moyenne."
+    },
+    {
+      "type": "definition",
+      "term": "Fonction impaire",
+      "md": "Fonction f définie sur un ensemble symétrique par rapport à 0 et telle que f(−x) = −f(x) pour tout x. Exemples : x³, sin x, x cos x, x³ cos x."
+    },
+    {
+      "type": "method",
+      "title": "Ordre des vérifications devant une intégrale de QCM",
+      "steps": [
+        "Intervalle symétrique ? Teste la parité : une partie impaire s'annule.",
+        "Forme u'uⁿ, u'/u, u'eᵘ, u'/√u ? Primitive directe.",
+        "√(R² − x²) ? Pense au quart de disque.",
+        "Produit polynôme × exp/sin/cos, ou ln x ? Intégration par parties.",
+        "Contrôle le signe : si f ≥ 0 sur [a ; b] avec a < b, l'intégrale est positive."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une forme u'/u",
+      "statement": "Calcule I = ∫ de 0 à 1 de 2x / (x² + 1) dx.",
+      "steps": [
+        "u(x) = x² + 1 et u'(x) = 2x : on reconnaît u'/u.",
+        "Une primitive est ln(x² + 1) (x² + 1 > 0).",
+        "I = ln 2 − ln 1 = ln 2."
+      ],
+      "result": "I = ln 2 ≈ 0,693."
+    },
+    {
+      "type": "example",
+      "title": "Zéro sans calcul",
+      "statement": "Calcule J = ∫ de −π à π de x³ cos x dx.",
+      "steps": [
+        "f(−x) = (−x)³ cos(−x) = −x³ cos x = −f(x) : f est impaire.",
+        "L'intervalle [−π ; π] est symétrique."
+      ],
+      "result": "J = 0."
+    },
+    {
+      "type": "example",
+      "title": "Une intégration par parties classique",
+      "statement": "Calcule K = ∫ de 0 à 1 de x eˣ dx.",
+      "steps": [
+        "u(x) = x, v'(x) = eˣ ; donc u'(x) = 1, v(x) = eˣ.",
+        "K = [x eˣ] de 0 à 1 − ∫ de 0 à 1 de eˣ dx.",
+        "[x eˣ] de 0 à 1 = e ; ∫ de 0 à 1 de eˣ dx = e − 1.",
+        "K = e − (e − 1)."
+      ],
+      "result": "K = 1."
+    },
+    {
+      "type": "example",
+      "title": "Un quart de disque",
+      "statement": "Calcule L = ∫ de 0 à 2 de √(4 − x²) dx.",
+      "steps": [
+        "y = √(4 − x²) est le demi-cercle supérieur de centre O et de rayon 2.",
+        "Entre 0 et 2, l'aire sous la courbe est un quart de disque de rayon 2.",
+        "Aire = π × 2² / 4."
+      ],
+      "result": "L = π.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une primitive de f(x) = 2x e^(x²) sur ℝ est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "x² e^(x²)",
+            "whyWrong": "Dérive-la : on obtient 2x e^(x²) + 2x³ e^(x²), pas f."
+          },
+          {
+            "id": "b",
+            "label": "e^(x²)"
+          },
+          {
+            "id": "c",
+            "label": "2 e^(x²)",
+            "whyWrong": "Sa dérivée est 4x e^(x²), le double de f."
+          },
+          {
+            "id": "d",
+            "label": "e^(2x)",
+            "whyWrong": "La fonction intérieure est x², pas 2x."
+          }
+        ],
+        "answer": "b",
+        "hint": "Forme u' eᵘ avec u = x².",
+        "steps": [
+          "u(x) = x², u'(x) = 2x.",
+          "f = u' eᵘ a pour primitive eᵘ = e^(x²)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : ∫ de −1 à 1 de x⁵ dx = 0.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "x⁵ est-elle paire ou impaire ?",
+        "steps": [
+          "(−x)⁵ = −x⁵ : la fonction est impaire.",
+          "Sur [−1 ; 1], l'intégrale est nulle."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule ∫ de 0 à π de sin x dx.",
+        "answer": "2",
+        "hint": "Une primitive de sin est −cos.",
+        "steps": [
+          "[−cos x] de 0 à π = −cos π + cos 0 = 1 + 1 = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule ∫ de 0 à 1 de 3x² (x³ + 1)² dx (valeur décimale à 0,01 près).",
+        "answer": "2.3333",
+        "tolerance": 0.005,
+        "hint": "Forme u' u² avec u = x³ + 1.",
+        "steps": [
+          "Primitive : (x³ + 1)³ / 3.",
+          "En 1 : 8/3 ; en 0 : 1/3.",
+          "Résultat : 7/3 ≈ 2,33."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule ∫ de 1 à e de ln x dx.",
+        "answer": "1",
+        "hint": "Intégration par parties avec u = ln x et v' = 1.",
+        "steps": [
+          "u' = 1/x, v = x.",
+          "∫ ln x dx = [x ln x] − ∫ 1 dx = [x ln x − x].",
+          "En e : e − e = 0 ; en 1 : 0 − 1 = −1.",
+          "Résultat : 0 − (−1) = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule la valeur moyenne de f(x) = x² sur [0 ; 3].",
+        "answer": "3",
+        "hint": "μ = (1/(b − a)) ∫ f.",
+        "steps": [
+          "∫ de 0 à 3 de x² dx = 27/3 = 9.",
+          "μ = 9/3 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "∫ de 0 à 3 de √(9 − x²) dx vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "9π",
+            "whyWrong": "C'est l'aire du disque entier de rayon 3."
+          },
+          {
+            "id": "b",
+            "label": "9π/2",
+            "whyWrong": "C'est l'aire d'un demi-disque : ici on n'a qu'un quart."
+          },
+          {
+            "id": "c",
+            "label": "9π/4"
+          },
+          {
+            "id": "d",
+            "label": "3π/4",
+            "whyWrong": "Le rayon doit être élevé au carré : π × 3² / 4."
+          }
+        ],
+        "answer": "c",
+        "hint": "Interprète la courbe de y = √(9 − x²).",
+        "steps": [
+          "Demi-cercle supérieur de centre O et de rayon 3.",
+          "Entre 0 et 3 : quart de disque.",
+          "Aire = π × 9 / 4 = 9π/4."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "∫ f(x) g(x) dx = (∫ f(x) dx) × (∫ g(x) dx)",
+      "why": "L'intégrale ne se distribue pas sur un produit. Contre-exemple : ∫ de 0 à 1 de x × x dx = 1/3, alors que (∫ de 0 à 1 de x dx)² = 1/4.",
+      "right": "Pour un produit : reconnaître une forme u' × (fonction de u) ou intégrer par parties."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Une primitive de cos(3x) est sin(3x).",
+      "why": "La dérivée de sin(3x) est 3 cos(3x) : il manque le facteur 1/3.",
+      "right": "Une primitive de cos(3x) est sin(3x)/3."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Formes à reconnaître : u'uⁿ → uⁿ⁺¹/(n + 1), u'/u → ln|u|, u'eᵘ → eᵘ, u'/√u → 2√u.",
+        "Fonction impaire sur [−a ; a] : intégrale nulle ; fonction paire : deux fois l'intégrale sur [0 ; a].",
+        "∫ de 0 à R de √(R² − x²) dx = πR²/4 (quart de disque).",
+        "Intégration par parties : dériver le polynôme ou ln x, intégrer l'autre facteur.",
+        "Valeur moyenne : μ = (1/(b − a)) ∫ de a à b de f.",
+        "Contrôle le signe du résultat avant de cocher."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Primitive de u'/u",
+          "back": "ln|u|"
+        },
+        {
+          "front": "Primitive de u' uⁿ (n ≠ −1)",
+          "back": "uⁿ⁺¹ / (n + 1)"
+        },
+        {
+          "front": "Primitive de u'/√u",
+          "back": "2√u"
+        },
+        {
+          "front": "∫ de −a à a d'une fonction impaire",
+          "back": "0"
+        },
+        {
+          "front": "∫ de 0 à R de √(R² − x²) dx",
+          "back": "πR²/4"
+        },
+        {
+          "front": "Formule d'intégration par parties",
+          "back": "∫ u v' = [u v] − ∫ u' v"
+        },
+        {
+          "front": "Primitive de ln x",
+          "back": "x ln x − x"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule ∫ de −2 à 2 de (x³ − 4x + 1) dx.",
+          "answer": "4",
+          "hint": "Sépare la partie impaire de la partie paire.",
+          "steps": [
+            "x³ − 4x est impaire : son intégrale sur [−2 ; 2] est nulle.",
+            "∫ de −2 à 2 de 1 dx = 4.",
+            "Résultat : 4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule ∫ de 0 à π/2 de cos x sin² x dx (valeur décimale à 0,01 près).",
+          "answer": "0.3333",
+          "tolerance": 0.02,
+          "hint": "Forme u' u² avec u = sin x.",
+          "steps": [
+            "Primitive : sin³ x / 3.",
+            "En π/2 : 1/3 ; en 0 : 0.",
+            "Résultat : 1/3 ≈ 0,33."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : ∫ de 0 à 1 de 1/(x + 1) dx = ln 2.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Forme u'/u.",
+          "steps": [
+            "Primitive : ln(x + 1).",
+            "ln 2 − ln 1 = ln 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Calcule ∫ de 0 à 1 de x e⁻ˣ dx (valeur décimale à 0,01 près).",
+          "answer": "0.2642",
+          "tolerance": 0.03,
+          "hint": "Intégration par parties : u = x, v' = e⁻ˣ, donc v = −e⁻ˣ.",
+          "steps": [
+            "∫ x e⁻ˣ dx = [−x e⁻ˣ] + ∫ e⁻ˣ dx = [−x e⁻ˣ − e⁻ˣ].",
+            "En 1 : −2/e ; en 0 : −1.",
+            "Résultat : 1 − 2/e ≈ 0,264."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Calcule ∫ de 0 à 2π de |sin x| dx.",
+          "answer": "4",
+          "hint": "Coupe l'intervalle là où sin x change de signe.",
+          "steps": [
+            "Sur [0 ; π], |sin x| = sin x et l'intégrale vaut 2.",
+            "Sur [π ; 2π], |sin x| = −sin x et l'intégrale vaut aussi 2.",
+            "Total : 4."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Une primitive de x / √(x² + 9) sur ℝ est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2√(x² + 9)",
+              "whyWrong": "Sa dérivée est 2x/√(x² + 9), le double de la fonction."
+            },
+            {
+              "id": "b",
+              "label": "√(x² + 9)"
+            },
+            {
+              "id": "c",
+              "label": "ln(x² + 9)",
+              "whyWrong": "Ce serait le cas pour 2x/(x² + 9), sans racine."
+            },
+            {
+              "id": "d",
+              "label": "(1/2)√(x² + 9)",
+              "whyWrong": "Sa dérivée est x/(2√(x² + 9))."
+            }
+          ],
+          "answer": "b",
+          "hint": "x/√u = (1/2) × u'/√u avec u = x² + 9.",
+          "steps": [
+            "u = x² + 9, u' = 2x : x/√u = (1/2) u'/√u.",
+            "Primitive : (1/2) × 2√u = √(x² + 9)."
+          ]
+        }
+      ]
+    }
+  ]
+}

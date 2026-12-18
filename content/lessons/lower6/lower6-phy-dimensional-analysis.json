@@ -1,0 +1,546 @@
+{
+  "slug": "lower6-phy-dimensional-analysis",
+  "locale": "en",
+  "topicCode": "GA.PHY.DIMENSIONS",
+  "title": "Physical quantities, units and dimensional analysis",
+  "subject": "PHY",
+  "exams": [
+    "LOWER_6",
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Measurement",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Distinguish base quantities from derived quantities and give their SI units",
+    "Write the dimensions of common derived quantities",
+    "Check the homogeneity of an equation and derive a relation by dimensional analysis"
+  ],
+  "competences": [
+    "Express any derived unit in terms of kg, m, s, A and K",
+    "Set up and solve simultaneous equations on the exponents of M, L and T"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "L6.PHY.MEA.1"
+  ],
+  "sources": [
+    "lower6-camgceb-advanced-level",
+    "lower6-kamerpower-physics-780"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A student in Buea notices that a long pendulum swings more slowly than a short one. Without any experiment, can she guess how the period depends on the length? Yes: by checking which combination of length, mass and g has the **dimension of a time**.\n\nDimensional analysis is the first tool of every physicist. It checks equations, catches errors, and can even predict the form of a law."
+    },
+    {
+      "type": "definition",
+      "term": "Base and derived quantities",
+      "md": "The SI system has seven **base quantities**: mass (kg), length (m), time (s), electric current (A), temperature (K), amount of substance (mol) and luminous intensity (cd).\n\nEvery other quantity is a **derived quantity**, defined from base quantities. Its **dimensions** show how it depends on them, written with [M], [L], [T], [I] and [θ]."
+    },
+    {
+      "type": "explain",
+      "title": "Finding the dimensions of a quantity",
+      "md": "Start from a defining equation and replace each quantity by its dimensions:\n\n- velocity = distance / time → [v] = LT⁻¹\n- acceleration = velocity / time → [a] = LT⁻²\n- force = mass × acceleration → [F] = MLT⁻² (unit: N = kg m s⁻²)\n- work = force × distance → [W] = ML²T⁻² (unit: J = kg m² s⁻²)\n- power = work / time → [P] = ML²T⁻³\n- pressure = force / area → [p] = ML⁻¹T⁻²\n\nPure numbers (2, π, ½) and ratios like angles in radians have **no dimensions**.",
+      "simpler": "Dimensions are the recipe of a quantity: how many masses, lengths and times go into it.",
+      "more": "Electrical quantities need [I]. For example, charge Q = It has dimensions IT, and potential difference V = W/Q has dimensions ML²T⁻³I⁻¹."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principle of homogeneity",
+      "md": "In a physically correct equation, **every term has the same dimensions**. Terms that are added, subtracted or equated must be of the same kind."
+    },
+    {
+      "type": "explain",
+      "title": "What homogeneity can and cannot tell you",
+      "md": "If an equation is not homogeneous, it is certainly **wrong**. If it is homogeneous, it **may** be right, but not necessarily: dimensional analysis cannot detect a wrong numerical factor. For instance, s = ut + at² is homogeneous but wrong; the correct equation is s = ut + ½at².\n\nDimensional analysis also fails when a relation contains a sum of terms, logarithms, exponentials or trigonometric functions of the variables.",
+      "simpler": "Homogeneity is a necessary test, not a proof.",
+      "more": "To derive a relation, assume the quantity is a product of powers, Q = k Aᵃ Bᵇ Cᶜ, where k is a dimensionless constant. Equate the exponents of M, L and T on both sides. Experiment is then needed to find k."
+    },
+    {
+      "type": "lab",
+      "title": "Find the powers: T = k Lᵃ gᵇ",
+      "md": "A correct formula for a period has dimension **time**: the power of L must be **0** and the power of T must be **1**. Adjust a and b until both are right. The constant is k = 2π (its value comes from experiment, not from dimensional analysis); the mass is left out because the worked example shows its power is 0.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Power a of the length",
+          "min": -1,
+          "max": 1,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "Power b of g",
+          "min": -1,
+          "max": 1,
+          "step": 0.5,
+          "value": 0
+        },
+        {
+          "name": "L",
+          "label": "Length of the pendulum",
+          "unit": "m",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "value": 1
+        },
+        {
+          "name": "g",
+          "label": "g",
+          "unit": "m s⁻²",
+          "min": 1.6,
+          "max": 25,
+          "step": 0.1,
+          "value": 9.8
+        }
+      ],
+      "plot": {
+        "xMin": 0.1,
+        "xMax": 2,
+        "yMin": 0,
+        "yMax": 6,
+        "xLabel": "L (m)",
+        "yLabel": "T (s)",
+        "curves": [
+          {
+            "expr": "2*pi*x^a*g^b",
+            "label": "your formula (k = 2π)"
+          },
+          {
+            "expr": "2*pi*sqrt(x/g)",
+            "label": "T = 2π√(L/g)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Power of L in your formula",
+          "expr": "a+b",
+          "digits": 1
+        },
+        {
+          "label": "Power of T in your formula",
+          "expr": "-2*b",
+          "digits": 1
+        },
+        {
+          "label": "Period with your powers (k = 2π)",
+          "expr": "2*pi*L^a*g^b",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "Dimensional equation for a product of powers",
+      "expr": "[Q] = [A]ᵃ [B]ᵇ [C]ᶜ  →  equate the powers of M, L and T"
+    },
+    {
+      "type": "method",
+      "title": "Deriving a relation by dimensional analysis",
+      "steps": [
+        "List the quantities the result may depend on.",
+        "Write Q = k Aᵃ Bᵇ Cᶜ, with k dimensionless.",
+        "Replace every quantity by its dimensions.",
+        "Equate the powers of M, L and T on both sides: one equation for each.",
+        "Solve for a, b, c and write the relation."
+      ]
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 170'><line x1='40' y1='20' x2='180' y2='20' stroke='#475569' stroke-width='4'/><line x1='110' y1='20' x2='150' y2='130' stroke='#0f172a' stroke-width='2'/><line x1='110' y1='20' x2='110' y2='140' stroke='#94a3b8' stroke-dasharray='4 4'/><circle cx='150' cy='130' r='12' fill='#d97706'/><text x='140' y='75' font-size='13' fill='#0f172a'>l</text><text x='170' y='140' font-size='13' fill='#0f172a'>m</text><text x='60' y='160' font-size='12' fill='#047857'>g (downwards)</text><line x1='45' y1='110' x2='45' y2='145' stroke='#047857' stroke-width='2'/><polygon points='40,140 50,140 45,150' fill='#047857'/></svg>",
+      "alt": "A simple pendulum: a bob of mass m hangs from a string of length l attached to a support; an arrow shows g pointing downwards.",
+      "caption": "The period T might depend on l, m and g. Dimensional analysis decides how."
+    },
+    {
+      "type": "example",
+      "title": "Period of a simple pendulum",
+      "statement": "Assume T = k lᵃ gᵇ mᶜ. Find a, b and c.",
+      "steps": [
+        "Dimensions: [T] = T ; [l] = L ; [g] = LT⁻² ; [m] = M.",
+        "T¹ = Lᵃ (LT⁻²)ᵇ Mᶜ = Mᶜ L^(a + b) T^(−2b).",
+        "M: c = 0. T: −2b = 1, so b = −½. L: a + b = 0, so a = ½."
+      ],
+      "result": "T = k √(l/g): the period does not depend on the mass. (Experiment gives k = 2π.)"
+    },
+    {
+      "type": "example",
+      "title": "Checking an equation",
+      "statement": "Show that v² = u² + 2as is homogeneous.",
+      "steps": [
+        "[v²] = [u²] = (LT⁻¹)² = L²T⁻².",
+        "[2as] = LT⁻² × L = L²T⁻² (2 has no dimensions).",
+        "All three terms have dimensions L²T⁻²."
+      ],
+      "result": "The equation is homogeneous."
+    },
+    {
+      "type": "example",
+      "title": "Waves on a string of the mvet",
+      "statement": "The speed v of a wave on a stretched string depends on the tension F and the mass per unit length μ. Assume v = k Fᵃ μᵇ and find a and b.",
+      "steps": [
+        "[v] = LT⁻¹ ; [F] = MLT⁻² ; [μ] = ML⁻¹.",
+        "LT⁻¹ = M^(a + b) L^(a − b) T^(−2a).",
+        "T: −2a = −1, so a = ½. M: a + b = 0, so b = −½. Check L: a − b = 1 ✓."
+      ],
+      "result": "v = k √(F/μ).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which of these is an SI base quantity?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Force",
+            "whyWrong": "Force is derived: F = ma."
+          },
+          {
+            "id": "b",
+            "label": "Electric charge",
+            "whyWrong": "Charge is derived: Q = It."
+          },
+          {
+            "id": "c",
+            "label": "Electric current"
+          }
+        ],
+        "answer": "c",
+        "hint": "The base unit for electricity is the ampere.",
+        "steps": [
+          "The ampere (A) is a base unit; current is a base quantity.",
+          "Charge (coulomb = A s) and force (newton) are derived."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: an equation that is dimensionally homogeneous is always physically correct.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Think about numerical factors such as ½.",
+        "steps": [
+          "s = ut + at² is homogeneous but wrong (the correct factor is ½).",
+          "Homogeneity is necessary, not sufficient."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "What are the dimensions of pressure?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "MLT⁻²",
+            "whyWrong": "That is force; pressure is force divided by an area."
+          },
+          {
+            "id": "b",
+            "label": "ML⁻¹T⁻²"
+          },
+          {
+            "id": "c",
+            "label": "ML²T⁻²",
+            "whyWrong": "That is energy."
+          }
+        ],
+        "answer": "b",
+        "hint": "p = F / A, and [A] = L².",
+        "steps": [
+          "[p] = MLT⁻² / L² = ML⁻¹T⁻²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "The dimensions of power are M^[1] L^[2] T^[3].",
+        "answer": "[\"1\",\"2\",\"-3\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "1"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "-3"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Power = work / time, and [work] = ML²T⁻².",
+        "steps": [
+          "[P] = ML²T⁻² / T = ML²T⁻³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "The drag force on a car is F = k ρᵃ vᵇ Aᶜ, where ρ is the air density, v the speed and A the frontal area. Find the exponent b.",
+        "answer": "2",
+        "hint": "[ρ] = ML⁻³, [v] = LT⁻¹, [A] = L². Start with the powers of T.",
+        "steps": [
+          "MLT⁻² = Mᵃ L^(−3a + b + 2c) T^(−b).",
+          "M: a = 1. T: −b = −2, so b = 2.",
+          "L: −3 + 2 + 2c = 1, so c = 1. F = k ρ v² A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "In Newton's law of gravitation F = G m₁m₂ / r², what are the dimensions of G?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "M⁻¹L³T⁻²"
+          },
+          {
+            "id": "b",
+            "label": "ML³T⁻²",
+            "whyWrong": "Dividing by m₁m₂ gives M⁻², so one M⁻¹ remains, not M."
+          },
+          {
+            "id": "c",
+            "label": "M⁻²L²T⁻²",
+            "whyWrong": "You forgot the M and L coming from the force itself."
+          }
+        ],
+        "answer": "a",
+        "hint": "Make G the subject: G = F r² / (m₁m₂).",
+        "steps": [
+          "[G] = MLT⁻² × L² / M².",
+          "[G] = M⁻¹L³T⁻²."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Giving the dimension of the number 2π as T, because it appears in T = 2π√(l/g).",
+      "why": "Pure numbers have no dimensions. All the dimension of time comes from √(l/g).",
+      "right": "[2π] = 1 (dimensionless); [√(l/g)] = √(L / LT⁻²) = T."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Concluding that T = k√(l/g) is fully known after dimensional analysis.",
+      "why": "Dimensional analysis never gives the dimensionless constant k. It must be found by experiment or theory.",
+      "right": "Dimensional analysis gives T ∝ √(l/g); experiment gives k = 2π."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Seven SI base quantities; all others are derived.",
+        "[v] = LT⁻¹, [a] = LT⁻², [F] = MLT⁻², [E] = ML²T⁻², [P] = ML²T⁻³, [p] = ML⁻¹T⁻².",
+        "Every term of a correct equation has the same dimensions.",
+        "A homogeneous equation may still be wrong by a numerical factor.",
+        "To derive a law, write Q = k Aᵃ Bᵇ Cᶜ and equate powers of M, L and T."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Dimensions of force",
+          "back": "MLT⁻²"
+        },
+        {
+          "front": "Dimensions of energy",
+          "back": "ML²T⁻²"
+        },
+        {
+          "front": "Dimensions of power",
+          "back": "ML²T⁻³"
+        },
+        {
+          "front": "Dimensions of pressure",
+          "back": "ML⁻¹T⁻²"
+        },
+        {
+          "front": "Principle of homogeneity",
+          "back": "All terms of a physical equation have the same dimensions."
+        },
+        {
+          "front": "One limitation of dimensional analysis",
+          "back": "It cannot find dimensionless constants such as 2π or ½."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MATCH",
+          "difficulty": 1,
+          "prompt": "Match each quantity with its dimensions.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Velocity"
+              },
+              {
+                "id": "2",
+                "label": "Force"
+              },
+              {
+                "id": "3",
+                "label": "Energy"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "ML²T⁻²"
+              },
+              {
+                "id": "b",
+                "label": "LT⁻¹"
+              },
+              {
+                "id": "c",
+                "label": "MLT⁻²"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Energy = force × distance.",
+          "steps": [
+            "[v] = LT⁻¹.",
+            "[F] = MLT⁻².",
+            "[E] = MLT⁻² × L = ML²T⁻²."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: s = ut + ½at² is dimensionally homogeneous.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Find the dimensions of each term.",
+          "steps": [
+            "[s] = L.",
+            "[ut] = LT⁻¹ × T = L.",
+            "[at²] = LT⁻² × T² = L. All terms are L."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "For a pendulum, T = k lᵃ gᵇ. Give the value of b.",
+          "answer": "-0.5",
+          "hint": "Equate the powers of T: [g] = LT⁻².",
+          "steps": [
+            "T¹ = L^(a + b) T^(−2b).",
+            "−2b = 1, so b = −0.5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "For a spring, F = kx where x is the extension. What are the dimensions of the stiffness k?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "MLT⁻²",
+              "whyWrong": "That is the force itself; you must divide by a length."
+            },
+            {
+              "id": "b",
+              "label": "MT⁻²"
+            },
+            {
+              "id": "c",
+              "label": "ML²T⁻²",
+              "whyWrong": "You multiplied by the length instead of dividing."
+            }
+          ],
+          "answer": "b",
+          "hint": "k = F / x.",
+          "steps": [
+            "[k] = MLT⁻² / L = MT⁻² (unit N m⁻¹ = kg s⁻²)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "The frequency f of vibration of a liquid drop may depend on its radius r, its density ρ and the surface tension σ (force per unit length). Assume f = k rᵃ ρᵇ σᶜ. Find a.",
+          "answer": "-1.5",
+          "hint": "[σ] = MLT⁻² / L = MT⁻². Solve for c first (powers of T), then b, then a.",
+          "steps": [
+            "T⁻¹ = Lᵃ (ML⁻³)ᵇ (MT⁻²)ᶜ = M^(b + c) L^(a − 3b) T^(−2c).",
+            "T: −2c = −1, so c = ½. M: b + c = 0, so b = −½.",
+            "L: a − 3b = 0, so a = 3b = −1.5."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "slug": "bac-svt-regulation-glycemie",
+  "locale": "fr",
+  "topicCode": "FS.SVT.GLYCEMIE",
+  "title": "Régulation de la glycémie et diabètes",
+  "subject": "SVT",
+  "exams": [
+    "BAC_D",
+    "PROBATOIRE_D",
+    "CL_TLE",
+    "CL_1ERE"
+  ],
+  "level": "Terminale",
+  "series": [
+    "D"
+  ],
+  "chapter": "Communication nerveuse et hormonale",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Expliquer comment l'insuline et le glucagon maintiennent la glycémie autour d'une valeur de consigne",
+    "Distinguer le diabète de type 1 et le diabète de type 2",
+    "Interpréter une courbe d'hyperglycémie provoquée"
+  ],
+  "competences": [
+    "Exploiter des résultats d'expériences d'ablation et de greffe du pancréas",
+    "Proposer des conseils d'hygiène de vie pour prévenir le diabète de type 2"
+  ],
+  "prerequisites": [
+    "FS.SVT.DIGESTION"
+  ],
+  "syllabusRefs": [
+    "BAC-SVT.TLE.GLYCEMIE"
+  ],
+  "sources": [
+    "bac-svt-dres-sud-bac-d-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Après un bon plat de riz et de plantain mûr, le taux de glucose dans le sang de Samuel augmente. Pourtant, trois heures plus tard, il est revenu à sa valeur habituelle. Chez sa tante, diabétique, ce retour ne se fait pas : elle doit surveiller son alimentation et prendre un traitement.\n\nLa **glycémie** (concentration de glucose dans le sang) est une constante de l'organisme, maintenue par un système de régulation hormonale dont le chef d'orchestre est le **pancréas**."
+    },
+    {
+      "type": "explain",
+      "title": "Une constante biologique",
+      "md": "Chez une personne en bonne santé et à jeun, la glycémie se maintient autour de **1 g/L** (de 0,7 à 1,1 g/L environ). Après un repas riche en glucides, elle monte un peu, puis revient à la normale en deux à trois heures. Pendant un jeûne ou un effort, elle reste stable malgré la consommation de glucose par les cellules.\n\nCette stabilité est indispensable : le **cerveau** utilise presque exclusivement du glucose. Une hypoglycémie sévère provoque malaise, convulsions, voire coma ; une hyperglycémie chronique abîme les vaisseaux, les reins, les yeux et les nerfs.",
+      "simpler": "Le sang doit toujours contenir à peu près la même quantité de sucre : ni trop (cela abîme le corps), ni trop peu (le cerveau tombe en panne)."
+    },
+    {
+      "type": "hotspots",
+      "title": "Régulation de la glycémie",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><defs><marker id=\"m\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#334155\"/></marker></defs><rect x=\"140\" y=\"20\" width=\"120\" height=\"50\" rx=\"25\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"2\"/><path d=\"M60 160 Q110 120 160 150 Q130 190 60 160Z\" fill=\"#fca5a5\" stroke=\"#991b1b\" stroke-width=\"2\"/><path d=\"M260 160 Q320 120 360 150 Q350 200 270 190Z\" fill=\"#a16207\" stroke=\"#713f12\" stroke-width=\"2\"/><path d=\"M150 250 L250 250\" stroke=\"#dc2626\" stroke-width=\"14\" stroke-linecap=\"round\"/><g stroke=\"#334155\" stroke-width=\"3\" fill=\"none\" marker-end=\"url(#m)\"><path d=\"M150 60 Q100 90 110 135\"/><path d=\"M250 60 Q300 90 305 130\"/><path d=\"M110 185 Q120 235 150 245\"/><path d=\"M300 195 Q290 235 250 248\"/></g></svg>",
+      "alt": "Schéma en boucle : le pancréas libère insuline ou glucagon selon la glycémie ; le foie stocke ou libère le glucose.",
+      "points": [
+        {
+          "x": 50.0,
+          "y": 15.0,
+          "label": "Glycémie normale ≈ 1 g/L",
+          "md": "Taux de glucose dans le sang, maintenu entre 0,8 et 1,2 g/L à jeun par deux hormones du pancréas."
+        },
+        {
+          "x": 27.5,
+          "y": 53.3,
+          "label": "Pancréas",
+          "md": "Ses îlots de Langerhans détectent la glycémie : cellules β → **insuline**, cellules α → **glucagon**."
+        },
+        {
+          "x": 77.5,
+          "y": 53.3,
+          "label": "Foie",
+          "md": "Stocke le glucose sous forme de **glycogène** (sous l'action de l'insuline) ou le libère (sous l'action du glucagon)."
+        },
+        {
+          "x": 29.5,
+          "y": 35.0,
+          "label": "Insuline (hyperglycémie)",
+          "md": "Seule hormone hypoglycémiante : elle fait entrer le glucose dans les cellules et le stocker. Son absence ou inefficacité = diabète."
+        },
+        {
+          "x": 71.2,
+          "y": 31.7,
+          "label": "Glucagon (hypoglycémie)",
+          "md": "Hormone hyperglycémiante : elle fait libérer le glucose par le foie entre les repas."
+        },
+        {
+          "x": 50.0,
+          "y": 83.3,
+          "label": "Sang",
+          "md": "Transporte le glucose et les hormones : c'est un système de rétrocontrôle négatif."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Le pancréas endocrine : insuline et glucagon",
+      "md": "Dans le pancréas, de petits amas de cellules, les **îlots de Langerhans**, sécrètent deux hormones dans le sang :\n\n- l'**insuline**, produite par les **cellules β**, est **hypoglycémiante** : elle favorise l'entrée du glucose dans les cellules (muscles, tissu adipeux), son stockage sous forme de **glycogène** dans le foie et les muscles (glycogénogenèse) et sa transformation en lipides ;\n- le **glucagon**, produit par les **cellules α**, est **hyperglycémiant** : il provoque l'hydrolyse du glycogène du foie en glucose (**glycogénolyse**) et sa libération dans le sang.\n\nLes cellules des îlots détectent elles-mêmes la glycémie : quand elle monte, l'insuline est sécrétée ; quand elle baisse, c'est le glucagon.",
+      "more": "Le foie est le seul organe capable de libérer du glucose dans le sang à partir de son glycogène. Le glycogène musculaire est utilisé sur place par le muscle."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Une boucle de régulation",
+      "md": "- **Variable réglée** : la glycémie, de valeur de consigne ≈ 1 g/L.\n- **Capteurs et centre** : les cellules α et β des îlots de Langerhans.\n- **Messagers** : insuline et glucagon, transportés par le sang.\n- **Effecteurs** : foie, muscles, tissu adipeux.\n\nToute variation de la glycémie déclenche une réponse qui la ramène à la valeur de consigne : c'est un **rétrocontrôle négatif**."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 180'><rect x='95' y='75' width='90' height='30' rx='6' fill='#e2e8f0' stroke='#475569'/><text x='140' y='94' font-size='11' text-anchor='middle'>Glycémie ≈ 1 g/L</text><rect x='5' y='10' width='120' height='40' rx='6' fill='#fecaca' stroke='#475569'/><text x='65' y='27' font-size='10' text-anchor='middle'>Hyperglycémie</text><text x='65' y='42' font-size='10' text-anchor='middle'>(après un repas)</text><rect x='155' y='10' width='120' height='40' rx='6' fill='#bbf7d0' stroke='#475569'/><text x='215' y='27' font-size='10' text-anchor='middle'>cellules β : insuline</text><text x='215' y='42' font-size='10' text-anchor='middle'>stockage du glucose</text><rect x='5' y='130' width='120' height='40' rx='6' fill='#bfdbfe' stroke='#475569'/><text x='65' y='147' font-size='10' text-anchor='middle'>Hypoglycémie</text><text x='65' y='162' font-size='10' text-anchor='middle'>(jeûne, effort)</text><rect x='155' y='130' width='120' height='40' rx='6' fill='#fde68a' stroke='#475569'/><text x='215' y='147' font-size='10' text-anchor='middle'>cellules α : glucagon</text><text x='215' y='162' font-size='10' text-anchor='middle'>glycogénolyse (foie)</text><line x1='125' y1='30' x2='155' y2='30' stroke='#0f172a'/><line x1='125' y1='150' x2='155' y2='150' stroke='#0f172a'/><line x1='215' y1='50' x2='170' y2='75' stroke='#0f172a'/><line x1='215' y1='130' x2='170' y2='105' stroke='#0f172a'/></svg>",
+      "alt": "Schéma : une hyperglycémie déclenche la sécrétion d'insuline par les cellules β, qui ramène la glycémie vers 1 g/L ; une hypoglycémie déclenche la sécrétion de glucagon par les cellules α, qui ramène aussi la glycémie vers 1 g/L.",
+      "caption": "Insuline et glucagon ramènent la glycémie vers sa valeur de consigne."
+    },
+    {
+      "type": "method",
+      "title": "Interpréter une courbe d'hyperglycémie provoquée",
+      "steps": [
+        "Lire la glycémie à jeun (temps 0) et la comparer à 1 g/L.",
+        "Repérer le pic après l'ingestion de glucose et sa hauteur.",
+        "Mesurer le temps de retour à la valeur initiale.",
+        "Sujet sain : pic modéré, retour à la normale en 2 à 3 heures.",
+        "Sujet diabétique : glycémie à jeun élevée, pic élevé, retour très lent ou absent."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Expérience d'ablation du pancréas",
+      "statement": "Chez un chien, on enlève le pancréas : la glycémie monte au-delà de 3 g/L et du glucose apparaît dans les urines. On greffe ensuite un fragment de pancréas sous la peau, sans relation avec le tube digestif ni les nerfs : la glycémie redevient normale. Interprète.",
+      "steps": [
+        "L'ablation provoque une hyperglycémie durable : le pancréas est indispensable à la baisse de la glycémie.",
+        "Au-delà d'environ 1,8 g/L, le rein ne réabsorbe plus tout le glucose : il passe dans les urines (glycosurie).",
+        "La greffe, reliée à l'organisme seulement par les vaisseaux sanguins, corrige la glycémie : le pancréas agit par une substance transportée par le sang, une hormone."
+      ],
+      "result": "Le pancréas sécrète dans le sang une hormone hypoglycémiante : l'insuline."
+    },
+    {
+      "type": "example",
+      "title": "Diabète de type 1 et diabète de type 2",
+      "statement": "Compare les deux formes principales de diabète.",
+      "steps": [
+        "Type 1 : les cellules β sont détruites par le système immunitaire de la personne (maladie auto-immune) ; il n'y a plus d'insuline. Il apparaît souvent chez l'enfant ou le jeune ; le traitement repose sur des injections d'insuline.",
+        "Type 2 : l'insuline est produite, mais les cellules y répondent mal (insulinorésistance), puis le pancréas s'épuise. C'est la forme la plus fréquente ; elle est favorisée par le surpoids, la sédentarité et une alimentation trop riche en sucres et en graisses."
+      ],
+      "result": "Type 1 : manque d'insuline ; type 2 : insuline peu efficace. La prévention du type 2 passe par l'activité physique et une alimentation équilibrée.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle hormone fait baisser la glycémie ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L'insuline"
+          },
+          {
+            "id": "b",
+            "label": "Le glucagon",
+            "whyWrong": "Le glucagon est hyperglycémiant."
+          },
+          {
+            "id": "c",
+            "label": "La progestérone",
+            "whyWrong": "C'est une hormone ovarienne, sans rôle direct sur la glycémie."
+          }
+        ],
+        "answer": "a",
+        "hint": "Elle est sécrétée par les cellules β.",
+        "steps": [
+          "L'insuline favorise l'entrée et le stockage du glucose : elle est hypoglycémiante."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le glycogène des muscles peut être libéré dans le sang pour relever la glycémie.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Quel organe libère du glucose dans le sang ?",
+        "steps": [
+          "Seul le foie libère du glucose issu de son glycogène dans le sang.",
+          "Le glycogène musculaire est utilisé sur place par le muscle."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un adulte possède environ 5 L de sang, avec une glycémie de 1 g/L. Quelle masse de glucose (en g) circule dans son sang ?",
+        "answer": "5",
+        "hint": "Masse = concentration × volume.",
+        "steps": [
+          "m = 1 g/L × 5 L = 5 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Associe chaque élément à son rôle dans la régulation.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "Cellules β"
+            },
+            {
+              "id": "2",
+              "label": "Cellules α"
+            },
+            {
+              "id": "3",
+              "label": "Foie"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "Sécrètent le glucagon"
+            },
+            {
+              "id": "b",
+              "label": "Stocke et libère le glucose"
+            },
+            {
+              "id": "c",
+              "label": "Sécrètent l'insuline"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+        "hint": "β comme « baisse » : moyen mnémotechnique pour l'insuline.",
+        "steps": [
+          "Cellules β : insuline.",
+          "Cellules α : glucagon.",
+          "Foie : effecteur qui stocke (glycogène) ou libère du glucose."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le glucagon est la forme de stockage du glucose. »",
+      "why": "La forme de stockage est le glycogène. Le glucagon est une hormone qui provoque au contraire la dégradation du glycogène.",
+      "right": "Glycogène = réserve ; glucagon = hormone hyperglycémiante."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Une adolescente mince, de 13 ans, présente une glycémie à jeun de 2,5 g/L et son pancréas ne sécrète presque plus d'insuline. De quel diabète s'agit-il probablement ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Type 1"
+          },
+          {
+            "id": "b",
+            "label": "Type 2",
+            "whyWrong": "Dans le type 2, l'insuline est produite au début ; c'est la réponse des cellules qui est diminuée."
+          },
+          {
+            "id": "c",
+            "label": "Ce n'est pas un diabète",
+            "whyWrong": "Une glycémie à jeun de 2,5 g/L est très supérieure à la normale."
+          }
+        ],
+        "answer": "a",
+        "hint": "L'insuline est absente.",
+        "steps": [
+          "Absence d'insuline, sujet jeune et mince : destruction des cellules β, diabète de type 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Lors d'une hyperglycémie provoquée, la glycémie passe de 0,9 g/L à jeun à 1,5 g/L au pic. De combien de % a-t-elle augmenté ?",
+        "answer": "66.67",
+        "tolerance": 0.005,
+        "hint": "(valeur finale − valeur initiale) / valeur initiale × 100.",
+        "steps": [
+          "Augmentation : 1,5 − 0,9 = 0,6 g/L.",
+          "0,6 / 0,9 × 100 ≈ 66,67 %."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "La glycémie est maintenue autour de 1 g/L à jeun.",
+        "Insuline (cellules β) : hypoglycémiante, favorise l'entrée et le stockage du glucose (glycogène).",
+        "Glucagon (cellules α) : hyperglycémiant, provoque la glycogénolyse dans le foie.",
+        "La régulation fonctionne par rétrocontrôle négatif : capteurs, messagers hormonaux, effecteurs.",
+        "Diabète de type 1 : absence d'insuline (maladie auto-immune) ; type 2 : insulinorésistance, favorisé par le surpoids et la sédentarité."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Valeur normale de la glycémie à jeun",
+          "back": "Environ 1 g/L (0,7 à 1,1 g/L)."
+        },
+        {
+          "front": "Cellules qui sécrètent l'insuline",
+          "back": "Les cellules β des îlots de Langerhans."
+        },
+        {
+          "front": "Glycogénolyse",
+          "back": "Hydrolyse du glycogène en glucose, stimulée par le glucagon."
+        },
+        {
+          "front": "Glycosurie",
+          "back": "Présence de glucose dans les urines, quand la glycémie dépasse environ 1,8 g/L."
+        },
+        {
+          "front": "Cause du diabète de type 1",
+          "back": "Destruction auto-immune des cellules β : plus d'insuline."
+        },
+        {
+          "front": "Facteurs du diabète de type 2",
+          "back": "Surpoids, sédentarité, alimentation trop riche, hérédité."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Où se trouvent les cellules qui sécrètent l'insuline et le glucagon ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Dans les îlots de Langerhans du pancréas"
+            },
+            {
+              "id": "b",
+              "label": "Dans le foie",
+              "whyWrong": "Le foie est un effecteur, il ne sécrète pas ces hormones."
+            },
+            {
+              "id": "c",
+              "label": "Dans l'hypophyse",
+              "whyWrong": "L'hypophyse ne sécrète ni insuline ni glucagon."
+            }
+          ],
+          "answer": "a",
+          "hint": "C'est la partie endocrine d'une glande digestive.",
+          "steps": [
+            "Les îlots de Langerhans constituent le pancréas endocrine."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : pendant un jeûne, la sécrétion de glucagon augmente.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "La glycémie tend à baisser pendant le jeûne.",
+          "steps": [
+            "La baisse de la glycémie stimule les cellules α.",
+            "Le glucagon libère le glucose du foie."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une glycémie de 1,26 g/L correspond à combien de mg/dL ? (1 g/L = 100 mg/dL)",
+          "answer": "126",
+          "tolerance": 0.001,
+          "hint": "Multiplie par 100.",
+          "steps": [
+            "1,26 × 100 = 126 mg/dL."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les événements qui suivent un repas riche en glucides.",
+          "data": {
+            "items": [
+              {
+                "id": "s",
+                "label": "Stockage du glucose en glycogène"
+              },
+              {
+                "id": "h",
+                "label": "Hausse de la glycémie"
+              },
+              {
+                "id": "n",
+                "label": "Retour de la glycémie à 1 g/L"
+              },
+              {
+                "id": "i",
+                "label": "Sécrétion d'insuline par les cellules β"
+              }
+            ]
+          },
+          "answer": "h,i,s,n",
+          "hint": "La cause précède la réponse.",
+          "steps": [
+            "Absorption intestinale : hausse de la glycémie.",
+            "Les cellules β détectent la hausse et sécrètent l'insuline.",
+            "Le foie et les muscles stockent le glucose.",
+            "La glycémie revient à sa valeur de consigne."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Pourquoi un diabétique de type 1 qui s'injecte trop d'insuline sans manger peut-il faire un malaise ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "L'excès d'insuline provoque une hypoglycémie qui prive le cerveau de glucose"
+            },
+            {
+              "id": "b",
+              "label": "L'excès d'insuline augmente la glycémie",
+              "whyWrong": "L'insuline est hypoglycémiante."
+            },
+            {
+              "id": "c",
+              "label": "L'insuline détruit les cellules α",
+              "whyWrong": "L'insuline ne détruit pas les cellules α."
+            }
+          ],
+          "answer": "a",
+          "hint": "Le cerveau dépend presque uniquement du glucose.",
+          "steps": [
+            "Trop d'insuline fait entrer et stocker trop de glucose.",
+            "La glycémie chute : le cerveau manque de glucose, d'où malaise, voire coma. Il faut alors un apport de sucre rapide."
+          ]
+        }
+      ]
+    }
+  ]
+}

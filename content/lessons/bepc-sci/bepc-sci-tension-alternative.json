@@ -1,0 +1,446 @@
+{
+  "slug": "bepc-sci-tension-alternative",
+  "locale": "fr",
+  "topicCode": "PF.PHY.ALTERNATIF_3E",
+  "title": "Production d'électricité et tension alternative sinusoïdale",
+  "subject": "PHY",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Décrire le principe de l'alternateur",
+    "Déterminer la période, la fréquence et la tension maximale d'une tension sinusoïdale",
+    "Distinguer tension maximale et tension efficace"
+  ],
+  "competences": [
+    "Exploiter un oscillogramme",
+    "Relier le secteur domestique à ses caractéristiques 220 V, 50 Hz"
+  ],
+  "prerequisites": [
+    "FX.PHY.CIRCUITS_4E"
+  ],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.ELE.4"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Édéa et à Song Loulou, l'eau de la Sanaga fait tourner de grandes machines qui alimentent une bonne partie du Cameroun. La tension qui arrive à la prise n'est pas comme celle d'une pile : elle change de sens des dizaines de fois par seconde."
+    },
+    {
+      "type": "definition",
+      "term": "Alternateur",
+      "md": "Un **alternateur** est une machine qui transforme de l'énergie **mécanique** (rotation) en énergie **électrique**. Il comporte un **rotor** (partie qui tourne, qui porte l'aimant) et un **stator** (partie fixe, les bobines)."
+    },
+    {
+      "type": "explain",
+      "title": "D'où vient la tension",
+      "md": "Quand un aimant tourne devant une bobine (ou s'en approche puis s'en éloigne), une tension apparaît aux bornes de la bobine : c'est l'**induction électromagnétique**. Si l'aimant reste immobile, il n'y a pas de tension.\n\nCe qui fait tourner le rotor :\n- l'eau d'un barrage (centrale **hydroélectrique** : Édéa, Song Loulou, Nachtigal, Memve'ele) ;\n- un moteur ou une turbine brûlant du gaz ou du gazole (centrale **thermique** : Kribi) ;\n- le vent (éolienne).\n\nUn panneau solaire, lui, n'a pas d'alternateur : il fournit une tension **continue**.",
+      "simpler": "Pas de mouvement, pas de courant : il faut quelque chose qui fasse tourner l'aimant."
+    },
+    {
+      "type": "definition",
+      "term": "Tension alternative sinusoïdale",
+      "md": "Tension qui est **périodique** (elle se répète identique à elle-même), **alternative** (tantôt positive, tantôt négative) et dont la courbe a la forme d'une **sinusoïde**."
+    },
+    {
+      "type": "explain",
+      "title": "Période, fréquence, valeurs maximale et efficace",
+      "md": "- La **période** T est la durée d'un motif complet, en **secondes (s)**.\n- La **fréquence** f est le nombre de périodes par seconde, en **hertz (Hz)**.\n- La **tension maximale** U max est la plus grande valeur atteinte.\n- La **tension efficace** U est celle qu'indique un voltmètre réglé sur « alternatif » (~ ou AC).\n\nLe secteur au Cameroun : **220 V** (valeur efficace), **50 Hz**.",
+      "more": "Un transformateur élève la tension pour transporter l'électricité avec moins de pertes, puis l'abaisse près des habitations. Il ne fonctionne qu'en alternatif."
+    },
+    {
+      "type": "formula",
+      "label": "Relations à connaître",
+      "expr": "f = 1 / T        U max = U × √2        (√2 ≈ 1,41)",
+      "md": "T en secondes, f en hertz. 1 ms = 0,001 s."
+    },
+    {
+      "type": "lab",
+      "title": "Lire une tension sinusoïdale",
+      "md": "Règle la période et la tension maximale. Les relations du cours : f = 1 / T et U max = U × √2 avec √2 ≈ 1,41. Les valeurs par défaut sont celles de l'oscillogramme de l'exemple (T = 20 ms ; U max = 6 V).",
+      "params": [
+        {
+          "name": "T",
+          "label": "Période T",
+          "unit": "ms",
+          "min": 4,
+          "max": 40,
+          "step": 1,
+          "value": 20
+        },
+        {
+          "name": "Um",
+          "label": "Tension maximale U max",
+          "unit": "V",
+          "min": 1,
+          "max": 10,
+          "step": 0.5,
+          "value": 6
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 40,
+        "yMin": -10,
+        "yMax": 10,
+        "xLabel": "temps (ms)",
+        "yLabel": "tension (V)",
+        "curves": [
+          {
+            "expr": "Um*sin(2*pi*x/T)",
+            "label": "u(t)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Fréquence f = 1 / T",
+          "expr": "1000/T",
+          "unit": "Hz",
+          "digits": 1
+        },
+        {
+          "label": "Tension efficace U = U max / 1,41",
+          "expr": "Um/1.41",
+          "unit": "V",
+          "digits": 1
+        }
+      ],
+      "caption": "Avec le secteur (f = 50 Hz), la période est de 20 ms."
+    },
+    {
+      "type": "method",
+      "title": "Lire un oscillogramme",
+      "steps": [
+        "Compter le nombre de divisions horizontales d'un motif complet.",
+        "T = nombre de divisions × durée par division (sensibilité horizontale), puis convertir en secondes.",
+        "Calculer f = 1 / T.",
+        "Compter les divisions verticales entre la ligne zéro et le sommet.",
+        "U max = divisions × tension par division ; U = U max / √2."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Exploiter un oscillogramme",
+      "statement": "Un motif occupe 4 divisions horizontales, réglées à 5 ms par division. Le sommet est à 3 divisions du zéro, à 2 V par division. Calcule T, f, U max et U.",
+      "steps": [
+        "T = 4 × 5 = 20 ms = 0,020 s.",
+        "f = 1 / 0,020 = 50 Hz.",
+        "U max = 3 × 2 = 6 V.",
+        "U = 6 / 1,41 ≈ 4,3 V."
+      ],
+      "result": "T = 20 ms ; f = 50 Hz ; U max = 6 V ; U ≈ 4,3 V."
+    },
+    {
+      "type": "example",
+      "title": "La tension maximale du secteur",
+      "statement": "Le secteur a une tension efficace de 220 V. Calcule sa tension maximale.",
+      "steps": [
+        "U max = U × √2 ≈ 220 × 1,41.",
+        "U max ≈ 310 V."
+      ],
+      "result": "La tension du secteur monte jusqu'à environ 311 V."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer f = 1 / 20 quand T = 20 ms.",
+      "why": "La formule exige T en secondes.",
+      "right": "T = 0,020 s, donc f = 50 Hz."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le 220 V est la tension maximale de la prise. »",
+      "why": "220 V est la valeur efficace, celle du voltmètre et des étiquettes d'appareils.",
+      "right": "La valeur maximale est environ 311 V."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique avec tes mots comment un barrage permet d'allumer une ampoule.",
+      "model": "L'eau retenue tombe et fait tourner une **turbine**. La turbine entraîne le **rotor** de l'alternateur : l'aimant tourne devant des bobines et une **tension alternative** apparaît par induction. Les lignes transportent ensuite l'électricité jusqu'à la maison.",
+      "checklist": [
+        "J'ai cité la turbine",
+        "J'ai parlé de l'aimant qui tourne devant des bobines",
+        "J'ai dit que la tension est alternative",
+        "J'ai parlé du transport jusqu'à la maison"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La dynamo du vélo",
+      "situation": "Le générateur de vélo (un petit alternateur) de Tchami donne à l'oscilloscope une sinusoïde. Réglages : **10 ms/div** et **5 V/div**. Un motif couvre **5 divisions** ; l'amplitude est de **1,7 division**.",
+      "tasks": [
+        {
+          "prompt": "Détermine la période et la fréquence.",
+          "points": 2,
+          "answer": "T = 5 × 10 = **50 ms** = 0,050 s ; f = 1 / 0,050 = **20 Hz**."
+        },
+        {
+          "prompt": "Calcule U max puis la tension efficace.",
+          "points": 2,
+          "answer": "U max = 1,7 × 5 = **8,5 V** ; U = 8,5 / 1,41 ≈ **6,0 V**."
+        },
+        {
+          "prompt": "Tchami s'arrête. Que devient la lampe ? Pourquoi ?",
+          "points": 1,
+          "answer": "Elle s'éteint : l'aimant ne tourne plus, il n'y a plus d'induction."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La partie mobile d'un alternateur s'appelle :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le rotor"
+          },
+          {
+            "id": "b",
+            "label": "le stator",
+            "whyWrong": "Le stator est fixe."
+          },
+          {
+            "id": "c",
+            "label": "le transformateur",
+            "whyWrong": "Le transformateur modifie la tension, il ne la produit pas."
+          }
+        ],
+        "answer": "a",
+        "hint": "Rotation.",
+        "steps": [
+          "Rotor : ce qui tourne."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une tension a une période de 0,004 s. Calcule sa fréquence en Hz.",
+        "answer": "250",
+        "hint": "f = 1 / T.",
+        "steps": [
+          "f = 1 / 0,004 = 250 Hz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une tension a une valeur efficace de 12 V. Calcule U max en volts (au dixième).",
+        "answer": "17",
+        "tolerance": 0.01,
+        "hint": "U max = U × √2.",
+        "steps": [
+          "12 × 1,414 ≈ 17,0 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un motif occupe 2,5 divisions à 2 ms/div. Calcule la fréquence en Hz.",
+        "answer": "200",
+        "hint": "Calcule T en secondes d'abord.",
+        "steps": [
+          "T = 2,5 × 2 = 5 ms = 0,005 s.",
+          "f = 200 Hz."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : une pile fournit une tension alternative.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Ses bornes + et − changent-elles ?",
+        "steps": [
+          "Une pile fournit une tension continue."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un alternateur transforme l'énergie mécanique en énergie électrique par induction.",
+        "Rotor : partie tournante ; stator : partie fixe.",
+        "Tension sinusoïdale : périodique et alternative.",
+        "f = 1 / T et U max = U × √2.",
+        "Secteur camerounais : 220 V efficaces, 50 Hz."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité de la fréquence ?",
+          "back": "Le hertz (Hz)."
+        },
+        {
+          "front": "Formule liant f et T ?",
+          "back": "f = 1 / T (T en secondes)."
+        },
+        {
+          "front": "Relation entre U max et U efficace ?",
+          "back": "U max = U × √2."
+        },
+        {
+          "front": "Caractéristiques du secteur ?",
+          "back": "220 V efficaces, 50 Hz, période 20 ms."
+        },
+        {
+          "front": "Phénomène qui crée la tension dans un alternateur ?",
+          "back": "L'induction électromagnétique."
+        },
+        {
+          "front": "Qu'indique un voltmètre en mode alternatif ?",
+          "back": "La tension efficace."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Période du secteur 50 Hz, en millisecondes ?",
+          "answer": "20",
+          "hint": "T = 1 / f.",
+          "steps": [
+            "1 / 50 = 0,02 s = 20 ms."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Quelles centrales utilisent un alternateur ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Hydroélectrique"
+            },
+            {
+              "id": "b",
+              "label": "Thermique à gaz"
+            },
+            {
+              "id": "c",
+              "label": "Panneaux photovoltaïques",
+              "whyWrong": "Ils produisent directement une tension continue."
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Cherche une pièce qui tourne.",
+          "steps": [
+            "Turbine ou moteur entraînent un alternateur."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "U max = 14,1 V. Calcule la tension efficace en volts.",
+          "answer": "10",
+          "tolerance": 0.01,
+          "hint": "Divise par √2.",
+          "steps": [
+            "14,1 / 1,41 = 10 V."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un aimant immobile posé près d'une bobine :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ne produit aucune tension"
+            },
+            {
+              "id": "b",
+              "label": "produit une tension continue",
+              "whyWrong": "Sans variation, pas d'induction."
+            },
+            {
+              "id": "c",
+              "label": "produit une tension alternative",
+              "whyWrong": "Il faudrait qu'il bouge."
+            }
+          ],
+          "answer": "a",
+          "hint": "Mouvement nécessaire.",
+          "steps": [
+            "L'induction exige un mouvement relatif."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : la fréquence est le nombre de périodes par seconde.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Définition.",
+          "steps": [
+            "C'est la définition, en hertz."
+          ]
+        }
+      ]
+    }
+  ]
+}

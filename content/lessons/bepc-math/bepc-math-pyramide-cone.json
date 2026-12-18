@@ -1,0 +1,404 @@
+{
+  "slug": "bepc-math-pyramide-cone",
+  "locale": "fr",
+  "topicCode": "FM.PYRAMIDE_CONE",
+  "title": "Pyramide et cône : volumes et sections planes",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Géométrie dans l'espace",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Décrire une pyramide et un cône de révolution et calculer leur volume",
+    "Calculer la génératrice d'un cône avec le théorème de Pythagore",
+    "Utiliser l'effet d'une réduction sur les longueurs, les aires et les volumes"
+  ],
+  "competences": [
+    "Calculer la contenance d'un objet de forme conique ou pyramidale",
+    "Étudier la section d'une pyramide ou d'un cône par un plan parallèle à la base"
+  ],
+  "prerequisites": [
+    "MATH.PYTHAGORE",
+    "PF.MATH.ESPACE_4E"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.ES.2",
+    "BEPC-MATH.ES.3"
+  ],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans l'Ouest du Cameroun, beaucoup de cases traditionnelles ont un toit en forme de **cône**. Les vendeuses d'arachides grillées servent dans de petits cornets coniques en papier. Et les pyramides d'Égypte sont célèbres dans le monde entier.\n\nCombien d'air contient le toit ? Combien d'arachides tient un cornet ? Cette leçon donne les formules de volume et explique ce qui se passe quand on coupe ces solides par un plan parallèle à la base, une question classique du BEPC."
+    },
+    {
+      "type": "explain",
+      "title": "La pyramide",
+      "md": "Une **pyramide** a :\n\n- une **base** qui est un polygone (triangle, carré, rectangle…) ;\n- un **sommet** S qui n'est pas dans le plan de la base ;\n- des **faces latérales** triangulaires qui joignent S aux côtés de la base ;\n- une **hauteur** : la distance de S au plan de la base, mesurée perpendiculairement.\n\nUne pyramide est **régulière** si sa base est un polygone régulier (triangle équilatéral, carré…) et si le pied de la hauteur est le centre de la base. Ses faces latérales sont alors des triangles isocèles superposables.",
+      "simpler": "Une pyramide, c'est une base posée à plat et des triangles qui montent tous vers un même point, le sommet.",
+      "more": "Un tétraèdre est une pyramide à base triangulaire : n'importe laquelle de ses 4 faces peut servir de base."
+    },
+    {
+      "type": "hotspots",
+      "title": "Pyramide et cône de révolution",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><path d=\"M40 230 L150 230 L190 200 L80 200 Z\" fill=\"#fef3c7\" stroke=\"#92400e\" stroke-width=\"2\"/><path d=\"M115 60 L40 230 M115 60 L150 230 M115 60 L190 200 M115 60 L80 200\" stroke=\"#92400e\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M115 60 L115 215\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><ellipse cx=\"300\" cy=\"225\" rx=\"70\" ry=\"20\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"2\"/><path d=\"M230 225 L300 60 L370 225\" stroke=\"#166534\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M300 60 L300 225 L370 225\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\" fill=\"none\"/></svg>",
+      "alt": "À gauche une pyramide à base carrée avec sa hauteur, à droite un cône avec son rayon et sa génératrice.",
+      "points": [
+        {
+          "x": 28.7,
+          "y": 20.0,
+          "label": "Sommet de la pyramide",
+          "md": "Point commun à toutes les faces latérales (des triangles)."
+        },
+        {
+          "x": 28.7,
+          "y": 50.0,
+          "label": "Hauteur h",
+          "md": "Segment perpendiculaire à la base issu du sommet. V = (aire de la base × h) / 3."
+        },
+        {
+          "x": 28.7,
+          "y": 71.7,
+          "label": "Base carrée",
+          "md": "Pour une base de côté c : aire = c². Une pyramide régulière a une base régulière et des arêtes latérales égales."
+        },
+        {
+          "x": 83.8,
+          "y": 75.0,
+          "label": "Rayon r du cône",
+          "md": "Rayon du disque de base. Aire de la base = πr², volume du cône V = πr²h / 3."
+        },
+        {
+          "x": 85.0,
+          "y": 47.3,
+          "label": "Génératrice",
+          "md": "Segment du sommet au bord de la base. Par Pythagore : génératrice² = r² + h²."
+        },
+        {
+          "x": 75.0,
+          "y": 46.7,
+          "label": "Hauteur du cône",
+          "md": "Elle tombe au centre du disque de base, perpendiculairement."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Le cône de révolution",
+      "md": "Un **cône de révolution** est obtenu en faisant tourner un triangle rectangle autour d'un des côtés de l'angle droit.\n\n- Sa **base** est un disque de rayon r ;\n- sa **hauteur** h joint le sommet S au centre O de la base ;\n- une **génératrice** g joint S à un point du cercle de base.\n\nLe triangle formé par S, O et un point du cercle est rectangle en O, donc g² = r² + h².",
+      "simpler": "Un cornet d'arachides retourné : un rond en bas, une pointe en haut.",
+      "more": "L'aire latérale d'un cône vaut π × r × g. Pour un toit de rayon 3 m et de génératrice 5 m, il faut donc environ 3,14 × 3 × 5 ≈ 47 m² de tôle ou de paille."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 190'><polygon points='70,20 20,160 120,160' fill='#ecfdf5' stroke='#047857' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='160' stroke='#b45309' stroke-dasharray='4 3'/><ellipse cx='70' cy='160' rx='50' ry='12' fill='none' stroke='#047857' stroke-width='2'/><line x1='70' y1='160' x2='120' y2='160' stroke='#1d4ed8'/><text x='64' y='14' font-size='13'>S</text><text x='60' y='178' font-size='12'>O</text><text x='90' y='156' font-size='11' fill='#1d4ed8'>r</text><text x='74' y='95' font-size='11' fill='#b45309'>h</text><text x='100' y='90' font-size='11' fill='#047857'>g</text><polygon points='200,20 150,150 210,175 245,140' fill='none' stroke='#047857' stroke-width='2'/><line x1='200' y1='20' x2='210' y2='175' stroke='#047857' stroke-width='2'/><line x1='150' y1='150' x2='245' y2='140' stroke='#047857' stroke-dasharray='4 3'/><line x1='200' y1='20' x2='200' y2='150' stroke='#b45309' stroke-dasharray='4 3'/><text x='194' y='14' font-size='13'>S</text><text x='160' y='188' font-size='11'>pyramide</text><text x='40' y='188' font-size='11'>cône</text></svg>",
+      "alt": "À gauche, un cône de sommet S, de base un disque de centre O et de rayon r, avec la hauteur h en pointillés et une génératrice g. À droite, une pyramide de sommet S à base quadrilatère, avec sa hauteur en pointillés.",
+      "caption": "Cône de révolution (g² = r² + h²) et pyramide avec sa hauteur."
+    },
+    {
+      "type": "formula",
+      "label": "Volume d'une pyramide et d'un cône",
+      "expr": "V = (1/3) × aire de la base × hauteur ; pour le cône : V = (1/3) × π × r² × h",
+      "md": "Une pyramide ou un cône occupe exactement le **tiers** du prisme ou du cylindre de même base et de même hauteur."
+    },
+    {
+      "type": "example",
+      "title": "Volume d'une pyramide",
+      "statement": "Une pyramide a pour base un carré de 6 cm de côté et pour hauteur 10 cm. Calcule son volume.",
+      "steps": [
+        "Aire de la base : 6 × 6 = 36 cm².",
+        "V = (1/3) × 36 × 10 = 360 / 3 = 120."
+      ],
+      "result": "V = 120 cm³."
+    },
+    {
+      "type": "example",
+      "title": "Le cornet d'arachides",
+      "statement": "Un cornet conique a un rayon de 3 cm et une hauteur de 4 cm. Calcule sa génératrice et son volume (valeur exacte, puis arrondie au centième).",
+      "steps": [
+        "g² = r² + h² = 9 + 16 = 25, donc g = 5 cm.",
+        "V = (1/3) × π × 3² × 4 = (1/3) × π × 36 = 12π.",
+        "12π ≈ 37,70."
+      ],
+      "result": "g = 5 cm et V = 12π cm³ ≈ 37,70 cm³."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Section par un plan parallèle à la base",
+      "md": "Quand on coupe une pyramide ou un cône par un plan **parallèle à la base**, on obtient en haut une petite pyramide ou un petit cône qui est une **réduction** du solide de départ, de coefficient k = SH' / SH (rapport des hauteurs), avec 0 < k < 1.\n\n- La section est un polygone de même forme que la base (pour la pyramide) ou un **disque** (pour le cône).\n- Les **longueurs** sont multipliées par k ;\n- les **aires** sont multipliées par k² ;\n- les **volumes** sont multipliés par k³."
+    },
+    {
+      "type": "example",
+      "title": "Réduction d'une pyramide",
+      "statement": "Une pyramide de hauteur 12 cm a un volume de 540 cm³. On la coupe par un plan parallèle à la base, à 4 cm du sommet. Calcule le volume de la petite pyramide.",
+      "steps": [
+        "Coefficient de réduction : k = 4 / 12 = 1/3.",
+        "Volume multiplié par k³ = (1/3)³ = 1/27.",
+        "V' = 540 / 27 = 20."
+      ],
+      "result": "La petite pyramide a un volume de 20 cm³.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la formule du volume d'une pyramide de base d'aire B et de hauteur h ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "B × h",
+            "whyWrong": "C'est le volume d'un prisme droit : la pyramide n'en occupe que le tiers."
+          },
+          {
+            "id": "b",
+            "label": "(1/2) × B × h",
+            "whyWrong": "Le coefficient est 1/3, pas 1/2."
+          },
+          {
+            "id": "c",
+            "label": "(1/3) × B × h"
+          }
+        ],
+        "answer": "c",
+        "hint": "Une pyramide occupe le tiers du prisme de même base et même hauteur.",
+        "steps": [
+          "V = (1/3) × B × h."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : si l'on réduit toutes les longueurs d'un cône de moitié, son volume est divisé par 2.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Les volumes sont multipliés par k³.",
+        "steps": [
+          "k = 1/2, donc k³ = 1/8.",
+          "Le volume est divisé par 8, pas par 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une pyramide a pour base un rectangle de 5 cm sur 4 cm et une hauteur de 9 cm. Calcule son volume en cm³.",
+        "answer": "60",
+        "hint": "Aire de la base, puis (1/3) × B × h.",
+        "steps": [
+          "B = 5 × 4 = 20 cm².",
+          "V = (1/3) × 20 × 9 = 60 cm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un cône de révolution a un rayon de base de 6 cm et une hauteur de 8 cm. Calcule sa génératrice en cm.",
+        "answer": "10",
+        "hint": "g² = r² + h².",
+        "steps": [
+          "g² = 36 + 64 = 100.",
+          "g = 10 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Volume d'un cône = π × r² × h",
+      "why": "C'est le volume du cylindre de même base et de même hauteur. Le cône n'en occupe que le tiers.",
+      "right": "Volume d'un cône = (1/3) × π × r² × h"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Réduction de coefficient 1/3 : volume divisé par 3",
+      "why": "Le coefficient k s'applique aux longueurs. Les aires sont multipliées par k² et les volumes par k³.",
+      "right": "Volume multiplié par (1/3)³ = 1/27"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule le volume d'un cône de rayon 3 cm et de hauteur 10 cm. Donne la valeur arrondie au centième (en cm³).",
+        "answer": "94.25",
+        "tolerance": 0.002,
+        "hint": "V = (1/3) × π × r² × h.",
+        "steps": [
+          "V = (1/3) × π × 9 × 10 = 30π.",
+          "30π ≈ 94,25 cm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une pyramide a un volume de 96 cm³. On la coupe par un plan parallèle à la base, au milieu de sa hauteur. Quel est le volume de la petite pyramide obtenue, en cm³ ?",
+        "answer": "12",
+        "hint": "Coefficient k = 1/2 ; volumes × k³.",
+        "steps": [
+          "k = 1/2, k³ = 1/8.",
+          "V' = 96 / 8 = 12 cm³."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Pyramide : base polygonale, sommet, faces latérales triangulaires.",
+        "Cône de révolution : base disque de rayon r, hauteur h, génératrice g avec g² = r² + h².",
+        "V = (1/3) × aire de base × hauteur ; cône : V = (1/3) π r² h.",
+        "Une section parallèle à la base donne une réduction de coefficient k (rapport des hauteurs).",
+        "Longueurs × k, aires × k², volumes × k³."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Volume d'une pyramide",
+          "back": "(1/3) × aire de la base × hauteur"
+        },
+        {
+          "front": "Volume d'un cône",
+          "back": "(1/3) × π × r² × h"
+        },
+        {
+          "front": "Génératrice d'un cône",
+          "back": "g² = r² + h² (Pythagore)"
+        },
+        {
+          "front": "Section d'un cône par un plan parallèle à la base",
+          "back": "Un disque"
+        },
+        {
+          "front": "Réduction de coefficient k : effet sur les volumes",
+          "back": "Multipliés par k³"
+        },
+        {
+          "front": "Réduction de coefficient k : effet sur les aires",
+          "back": "Multipliées par k²"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Une pyramide a une base d'aire 30 cm² et une hauteur de 5 cm. Calcule son volume en cm³.",
+          "answer": "50",
+          "hint": "(1/3) × B × h.",
+          "steps": [
+            "V = (1/3) × 30 × 5 = 150 / 3 = 50 cm³."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "On coupe un cône de révolution par un plan parallèle à sa base. Quelle est la nature de la section ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un triangle",
+              "whyWrong": "On obtient un triangle avec un plan qui passe par le sommet et l'axe, pas parallèle à la base."
+            },
+            {
+              "id": "b",
+              "label": "Un disque"
+            },
+            {
+              "id": "c",
+              "label": "Un carré",
+              "whyWrong": "Le cône n'a aucune arête droite dans sa base."
+            }
+          ],
+          "answer": "b",
+          "hint": "La section est une réduction de la base.",
+          "steps": [
+            "La base du cône est un disque.",
+            "La section parallèle est une réduction de la base : c'est un disque."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Le toit conique d'une case a un rayon de 3 m et une hauteur de 4 m. Quelle est la longueur, en m, d'un chevron qui va du sommet au bord du toit (la génératrice) ?",
+          "answer": "5",
+          "hint": "g² = r² + h².",
+          "steps": [
+            "g² = 9 + 16 = 25.",
+            "g = 5 m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une pyramide a une base de 50 cm². On la réduit avec un coefficient k = 0,4 par une section parallèle à la base. Quelle est l'aire de la section, en cm² ?",
+          "answer": "8",
+          "hint": "Les aires sont multipliées par k².",
+          "steps": [
+            "k² = 0,4² = 0,16.",
+            "Aire de la section : 50 × 0,16 = 8 cm²."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une pyramide à base carrée de 6 cm de côté a un volume de 96 cm³. Calcule sa hauteur en cm.",
+          "answer": "8",
+          "hint": "96 = (1/3) × 36 × h.",
+          "steps": [
+            "Aire de la base : 36 cm².",
+            "96 = 12h.",
+            "h = 8 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

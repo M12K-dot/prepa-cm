@@ -1,0 +1,398 @@
+{
+  "slug": "bepc-sci-technologie-moteur-transmission",
+  "locale": "fr",
+  "topicCode": "FS.PHY.TECHNO",
+  "title": "Transmission du mouvement et moteur à quatre temps",
+  "subject": "PHY",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Technologie",
+  "order": 63,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Décrire les systèmes de transmission (engrenages, chaîne, courroie)",
+    "Calculer une vitesse de rotation",
+    "Décrire les quatre temps du moteur"
+  ],
+  "competences": [
+    "Utiliser N1 × Z1 = N2 × Z2",
+    "Ordonner les temps du cycle"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.TEC.1"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un vélo, la chaîne relie le pédalier à la roue arrière ; dans une moto, un moteur à quatre temps fait avancer l'engin. Comment un mouvement de rotation passe-t-il d'une pièce à une autre, et comment un moteur transforme-t-il l'essence en mouvement ?"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 150'><rect x='14' y='22' width='52' height='82' fill='#f1f5f9' stroke='#334155' stroke-width='2'/><rect x='16' y='24' width='48' height='52' fill='#bfdbfe'/><rect x='16' y='76' width='48' height='12' fill='#94a3b8' stroke='#475569'/><line x1='40' y1='88' x2='40' y2='120' stroke='#475569' stroke-width='2'/><circle cx='40' cy='124' r='5' fill='#475569'/><circle cx='28' cy='18' r='4' fill='#22c55e'/><circle cx='52' cy='18' r='4' fill='#cbd5e1'/><text x='40' y='142' font-size='9' text-anchor='middle' fill='#0f172a'>1 Admission</text><rect x='92' y='22' width='52' height='82' fill='#f1f5f9' stroke='#334155' stroke-width='2'/><rect x='94' y='24' width='48' height='6' fill='#fde68a'/><rect x='94' y='30' width='48' height='12' fill='#94a3b8' stroke='#475569'/><line x1='118' y1='42' x2='118' y2='120' stroke='#475569' stroke-width='2'/><circle cx='118' cy='124' r='5' fill='#475569'/><circle cx='106' cy='18' r='4' fill='#cbd5e1'/><circle cx='130' cy='18' r='4' fill='#cbd5e1'/><text x='118' y='142' font-size='9' text-anchor='middle' fill='#0f172a'>2 Compression</text><rect x='170' y='22' width='52' height='82' fill='#f1f5f9' stroke='#334155' stroke-width='2'/><rect x='172' y='24' width='48' height='52' fill='#fecaca'/><rect x='172' y='76' width='48' height='12' fill='#94a3b8' stroke='#475569'/><line x1='196' y1='88' x2='196' y2='120' stroke='#475569' stroke-width='2'/><circle cx='196' cy='124' r='5' fill='#475569'/><circle cx='184' cy='18' r='4' fill='#cbd5e1'/><circle cx='208' cy='18' r='4' fill='#cbd5e1'/><text x='196' y='142' font-size='9' text-anchor='middle' fill='#0f172a'>3 Explosion</text><rect x='248' y='22' width='52' height='82' fill='#f1f5f9' stroke='#334155' stroke-width='2'/><rect x='250' y='24' width='48' height='6' fill='#e2e8f0'/><rect x='250' y='30' width='48' height='12' fill='#94a3b8' stroke='#475569'/><line x1='274' y1='42' x2='274' y2='120' stroke='#475569' stroke-width='2'/><circle cx='274' cy='124' r='5' fill='#475569'/><circle cx='262' cy='18' r='4' fill='#cbd5e1'/><circle cx='286' cy='18' r='4' fill='#ef4444'/><text x='274' y='142' font-size='9' text-anchor='middle' fill='#0f172a'>4 Échappement</text></svg>",
+      "alt": "Les quatre temps d'un moteur à essence, quatre cylindres avec piston. 1 Admission : piston descend, soupape d'admission ouverte, le mélange entre. 2 Compression : piston monte, soupapes fermées. 3 Explosion : le mélange s'enflamme, le piston est repoussé. 4 Échappement : piston monte, soupape d'échappement ouverte, les gaz sortent.",
+      "caption": "Cycle à quatre temps : Admission, Compression, Explosion (détente), Échappement. Seul le 3e temps est moteur."
+    },
+    {
+      "type": "definition",
+      "term": "Transmission de mouvement",
+      "md": "Un **système de transmission** transmet un mouvement de rotation d'un arbre à un autre : **roues dentées** (engrenage), **chaîne** et pignons, **poulies et courroie**."
+    },
+    {
+      "type": "definition",
+      "term": "Moteur à quatre temps",
+      "md": "Moteur à **combustion interne** où le piston effectue quatre mouvements successifs : **admission, compression, explosion-détente, échappement**."
+    },
+    {
+      "type": "formula",
+      "label": "Rapport de transmission",
+      "expr": "N1 × Z1 = N2 × Z2",
+      "md": "N : fréquence de rotation (tr/min), Z : nombre de dents. Pour des poulies : N1 × D1 = N2 × D2 (D diamètre). La roue qui a **moins de dents** tourne **plus vite**."
+    },
+    {
+      "type": "explain",
+      "title": "Les systèmes de transmission",
+      "md": "Deux **roues dentées** en contact tournent en **sens contraires**. Avec une **chaîne** ou une **courroie**, les deux roues tournent dans le **même sens**. Une petite roue entraînée par une grande tourne plus vite : on **augmente la vitesse** (et on diminue la force), ou l'inverse.",
+      "simpler": "Petite roue = vitesse ; grande roue = force."
+    },
+    {
+      "type": "explain",
+      "title": "Les quatre temps",
+      "md": "**1. Admission** : le piston descend, le mélange air-essence entre par la soupape d'admission. **2. Compression** : le piston monte, les soupapes sont fermées, le mélange est comprimé. **3. Explosion-détente** : la bougie produit une étincelle, le mélange brûle, les gaz repoussent le piston : c'est le seul temps **moteur**. **4. Échappement** : le piston remonte et chasse les gaz brûlés.",
+      "more": "Le piston est relié au **vilebrequin** par une **bielle** : le mouvement de va-et-vient devient un mouvement de rotation. Un cycle complet demande **deux tours** de vilebrequin."
+    },
+    {
+      "type": "method",
+      "title": "Calculer la vitesse de la roue menée",
+      "steps": [
+        "Relever Z1, N1 et Z2.",
+        "Écrire N1 × Z1 = N2 × Z2.",
+        "Isoler N2 = N1 × Z1 / Z2.",
+        "Donner N2 en tr/min."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Engrenage",
+      "statement": "Z1 = 20 dents, N1 = 300 tr/min, Z2 = 60 dents. Calcule N2.",
+      "steps": [
+        "N2 = 300 × 20 / 60 = 100."
+      ],
+      "result": "N2 = 100 tr/min."
+    },
+    {
+      "type": "example",
+      "title": "Moteur",
+      "statement": "Quel temps produit le travail moteur ?",
+      "steps": [
+        "Le mélange brûle et pousse le piston."
+      ],
+      "result": "L'explosion-détente."
+    },
+    {
+      "type": "example",
+      "title": "Poulies",
+      "statement": "D1 = 10 cm, N1 = 900 tr/min, D2 = 30 cm. Calcule N2.",
+      "steps": [
+        "N2 = 900 × 10 / 30 = 300."
+      ],
+      "result": "N2 = 300 tr/min.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que la plus grande roue tourne le plus vite.",
+      "why": "Plus la roue a de dents, plus elle tourne lentement.",
+      "right": "N × Z = constante."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Croire que les quatre temps produisent tous de l'énergie.",
+      "why": "Seul le troisième temps (explosion-détente) est moteur.",
+      "right": "Les autres temps utilisent l'énergie du volant."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Décris les quatre temps d'un moteur à un camarade.",
+      "model": "D'abord le piston descend et aspire le mélange air-essence. Ensuite il remonte et le comprime. La bougie l'enflamme : l'explosion repousse le piston, c'est le temps moteur. Enfin le piston remonte et expulse les gaz brûlés.",
+      "checklist": [
+        "Ordre des temps",
+        "Temps moteur",
+        "Rôle de la bougie"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le pédalier et la roue",
+      "situation": "Un pédalier de **40 dents** tourne à **60 tr/min** et entraîne par une chaîne un pignon de roue de **10 dents**.",
+      "tasks": [
+        {
+          "prompt": "Écris la relation entre N1, Z1, N2 et Z2.",
+          "points": 1,
+          "answer": "N1 × Z1 = N2 × Z2."
+        },
+        {
+          "prompt": "Calcule la vitesse du pignon.",
+          "points": 3,
+          "answer": "N2 = 60 × 40 / 10 = **240 tr/min**."
+        },
+        {
+          "prompt": "La roue tourne-t-elle plus vite ou plus lentement que le pédalier ?",
+          "points": 1,
+          "answer": "Plus vite : le pignon a moins de dents."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel est le premier temps du moteur ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Admission"
+          },
+          {
+            "id": "b",
+            "label": "Compression"
+          },
+          {
+            "id": "c",
+            "label": "Échappement"
+          }
+        ],
+        "answer": "a",
+        "hint": "On aspire d'abord.",
+        "steps": [
+          "Admission."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Z1 = 20, N1 = 300, Z2 = 60 : N2 en tr/min ?",
+        "answer": "100",
+        "hint": "N2 = N1 × Z1 / Z2.",
+        "steps": [
+          "300 × 20 / 60 = 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Z1 = 40, N1 = 150, Z2 = 10 : N2 en tr/min ?",
+        "answer": "600",
+        "hint": "N2 = N1 × Z1 / Z2.",
+        "steps": [
+          "150 × 40 / 10 = 600."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "D1 = 10 cm, N1 = 900, D2 = 30 cm : N2 ?",
+        "answer": "300",
+        "hint": "N1 × D1 = N2 × D2.",
+        "steps": [
+          "900 × 10 / 30 = 300."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : deux roues dentées en contact tournent dans le même sens.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Elles tournent en sens contraires.",
+        "steps": [
+          "Faux."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Transmission : roues dentées, chaîne, courroie.",
+        "N1 × Z1 = N2 × Z2.",
+        "Moteur 4 temps : admission, compression, explosion-détente, échappement.",
+        "Seul le 3e temps est moteur.",
+        "Piston → bielle → vilebrequin."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Les 4 temps ?",
+          "back": "Admission, compression, explosion-détente, échappement."
+        },
+        {
+          "front": "Rôle de la bougie ?",
+          "back": "Enflammer le mélange."
+        },
+        {
+          "front": "Vilebrequin ?",
+          "back": "Transforme le va-et-vient en rotation."
+        },
+        {
+          "front": "N1 × Z1 = ?",
+          "back": "N2 × Z2."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel temps utilise la bougie ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Explosion-détente"
+            },
+            {
+              "id": "b",
+              "label": "Admission"
+            },
+            {
+              "id": "c",
+              "label": "Échappement"
+            }
+          ],
+          "answer": "a",
+          "hint": "Étincelle.",
+          "steps": [
+            "Explosion-détente."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Z1 = 30, N1 = 200, Z2 = 20 : N2 ?",
+          "answer": "300",
+          "hint": "N1 × Z1 / Z2.",
+          "steps": [
+            "200 × 30 / 20 = 300."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la petite roue tourne plus vite que la grande.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Moins de dents.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les systèmes de transmission.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Chaîne et pignons"
+            },
+            {
+              "id": "b",
+              "label": "Poulies et courroie"
+            },
+            {
+              "id": "c",
+              "label": "Bougie"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Pas la bougie.",
+          "steps": [
+            "La bougie fait partie du moteur."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le piston est relié au vilebrequin par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La bielle"
+            },
+            {
+              "id": "b",
+              "label": "La bougie"
+            },
+            {
+              "id": "c",
+              "label": "La soupape"
+            }
+          ],
+          "answer": "a",
+          "hint": "Pièce de liaison.",
+          "steps": [
+            "La bielle."
+          ]
+        }
+      ]
+    }
+  ]
+}

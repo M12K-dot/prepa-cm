@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prépa CM — planche logo (3 directions)</title>
+<link rel="icon" href="logo-marches-symbole.svg" type="image/svg+xml">
+<style>
+  :root { --sys: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--sys); color: #0F172A; background: #F1F5F9; }
+  header.page { padding: 24px 32px 8px; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  .hint { color: #475569; font-size: 14px; margin: 0 0 12px; }
+  label { font-size: 14px; color: #334155; }
+  input { font: inherit; padding: 6px 10px; border: 1px solid #CBD5E1; border-radius: 8px; width: 200px; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(420px, 1fr)); gap: 20px; padding: 16px 32px 40px; overflow-x: auto; }
+  .col { background: #fff; border-radius: 16px; padding: 18px; box-shadow: 0 1px 3px rgba(15,23,42,.08); }
+  .col h2 { margin: 0; font-size: 18px; }
+  .col p.idea { margin: 4px 0 14px; font-size: 13px; color: #475569; }
+  h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #64748B; margin: 18px 0 8px; }
+  .sizes { display: flex; align-items: flex-end; gap: 14px; padding: 14px; border-radius: 12px; }
+  .sizes figure { margin: 0; text-align: center; font-size: 11px; color: #64748B; }
+  .sizes.dark { background: #0B1220; }
+  .sizes.dark figure { color: #94A3B8; }
+  .sizes.light { background: #fff; border: 1px solid #E2E8F0; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .row img { max-width: 100%; height: auto; }
+  .swatches { display: flex; gap: 6px; flex-wrap: wrap; }
+  .sw { width: 72px; font-size: 10px; text-align: center; color: #475569; }
+  .sw i { display: block; height: 32px; border-radius: 8px; border: 1px solid rgba(0,0,0,.08); }
+  /* Maquette en-tête mobile ~380 px */
+  .phone { width: 380px; max-width: 100%; border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; }
+  .appbar { display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 14px; }
+  .appbar .name { font-weight: 700; font-size: 19px; letter-spacing: -.3px; white-space: nowrap; }
+  .appbar .sp { flex: 1; }
+  .appbar .btn { font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; color: #fff; }
+  .appbar.light { background: #fff; border-bottom: 1px solid #E2E8F0; }
+  .appbar.dark { background: #0B1220; color: #F8FAFC; }
+  .content { padding: 14px; font-size: 13px; color: #475569; background: #F8FAFC; }
+  /* Écran d'accueil */
+  .home { width: 300px; padding: 22px 18px; border-radius: 22px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px 8px;
+          background: linear-gradient(160deg, #3B4A6B, #1B2233 60%, #3A2A2A); }
+  .app { text-align: center; color: #fff; font-size: 11px; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  .app .ic { width: 56px; height: 56px; margin: 0 auto 4px; border-radius: 14px; display: block; }
+  .app .ph { display: block; width: 56px; height: 56px; margin: 0 auto 4px; border-radius: 14px; background: rgba(255,255,255,.18); }
+  .tab { display: inline-flex; align-items: center; gap: 6px; background: #DEE1E6; padding: 6px 12px; border-radius: 8px 8px 0 0; font-size: 12px; }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>Prépa CM — 3 directions de logo</h1>
+  <p class="hint">Chaque symbole fonctionne seul. Le nom est du texte en police système : tapez un autre nom pour tester les en-têtes et l'écran d'accueil.</p>
+  <label>Nom à tester : <input id="name" value="Prépa CM" maxlength="24"></label>
+</header>
+
+<main class="grid" id="grid"></main>
+
+<template id="tpl">
+  <section class="col">
+    <h2 data-f="title"></h2>
+    <p class="idea" data-f="idea"></p>
+    <div class="swatches" data-f="swatches"></div>
+
+    <h3>Symbole — fond clair (16, 32, 64, 256 px)</h3>
+    <div class="sizes light" data-sizes></div>
+    <h3>Symbole — fond sombre</h3>
+    <div class="sizes dark" data-sizes></div>
+
+    <h3>Logo horizontal (fichiers SVG)</h3>
+    <div class="row"><img data-src="horizontal" width="232" height="64" alt=""></div>
+    <div class="row" style="margin-top:8px"><img data-src="sombre" width="256" height="88" alt=""></div>
+
+    <h3>Monochrome</h3>
+    <div class="row"><img data-src="mono-symbole" width="48" height="48" alt=""><img data-src="mono" width="232" height="64" alt=""></div>
+
+    <h3>Onglet navigateur (favicon 16 px)</h3>
+    <span class="tab"><img data-src="symbole" width="16" height="16" alt=""><span data-name></span> — Tableau de bord</span>
+
+    <h3>En-tête de site mobile (380 px)</h3>
+    <div class="phone">
+      <div class="appbar light"><img data-src="symbole" width="32" height="32" alt=""><span class="name" data-name-color><span data-name></span></span><span class="sp"></span><span class="btn" data-btn>Mon plan</span></div>
+      <div class="content">Bonjour Awa — J-87 avant le BAC. 3 exercices t'attendent.</div>
+    </div>
+    <div class="phone" style="margin-top:8px">
+      <div class="appbar dark"><img data-src="symbole" width="32" height="32" alt=""><span class="name"><span data-name></span></span><span class="sp"></span><span class="btn" data-btn>Mon plan</span></div>
+    </div>
+
+    <h3>Icône d'application (écran d'accueil)</h3>
+    <div class="home">
+      <div class="app"><span class="ph"></span>Appareil</div>
+      <div class="app"><span class="ph"></span>Mobile Money</div>
+      <div class="app"><img class="ic" data-src="symbole" alt=""><span data-name-short></span></div>
+      <div class="app"><span class="ph"></span>Messages</div>
+      <div class="app"><span class="ph"></span>Photos</div>
+      <div class="app"><span class="ph"></span>Radio</div>
+      <div class="app"><span class="ph"></span>Calcul</div>
+      <div class="app"><span class="ph"></span>Réglages</div>
+    </div>
+  </section>
+</template>
+
+<script>
+  const DIRS = [
+    { key: 'marches', title: 'A · Marches', btn: '#047857', ink: '#0F172A',
+      idea: "Trois marches qui montent vers un point d'or : la progression pas à pas jusqu'à l'objectif, le jour J.",
+      swatches: [['#047857','Émeraude'],['#FBBF24','Or soleil'],['#0F172A','Encre'],['#34D399','Émeraude clair']] },
+    { key: 'copie', title: 'B · Copie', btn: '#1E2B5C', ink: '#1E2B5C',
+      idea: "Une copie d'examen cornée, validée par un trait d'or qui dépasse la feuille : le travail corrigé et réussi au-delà de l'attendu.",
+      swatches: [['#1E2B5C','Bleu nuit'],['#F5B700','Or'],['#C7D2FE','Lavande'],['#B45309','Ambre texte']] },
+    { key: 'anneau', title: 'C · Anneau', btn: '#C2410C', ink: '#1C1917',
+      idea: "Un anneau de progression rempli aux trois quarts autour d'un chevron montant : la maîtrise qui se construit, le compte à rebours J-90.",
+      swatches: [['#C2410C','Latérite'],['#FFF4E6','Crème'],['#1C1917','Encre'],['#FB923C','Orangé clair']] },
+  ];
+  const grid = document.getElementById('grid');
+  const tpl = document.getElementById('tpl');
+  for (const d of DIRS) {
+    const n = tpl.content.cloneNode(true);
+    n.querySelector('[data-f=title]').textContent = d.title;
+    n.querySelector('[data-f=idea]').textContent = d.idea;
+    const sw = n.querySelector('[data-f=swatches]');
+    for (const [hex, label] of d.swatches) {
+      const el = document.createElement('div'); el.className = 'sw';
+      el.innerHTML = `<i style="background:${hex}"></i>${label}<br>${hex}`; sw.append(el);
+    }
+    n.querySelectorAll('[data-sizes]').forEach(box => {
+      for (const s of [16, 32, 64, 256]) {
+        const f = document.createElement('figure');
+        f.innerHTML = `<img src="logo-${d.key}-symbole.svg" width="${s}" height="${s}" alt=""><figcaption>${s} px</figcaption>`;
+        box.append(f);
+      }
+    });
+    n.querySelectorAll('[data-src]').forEach(img => { img.src = `logo-${d.key}-${img.dataset.src}.svg`; });
+    n.querySelectorAll('[data-btn]').forEach(b => { b.style.background = d.btn; });
+    n.querySelector('[data-name-color]').style.color = d.ink;
+    grid.append(n);
+  }
+  const input = document.getElementById('name');
+  const render = () => {
+    const v = input.value.trim() || 'Prépa CM';
+    document.querySelectorAll('[data-name]').forEach(e => { e.textContent = v; });
+    document.querySelectorAll('[data-name-short]').forEach(e => { e.textContent = v.length > 11 ? v.slice(0, 10) + '…' : v; });
+  };
+  input.addEventListener('input', render);
+  render();
+</script>
+</body>
+</html>

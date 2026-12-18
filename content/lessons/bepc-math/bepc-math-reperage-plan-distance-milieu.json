@@ -1,0 +1,372 @@
+{
+  "slug": "bepc-math-reperage-plan-distance-milieu",
+  "locale": "fr",
+  "topicCode": "PF.MATH.REPERAGE_4E",
+  "title": "Repérage dans le plan : coordonnées, milieu et distance",
+  "subject": "MATH",
+  "exams": [
+    "CL_4E",
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Géométrie plane",
+  "order": 51,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Lire et placer des points par leurs coordonnées",
+    "Calculer les coordonnées du milieu d'un segment",
+    "Calculer une distance dans un repère orthonormé"
+  ],
+  "competences": [
+    "Utiliser les formules de coordonnées",
+    "Vérifier un résultat sur un dessin"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.6"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un plan de ville, on repère un lieu par une rue et un numéro. En mathématiques, on repère un point du plan par **deux nombres**. Cela permet de calculer des distances et des milieux sans mesurer à la règle."
+    },
+    {
+      "type": "definition",
+      "term": "Repère orthonormé",
+      "md": "Un repère (O ; I, J) est **orthonormé** si les axes sont **perpendiculaires** et ont la **même unité**. Un point M a pour coordonnées **(abscisse ; ordonnée)**, par exemple M(3 ; −2)."
+    },
+    {
+      "type": "definition",
+      "term": "Milieu",
+      "md": "Le **milieu** I du segment [AB] a pour coordonnées la **moyenne** des abscisses et la **moyenne** des ordonnées."
+    },
+    {
+      "type": "definition",
+      "term": "Distance",
+      "md": "La **distance AB** se calcule avec le théorème de Pythagore dans le repère orthonormé."
+    },
+    {
+      "type": "formula",
+      "label": "Milieu et distance",
+      "expr": "I((xA + xB)/2 ; (yA + yB)/2) ; AB = √((xB − xA)² + (yB − yA)²)",
+      "md": "Pour A(xA ; yA) et B(xB ; yB). L'abscisse se lit sur l'axe horizontal, l'ordonnée sur l'axe vertical."
+    },
+    {
+      "type": "explain",
+      "title": "Lire et placer des points",
+      "md": "Pour placer M(3 ; −2) : on part de O, on avance de **3** vers la droite sur l'axe horizontal, puis on descend de **2**. Les axes divisent le plan en 4 quadrants : le point **(−, +)** est en haut à gauche, **(−, −)** en bas à gauche, etc. Le symétrique de A(x ; y) par rapport à l'origine est (−x ; −y).",
+      "simpler": "Abscisse = horizontal, ordonnée = vertical."
+    },
+    {
+      "type": "explain",
+      "title": "Milieu et distance",
+      "md": "Milieu de A(−2 ; 4) et B(6 ; 8) : abscisse (−2 + 6)/2 = **2**, ordonnée (4 + 8)/2 = **6**, donc I(2 ; 6). Distance de A(1 ; 2) à B(7 ; 10) : AB² = (7 − 1)² + (10 − 2)² = 36 + 64 = 100, donc **AB = 10**. Si le milieu est connu, on retrouve un extrémité : xB = 2xI − xA.",
+      "more": "Si le repère n'est pas orthonormé, la formule de distance n'est plus valable."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une distance dans un repère",
+      "steps": [
+        "Écrire les coordonnées des deux points.",
+        "Calculer xB − xA et yB − yA.",
+        "Calculer la somme des carrés.",
+        "Prendre la racine carrée."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Milieu",
+      "statement": "Milieu de A(−2 ; 4) et B(6 ; 8) ?",
+      "steps": [
+        "(−2 + 6)/2 = 2.",
+        "(4 + 8)/2 = 6."
+      ],
+      "result": "I(2 ; 6)."
+    },
+    {
+      "type": "example",
+      "title": "Distance",
+      "statement": "Distance entre O(0 ; 0) et B(3 ; 4) ?",
+      "steps": [
+        "OB² = 9 + 16 = 25."
+      ],
+      "result": "OB = 5."
+    },
+    {
+      "type": "example",
+      "title": "Extrémité",
+      "statement": "M(5 ; 1) est le milieu de [AB] avec A(2 ; −3). Trouve B.",
+      "steps": [
+        "xB = 2 × 5 − 2 = 8.",
+        "yB = 2 × 1 + 3 = 5."
+      ],
+      "result": "B(8 ; 5).",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Inverser abscisse et ordonnée : placer (3 ; −2) en (−2 ; 3).",
+      "why": "Le premier nombre est toujours l'abscisse (horizontal).",
+      "right": "(x ; y) : horizontal puis vertical."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la racine carrée dans AB = √(...).",
+      "why": "La somme des carrés donne AB², pas AB.",
+      "right": "Prendre la racine carrée à la fin."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment calculer le milieu de deux points.",
+      "model": "On fait la moyenne des abscisses, puis la moyenne des ordonnées. Par exemple pour A(−2 ; 4) et B(6 ; 8) : (−2 + 6)/2 = 2 et (4 + 8)/2 = 6, donc le milieu est (2 ; 6).",
+      "checklist": [
+        "Moyenne des abscisses",
+        "Moyenne des ordonnées",
+        "Un exemple"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le terrain de football",
+      "situation": "Dans un repère orthonormé (unité : 1 m), un terrain a pour coins **A(0 ; 0)** et **B(60 ; 80)**.",
+      "tasks": [
+        {
+          "prompt": "Calcule les coordonnées du milieu de [AB].",
+          "points": 2,
+          "answer": "I(30 ; 40)."
+        },
+        {
+          "prompt": "Calcule la longueur AB.",
+          "points": 3,
+          "answer": "AB² = 3 600 + 6 400 = 10 000 ; **AB = 100 m**."
+        },
+        {
+          "prompt": "Que représente AB pour le terrain ?",
+          "points": 1,
+          "answer": "La diagonale."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans M(3 ; −2), l'abscisse est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "3"
+          },
+          {
+            "id": "b",
+            "label": "−2"
+          },
+          {
+            "id": "c",
+            "label": "1"
+          }
+        ],
+        "answer": "a",
+        "hint": "Premier nombre.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A(−2 ; 4), B(6 ; 8) : abscisse du milieu ?",
+        "answer": "2",
+        "hint": "(−2 + 6)/2.",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "O(0 ; 0), B(3 ; 4) : OB ?",
+        "answer": "5",
+        "hint": "Pythagore.",
+        "steps": [
+          "√25 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "M(5 ; 1) milieu de [AB], A(2 ; −3) : xB ?",
+        "answer": "8",
+        "hint": "xB = 2xM − xA.",
+        "steps": [
+          "10 − 2 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : le milieu de [AB] a pour abscisse (xA + xB)/2.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Moyenne.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Point : (abscisse ; ordonnée).",
+        "Repère orthonormé : axes perpendiculaires, même unité.",
+        "Milieu : moyennes des coordonnées.",
+        "AB = √((xB − xA)² + (yB − yA)²).",
+        "Symétrique par rapport à O : (−x ; −y)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Abscisse ?",
+          "back": "Coordonnée horizontale (x)."
+        },
+        {
+          "front": "Milieu ?",
+          "back": "Moyenne des abscisses et des ordonnées."
+        },
+        {
+          "front": "Distance AB ?",
+          "back": "√((xB − xA)² + (yB − yA)²)."
+        },
+        {
+          "front": "Symétrique de (x ; y) par rapport à O ?",
+          "back": "(−x ; −y)."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A(1 ; 2), B(7 ; 10) : AB ?",
+          "answer": "10",
+          "hint": "Pythagore.",
+          "steps": [
+            "√100 = 10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A(0 ; 2), B(6 ; 8) : ordonnée du milieu ?",
+          "answer": "5",
+          "hint": "(2 + 8)/2.",
+          "steps": [
+            "5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : (3 ; −2) est dans le quadrant en bas à droite.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "x > 0, y < 0.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les formules correctes.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "xI = (xA + xB)/2"
+            },
+            {
+              "id": "b",
+              "label": "AB = √((xB − xA)² + (yB − yA)²)"
+            },
+            {
+              "id": "c",
+              "label": "AB = xB − xA"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Pythagore.",
+          "steps": [
+            "AB n'est pas une simple différence."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Symétrique de (4 ; −3) par rapport à O : abscisse ?",
+          "answer": "-4",
+          "hint": "Opposé.",
+          "steps": [
+            "−4."
+          ]
+        }
+      ]
+    }
+  ]
+}

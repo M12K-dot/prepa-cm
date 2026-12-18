@@ -1,0 +1,274 @@
+{
+  "slug": "gce-o-geo-map-reading",
+  "locale": "en",
+  "topicCode": "GO.GEO.MAP_READING",
+  "title": "Map work: scale, distance, direction, bearings and grid references",
+  "subject": "GEO",
+  "exams": ["GCE_O"],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Map work and physical geography",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Convert a distance measured on a map into the real distance on the ground using the scale",
+    "Give and interpret direction as compass points and as three-figure bearings",
+    "Locate a place with a four-figure and a six-figure grid reference"
+  ],
+  "competences": [
+    "Read a Cameroonian topographic map (1:50 000) and extract measurements accurately",
+    "State every answer with its correct unit and the agreed number of figures"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["GCE-O.GEO.MAP.1"],
+  "sources": ["gce-o-camgceb-downloads", "gce-o-camgceb-ordinary-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A farmer near Bamenda wants to know how far the market is from his field, and a surveyor must tell a driver exactly where a new borehole is. Both read the same tool: a **topographic map**. In the GCE Ordinary Level, map work is examined on a 1:50 000 extract and candidates are expected to measure distances, give directions as bearings and quote grid references.\n\nExaminers repeatedly report that marks are lost because candidates forget to convert the scale, or give a bearing with fewer than three figures. This lesson fixes the method and the units."
+    },
+    {
+      "type": "explain",
+      "title": "Scale: linking the map to the ground",
+      "md": "The **scale** of a map tells you how many centimetres on the ground are represented by one centimetre on the map. It is written as a **representative fraction** such as **1:50 000**, meaning 1 cm on the map = 50 000 cm on the ground.\n\nTo turn a map distance into a real distance:\n\n1. Measure the distance on the map in **centimetres**.\n2. Multiply by the scale denominator to get the ground distance **in centimetres**.\n3. Divide by 100 000 to convert centimetres to **kilometres** (100 000 cm = 1 km).\n\nSo on a 1:50 000 map, 1 cm represents 50 000 cm = 0.5 km.",
+      "simpler": "The scale is a zoom factor. On a 1:50 000 map every real distance has been shrunk 50 000 times, so you measure on paper then multiply back up.",
+      "more": "For a curved road, lay a thread along the road, mark its length, then straighten the thread against the ruler before converting. A straight ruler would under-measure a winding road."
+    },
+    {
+      "type": "lab",
+      "title": "From map distance to ground distance",
+      "md": "Move the sliders: a distance measured on the map, and the scale denominator. The ground distance in kilometres is read below.",
+      "params": [
+        { "name": "d", "label": "distance on the map (cm)", "min": 0, "max": 30, "step": 0.1, "value": 8 },
+        { "name": "S", "label": "scale denominator (1 : S)", "min": 10000, "max": 100000, "step": 5000, "value": 50000 }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 30,
+        "xLabel": "map distance (cm)",
+        "yLabel": "ground distance (km)",
+        "curves": [
+          { "expr": "x*S/100000", "label": "ground km" }
+        ]
+      },
+      "outputs": [
+        { "label": "ground distance", "expr": "d*S/100000", "unit": "km", "digits": 2 }
+      ],
+      "caption": "At a fixed scale the ground distance is proportional to the map distance; a larger denominator (smaller-scale map) stretches each centimetre into more kilometres."
+    },
+    {
+      "type": "explain",
+      "title": "Direction, bearings and grid references",
+      "md": "**Compass direction** uses the eight points N, NE, E, SE, S, SW, W, NW. For precise work geographers use a **bearing**: the angle measured **clockwise from north**, always written with **three figures** (e.g. 045°, 008°, 270°).\n\nThe **back bearing** is the bearing of the return journey. If the forward bearing is less than 180°, add 180°; if it is 180° or more, subtract 180°.\n\nOn the map a grid of blue lines gives a **grid reference**. The vertical lines are **eastings** (numbered left to right) and the horizontal lines are **northings** (numbered bottom to top). You always read **eastings first, then northings** — remember \"**along the corridor, then up the stairs**\".\n\n- A **four-figure** reference names a whole square, e.g. 1934.\n- A **six-figure** reference divides each square into tenths for a precise point, e.g. 194347.",
+      "simpler": "A bearing is just a clock angle starting at north and turning right. A grid reference is like seat numbering: go across first, then up."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"180\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"20\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"100\" y1=\"100\" x2=\"156.6\" y2=\"43.4\" stroke=\"#1769aa\" stroke-width=\"2.5\"/><polygon points=\"156.6,43.4 148,46 153,51\" fill=\"#1769aa\"/><path d=\"M100 50 A50 50 0 0 1 135.4 64.6\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><text x=\"100\" y=\"14\" font-size=\"13\" text-anchor=\"middle\">N</text><text x=\"190\" y=\"104\" font-size=\"13\" text-anchor=\"middle\">E</text><text x=\"100\" y=\"195\" font-size=\"13\" text-anchor=\"middle\">S</text><text x=\"10\" y=\"104\" font-size=\"13\" text-anchor=\"middle\">W</text><text x=\"128\" y=\"44\" font-size=\"11\" fill=\"#c0392b\">045°</text></svg>",
+      "alt": "A compass circle with north at the top; an arrow points north-east and the angle from north, measured clockwise, is marked 045 degrees.",
+      "caption": "A bearing is the angle turned clockwise from north. North-east is 045°."
+    },
+    {
+      "type": "method",
+      "title": "Measuring a bearing and reading a six-figure reference",
+      "steps": [
+        "Bearing: join the two points with a straight line and draw a short north line through the starting point.",
+        "Place the protractor with 0° on north and read the angle clockwise to the line; write it with three figures.",
+        "Six-figure reference: read the easting line to the left of the point, then estimate the tenths across the square and add that digit.",
+        "Read the northing line below the point, estimate the tenths up the square and add that digit.",
+        "Write the three easting figures, then the three northing figures, with no space: e.g. 194347."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Converting a map distance",
+      "statement": "On a 1:50 000 map, the straight road from a school to a bridge measures 8.4 cm. What is the real distance in kilometres?",
+      "steps": [
+        "Ground distance in cm = 8.4 × 50 000 = 420 000 cm.",
+        "Convert to km: 420 000 ÷ 100 000 = 4.2 km."
+      ],
+      "result": "The real distance is 4.2 km."
+    },
+    {
+      "type": "example",
+      "title": "Forward bearing and back bearing",
+      "statement": "A path from village A to village B has a bearing of 065°. What is the bearing of the return path, from B to A?",
+      "steps": [
+        "The forward bearing 065° is less than 180°, so add 180°.",
+        "Back bearing = 065° + 180° = 245°."
+      ],
+      "result": "The back bearing from B to A is 245°.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "On a 1:50 000 map, how many kilometres on the ground does 1 cm on the map represent?",
+        "choices": [
+          { "id": "a", "label": "0.5 km" },
+          { "id": "b", "label": "5 km", "whyWrong": "That would be 1:500 000; here 1 cm = 50 000 cm = 0.5 km." },
+          { "id": "c", "label": "50 km", "whyWrong": "50 000 cm is 0.5 km, not 50 km." }
+        ],
+        "answer": "a",
+        "hint": "100 000 cm = 1 km.",
+        "steps": ["1 cm × 50 000 = 50 000 cm = 50 000 ÷ 100 000 = 0.5 km."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: in a grid reference you read the northings (up) before the eastings (across).",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "f",
+        "hint": "\"Along the corridor, then up the stairs.\"",
+        "steps": ["Eastings are read first, then northings, so the statement is false."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A distance of 6 cm is measured on a 1:50 000 map. Give the real distance in kilometres.",
+        "answer": "3",
+        "hint": "Multiply by 50 000, then divide by 100 000.",
+        "steps": ["6 × 50 000 = 300 000 cm = 3 km."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "The bearing from P to Q is 110°. Give the back bearing from Q to P, in degrees.",
+        "answer": "290",
+        "hint": "110° is less than 180°, so add 180°.",
+        "steps": ["Back bearing = 110° + 180° = 290°."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"The road is 7 cm long on a 1:50 000 map, so it is 350 000 km on the ground.\"",
+      "why": "The multiplication 7 × 50 000 = 350 000 gives the ground distance in centimetres, not kilometres. The final conversion to kilometres was forgotten.",
+      "right": "350 000 cm ÷ 100 000 = 3.5 km."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On a 1:50 000 map two towns are 12.5 cm apart in a straight line. Calculate the real distance in kilometres.",
+        "answer": "6.25",
+        "hint": "Map cm × 50 000 ÷ 100 000.",
+        "steps": ["12.5 × 50 000 = 625 000 cm.", "625 000 ÷ 100 000 = 6.25 km."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Scale 1:50 000 means 1 cm on the map = 0.5 km on the ground.",
+        "Ground distance (km) = map distance (cm) × scale denominator ÷ 100 000.",
+        "A bearing is measured clockwise from north and written with three figures (e.g. 045°).",
+        "Back bearing = forward bearing + 180° (if < 180°) or − 180° (if ≥ 180°).",
+        "Grid reference: eastings first, then northings — along the corridor, then up the stairs."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "What does a scale of 1:50 000 mean?", "back": "1 cm on the map represents 50 000 cm = 0.5 km on the ground." },
+        { "front": "Formula for ground distance", "back": "map distance (cm) × scale denominator ÷ 100 000 = distance in km." },
+        { "front": "What is a bearing?", "back": "An angle measured clockwise from north, written with three figures." },
+        { "front": "How do you find a back bearing?", "back": "Add 180° if the forward bearing is less than 180°, otherwise subtract 180°." },
+        { "front": "Order of reading a grid reference", "back": "Eastings (across) first, then northings (up)." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which of these is correctly written as a three-figure bearing?",
+          "choices": [
+            { "id": "a", "label": "008°" },
+            { "id": "b", "label": "8°", "whyWrong": "A bearing must always have three figures: 008°." },
+            { "id": "c", "label": "80 km", "whyWrong": "A bearing is an angle in degrees, not a distance." }
+          ],
+          "answer": "a",
+          "hint": "Three figures, in degrees.",
+          "steps": ["Bearings are always written with three figures, so 8° becomes 008°."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A river measures 9 cm on a 1:50 000 map. Give its real length in kilometres.",
+          "answer": "4.5",
+          "hint": "× 50 000 ÷ 100 000.",
+          "steps": ["9 × 50 000 = 450 000 cm = 4.5 km."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "The bearing from A to B is 205°. Give the back bearing from B to A, in degrees.",
+          "answer": "25",
+          "hint": "205° is more than 180°, so subtract 180°.",
+          "steps": ["Back bearing = 205° − 180° = 025°, i.e. 25°."]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Put the steps for finding a real distance in the correct order.",
+          "data": {
+            "items": [
+              { "id": "m", "label": "Measure the distance on the map in centimetres" },
+              { "id": "x", "label": "Multiply by the scale denominator" },
+              { "id": "k", "label": "Divide by 100 000 to get kilometres" }
+            ]
+          },
+          "answer": "m,x,k",
+          "hint": "Measure, scale up, then convert the units.",
+          "steps": ["First measure (m), then multiply by the scale (x), then convert cm to km (k)."]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "A straight road is 15 cm on a 1:50 000 map. A second map of the same road uses a scale of 1:25 000. How long will the road be on the second map?",
+          "choices": [
+            { "id": "a", "label": "30 cm" },
+            { "id": "b", "label": "7.5 cm", "whyWrong": "A larger scale (smaller denominator) makes the road longer on paper, not shorter." },
+            { "id": "c", "label": "15 cm", "whyWrong": "The scale changed, so the paper length must change." }
+          ],
+          "answer": "a",
+          "hint": "Real length = 7.5 km. Find the map length at 1:25 000.",
+          "steps": ["Real length = 15 × 50 000 ÷ 100 000 = 7.5 km = 750 000 cm.", "At 1:25 000: 750 000 ÷ 25 000 = 30 cm."]
+        }
+      ]
+    }
+  ]
+}

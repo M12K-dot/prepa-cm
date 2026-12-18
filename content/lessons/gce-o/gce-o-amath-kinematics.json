@@ -1,0 +1,382 @@
+{
+  "slug": "gce-o-amath-kinematics",
+  "locale": "en",
+  "topicCode": "GO.AMATH.MECH",
+  "title": "Kinematics and Newton's laws",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Calculus and mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Distinguish displacement, velocity and acceleration",
+    "Use the equations of uniform acceleration",
+    "Apply F = ma to simple problems"
+  ],
+  "competences": [
+    "Choose the correct equation of motion",
+    "Link velocity to the derivative of displacement"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.AMATH.MEC.1"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A bush taxi leaves a stop and picks up speed, then brakes at a junction. To describe the journey you need displacement, velocity and acceleration, and to explain it you need force and mass."
+    },
+    {
+      "type": "definition",
+      "term": "Basic quantities",
+      "md": "**Displacement** s is distance moved in a given direction (metres). **Velocity** v is the rate of change of displacement (m/s). **Acceleration** a is the rate of change of velocity (m/s²). Velocity and acceleration are vectors, so a negative sign means the opposite direction."
+    },
+    {
+      "type": "formula",
+      "label": "Equations of uniform acceleration",
+      "expr": "v = u + at;   s = ut + ½at²;   v² = u² + 2as",
+      "md": "u is the initial velocity, v the final velocity, a the constant acceleration, t the time and s the displacement."
+    },
+    {
+      "type": "explain",
+      "title": "Using calculus",
+      "md": "When acceleration is not constant, use calculus: **v = ds/dt** and **a = dv/dt**. If s = 2t² + t, then v = 4t + 1 and a = 4. Going the other way, integrate. On a velocity-time graph the gradient is acceleration and the area under the graph is displacement.",
+      "simpler": "Differentiate to go from s to v to a."
+    },
+    {
+      "type": "explain",
+      "title": "Newton's laws",
+      "md": "First law: a body stays at rest or moves at constant velocity unless a resultant force acts. Second law: **F = ma**, with F the resultant force in newtons. Third law: to every action there is an equal and opposite reaction. A resultant force produces acceleration in the direction of that force.",
+      "simpler": "Add the forces along the line of motion first."
+    },
+    {
+      "type": "method",
+      "title": "Solving a motion problem",
+      "steps": [
+        "Draw a sketch and choose a positive direction.",
+        "List u, v, a, s, t, marking the unknown.",
+        "Choose the equation that has the three known and the one unknown.",
+        "Substitute, solve, and check the sign and the units."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Uniform acceleration",
+      "statement": "A car starts from rest with a = 2 m/s². Find its speed and distance after 5 s.",
+      "steps": [
+        "v = 0 + 2(5) = 10 m/s.",
+        "s = 0 + ½(2)(25) = 25 m."
+      ],
+      "result": "10 m/s and 25 m."
+    },
+    {
+      "type": "example",
+      "title": "Braking",
+      "statement": "A lorry at 20 m/s decelerates at 4 m/s². Find the stopping distance.",
+      "steps": [
+        "v² = u² + 2as with v = 0.",
+        "0 = 400 − 8s.",
+        "s = 50."
+      ],
+      "result": "50 m."
+    },
+    {
+      "type": "example",
+      "title": "Newton's second law",
+      "statement": "A 1 200 kg car has a resultant force of 3 000 N. Find the acceleration.",
+      "steps": [
+        "a = F ÷ m.",
+        "a = 3 000 ÷ 1 200 = 2.5."
+      ],
+      "result": "2.5 m/s²."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The rate of change of velocity is called",
+        "choices": [
+          {
+            "id": "a",
+            "label": "acceleration"
+          },
+          {
+            "id": "b",
+            "label": "displacement",
+            "whyWrong": "That is distance in a direction."
+          },
+          {
+            "id": "c",
+            "label": "momentum",
+            "whyWrong": "That is mass × velocity."
+          }
+        ],
+        "answer": "a",
+        "hint": "Velocity changes.",
+        "steps": [
+          "a = dv/dt."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the area under a velocity-time graph gives the displacement.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Area = velocity × time.",
+        "steps": [
+          "Area under v-t = displacement."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A body with u = 0 and a = 3 m/s² moves for 4 s. Find v in m/s.",
+        "answer": "12",
+        "hint": "v = u + at.",
+        "steps": [
+          "v = 0 + 3(4) = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the acceleration in m/s² of a 100 kg object under a resultant force of 300 N.",
+        "answer": "3",
+        "hint": "a = F/m.",
+        "steps": [
+          "300 ÷ 100 = 3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The equation v = u + at works for any motion.",
+      "why": "It only works when acceleration is constant. For variable acceleration, differentiate or integrate.",
+      "right": "State that a is constant before using the equations."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Resultant force = driving force only.",
+      "why": "Resistance forces such as friction must be subtracted: F = driving force − friction.",
+      "right": "Use the resultant force in F = ma."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 100 kg cart is pushed with 500 N against friction of 200 N. Find its acceleration in m/s².",
+        "answer": "3",
+        "hint": "Resultant first.",
+        "steps": [
+          "Resultant = 500 − 200 = 300 N.",
+          "a = 300 ÷ 100 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Given s = 2t² + t (metres), find the velocity in m/s at t = 3 s.",
+        "answer": "13",
+        "hint": "v = ds/dt.",
+        "steps": [
+          "v = 4t + 1.",
+          "At t = 3: 13."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a car can have zero acceleration while moving.",
+      "model": "Acceleration is the rate of change of velocity. If the car keeps a steady speed in a straight line, its velocity does not change, so the acceleration is zero even though the car is moving. By Newton's first law the resultant force is then zero.",
+      "checklist": [
+        "a is change of velocity",
+        "Constant velocity gives a = 0",
+        "Resultant force is zero"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A train leaving the station",
+      "situation": "A train starts from rest and accelerates uniformly at 0.5 m/s² for 40 s.",
+      "tasks": [
+        {
+          "prompt": "(a) Find its speed after 40 s.",
+          "answer": "v = 0 + 0.5(40) = **20 m/s**."
+        },
+        {
+          "prompt": "(b) Find the distance covered.",
+          "answer": "s = ½(0.5)(1 600) = **400 m**."
+        },
+        {
+          "prompt": "(c) The train mass is 2 000 kg. Find the resultant force.",
+          "answer": "F = 2 000 × 0.5 = **1 000 N**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "v = ds/dt and a = dv/dt.",
+        "For constant a: v = u + at; s = ut + ½at²; v² = u² + 2as.",
+        "Gradient of a v-t graph is acceleration; area is displacement.",
+        "F = ma uses the resultant force.",
+        "Newton's first law: no resultant force, no change in velocity.",
+        "Third law: equal and opposite reaction."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Velocity",
+          "back": "Rate of change of displacement"
+        },
+        {
+          "front": "Acceleration",
+          "back": "Rate of change of velocity"
+        },
+        {
+          "front": "v = u + at",
+          "back": "Valid for constant acceleration"
+        },
+        {
+          "front": "Newton's second law",
+          "back": "F = ma"
+        },
+        {
+          "front": "Unit of force",
+          "back": "Newton (kg·m/s²)"
+        },
+        {
+          "front": "Area under v-t graph",
+          "back": "Displacement"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The SI unit of acceleration is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "m/s²"
+            },
+            {
+              "id": "b",
+              "label": "m/s",
+              "whyWrong": "That is velocity."
+            },
+            {
+              "id": "c",
+              "label": "N",
+              "whyWrong": "That is force."
+            }
+          ],
+          "answer": "a",
+          "hint": "Velocity per second.",
+          "steps": [
+            "m/s²."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A body at u = 5 m/s accelerates at 2 m/s² for 3 s. Find v.",
+          "answer": "11",
+          "hint": "v = u + at.",
+          "steps": [
+            "5 + 6 = 11."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the force in N needed to accelerate a 50 kg object at 4 m/s².",
+          "answer": "200",
+          "hint": "F = ma.",
+          "steps": [
+            "50 × 4 = 200."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A body from rest travels 45 m in 3 s at constant acceleration. Find a.",
+          "answer": "10",
+          "hint": "s = ½at².",
+          "steps": [
+            "45 = ½a(9).",
+            "a = 10."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A car at 30 m/s brakes at 5 m/s². Find the stopping distance in metres.",
+          "answer": "90",
+          "hint": "v² = u² + 2as.",
+          "steps": [
+            "0 = 900 − 10s.",
+            "s = 90."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "slug": "bac-pc-cinetique-chimique",
+  "locale": "fr",
+  "topicCode": "FS.CHI.CINETIQUE",
+  "title": "Cinétique chimique : vitesse de réaction, facteurs cinétiques et temps de demi-réaction",
+  "subject": "CHI",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Cinétique chimique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Définir et calculer une vitesse volumique de formation ou de disparition (moyenne et instantanée)",
+    "Déterminer graphiquement un temps de demi-réaction",
+    "Expliquer l'influence de la température, des concentrations et d'un catalyseur"
+  ],
+  "competences": [
+    "Exploiter un tableau de mesures ou une courbe [produit] = f(t)",
+    "Construire un tableau d'avancement pour trouver la valeur finale attendue"
+  ],
+  "prerequisites": [
+    "FX.CHI.REACTION",
+    "CHI.MOLE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.CHI.T.CINETIQUE"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le fer d'un toit de tôle à Limbé rouille en quelques années, alors que le gaz d'une bouteille de butane brûle en une fraction de seconde. Le lait frais se conserve mieux au réfrigérateur qu'au soleil du marché. Toutes ces observations parlent de la **rapidité** des réactions chimiques.\n\nLa **cinétique chimique** étudie l'évolution d'une réaction au cours du temps : à quelle vitesse se forme un produit, et comment accélérer ou ralentir une transformation."
+    },
+    {
+      "type": "explain",
+      "title": "Réactions lentes, réactions rapides et suivi temporel",
+      "md": "Une réaction est **rapide** si elle semble terminée dès que les réactifs sont mélangés (précipitation, réaction acide-base). Elle est **lente** si son évolution dure de quelques secondes à plusieurs heures et peut être suivie à l'œil ou avec un appareil.\n\nPour suivre une réaction lente, on mesure à différentes dates la concentration d'une espèce : par **dosage** de prélèvements (après une **trempe**, c'est-à-dire un refroidissement brusque dans l'eau glacée qui bloque la réaction), par **spectrophotométrie** (espèce colorée), par **conductimétrie** (ions) ou par mesure de **pression** (gaz).",
+      "simpler": "On prend des « photos » du mélange à différentes dates, et on regarde comment la quantité de produit augmente."
+    },
+    {
+      "type": "lab",
+      "title": "Disparition d'un réactif : [A] = c₀·e^(−kt)",
+      "caption": "Le temps de demi-réaction t½ = ln2 / k ne dépend pas de c₀ pour cette loi. Plus k est grand, plus la réaction est rapide.",
+      "params": [
+        {
+          "name": "c",
+          "label": "c₀",
+          "min": 0.1,
+          "max": 1,
+          "step": 0.1,
+          "value": 0.5,
+          "unit": "mol/L"
+        },
+        {
+          "name": "k",
+          "label": "k",
+          "min": 0.05,
+          "max": 1,
+          "step": 0.05,
+          "value": 0.2,
+          "unit": "min⁻¹"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 1.05,
+        "curves": [
+          {
+            "expr": "c*exp(-k*x)"
+          }
+        ],
+        "xLabel": "t (min)",
+        "yLabel": "[A] (mol/L)"
+      },
+      "outputs": [
+        {
+          "label": "t½",
+          "expr": "ln(2)/k",
+          "digits": 1,
+          "unit": "min"
+        },
+        {
+          "label": "[A] à t½",
+          "expr": "c/2",
+          "digits": 3,
+          "unit": "mol/L"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Vitesse volumique de formation",
+      "md": "La **vitesse volumique de formation** d'un produit P à la date t est la dérivée de sa concentration par rapport au temps : v(t) = d[P]/dt. Elle s'exprime en mol·L⁻¹·s⁻¹ (ou mol·L⁻¹·min⁻¹). Pour un réactif R, la vitesse de disparition est −d[R]/dt (positive)."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse moyenne entre t₁ et t₂",
+      "expr": "v_moy = ([P]₂ − [P]₁) / (t₂ − t₁)",
+      "md": "La vitesse instantanée à la date t est le **coefficient directeur de la tangente** à la courbe [P] = f(t) au point d'abscisse t."
+    },
+    {
+      "type": "definition",
+      "term": "Temps de demi-réaction",
+      "md": "Le **temps de demi-réaction** t½ est la durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale. Pour un produit, c'est la date à laquelle [P] = [P]final / 2."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Facteurs cinétiques",
+      "md": "La vitesse d'une réaction augmente quand :\n\n- la **température** augmente (les entités réagissent plus souvent et plus efficacement) ;\n- la **concentration des réactifs** augmente (plus de chocs entre entités) ;\n- on ajoute un **catalyseur**, espèce qui accélère la réaction **sans figurer dans l'équation-bilan** et sans modifier l'état final.\n\nAu cours d'une réaction, la vitesse **diminue** généralement, car les réactifs sont consommés."
+    },
+    {
+      "type": "explain",
+      "title": "Lire une courbe de cinétique",
+      "md": "Sur une courbe [P] = f(t) :\n\n- la courbe croît puis tend vers une **asymptote horizontale** [P]final : la réaction est terminée ;\n- la pente (tangente) est forte au début, puis diminue : la vitesse décroît ;\n- t½ se lit en traçant l'horizontale [P]final / 2 jusqu'à la courbe, puis en descendant sur l'axe des temps.\n\nLa valeur [P]final se vérifie avec un **tableau d'avancement** : elle correspond à l'avancement maximal xmax fixé par le réactif limitant.",
+      "more": "Les catalyseurs sont partout : les enzymes de la digestion, la catalase qui décompose l'eau oxygénée sur une plaie, ou le pot catalytique des voitures."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 150'><line x1='30' y1='130' x2='250' y2='130' stroke='#475569'/><line x1='30' y1='140' x2='30' y2='10' stroke='#475569'/><line x1='30' y1='30' x2='245' y2='30' stroke='#64748b' stroke-dasharray='4 3'/><text x='0' y='34' font-size='11'>[P]f</text><path d='M30 130 C 50 70, 80 45, 130 35 S 200 30, 245 30' fill='none' stroke='#047857' stroke-width='2.5'/><line x1='30' y1='80' x2='62' y2='80' stroke='#d97706' stroke-dasharray='3 3'/><line x1='62' y1='80' x2='62' y2='130' stroke='#d97706' stroke-dasharray='3 3'/><text x='0' y='84' font-size='11' fill='#d97706'>[P]f/2</text><text x='56' y='144' font-size='12' fill='#d97706'>t½</text><text x='240' y='144' font-size='12'>t</text><text x='34' y='16' font-size='12'>[P]</text></svg>",
+      "alt": "Courbe verte de la concentration d'un produit en fonction du temps, qui monte vite puis tend vers une asymptote [P]f ; une construction en pointillés orange montre la date t½ où la concentration vaut la moitié de [P]f.",
+      "caption": "Détermination graphique du temps de demi-réaction."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter un suivi cinétique",
+      "steps": [
+        "Écrire l'équation-bilan et dresser le tableau d'avancement pour trouver xmax et la concentration finale attendue.",
+        "Tracer (ou lire) la courbe [P] = f(t).",
+        "Pour une vitesse moyenne : calculer Δ[P]/Δt entre deux dates.",
+        "Pour une vitesse instantanée : tracer la tangente et calculer son coefficient directeur.",
+        "Pour t½ : chercher la date où [P] = [P]final / 2."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Oxydation des ions iodure par les ions peroxodisulfate",
+      "statement": "On suit la formation du diiode dans la réaction 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻. Mesures : t (min) = 0 ; 5 ; 10 ; 20 ; 30 ; 40 ; 60 et [I₂] (mmol/L) = 0 ; 4,0 ; 6,8 ; 10,0 ; 11,4 ; 11,9 ; 12,0. Calcule la vitesse moyenne entre 0 et 10 min, puis entre 20 et 40 min, et estime t½.",
+      "steps": [
+        "Entre 0 et 10 min : v = (6,8 − 0) / 10 = 0,68 mmol·L⁻¹·min⁻¹.",
+        "Entre 20 et 40 min : v = (11,9 − 10,0) / 20 = 0,095 mmol·L⁻¹·min⁻¹.",
+        "La vitesse diminue : les réactifs s'épuisent.",
+        "[I₂]final = 12,0 mmol/L, donc on cherche [I₂] = 6,0 mmol/L : entre 5 min (4,0) et 10 min (6,8).",
+        "Par interpolation linéaire : t½ ≈ 5 + 5 × (6,0 − 4,0) / (6,8 − 4,0) ≈ 8,6 min."
+      ],
+      "result": "v ≈ 0,68 puis 0,095 mmol·L⁻¹·min⁻¹ ; t½ ≈ 9 min."
+    },
+    {
+      "type": "example",
+      "title": "Concentration finale attendue",
+      "statement": "On mélange 1,0 mmol d'ions S₂O₈²⁻ et 5,0 mmol d'ions I⁻ ; le volume total est 100 mL. Quelle est la concentration finale en diiode ?",
+      "steps": [
+        "Tableau d'avancement : n(S₂O₈²⁻) = 1,0 − x et n(I⁻) = 5,0 − 2x (en mmol).",
+        "S₂O₈²⁻ épuisé pour x = 1,0 mmol ; I⁻ épuisé pour x = 2,5 mmol.",
+        "Le réactif limitant est S₂O₈²⁻ : xmax = 1,0 mmol, donc n(I₂)final = 1,0 mmol.",
+        "[I₂]final = 1,0 mmol / 0,100 L = 10 mmol/L."
+      ],
+      "result": "[I₂]final = 10 mmol/L = 1,0 × 10⁻² mol/L."
+    },
+    {
+      "type": "example",
+      "title": "Rôle d'un catalyseur",
+      "statement": "La décomposition de l'eau oxygénée, 2 H₂O₂ → 2 H₂O + O₂, est très lente à température ambiante. Quelques gouttes de solution d'ions fer(III) provoquent un dégagement rapide de dioxygène. Les ions Fe³⁺ apparaissent-ils dans l'équation-bilan ? L'état final change-t-il ?",
+      "steps": [
+        "Les ions Fe³⁺ sont consommés puis régénérés : ils ne figurent pas dans l'équation-bilan.",
+        "Ils accélèrent la réaction mais ne changent ni xmax ni la quantité finale de O₂."
+      ],
+      "result": "Fe³⁺ est un catalyseur : il modifie la vitesse, pas l'état final.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lequel de ces paramètres n'est PAS un facteur cinétique ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La température",
+            "whyWrong": "La température est le facteur cinétique le plus courant."
+          },
+          {
+            "id": "b",
+            "label": "La concentration des réactifs",
+            "whyWrong": "Plus de réactifs par litre : plus de chocs efficaces."
+          },
+          {
+            "id": "c",
+            "label": "La couleur du récipient"
+          }
+        ],
+        "answer": "c",
+        "hint": "Un facteur cinétique agit sur la fréquence ou l'efficacité des chocs entre entités.",
+        "steps": [
+          "La couleur du récipient n'a pas d'effet sur les chocs entre entités réactives."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un catalyseur permet d'obtenir davantage de produit à la fin de la réaction.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Que devient l'avancement maximal ?",
+        "steps": [
+          "Un catalyseur accélère la réaction mais ne change pas l'état final : xmax est fixé par le réactif limitant."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "La concentration d'un produit passe de 0 à 8,0 mmol/L en 4,0 min. Calcule la vitesse moyenne de formation en mmol·L⁻¹·min⁻¹.",
+        "answer": "2",
+        "hint": "v = Δ[P] / Δt.",
+        "steps": [
+          "v = 8,0 / 4,0 = 2,0 mmol·L⁻¹·min⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dans un suivi cinétique, la concentration finale du produit est 12,0 mmol/L. Quelle est sa concentration, en mmol/L, à la date t½ ?",
+        "answer": "6",
+        "hint": "À t½, l'avancement vaut la moitié de sa valeur finale.",
+        "steps": [
+          "[P](t½) = 12,0 / 2 = 6,0 mmol/L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On mélange 2,0 mmol de S₂O₈²⁻ et 3,0 mmol de I⁻ (réaction 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻). Quel est l'avancement maximal, en mmol ?",
+        "answer": "1.5",
+        "hint": "Compare 2,0 / 1 et 3,0 / 2.",
+        "steps": [
+          "S₂O₈²⁻ s'épuise pour x = 2,0 mmol ; I⁻ s'épuise pour 3,0 − 2x = 0, soit x = 1,5 mmol.",
+          "La plus petite valeur l'emporte : xmax = 1,5 mmol (I⁻ limitant)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Coche toutes les actions qui augmentent la vitesse initiale d'une réaction en solution.",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Chauffer le mélange"
+          },
+          {
+            "id": "b",
+            "label": "Utiliser des solutions de réactifs plus concentrées"
+          },
+          {
+            "id": "c",
+            "label": "Ajouter beaucoup d'eau distillée",
+            "whyWrong": "Diluer diminue les concentrations, donc la vitesse."
+          },
+          {
+            "id": "d",
+            "label": "Ajouter un catalyseur adapté"
+          }
+        ],
+        "answer": "a,b,d",
+        "hint": "Pense aux trois facteurs cinétiques du cours.",
+        "steps": [
+          "Température, concentration des réactifs et catalyseur augmentent la vitesse.",
+          "La dilution la diminue."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lire t½ comme la moitié de la durée totale de la réaction.",
+      "why": "La réaction n'avance pas à vitesse constante : elle est rapide au début puis ralentit. La moitié du produit se forme bien avant la moitié de la durée.",
+      "right": "t½ est la date où [P] = [P]final / 2, lue sur la courbe."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la vitesse instantanée avec deux points éloignés de la courbe.",
+      "why": "Deux points éloignés donnent une vitesse moyenne, différente de la vitesse à une date précise.",
+      "right": "Tracer la tangente au point de date t et calculer son coefficient directeur."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Vitesse volumique de formation : v = d[P]/dt, pente de la tangente à [P] = f(t).",
+        "Vitesse moyenne : Δ[P]/Δt entre deux dates.",
+        "La vitesse diminue au cours du temps, car les réactifs sont consommés.",
+        "t½ : date où l'avancement vaut xmax/2.",
+        "Facteurs cinétiques : température, concentrations, catalyseur (qui ne change pas l'état final)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vitesse volumique de formation d'un produit",
+          "back": "v(t) = d[P]/dt (mol·L⁻¹·s⁻¹)"
+        },
+        {
+          "front": "Temps de demi-réaction",
+          "back": "Date où l'avancement atteint la moitié de sa valeur finale."
+        },
+        {
+          "front": "Trois facteurs cinétiques",
+          "back": "Température, concentration des réactifs, catalyseur."
+        },
+        {
+          "front": "Catalyseur",
+          "back": "Accélère la réaction sans apparaître dans l'équation-bilan ni modifier l'état final."
+        },
+        {
+          "front": "Trempe",
+          "back": "Refroidissement brusque d'un prélèvement pour bloquer la réaction avant de le doser."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le temps de demi-réaction est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la moitié de la durée totale de la réaction",
+              "whyWrong": "La réaction ralentit : la moitié de l'avancement est atteinte bien avant."
+            },
+            {
+              "id": "b",
+              "label": "la date à laquelle l'avancement vaut la moitié de l'avancement final"
+            },
+            {
+              "id": "c",
+              "label": "la date à laquelle la vitesse s'annule",
+              "whyWrong": "La vitesse s'annule à la fin de la réaction."
+            }
+          ],
+          "answer": "b",
+          "hint": "Relis la définition.",
+          "steps": [
+            "x(t½) = xfinal / 2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "D'après les mesures de l'exemple ([I₂] = 6,8 mmol/L à 10 min et 10,0 mmol/L à 20 min), calcule la vitesse moyenne de formation du diiode entre 10 et 20 min, en mmol·L⁻¹·min⁻¹.",
+          "answer": "0.32",
+          "hint": "Δ[I₂] / Δt.",
+          "steps": [
+            "v = (10,0 − 6,8) / (20 − 10) = 3,2 / 10 = 0,32 mmol·L⁻¹·min⁻¹."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : à température constante, la vitesse de formation d'un produit diminue généralement au cours du temps.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Que deviennent les concentrations des réactifs ?",
+          "steps": [
+            "Les réactifs sont consommés, leurs concentrations baissent, donc la vitesse diminue."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Dans 50 mL de mélange, 1,0 mmol de S₂O₈²⁻ (réactif limitant) réagit avec des ions iodure en excès. Quelle est la concentration finale en diiode, en mmol/L ?",
+          "answer": "20",
+          "hint": "n(I₂)final = xmax ; convertis 50 mL en L.",
+          "steps": [
+            "xmax = 1,0 mmol, donc n(I₂) = 1,0 mmol.",
+            "[I₂] = 1,0 / 0,050 = 20 mmol/L."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pourquoi plonge-t-on un prélèvement dans l'eau glacée avant de le doser ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Pour bloquer la réaction et connaître la composition à la date du prélèvement"
+            },
+            {
+              "id": "b",
+              "label": "Pour accélérer le dosage",
+              "whyWrong": "Le refroidissement ralentit les réactions, il n'accélère rien."
+            },
+            {
+              "id": "c",
+              "label": "Pour modifier l'état final",
+              "whyWrong": "La trempe fige le système, elle ne modifie pas l'état final."
+            }
+          ],
+          "answer": "a",
+          "hint": "Effet de la température sur la vitesse.",
+          "steps": [
+            "Une température basse ralentit fortement la réaction : on « fige » la composition du prélèvement."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "La tangente à l'origine de la courbe [P] = f(t) passe par les points (0 min ; 0 mmol/L) et (4,0 min ; 10 mmol/L). Quelle est la vitesse initiale de formation, en mmol·L⁻¹·min⁻¹ ?",
+          "answer": "2.5",
+          "hint": "Coefficient directeur de la tangente.",
+          "steps": [
+            "v₀ = (10 − 0) / (4,0 − 0) = 2,5 mmol·L⁻¹·min⁻¹."
+          ]
+        }
+      ]
+    }
+  ]
+}

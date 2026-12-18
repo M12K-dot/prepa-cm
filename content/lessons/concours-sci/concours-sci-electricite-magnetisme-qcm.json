@@ -1,0 +1,389 @@
+{
+  "slug": "concours-sci-electricite-magnetisme-qcm",
+  "locale": "fr",
+  "topicCode": "CS.PHY.ELEC_QCM",
+  "title": "Électricité et magnétisme : circuits RC, RL, LC, champs et induction",
+  "subject": "PHY",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSPT",
+    "ENSTP",
+    "ENSAI",
+    "COLTECH",
+    "IUT",
+    "UCAC_ICAM",
+    "FMSB"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Électricité et magnétisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculer la constante de temps des circuits RC et RL",
+    "Calculer la période propre d'un circuit LC",
+    "Appliquer les forces de Laplace et de Lorentz",
+    "Appliquer la loi de Faraday"
+  ],
+  "competences": [
+    "Répondre vite à un QCM d'électricité et de magnétisme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.PHY.ELEC"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "En QCM, les formules d'électricité tombent chaque année : constante de temps, énergie d'un condensateur, force de Laplace, loi de Faraday. Les connaître par cœur et vérifier **l'unité** suffit pour gagner des points."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Circuits RC et RL",
+      "md": "- Circuit RC : constante de temps **τ = RC** (en s si R en Ω et C en F). À t = τ, le condensateur est chargé à 63 %.\n- Circuit RL : **τ = L/R**. Le courant s'établit en 5τ environ.\n- Énergie d'un condensateur : ½CU². Énergie d'une bobine : ½Li²."
+    },
+    {
+      "type": "formula",
+      "label": "Circuit LC (oscillations libres)",
+      "expr": "T₀ = 2π√(LC)",
+      "md": "L en henry, C en farad, T₀ en seconde. La fréquence est f₀ = 1/T₀."
+    },
+    {
+      "type": "explain",
+      "title": "Les effets magnétiques",
+      "md": "Un fil de longueur L parcouru par le courant I dans un champ B subit la **force de Laplace** F = B·I·L·sin α (maximale si le fil est perpendiculaire à B). Une charge q de vitesse v subit la **force de Lorentz** F = |q|·v·B·sin α. Cette force est perpendiculaire à v : elle courbe la trajectoire sans changer l'énergie cinétique.",
+      "simpler": "Le champ magnétique pousse les fils parcourus par un courant et courbe les charges en mouvement."
+    },
+    {
+      "type": "explain",
+      "title": "L'induction",
+      "md": "Quand le flux magnétique Φ à travers un circuit varie, il apparaît une force électromotrice : **e = − ΔΦ/Δt** (loi de Faraday). Le signe moins traduit la loi de Lenz : le courant induit s'oppose à la cause qui lui donne naissance. Le flux s'exprime en weber (Wb).",
+      "more": "Le flux est Φ = B·S·cos α pour un champ uniforme."
+    },
+    {
+      "type": "method",
+      "title": "Un QCM d'électricité",
+      "steps": [
+        "Repérer la formule : τ, T₀, énergie, F, e.",
+        "Convertir toutes les grandeurs en unités SI (µF en F, cm en m).",
+        "Calculer.",
+        "Vérifier l'unité du résultat."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Constante de temps",
+      "statement": "R = 10 kΩ et C = 100 µF. Calcule τ.",
+      "steps": [
+        "R = 10⁴ Ω ; C = 10⁻⁴ F.",
+        "τ = 10⁴ × 10⁻⁴ = 1."
+      ],
+      "result": "τ = 1 s."
+    },
+    {
+      "type": "example",
+      "title": "Énergie d'un condensateur",
+      "statement": "C = 2 µF sous 100 V. Calcule l'énergie.",
+      "steps": [
+        "W = ½CU² = ½ × 2·10⁻⁶ × 10⁴."
+      ],
+      "result": "W = 0,01 J."
+    },
+    {
+      "type": "example",
+      "title": "Force de Laplace",
+      "statement": "Fil de 0,3 m, I = 5 A, B = 0,2 T, fil perpendiculaire au champ.",
+      "steps": [
+        "F = B·I·L = 0,2 × 5 × 0,3."
+      ],
+      "result": "F = 0,3 N."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La constante de temps d'un circuit RL est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L/R"
+          },
+          {
+            "id": "b",
+            "label": "RL",
+            "whyWrong": "RL n'a pas la dimension d'un temps."
+          }
+        ],
+        "answer": "a",
+        "hint": "τ = L/R.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "R = 2 kΩ et C = 500 µF. τ en secondes :",
+        "answer": "1",
+        "tolerance": 0,
+        "hint": "2·10³ × 5·10⁻⁴.",
+        "steps": [
+          "τ = 1 s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Énergie (J) d'un condensateur de 2 µF sous 100 V :",
+        "answer": "0.01",
+        "tolerance": 0.0005,
+        "hint": "½CU².",
+        "steps": [
+          "0,01 J."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Force de Laplace (N) : B = 0,2 T, I = 5 A, L = 0,3 m, fil perpendiculaire.",
+        "answer": "0.3",
+        "tolerance": 0.01,
+        "hint": "B·I·L.",
+        "steps": [
+          "0,3 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Flux de 0,5 Wb à 0,1 Wb en 0,2 s. Valeur absolue de la f.é.m. (V) :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "ΔΦ/Δt = 0,4/0,2.",
+        "steps": [
+          "2 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "L = 0,1 H, C = 10 µF. T₀ en ms (π ≈ 3,14) :",
+        "answer": "6.28",
+        "tolerance": 0.05,
+        "hint": "T₀ = 2π√(LC) = 2π × 10⁻³ s.",
+        "steps": [
+          "√(10⁻⁶) = 10⁻³ ; T₀ = 6,28 ms."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Bobine L = 0,2 H, R = 40 Ω. Constante de temps τ en ms :",
+        "answer": "5",
+        "tolerance": 0.05,
+        "hint": "L/R.",
+        "steps": [
+          "0,2/40 = 5·10⁻³ s = 5 ms."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer τ = RC avec C en microfarads sans convertir.",
+      "why": "Le résultat n'est un temps en secondes que si R est en ohms et C en farads. Oublier le facteur 10⁻⁶ donne une réponse fausse d'un million.",
+      "right": "Convertir d'abord : 100 µF = 10⁻⁴ F."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi la force de Lorentz ne change pas l'énergie cinétique.",
+      "model": "La force de Lorentz est toujours perpendiculaire à la vitesse. Elle ne travaille donc pas : elle courbe la trajectoire mais la vitesse garde la même valeur, donc l'énergie cinétique aussi.",
+      "checklist": [
+        "Dis que la force est perpendiculaire à v",
+        "Parle du travail nul",
+        "Conclus sur l'énergie cinétique"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Circuit RC et champ magnétique",
+      "situation": "Un condensateur de 100 µF est chargé à travers une résistance de 10 kΩ par une source de 12 V.",
+      "tasks": [
+        {
+          "prompt": "Calcule la constante de temps.",
+          "points": 2,
+          "hint": "RC.",
+          "answer": "τ = 10⁴ × 10⁻⁴ = 1 s."
+        },
+        {
+          "prompt": "Quelle tension aux bornes du condensateur à t = τ ?",
+          "points": 2,
+          "hint": "63 % de 12 V.",
+          "answer": "≈ 7,6 V."
+        },
+        {
+          "prompt": "Quelle énergie finale emmagasinée ?",
+          "points": 3,
+          "hint": "½CU² avec U = 12 V.",
+          "answer": "½ × 10⁻⁴ × 144 = 7,2·10⁻³ J."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "RC : τ = RC ; RL : τ = L/R.",
+        "LC : T₀ = 2π√(LC).",
+        "Énergies : ½CU² et ½Li².",
+        "Laplace : F = B·I·L·sin α.",
+        "Faraday : e = − ΔΦ/Δt."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "τ du circuit RC",
+          "back": "RC."
+        },
+        {
+          "front": "τ du circuit RL",
+          "back": "L/R."
+        },
+        {
+          "front": "Période propre LC",
+          "back": "2π√(LC)."
+        },
+        {
+          "front": "Force de Laplace",
+          "back": "B·I·L·sin α."
+        },
+        {
+          "front": "Loi de Faraday",
+          "back": "e = − ΔΦ/Δt."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "R = 1 kΩ, C = 1 mF. τ en secondes :",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "10³ × 10⁻³.",
+          "steps": [
+            "1 s."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La force de Lorentz sur une charge est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "perpendiculaire à la vitesse"
+            },
+            {
+              "id": "b",
+              "label": "parallèle à la vitesse",
+              "whyWrong": "Elle serait alors un frein ou une accélération."
+            }
+          ],
+          "answer": "a",
+          "hint": "Elle ne travaille pas.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Énergie (J) d'une bobine L = 0,2 H, i = 3 A :",
+          "answer": "0.9",
+          "tolerance": 0.01,
+          "hint": "½Li².",
+          "steps": [
+            "½ × 0,2 × 9 = 0,9."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f.é.m. induite (V) si Φ passe de 0 à 0,6 Wb en 0,3 s :",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "ΔΦ/Δt.",
+          "steps": [
+            "0,6/0,3 = 2 V."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Fil de 0,5 m, I = 4 A, B = 0,1 T, angle 30°. F (N) :",
+          "answer": "0.1",
+          "tolerance": 0.005,
+          "hint": "B·I·L·sin 30° = 0,4 × 0,5.",
+          "steps": [
+            "0,1 × 4 × 0,5 × 0,5 = 0,1 N."
+          ]
+        }
+      ]
+    }
+  ]
+}

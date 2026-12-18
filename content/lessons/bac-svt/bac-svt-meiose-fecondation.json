@@ -1,0 +1,330 @@
+{
+  "slug": "bac-svt-meiose-fecondation",
+  "locale": "fr",
+  "topicCode": "PF.SVT.MEIOSE",
+  "title": "Méiose et fécondation : stabilité du caryotype et diversité génétique",
+  "subject": "SVT",
+  "exams": ["BAC_D", "CL_TLE"],
+  "level": "Terminale",
+  "series": ["D"],
+  "chapter": "Reproduction et hérédité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire les étapes de la méiose et le comportement des chromosomes",
+    "Interpréter la courbe d'évolution de la quantité d'ADN au cours de la méiose et de la fécondation",
+    "Expliquer comment méiose et fécondation assurent à la fois la stabilité de l'espèce et la diversité des individus"
+  ],
+  "competences": [
+    "Reconnaître une étape de la méiose sur un schéma ou une électronographie",
+    "Calculer le nombre de combinaisons chromosomiques possibles dans les gamètes"
+  ],
+  "prerequisites": ["FX.SVT.MITOSE"],
+  "syllabusRefs": ["BAC-SVT.TLE.MEIOSE"],
+  "sources": ["bac-svt-dres-sud-bac-d-2026"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans une famille de Garoua, cinq frères et sœurs ont les mêmes parents, et pourtant aucun ne ressemble exactement à un autre. Chacun a cependant 46 chromosomes, comme ses parents.\n\nDeux mécanismes expliquent ce double résultat — **même nombre de chromosomes, mais individus tous différents** : la **méiose**, qui fabrique les gamètes, et la **fécondation**, qui les réunit."
+    },
+    {
+      "type": "explain",
+      "title": "Diploïdes et haploïdes",
+      "md": "Les cellules du corps humain sont **diploïdes** : elles contiennent 2n = 46 chromosomes, soit 23 paires de chromosomes homologues (une version paternelle, une version maternelle).\n\nLes gamètes (spermatozoïdes, ovocytes) sont **haploïdes** : n = 23 chromosomes, un seul de chaque paire.\n\nSi les gamètes étaient diploïdes, le nombre de chromosomes doublerait à chaque génération. La méiose divise ce nombre par deux ; la fécondation le rétablit.",
+      "simpler": "La méiose coupe le jeu de chromosomes en deux, la fécondation rassemble deux moitiés : on retombe toujours sur 46."
+    },
+    {
+      "type": "hotspots",
+      "title": "De la cellule mère au zygote",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 365'><image href='/dc-assets/svt/meiose-etapes.png' x='0' y='0' width='1280' height='365'/></svg>",
+      "alt": "Étapes de la méiose (légendes en anglais) : prophase I, métaphase I, anaphase I, télophase I, puis prophase II, métaphase II, anaphase II et télophase II.",
+      "points": [
+        {
+          "x": 8.5,
+          "y": 47.4,
+          "label": "Cellule mère diploïde (2n)",
+          "md": "Elle contient une paire de chromosomes homologues (un paternel, un maternel), après réplication de l'ADN."
+        },
+        {
+          "x": 32,
+          "y": 49,
+          "label": "Première division (réductionnelle)",
+          "md": "Les **chromosomes homologues** se séparent : on passe de 2n à n chromosomes."
+        },
+        {
+          "x": 44.8,
+          "y": 52.6,
+          "label": "Cellule haploïde à chromosomes doubles",
+          "md": "n chromosomes, chacun encore formé de deux chromatides."
+        },
+        {
+          "x": 82,
+          "y": 30,
+          "label": "Deuxième division (équationnelle)",
+          "md": "Les **chromatides** se séparent, sans nouvelle réplication."
+        },
+        {
+          "x": 92.5,
+          "y": 28,
+          "label": "Gamète haploïde (n)",
+          "md": "Une des quatre cellules issues de la méiose."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Les deux divisions de la méiose",
+      "md": "Avant la méiose, pendant l'interphase, l'ADN est **répliqué** : chaque chromosome possède alors deux chromatides. La quantité d'ADN passe de Q à 2Q.\n\n**Méiose I, division réductionnelle :**\n\n- prophase I : les homologues s'apparient en **tétrades** ; des **crossing-over** peuvent avoir lieu ;\n- métaphase I : les paires d'homologues se placent de part et d'autre du plan équatorial ;\n- anaphase I : les **chromosomes homologues se séparent** (chaque chromosome garde ses deux chromatides) ;\n- télophase I : deux cellules haploïdes (n chromosomes à deux chromatides), quantité d'ADN Q.\n\n**Méiose II, division équationnelle :** elle ressemble à une mitose. En anaphase II, les **chromatides sœurs se séparent**. On obtient quatre cellules haploïdes à n chromosomes à une chromatide, quantité d'ADN Q/2.",
+      "more": "Chez la femme, la méiose est discontinue : l'ovocyte II est bloqué en métaphase II au moment de l'ovulation, dans le follicule mûr (de De Graaf). La méiose II ne s'achève que si un spermatozoïde pénètre dans l'ovocyte."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 170'><line x1='30' y1='140' x2='270' y2='140' stroke='#475569'/><line x1='30' y1='140' x2='30' y2='15' stroke='#475569'/><text x='4' y='34' font-size='10'>2Q</text><text x='10' y='84' font-size='10'>Q</text><text x='0' y='114' font-size='10'>Q/2</text><polyline points='30,80 60,80 90,30 130,30 130,80 170,80 170,110 210,110 210,80 260,80' fill='none' stroke='#047857' stroke-width='2.5'/><text x='60' y='25' font-size='9'>réplication</text><text x='118' y='58' font-size='9'>MI</text><text x='160' y='100' font-size='9'>MII</text><text x='192' y='72' font-size='9'>fécondation</text><text x='150' y='158' font-size='10' text-anchor='middle'>temps</text></svg>",
+      "alt": "Courbe de la quantité d'ADN par cellule : palier Q, montée à 2Q pendant la réplication, chute à Q à la fin de la méiose I, chute à Q/2 à la fin de la méiose II, retour à Q après la fécondation.",
+      "caption": "Évolution de la quantité d'ADN par cellule au cours de la méiose puis de la fécondation."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les deux brassages de la méiose",
+      "md": "- **Brassage intrachromosomique** (prophase I) : les crossing-over échangent des segments entre chromatides homologues et créent de nouvelles combinaisons d'allèles sur un même chromosome.\n- **Brassage interchromosomique** (anaphase I) : chaque paire d'homologues se sépare indépendamment des autres. Avec n paires, on obtient 2ⁿ combinaisons chromosomiques différentes dans les gamètes."
+    },
+    {
+      "type": "formula",
+      "label": "Nombre de gamètes différents (brassage interchromosomique seul)",
+      "expr": "N = 2ⁿ",
+      "md": "Pour l'Homme, n = 23 : 2²³ = 8 388 608 combinaisons, soit plus de 8 millions de gamètes génétiquement différents, sans même compter les crossing-over."
+    },
+    {
+      "type": "method",
+      "title": "Reconnaître une étape de la méiose sur un schéma",
+      "steps": [
+        "Compter les chromosomes et regarder s'ils ont une ou deux chromatides.",
+        "Chromosomes homologues appariés ou alignés par paires à l'équateur : méiose I (prophase I ou métaphase I).",
+        "Chromosomes à deux chromatides qui migrent vers les pôles, homologues séparés : anaphase I.",
+        "Chromosomes non appariés alignés à l'équateur, en nombre n : métaphase II.",
+        "Chromatides isolées qui migrent vers les pôles, n de chaque côté : anaphase II."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une cellule à 2n = 4",
+      "statement": "Une cellule possède 2n = 4 chromosomes (deux paires : une longue et une courte). Combien de gamètes génétiquement différents peut-elle produire par le seul brassage interchromosomique ? Décris la métaphase II.",
+      "steps": [
+        "n = 2 paires, donc 2² = 4 combinaisons chromosomiques possibles.",
+        "En métaphase II, chaque cellule contient n = 2 chromosomes (un long, un court), chacun à deux chromatides.",
+        "Ils sont alignés seuls (non appariés) sur le plan équatorial."
+      ],
+      "result": "4 types de gamètes ; en métaphase II, 2 chromosomes à 2 chromatides par cellule, soit 4 chromatides."
+    },
+    {
+      "type": "example",
+      "title": "Ce que montre la courbe de l'ovogenèse",
+      "statement": "Sur une courbe de quantité d'ADN mesurée dans une cellule de la lignée femelle, on observe : Q, puis 2Q, puis Q, puis une chute à Q/2 suivie aussitôt d'une remontée à Q. Interprète la dernière partie.",
+      "steps": [
+        "La chute de Q à Q/2 correspond à la fin de la méiose II : expulsion du deuxième globule polaire.",
+        "Elle n'a lieu que dans l'ovocyte II fécondé.",
+        "La remontée à Q correspond à l'apport du noyau du spermatozoïde (Q/2) : la fécondation rétablit Q et 2n."
+      ],
+      "result": "Méiose II et fécondation sont presque simultanées chez la femme : la cellule-œuf retrouve la quantité Q et 2n = 46.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Au cours de quelle phase les chromosomes homologues se séparent-ils ?",
+        "choices": [
+          { "id": "a", "label": "Anaphase I" },
+          { "id": "b", "label": "Anaphase II", "whyWrong": "En anaphase II, ce sont les chromatides sœurs qui se séparent." },
+          { "id": "c", "label": "Prophase I", "whyWrong": "En prophase I, les homologues s'apparient ; ils ne se séparent pas encore." }
+        ],
+        "answer": "a",
+        "hint": "La division réductionnelle sépare les paires.",
+        "steps": ["La méiose I est réductionnelle : ses homologues se séparent à l'anaphase I."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : à l'ovulation, la femme libère un ovocyte II bloqué en métaphase II.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "Quand s'achève la méiose II chez la femme ?",
+        "steps": ["La méiose I s'achève juste avant l'ovulation (ovocyte II + premier globule polaire).", "L'ovocyte II reste bloqué en métaphase II jusqu'à la fécondation."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une espèce de drosophile possède 2n = 8 chromosomes. Combien de combinaisons chromosomiques différentes le brassage interchromosomique peut-il produire dans ses gamètes ?",
+        "answer": "16",
+        "hint": "N = 2ⁿ avec n le nombre de paires.",
+        "steps": ["2n = 8, donc n = 4 paires.", "N = 2⁴ = 16."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien de chromatides compte une cellule humaine en métaphase I de méiose ?",
+        "answer": "92",
+        "hint": "46 chromosomes, chacun à deux chromatides après la réplication.",
+        "steps": ["En métaphase I, la cellule a encore 2n = 46 chromosomes.", "Chacun possède 2 chromatides : 46 × 2 = 92."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« En anaphase I, les chromatides sœurs se séparent. »",
+      "why": "C'est la confusion la plus fréquente : en anaphase I, ce sont les chromosomes homologues (entiers, à deux chromatides) qui se séparent.",
+      "right": "Anaphase I : séparation des homologues ; anaphase II : séparation des chromatides sœurs."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« La quantité d'ADN est divisée par deux à la fin de la méiose, comme le nombre de chromosomes. »",
+      "why": "Il faut partir de 2Q (après réplication) : la méiose divise la quantité d'ADN par quatre, en deux étapes (2Q → Q → Q/2).",
+      "right": "Gamète : n chromosomes et une quantité d'ADN Q/2."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Range ces événements dans l'ordre chronologique.",
+        "data": {
+          "items": [
+            { "id": "f", "label": "Fécondation : retour à 2n" },
+            { "id": "r", "label": "Réplication de l'ADN" },
+            { "id": "c", "label": "Crossing-over entre homologues appariés" },
+            { "id": "h", "label": "Séparation des homologues" },
+            { "id": "s", "label": "Séparation des chromatides sœurs" }
+          ]
+        },
+        "answer": "r,c,h,s,f",
+        "hint": "La réplication a lieu en interphase, avant toute division.",
+        "steps": ["Interphase : réplication.", "Prophase I : crossing-over.", "Anaphase I : séparation des homologues.", "Anaphase II : séparation des chromatides.", "Fécondation."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Par le seul brassage interchromosomique, un couple d'une espèce à 2n = 6 peut produire 2³ = [1] types d'ovules et autant de types de spermatozoïdes, soit [2] combinaisons possibles de cellules-œufs.",
+        "answer": "[\"8\",\"64\"]",
+        "data": { "blanks": [{ "accept": ["8"], "numeric": true }, { "accept": ["64"], "numeric": true }] },
+        "hint": "Chaque ovule peut rencontrer chaque spermatozoïde.",
+        "steps": ["n = 3, donc 2³ = 8 types de gamètes de chaque côté.", "La fécondation au hasard donne 8 × 8 = 64 combinaisons."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "La méiose transforme une cellule diploïde (2n) en quatre cellules haploïdes (n).",
+        "Méiose I réductionnelle : séparation des homologues ; méiose II équationnelle : séparation des chromatides.",
+        "Quantité d'ADN : Q → 2Q (réplication) → Q (fin de MI) → Q/2 (fin de MII) → Q (fécondation).",
+        "Brassage intrachromosomique (crossing-over, prophase I) et interchromosomique (anaphase I, 2ⁿ combinaisons).",
+        "La fécondation rétablit 2n et multiplie la diversité en réunissant deux gamètes au hasard.",
+        "Méiose + fécondation = stabilité du caryotype de l'espèce et diversité des individus."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Division réductionnelle", "back": "Méiose I : passage de 2n à n par séparation des homologues." },
+        { "front": "Division équationnelle", "back": "Méiose II : séparation des chromatides sœurs, le nombre n est conservé." },
+        { "front": "Quantité d'ADN d'un gamète", "back": "Q/2." },
+        { "front": "Combinaisons chromosomiques chez l'Homme", "back": "2²³, soit plus de 8 millions." },
+        { "front": "Moment des crossing-over", "back": "Prophase I, entre chromatides de chromosomes homologues appariés." },
+        { "front": "État de l'ovocyte à l'ovulation", "back": "Ovocyte II bloqué en métaphase II." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Combien de chromosomes contient un spermatozoïde humain ?",
+          "choices": [
+            { "id": "a", "label": "46", "whyWrong": "46 est le nombre diploïde des cellules du corps." },
+            { "id": "b", "label": "23" },
+            { "id": "c", "label": "92", "whyWrong": "92 est le nombre de chromatides en début de méiose." }
+          ],
+          "answer": "b",
+          "hint": "Les gamètes sont haploïdes.",
+          "steps": ["n = 46 / 2 = 23."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la méiose II ressemble à une mitose, mais elle porte sur des cellules haploïdes.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Que sépare la méiose II ?",
+          "steps": ["Comme la mitose, la méiose II sépare des chromatides sœurs.", "Mais les cellules de départ n'ont que n chromosomes."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une cellule-mère des gamètes contient 12 unités arbitraires d'ADN juste après la réplication. Quelle quantité d'ADN contient chaque gamète formé ?",
+          "answer": "3",
+          "hint": "Après réplication, on est à 2Q.",
+          "steps": ["2Q = 12, donc Q = 6.", "Gamète : Q/2 = 3 unités."]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque étape à ce qui la caractérise.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "Prophase I" },
+              { "id": "2", "label": "Anaphase I" },
+              { "id": "3", "label": "Anaphase II" }
+            ],
+            "right": [
+              { "id": "a", "label": "Séparation des chromatides sœurs" },
+              { "id": "b", "label": "Appariement des homologues et crossing-over" },
+              { "id": "c", "label": "Séparation des homologues, brassage interchromosomique" }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Les homologues s'apparient avant de se séparer.",
+          "steps": ["Prophase I : tétrades et crossing-over.", "Anaphase I : séparation des homologues.", "Anaphase II : séparation des chromatides."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Combien de chromatides compte une cellule humaine en métaphase II ?",
+          "answer": "46",
+          "hint": "n chromosomes, encore à deux chromatides.",
+          "steps": ["En métaphase II, la cellule a n = 23 chromosomes.", "Chacun a encore 2 chromatides : 23 × 2 = 46."]
+        }
+      ]
+    }
+  ]
+}

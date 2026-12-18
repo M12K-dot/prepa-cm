@@ -1,0 +1,498 @@
+{
+  "slug": "bac-math-a-cout-recette-benefice",
+  "locale": "fr",
+  "topicCode": "FM.A_FONCTIONS",
+  "title": "Applications économiques : coût, recette et bénéfice",
+  "subject": "MATH",
+  "exams": [
+    "PROBATOIRE_A",
+    "BAC_A"
+  ],
+  "level": "Première et Terminale",
+  "series": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "ABI"
+  ],
+  "chapter": "Fonctions numériques",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Exprimer le coût, la recette et le bénéfice en fonction de la quantité produite",
+    "Déterminer le seuil de rentabilité",
+    "Trouver la quantité qui rend le bénéfice maximal à l'aide de la dérivée"
+  ],
+  "competences": [
+    "Modéliser l'activité d'un petit commerce ou d'une coopérative par des fonctions",
+    "Interpréter un résultat mathématique en langage économique (FCFA, unités vendues)"
+  ],
+  "prerequisites": [
+    "FM.A_FONCTIONS",
+    "MATH.EQUATIONS"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-A.FON.3",
+    "BAC-MATH-A.EQ.1"
+  ],
+  "sources": [
+    "bac-math-a-digischool-bac-a-abi-2024"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Mama Ngono vend des beignets-haricots devant un collège d'Ebolowa. Chaque matin, elle paie la farine, l'huile, le gaz… Combien de beignets doit-elle vendre pour **ne pas perdre d'argent** ? Et à partir de quand gagne-t-elle vraiment ?\n\nCes questions se traitent avec trois fonctions de la quantité q : le **coût** C(q), la **recette** R(q) et le **bénéfice** B(q)."
+    },
+    {
+      "type": "explain",
+      "title": "Coûts fixes et coûts variables",
+      "md": "Le **coût total** C(q) de production de q unités a deux parties :\n\n- les **coûts fixes** : ils ne dépendent pas de q (loyer du comptoir, location du matériel) ;\n- les **coûts variables** : ils augmentent avec q (matières premières).\n\nSi chaque unité coûte a FCFA à fabriquer et que les coûts fixes valent F, alors C(q) = F + a q.",
+      "simpler": "Même si Mama Ngono ne vend rien, elle paie le gaz et la table : ce sont les coûts fixes. Chaque beignet en plus demande un peu de farine et d'huile : ce sont les coûts variables.",
+      "more": "Dans certaines entreprises, le coût par unité augmente quand on produit beaucoup (heures supplémentaires, usure des machines). Le coût total devient alors un polynôme du second degré, par exemple C(q) = q² + 20q + 500."
+    },
+    {
+      "type": "lab",
+      "title": "Coût, recette et seuil de rentabilité",
+      "caption": "Le bénéfice est positif quand la recette dépasse le coût. Seuil = frais fixes / (prix − coût unitaire).",
+      "params": [
+        {
+          "name": "p",
+          "label": "prix de vente unitaire",
+          "min": 700,
+          "max": 2000,
+          "step": 50,
+          "value": 1000,
+          "unit": "FCFA"
+        },
+        {
+          "name": "a",
+          "label": "coût unitaire",
+          "min": 100,
+          "max": 650,
+          "step": 50,
+          "value": 600,
+          "unit": "FCFA"
+        },
+        {
+          "name": "F",
+          "label": "frais fixes",
+          "min": 0,
+          "max": 100000,
+          "step": 5000,
+          "value": 40000,
+          "unit": "FCFA"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 200,
+        "yMin": 0,
+        "yMax": 200000,
+        "curves": [
+          {
+            "expr": "p*x",
+            "label": "recette"
+          },
+          {
+            "expr": "a*x+F",
+            "label": "coût"
+          }
+        ],
+        "xLabel": "quantité",
+        "yLabel": "FCFA"
+      },
+      "outputs": [
+        {
+          "label": "Seuil de rentabilité",
+          "expr": "F/(p-a)",
+          "digits": 0,
+          "unit": "unités"
+        },
+        {
+          "label": "Bénéfice pour 150 unités",
+          "expr": "150*(p-a)-F",
+          "digits": 0,
+          "unit": "FCFA"
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Recette et bénéfice",
+      "md": "Si chaque unité est vendue au prix p, la **recette** (chiffre d'affaires) est R(q) = p × q.\n\nLe **bénéfice** est la différence entre ce qui entre et ce qui sort : **B(q) = R(q) − C(q)**. Si B(q) < 0, c'est une perte."
+    },
+    {
+      "type": "definition",
+      "term": "Seuil de rentabilité",
+      "md": "Le **seuil de rentabilité** est la quantité à partir de laquelle le bénéfice devient positif, c'est-à-dire la solution de **B(q) = 0**, ou encore R(q) = C(q)."
+    },
+    {
+      "type": "example",
+      "title": "Le seuil de rentabilité des beignets",
+      "statement": "Mama Ngono a 3 000 FCFA de coûts fixes par jour. Chaque beignet lui coûte 25 FCFA à fabriquer et elle le vend 50 FCFA. Combien de beignets doit-elle vendre au minimum pour ne pas perdre d'argent ?",
+      "steps": [
+        "C(q) = 3 000 + 25q et R(q) = 50q.",
+        "B(q) = 50q − (3 000 + 25q) = 25q − 3 000.",
+        "B(q) = 0 ⇔ 25q = 3 000 ⇔ q = 120.",
+        "Pour q > 120, B(q) > 0."
+      ],
+      "result": "Le seuil de rentabilité est de 120 beignets par jour."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Bénéfice maximal",
+      "md": "Quand B est un polynôme, on étudie ses variations avec la dérivée. Le bénéfice est **maximal** à la quantité q₀ où B'(q) s'annule en passant du signe + au signe −."
+    },
+    {
+      "type": "method",
+      "title": "Trouver le bénéfice maximal",
+      "steps": [
+        "Écris B(q) = R(q) − C(q) et réduis l'expression.",
+        "Calcule B'(q).",
+        "Résous B'(q) = 0 et vérifie que B' passe de + à −.",
+        "Calcule B(q₀) : c'est le bénéfice maximal.",
+        "Conclus avec les unités (nombre d'articles, FCFA)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "La coopérative d'engrais",
+      "statement": "Une coopérative de Foumban produit q sacs d'engrais par jour, avec 0 ≤ q ≤ 50. Le coût total, en milliers de FCFA, est C(q) = q² + 20q + 500. Chaque sac est vendu 80 000 FCFA. Trouve le bénéfice maximal et le seuil de rentabilité.",
+      "steps": [
+        "En milliers de FCFA : R(q) = 80q.",
+        "B(q) = 80q − q² − 20q − 500 = −q² + 60q − 500.",
+        "B'(q) = −2q + 60 ; B'(q) = 0 pour q = 30. B' est positive avant 30 et négative après.",
+        "B(30) = −900 + 1 800 − 500 = 400, soit 400 000 FCFA.",
+        "Seuil : −q² + 60q − 500 = 0 ⇔ q² − 60q + 500 = 0 ; Δ = 3 600 − 2 000 = 1 600 ; √Δ = 40.",
+        "q = (60 − 40) / 2 = 10 ou q = (60 + 40) / 2 = 50."
+      ],
+      "result": "Le bénéfice est maximal pour 30 sacs : 400 000 FCFA. Il est positif dès que la production dépasse 10 sacs (et jusqu'à 50 sacs)."
+    },
+    {
+      "type": "explain",
+      "title": "Lire le résultat en langage économique",
+      "md": "Un calcul juste ne suffit pas : il faut conclure avec des **mots**.\n\n- « q = 30 » se dit : *il faut produire 30 sacs par jour*.\n- « B(30) = 400 » se dit : *le bénéfice maximal est de 400 000 FCFA par jour*, car l'énoncé est en milliers de FCFA.\n- Une quantité est un nombre positif, souvent entier : une solution négative est rejetée.",
+      "simpler": "Toujours relire l'unité de l'énoncé : si les montants sont « en milliers de FCFA », 400 veut dire 400 000 FCFA.",
+      "more": "Le bénéfice maximal n'est pas obtenu en produisant le plus possible : au-delà de 30 sacs, chaque sac supplémentaire coûte plus cher qu'il ne rapporte."
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi le maximum est là où B' s'annule",
+      "md": "Sur [0 ; 30], B'(q) = −2q + 60 ≥ 0 : B est croissante, le bénéfice augmente. Sur [30 ; 50], B'(q) ≤ 0 : B est décroissante. La plus grande valeur de B est donc atteinte en q = 30, au sommet de la courbe."
+    },
+    {
+      "type": "example",
+      "title": "Comparer deux tarifs de location",
+      "statement": "Pour sa sono, un DJ de Kribi peut payer une location fixe de 20 000 FCFA par soirée, ou 8 000 FCFA plus 1 500 FCFA par heure. À partir de combien d'heures la location fixe est-elle plus avantageuse ?",
+      "steps": [
+        "Tarif 2 : T(h) = 8 000 + 1 500h.",
+        "On cherche h tel que 8 000 + 1 500h > 20 000.",
+        "1 500h > 12 000 ⇔ h > 8."
+      ],
+      "result": "Au-delà de 8 heures, la location fixe coûte moins cher.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Comment calcule-t-on le bénéfice B(q) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "B(q) = C(q) − R(q)",
+            "whyWrong": "C'est l'inverse : on part de ce qui entre (la recette)."
+          },
+          {
+            "id": "b",
+            "label": "B(q) = R(q) − C(q)"
+          },
+          {
+            "id": "c",
+            "label": "B(q) = R(q) × C(q)",
+            "whyWrong": "Un bénéfice est une différence, pas un produit."
+          }
+        ],
+        "answer": "b",
+        "hint": "Bénéfice = ce qu'on gagne − ce qu'on dépense.",
+        "steps": [
+          "La recette est l'argent qui entre, le coût l'argent qui sort.",
+          "B(q) = R(q) − C(q)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Le coût de fabrication de q savons artisanaux est C(q) = 2 000 + 150q (en FCFA). Calcule le coût de 40 savons.",
+        "answer": "8000",
+        "hint": "Remplace q par 40.",
+        "steps": [
+          "C(40) = 2 000 + 150 × 40 = 2 000 + 6 000 = 8 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une vendeuse de jus de foléré a 6 000 FCFA de coûts fixes. Chaque bouteille lui coûte 200 FCFA et elle la vend 500 FCFA. Quel est son seuil de rentabilité (nombre de bouteilles) ?",
+        "answer": "20",
+        "hint": "Écris B(q) = 500q − (6 000 + 200q) et résous B(q) = 0.",
+        "steps": [
+          "B(q) = 500q − 6 000 − 200q = 300q − 6 000.",
+          "300q − 6 000 = 0 ⇔ q = 20.",
+          "Il faut vendre au moins 20 bouteilles."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Le seuil de rentabilité est la quantité qui donne le plus grand bénéfice.",
+      "why": "Au seuil de rentabilité, le bénéfice est nul : on ne gagne rien et on ne perd rien. Le bénéfice maximal se trouve en général bien plus loin.",
+      "right": "Seuil : B(q) = 0. Maximum : B'(q) = 0 avec changement de signe de + à −."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire B(q) = 80q − q² + 20q + 500 en enlevant le coût.",
+      "why": "Le signe « − » devant C(q) porte sur tous ses termes : il faut des parenthèses.",
+      "right": "B(q) = 80q − (q² + 20q + 500) = −q² + 60q − 500."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Le bénéfice d'un atelier de couture est B(q) = −q² + 40q − 300 (en milliers de FCFA), où q est le nombre de tenues. Le bénéfice est maximal pour q = [1] tenues ; il vaut alors [2] milliers de FCFA.",
+        "answer": "[\"20\",\"100\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "20"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "100"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Résous B'(q) = 0, puis calcule l'image.",
+        "steps": [
+          "B'(q) = −2q + 40 = 0 ⇔ q = 20.",
+          "B(20) = −400 + 800 − 300 = 100.",
+          "Bénéfice maximal : 100 000 FCFA pour 20 tenues."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Avec le même bénéfice B(q) = −q² + 40q − 300, quel est le plus petit nombre de tenues pour lequel l'atelier ne perd pas d'argent ?",
+        "answer": "10",
+        "hint": "Résous −q² + 40q − 300 = 0 avec le discriminant.",
+        "steps": [
+          "−q² + 40q − 300 = 0 ⇔ q² − 40q + 300 = 0.",
+          "Δ = 1 600 − 1 200 = 400 ; √Δ = 20.",
+          "q = (40 − 20) / 2 = 10 ou q = (40 + 20) / 2 = 30.",
+          "Le bénéfice est positif ou nul entre 10 et 30 : le plus petit nombre est 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : les coûts fixes augmentent quand on produit davantage.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Que paie-t-on même si on ne produit rien ?",
+        "steps": [
+          "Les coûts fixes (loyer, location) ne dépendent pas de la quantité produite.",
+          "Ce sont les coûts variables qui augmentent avec la production."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "C(q) = coûts fixes + coûts variables.",
+        "R(q) = prix unitaire × q.",
+        "B(q) = R(q) − C(q) ; attention aux parenthèses.",
+        "Seuil de rentabilité : B(q) = 0.",
+        "Bénéfice maximal : B'(q) = 0 avec B' qui passe de + à −.",
+        "Toujours conclure avec les unités de l'énoncé."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule du bénéfice",
+          "back": "B(q) = R(q) − C(q)"
+        },
+        {
+          "front": "Recette pour un prix unitaire p",
+          "back": "R(q) = p × q"
+        },
+        {
+          "front": "Seuil de rentabilité",
+          "back": "Quantité telle que B(q) = 0 (recette = coût)"
+        },
+        {
+          "front": "Coûts fixes",
+          "back": "Dépenses qui ne dépendent pas de la quantité produite"
+        },
+        {
+          "front": "Comment trouver le bénéfice maximal ?",
+          "back": "Résoudre B'(q) = 0 et vérifier que B' passe de + à −"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un vendeur de pain vend chaque baguette 750 FCFA. Quelle est sa recette pour 12 baguettes, en FCFA ?",
+          "answer": "9000",
+          "hint": "R(q) = 750q.",
+          "steps": [
+            "R(12) = 750 × 12 = 9 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "R(q) = 100q et C(q) = 40q + 1 200. Quelle est l'expression du bénéfice ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "B(q) = 60q + 1 200",
+              "whyWrong": "Le coût fixe 1 200 doit être soustrait, pas ajouté."
+            },
+            {
+              "id": "b",
+              "label": "B(q) = 60q − 1 200"
+            },
+            {
+              "id": "c",
+              "label": "B(q) = 140q + 1 200",
+              "whyWrong": "On soustrait le coût, on ne l'ajoute pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "B(q) = R(q) − C(q), avec des parenthèses.",
+          "steps": [
+            "B(q) = 100q − (40q + 1 200) = 60q − 1 200."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Le bénéfice d'une petite boulangerie est B(q) = −2q² + 80q − 600 (en milliers de FCFA). Quel est le bénéfice maximal, en milliers de FCFA ?",
+          "answer": "200",
+          "hint": "B'(q) = −4q + 80.",
+          "steps": [
+            "B'(q) = −4q + 80 = 0 ⇔ q = 20.",
+            "B(20) = −2 × 400 + 1 600 − 600 = −800 + 1 000 = 200.",
+            "Bénéfice maximal : 200 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Range dans l'ordre les étapes pour trouver le bénéfice maximal.",
+          "data": {
+            "items": [
+              {
+                "id": "c",
+                "label": "Conclure avec les unités"
+              },
+              {
+                "id": "b",
+                "label": "Écrire B(q) = R(q) − C(q)"
+              },
+              {
+                "id": "r",
+                "label": "Résoudre B'(q) = 0"
+              },
+              {
+                "id": "d",
+                "label": "Calculer B'(q)"
+              },
+              {
+                "id": "i",
+                "label": "Calculer B(q₀)"
+              }
+            ]
+          },
+          "answer": "b,d,r,i,c",
+          "hint": "Il faut d'abord la fonction bénéfice, puis sa dérivée.",
+          "steps": [
+            "Écrire B(q).",
+            "Dériver.",
+            "Résoudre B'(q) = 0.",
+            "Calculer le bénéfice en q₀.",
+            "Conclure en FCFA et en unités."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une entreprise vend ses articles 100 (en milliers de FCFA) l'unité ; son coût total est C(q) = q² + 40q + 800 (en milliers de FCFA). Le bénéfice est positif quand q est compris entre deux valeurs a < b. Donne b.",
+          "answer": "40",
+          "hint": "B(q) = −q² + 60q − 800 ; résous B(q) = 0.",
+          "steps": [
+            "B(q) = 100q − q² − 40q − 800 = −q² + 60q − 800.",
+            "q² − 60q + 800 = 0 : Δ = 3 600 − 3 200 = 400, √Δ = 20.",
+            "q = (60 − 20) / 2 = 20 ou q = (60 + 20) / 2 = 40.",
+            "Donc a = 20 et b = 40."
+          ]
+        }
+      ]
+    }
+  ]
+}

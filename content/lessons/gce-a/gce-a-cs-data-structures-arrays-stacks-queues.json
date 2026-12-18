@@ -1,0 +1,408 @@
+{
+  "slug": "gce-a-cs-data-structures-arrays-stacks-queues",
+  "locale": "en",
+  "topicCode": "GA.INFO.DATA_STRUCT",
+  "title": "Data structures: arrays, stacks and queues",
+  "subject": "INFO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Data structures",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use one-dimensional arrays and calculate element addresses",
+    "Trace push and pop operations on a stack",
+    "Trace enqueue and dequeue operations on linear and circular queues"
+  ],
+  "competences": [
+    "Choose LIFO or FIFO for a problem",
+    "Evaluate postfix expressions with a stack"
+  ],
+  "prerequisites": [
+    "GA.INFO.PROGRAMMING"
+  ],
+  "syllabusRefs": [
+    "GCE-A.INF.DST.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A cashier's receipts in a Limbe shop form a queue, and a pile of plates is a stack. Programs store data in the same ways: arrays for fixed lists, stacks for last-in-first-out, queues for first-in-first-out."
+    },
+    {
+      "type": "explain",
+      "title": "Arrays",
+      "md": "An **array** stores items of the same type in consecutive memory locations, accessed by an index. With 0-based indexing, the address of element i is base + i × size, where size is the number of bytes per element. An array of n items has indexes 0 to n − 1. Reading by index takes the same time for any element, but inserting in the middle needs the later items to be shifted.",
+      "simpler": "An array is a row of numbered boxes of equal size."
+    },
+    {
+      "type": "explain",
+      "title": "Stacks and queues",
+      "md": "A **stack** is **LIFO** (last in, first out). The operations are push (add to top), pop (remove from top), peek and isEmpty. Pushing onto a full stack is an *overflow*; popping from an empty stack is an *underflow*. Stacks are used for undo, function calls and evaluating postfix expressions. A **queue** is **FIFO** (first in, first out), with enqueue at the rear and dequeue from the front. In a **circular queue** of capacity N the pointers wrap round: rear = (rear + 1) mod N.",
+      "simpler": "Stack: the last plate on the pile leaves first. Queue: the first person in line is served first."
+    },
+    {
+      "type": "definition",
+      "term": "LIFO",
+      "md": "Last in, first out: the most recently added item is the first removed."
+    },
+    {
+      "type": "definition",
+      "term": "FIFO",
+      "md": "First in, first out: the oldest item is the first removed."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Address of an array element",
+      "md": "address of A[i] = base address + i × element size (0-based indexing)."
+    },
+    {
+      "type": "formula",
+      "label": "Element address",
+      "expr": "address(A[i]) = base + i × size"
+    },
+    {
+      "type": "formula",
+      "label": "Circular queue pointer",
+      "expr": "next = (current + 1) mod N"
+    },
+    {
+      "type": "method",
+      "title": "Tracing a stack or queue",
+      "steps": [
+        "Draw the structure and mark the top (or front and rear).",
+        "Apply each operation in order and update the drawing.",
+        "Check for overflow or underflow.",
+        "For postfix, push operands and apply an operator to the top two items."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Stack trace",
+      "statement": "Starting with an empty stack: push 5, push 3, push 8, pop, push 2, pop, pop. Give the final stack.",
+      "steps": [
+        "After pushes: 5, 3, 8 (top 8).",
+        "pop removes 8; push 2; pop removes 2; pop removes 3."
+      ],
+      "result": "The stack holds only 5"
+    },
+    {
+      "type": "example",
+      "title": "Postfix",
+      "statement": "Evaluate 5 3 + 2 *.",
+      "steps": [
+        "Push 5, push 3, + gives 8.",
+        "Push 2, × gives 16."
+      ],
+      "result": "16"
+    },
+    {
+      "type": "example",
+      "title": "Circular queue",
+      "statement": "A circular queue has capacity 8 and rear = 7. After one enqueue, find rear.",
+      "steps": [
+        "rear = (7 + 1) mod 8 = 0."
+      ],
+      "result": "rear = 0"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which structure is LIFO?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "stack"
+          },
+          {
+            "id": "b",
+            "label": "queue",
+            "whyWrong": "That is FIFO."
+          },
+          {
+            "id": "c",
+            "label": "array",
+            "whyWrong": "An array is accessed by index."
+          }
+        ],
+        "answer": "a",
+        "hint": "Plates.",
+        "steps": [
+          "Stack."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: popping from an empty stack causes an underflow.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Nothing to remove.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An integer array has base address 2000 and 4 bytes per element. Find the address of A[5].",
+        "answer": "2020",
+        "hint": "base + i × size.",
+        "steps": [
+          "2000 + 5 × 4 = 2020."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate the postfix expression 6 2 / 3 +.",
+        "answer": "6",
+        "hint": "6/2 = 3, then 3 + 3.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A circular queue holds 10 positions (0–9) and rear = 9. Find rear after two enqueues.",
+        "answer": "1",
+        "hint": "Wrap round with mod 10.",
+        "steps": [
+          "(9+1) mod 10 = 0, then (0+1) mod 10 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Evaluate 4 5 + 3 * 2 -.",
+        "answer": "25",
+        "hint": "(4+5)=9, ×3 = 27, −2.",
+        "steps": [
+          "9, 27, 25."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using 1-based indexing when the array is 0-based.",
+      "why": "A[5] is the sixth element, so the offset is 5 × size, not 4 × size.",
+      "right": "Check whether the first index is 0 or 1 before computing."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between a stack and a queue.",
+      "model": "A stack removes the newest item first (LIFO) and uses one end for both push and pop. A queue removes the oldest item first (FIFO), adding at the rear and removing at the front.",
+      "checklist": [
+        "I said LIFO and FIFO",
+        "I mentioned the ends used",
+        "I gave an example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Browser history",
+      "situation": "A browser keeps visited pages on a stack. You visit A, B, C, then press back twice, then visit D.",
+      "tasks": [
+        {
+          "prompt": "Show the stack after visiting A, B and C.",
+          "points": 1,
+          "hint": "Push each.",
+          "answer": "A, B, C (top C)."
+        },
+        {
+          "prompt": "Show it after pressing back twice.",
+          "points": 2,
+          "hint": "Back is pop.",
+          "answer": "Pop C and B: only A remains."
+        },
+        {
+          "prompt": "Show it after visiting D.",
+          "points": 1,
+          "hint": "Push D.",
+          "answer": "A, D (top D)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Stack",
+          "back": "LIFO: push, pop"
+        },
+        {
+          "front": "Queue",
+          "back": "FIFO: enqueue, dequeue"
+        },
+        {
+          "front": "Array address",
+          "back": "base + i × size"
+        },
+        {
+          "front": "Circular queue",
+          "back": "(pointer + 1) mod N"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Arrays are indexed and contiguous.",
+        "Stacks are LIFO and queues are FIFO.",
+        "Circular queues wrap with mod N.",
+        "Postfix is evaluated with a stack."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which operation adds an item to a stack?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "push"
+            },
+            {
+              "id": "b",
+              "label": "pop",
+              "whyWrong": "Removes."
+            },
+            {
+              "id": "c",
+              "label": "dequeue",
+              "whyWrong": "That is for a queue."
+            }
+          ],
+          "answer": "a",
+          "hint": "Top.",
+          "steps": [
+            "push."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Array base 500, 2 bytes per element. Find the address of A[10].",
+          "answer": "520",
+          "hint": "500 + 20.",
+          "steps": [
+            "520."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a queue removes the most recently added item first.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "That is a stack.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Evaluate 2 3 4 * +.",
+          "answer": "14",
+          "hint": "3 × 4 = 12, +2.",
+          "steps": [
+            "14."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A circular queue is used to:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "reuse empty space freed at the front"
+            },
+            {
+              "id": "b",
+              "label": "sort the data",
+              "whyWrong": "No sorting."
+            },
+            {
+              "id": "c",
+              "label": "make the queue LIFO",
+              "whyWrong": "It stays FIFO."
+            }
+          ],
+          "answer": "a",
+          "hint": "Wrap.",
+          "steps": [
+            "Reuse space."
+          ]
+        }
+      ]
+    }
+  ]
+}

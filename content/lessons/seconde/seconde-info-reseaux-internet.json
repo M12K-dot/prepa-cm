@@ -1,0 +1,442 @@
+{
+  "slug": "seconde-info-reseaux-internet",
+  "locale": "fr",
+  "topicCode": "FS.INFO.RESEAUX",
+  "title": "Réseaux informatiques et Internet (reconstitué à vérifier)",
+  "subject": "INFO",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Informatique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Définir un réseau et distinguer LAN, MAN, WAN",
+    "Reconnaître les matériels et les topologies",
+    "Expliquer le rôle de l'adresse IP, du DNS et des principaux services d'Internet"
+  ],
+  "competences": [
+    "Adopter les bons réflexes de sécurité en ligne"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL2.INFO.2"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand tu envoies un message sur ton téléphone ou ouvres un site, des dizaines d'ordinateurs s'échangent des données. Ils forment un réseau, dont le plus grand est Internet."
+    },
+    {
+      "type": "definition",
+      "term": "Réseau informatique",
+      "md": "Un **réseau informatique** est un ensemble d'ordinateurs et d'appareils reliés entre eux pour **échanger des données** et **partager des ressources** (fichiers, imprimante, connexion Internet)."
+    },
+    {
+      "type": "explain",
+      "title": "Types de réseaux",
+      "md": "- **LAN** : réseau local (salle, école, maison).\n- **MAN** : réseau métropolitain (une ville).\n- **WAN** : réseau étendu, sur de grandes distances ; **Internet** est le plus grand WAN, un réseau de réseaux."
+    },
+    {
+      "type": "explain",
+      "title": "Matériel et topologies",
+      "md": "Matériel : **carte réseau**, **câble** (RJ45) ou **Wi-Fi**, **switch** (relie les machines d'un LAN), **routeur** (relie des réseaux et donne l'accès à Internet), **modem**. Topologies : **bus**, **étoile** (la plus courante, autour d'un switch), **anneau**, maillée."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Adresse IP et DNS",
+      "md": "Chaque appareil connecté a une **adresse IP**. En IPv4 elle comporte **4 nombres de 0 à 255** séparés par des points (par exemple 192.168.1.10). Le **DNS** traduit un nom de site (www.exemple.cm) en adresse IP. Les échanges suivent des **protocoles** : TCP/IP (transport et adressage), HTTP/HTTPS (web), SMTP/IMAP (courrier)."
+    },
+    {
+      "type": "explain",
+      "title": "Services et sécurité",
+      "md": "Services d'Internet : **web** (navigateur), **messagerie**, transfert de fichiers, visioconférence, réseaux sociaux. Sécurité : mots de passe solides et secrets, **antivirus**, mises à jour, **pare-feu**, méfiance envers les messages inconnus (**hameçonnage**), HTTPS pour les paiements."
+    },
+    {
+      "type": "example",
+      "title": "Reconnaître un type de réseau",
+      "statement": "L'ordinateur du CDI et les salles informatiques d'un lycée sont reliés par un switch. Quel type ?",
+      "steps": [
+        "Portée limitée à un établissement."
+      ],
+      "result": "Un LAN."
+    },
+    {
+      "type": "example",
+      "title": "Temps de transfert",
+      "statement": "Un fichier de 100 Mo est envoyé à 10 Mbit/s. Combien de secondes ? (1 octet = 8 bits)",
+      "steps": [
+        "100 Mo = 800 Mbit.",
+        "Temps = 800 / 10 = 80 s."
+      ],
+      "result": "80 secondes."
+    },
+    {
+      "type": "method",
+      "title": "Analyser un réseau",
+      "steps": [
+        "Identifier les appareils et le support (câble, Wi-Fi).",
+        "Reconnaître la topologie.",
+        "Repérer le routeur et l'accès Internet.",
+        "Évaluer les risques de sécurité."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel appareil relie des réseaux entre eux ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le routeur"
+          },
+          {
+            "id": "b",
+            "label": "Le switch",
+            "whyWrong": "Relie des machines d'un LAN."
+          },
+          {
+            "id": "c",
+            "label": "L'écran",
+            "whyWrong": "Affichage."
+          }
+        ],
+        "answer": "a",
+        "hint": "Accès à Internet.",
+        "steps": [
+          "Le routeur."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : Internet est un réseau de réseaux.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "WAN mondial.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est une adresse IPv4 valide ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "192.168.1.10"
+          },
+          {
+            "id": "b",
+            "label": "192.168.1.300",
+            "whyWrong": "300 est trop grand."
+          },
+          {
+            "id": "c",
+            "label": "192.168.1",
+            "whyWrong": "Il manque un nombre."
+          }
+        ],
+        "answer": "a",
+        "hint": "4 nombres de 0 à 255.",
+        "steps": [
+          "192.168.1.10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Fichier de 50 Mo à 10 Mbit/s : durée en secondes ?",
+        "answer": "40",
+        "hint": "400 Mbit / 10.",
+        "steps": [
+          "40 s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre Internet et le Web.",
+      "why": "Le Web est un service qui fonctionne sur Internet.",
+      "right": "Internet = réseau ; Web = service."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Cliquer sur un lien inconnu reçu par message.",
+      "why": "Risque d'hameçonnage.",
+      "right": "Vérifier l'expéditeur et le lien."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Que fait le DNS ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Il envoie des courriels",
+            "whyWrong": "Messagerie."
+          },
+          {
+            "id": "b",
+            "label": "Il traduit un nom de site en adresse IP"
+          },
+          {
+            "id": "c",
+            "label": "Il protège du virus",
+            "whyWrong": "Antivirus."
+          }
+        ],
+        "answer": "b",
+        "hint": "Annuaire.",
+        "steps": [
+          "Nom en IP."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Fichier de 25 Mo à 5 Mbit/s : durée en secondes ?",
+        "answer": "40",
+        "hint": "200 Mbit / 5.",
+        "steps": [
+          "40 s."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique la différence entre un switch et un routeur.",
+      "model": "Le switch relie les machines d'un même réseau local. Le routeur relie plusieurs réseaux et permet d'accéder à Internet.",
+      "checklist": [
+        "J'ai décrit le switch",
+        "J'ai décrit le routeur",
+        "J'ai parlé de réseau local et d'Internet"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le réseau du lycée",
+      "situation": "Un lycée relie 30 ordinateurs à un switch et connecte le tout à Internet par un routeur.",
+      "tasks": [
+        {
+          "prompt": "De quel type de réseau s'agit-il ?",
+          "points": 1,
+          "answer": "Un **LAN**."
+        },
+        {
+          "prompt": "Quelle topologie ?",
+          "points": 2,
+          "answer": "**Étoile**, autour du switch."
+        },
+        {
+          "prompt": "Quel appareil donne l'accès à Internet ?",
+          "points": 1,
+          "answer": "Le **routeur**."
+        },
+        {
+          "prompt": "Cite deux règles de sécurité.",
+          "points": 2,
+          "answer": "**Antivirus** à jour et **mots de passe** forts."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Réseau : appareils reliés pour échanger des données.",
+        "LAN, MAN, WAN ; Internet = réseau de réseaux.",
+        "Switch, routeur, topologie en étoile.",
+        "Adresse IP (4 nombres de 0 à 255), DNS.",
+        "Sécurité : antivirus, mots de passe, vigilance."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "LAN",
+          "back": "Réseau local."
+        },
+        {
+          "front": "Routeur",
+          "back": "Relie des réseaux, accès Internet."
+        },
+        {
+          "front": "Adresse IP",
+          "back": "Identifiant d'un appareil sur un réseau."
+        },
+        {
+          "front": "DNS",
+          "back": "Traduit un nom de site en IP."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un réseau local s'appelle :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "LAN"
+            },
+            {
+              "id": "b",
+              "label": "WAN",
+              "whyWrong": "Étendu."
+            },
+            {
+              "id": "c",
+              "label": "MAN",
+              "whyWrong": "Métropolitain."
+            }
+          ],
+          "answer": "a",
+          "hint": "Local.",
+          "steps": [
+            "LAN."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : HTTPS sécurise les échanges web.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Chiffrement.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "10 Mo à 8 Mbit/s : durée en secondes ?",
+          "answer": "10",
+          "hint": "80 Mbit / 8.",
+          "steps": [
+            "10 s."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La topologie la plus courante est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "En anneau seulement",
+              "whyWrong": "Moins courante."
+            },
+            {
+              "id": "b",
+              "label": "En ligne droite unique",
+              "whyWrong": "Bus."
+            },
+            {
+              "id": "c",
+              "label": "En étoile"
+            }
+          ],
+          "answer": "c",
+          "hint": "Autour d'un switch.",
+          "steps": [
+            "En étoile."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'hameçonnage est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Un protocole",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Une tentative de vol d'informations"
+            },
+            {
+              "id": "c",
+              "label": "Un câble",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Faux messages.",
+          "steps": [
+            "Une tentative de vol."
+          ]
+        }
+      ]
+    }
+  ]
+}

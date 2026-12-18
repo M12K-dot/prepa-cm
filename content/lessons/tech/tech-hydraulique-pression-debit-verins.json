@@ -1,0 +1,297 @@
+{
+  "slug": "tech-hydraulique-pression-debit-verins",
+  "locale": "fr",
+  "topicCode": "CX.TECH.HYDRAULIQUE",
+  "title": "Hydraulique : pression, débit, vérins",
+  "subject": "TECH",
+  "exams": [
+    "BT",
+    "BAC_TECH"
+  ],
+  "level": "Brevet de technicien (BT)",
+  "series": [
+    "F3",
+    "F4"
+  ],
+  "chapter": "Technologie : hydraulique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une pression et une force",
+    "Appliquer le principe de Pascal",
+    "Calculer débit, vitesse et volume d'un vérin"
+  ],
+  "competences": [
+    "Maîtriser : Hydraulique : pression, débit, vérins"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.TECH.HYDRAULIQUE"
+  ],
+  "sources": [
+    "recon-bt"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les presses, les engins de chantier et les freins utilisent l'**huile sous pression**. Quatre relations simples : **pression**, **force**, **débit**, **vitesse**."
+    },
+    {
+      "type": "explain",
+      "title": "Pression et force",
+      "md": "La **pression** : **p = F / S** (p en pascals, F en newtons, S en m²). **1 bar = 10⁵ Pa**. La force d'un vérin : **F = p × S**. La surface d'un piston de diamètre D est **S = π D² / 4**. **Principe de Pascal** : la pression se transmet intégralement dans un liquide : F₁/S₁ = F₂/S₂, donc un petit piston permet de soulever une grande charge avec un grand piston."
+    },
+    {
+      "type": "explain",
+      "title": "Débit et vitesse",
+      "md": "Le **débit** : **Q = S × v** (Q en m³/s, v en m/s). La vitesse du vérin : **v = Q / S**. Le volume d'un vérin : **V = S × course**. Le temps de remplissage : **t = V / Q**. Vérifie toujours les unités : cm² → m² (÷ 10 000), L/min → m³/s (÷ 60 000)."
+    },
+    {
+      "type": "example",
+      "title": "Force d'un vérin",
+      "statement": "Pression 20 bar ; piston de surface 0,005 m².",
+      "steps": [
+        "20 bar = 2 × 10⁶ Pa.",
+        "F = 2 × 10⁶ × 0,005."
+      ],
+      "result": "F = 10 000 N."
+    },
+    {
+      "type": "example",
+      "title": "Pascal",
+      "statement": "Petit piston S₁ = 0,001 m², grand piston S₂ = 0,01 m² ; F₁ = 100 N.",
+      "steps": [
+        "F₂ = F₁ × S₂/S₁."
+      ],
+      "result": "F₂ = 1 000 N."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pression (Pa) : F = 1 000 N, S = 0,01 m².",
+        "answer": "100000",
+        "tolerance": 0,
+        "hint": "F/S.",
+        "steps": [
+          "F/S. Résultat : 100000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Pression (Pa) : 5 bar.",
+        "answer": "500000",
+        "tolerance": 0,
+        "hint": "× 10⁵.",
+        "steps": [
+          "× 10⁵. Résultat : 500000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Force (N) : 2 × 10⁶ Pa sur 0,005 m².",
+        "answer": "10000",
+        "tolerance": 0,
+        "hint": "p × S.",
+        "steps": [
+          "p × S. Résultat : 10000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Force F₂ (N) : F₁ = 100 N, S₁ = 0,001, S₂ = 0,01.",
+        "answer": "1000",
+        "tolerance": 0,
+        "hint": "Rapport des surfaces.",
+        "steps": [
+          "Rapport des surfaces. Résultat : 1000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Débit (m³/s) : S = 0,002 m², v = 3 m/s.",
+        "answer": "0.006",
+        "tolerance": 0,
+        "hint": "S × v.",
+        "steps": [
+          "S × v. Résultat : 0.006."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir bar en pascals.",
+      "why": "La formule p = F/S donne des pascals. 5 bar = 500 000 Pa.",
+      "right": "Multiplier les bars par 10⁵ avant de calculer."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un vérin de presse",
+      "situation": "Un vérin a un piston de surface 0,004 m² alimenté sous 15 bar par un débit de 0,0008 m³/s.",
+      "tasks": [
+        {
+          "prompt": "Quelle pression en pascals ?",
+          "points": 1,
+          "hint": "× 10⁵.",
+          "answer": "1 500 000 Pa."
+        },
+        {
+          "prompt": "Quelle force ?",
+          "points": 2,
+          "hint": "p × S.",
+          "answer": "6 000 N."
+        },
+        {
+          "prompt": "Quelle vitesse de la tige ?",
+          "points": 3,
+          "hint": "Q/S.",
+          "answer": "0,2 m/s."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "p = F/S, 1 bar = 10⁵ Pa.",
+        "F = p × S.",
+        "Q = S × v.",
+        "Pascal : F₁/S₁ = F₂/S₂.",
+        "Convertir les unités."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pression",
+          "back": "p = F/S."
+        },
+        {
+          "front": "1 bar",
+          "back": "10⁵ Pa."
+        },
+        {
+          "front": "Force du vérin",
+          "back": "F = p × S."
+        },
+        {
+          "front": "Débit",
+          "back": "Q = S × v."
+        },
+        {
+          "front": "Pascal",
+          "back": "Pression transmise intégralement."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Vitesse (m/s) : Q = 0,01 m³/s, S = 0,005 m².",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "Q/S.",
+          "steps": [
+            "Q/S. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Volume (m³) : S = 0,002 m², course 0,5 m.",
+          "answer": "0.001",
+          "tolerance": 0,
+          "hint": "S × course.",
+          "steps": [
+            "S × course. Résultat : 0.001."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Temps (s) : V = 0,001 m³, Q = 0,0005 m³/s.",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "V/Q.",
+          "steps": [
+            "V/Q. Résultat : 2."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Surface (m²) d'un piston de diamètre 0,1 m (valeur approchée).",
+          "answer": "0.00785",
+          "tolerance": 0.01,
+          "hint": "πD²/4.",
+          "steps": [
+            "πD²/4. Résultat : 0.00785."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Le principe de Pascal dit que :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la force est constante",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la pression se transmet intégralement dans un liquide"
+            },
+            {
+              "id": "c",
+              "label": "le débit est nul",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Liquide incompressible.",
+          "steps": [
+            "La bonne réponse est : la pression se transmet intégralement dans un liquide."
+          ]
+        }
+      ]
+    }
+  ]
+}

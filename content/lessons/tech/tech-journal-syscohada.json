@@ -1,0 +1,318 @@
+{
+  "slug": "tech-journal-syscohada",
+  "locale": "fr",
+  "topicCode": "TE.COMPTA.JOURNAL",
+  "title": "Plan comptable SYSCOHADA et enregistrement au journal",
+  "subject": "COMPTA",
+  "exams": ["CAP", "PROBATOIRE_TECH"],
+  "level": "Seconde STT et Première CG",
+  "series": ["CG", "STT"],
+  "chapter": "Technique comptable : le journal",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Reconnaître les classes et les principaux comptes du plan comptable SYSCOHADA",
+    "Appliquer le principe de la partie double",
+    "Enregistrer au journal les achats, les ventes et les règlements avec la TVA"
+  ],
+  "competences": [
+    "Passer les écritures courantes d'un commerce camerounais",
+    "Calculer la TVA à 19,25 % et la TVA due"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["TECH.CG.JOURNAL", "TECH.CG.FACTURE_TVA"],
+  "sources": ["tech-minesec-programmes-stt-cg"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Madame Ngono tient une quincaillerie à Bafoussam. Chaque jour, elle achète du ciment et des tôles à ses fournisseurs, vend à des clients, paie par chèque ou reçoit des espèces. Pour connaître son bénéfice, payer la bonne TVA aux impôts et convaincre sa banque, elle doit **enregistrer chaque opération** de façon rigoureuse.\n\nDans les pays de l'OHADA, dont le Cameroun, les entreprises utilisent le **SYSCOHADA** : un plan comptable commun et des règles d'enregistrement identiques. Le premier livre où l'on inscrit les opérations, jour après jour, est le **journal**."
+    },
+    {
+      "type": "explain",
+      "title": "Le plan comptable SYSCOHADA",
+      "md": "Chaque compte porte un numéro dont le premier chiffre indique la **classe** :\n- **Classe 1** : ressources durables (capital, emprunts) ;\n- **Classe 2** : actif immobilisé (terrains, bâtiments, matériel) ;\n- **Classe 3** : stocks ;\n- **Classe 4** : tiers (clients, fournisseurs, État, personnel) ;\n- **Classe 5** : trésorerie (banque, caisse) ;\n- **Classe 6** : charges des activités ordinaires ;\n- **Classe 7** : produits des activités ordinaires ;\n- **Classe 8** : autres charges et autres produits (hors activités ordinaires).\n\nComptes à connaître : 101 Capital social ; 401 Fournisseurs ; 411 Clients ; 4431 État, TVA facturée sur ventes ; 4452 État, TVA récupérable sur achats ; 521 Banques ; 571 Caisse ; 601 Achats de marchandises ; 701 Ventes de marchandises.",
+      "simpler": "Le premier chiffre dit de quelle « famille » est le compte : 6 pour ce qu'on dépense pour fonctionner, 7 pour ce qu'on gagne en vendant, 5 pour l'argent disponible."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Le principe de la partie double",
+      "md": "Toute opération touche **au moins deux comptes** : l'un est **débité**, l'autre est **crédité**, pour un même montant total.\n- **Total des débits = total des crédits** dans chaque écriture.\n- On débite le compte qui **reçoit** (emploi : entrée d'argent en banque, charge, créance sur un client, immobilisation) ;\n- on crédite le compte qui **fournit** (ressource : sortie d'argent, produit, dette envers un fournisseur, capital apporté)."
+    },
+    {
+      "type": "definition",
+      "term": "TVA collectée, TVA déductible et TVA due",
+      "md": "Au Cameroun, le taux normal de la TVA est de **19,25 %** (17,5 % de TVA plus 10 % de centimes additionnels communaux calculés sur cette TVA).\n- Sur ses ventes, l'entreprise **facture** la TVA au client (compte 4431) : c'est une dette envers l'État.\n- Sur ses achats, elle **récupère** la TVA payée au fournisseur (compte 4452) : c'est une créance sur l'État.\n- **TVA due** = TVA facturée − TVA récupérable."
+    },
+    {
+      "type": "formula",
+      "label": "Montants de la facture",
+      "expr": "TVA = HT × 19,25 %   ;   TTC = HT × 1,1925   ;   HT = TTC / 1,1925"
+    },
+    {
+      "type": "explain",
+      "title": "Présentation d'une écriture au journal",
+      "md": "Chaque écriture comporte : la **date**, les **numéros et intitulés** des comptes débités (à gauche) puis crédités (décalés à droite), un **libellé** qui explique l'opération (ex. « Facture n° 45, fournisseur Ets Kamga ») et les **montants** dans les colonnes débit et crédit.\n\nOn enregistre en hors taxes les comptes de charges et de produits (601, 701) ; la TVA va dans son propre compte ; le compte de tiers ou de trésorerie reçoit le montant toutes taxes comprises (TTC).",
+      "more": "Après le journal, chaque montant est reporté dans le compte concerné du **grand livre**. La balance vérifie ensuite que la somme des débits égale la somme des crédits pour l'ensemble des comptes."
+    },
+    {
+      "type": "method",
+      "title": "Passer une écriture",
+      "steps": [
+        "Lire la pièce justificative (facture, chèque, reçu) et identifier la nature de l'opération.",
+        "Calculer HT, TVA et TTC si nécessaire.",
+        "Choisir les comptes concernés (charge ou produit, TVA, tiers ou trésorerie).",
+        "Déterminer pour chacun s'il est débité (il reçoit) ou crédité (il fournit).",
+        "Écrire l'écriture datée avec un libellé, puis vérifier : total débit = total crédit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Achat de marchandises à crédit",
+      "statement": "Le 2 mars, la quincaillerie Ngono achète à crédit des tôles pour 500 000 FCFA HT ; TVA 19,25 %. Enregistre l'opération.",
+      "steps": [
+        "TVA = 500 000 × 0,1925 = 96 250 FCFA ; TTC = 596 250 FCFA.",
+        "Débit 601 Achats de marchandises : 500 000 (charge).",
+        "Débit 4452 État, TVA récupérable sur achats : 96 250 (créance sur l'État).",
+        "Crédit 401 Fournisseurs : 596 250 (dette envers le fournisseur).",
+        "Contrôle : 500 000 + 96 250 = 596 250."
+      ],
+      "result": "601 D 500 000 ; 4452 D 96 250 ; 401 C 596 250."
+    },
+    {
+      "type": "example",
+      "title": "Vente de marchandises réglée par chèque",
+      "statement": "Le 5 mars, la quincaillerie vend du ciment pour 800 000 FCFA HT à une entreprise de BTP qui paie par chèque, remis aussitôt en banque. TVA 19,25 %.",
+      "steps": [
+        "TVA = 800 000 × 0,1925 = 154 000 FCFA ; TTC = 954 000 FCFA.",
+        "Débit 521 Banques : 954 000 (l'argent entre en banque).",
+        "Crédit 701 Ventes de marchandises : 800 000 (produit).",
+        "Crédit 4431 État, TVA facturée sur ventes : 154 000 (dette envers l'État)."
+      ],
+      "result": "521 D 954 000 ; 701 C 800 000 ; 4431 C 154 000."
+    },
+    {
+      "type": "example",
+      "title": "Règlement du fournisseur et TVA due",
+      "statement": "Le 20 mars, la quincaillerie règle par chèque le fournisseur du 2 mars. Calcule aussi la TVA due pour mars si ce sont les seules opérations.",
+      "steps": [
+        "Débit 401 Fournisseurs : 596 250 (la dette disparaît).",
+        "Crédit 521 Banques : 596 250 (l'argent sort).",
+        "TVA due = 154 000 − 96 250 = 57 750 FCFA."
+      ],
+      "result": "401 D 596 250 ; 521 C 596 250. TVA due : 57 750 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans le SYSCOHADA, à quelle classe appartiennent les comptes de charges des activités ordinaires ?",
+        "choices": [
+          { "id": "a", "label": "Classe 4", "whyWrong": "La classe 4 regroupe les comptes de tiers." },
+          { "id": "b", "label": "Classe 6" },
+          { "id": "c", "label": "Classe 7", "whyWrong": "La classe 7 regroupe les produits." }
+        ],
+        "answer": "b",
+        "hint": "601 Achats de marchandises est une charge.",
+        "steps": ["Les charges des activités ordinaires sont en classe 6, les produits en classe 7."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans chaque écriture du journal, le total des débits est égal au total des crédits.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "Pense au principe de la partie double.",
+        "steps": ["La partie double impose l'égalité débit = crédit pour chaque écriture."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule, en FCFA, la TVA au taux de 19,25 % sur une facture de 200 000 FCFA HT.",
+        "answer": "38500",
+        "hint": "TVA = HT × 0,1925.",
+        "steps": ["TVA = 200 000 × 0,1925 = 38 500 FCFA."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Pour une vente de marchandises à crédit, quel compte est débité du montant TTC ?",
+        "choices": [
+          { "id": "a", "label": "701 Ventes de marchandises", "whyWrong": "Le compte de produit est crédité du montant HT." },
+          { "id": "b", "label": "411 Clients" },
+          { "id": "c", "label": "401 Fournisseurs", "whyWrong": "Le compte 401 concerne les dettes envers les fournisseurs, pas les ventes." }
+        ],
+        "answer": "b",
+        "hint": "Le client devient débiteur de l'entreprise.",
+        "steps": ["L'entreprise détient une créance sur son client : on débite 411 du TTC.", "On crédite 701 (HT) et 4431 (TVA)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Associe chaque numéro de compte à son intitulé.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "521" },
+            { "id": "2", "label": "571" },
+            { "id": "3", "label": "401" },
+            { "id": "4", "label": "4452" }
+          ],
+          "right": [
+            { "id": "a", "label": "Caisse" },
+            { "id": "b", "label": "État, TVA récupérable sur achats" },
+            { "id": "c", "label": "Banques" },
+            { "id": "d", "label": "Fournisseurs" }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"d\",\"4\":\"b\"}",
+        "hint": "Classe 5 : trésorerie ; classe 4 : tiers.",
+        "steps": ["521 Banques ; 571 Caisse ; 401 Fournisseurs ; 4452 État, TVA récupérable sur achats."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une facture d'achat s'élève à 1 192 500 FCFA TTC (TVA 19,25 %). Quel est le montant hors taxes, en FCFA ?",
+        "answer": "1000000",
+        "hint": "HT = TTC / 1,1925.",
+        "steps": ["HT = 1 192 500 / 1,1925 = 1 000 000 FCFA.", "Vérification : 1 000 000 × 0,1925 = 192 500 ; 1 000 000 + 192 500 = 1 192 500."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Débiter le compte 601 du montant TTC de la facture d'achat.",
+      "why": "La TVA payée au fournisseur n'est pas une charge : l'entreprise la récupère auprès de l'État. Elle doit figurer à part, au compte 4452.",
+      "right": "601 au débit pour le HT, 4452 au débit pour la TVA, 401 au crédit pour le TTC."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Créditer le compte 521 Banques lorsqu'un client verse un chèque en banque.",
+      "why": "L'argent entre en banque : le compte 521 reçoit, il doit donc être débité.",
+      "right": "Débit 521 Banques ; crédit 411 Clients."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "SYSCOHADA : 8 classes ; 6 charges, 7 produits, 4 tiers, 5 trésorerie.",
+        "Partie double : au moins deux comptes, total débit = total crédit.",
+        "On débite le compte qui reçoit, on crédite le compte qui fournit.",
+        "TVA au Cameroun : 19,25 % ; achats en 4452, ventes en 4431 ; TVA due = 4431 − 4452.",
+        "Charges et produits en HT ; tiers et trésorerie en TTC."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Compte 601", "back": "Achats de marchandises (charge, classe 6)" },
+        { "front": "Compte 701", "back": "Ventes de marchandises (produit, classe 7)" },
+        { "front": "Compte 411", "back": "Clients" },
+        { "front": "Compte 4431", "back": "État, TVA facturée sur ventes" },
+        { "front": "Taux normal de TVA au Cameroun", "back": "19,25 %" },
+        { "front": "Calcul de la TVA due", "back": "TVA facturée − TVA récupérable" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un achat de marchandises est payé en espèces. Quel compte est crédité du montant TTC ?",
+          "choices": [
+            { "id": "a", "label": "571 Caisse" },
+            { "id": "b", "label": "521 Banques", "whyWrong": "Le paiement est en espèces, pas par la banque." },
+            { "id": "c", "label": "401 Fournisseurs", "whyWrong": "Le paiement est immédiat : aucune dette n'est créée." }
+          ],
+          "answer": "a",
+          "hint": "L'argent sort de la caisse.",
+          "steps": ["La caisse fournit l'argent : on crédite 571.", "On débite 601 (HT) et 4452 (TVA)."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule le montant TTC, en FCFA, d'une vente de 300 000 FCFA HT au taux de 19,25 %.",
+          "answer": "357750",
+          "hint": "TTC = HT × 1,1925.",
+          "steps": ["TVA = 300 000 × 0,1925 = 57 750.", "TTC = 300 000 + 57 750 = 357 750 FCFA."]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : le compte 701 Ventes de marchandises est débité lors d'une vente.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "f",
+          "hint": "Un produit est une ressource.",
+          "steps": ["Les comptes de produits (classe 7) sont crédités."]
+        },
+        {
+          "id": "q4",
+          "kind": "CLOZE",
+          "difficulty": 1,
+          "prompt": "Dans le SYSCOHADA, le compte Clients porte le numéro [1].",
+          "data": { "blanks": [{ "accept": ["411"] }] },
+          "answer": "[\"411\"]",
+          "hint": "Classe 4, comptes de tiers ; 401 est le compte Fournisseurs.",
+          "steps": ["Le compte Clients est le 411."]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les étapes de l'enregistrement d'une facture.",
+          "data": {
+            "items": [
+              { "id": "l", "label": "Lire la pièce justificative" },
+              { "id": "c", "label": "Calculer HT, TVA et TTC" },
+              { "id": "d", "label": "Choisir les comptes et leur sens (débit ou crédit)" },
+              { "id": "v", "label": "Vérifier que total débit = total crédit" }
+            ]
+          },
+          "answer": "l,c,d,v",
+          "hint": "La vérification vient toujours en dernier.",
+          "steps": ["Pièce, calculs, comptes et sens, contrôle de l'égalité."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "En avril, une entreprise a facturé 230 000 FCFA de TVA sur ses ventes et récupère 115 500 FCFA de TVA sur ses achats. Quelle TVA doit-elle verser, en FCFA ?",
+          "answer": "114500",
+          "hint": "TVA due = TVA facturée − TVA récupérable.",
+          "steps": ["TVA due = 230 000 − 115 500 = 114 500 FCFA."]
+        }
+      ]
+    }
+  ]
+}

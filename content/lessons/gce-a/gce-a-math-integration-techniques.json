@@ -1,0 +1,492 @@
+{
+  "slug": "gce-a-math-integration-techniques",
+  "locale": "en",
+  "topicCode": "GA.MATH.INTEGRATION",
+  "title": "Integration by substitution and by parts",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A"
+  ],
+  "level": "Upper Sixth",
+  "series": [],
+  "chapter": "Integration",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Recognise integrals of the form f′(x)·g(f(x)) and evaluate them by substitution",
+    "Use the formula for integration by parts, choosing u and dv/dx sensibly",
+    "Evaluate definite integrals, changing the limits when substituting"
+  ],
+  "competences": [
+    "Choose the right technique (standard result, substitution or parts) for a given integral",
+    "Check an antiderivative by differentiating it"
+  ],
+  "prerequisites": [
+    "GA.MATH.LOG_EXP"
+  ],
+  "syllabusRefs": [
+    "GCE-A.MATH.PURE.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level",
+    "gce-a-775-further-maths-aims"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A water engineer in Buea records the rate at which a spring fills a reservoir: the rate rises quickly after a rain shower, then dies away. To know the **total volume** collected she must integrate the rate, and the formula she meets is a product such as t·e⁻ᵗ. No table of standard integrals gives this directly.\n\nTwo techniques unlock most A Level integrals: **substitution**, which undoes the chain rule, and **integration by parts**, which undoes the product rule. This lesson shows when and how to use each."
+    },
+    {
+      "type": "explain",
+      "title": "Substitution: the chain rule in reverse",
+      "md": "Differentiating (x² + 1)⁴ with the chain rule gives 4(x² + 1)³ × 2x. So an integral that contains a function **and the derivative of its inside** can be undone.\n\nWith u = x² + 1 we have du/dx = 2x, so du = 2x dx and\n∫ 2x(x² + 1)³ dx = ∫ u³ du = u⁴/4 + C = (x² + 1)⁴/4 + C.\n\nThe signal to look for: an inner expression whose derivative (up to a constant factor) also appears as a factor.",
+      "simpler": "If you can see a \"bracket\" and, outside it, the derivative of what is inside the bracket, call the bracket u. The integral becomes a simple one in u.",
+      "more": "A useful special case: ∫ f′(x)/f(x) dx = ln|f(x)| + C. For example ∫ 2x/(x² + 1) dx = ln(x² + 1) + C, because the numerator is exactly the derivative of the denominator."
+    },
+    {
+      "type": "lab",
+      "title": "Area under y = a·x^2",
+      "md": "Integration gives the area under a curve. For f(x) = a·x^2, the area from 0 to 2 is 8a/3.",
+      "params": [
+        {
+          "name": "a",
+          "label": "coefficient a",
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5,
+          "value": 1
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 2,
+        "yMin": 0,
+        "yMax": 16,
+        "xLabel": "x",
+        "yLabel": "y = a·x^2",
+        "curves": [
+          {
+            "expr": "a*x^2",
+            "label": "y = a·x^2"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "area 0 to 2 = 8a/3",
+          "expr": "8*a/3",
+          "digits": 3
+        }
+      ],
+      "caption": "The definite integral of a*x^2 is a*x^3/3; evaluate at the bounds."
+    },
+    {
+      "type": "explain",
+      "title": "Integration by parts: the product rule in reverse",
+      "md": "The product rule says d(uv)/dx = u·dv/dx + v·du/dx. Integrating both sides and rearranging gives the parts formula below.\n\nIt turns ∫ u dv into uv − ∫ v du. It helps only if the new integral ∫ v du is **simpler** than the first one. So choose u as the factor that becomes simpler when differentiated (a power of x, or ln x), and dv/dx as the factor you can integrate easily (eˣ, sin x, cos x).",
+      "simpler": "Split the product into two pieces: one you differentiate (u), one you integrate (dv/dx). Pick u so that differentiating it makes things easier.",
+      "more": "A common order of preference for u is **L-A-T-E**: Logarithms, Algebraic (powers of x), Trigonometric, Exponential. The function earliest in this list is usually u. That is why, for x ln x, we take u = ln x, not u = x."
+    },
+    {
+      "type": "formula",
+      "label": "Integration by parts",
+      "expr": "∫ u (dv/dx) dx = uv − ∫ v (du/dx) dx",
+      "md": "For a definite integral: ∫ₐᵇ u (dv/dx) dx = [uv]ₐᵇ − ∫ₐᵇ v (du/dx) dx."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Changing the limits in a substitution",
+      "md": "In a definite integral, when you replace x by u, also replace the limits: if x goes from a to b, u goes from u(a) to u(b). You then never need to return to x."
+    },
+    {
+      "type": "method",
+      "title": "Choosing a technique",
+      "steps": [
+        "Is it a standard integral (xⁿ, eˣ, 1/x, sin x, cos x)? Integrate directly.",
+        "Is there an inner function whose derivative is also a factor? Use substitution.",
+        "Is it a product of two different types of function (x·eˣ, x·sin x, x·ln x)? Use integration by parts.",
+        "Integrate, then check by differentiating your answer; add + C for an indefinite integral."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A definite integral by substitution",
+      "statement": "Evaluate ∫₀² x/(x² + 1) dx.",
+      "steps": [
+        "Let u = x² + 1, so du = 2x dx and x dx = du/2.",
+        "Limits: x = 0 gives u = 1; x = 2 gives u = 5.",
+        "The integral becomes ½ ∫₁⁵ (1/u) du = ½ [ln u]₁⁵ = ½ (ln 5 − ln 1) = ½ ln 5.",
+        "½ ln 5 ≈ 0.805."
+      ],
+      "result": "∫₀² x/(x² + 1) dx = ½ ln 5 ≈ 0.805."
+    },
+    {
+      "type": "example",
+      "title": "Integration by parts with an exponential",
+      "statement": "Find ∫ x eˣ dx, then evaluate ∫₀¹ x eˣ dx.",
+      "steps": [
+        "Take u = x (becomes 1 when differentiated) and dv/dx = eˣ, so du/dx = 1 and v = eˣ.",
+        "∫ x eˣ dx = x eˣ − ∫ eˣ dx = x eˣ − eˣ + C.",
+        "Check: d/dx (x eˣ − eˣ) = eˣ + x eˣ − eˣ = x eˣ ✓.",
+        "∫₀¹ x eˣ dx = [x eˣ − eˣ]₀¹ = (e − e) − (0 − 1) = 1."
+      ],
+      "result": "∫ x eˣ dx = (x − 1)eˣ + C and ∫₀¹ x eˣ dx = 1."
+    },
+    {
+      "type": "example",
+      "title": "Integrating ln x",
+      "statement": "Evaluate ∫₁ᵉ ln x dx.",
+      "steps": [
+        "Write ln x as 1 × ln x. Take u = ln x and dv/dx = 1, so du/dx = 1/x and v = x.",
+        "∫ ln x dx = x ln x − ∫ x × (1/x) dx = x ln x − x + C.",
+        "[x ln x − x]₁ᵉ = (e × 1 − e) − (1 × 0 − 1) = 0 + 1 = 1."
+      ],
+      "result": "∫₁ᵉ ln x dx = 1.",
+      "extra": true
+    },
+    {
+      "type": "example",
+      "title": "Water collected by a spring near Buea",
+      "statement": "The rate of flow into a reservoir is r(t) = t e⁻ᵗ thousand litres per hour, t in hours after a shower. Find the volume collected in the first 2 hours.",
+      "steps": [
+        "Volume = ∫₀² t e⁻ᵗ dt. Take u = t, dv/dt = e⁻ᵗ, so du/dt = 1 and v = −e⁻ᵗ.",
+        "∫ t e⁻ᵗ dt = −t e⁻ᵗ + ∫ e⁻ᵗ dt = −t e⁻ᵗ − e⁻ᵗ + C.",
+        "[−t e⁻ᵗ − e⁻ᵗ]₀² = (−2e⁻² − e⁻²) − (0 − 1) = 1 − 3e⁻².",
+        "e⁻² ≈ 0.1353, so 1 − 3 × 0.1353 ≈ 0.594."
+      ],
+      "result": "About 0.594 thousand litres, i.e. roughly 594 litres."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "To find ∫ x eˣ dx by parts, which choice of u is best?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "u = x"
+          },
+          {
+            "id": "b",
+            "label": "u = eˣ",
+            "whyWrong": "Then dv/dx = x gives v = x²/2 and the new integral ∫ x²eˣ/2 dx is harder than the first one."
+          },
+          {
+            "id": "c",
+            "label": "u = x eˣ",
+            "whyWrong": "u must be one factor of the product, with the other factor as dv/dx."
+          }
+        ],
+        "answer": "a",
+        "hint": "Choose u so that du/dx is simpler than u.",
+        "steps": [
+          "With u = x, du/dx = 1, and the remaining integral ∫ eˣ dx is immediate."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: ∫ x cos x dx = (∫ x dx) × (∫ cos x dx) = (x²/2) sin x + C.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Differentiate (x²/2) sin x and compare with x cos x.",
+        "steps": [
+          "d/dx [(x²/2) sin x] = x sin x + (x²/2) cos x, which is not x cos x.",
+          "The integral of a product is not the product of the integrals; use integration by parts."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate ∫₀¹ 2x(x² + 1)³ dx.",
+        "answer": "3.75",
+        "tolerance": 0.01,
+        "hint": "Substitute u = x² + 1 and change the limits.",
+        "steps": [
+          "u = x² + 1, du = 2x dx; x = 0 → u = 1, x = 1 → u = 2.",
+          "∫₁² u³ du = [u⁴/4]₁² = 16/4 − 1/4 = 15/4 = 3.75."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "For ∫ x ln x dx by parts, take u = [1] and dv/dx = x, so v = x²/2. Then ∫ x ln x dx = (x²/2) ln x − x²/[2] + C.",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "ln x",
+                "lnx",
+                "ln(x)"
+              ]
+            },
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "answer": "[\"ln x\",\"4\"]",
+        "hint": "Logarithms come first in L-A-T-E.",
+        "steps": [
+          "u = ln x, du/dx = 1/x; v = x²/2.",
+          "∫ x ln x dx = (x²/2) ln x − ∫ (x²/2)(1/x) dx = (x²/2) ln x − ∫ x/2 dx = (x²/2) ln x − x²/4 + C."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "∫₀¹ 2x(x² + 1)³ dx = [u⁴/4]₀¹ with u = x² + 1, giving 1/4.",
+      "why": "After substituting, the limits 0 and 1 are values of x, not of u. Either change them (u from 1 to 2) or return to x before substituting the limits.",
+      "right": "[u⁴/4]₁² = 15/4, or equivalently [(x² + 1)⁴/4]₀¹ = 16/4 − 1/4 = 15/4."
+    },
+    {
+      "type": "mistake",
+      "wrong": "∫ x eˣ dx = x eˣ − ∫ eˣ dx = x eˣ + eˣ + C.",
+      "why": "The minus sign in the formula applies to the whole integral: − ∫ eˣ dx = − eˣ. Always check by differentiating.",
+      "right": "∫ x eˣ dx = x eˣ − eˣ + C."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Evaluate ∫₀^(π/2) x cos x dx, giving your answer to 3 decimal places.",
+        "answer": "0.571",
+        "tolerance": 0.01,
+        "hint": "u = x, dv/dx = cos x, so v = sin x.",
+        "steps": [
+          "∫ x cos x dx = x sin x − ∫ sin x dx = x sin x + cos x + C.",
+          "[x sin x + cos x]₀^(π/2) = (π/2 × 1 + 0) − (0 + 1) = π/2 − 1.",
+          "π/2 − 1 ≈ 1.5708 − 1 = 0.571."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 3,
+        "prompt": "Match each integral with the best method.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "∫ 3x²(x³ − 5)⁶ dx"
+            },
+            {
+              "id": "2",
+              "label": "∫ x sin x dx"
+            },
+            {
+              "id": "3",
+              "label": "∫ e³ˣ dx"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "Standard result"
+            },
+            {
+              "id": "b",
+              "label": "Substitution"
+            },
+            {
+              "id": "c",
+              "label": "Integration by parts"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+        "hint": "Look for an inner function with its derivative, or a product of two different types.",
+        "steps": [
+          "3x² is the derivative of x³ − 5: substitution.",
+          "x sin x is a product of a power and a trigonometric function: parts.",
+          "∫ e³ˣ dx = e³ˣ/3 + C directly."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Substitution undoes the chain rule: look for an inner function and its derivative.",
+        "∫ f′(x)/f(x) dx = ln|f(x)| + C.",
+        "Integration by parts: ∫ u (dv/dx) dx = uv − ∫ v (du/dx) dx.",
+        "Choose u in the order L-A-T-E (log, algebraic, trig, exponential).",
+        "In a definite integral, change the limits when you change the variable.",
+        "Always check an antiderivative by differentiating it."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Integration by parts formula",
+          "back": "∫ u (dv/dx) dx = uv − ∫ v (du/dx) dx"
+        },
+        {
+          "front": "∫ x eˣ dx",
+          "back": "x eˣ − eˣ + C"
+        },
+        {
+          "front": "∫ ln x dx",
+          "back": "x ln x − x + C"
+        },
+        {
+          "front": "∫ f′(x)/f(x) dx",
+          "back": "ln|f(x)| + C"
+        },
+        {
+          "front": "Order of preference for u",
+          "back": "L-A-T-E: logarithm, algebraic, trigonometric, exponential"
+        },
+        {
+          "front": "What to do with limits after substituting u",
+          "back": "Replace them by the corresponding values of u"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Evaluate ∫₀¹ 3x² dx.",
+          "answer": "1",
+          "hint": "An antiderivative of 3x² is x³.",
+          "steps": [
+            "[x³]₀¹ = 1 − 0 = 1."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which is ∫ x sin x dx?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "−x cos x + sin x + C"
+            },
+            {
+              "id": "b",
+              "label": "x cos x − sin x + C",
+              "whyWrong": "Its derivative is cos x − x sin x − cos x = −x sin x: the sign is wrong."
+            },
+            {
+              "id": "c",
+              "label": "(x²/2)(−cos x) + C",
+              "whyWrong": "This multiplies two separate integrals, which is not valid."
+            }
+          ],
+          "answer": "a",
+          "hint": "u = x, dv/dx = sin x, v = −cos x.",
+          "steps": [
+            "∫ x sin x dx = −x cos x − ∫ (−cos x) dx = −x cos x + sin x + C.",
+            "Check: d/dx = −cos x + x sin x + cos x = x sin x ✓."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Evaluate ∫₀³ x/√(x² + 16) dx.",
+          "answer": "1",
+          "tolerance": 0.01,
+          "hint": "Substitute u = x² + 16; then x dx = du/2.",
+          "steps": [
+            "An antiderivative of x/√(x² + 16) is √(x² + 16).",
+            "[√(x² + 16)]₀³ = √25 − √16 = 5 − 4 = 1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Evaluate ∫₁ᵉ x ln x dx, to 3 decimal places.",
+          "answer": "2.097",
+          "tolerance": 0.01,
+          "hint": "Use ∫ x ln x dx = (x²/2) ln x − x²/4 + C.",
+          "steps": [
+            "At x = e: e²/2 × 1 − e²/4 = e²/4.",
+            "At x = 1: 0 − 1/4 = −1/4.",
+            "Result: e²/4 + 1/4 = (e² + 1)/4 ≈ (7.389 + 1)/4 ≈ 2.097."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Put the steps of an integration by parts in order.",
+          "data": {
+            "items": [
+              {
+                "id": "a",
+                "label": "Choose u and dv/dx"
+              },
+              {
+                "id": "b",
+                "label": "Find du/dx and v"
+              },
+              {
+                "id": "c",
+                "label": "Write uv − ∫ v (du/dx) dx"
+              },
+              {
+                "id": "d",
+                "label": "Evaluate the new integral and add + C"
+              },
+              {
+                "id": "e",
+                "label": "Check by differentiating"
+              }
+            ]
+          },
+          "answer": "a,b,c,d,e",
+          "hint": "You cannot write the formula before knowing v.",
+          "steps": [
+            "Choose, differentiate and integrate the pieces, apply the formula, finish the integral, then check."
+          ]
+        }
+      ]
+    }
+  ]
+}

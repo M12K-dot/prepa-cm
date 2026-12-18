@@ -1,0 +1,378 @@
+{
+  "slug": "bepc-math-intervalles-inequations",
+  "locale": "fr",
+  "topicCode": "PF.MATH.INTERVALLES_3E",
+  "title": "Intervalles et inéquations du premier degré",
+  "subject": "MATH",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Nombres et calculs",
+  "order": 22,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Écrire et lire un intervalle",
+    "Résoudre une inéquation du premier degré",
+    "Représenter les solutions sur une droite"
+  ],
+  "competences": [
+    "Passer de l'inégalité à l'intervalle",
+    "Dénombrer les entiers solutions"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.NC.5",
+    "BEPC-MATH.EQ.2"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un forfait téléphonique « de 1 000 à 5 000 FCFA » regroupe tous les montants possibles entre deux bornes. Les mathématiciens notent cela avec un **intervalle**."
+    },
+    {
+      "type": "definition",
+      "term": "Intervalle",
+      "md": "**[a ; b]** : tous les x tels que a ≤ x ≤ b (bornes comprises). **]a ; b[** : a < x < b (bornes exclues). **[a ; +∞[** : x ≥ a. Le **crochet tourné vers l'intérieur** inclut la borne ; **vers l'extérieur** l'exclut."
+    },
+    {
+      "type": "definition",
+      "term": "Inéquation",
+      "md": "Une **inéquation** compare deux expressions (<, ≤, >, ≥). Ses **solutions** sont les valeurs de x qui la vérifient."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Règles de résolution",
+      "md": "On peut **ajouter ou soustraire** un même nombre aux deux membres. On peut **multiplier ou diviser** par un nombre **positif** sans changer le sens. Si on multiplie ou divise par un nombre **négatif**, **le sens de l'inégalité change**."
+    },
+    {
+      "type": "explain",
+      "title": "Résoudre",
+      "md": "Exemple : **2x − 3 < 5** → 2x < 8 → **x < 4**. Solutions : l'intervalle **]−∞ ; 4[**. Sur la droite graduée, on colorie à gauche de 4 et on **exclut** 4.",
+      "simpler": "Isoler x comme dans une équation."
+    },
+    {
+      "type": "explain",
+      "title": "Compter les entiers solutions",
+      "md": "Pour **x ∈ [−2 ; 3]**, les entiers sont −2, −1, 0, 1, 2, 3 : **6 entiers**. Pour x < 4 avec x entier naturel : 0, 1, 2, 3 : **4 solutions**.",
+      "more": "Attention : −3x < 6 donne x > −2 (le sens change)."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une inéquation",
+      "steps": [
+        "Isoler les termes en x.",
+        "Diviser par le coefficient de x (changer le sens si négatif).",
+        "Écrire la solution et l'intervalle.",
+        "Vérifier avec une valeur."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Résolution",
+      "statement": "Résous 2x − 3 < 5.",
+      "steps": [
+        "2x < 8.",
+        "x < 4."
+      ],
+      "result": "x ∈ ]−∞ ; 4[."
+    },
+    {
+      "type": "example",
+      "title": "Sens changé",
+      "statement": "Résous −3x < 6.",
+      "steps": [
+        "Diviser par −3 : x > −2."
+      ],
+      "result": "x ∈ ]−2 ; +∞[."
+    },
+    {
+      "type": "example",
+      "title": "Entiers",
+      "statement": "Combien d'entiers dans [1 ; 5] ?",
+      "steps": [
+        "1, 2, 3, 4, 5."
+      ],
+      "result": "5.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ne pas changer le sens en divisant par un nombre négatif.",
+      "why": "La relation d'ordre s'inverse.",
+      "right": "−3x < 6 donne x > −2."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Inclure la borne d'un intervalle ouvert.",
+      "why": "Crochet vers l'extérieur : exclue.",
+      "right": "x < 4 : 4 exclu."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi le sens change quand on divise par un nombre négatif.",
+      "model": "Multiplier par un négatif inverse l'ordre sur la droite. Par exemple 2 < 3, mais −2 > −3. Donc on change le sens.",
+      "checklist": [
+        "Exemple chiffré",
+        "Ordre inversé"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Forfait téléphonique",
+      "situation": "Un client dispose de **x FCFA**. On sait que **2x − 3 000 < 7 000**.",
+      "tasks": [
+        {
+          "prompt": "Résous.",
+          "points": 2,
+          "answer": "2x < 10 000 donc **x < 5 000**."
+        },
+        {
+          "prompt": "Écris l'intervalle (x ≥ 0).",
+          "points": 2,
+          "answer": "**[0 ; 5 000[**."
+        },
+        {
+          "prompt": "Combien de valeurs entières ?",
+          "points": 2,
+          "answer": "0 à 4 999 : **5 000 valeurs**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que veut dire x ∈ [1 ; 5] ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1 ≤ x ≤ 5"
+          },
+          {
+            "id": "b",
+            "label": "1 < x < 5"
+          },
+          {
+            "id": "c",
+            "label": "x ≥ 5"
+          }
+        ],
+        "answer": "a",
+        "hint": "Crochets.",
+        "steps": [
+          "1 ≤ x ≤ 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Entiers dans [1 ; 5] ?",
+        "answer": "5",
+        "hint": "1 à 5.",
+        "steps": [
+          "5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "x + 3 ≥ 7 : plus petit entier solution ?",
+        "answer": "4",
+        "hint": "x ≥ 4.",
+        "steps": [
+          "4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "2x − 3 < 5 : combien d'entiers naturels solutions ?",
+        "answer": "4",
+        "hint": "x < 4.",
+        "steps": [
+          "0,1,2,3 : 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : en divisant par un négatif, le sens change.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Inversion.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Intervalles : crochets ouverts/fermés.",
+        "Opérations autorisées sur les inéquations.",
+        "Sens changé avec un nombre négatif.",
+        "Représenter sur la droite."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "[a ; b] ?",
+          "back": "a ≤ x ≤ b."
+        },
+        {
+          "front": "]a ; b[ ?",
+          "back": "a < x < b."
+        },
+        {
+          "front": "Multiplier par un négatif ?",
+          "back": "Le sens change."
+        },
+        {
+          "front": "+∞ ?",
+          "back": "Toujours un crochet ouvert."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "x < 4 se note :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "]−∞ ; 4["
+            },
+            {
+              "id": "b",
+              "label": "[4 ; +∞["
+            },
+            {
+              "id": "c",
+              "label": "[−∞ ; 4]"
+            }
+          ],
+          "answer": "a",
+          "hint": "Borne exclue.",
+          "steps": [
+            "x < 4 : ]−∞ ; 4[."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Entiers dans [−2 ; 3] ?",
+          "answer": "6",
+          "hint": "Compte.",
+          "steps": [
+            "6."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "−2x < 8 : x > ? (valeur de la borne)",
+          "answer": "-4",
+          "hint": "Divise par −2.",
+          "steps": [
+            "x > −4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les solutions de x ≥ 3.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3"
+            },
+            {
+              "id": "b",
+              "label": "5"
+            },
+            {
+              "id": "c",
+              "label": "2"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Borne incluse.",
+          "steps": [
+            "2 est exclu."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : dans ]1 ; 4[, 1 est inclus.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Crochet ouvert.",
+          "steps": [
+            "Non."
+          ]
+        }
+      ]
+    }
+  ]
+}

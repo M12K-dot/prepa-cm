@@ -1,0 +1,390 @@
+{
+  "slug": "bepc-sci-installation-electrique-securite",
+  "locale": "fr",
+  "topicCode": "PF.PHY.MOTEUR_INSTALLATION",
+  "title": "L'installation électrique domestique et la sécurité",
+  "subject": "PHY",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Électricité",
+  "order": 62,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Décrire les éléments d'une installation domestique",
+    "Calculer l'intensité d'un appareil et choisir un fusible",
+    "Appliquer les règles de sécurité"
+  ],
+  "competences": [
+    "Utiliser P = U × I",
+    "Repérer un danger électrique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.ELE.5"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Tu branches un fer à repasser, un ventilateur et un chargeur sur la même prise multiple : tout chauffe, puis le courant saute. Pourquoi ? Comprendre l'installation électrique d'une maison, c'est apprendre à se protéger des incendies et des électrocutions."
+    },
+    {
+      "type": "definition",
+      "term": "Secteur et tension",
+      "md": "La tension du **secteur** domestique est d'environ **220 V**, alternative, de fréquence **50 Hz**. Elle arrive par deux fils : la **phase** et le **neutre**."
+    },
+    {
+      "type": "definition",
+      "term": "Protection",
+      "md": "Le **fusible** ou le **disjoncteur** coupe le courant si l'intensité devient trop grande (court-circuit, surcharge). Le **disjoncteur différentiel** coupe aussi en cas de fuite de courant vers la terre."
+    },
+    {
+      "type": "definition",
+      "term": "Prise de terre",
+      "md": "La **prise de terre** relie les carcasses métalliques des appareils à la terre : en cas de défaut, le courant s'écoule vers le sol au lieu de traverser une personne."
+    },
+    {
+      "type": "formula",
+      "label": "Puissance électrique",
+      "expr": "P = U × I",
+      "md": "P en watts (W), U en volts (V), I en ampères (A). Donc I = P / U. L'énergie est **E = P × t** (en kWh si P en kW et t en h)."
+    },
+    {
+      "type": "explain",
+      "title": "Les éléments de l'installation",
+      "md": "Le courant entre par le **compteur**, passe par le **disjoncteur général**, puis se répartit en **circuits** (éclairage, prises). Les **interrupteurs** sont placés sur la **phase**. Les fils sont repérés par leur couleur : **phase** (rouge ou marron), **neutre** (bleu), **terre** (vert-jaune).",
+      "simpler": "Compteur → disjoncteur → circuits → prises et lampes."
+    },
+    {
+      "type": "explain",
+      "title": "Surcharge et court-circuit",
+      "md": "Plus on branche d'appareils, plus l'**intensité totale** augmente : si elle dépasse le calibre du fusible, les fils chauffent. Un **court-circuit** (contact direct entre phase et neutre) fait monter l'intensité très fort : sans fusible, c'est l'**incendie**. Le calibre doit être choisi **supérieur à l'intensité normale** de l'appareil mais **inférieur à ce que le fil supporte**.",
+      "more": "Un fil trop fin ou une multiprise surchargée peut chauffer jusqu'à fondre l'isolant."
+    },
+    {
+      "type": "explain",
+      "title": "Règles de sécurité",
+      "md": "Ne jamais toucher un appareil électrique avec les **mains mouillées** ; ne pas surcharger une prise ; débrancher en tirant sur la fiche, pas sur le fil ; ne pas réparer sans couper le courant ; remplacer un fusible par un fusible de **même calibre**. En cas d'électrisation : **couper le courant** avant de toucher la victime, puis appeler les secours.",
+      "more": "Ne jamais enfoncer d'objet métallique dans une prise."
+    },
+    {
+      "type": "method",
+      "title": "Choisir le calibre d'un fusible",
+      "steps": [
+        "Lire la puissance P de l'appareil.",
+        "Calculer I = P / U avec U = 220 V.",
+        "Prendre le calibre normalisé juste supérieur à I.",
+        "Vérifier que le fil supporte ce calibre."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Intensité d'un fer",
+      "statement": "Un fer de 2 200 W fonctionne sous 220 V. Quelle intensité ?",
+      "steps": [
+        "I = P / U = 2 200 / 220 = 10."
+      ],
+      "result": "I = 10 A."
+    },
+    {
+      "type": "example",
+      "title": "Puissance maximale",
+      "statement": "Un disjoncteur de 16 A sous 220 V : puissance maximale ?",
+      "steps": [
+        "P = U × I = 220 × 16 = 3 520."
+      ],
+      "result": "3 520 W."
+    },
+    {
+      "type": "example",
+      "title": "Énergie",
+      "statement": "Un appareil de 2 kW fonctionne 3 h. Énergie ?",
+      "steps": [
+        "E = P × t = 2 × 3 = 6."
+      ],
+      "result": "6 kWh.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mettre un fil de cuivre à la place d'un fusible qui a sauté.",
+      "why": "Plus aucune protection : risque d'incendie.",
+      "right": "Remplacer par un fusible de même calibre."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Débrancher un appareil en tirant sur le câble.",
+      "why": "On abîme le fil et on s'expose à un contact dangereux.",
+      "right": "Tirer sur la fiche."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi on ne branche pas trop d'appareils sur une même multiprise.",
+      "model": "Chaque appareil appelle de l'intensité. En les additionnant, l'intensité dans les fils augmente, ils chauffent et peuvent provoquer un incendie. Le fusible ou disjoncteur coupe alors le courant.",
+      "checklist": [
+        "Intensité totale",
+        "Échauffement",
+        "Rôle du fusible"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La multiprise surchargée",
+      "situation": "Sur une multiprise reliée à un circuit de **16 A** (secteur **220 V**), on branche un fer de **2 200 W** et un chauffe-eau de **1 500 W**.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'intensité du fer.",
+          "points": 2,
+          "answer": "I = 2 200 / 220 = **10 A**."
+        },
+        {
+          "prompt": "Calcule l'intensité du chauffe-eau.",
+          "points": 2,
+          "answer": "I = 1 500 / 220 ≈ **6,8 A**."
+        },
+        {
+          "prompt": "Le circuit de 16 A supporte-t-il les deux ?",
+          "points": 2,
+          "answer": "10 + 6,8 = 16,8 A > 16 A : le disjoncteur coupe."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que fait un fusible ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Il coupe le courant en cas de surintensité"
+          },
+          {
+            "id": "b",
+            "label": "Il augmente la tension"
+          },
+          {
+            "id": "c",
+            "label": "Il produit du courant"
+          }
+        ],
+        "answer": "a",
+        "hint": "Protection.",
+        "steps": [
+          "Coupe en cas de surintensité."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "P = 1 100 W, U = 220 V : I en A ?",
+        "answer": "5",
+        "hint": "I = P / U.",
+        "steps": [
+          "1 100 / 220 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un disjoncteur de 10 A sous 220 V : P maximale en W ?",
+        "answer": "2200",
+        "hint": "P = U × I.",
+        "steps": [
+          "220 × 10 = 2 200."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un appareil de 1,5 kW fonctionne 4 h : énergie en kWh ?",
+        "answer": "6",
+        "hint": "E = P × t.",
+        "steps": [
+          "1,5 × 4 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : on peut toucher une prise avec les mains mouillées.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Danger.",
+        "steps": [
+          "Faux."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Secteur : 220 V alternatif, 50 Hz (phase + neutre).",
+        "Compteur, disjoncteur, circuits, prises.",
+        "I = P / U ; P = U × I ; E = P × t.",
+        "Fusible / disjoncteur protège contre surcharge et court-circuit.",
+        "Terre pour la sécurité des personnes.",
+        "Règles : mains sèches, pas de surcharge, bon calibre."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Tension du secteur ?",
+          "back": "220 V, alternatif, 50 Hz."
+        },
+        {
+          "front": "Rôle du fusible ?",
+          "back": "Couper le courant si l'intensité est trop forte."
+        },
+        {
+          "front": "Fil de terre ?",
+          "back": "Vert-jaune."
+        },
+        {
+          "front": "I = ?",
+          "back": "P / U."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le fil neutre est de couleur :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Bleue"
+            },
+            {
+              "id": "b",
+              "label": "Vert-jaune"
+            },
+            {
+              "id": "c",
+              "label": "Rouge"
+            }
+          ],
+          "answer": "a",
+          "hint": "Convention.",
+          "steps": [
+            "Bleu."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "P = 440 W, U = 220 V : I en A ?",
+          "answer": "2",
+          "hint": "I = P / U.",
+          "steps": [
+            "440 / 220 = 2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la prise de terre protège les personnes.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Fuite de courant.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les règles de sécurité.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Couper le courant avant de réparer"
+            },
+            {
+              "id": "b",
+              "label": "Utiliser un fusible de même calibre"
+            },
+            {
+              "id": "c",
+              "label": "Toucher avec les mains mouillées"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Prudence.",
+          "steps": [
+            "Mains mouillées : danger."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Une lampe de 100 W allumée 10 h : énergie en Wh ?",
+          "answer": "1000",
+          "hint": "E = P × t.",
+          "steps": [
+            "100 × 10 = 1 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

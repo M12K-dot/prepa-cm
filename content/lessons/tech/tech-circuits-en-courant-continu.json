@@ -1,0 +1,313 @@
+{
+  "slug": "tech-circuits-en-courant-continu",
+  "locale": "fr",
+  "topicCode": "TE.TECH.CIRCUITS_CC",
+  "title": "Circuits en courant continu",
+  "subject": "TECH",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "CL_1ERE"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "BAC_TECH"
+  ],
+  "chapter": "Technologie : circuits CC",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Appliquer la loi d'Ohm",
+    "Calculer des résistances équivalentes",
+    "Calculer une puissance"
+  ],
+  "competences": [
+    "Maîtriser : Circuits en courant continu"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.TECH.CIRCUITS_CC"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une lampe, une batterie, une résistance : un **circuit en courant continu** se calcule avec trois grandeurs liées. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Ohm et puissance",
+      "md": "**Tension U** en volts (V), **intensité I** en ampères (A), **résistance R** en ohms (Ω). **Loi d'Ohm : U = R × I**. **Puissance : P = U × I = R × I² = U²/R** (en watts). Exemple : une résistance de 10 Ω sous 20 V est traversée par I = 20/10 = 2 A et dissipe P = 20 × 2 = 40 W. L'**ampèremètre** se monte en **série**, le **voltmètre** en **dérivation**."
+    },
+    {
+      "type": "explain",
+      "title": "Associations",
+      "md": "**En série** : l'intensité est la même, les tensions s'additionnent, **R = R₁ + R₂ + …** (10 Ω et 20 Ω donnent 30 Ω). **En parallèle** : la tension est la même, les intensités s'additionnent, **1/R = 1/R₁ + 1/R₂** (deux résistances de 20 Ω en parallèle donnent 10 Ω ; pour deux résistances R = R₁R₂/(R₁ + R₂)). **Loi des mailles** : dans une boucle, la somme des tensions est nulle. **Loi des nœuds** : le courant entrant égale le courant sortant."
+    },
+    {
+      "type": "example",
+      "title": "Loi d'Ohm",
+      "statement": "Une résistance de 10 Ω est branchée sur 20 V.",
+      "steps": [
+        "I = U/R = 20/10."
+      ],
+      "result": "I = 2 A ; P = 40 W."
+    },
+    {
+      "type": "example",
+      "title": "Série et parallèle",
+      "statement": "Deux résistances de 20 Ω.",
+      "steps": [
+        "Série : 20 + 20.",
+        "Parallèle : 20 × 20/(20 + 20)."
+      ],
+      "result": "Série 40 Ω ; parallèle 10 Ω."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Intensité (A) : U = 20 V, R = 10 Ω.",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "U/R.",
+        "steps": [
+          "U/R. Résultat : 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Tension (V) : R = 5 Ω, I = 3 A.",
+        "answer": "15",
+        "tolerance": 0,
+        "hint": "R × I.",
+        "steps": [
+          "R × I. Résultat : 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résistance (Ω) : U = 12 V, I = 4 A.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "U/I.",
+        "steps": [
+          "U/I. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Puissance (W) : U = 20 V, I = 2 A.",
+        "answer": "40",
+        "tolerance": 0,
+        "hint": "U × I.",
+        "steps": [
+          "U × I. Résultat : 40."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Résistance équivalente (Ω) en série : 10 et 20.",
+        "answer": "30",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 30."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Brancher l'ampèremètre en dérivation.",
+      "why": "L'ampèremètre mesure l'intensité qui le traverse : il se monte en série.",
+      "right": "Ampèremètre en série, voltmètre en parallèle."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un circuit mixte",
+      "situation": "Un générateur de 12 V alimente deux résistances de 30 Ω et 60 Ω en parallèle.",
+      "tasks": [
+        {
+          "prompt": "Calcule la résistance équivalente.",
+          "points": 3,
+          "hint": "30 × 60/90.",
+          "answer": "20 Ω."
+        },
+        {
+          "prompt": "Calcule l'intensité totale.",
+          "points": 2,
+          "hint": "12/20.",
+          "answer": "0,6 A."
+        },
+        {
+          "prompt": "Calcule la puissance totale.",
+          "points": 2,
+          "hint": "12 × 0,6.",
+          "answer": "7,2 W."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "U = R I.",
+        "P = U I.",
+        "Série : on additionne les R.",
+        "Parallèle : produit/somme.",
+        "Ampèremètre en série."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Loi d'Ohm",
+          "back": "U = R I."
+        },
+        {
+          "front": "Puissance",
+          "back": "P = U I."
+        },
+        {
+          "front": "Série",
+          "back": "R = R₁ + R₂."
+        },
+        {
+          "front": "Parallèle",
+          "back": "1/R = 1/R₁ + 1/R₂."
+        },
+        {
+          "front": "Ampèremètre",
+          "back": "Monté en série."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Résistance équivalente (Ω) en parallèle : 20 et 20.",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "R1R2/(R1+R2).",
+          "steps": [
+            "R1R2/(R1+R2). Résultat : 10."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Résistance équivalente (Ω) en parallèle : 30 et 60.",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "1 800/90.",
+          "steps": [
+            "1 800/90. Résultat : 20."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Puissance (W) : R = 10 Ω, I = 3 A.",
+          "answer": "90",
+          "tolerance": 0,
+          "hint": "R × I².",
+          "steps": [
+            "R × I². Résultat : 90."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un ampèremètre se monte :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "en série"
+            },
+            {
+              "id": "b",
+              "label": "en dérivation",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "aux bornes du générateur seulement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Courant.",
+          "steps": [
+            "La bonne réponse est : en série."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Dans un circuit série, l'intensité est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "différente dans chaque résistance",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la même partout"
+            },
+            {
+              "id": "c",
+              "label": "nulle",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Un seul chemin.",
+          "steps": [
+            "La bonne réponse est : la même partout."
+          ]
+        }
+      ]
+    }
+  ]
+}

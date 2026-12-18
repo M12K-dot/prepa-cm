@@ -1,0 +1,433 @@
+{
+  "slug": "tech-cotation-tolerances-ajustements",
+  "locale": "fr",
+  "topicCode": "CX.TECH.COTATION",
+  "title": "Cotation : tolérances et ajustements",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F1, F4",
+  "series": [
+    "F1",
+    "F4"
+  ],
+  "chapter": "Mécanique et construction : cotation",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Lire une cote avec tolérance : cote nominale, écarts, cotes limites",
+    "Calculer l'intervalle de tolérance",
+    "Calculer jeu maximal et jeu minimal d'un ajustement et le classer"
+  ],
+  "competences": [
+    "Vérifier qu'une pièce est conforme et prévoir le comportement d'un assemblage arbre-alésage"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F1.LIAISONS"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un atelier de Douala, un tourneur usine un arbre qui doit tourner dans l'alésage d'un palier. Aucune machine ne donne exactement 40 mm : il y a toujours un petit écart. Le dessin technique indique donc la **limite permise** de cet écart : c'est la **tolérance**. Trop serré, l'arbre ne tourne pas ; trop large, il ballotte."
+    },
+    {
+      "type": "definition",
+      "term": "Cote nominale et écarts",
+      "md": "La **cote nominale** est la valeur de référence portée sur le dessin (par exemple 40 mm). L'**écart supérieur** (es pour un arbre, ES pour un alésage) et l'**écart inférieur** (ei, EI) sont les écarts permis par rapport à la nominale. Une cote s'écrit par exemple Ø40 avec écarts +0,025 et 0."
+    },
+    {
+      "type": "formula",
+      "label": "Cotes limites",
+      "expr": "cote maxi = nominale + écart supérieur ; cote mini = nominale + écart inférieur",
+      "md": "Les écarts sont algébriques : un écart négatif diminue la cote."
+    },
+    {
+      "type": "formula",
+      "label": "Intervalle de tolérance",
+      "expr": "IT = cote maxi - cote mini = écart supérieur - écart inférieur",
+      "md": "L'IT est toujours positif : c'est la marge de fabrication."
+    },
+    {
+      "type": "explain",
+      "title": "Arbre et alésage",
+      "md": "Par convention, les lettres **minuscules** (es, ei) désignent l'**arbre** (pièce contenue) et les lettres **majuscules** (ES, EI) l'**alésage** (pièce contenante). Un assemblage arbre-alésage s'appelle un **ajustement**."
+    },
+    {
+      "type": "explain",
+      "title": "Jeu et serrement",
+      "md": "Le **jeu** est la différence entre la dimension de l'alésage et celle de l'arbre. Positif, il y a du jeu ; négatif, c'est un **serrement**. Comme les dimensions varient entre leurs limites, on calcule deux valeurs extrêmes :\n- **jeu maxi** = alésage maxi − arbre mini ;\n- **jeu mini** = alésage mini − arbre maxi.",
+      "simpler": "Jeu maxi : alésage le plus grand avec l'arbre le plus petit. Jeu mini : alésage le plus petit avec l'arbre le plus grand."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Les trois types d'ajustement",
+      "md": "- **Avec jeu** : jeu mini ≥ 0 (l'arbre tourne toujours dans l'alésage).\n- **Serré** : jeu maxi ≤ 0 (l'arbre est toujours plus gros que l'alésage).\n- **Incertain** : jeu mini < 0 < jeu maxi (selon les pièces, il y a jeu ou serrement)."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un ajustement",
+      "steps": [
+        "Calculer les cotes limites de l'alésage (maxi et mini).",
+        "Calculer les cotes limites de l'arbre.",
+        "Jeu maxi = alésage maxi − arbre mini ; jeu mini = alésage mini − arbre maxi.",
+        "Conclure d'après le signe du jeu mini et du jeu maxi : avec jeu, serré ou incertain."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Cotes limites et IT",
+      "statement": "Une cote est Ø30 avec écart supérieur +0,05 et écart inférieur −0,03. Calcule les cotes limites et l'IT.",
+      "steps": [
+        "Cote maxi = 30 + 0,05 = 30,05.",
+        "Cote mini = 30 − 0,03 = 29,97.",
+        "IT = 30,05 − 29,97 = 0,08."
+      ],
+      "result": "Cotes limites 30,05 et 29,97 ; IT = 0,08 mm."
+    },
+    {
+      "type": "example",
+      "title": "Ajustement avec jeu",
+      "statement": "Alésage Ø40 (ES = +0,025 ; EI = 0). Arbre Ø40 (es = −0,009 ; ei = −0,025). Étudie l'ajustement.",
+      "steps": [
+        "Alésage : maxi 40,025 ; mini 40,000.",
+        "Arbre : maxi 39,991 ; mini 39,975.",
+        "Jeu maxi = 40,025 − 39,975 = 0,050.",
+        "Jeu mini = 40,000 − 39,991 = 0,009."
+      ],
+      "result": "Jeu compris entre 0,009 et 0,050 mm : ajustement avec jeu."
+    },
+    {
+      "type": "example",
+      "title": "Ajustement serré",
+      "statement": "Alésage Ø20 (ES = +0,021 ; EI = 0). Arbre Ø20 (es = +0,048 ; ei = +0,035). Étudie l'ajustement.",
+      "steps": [
+        "Alésage : maxi 20,021 ; mini 20,000.",
+        "Arbre : maxi 20,048 ; mini 20,035.",
+        "Jeu maxi = 20,021 − 20,035 = −0,014.",
+        "Jeu mini = 20,000 − 20,048 = −0,048."
+      ],
+      "result": "Les deux jeux sont négatifs : ajustement serré, serrement entre 0,014 et 0,048 mm."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'intervalle de tolérance est égal à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "cote maxi − cote mini"
+          },
+          {
+            "id": "b",
+            "label": "cote maxi + cote mini",
+            "whyWrong": "Une somme n'a pas de sens ici."
+          },
+          {
+            "id": "c",
+            "label": "cote nominale − cote mini",
+            "whyWrong": "Ce n'est qu'un écart, pas toute la tolérance."
+          }
+        ],
+        "answer": "a",
+        "hint": "Largeur de la plage permise.",
+        "steps": [
+          "L'IT mesure la largeur de la plage entre les deux cotes limites.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Une cote Ø50 a pour écarts +0,10 et 0. Quel est l'IT (en mm) ?",
+        "answer": "0.1",
+        "tolerance": 0,
+        "hint": "es − ei.",
+        "steps": [
+          "IT = 0,10 − 0 = 0,10 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une cote Ø25 a pour écarts +0,02 et −0,01. Quel est l'IT (en mm) ?",
+        "answer": "0.03",
+        "tolerance": 0,
+        "hint": "es − ei.",
+        "steps": [
+          "IT = 0,02 − (−0,01) = 0,03 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Arbre Ø18 d'écarts −0,006 et −0,017. Cote mini (en mm) ?",
+        "answer": "17.983",
+        "tolerance": 0,
+        "hint": "Nominale + écart inférieur.",
+        "steps": [
+          "18 + (−0,017) = 17,983."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Alésage Ø40 (+0,025 ; 0) et arbre Ø40 (−0,009 ; −0,025). Jeu maxi (en mm) ?",
+        "answer": "0.05",
+        "tolerance": 0,
+        "hint": "Alésage maxi − arbre mini.",
+        "steps": [
+          "Alésage maxi = 40,025 ; arbre mini = 39,975.",
+          "Jeu maxi = 0,050."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Mêmes pièces. Jeu mini (en mm) ?",
+        "answer": "0.009",
+        "tolerance": 0,
+        "hint": "Alésage mini − arbre maxi.",
+        "steps": [
+          "Alésage mini = 40,000 ; arbre maxi = 39,991.",
+          "Jeu mini = 0,009."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Alésage Ø20 (+0,021 ; 0) et arbre Ø20 (+0,048 ; +0,035). Serrement maximal, c'est-à-dire arbre maxi − alésage mini (en mm) ?",
+        "answer": "0.048",
+        "tolerance": 0,
+        "hint": "Arbre maxi = 20,048.",
+        "steps": [
+          "Arbre maxi = 20,048 ; alésage mini = 20,000.",
+          "Serrement maxi = 0,048."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le jeu maxi avec l'alésage maxi et l'arbre maxi.",
+      "why": "Le jeu est le plus grand quand l'alésage est le plus grand et l'arbre le plus petit. Avec l'arbre maxi, on obtient un jeu intermédiaire et on se trompe sur le type d'ajustement.",
+      "right": "Jeu maxi = alésage maxi − arbre mini. Jeu mini = alésage mini − arbre maxi."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment savoir si un ajustement arbre-alésage est avec jeu, serré ou incertain.",
+      "model": "On calcule les cotes limites de l'alésage et de l'arbre, puis le jeu maxi (alésage maxi moins arbre mini) et le jeu mini (alésage mini moins arbre maxi). Si le jeu mini est positif ou nul, l'arbre rentre toujours avec du jeu : ajustement avec jeu. Si le jeu maxi est négatif ou nul, l'arbre est toujours plus gros que l'alésage : ajustement serré. Si le jeu mini est négatif et le jeu maxi positif, on ne peut pas savoir d'avance : ajustement incertain.",
+      "checklist": [
+        "Calcule jeu maxi et jeu mini avec les bonnes cotes",
+        "Associe le signe du jeu mini à l'ajustement avec jeu",
+        "Associe le signe du jeu maxi à l'ajustement serré",
+        "Cite le cas incertain"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Palier et arbre de transmission",
+      "situation": "Un palier a un alésage de Ø35 avec ES = +0,025 et EI = 0. L'arbre qui s'y monte est de Ø35 avec es = −0,009 et ei = −0,025.",
+      "tasks": [
+        {
+          "prompt": "Calcule les cotes limites de l'alésage et de l'arbre.",
+          "points": 2,
+          "hint": "Nominale + écarts.",
+          "answer": "Alésage : 35,025 et 35,000. Arbre : 34,991 et 34,975."
+        },
+        {
+          "prompt": "Calcule l'IT de l'alésage et l'IT de l'arbre.",
+          "points": 2,
+          "hint": "es − ei.",
+          "answer": "IT alésage = 0,025 − 0 = 0,025 mm. IT arbre = −0,009 − (−0,025) = 0,016 mm."
+        },
+        {
+          "prompt": "Calcule le jeu maxi et le jeu mini.",
+          "points": 3,
+          "hint": "Alésage maxi − arbre mini ; alésage mini − arbre maxi.",
+          "answer": "Jeu maxi = 35,025 − 34,975 = 0,050 mm. Jeu mini = 35,000 − 34,991 = 0,009 mm."
+        },
+        {
+          "prompt": "Quel est le type d'ajustement ?",
+          "points": 1,
+          "hint": "Regarde le signe du jeu mini.",
+          "answer": "Le jeu mini 0,009 est positif : ajustement avec jeu, l'arbre tourne librement."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Cote maxi = nominale + écart supérieur ; cote mini = nominale + écart inférieur.",
+        "IT = cote maxi − cote mini = es − ei.",
+        "Jeu maxi = alésage maxi − arbre mini ; jeu mini = alésage mini − arbre maxi.",
+        "Jeu mini ≥ 0 : avec jeu ; jeu maxi ≤ 0 : serré ; sinon incertain.",
+        "Minuscules pour l'arbre, majuscules pour l'alésage."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Intervalle de tolérance",
+          "back": "IT = cote maxi − cote mini."
+        },
+        {
+          "front": "Jeu maxi",
+          "back": "Alésage maxi − arbre mini."
+        },
+        {
+          "front": "Jeu mini",
+          "back": "Alésage mini − arbre maxi."
+        },
+        {
+          "front": "Ajustement serré",
+          "back": "Jeu maxi ≤ 0 : l'arbre est toujours plus gros que l'alésage."
+        },
+        {
+          "front": "Ajustement incertain",
+          "back": "Jeu mini < 0 < jeu maxi."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Cote Ø60 d'écarts +0,03 et −0,02. Cote maxi (en mm) ?",
+          "answer": "60.03",
+          "tolerance": 0,
+          "hint": "Nominale + es.",
+          "steps": [
+            "60 + 0,03 = 60,03."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Cote Ø60 d'écarts +0,03 et −0,02. IT (en mm) ?",
+          "answer": "0.05",
+          "tolerance": 0,
+          "hint": "es − ei.",
+          "steps": [
+            "0,03 − (−0,02) = 0,05."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Jeu mini = +0,01 mm. L'ajustement est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "avec jeu"
+            },
+            {
+              "id": "b",
+              "label": "serré",
+              "whyWrong": "Un jeu mini positif exclut le serrement."
+            },
+            {
+              "id": "c",
+              "label": "incertain",
+              "whyWrong": "Il faudrait un jeu mini négatif."
+            }
+          ],
+          "answer": "a",
+          "hint": "Jeu mini ≥ 0.",
+          "steps": [
+            "Le jeu est toujours positif.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Alésage maxi 12,018 mm ; arbre mini 11,983 mm. Jeu maxi (en mm) ?",
+          "answer": "0.035",
+          "tolerance": 0,
+          "hint": "Alésage maxi − arbre mini.",
+          "steps": [
+            "12,018 − 11,983 = 0,035."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Jeu maxi = −0,014 mm. L'ajustement est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "serré"
+            },
+            {
+              "id": "b",
+              "label": "avec jeu",
+              "whyWrong": "Un jeu maxi négatif signifie qu'il n'y a jamais de jeu."
+            },
+            {
+              "id": "c",
+              "label": "incertain",
+              "whyWrong": "Il faudrait un jeu maxi positif."
+            }
+          ],
+          "answer": "a",
+          "hint": "Jeu maxi ≤ 0.",
+          "steps": [
+            "Même au plus large, l'arbre est plus gros que l'alésage.",
+            "Réponse a."
+          ]
+        }
+      ]
+    }
+  ]
+}

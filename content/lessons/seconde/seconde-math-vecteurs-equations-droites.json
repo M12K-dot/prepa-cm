@@ -1,0 +1,467 @@
+{
+  "slug": "seconde-math-vecteurs-equations-droites",
+  "locale": "fr",
+  "topicCode": "FM.REPERE_DROITES",
+  "title": "Vecteurs dans un repère et équations de droites",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Activités géométriques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer les coordonnées d'un vecteur, d'un milieu et une distance dans un repère orthonormé",
+    "Reconnaître deux vecteurs colinéaires avec le déterminant",
+    "Déterminer l'équation réduite d'une droite passant par deux points",
+    "Trouver le point d'intersection de deux droites sécantes"
+  ],
+  "competences": [
+    "Traduire une situation géométrique en calculs sur les coordonnées",
+    "Utiliser le coefficient directeur pour reconnaître des droites parallèles"
+  ],
+  "prerequisites": [
+    "MATH.FONCTIONS_AFF",
+    "MATH.PYTHAGORE"
+  ],
+  "syllabusRefs": [
+    "CL2.MATH.GEO.1",
+    "CL2.MATH.GEO.2"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un plan quadrillé de Douala, on place l'origine du repère au rond-point Deido et chaque carreau représente 1 km. Le marché Sandaga est au point A(1 ; 2) et la gare de Bessengue au point B(5 ; 4). Pour aller de A à B, on se déplace de 4 km vers l'est et de 2 km vers le nord : ce déplacement est le **vecteur** AB.\n\nDans cette leçon, tu calcules avec les coordonnées : vecteurs, milieux, distances, puis équations de droites."
+    },
+    {
+      "type": "explain",
+      "title": "Coordonnées d'un vecteur, milieu et distance",
+      "md": "Dans un repère (O ; I, J), soient A(x_A ; y_A) et B(x_B ; y_B).\n\n- Le vecteur AB a pour coordonnées (x_B − x_A ; y_B − y_A) : « arrivée moins départ ».\n- Le milieu M de [AB] a pour coordonnées ((x_A + x_B)/2 ; (y_A + y_B)/2) : la moyenne des coordonnées.\n- Si le repère est **orthonormé**, AB = √[(x_B − x_A)² + (y_B − y_A)²] : c'est le théorème de Pythagore.",
+      "simpler": "Un vecteur dit « combien on avance en x » et « combien on monte en y ». Le milieu est au juste milieu des abscisses et des ordonnées.",
+      "more": "Deux vecteurs sont égaux si et seulement s'ils ont les mêmes coordonnées. ABCD est un parallélogramme si et seulement si AB = DC (en vecteurs), ce qui se vérifie coordonnée par coordonnée."
+    },
+    {
+      "type": "hotspots",
+      "title": "Lire un repère et un vecteur",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><defs><marker id=\"m\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#334155\"/></marker></defs><g stroke=\"#cbd5e1\"><path d=\"M40 0 V300 M80 0 V300 M120 0 V300 M160 0 V300 M200 0 V300 M240 0 V300 M280 0 V300 M320 0 V300 M360 0 V300\"/><path d=\"M0 30 H400 M0 70 H400 M0 110 H400 M0 150 H400 M0 190 H400 M0 230 H400 M0 270 H400\"/></g><path d=\"M0 230 H400 M80 300 V0\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M160 270 L280 110\" stroke=\"#dc2626\" stroke-width=\"4\" marker-end=\"url(#m)\"/><path d=\"M160 270 L280 270 L280 110\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"6 4\" fill=\"none\"/><g fill=\"#0f172a\"><circle cx=\"160\" cy=\"270\" r=\"5\"/><circle cx=\"280\" cy=\"110\" r=\"5\"/><circle cx=\"80\" cy=\"230\" r=\"5\"/></g></svg>",
+      "alt": "Repère orthonormé avec deux points A et B, le vecteur AB et ses composantes horizontale et verticale.",
+      "points": [
+        {
+          "x": 20,
+          "y": 76.7,
+          "label": "Origine O",
+          "md": "Point (0 ; 0). Chaque carreau vaut une unité sur les deux axes (repère orthonormé)."
+        },
+        {
+          "x": 40,
+          "y": 90,
+          "label": "Point A(2 ; −1)",
+          "md": "On lit l'abscisse sur l'axe horizontal, puis l'ordonnée sur l'axe vertical."
+        },
+        {
+          "x": 70,
+          "y": 36.7,
+          "label": "Point B(5 ; 3)",
+          "md": "Arrivée du vecteur."
+        },
+        {
+          "x": 55,
+          "y": 63.3,
+          "label": "Vecteur AB",
+          "md": "Coordonnées : (x_B − x_A ; y_B − y_A) = (3 ; 4). Longueur AB = √(3² + 4²) = 5."
+        },
+        {
+          "x": 55,
+          "y": 90,
+          "label": "Déplacement horizontal : +3",
+          "md": "Composante x du vecteur : on avance de 3 carreaux vers la droite."
+        },
+        {
+          "x": 70,
+          "y": 63.3,
+          "label": "Déplacement vertical : +4",
+          "md": "Composante y du vecteur : on monte de 4 carreaux."
+        }
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Du marché à la gare",
+      "statement": "Avec A(1 ; 2) et B(5 ; 4) dans un repère orthonormé (unité 1 km), calcule les coordonnées de AB, du milieu M de [AB] et la distance AB.",
+      "steps": [
+        "AB : (5 − 1 ; 4 − 2) = (4 ; 2).",
+        "M : ((1 + 5)/2 ; (2 + 4)/2) = (3 ; 3).",
+        "AB = √(4² + 2²) = √(16 + 4) = √20 = 2√5 ≈ 4,47."
+      ],
+      "result": "AB(4 ; 2), M(3 ; 3) et AB = 2√5 km ≈ 4,47 km."
+    },
+    {
+      "type": "definition",
+      "term": "Vecteurs colinéaires",
+      "md": "Deux vecteurs u(x ; y) et v(x' ; y') sont **colinéaires** si l'un est un multiple de l'autre. Cela équivaut à : **det(u, v) = xy' − x'y = 0**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Alignement et parallélisme",
+      "md": "- A, B, C sont **alignés** si et seulement si les vecteurs AB et AC sont colinéaires.\n- Les droites (AB) et (CD) sont **parallèles** si et seulement si les vecteurs AB et CD sont colinéaires."
+    },
+    {
+      "type": "explain",
+      "title": "Équation réduite d'une droite",
+      "md": "Toute droite non parallèle à l'axe des ordonnées a une équation de la forme **y = mx + p** :\n\n- m est le **coefficient directeur** (la pente) : quand x augmente de 1, y augmente de m ;\n- p est l'**ordonnée à l'origine** : la droite coupe l'axe des ordonnées au point (0 ; p).\n\nUne droite parallèle à l'axe des ordonnées a une équation x = k.\n\nSi la droite passe par A et B avec x_A ≠ x_B, alors m = (y_B − y_A) / (x_B − x_A). Le vecteur (1 ; m) est un **vecteur directeur** de la droite.",
+      "simpler": "m dit de combien la droite monte quand on avance d'un pas vers la droite ; p dit où elle coupe l'axe vertical.",
+      "more": "Deux droites d'équations y = mx + p et y = m'x + p' sont parallèles si et seulement si m = m'. Si m ≠ m', elles sont sécantes : on trouve leur point commun en résolvant mx + p = m'x + p'."
+    },
+    {
+      "type": "formula",
+      "label": "Coefficient directeur de (AB)",
+      "expr": "m = (y_B − y_A) / (x_B − x_A)"
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'><line x1='30' y1='160' x2='230' y2='160' stroke='#475569'/><line x1='30' y1='170' x2='30' y2='10' stroke='#475569'/><line x1='30' y1='122.5' x2='205' y2='35' stroke='#047857' stroke-width='2.5'/><line x1='55' y1='110' x2='155' y2='110' stroke='#d97706' stroke-dasharray='5 4'/><line x1='155' y1='110' x2='155' y2='60' stroke='#d97706' stroke-dasharray='5 4'/><circle cx='55' cy='110' r='4' fill='#0f172a'/><circle cx='155' cy='60' r='4' fill='#0f172a'/><text x='40' y='100' font-size='12' fill='#0f172a'>A</text><text x='140' y='55' font-size='12' fill='#0f172a'>B</text><text x='95' y='126' font-size='11' fill='#d97706'>+4</text><text x='160' y='90' font-size='11' fill='#d97706'>+2</text><text x='170' y='40' font-size='11' fill='#047857'>y = 0,5x + 1,5</text></svg>",
+      "alt": "Droite verte passant par A(1 ; 2) et B(5 ; 4). En orange, un déplacement horizontal de +4 puis vertical de +2 relie A à B.",
+      "caption": "De A à B : on avance de 4 et on monte de 2, donc la pente vaut m = 2 / 4 = 0,5."
+    },
+    {
+      "type": "method",
+      "title": "Trouver l'équation de la droite (AB)",
+      "steps": [
+        "Vérifie que x_A ≠ x_B (sinon l'équation est x = x_A).",
+        "Calcule m = (y_B − y_A) / (x_B − x_A).",
+        "Remplace x et y par les coordonnées de A dans y = mx + p pour trouver p.",
+        "Contrôle avec le point B."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Équation de la droite (AB)",
+      "statement": "Détermine l'équation réduite de la droite passant par A(1 ; 2) et B(5 ; 4).",
+      "steps": [
+        "m = (4 − 2) / (5 − 1) = 2 / 4 = 0,5.",
+        "A est sur la droite : 2 = 0,5 × 1 + p, donc p = 1,5.",
+        "Contrôle avec B : 0,5 × 5 + 1,5 = 2,5 + 1,5 = 4. Correct."
+      ],
+      "result": "(AB) : y = 0,5x + 1,5."
+    },
+    {
+      "type": "example",
+      "title": "Colinéarité et intersection",
+      "statement": "1) Les vecteurs u(2 ; −3) et v(−4 ; 6) sont-ils colinéaires ? 2) Trouve le point d'intersection des droites y = 2x − 1 et y = −x + 5.",
+      "steps": [
+        "det(u, v) = 2 × 6 − (−4) × (−3) = 12 − 12 = 0 : u et v sont colinéaires (v = −2u).",
+        "Intersection : 2x − 1 = −x + 5, donc 3x = 6 et x = 2.",
+        "y = 2 × 2 − 1 = 3 ; contrôle : −2 + 5 = 3."
+      ],
+      "result": "u et v sont colinéaires ; les droites se coupent en (2 ; 3).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "CLOZE",
+        "difficulty": 1,
+        "prompt": "On donne A(2 ; −1) et B(5 ; 3). Coordonnées du vecteur AB : ([1] ; [2]).",
+        "answer": "[\"3\", \"4\"]",
+        "hint": "Arrivée moins départ : (x_B − x_A ; y_B − y_A).",
+        "steps": [
+          "x_B − x_A = 5 − 2 = 3.",
+          "y_B − y_A = 3 − (−1) = 4.",
+          "AB(3 ; 4)."
+        ],
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : deux droites d'équations y = 3x + 1 et y = 3x − 7 sont parallèles.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Compare les coefficients directeurs.",
+        "steps": [
+          "Les deux droites ont le même coefficient directeur m = 3.",
+          "Elles sont donc parallèles (et distinctes, car 1 ≠ −7)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Dans un repère orthonormé, A(2 ; −1) et B(5 ; 3). Calcule la distance AB.",
+        "answer": "5",
+        "hint": "AB = √[(x_B − x_A)² + (y_B − y_A)²].",
+        "steps": [
+          "AB(3 ; 4).",
+          "AB = √(9 + 16) = √25 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Le milieu de [AB] avec A(−2 ; 5) et B(4 ; 1) est M([1] ; [2]).",
+        "answer": "[\"1\",\"3\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "1"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Fais la moyenne des abscisses, puis celle des ordonnées.",
+        "steps": [
+          "(−2 + 4) / 2 = 1.",
+          "(5 + 1) / 2 = 3.",
+          "M(1 ; 3)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer le coefficient directeur par (x_B − x_A) / (y_B − y_A).",
+      "why": "On a inversé : la pente compare la montée (variation de y) à l'avancée (variation de x).",
+      "right": "m = (y_B − y_A) / (x_B − x_A)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour le milieu de A(−2 ; 5) et B(4 ; 1), écrire ((4 − (−2))/2 ; (1 − 5)/2) = (3 ; −2).",
+      "why": "On a soustrait les coordonnées : on a calculé la moitié du vecteur AB, pas le milieu.",
+      "right": "Milieu : on additionne puis on divise par 2 : ((−2 + 4)/2 ; (5 + 1)/2) = (1 ; 3)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "La droite (CD) passe par C(−1 ; 4) et D(3 ; −4). Son équation s'écrit y = mx + p. Donne p.",
+        "answer": "2",
+        "hint": "Calcule d'abord m, puis utilise le point C.",
+        "steps": [
+          "m = (−4 − 4) / (3 − (−1)) = −8 / 4 = −2.",
+          "4 = −2 × (−1) + p = 2 + p, donc p = 2.",
+          "Contrôle avec D : −2 × 3 + 2 = −4. Correct."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Pour quelle valeur de k les vecteurs u(3 ; k) et v(6 ; 10) sont-ils colinéaires ?",
+        "answer": "5",
+        "hint": "Écris det(u, v) = 0.",
+        "steps": [
+          "det(u, v) = 3 × 10 − 6 × k = 30 − 6k.",
+          "30 − 6k = 0 donne k = 5.",
+          "Contrôle : v = 2u car 2 × (3 ; 5) = (6 ; 10)."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Vecteur AB : (x_B − x_A ; y_B − y_A).",
+        "Milieu de [AB] : ((x_A + x_B)/2 ; (y_A + y_B)/2).",
+        "En repère orthonormé : AB = √[(x_B − x_A)² + (y_B − y_A)²].",
+        "u(x ; y) et v(x' ; y') colinéaires ⇔ xy' − x'y = 0.",
+        "Droite non verticale : y = mx + p avec m = (y_B − y_A)/(x_B − x_A).",
+        "Droites parallèles ⇔ même coefficient directeur."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Coordonnées du vecteur AB",
+          "back": "(x_B − x_A ; y_B − y_A)"
+        },
+        {
+          "front": "Coordonnées du milieu de [AB]",
+          "back": "((x_A + x_B)/2 ; (y_A + y_B)/2)"
+        },
+        {
+          "front": "Distance AB (repère orthonormé)",
+          "back": "√[(x_B − x_A)² + (y_B − y_A)²]"
+        },
+        {
+          "front": "Condition de colinéarité de u(x ; y) et v(x' ; y')",
+          "back": "xy' − x'y = 0"
+        },
+        {
+          "front": "Coefficient directeur de (AB)",
+          "back": "(y_B − y_A) / (x_B − x_A)"
+        },
+        {
+          "front": "Que représente p dans y = mx + p ?",
+          "back": "L'ordonnée à l'origine : la droite passe par (0 ; p)."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Quel est le coefficient directeur de la droite passant par (0 ; 1) et (2 ; 7) ?",
+          "answer": "3",
+          "hint": "m = variation de y / variation de x.",
+          "steps": [
+            "m = (7 − 1) / (2 − 0) = 6 / 2 = 3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle droite est parallèle à la droite d'équation y = −2x + 3 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "y = 2x + 3",
+              "whyWrong": "Coefficient directeur 2 ≠ −2."
+            },
+            {
+              "id": "b",
+              "label": "y = −2x − 5"
+            },
+            {
+              "id": "c",
+              "label": "y = 3x − 2",
+              "whyWrong": "Coefficient directeur 3 ≠ −2."
+            }
+          ],
+          "answer": "b",
+          "hint": "Même coefficient directeur.",
+          "steps": [
+            "y = −2x − 5 a pour coefficient directeur −2, comme y = −2x + 3."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Les droites y = 3x − 4 et y = x + 2 se coupent en un point. Donne son ordonnée.",
+          "answer": "5",
+          "hint": "Résous 3x − 4 = x + 2.",
+          "steps": [
+            "3x − 4 = x + 2 donne 2x = 6, x = 3.",
+            "y = 3 + 2 = 5 ; contrôle : 3 × 3 − 4 = 5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Range dans l'ordre les étapes pour trouver l'équation de la droite (AB).",
+          "data": {
+            "items": [
+              {
+                "id": "p",
+                "label": "Remplacer les coordonnées de A dans y = mx + p pour trouver p"
+              },
+              {
+                "id": "v",
+                "label": "Vérifier que x_A ≠ x_B"
+              },
+              {
+                "id": "c",
+                "label": "Contrôler avec les coordonnées de B"
+              },
+              {
+                "id": "m",
+                "label": "Calculer m = (y_B − y_A)/(x_B − x_A)"
+              }
+            ]
+          },
+          "answer": "v,m,p,c",
+          "hint": "On ne peut pas trouver p avant m.",
+          "steps": [
+            "Vérifier que la droite n'est pas verticale.",
+            "Calculer m.",
+            "Trouver p avec A.",
+            "Contrôler avec B."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On donne A(1 ; 1), B(4 ; 5) et C(7 ; k). Pour quelle valeur de k les points A, B, C sont-ils alignés ?",
+          "answer": "9",
+          "hint": "AB et AC doivent être colinéaires.",
+          "steps": [
+            "AB(3 ; 4) et AC(6 ; k − 1).",
+            "det(AB, AC) = 3(k − 1) − 6 × 4 = 3k − 3 − 24 = 3k − 27.",
+            "3k − 27 = 0 donne k = 9.",
+            "Contrôle : AC(6 ; 8) = 2 × AB."
+          ]
+        }
+      ]
+    }
+  ]
+}

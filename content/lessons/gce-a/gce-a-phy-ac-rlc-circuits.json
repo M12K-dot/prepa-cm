@@ -1,0 +1,414 @@
+{
+  "slug": "gce-a-phy-ac-rlc-circuits",
+  "locale": "en",
+  "topicCode": "GA.PHY.AC_RLC",
+  "title": "Alternating current and series RLC circuits",
+  "subject": "PHY",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Fields and electricity",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use peak and r.m.s. values of an alternating current",
+    "Calculate reactance, impedance and phase in a series RLC circuit",
+    "Find the resonant frequency and the power in the circuit"
+  ],
+  "competences": [
+    "Choose between peak, r.m.s. and instantaneous values",
+    "Explain resonance in terms of reactances"
+  ],
+  "prerequisites": [
+    "GA.PHY.CIRCUITS"
+  ],
+  "syllabusRefs": [
+    "GCE-A.PHY.ELE.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "The mains supply in Cameroon is alternating, rated 230 V at 50 Hz. A radio receiver picks one station by resonance of an RLC circuit. This lesson links the two ideas."
+    },
+    {
+      "type": "explain",
+      "title": "R.m.s. values",
+      "md": "For a sinusoidal current I = I₀ sin ωt, the heating effect equals that of a steady current I_rms = I₀/√2. Likewise V_rms = V₀/√2. Meters and the \"230 V\" of the mains give r.m.s. values.",
+      "simpler": "The r.m.s. value is the steady value that heats a resistor just as much."
+    },
+    {
+      "type": "explain",
+      "title": "Reactance, impedance and resonance",
+      "md": "A coil opposes alternating current with **reactance** X_L = ωL = 2πfL. A capacitor has X_C = 1/(ωC). In series, the impedance is Z = √(R² + (X_L − X_C)²). When X_L = X_C the impedance is smallest, equal to R, and the current is largest: this is **resonance**.",
+      "simpler": "The coil and the capacitor push in opposite directions and cancel exactly at resonance."
+    },
+    {
+      "type": "definition",
+      "term": "Impedance",
+      "md": "Z = V_rms / I_rms for a circuit with alternating current, in ohms."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Phase in an AC circuit",
+      "md": "Across a resistor, V is in phase with I. In a pure inductor, the current lags the voltage by 90°. In a pure capacitor, the current leads the voltage by 90°."
+    },
+    {
+      "type": "formula",
+      "label": "R.m.s. value",
+      "expr": "I_rms = I₀/√2 ; V_rms = V₀/√2"
+    },
+    {
+      "type": "formula",
+      "label": "Reactances",
+      "expr": "X_L = 2πfL ; X_C = 1/(2πfC)"
+    },
+    {
+      "type": "formula",
+      "label": "Series impedance",
+      "expr": "Z = √(R² + (X_L − X_C)²) ; tan φ = (X_L − X_C)/R"
+    },
+    {
+      "type": "formula",
+      "label": "Resonant frequency",
+      "expr": "f₀ = 1/(2π√(LC))"
+    },
+    {
+      "type": "formula",
+      "label": "Mean power",
+      "expr": "P = I_rms² R = V_rms I_rms cos φ, cos φ = R/Z"
+    },
+    {
+      "type": "method",
+      "title": "Series RLC problem",
+      "steps": [
+        "Convert f to ω or use 2πf in each reactance.",
+        "Calculate X_L and X_C.",
+        "Find Z from R and the difference X_L − X_C.",
+        "Find I_rms = V_rms/Z.",
+        "Find the power from I_rms²R."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Peak voltage of the mains",
+      "statement": "Find the peak value of a 230 V r.m.s. supply.",
+      "steps": [
+        "V₀ = 230√2."
+      ],
+      "result": "V₀ ≈ 325 V"
+    },
+    {
+      "type": "example",
+      "title": "Coil and resistor",
+      "statement": "R = 30 Ω and L = 0.10 H are in series on a 230 V, 50 Hz supply. Find Z and I_rms.",
+      "steps": [
+        "X_L = 2π × 50 × 0.10 = 31.4 Ω.",
+        "Z = √(30² + 31.4²) = 43.4 Ω.",
+        "I = 230/43.4."
+      ],
+      "result": "Z ≈ 43.4 Ω, I ≈ 5.3 A"
+    },
+    {
+      "type": "example",
+      "title": "Resonance",
+      "statement": "L = 0.20 H and C = 5.0 μF. Find the resonant frequency.",
+      "steps": [
+        "f₀ = 1/(2π√(0.20 × 5.0×10⁻⁶)) = 1/(2π × 10⁻³)."
+      ],
+      "result": "f₀ ≈ 159 Hz"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "At resonance in a series RLC circuit, the impedance is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "maximum",
+            "whyWrong": "It is the current that is maximum."
+          },
+          {
+            "id": "b",
+            "label": "equal to R, its minimum value"
+          },
+          {
+            "id": "c",
+            "label": "zero",
+            "whyWrong": "The resistor still opposes the current."
+          }
+        ],
+        "answer": "b",
+        "hint": "X_L − X_C = 0.",
+        "steps": [
+          "Z = R."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a pure inductor dissipates mean power in an AC circuit.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Phase is 90°.",
+        "steps": [
+          "cos 90° = 0, so the mean power is zero."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "The peak current is 2.83 A. Find the r.m.s. current in amperes to 1 decimal place.",
+        "tolerance": 0.01,
+        "answer": "2",
+        "hint": "Divide by √2.",
+        "steps": [
+          "2.83/1.414 = 2.0 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find X_C in ohms for C = 100 μF at 50 Hz, to 1 decimal place.",
+        "tolerance": 0.005,
+        "answer": "31.8",
+        "hint": "1/(2πfC).",
+        "steps": [
+          "1/(2π × 50 × 10⁻⁴) = 31.8 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A series circuit has R = 40 Ω, X_L = 60 Ω and X_C = 30 Ω. Find Z in ohms.",
+        "answer": "50",
+        "hint": "Use X_L − X_C.",
+        "steps": [
+          "√(1600 + 900) = 50 Ω."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "The same circuit is connected to 100 V r.m.s. Find the mean power in watts.",
+        "answer": "160",
+        "hint": "I = V/Z, then I²R.",
+        "steps": [
+          "I = 2 A.",
+          "P = 4 × 40 = 160 W."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding X_L and X_C.",
+      "why": "The reactances act in opposite directions.",
+      "right": "Use X_L − X_C inside the square root."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using peak values for power with P = VI.",
+      "why": "P = V₀I₀ would overestimate by 2.",
+      "right": "Use r.m.s. values."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain what happens at resonance in a series RLC circuit.",
+      "model": "The inductive and capacitive reactances are equal and cancel. The impedance equals R, the current is largest and in phase with the supply voltage.",
+      "checklist": [
+        "I said X_L equals X_C",
+        "I said Z is minimum",
+        "I mentioned maximum current"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A tuning circuit",
+      "situation": "A series circuit has R = 50 Ω, L = 0.25 H and C = 10 μF, supplied by 100 V r.m.s. of variable frequency.",
+      "tasks": [
+        {
+          "prompt": "Find the resonant frequency.",
+          "points": 2,
+          "hint": "f₀ = 1/(2π√(LC)).",
+          "answer": "f₀ = 1/(2π√(0.25 × 10⁻⁵)) ≈ 101 Hz."
+        },
+        {
+          "prompt": "Find the r.m.s. current at resonance.",
+          "points": 1,
+          "hint": "Z = R.",
+          "answer": "I = V/R = 100/50 = 2.0 A."
+        },
+        {
+          "prompt": "Find the r.m.s. current at 50 Hz.",
+          "points": 3,
+          "hint": "Compute both reactances.",
+          "answer": "X_L = 78.5 Ω, X_C = 318.3 Ω, Z = √(2500 + 239.8²) = 245 Ω, I = 0.41 A."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "I_rms",
+          "back": "I₀/√2"
+        },
+        {
+          "front": "X_L and X_C",
+          "back": "2πfL and 1/(2πfC)"
+        },
+        {
+          "front": "Z in series",
+          "back": "√(R² + (X_L − X_C)²)"
+        },
+        {
+          "front": "f₀",
+          "back": "1/(2π√(LC))"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Meters read r.m.s. values.",
+        "X_L rises and X_C falls with frequency.",
+        "Z has a minimum at resonance.",
+        "Only the resistor dissipates mean power."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "In a pure inductor the current:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "leads the voltage by 90°",
+              "whyWrong": "That is a capacitor."
+            },
+            {
+              "id": "b",
+              "label": "lags the voltage by 90°"
+            },
+            {
+              "id": "c",
+              "label": "is in phase with the voltage",
+              "whyWrong": "That is a resistor."
+            }
+          ],
+          "answer": "b",
+          "hint": "Remember ELI.",
+          "steps": [
+            "Current lags voltage."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A sinusoidal supply has a peak voltage of 10 V. Find the r.m.s. voltage in volts to 2 decimal places.",
+          "tolerance": 0.005,
+          "answer": "7.07",
+          "hint": "V₀/√2.",
+          "steps": [
+            "7.07 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the resonant frequency of a series RLC circuit depends on R.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "f₀ = 1/(2π√(LC)).",
+          "steps": [
+            "Only L and C appear."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the reactance of a 0.20 H coil at 50 Hz, in ohms to 1 decimal place.",
+          "tolerance": 0.005,
+          "answer": "62.8",
+          "hint": "2πfL.",
+          "steps": [
+            "2π × 50 × 0.20 = 62.8 Ω."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "R = 30 Ω and Z = 50 Ω. Find the power factor.",
+          "answer": "0.6",
+          "hint": "R/Z.",
+          "steps": [
+            "30/50 = 0.6."
+          ]
+        }
+      ]
+    }
+  ]
+}

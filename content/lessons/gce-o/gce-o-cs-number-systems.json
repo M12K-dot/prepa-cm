@@ -1,0 +1,236 @@
+{
+  "slug": "gce-o-cs-number-systems",
+  "locale": "en",
+  "topicCode": "GO.CS.NUMBERS",
+  "title": "Number systems: binary, denary and hexadecimal",
+  "subject": "CS",
+  "exams": ["GCE_O"],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Data representation and logic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Explain place value in binary, denary and hexadecimal",
+    "Convert whole numbers between binary and denary",
+    "Convert between binary and hexadecimal using groups of four bits"
+  ],
+  "competences": [
+    "Perform accurate base conversions with the correct number of bits",
+    "Explain why computers use the binary system"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["GCE-O.CS.NUM.1"],
+  "sources": ["gce-o-camgceb-subject-report-2023", "gce-o-camgceb-ordinary-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Inside every phone and computer, information is stored as patterns of two states: **on** and **off**, written as **1** and **0**. To understand how a computer counts, stores a colour or addresses memory, you must be at ease with the **binary** and **hexadecimal** number systems.\n\nExaminers report that candidates lose marks by writing binary numbers with the wrong number of bits or by mixing up the place values. This lesson drills the method."
+    },
+    {
+      "type": "explain",
+      "title": "Place value and the base",
+      "md": "The **base** of a system is how many different digits it uses.\n\n- **Denary (base 10)**: digits 0-9; place values 1, 10, 100, 1000… (powers of 10).\n- **Binary (base 2)**: digits 0-1; place values 1, 2, 4, 8, 16, 32, 64, 128… (powers of 2). Each digit is a **bit**.\n- **Hexadecimal (base 16)**: digits 0-9 then A-F (A=10, B=11, C=12, D=13, E=14, F=15); place values 1, 16, 256…\n\nComputers use binary because an electronic switch has exactly two stable states: off (0) and on (1).",
+      "simpler": "Every system works the same way: each column is worth a fixed multiple of the one to its right. Only the multiplier (the base) changes: 10, 2 or 16."
+    },
+    {
+      "type": "explain",
+      "title": "Binary to denary, and denary to binary",
+      "md": "**Binary → denary**: write the place values (…, 32, 16, 8, 4, 2, 1) above the bits and add the values where the bit is 1.\n\n*Example*: 1011 → 8 + 0 + 2 + 1 = **11**.\n\n**Denary → binary**: repeatedly subtract the largest power of 2 that fits, or divide by 2 and read the remainders bottom-up.\n\n*Example*: 13 → 8 fits (remainder 5) → 4 fits (remainder 1) → 1 fits → bits 1101 = 8+4+1 = 13.",
+      "more": "An 8-bit group is a **byte**. The largest value in 8 bits is 11111111 = 255, so a byte stores 0 to 255 (256 values)."
+    },
+    {
+      "type": "explain",
+      "title": "Binary and hexadecimal",
+      "md": "Hexadecimal is a short way to write binary: **each hex digit equals exactly four bits (a nibble)**.\n\n- Split the binary into groups of four bits from the right.\n- Convert each group to one hex digit.\n\n*Example*: 1111 1010 → 1111 = F, 1010 = A → **FA**.\n\nThis is why colours on the web are written in hex (e.g. #FF0000 for red): two hex digits = one byte per colour channel.",
+      "simpler": "Hex is just binary in chunks of four. Learn the 16 four-bit patterns and conversion becomes copying, not calculating."
+    },
+    {
+      "type": "example",
+      "title": "Binary to denary",
+      "statement": "Convert the binary number 101101 to denary.",
+      "steps": [
+        "Place values from the right: 32 16 8 4 2 1.",
+        "Line up the bits: 1 0 1 1 0 1.",
+        "Add where the bit is 1: 32 + 8 + 4 + 1.",
+        "32 + 8 + 4 + 1 = 45."
+      ],
+      "result": "101101 in binary = 45 in denary."
+    },
+    {
+      "type": "example",
+      "title": "Denary to binary (8-bit)",
+      "statement": "Convert 100 to an 8-bit binary number.",
+      "steps": [
+        "Largest power of 2 up to 100: 64. 100 − 64 = 36 → bit set at 64.",
+        "32 fits in 36: 36 − 32 = 4 → bit set at 32.",
+        "16 and 8 do not fit in 4 → bits 0.",
+        "4 fits: 4 − 4 = 0 → bit set at 4; 2 and 1 are 0.",
+        "Bits for 128 64 32 16 8 4 2 1 → 0 1 1 0 0 1 0 0."
+      ],
+      "result": "100 in denary = 01100100 (8-bit binary).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "How many different digits does the binary system use?",
+        "choices": [
+          { "id": "a", "label": "2" },
+          { "id": "b", "label": "10", "whyWrong": "Ten digits is the denary system." },
+          { "id": "c", "label": "16", "whyWrong": "Sixteen digits is the hexadecimal system." }
+        ],
+        "answer": "a",
+        "hint": "The base of binary is two.",
+        "steps": ["Binary uses only 0 and 1, so two digits."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: one hexadecimal digit represents exactly four bits.",
+        "choices": [
+          { "id": "v", "label": "True" },
+          { "id": "f", "label": "False" }
+        ],
+        "answer": "v",
+        "hint": "A nibble is four bits.",
+        "steps": ["16 values need 4 bits (2^4 = 16), so one hex digit = four bits."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Convert the binary number 1011 to denary.",
+        "answer": "11",
+        "hint": "8 4 2 1 place values.",
+        "steps": ["8 + 2 + 1 = 11."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convert the denary number 13 to binary, writing it as a 4-bit number (digits only, e.g. 0110).",
+        "answer": "1101",
+        "hint": "8 + 4 + 1.",
+        "steps": ["13 = 8 + 4 + 1, so bits for 8 4 2 1 are 1101."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Converting 1010 to denary as \"1 + 0 + 1 + 0 = 2\".",
+      "why": "The bits were added as if each column were worth 1. In binary, columns are worth 8, 4, 2, 1, not all 1.",
+      "right": "1010 = 8 + 0 + 2 + 0 = 10 in denary."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Convert the binary number 11111010 to hexadecimal.",
+        "choices": [
+          { "id": "a", "label": "FA" },
+          { "id": "b", "label": "AF", "whyWrong": "The nibbles are in the wrong order: 1111 = F comes first, 1010 = A second." },
+          { "id": "c", "label": "250", "whyWrong": "250 is the denary value, not the hexadecimal form." }
+        ],
+        "answer": "a",
+        "hint": "Split into 1111 and 1010.",
+        "steps": ["1111 = F, 1010 = A, so 11111010 = FA."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The base is the number of digits: denary 10, binary 2, hexadecimal 16.",
+        "Binary place values are powers of 2: 1, 2, 4, 8, 16, 32, 64, 128.",
+        "Binary → denary: add the place values where the bit is 1.",
+        "Denary → binary: subtract the largest powers of 2 (or divide by 2 and read remainders).",
+        "Each hex digit = four bits; a byte = 8 bits = two hex digits (0-255)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "What is the base of the binary system, and its digits?", "back": "Base 2; digits 0 and 1 (each digit is a bit)." },
+        { "front": "List the first eight binary place values (from the right).", "back": "1, 2, 4, 8, 16, 32, 64, 128." },
+        { "front": "How do you convert binary to denary?", "back": "Add the place values of the columns that contain a 1." },
+        { "front": "How many bits does one hexadecimal digit represent?", "back": "Four bits (a nibble)." },
+        { "front": "What is the largest value stored in one byte?", "back": "11111111 = 255 (256 values, 0 to 255)." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Convert the binary number 100 to denary.",
+          "answer": "4",
+          "hint": "Place values 4 2 1.",
+          "steps": ["1 0 0 → 4 + 0 + 0 = 4."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convert the binary number 11001 to denary.",
+          "answer": "25",
+          "hint": "16 8 4 2 1.",
+          "steps": ["16 + 8 + 0 + 0 + 1 = 25."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convert the denary number 20 to binary, as digits only (e.g. 10011).",
+          "answer": "10100",
+          "hint": "16 + 4.",
+          "steps": ["20 = 16 + 4, so bits for 16 8 4 2 1 are 10100."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "What is the hexadecimal digit for the binary nibble 1100?",
+          "choices": [
+            { "id": "a", "label": "C" },
+            { "id": "b", "label": "B", "whyWrong": "B is 1011, not 1100." },
+            { "id": "c", "label": "12", "whyWrong": "12 is the denary value; the hex digit is C." }
+          ],
+          "answer": "a",
+          "hint": "1100 = 8 + 4 = 12.",
+          "steps": ["1100 = 12 in denary, and 12 in hex is C."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A colour's red channel is the hexadecimal value FF. What is this in denary?",
+          "answer": "255",
+          "hint": "F = 15; value = 15 × 16 + 15.",
+          "steps": ["FF = 15 × 16 + 15 = 240 + 15 = 255."]
+        }
+      ]
+    }
+  ]
+}

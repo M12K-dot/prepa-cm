@@ -1,0 +1,412 @@
+{
+  "slug": "gce-a-acc-cost-accounting-break-even",
+  "locale": "en",
+  "topicCode": "GA.COMPTA.COSTING",
+  "title": "Cost accounting: overheads and break-even",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Accounting",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Classify costs as fixed, variable, direct and indirect",
+    "Absorb overheads using an absorption rate",
+    "Calculate the break-even point, margin of safety and target profit"
+  ],
+  "competences": [
+    "Compute contribution per unit",
+    "Compute break-even units and revenue"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ACC.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A bakery in Douala must know the cost of each loaf and how many loaves it must sell to avoid a loss. Cost accounting answers these questions and supports pricing and planning decisions."
+    },
+    {
+      "type": "explain",
+      "title": "Classifying and absorbing costs",
+      "md": "**Direct costs** can be traced to a product (materials, labour); **indirect costs (overheads)** cannot (rent, supervision). **Fixed costs** do not change with output in the short run (rent); **variable costs** change in proportion to output (materials); **semi-variable costs** have both parts (a telephone bill). In **absorption costing** the overheads are shared among products using an **overhead absorption rate (OAR)** = budgeted overheads ÷ budgeted activity (for example direct labour hours or machine hours). The cost of a unit = direct materials + direct labour + absorbed overheads. Under- or over-absorption arises when actual and budgeted figures differ.",
+      "simpler": "Share fixed overheads across products with a rate based on activity."
+    },
+    {
+      "type": "explain",
+      "title": "Marginal costing and break-even",
+      "md": "**Contribution** per unit = selling price − variable cost per unit. Total contribution pays the fixed costs first, and any excess is profit. The **break-even point** is where total revenue equals total costs (profit zero): **break-even units = fixed costs ÷ contribution per unit**, and break-even revenue = break-even units × selling price (or fixed costs ÷ contribution ratio). To earn a **target profit**, required units = (fixed costs + target profit) ÷ contribution per unit. The **margin of safety** = actual (or budgeted) sales − break-even sales, a measure of how far sales can fall before a loss occurs; it is often shown as a percentage of actual sales.",
+      "simpler": "Break-even units = fixed costs ÷ contribution per unit."
+    },
+    {
+      "type": "definition",
+      "term": "Contribution",
+      "md": "Selling price per unit minus variable cost per unit."
+    },
+    {
+      "type": "definition",
+      "term": "Margin of safety",
+      "md": "The amount by which actual or budgeted sales exceed the break-even sales."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Break-even condition",
+      "md": "At the break-even point total contribution equals fixed costs, so profit is zero."
+    },
+    {
+      "type": "formula",
+      "label": "Contribution per unit",
+      "expr": "contribution = selling price − variable cost"
+    },
+    {
+      "type": "formula",
+      "label": "Break-even units",
+      "expr": "BEP = fixed costs ÷ contribution per unit"
+    },
+    {
+      "type": "formula",
+      "label": "Overhead absorption rate",
+      "expr": "OAR = budgeted overheads ÷ budgeted activity"
+    },
+    {
+      "type": "method",
+      "title": "Break-even analysis",
+      "steps": [
+        "Find the selling price and variable cost per unit.",
+        "Calculate the contribution per unit.",
+        "Divide the fixed costs by the contribution to get the break-even units.",
+        "Multiply by the price for the break-even revenue.",
+        "Subtract from actual sales for the margin of safety."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Break-even units",
+      "statement": "Selling price 1 000 FCFA, variable cost 600 FCFA, fixed costs 2 000 000 FCFA. Find the break-even units.",
+      "steps": [
+        "Contribution = 400.",
+        "2 000 000 ÷ 400."
+      ],
+      "result": "5 000 units"
+    },
+    {
+      "type": "example",
+      "title": "Margin of safety",
+      "statement": "Actual sales are 6 500 units and the break-even is 5 000 units. Find the margin of safety.",
+      "steps": [
+        "6 500 − 5 000."
+      ],
+      "result": "1 500 units"
+    },
+    {
+      "type": "example",
+      "title": "OAR",
+      "statement": "Budgeted overheads are 1 800 000 FCFA and budgeted labour hours are 6 000. Find the OAR.",
+      "steps": [
+        "1 800 000 ÷ 6 000."
+      ],
+      "result": "300 FCFA per labour hour"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Rent of a factory is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "a fixed cost"
+          },
+          {
+            "id": "b",
+            "label": "a variable cost",
+            "whyWrong": "It does not vary with output."
+          },
+          {
+            "id": "c",
+            "label": "a direct material",
+            "whyWrong": "It is not a material."
+          }
+        ],
+        "answer": "a",
+        "hint": "Does not change with output.",
+        "steps": [
+          "Fixed cost."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: at the break-even point, profit is zero.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Revenue equals total costs.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Price 500, variable cost 300, fixed costs 1 000 000. Find the break-even units.",
+        "answer": "5000",
+        "hint": "Fixed ÷ contribution.",
+        "steps": [
+          "Contribution 200; 1 000 000 ÷ 200 = 5 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Price 800, variable cost 500. Find the contribution per unit.",
+        "answer": "300",
+        "hint": "Subtract.",
+        "steps": [
+          "800 − 500 = 300."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Price 1 000, variable cost 600, fixed costs 2 000 000. How many units give a target profit of 600 000?",
+        "answer": "6500",
+        "hint": "(Fixed + profit) ÷ contribution.",
+        "steps": [
+          "(2 000 000 + 600 000) ÷ 400 = 6 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Actual sales are 6 500 units and break-even is 5 000 units. Find the margin of safety as a percentage of actual sales to 1 decimal place.",
+        "tolerance": 0.01,
+        "answer": "23.1",
+        "hint": "1 500 ÷ 6 500.",
+        "steps": [
+          "0.2308 × 100 = 23.1%."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dividing fixed costs by the selling price instead of the contribution.",
+      "why": "Each unit sold contributes only the difference between price and variable cost to cover fixed costs.",
+      "right": "Calculate the contribution first."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain what the break-even point shows.",
+      "model": "It shows the sales volume at which total revenue equals total costs, so there is no profit and no loss. Below it the firm makes a loss; above it a profit.",
+      "checklist": [
+        "I mentioned revenue equals cost",
+        "I mentioned zero profit",
+        "I mentioned loss below and profit above"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A bakery",
+      "situation": "A bakery sells loaves for 250 FCFA. Variable cost is 150 FCFA a loaf and monthly fixed costs are 500 000 FCFA.",
+      "tasks": [
+        {
+          "prompt": "Find the contribution per loaf.",
+          "points": 1,
+          "hint": "Price minus variable cost.",
+          "answer": "250 − 150 = 100 FCFA."
+        },
+        {
+          "prompt": "Find the monthly break-even in loaves.",
+          "points": 2,
+          "hint": "Fixed ÷ contribution.",
+          "answer": "500 000 ÷ 100 = 5 000 loaves."
+        },
+        {
+          "prompt": "Sales are 7 000 loaves. Find the profit.",
+          "points": 2,
+          "hint": "Units above break-even × contribution.",
+          "answer": "(7 000 − 5 000) × 100 = 200 000 FCFA."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Contribution",
+          "back": "Price − variable cost"
+        },
+        {
+          "front": "Break-even units",
+          "back": "Fixed costs ÷ contribution"
+        },
+        {
+          "front": "Margin of safety",
+          "back": "Actual sales − break-even sales"
+        },
+        {
+          "front": "OAR",
+          "back": "Budgeted overheads ÷ budgeted activity"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Costs are fixed or variable, direct or indirect.",
+        "Overheads are absorbed using an OAR.",
+        "Break-even is fixed costs ÷ contribution per unit.",
+        "The margin of safety shows the risk of loss."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Direct materials are:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "variable direct costs"
+            },
+            {
+              "id": "b",
+              "label": "fixed overheads",
+              "whyWrong": "They vary with output."
+            },
+            {
+              "id": "c",
+              "label": "indirect costs",
+              "whyWrong": "They are traceable."
+            }
+          ],
+          "answer": "a",
+          "hint": "Traceable.",
+          "steps": [
+            "Direct and variable."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Price 1 200, variable cost 700, fixed costs 1 500 000. Find the break-even units.",
+          "answer": "3000",
+          "hint": "1 500 000 ÷ 500.",
+          "steps": [
+            "3 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: an increase in fixed costs raises the break-even point.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "More contribution is needed.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Contribution is 250 per unit. Sales are 1 000 units above break-even. Find the profit.",
+          "answer": "250000",
+          "hint": "250 × 1 000.",
+          "steps": [
+            "250 000."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A semi-variable cost has:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "a fixed and a variable element"
+            },
+            {
+              "id": "b",
+              "label": "no fixed element",
+              "whyWrong": "That is variable."
+            },
+            {
+              "id": "c",
+              "label": "no variable element",
+              "whyWrong": "That is fixed."
+            }
+          ],
+          "answer": "a",
+          "hint": "Telephone bill.",
+          "steps": [
+            "Both elements."
+          ]
+        }
+      ]
+    }
+  ]
+}

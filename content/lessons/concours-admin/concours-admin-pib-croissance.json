@@ -1,0 +1,451 @@
+{
+  "slug": "concours-admin-pib-croissance",
+  "locale": "fr",
+  "topicCode": "CG.ECO.AGREGATS",
+  "title": "PIB, valeur ajoutée et croissance : les calculs qui tombent au concours",
+  "subject": "ECO",
+  "exams": [
+    "ENAM",
+    "DOUANES",
+    "IIA",
+    "ESSEC",
+    "INJS"
+  ],
+  "level": "Concours post-BAC et post-licence",
+  "series": [],
+  "chapter": "Économie générale",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer une valeur ajoutée et un PIB selon l'optique de la production et celle des dépenses",
+    "Calculer un taux de croissance et distinguer croissance nominale et croissance réelle",
+    "Interpréter le PIB par habitant et connaître les limites du PIB"
+  ],
+  "competences": [
+    "Résoudre sans calculatrice les QCM d'économie des concours",
+    "Utiliser les agrégats avec rigueur dans une dissertation d'économie"
+  ],
+  "prerequisites": [
+    "CG.MATH.POURCENTAGES"
+  ],
+  "syllabusRefs": [
+    "CONC-ADM.ECO.AGREGATS"
+  ],
+  "sources": [
+    "concours-admin-kamerpower-enam-programme-cycle-a"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Chaque année, la loi de finances du Cameroun s'appuie sur une hypothèse de **croissance du PIB**. Les journaux annoncent : « La croissance devrait atteindre tant de pour cent ». Au concours de l'ENAM (épreuve d'économie) ou des Douanes, tu dois savoir ce que ce chiffre mesure, comment il se calcule et ce qu'il ne dit pas.\n\nToutes les données chiffrées de cette leçon sont **fictives** et servent seulement à l'entraînement au calcul."
+    },
+    {
+      "type": "definition",
+      "term": "Valeur ajoutée (VA)",
+      "md": "Richesse réellement créée par une unité de production : **VA = valeur de la production − consommations intermédiaires**. Les consommations intermédiaires sont les biens et services détruits ou transformés au cours de la production (matières premières, énergie, transport…)."
+    },
+    {
+      "type": "lab",
+      "title": "Taux de croissance du PIB",
+      "md": "Le taux de croissance compare le PIB d'une année à celui de la précédente : (V₂ − V₁)/V₁ × 100.",
+      "params": [
+        {
+          "name": "V1",
+          "label": "PIB année 1 (Md FCFA)",
+          "min": 1,
+          "max": 50000,
+          "step": 100,
+          "value": 20000
+        },
+        {
+          "name": "V2",
+          "label": "PIB année 2 (Md FCFA)",
+          "min": 1,
+          "max": 50000,
+          "step": 100,
+          "value": 20800
+        }
+      ],
+      "outputs": [
+        {
+          "label": "taux (%) = (V₂ − V₁)/V₁ × 100",
+          "expr": "(V2-V1)/V1*100",
+          "unit": "%",
+          "digits": 2
+        }
+      ],
+      "caption": "Un taux positif = croissance ; négatif = récession."
+    },
+    {
+      "type": "definition",
+      "term": "Produit intérieur brut (PIB)",
+      "md": "Valeur de l'ensemble des biens et services finals produits **sur le territoire national** pendant une période (en général un an), par des résidents ou des non-résidents. Optique de la production : somme des valeurs ajoutées (plus les impôts sur les produits, moins les subventions sur les produits)."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi additionner des valeurs ajoutées et non des chiffres d'affaires",
+      "md": "Prenons une filière cacao fictive :\n\n- un planteur de la Lékié vend ses fèves 2 millions FCFA à une coopérative ;\n- la coopérative les sèche, les conditionne et les revend 3,5 millions à un exportateur ;\n- l'exportateur les vend 5 millions à l'étranger.\n\nSi l'on additionnait les ventes (2 + 3,5 + 5 = 10,5 millions), on compterait plusieurs fois les mêmes fèves : c'est le **double compte**. Les VA sont : 2 (si le planteur n'a pas de consommation intermédiaire), 3,5 − 2 = 1,5 et 5 − 3,5 = 1,5. Total : **5 millions**, exactement la valeur du produit final.",
+      "simpler": "Chaque acteur ne compte que ce qu'il ajoute lui-même. La somme de ces ajouts donne la valeur du produit final, sans double compte.",
+      "more": "Ne confonds pas PIB et RNB (revenu national brut) : le RNB ajoute au PIB les revenus reçus du reste du monde et retire ceux versés au reste du monde. Pour un pays où les firmes étrangères rapatrient beaucoup de bénéfices, le RNB peut être inférieur au PIB."
+    },
+    {
+      "type": "formula",
+      "label": "PIB selon l'optique des dépenses",
+      "expr": "PIB = C + I + G + (X − M)",
+      "md": "C : consommation des ménages ; I : investissement (formation brute de capital fixe et variation des stocks) ; G : dépenses de consommation des administrations ; X : exportations ; M : importations. (X − M) est le solde commercial."
+    },
+    {
+      "type": "explain",
+      "title": "Croissance nominale, croissance réelle",
+      "md": "Le **taux de croissance** d'une grandeur entre deux années est : (V₁ − V₀) / V₀ × 100.\n\nLe PIB **nominal** (en valeur) est mesuré aux prix de l'année : il augmente si l'on produit plus, mais aussi si les prix montent. Le PIB **réel** (en volume) retire l'effet des prix : **PIB réel = PIB nominal / déflateur × 100**.\n\nApproximation utile pour des taux faibles : **croissance réelle ≈ croissance nominale − inflation**. Calcul exact : (1 + g nominale) / (1 + inflation) − 1.",
+      "simpler": "Si ton panier de produits coûte plus cher simplement parce que les prix ont monté, tu n'es pas plus riche. La croissance réelle mesure ce qu'on produit vraiment en plus.",
+      "more": "C'est toujours la croissance **réelle** que les institutions (gouvernement, BEAC, FMI) annoncent quand elles parlent de « croissance économique »."
+    },
+    {
+      "type": "formula",
+      "label": "Taux de croissance",
+      "expr": "g = (V₁ − V₀) / V₀ × 100"
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les limites du PIB",
+      "md": "- Il ignore une partie du **secteur informel**, très important au Cameroun (activités non déclarées, difficiles à mesurer).\n- Il ne compte pas la **production domestique** non marchande (travaux ménagers, agriculture d'autoconsommation mal estimée).\n- Il ne dit rien de la **répartition** des revenus : un PIB par habitant élevé peut cacher de fortes inégalités.\n- Il ne mesure pas les **dégâts environnementaux** : une forêt abattue augmente le PIB.\n\nD'où des indicateurs complémentaires : **IDH** (santé, éducation, revenu), indices d'inégalité, comptabilité verte."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un QCM de croissance sans calculatrice",
+      "steps": [
+        "Identifie la grandeur demandée : niveau (PIB), variation (taux) ou volume (réel).",
+        "Pour un taux : calcule l'écart V₁ − V₀, puis divise par la valeur de départ V₀ (jamais par V₁).",
+        "Pour passer au réel : divise le nominal par le déflateur et multiplie par 100, ou retire l'inflation au taux nominal.",
+        "Vérifie l'ordre de grandeur : un taux de croissance annuel du PIB dépasse rarement 10 %.",
+        "Élimine les choix qui confondent points de pourcentage et pourcentage."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Calculer un PIB par les dépenses",
+      "statement": "Économie fictive (en milliers de milliards de FCFA) : C = 18 ; I = 5 ; G = 3 ; X = 6 ; M = 7. Calcule le PIB.",
+      "steps": [
+        "Solde commercial : X − M = 6 − 7 = −1.",
+        "PIB = 18 + 5 + 3 + (−1).",
+        "PIB = 25."
+      ],
+      "result": "PIB = 25 milliers de milliards de FCFA ; le solde commercial est déficitaire."
+    },
+    {
+      "type": "example",
+      "title": "Croissance nominale ou réelle ?",
+      "statement": "Le PIB nominal passe de 25 000 à 26 500 milliards de FCFA ; l'inflation est de 2 %. Calcule la croissance nominale puis la croissance réelle approchée.",
+      "steps": [
+        "Écart : 26 500 − 25 000 = 1 500.",
+        "Croissance nominale : 1 500 / 25 000 × 100 = 6 %.",
+        "Croissance réelle approchée : 6 − 2 = 4 %.",
+        "Calcul exact : 1,06 / 1,02 − 1 ≈ 0,0392, soit environ 3,9 %."
+      ],
+      "result": "6 % en valeur, environ 4 % en volume."
+    },
+    {
+      "type": "example",
+      "title": "PIB par habitant",
+      "statement": "Un pays fictif a un PIB de 27 000 milliards de FCFA et 27 millions d'habitants. Calcule le PIB par habitant.",
+      "steps": [
+        "27 000 milliards = 27 000 000 000 000 FCFA.",
+        "27 000 000 000 000 / 27 000 000 = 1 000 000."
+      ],
+      "result": "1 000 000 FCFA par habitant et par an.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une menuiserie de Bertoua vend des meubles pour 9 millions FCFA ; elle a acheté du bois, de la colle et de l'électricité pour 4 millions. Quelle est sa valeur ajoutée ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "13 millions",
+            "whyWrong": "On additionne au lieu de soustraire les consommations intermédiaires."
+          },
+          {
+            "id": "b",
+            "label": "9 millions",
+            "whyWrong": "C'est le chiffre d'affaires, pas la richesse créée."
+          },
+          {
+            "id": "c",
+            "label": "5 millions"
+          }
+        ],
+        "answer": "c",
+        "hint": "VA = production − consommations intermédiaires.",
+        "steps": [
+          "9 − 4 = 5 millions FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la production d'une entreprise étrangère installée à Douala entre dans le PIB du Cameroun.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Le PIB est un critère de territoire, pas de nationalité.",
+        "steps": [
+          "Le PIB mesure la production réalisée sur le territoire national, quelle que soit la nationalité du producteur."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Le PIB passe de 20 000 à 21 500 milliards de FCFA. Calcule le taux de croissance en %.",
+        "answer": "7.5",
+        "tolerance": 0.01,
+        "hint": "Écart divisé par la valeur de départ.",
+        "steps": [
+          "Écart : 1 500.",
+          "1 500 / 20 000 = 0,075.",
+          "Soit 7,5 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Économie fictive : C = 12, I = 4, G = 3, X = 5, M = 6 (milliers de milliards de FCFA). Calcule le PIB.",
+        "answer": "18",
+        "hint": "PIB = C + I + G + (X − M).",
+        "steps": [
+          "X − M = −1.",
+          "12 + 4 + 3 − 1 = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Le PIB nominal vaut 31 200 milliards de FCFA et le déflateur 104 (base 100 l'année précédente). Calcule le PIB réel aux prix de l'année précédente, en milliards de FCFA.",
+        "answer": "30000",
+        "tolerance": 0.001,
+        "hint": "PIB réel = PIB nominal / déflateur × 100.",
+        "steps": [
+          "31 200 / 104 = 300.",
+          "300 × 100 = 30 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 4,
+        "prompt": "Quelles activités ne sont pas (ou mal) prises en compte par le PIB ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Les repas préparés à la maison pour la famille"
+          },
+          {
+            "id": "b",
+            "label": "La vente déclarée de ciment par une usine",
+            "whyWrong": "C'est une production marchande déclarée, bien comptée."
+          },
+          {
+            "id": "c",
+            "label": "Une partie du petit commerce informel non déclaré"
+          },
+          {
+            "id": "d",
+            "label": "La dégradation d'une forêt par une exploitation illégale"
+          }
+        ],
+        "answer": "a,c,d",
+        "hint": "Pense aux limites : non-marchand, informel, environnement.",
+        "steps": [
+          "a : production domestique non marchande.",
+          "c : informel mal mesuré.",
+          "d : la perte de patrimoine naturel n'est pas déduite.",
+          "b : bien comptée."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Les prix ont augmenté de 3 % et le PIB nominal de 5 %, donc la croissance réelle est de 8 %. »",
+      "why": "L'inflation gonfle le PIB nominal : il faut la retirer, pas l'ajouter.",
+      "right": "Croissance réelle ≈ 5 − 3 = 2 %."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer un taux de croissance en divisant par la valeur d'arrivée.",
+      "why": "Le taux de variation se rapporte toujours à la valeur de départ. Diviser par la valeur d'arrivée sous-estime la hausse.",
+      "right": "g = (V₁ − V₀) / V₀ × 100."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "VA = production − consommations intermédiaires.",
+        "PIB : somme des VA réalisées sur le territoire ; évite le double compte.",
+        "Optique des dépenses : PIB = C + I + G + (X − M).",
+        "Taux de croissance : (V₁ − V₀) / V₀ × 100.",
+        "PIB réel = PIB nominal / déflateur × 100 ; croissance réelle ≈ nominale − inflation.",
+        "RNB = PIB + revenus reçus de l'extérieur − revenus versés à l'extérieur.",
+        "Limites du PIB : informel, non-marchand, inégalités, environnement ; compléments comme l'IDH."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Valeur ajoutée",
+          "back": "Production − consommations intermédiaires."
+        },
+        {
+          "front": "PIB optique dépenses",
+          "back": "C + I + G + (X − M)."
+        },
+        {
+          "front": "Taux de croissance",
+          "back": "(V₁ − V₀) / V₀ × 100."
+        },
+        {
+          "front": "PIB réel",
+          "back": "PIB nominal / déflateur × 100."
+        },
+        {
+          "front": "Différence PIB / RNB",
+          "back": "Le RNB ajoute les revenus reçus de l'étranger et retire ceux versés à l'étranger."
+        },
+        {
+          "front": "Trois dimensions de l'IDH",
+          "back": "Santé (espérance de vie), éducation, revenu."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Une boulangerie vend du pain pour 7,5 millions FCFA et a consommé pour 3 millions de farine, sucre et gaz. Quelle est sa valeur ajoutée, en millions de FCFA ?",
+          "answer": "4.5",
+          "tolerance": 0.01,
+          "hint": "Production − consommations intermédiaires.",
+          "steps": [
+            "7,5 − 3 = 4,5 millions."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le PIB nominal augmente de 7 % et l'inflation est de 3 %. Quelle est la croissance réelle approchée ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "10 %",
+              "whyWrong": "On ajoute l'inflation au lieu de la retirer."
+            },
+            {
+              "id": "b",
+              "label": "4 %"
+            },
+            {
+              "id": "c",
+              "label": "7 %",
+              "whyWrong": "C'est la croissance nominale."
+            }
+          ],
+          "answer": "b",
+          "hint": "Réel ≈ nominal − inflation.",
+          "steps": [
+            "7 − 3 = 4 %."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Le PIB passe de 24 000 à 22 800 milliards de FCFA. Calcule le taux de variation en %.",
+          "answer": "-5",
+          "tolerance": 0.01,
+          "hint": "L'écart est négatif.",
+          "steps": [
+            "Écart : 22 800 − 24 000 = −1 200.",
+            "−1 200 / 24 000 = −0,05, soit −5 %."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : un déficit commercial (X < M) diminue le PIB calculé par l'optique des dépenses, toutes choses égales par ailleurs.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Regarde le signe de (X − M).",
+          "steps": [
+            "Si X < M, le terme (X − M) est négatif et se retranche de C + I + G."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Filière fictive : un planteur vend des fèves 2 millions FCFA (sans consommation intermédiaire) ; un transformateur les achète et vend du chocolat 6 millions ; un distributeur l'achète et le revend 8 millions. Quelle est la somme des valeurs ajoutées, en millions de FCFA ?",
+          "answer": "8",
+          "hint": "La somme des VA égale la valeur du produit final.",
+          "steps": [
+            "VA planteur : 2.",
+            "VA transformateur : 6 − 2 = 4.",
+            "VA distributeur : 8 − 6 = 2.",
+            "Total : 2 + 4 + 2 = 8."
+          ]
+        }
+      ]
+    }
+  ]
+}

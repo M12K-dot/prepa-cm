@@ -1,0 +1,418 @@
+{
+  "slug": "premiere-math-lignes-de-niveau-lieux-de-points",
+  "locale": "fr",
+  "topicCode": "FM.LIGNES_NIVEAU",
+  "title": "Lignes de niveau et lieux de points",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Géométrie du plan",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Définir une ligne de niveau",
+    "Déterminer les lignes de niveau de MA·MB, MA²−MB², MA²+MB²",
+    "Reconnaître droite, cercle, ensemble vide ou point"
+  ],
+  "competences": [
+    "Utiliser le point I milieu de [AB]",
+    "Traduire un lieu par une équation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.MATH.PROD_SCAL"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quel est l'ensemble des points M du plan tels que le produit scalaire MA·MB soit nul ? C'est un cercle. Les lignes de niveau permettent de décrire de tels ensembles à l'aide du produit scalaire."
+    },
+    {
+      "type": "definition",
+      "term": "Ligne de niveau",
+      "md": "Soit f une application qui à un point M associe un réel. La **ligne de niveau k** de f est l'ensemble des points M tels que **f(M) = k**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Formules avec le milieu I de [AB]",
+      "md": "Pour tout point M, avec I milieu de [AB] : **MA·MB = MI² − AB²/4** ; **MA² + MB² = 2 MI² + AB²/2** ; **MA² − MB² = 2 IM·BA** (en vecteurs, avec le vecteur AB)."
+    },
+    {
+      "type": "explain",
+      "title": "Cas MA·MB = k",
+      "md": "On a MA·MB = k ⇔ MI² = k + AB²/4. Si k + AB²/4 > 0 : **cercle** de centre I, de rayon √(k + AB²/4). Si k + AB²/4 = 0 : **le point I seul**. Si k + AB²/4 < 0 : **ensemble vide**. Pour k = 0, c'est le cercle de diamètre [AB]."
+    },
+    {
+      "type": "explain",
+      "title": "Cas MA² − MB² = k",
+      "md": "C'est une **droite perpendiculaire à (AB)**. Pour k = 0 : la **médiatrice** de [AB]. On écrit MA² − MB² = 2 IM·BA = k, d'où IM·BA = k/2 : droite orthogonale à (AB)."
+    },
+    {
+      "type": "explain",
+      "title": "Cas MA² + MB² = k",
+      "md": "MA² + MB² = k ⇔ MI² = (k − AB²/2)/2. Si cette valeur est positive : **cercle de centre I**. Nulle : le point I. Négative : ensemble vide."
+    },
+    {
+      "type": "example",
+      "title": "MA·MB = 0",
+      "statement": "A(0 ; 0), B(4 ; 0). Détermine l'ensemble des points M tels que MA·MB = 0.",
+      "steps": [
+        "k = 0 ; AB = 4 donc AB²/4 = 4.",
+        "MI² = 0 + 4 = 4 ; I(2 ; 0).",
+        "Rayon = 2."
+      ],
+      "result": "Cercle de centre (2 ; 0) et de rayon 2 (diamètre [AB])."
+    },
+    {
+      "type": "example",
+      "title": "MA² + MB² = 20",
+      "statement": "Même A et B : MA² + MB² = 20.",
+      "steps": [
+        "AB = 4 donc AB²/2 = 8.",
+        "2 MI² + 8 = 20 donc MI² = 6.",
+        "Rayon = √6."
+      ],
+      "result": "Cercle de centre I(2 ; 0) et de rayon √6."
+    },
+    {
+      "type": "method",
+      "title": "Trouver une ligne de niveau",
+      "steps": [
+        "Introduire le milieu I.",
+        "Transformer l'expression avec les formules.",
+        "Isoler MI² (cercle) ou le produit scalaire (droite).",
+        "Discuter selon le signe : cercle, point, vide."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'ensemble MA·MB = 0 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le cercle de diamètre [AB]"
+          },
+          {
+            "id": "b",
+            "label": "La médiatrice de [AB]",
+            "whyWrong": "Cas MA = MB."
+          },
+          {
+            "id": "c",
+            "label": "Le segment [AB]",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "a",
+        "hint": "Angle droit en M.",
+        "steps": [
+          "Cercle de diamètre [AB]."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : MA² − MB² = 0 définit la médiatrice de [AB].",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "MA = MB.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "AB = 6 ; MA·MB = 0 : rayon du cercle ?",
+        "answer": "3",
+        "hint": "AB/2.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "AB = 6 et MA·MB = 7 : MI² ?",
+        "answer": "16",
+        "hint": "7 + 9.",
+        "steps": [
+          "16."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la discussion sur le signe de MI².",
+      "why": "Selon k, on obtient un cercle, un point ou rien.",
+      "right": "Toujours discuter."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre MA² − MB² = k avec un cercle.",
+      "why": "C'est une droite.",
+      "right": "La différence de carrés donne une droite."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "AB = 8 ; MA² + MB² = 40 : MI² ?",
+        "answer": "4",
+        "hint": "(40 − 32)/2.",
+        "steps": [
+          "4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "AB = 8 ; MA·MB = −20 : MI² ? (négatif signifie ensemble vide)",
+        "answer": "-4",
+        "hint": "−20 + 16.",
+        "steps": [
+          "−4 : ensemble vide."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi MA·MB = 0 donne le cercle de diamètre [AB].",
+      "model": "MA·MB = 0 signifie que les vecteurs MA et MB sont orthogonaux, donc l'angle AMB est droit. L'ensemble des points d'où l'on voit [AB] sous un angle droit est le cercle de diamètre [AB].",
+      "checklist": [
+        "J'ai parlé de l'orthogonalité",
+        "J'ai parlé de l'angle droit",
+        "J'ai conclu sur le cercle de diamètre [AB]"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Lieu de points",
+      "situation": "Dans un repère orthonormé, A(−1 ; 0) et B(3 ; 0). On cherche l'ensemble E des points M tels que MA² + MB² = 26.",
+      "tasks": [
+        {
+          "prompt": "Détermine I et AB.",
+          "points": 1,
+          "answer": "I(1 ; 0) ; AB = 4."
+        },
+        {
+          "prompt": "Écris l'égalité avec MI.",
+          "points": 2,
+          "answer": "2 MI² + AB²/2 = 26, soit 2 MI² + 8 = 26."
+        },
+        {
+          "prompt": "Calcule MI².",
+          "points": 2,
+          "answer": "MI² = **9**."
+        },
+        {
+          "prompt": "Conclus.",
+          "points": 2,
+          "answer": "E est le **cercle de centre I(1 ; 0) et de rayon 3**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Ligne de niveau : f(M) = k.",
+        "MA·MB = MI² − AB²/4.",
+        "MA² + MB² = 2MI² + AB²/2.",
+        "MA² − MB² = k : droite perpendiculaire à (AB).",
+        "Toujours discuter cercle, point, vide."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ligne de niveau",
+          "back": "Ensemble des M tels que f(M) = k."
+        },
+        {
+          "front": "MA·MB = 0",
+          "back": "Cercle de diamètre [AB]."
+        },
+        {
+          "front": "MA² − MB² = 0",
+          "back": "Médiatrice de [AB]."
+        },
+        {
+          "front": "MA·MB",
+          "back": "MI² − AB²/4."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "MA·MB = MI² − ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "AB²/4"
+            },
+            {
+              "id": "b",
+              "label": "AB²",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "AB²/2",
+              "whyWrong": "Autre formule."
+            }
+          ],
+          "answer": "a",
+          "hint": "Avec I milieu.",
+          "steps": [
+            "AB²/4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : MA² − MB² = k est une droite.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Perpendiculaire à (AB).",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "AB = 10, MA·MB = 0 : rayon ?",
+          "answer": "5",
+          "hint": "AB/2.",
+          "steps": [
+            "5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Si MI² est négatif :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "C'est un cercle",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "C'est une droite",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "L'ensemble est vide"
+            }
+          ],
+          "answer": "c",
+          "hint": "Impossible.",
+          "steps": [
+            "Vide."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "MA² + MB² = k donne en général :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Une droite",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Un cercle de centre I"
+            },
+            {
+              "id": "c",
+              "label": "Un segment",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Centré sur le milieu.",
+          "steps": [
+            "Cercle de centre I."
+          ]
+        }
+      ]
+    }
+  ]
+}

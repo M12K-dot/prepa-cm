@@ -1,0 +1,535 @@
+{
+  "slug": "seconde-math-generalites-fonctions",
+  "locale": "fr",
+  "topicCode": "FM.FONCTIONS_REF",
+  "title": "Généralités sur les fonctions : image, antécédent, variations et parité",
+  "subject": "MATH",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Fonctions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Déterminer l'ensemble de définition d'une fonction simple",
+    "Calculer une image et rechercher des antécédents par le calcul ou sur un graphique",
+    "Lire et utiliser le sens de variation d'une fonction",
+    "Reconnaître une fonction paire ou impaire"
+  ],
+  "competences": [
+    "Passer d'une expression algébrique à un tableau de valeurs et à une courbe",
+    "Utiliser les fonctions de référence x², 1/x et ax + b pour comparer ou encadrer des nombres"
+  ],
+  "prerequisites": [
+    "MATH.FONCTIONS_AFF",
+    "MATH.CALC_LITT"
+  ],
+  "syllabusRefs": [
+    "CL2.MATH.FCT.1",
+    "CL2.MATH.FCT.2"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché Mokolo de Yaoundé, une vendeuse de mangues encaisse 100 FCFA par mangue. Si elle vend x mangues, sa recette est R(x) = 100x. À chaque nombre de mangues correspond **une seule** recette : c'est l'idée de **fonction**.\n\nEn 3e, tu as étudié les applications affines. En 2nde, tu vas apprendre le vocabulaire général des fonctions : ensemble de définition, image, antécédent, sens de variation et parité. Ces outils serviront toute l'année et jusqu'au Probatoire."
+    },
+    {
+      "type": "explain",
+      "title": "Fonction, image et antécédent",
+      "md": "Une **fonction** f associe à chaque nombre x d'un ensemble D **au plus un** nombre, noté f(x).\n\n- f(x) est l'**image** de x par f.\n- Si f(x) = y, on dit que x est **un antécédent** de y.\n\nUn nombre a toujours **une seule** image, mais un nombre peut avoir **zéro, un ou plusieurs** antécédents. Par exemple, avec f(x) = x², l'image de 3 est 9, et 9 a deux antécédents : 3 et −3. Le nombre −4 n'a aucun antécédent, car un carré n'est jamais négatif.",
+      "simpler": "L'image, c'est ce qui sort de la machine quand on y met x. Un antécédent, c'est ce qu'il faut mettre dans la machine pour obtenir un résultat donné.",
+      "more": "Chercher les antécédents de y revient à résoudre l'équation f(x) = y. Sur un graphique, on trace la droite horizontale d'ordonnée y et on lit les abscisses des points d'intersection avec la courbe."
+    },
+    {
+      "type": "lab",
+      "title": "Lire une fonction affine f(x) = ax + b",
+      "md": "Change la pente a et l'ordonnée à l'origine b. a règle l'inclinaison, b le point où la droite coupe l'axe des y.",
+      "params": [
+        {
+          "name": "a",
+          "label": "pente a",
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "value": 1
+        },
+        {
+          "name": "b",
+          "label": "ordonnée b",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": -5,
+        "xMax": 5,
+        "yMin": -8,
+        "yMax": 8,
+        "xLabel": "x",
+        "yLabel": "y",
+        "curves": [
+          {
+            "expr": "a*x+b",
+            "label": "f(x) = ax + b"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "f(0) = b",
+          "expr": "b"
+        },
+        {
+          "label": "racine x = −b/a",
+          "expr": "-b/a",
+          "digits": 2
+        }
+      ],
+      "caption": "Si a = 0, la droite est horizontale et n'a pas de racine (affiché « — »)."
+    },
+    {
+      "type": "definition",
+      "term": "Ensemble de définition",
+      "md": "L'**ensemble de définition** D_f d'une fonction f est l'ensemble des réels x pour lesquels f(x) existe (peut être calculé). Deux interdits à retenir en 2nde :\n\n- on ne divise pas par 0 ;\n- on ne prend pas la racine carrée d'un nombre négatif."
+    },
+    {
+      "type": "example",
+      "title": "Image et antécédents",
+      "statement": "Soit f(x) = 2x² − 3, définie sur ℝ. Calcule l'image de −2, puis les antécédents de 5.",
+      "steps": [
+        "f(−2) = 2 × (−2)² − 3 = 2 × 4 − 3 = 5.",
+        "Antécédents de 5 : on résout 2x² − 3 = 5, soit 2x² = 8, soit x² = 4.",
+        "x² = 4 donne x = 2 ou x = −2."
+      ],
+      "result": "L'image de −2 est 5 ; le nombre 5 a deux antécédents : −2 et 2."
+    },
+    {
+      "type": "example",
+      "title": "Trouver un ensemble de définition",
+      "statement": "Détermine l'ensemble de définition de g(x) = 1 / (x − 4) puis celui de h(x) = √(x + 3).",
+      "steps": [
+        "g(x) existe si x − 4 ≠ 0, c'est-à-dire x ≠ 4.",
+        "D_g = ℝ \\ {4} = ]−∞ ; 4[ ∪ ]4 ; +∞[.",
+        "h(x) existe si x + 3 ≥ 0, c'est-à-dire x ≥ −3.",
+        "D_h = [−3 ; +∞[."
+      ],
+      "result": "D_g = ℝ privé de 4 ; D_h = [−3 ; +∞[."
+    },
+    {
+      "type": "explain",
+      "title": "Sens de variation",
+      "md": "Soit f une fonction et I un intervalle contenu dans D_f.\n\n- f est **croissante** sur I si, pour tous a et b de I, a < b entraîne f(a) ≤ f(b) : l'ordre est **conservé**.\n- f est **décroissante** sur I si a < b entraîne f(a) ≥ f(b) : l'ordre est **inversé**.\n\nOn résume les variations dans un **tableau de variation** avec des flèches montantes ou descendantes. Le plus grand f(x) sur I est le **maximum**, le plus petit est le **minimum**.",
+      "simpler": "Croissante : quand on avance vers la droite, la courbe monte. Décroissante : quand on avance vers la droite, la courbe descend.",
+      "more": "Le sens de variation permet de comparer des images sans les calculer : la fonction carré est croissante sur [0 ; +∞[, donc 2,1 < 2,3 donne 2,1² < 2,3²."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Variations des fonctions de référence",
+      "md": "- x ↦ ax + b est croissante sur ℝ si a > 0, décroissante sur ℝ si a < 0, constante si a = 0.\n- x ↦ x² est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[ ; son minimum est 0, atteint en 0.\n- x ↦ 1/x est décroissante sur ]−∞ ; 0[ et décroissante sur ]0 ; +∞[ (mais pas sur ℝ*, car −1 < 1 et 1/(−1) < 1/1)."
+    },
+    {
+      "type": "definition",
+      "term": "Fonction paire, fonction impaire",
+      "md": "Soit f définie sur un ensemble D **symétrique par rapport à 0** (si x est dans D, −x aussi).\n\n- f est **paire** si f(−x) = f(x) pour tout x de D : sa courbe est symétrique par rapport à l'**axe des ordonnées**.\n- f est **impaire** si f(−x) = −f(x) pour tout x de D : sa courbe est symétrique par rapport à l'**origine** O."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'><line x1='20' y1='160' x2='225' y2='160' stroke='#475569'/><line x1='120' y1='175' x2='120' y2='10' stroke='#475569'/><path d='M70 66.25 Q120 253.75 170 66.25' fill='none' stroke='#047857' stroke-width='2.5'/><line x1='80' y1='100' x2='160' y2='100' stroke='#d97706' stroke-dasharray='5 4'/><circle cx='80' cy='100' r='4' fill='#0f172a'/><circle cx='160' cy='100' r='4' fill='#0f172a'/><text x='44' y='96' font-size='11' fill='#0f172a'>(−2 ; 4)</text><text x='166' y='96' font-size='11' fill='#0f172a'>(2 ; 4)</text><text x='176' y='60' font-size='12' fill='#047857'>y = x²</text><text x='124' y='172' font-size='11' fill='#0f172a'>O</text></svg>",
+      "alt": "Parabole verte d'équation y = x², symétrique par rapport à l'axe des ordonnées. Les points (−2 ; 4) et (2 ; 4) sont reliés par un segment orange en pointillés horizontal.",
+      "caption": "La fonction carré est paire : (−2)² = 2² = 4, les points (−2 ; 4) et (2 ; 4) sont symétriques par rapport à l'axe des ordonnées."
+    },
+    {
+      "type": "method",
+      "title": "Étudier la parité d'une fonction",
+      "steps": [
+        "Vérifie que D_f est symétrique par rapport à 0. Sinon, f n'est ni paire ni impaire.",
+        "Calcule f(−x) en remplaçant x par (−x), avec des parenthèses.",
+        "Compare : si f(−x) = f(x), f est paire ; si f(−x) = −f(x), f est impaire.",
+        "Si aucune égalité n'est vraie, donne un contre-exemple numérique : f n'est ni paire ni impaire."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une fonction impaire",
+      "statement": "Soit k(x) = x³ − x, définie sur ℝ. Étudie la parité de k.",
+      "steps": [
+        "ℝ est symétrique par rapport à 0.",
+        "k(−x) = (−x)³ − (−x) = −x³ + x.",
+        "−k(x) = −(x³ − x) = −x³ + x.",
+        "Donc k(−x) = −k(x) pour tout réel x."
+      ],
+      "result": "k est impaire : sa courbe est symétrique par rapport à l'origine.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Soit f(x) = x² − 1. Quelle est l'image de 3 par f ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "5",
+            "whyWrong": "Tu as calculé 3 × 2 − 1 : x² signifie x × x, pas 2x."
+          },
+          {
+            "id": "b",
+            "label": "8"
+          },
+          {
+            "id": "c",
+            "label": "2",
+            "whyWrong": "f(2) = 3 : 2 est un antécédent de 3, pas l'image de 3. On demande f(3)."
+          }
+        ],
+        "answer": "b",
+        "hint": "Remplace x par 3 dans l'expression.",
+        "steps": [
+          "f(3) = 3² − 1 = 9 − 1 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la fonction carré est croissante sur ℝ.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compare les carrés de −3 et de −1.",
+        "steps": [
+          "−3 < −1 mais (−3)² = 9 > (−1)² = 1 : l'ordre est inversé sur les négatifs.",
+          "La fonction carré est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[ seulement."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Soit f(x) = 3x − 7. Quel est l'antécédent de 8 par f ?",
+        "answer": "5",
+        "hint": "Résous l'équation 3x − 7 = 8.",
+        "steps": [
+          "3x − 7 = 8 donne 3x = 15.",
+          "x = 5. Vérification : f(5) = 15 − 7 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Quel est l'ensemble de définition de la fonction u(x) = 5 / (2x − 6) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "ℝ",
+            "whyWrong": "Pour x = 3, le dénominateur vaut 0 : u(3) n'existe pas."
+          },
+          {
+            "id": "b",
+            "label": "ℝ privé de 6",
+            "whyWrong": "Pour x = 6, 2x − 6 = 6 ≠ 0 : 6 ne pose pas de problème."
+          },
+          {
+            "id": "c",
+            "label": "ℝ privé de 3"
+          },
+          {
+            "id": "d",
+            "label": "[3 ; +∞[",
+            "whyWrong": "Il n'y a pas de racine carrée : seule la valeur qui annule le dénominateur est interdite."
+          }
+        ],
+        "answer": "c",
+        "hint": "Cherche la valeur de x qui annule le dénominateur.",
+        "steps": [
+          "2x − 6 = 0 donne x = 3.",
+          "D_u = ℝ \\ {3}."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« L'antécédent de 9 par la fonction carré est 3. »",
+      "why": "On oublie la solution négative : (−3)² = 9 aussi. Un nombre peut avoir plusieurs antécédents.",
+      "right": "Les antécédents de 9 par la fonction carré sont 3 et −3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer f(−x) pour f(x) = x² + 2x en écrivant −x² − 2x.",
+      "why": "Sans parenthèses, on change le signe du carré. Or (−x)² = x², pas −x².",
+      "right": "f(−x) = (−x)² + 2(−x) = x² − 2x : f n'est ni paire ni impaire (f(1) = 3 et f(−1) = −1)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Coche toutes les fonctions **paires** (toutes sont définies sur ℝ).",
+        "choices": [
+          {
+            "id": "a",
+            "label": "x ↦ x²"
+          },
+          {
+            "id": "b",
+            "label": "x ↦ |x|"
+          },
+          {
+            "id": "c",
+            "label": "x ↦ x³",
+            "whyWrong": "(−x)³ = −x³ : cette fonction est impaire."
+          },
+          {
+            "id": "d",
+            "label": "x ↦ x² + 1"
+          },
+          {
+            "id": "e",
+            "label": "x ↦ 2x + 1",
+            "whyWrong": "f(1) = 3 et f(−1) = −1 : ni paire ni impaire."
+          }
+        ],
+        "answer": "a,b,d",
+        "hint": "Calcule f(−x) pour chaque fonction et compare avec f(x).",
+        "steps": [
+          "(−x)² = x² : paire.",
+          "|−x| = |x| : paire.",
+          "(−x)³ = −x³ : impaire.",
+          "(−x)² + 1 = x² + 1 : paire.",
+          "2(−x) + 1 = −2x + 1 ≠ 2x + 1 : ni l'une ni l'autre."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On sait que −3 ≤ x ≤ −1. En utilisant le sens de variation de la fonction carré, on obtient a ≤ x² ≤ b. Donne la valeur de b.",
+        "answer": "9",
+        "hint": "Sur ]−∞ ; 0], la fonction carré est décroissante : elle inverse l'ordre.",
+        "steps": [
+          "−3 ≤ x ≤ −1 et la fonction carré est décroissante sur ]−∞ ; 0].",
+          "L'ordre s'inverse : (−1)² ≤ x² ≤ (−3)², soit 1 ≤ x² ≤ 9.",
+          "Donc a = 1 et b = 9."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Chaque x de D_f a une seule image f(x) ; un nombre y peut avoir 0, 1 ou plusieurs antécédents.",
+        "Chercher les antécédents de y revient à résoudre f(x) = y.",
+        "D_f exclut les valeurs qui annulent un dénominateur et celles qui rendent négatif le nombre sous une racine.",
+        "Croissante : l'ordre est conservé ; décroissante : l'ordre est inversé.",
+        "x² : décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[ ; 1/x : décroissante sur chacun des intervalles ]−∞ ; 0[ et ]0 ; +∞[.",
+        "Paire : f(−x) = f(x), symétrie par rapport à l'axe des ordonnées ; impaire : f(−x) = −f(x), symétrie par rapport à O."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Image de x par f",
+          "back": "Le nombre f(x), unique, associé à x."
+        },
+        {
+          "front": "Comment trouver les antécédents de y ?",
+          "back": "On résout l'équation f(x) = y."
+        },
+        {
+          "front": "Ensemble de définition de 1/(x − a)",
+          "back": "ℝ privé de a."
+        },
+        {
+          "front": "Ensemble de définition de √(x − a)",
+          "back": "[a ; +∞["
+        },
+        {
+          "front": "Fonction paire",
+          "back": "f(−x) = f(x) ; courbe symétrique par rapport à l'axe des ordonnées."
+        },
+        {
+          "front": "Fonction impaire",
+          "back": "f(−x) = −f(x) ; courbe symétrique par rapport à l'origine."
+        },
+        {
+          "front": "Variations de x ↦ x²",
+          "back": "Décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[, minimum 0 en 0."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Soit f(x) = (x + 1)². Calcule f(−4).",
+          "answer": "9",
+          "hint": "Calcule d'abord −4 + 1.",
+          "steps": [
+            "−4 + 1 = −3.",
+            "(−3)² = 9."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Laquelle de ces fonctions, définies sur ℝ, est impaire ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "x ↦ x² − 4",
+              "whyWrong": "f(−x) = x² − 4 = f(x) : elle est paire."
+            },
+            {
+              "id": "b",
+              "label": "x ↦ 5x"
+            },
+            {
+              "id": "c",
+              "label": "x ↦ x + 1",
+              "whyWrong": "f(−1) = 0 alors que −f(1) = −2 : elle n'est pas impaire."
+            }
+          ],
+          "answer": "b",
+          "hint": "Impaire : f(−x) = −f(x).",
+          "steps": [
+            "5 × (−x) = −5x = −(5x).",
+            "Donc x ↦ 5x est impaire."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "L'ensemble de définition de la fonction x ↦ √(5 − x) est ]−∞ ; [1]].",
+          "answer": "[\"5\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "5"
+                ],
+                "numeric": true
+              }
+            ]
+          },
+          "hint": "Le nombre sous la racine doit être positif ou nul.",
+          "steps": [
+            "5 − x ≥ 0 donne x ≤ 5.",
+            "D = ]−∞ ; 5]."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque fonction à son sens de variation.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "x ↦ x²"
+              },
+              {
+                "id": "2",
+                "label": "x ↦ 1/x"
+              },
+              {
+                "id": "3",
+                "label": "x ↦ 2x + 1"
+              },
+              {
+                "id": "4",
+                "label": "x ↦ −3x + 2"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Croissante sur ℝ"
+              },
+              {
+                "id": "b",
+                "label": "Décroissante sur ℝ"
+              },
+              {
+                "id": "c",
+                "label": "Décroissante sur ]−∞ ; 0], puis croissante sur [0 ; +∞["
+              },
+              {
+                "id": "d",
+                "label": "Décroissante sur ]−∞ ; 0[ et sur ]0 ; +∞["
+              }
+            ]
+          },
+          "answer": "{\"1\":\"c\",\"2\":\"d\",\"3\":\"a\",\"4\":\"b\"}",
+          "hint": "Pour ax + b, regarde le signe de a.",
+          "steps": [
+            "Carré : c.",
+            "Inverse : d.",
+            "2x + 1 : a = 2 > 0, croissante.",
+            "−3x + 2 : a = −3 < 0, décroissante."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On sait que 2 ≤ x ≤ 5. Quelle est la plus grande valeur possible de 1/x ? (Écris le résultat en décimal.)",
+          "answer": "0.5",
+          "tolerance": 0.001,
+          "hint": "La fonction inverse est décroissante sur ]0 ; +∞[ : la plus grande image correspond au plus petit x.",
+          "steps": [
+            "La fonction inverse est décroissante sur ]0 ; +∞[, donc 2 ≤ x ≤ 5 donne 1/5 ≤ 1/x ≤ 1/2.",
+            "La plus grande valeur est 1/2 = 0,5, atteinte pour x = 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

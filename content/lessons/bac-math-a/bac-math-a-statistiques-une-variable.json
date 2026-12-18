@@ -1,0 +1,364 @@
+{
+  "slug": "bac-math-a-statistiques-une-variable",
+  "locale": "fr",
+  "topicCode": "MATH.STATS",
+  "title": "Statistique à une variable : moyenne, médiane, mode et écart type",
+  "subject": "MATH",
+  "exams": ["PROBATOIRE_A", "BAC_A"],
+  "level": "Première et Terminale",
+  "series": ["A1", "A2", "A3", "A4", "A5", "ABI"],
+  "chapter": "Statistiques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Organiser une série dans un tableau d'effectifs, de fréquences et d'effectifs cumulés",
+    "Calculer le mode, la médiane et la moyenne d'une série",
+    "Calculer la variance et l'écart type",
+    "Traiter une série regroupée en classes à l'aide des centres de classes"
+  ],
+  "competences": [
+    "Résumer une série de données réelles (notes, salaires, dépenses) par quelques nombres",
+    "Interpréter la dispersion d'une série"
+  ],
+  "prerequisites": ["CX.MATH.STATS"],
+  "syllabusRefs": ["BAC-MATH-A.STA.1"],
+  "sources": ["bac-math-a-digischool-bac-a-abi-2024"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le professeur de mathématiques d'une Terminale A4 de Bertoua rend les copies. Les élèves veulent savoir : « Quelle est la moyenne de la classe ? Est-ce que la plupart ont eu la moyenne ? Les notes sont-elles serrées ou très étalées ? »\n\nLa **statistique** répond à ces questions avec quelques nombres : des **indicateurs de position** (mode, médiane, moyenne) et des **indicateurs de dispersion** (variance, écart type)."
+    },
+    {
+      "type": "lab",
+      "title": "Faire bouger la moyenne et l'écart type",
+      "md": "Change les effectifs des notes. Mets tous les élèves à 10, puis moitié à 6 et moitié à 14 : la moyenne reste, l'**écart type** change.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Effectif de la note 6",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 3
+        },
+        {
+          "name": "b",
+          "label": "Effectif de la note 8",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 5
+        },
+        {
+          "name": "c",
+          "label": "Effectif de la note 10",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 8
+        },
+        {
+          "name": "d",
+          "label": "Effectif de la note 12",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 6
+        },
+        {
+          "name": "f",
+          "label": "Effectif de la note 14",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "value": 3
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Effectif total N",
+          "expr": "a+b+c+d+f",
+          "digits": 0
+        },
+        {
+          "label": "Moyenne",
+          "expr": "(6*a+8*b+10*c+12*d+14*f)/(a+b+c+d+f)",
+          "digits": 2
+        },
+        {
+          "label": "Variance",
+          "expr": "(36*a+64*b+100*c+144*d+196*f)/(a+b+c+d+f)-((6*a+8*b+10*c+12*d+14*f)/(a+b+c+d+f))^2",
+          "digits": 2
+        },
+        {
+          "label": "Écart type",
+          "expr": "sqrt((36*a+64*b+100*c+144*d+196*f)/(a+b+c+d+f)-((6*a+8*b+10*c+12*d+14*f)/(a+b+c+d+f))^2)",
+          "digits": 2
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Vocabulaire de base",
+      "md": "- **Population** : l'ensemble étudié (les 25 élèves de la classe).\n- **Caractère** : ce qu'on observe (la note).\n- **Effectif** nᵢ d'une valeur xᵢ : le nombre de fois où elle apparaît. L'effectif total est N.\n- **Fréquence** : fᵢ = nᵢ / N, souvent en pourcentage.\n- **Effectif cumulé croissant** : nombre de données inférieures ou égales à une valeur.",
+      "simpler": "On compte combien d'élèves ont chaque note : c'est l'effectif. La fréquence dit quelle part de la classe cela représente.",
+      "more": "La somme des fréquences vaut toujours 1 (ou 100 %). C'est un bon moyen de contrôler un tableau."
+    },
+    {
+      "type": "definition",
+      "term": "Mode, médiane, moyenne",
+      "md": "- Le **mode** est la valeur qui a le plus grand effectif.\n- La **médiane** Me partage la série **rangée** en deux groupes de même effectif : au moins la moitié des valeurs sont ≤ Me et au moins la moitié sont ≥ Me.\n- La **moyenne** est x̄ = (n₁x₁ + n₂x₂ + … + nₚxₚ) / N."
+    },
+    {
+      "type": "formula",
+      "label": "Moyenne pondérée",
+      "expr": "x̄ = Σ nᵢ xᵢ / N"
+    },
+    {
+      "type": "example",
+      "title": "Les notes de la Terminale A4",
+      "statement": "Notes sur 20 de 25 élèves : la note 6 apparaît 3 fois, 8 apparaît 5 fois, 10 apparaît 8 fois, 12 apparaît 6 fois et 14 apparaît 3 fois. Calcule le mode, la médiane et la moyenne.",
+      "steps": [
+        "Mode : la note 10 a le plus grand effectif (8). Mode = 10.",
+        "Effectifs cumulés : 3 ; 8 ; 16 ; 22 ; 25.",
+        "N = 25 est impair : la médiane est la 13e valeur. Les valeurs de rang 9 à 16 valent 10, donc Me = 10.",
+        "Σ nᵢxᵢ = 3 × 6 + 5 × 8 + 8 × 10 + 6 × 12 + 3 × 14 = 18 + 40 + 80 + 72 + 42 = 252.",
+        "x̄ = 252 / 25 = 10,08."
+      ],
+      "result": "Mode = 10, médiane = 10, moyenne = 10,08."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Trouver la médiane",
+      "md": "On range les N valeurs dans l'ordre croissant.\n\n- Si N est **impair**, la médiane est la valeur de rang (N + 1) / 2.\n- Si N est **pair**, la médiane est la moyenne des valeurs de rangs N/2 et N/2 + 1."
+    },
+    {
+      "type": "explain",
+      "title": "Mesurer la dispersion : variance et écart type",
+      "md": "Deux classes peuvent avoir la même moyenne 10 : l'une avec toutes les notes entre 9 et 11, l'autre avec des 2 et des 18. Pour les distinguer, on mesure l'écart des valeurs autour de la moyenne.\n\n- **Variance** : V = Σ nᵢ (xᵢ − x̄)² / N, ou plus pratique : V = Σ nᵢ xᵢ² / N − x̄².\n- **Écart type** : σ = √V. Il s'exprime dans la même unité que les données.",
+      "simpler": "L'écart type, c'est en gros « l'écart moyen » à la moyenne. Petit écart type : notes serrées. Grand écart type : notes très étalées.",
+      "more": "Pour les notes de la Terminale A4 : Σ nᵢxᵢ² = 108 + 320 + 800 + 864 + 588 = 2 680, donc V = 2 680 / 25 − 10,08² = 107,2 − 101,6064 = 5,5936, et σ ≈ 2,37."
+    },
+    {
+      "type": "formula",
+      "label": "Variance et écart type",
+      "expr": "V = Σ nᵢ xᵢ² / N − x̄²     ;     σ = √V"
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi les deux formules de la variance sont égales",
+      "md": "Développons : Σ nᵢ (xᵢ − x̄)² = Σ nᵢ xᵢ² − 2x̄ Σ nᵢ xᵢ + x̄² Σ nᵢ. Or Σ nᵢ xᵢ = N x̄ et Σ nᵢ = N. On obtient Σ nᵢ xᵢ² − 2N x̄² + N x̄² = Σ nᵢ xᵢ² − N x̄². En divisant par N : V = Σ nᵢ xᵢ² / N − x̄²."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une moyenne et un écart type avec un tableau",
+      "steps": [
+        "Fais un tableau avec les colonnes xᵢ, nᵢ, nᵢxᵢ et nᵢxᵢ².",
+        "Additionne chaque colonne : N, Σ nᵢxᵢ et Σ nᵢxᵢ².",
+        "Calcule x̄ = Σ nᵢxᵢ / N.",
+        "Calcule V = Σ nᵢxᵢ² / N − x̄², puis σ = √V.",
+        "Pour une série en classes, remplace chaque classe par son centre."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Salaires journaliers regroupés en classes",
+      "statement": "Sur un chantier de Limbé, les salaires journaliers de 20 ouvriers sont : 4 ouvriers dans [1 000 ; 2 000[, 10 dans [2 000 ; 3 000[ et 6 dans [3 000 ; 4 000[ (en FCFA). Calcule le salaire moyen.",
+      "steps": [
+        "Centres des classes : 1 500 ; 2 500 ; 3 500.",
+        "Σ nᵢxᵢ = 4 × 1 500 + 10 × 2 500 + 6 × 3 500 = 6 000 + 25 000 + 21 000 = 52 000.",
+        "x̄ = 52 000 / 20 = 2 600."
+      ],
+      "result": "Le salaire journalier moyen est d'environ 2 600 FCFA (valeur approchée, car on a utilisé les centres).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que représente la médiane d'une série ?",
+        "choices": [
+          { "id": "a", "label": "La valeur la plus fréquente", "whyWrong": "Ça, c'est le mode." },
+          { "id": "b", "label": "La valeur qui partage la série rangée en deux moitiés" },
+          { "id": "c", "label": "La somme des valeurs divisée par l'effectif", "whyWrong": "Ça, c'est la moyenne." }
+        ],
+        "answer": "b",
+        "hint": "Médiane : « au milieu ».",
+        "steps": ["La médiane partage la série rangée en deux groupes de même effectif."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule la moyenne de la série : 8 ; 12 ; 15 ; 9 ; 11.",
+        "answer": "11",
+        "hint": "Additionne puis divise par le nombre de valeurs.",
+        "steps": ["8 + 12 + 15 + 9 + 11 = 55.", "55 / 5 = 11."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule la médiane de la série rangée : 4 ; 7 ; 9 ; 12 ; 15 ; 20.",
+        "answer": "10.5",
+        "hint": "Il y a 6 valeurs : prends la moyenne des 3e et 4e valeurs.",
+        "steps": ["N = 6 est pair.", "3e valeur : 9 ; 4e valeur : 12.", "Me = (9 + 12) / 2 = 10,5."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chercher la médiane sans ranger les valeurs dans l'ordre.",
+      "why": "La médiane dépend du rang des valeurs : dans une série non rangée, la valeur « du milieu » n'a aucun sens.",
+      "right": "Range d'abord la série dans l'ordre croissant (ou utilise les effectifs cumulés)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la moyenne d'un tableau en faisant (6 + 8 + 10 + 12 + 14) / 5.",
+      "why": "Chaque valeur doit être comptée autant de fois que son effectif. Cette moyenne ignore les effectifs.",
+      "right": "x̄ = Σ nᵢxᵢ / N = 252 / 25 = 10,08."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Une série prend la valeur 2 une fois, la valeur 4 deux fois et la valeur 6 une fois. Sa moyenne est [1] et sa variance est [2].",
+        "answer": "[\"4\",\"2\"]",
+        "data": { "blanks": [{ "accept": ["4"], "numeric": true }, { "accept": ["2"], "numeric": true }] },
+        "hint": "N = 4. Utilise V = Σ nᵢxᵢ² / N − x̄².",
+        "steps": ["Σ nᵢxᵢ = 2 + 8 + 6 = 16, donc x̄ = 16 / 4 = 4.", "Σ nᵢxᵢ² = 4 + 2 × 16 + 36 = 72.", "V = 72 / 4 − 16 = 18 − 16 = 2."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Temps de trajet (en minutes) de 20 élèves : 5 élèves dans [0 ; 4[, 10 dans [4 ; 8[ et 5 dans [8 ; 12[. Calcule le temps moyen à l'aide des centres de classes.",
+        "answer": "6",
+        "hint": "Les centres sont 2, 6 et 10.",
+        "steps": ["Σ nᵢxᵢ = 5 × 2 + 10 × 6 + 5 × 10 = 10 + 60 + 50 = 120.", "x̄ = 120 / 20 = 6 minutes."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la moyenne d'une série est toujours l'une des valeurs de la série.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Pense aux notes de la Terminale A4.",
+        "steps": ["Les notes valent 6, 8, 10, 12 ou 14, mais la moyenne vaut 10,08.", "La moyenne n'est donc pas forcément une valeur de la série."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Fréquence : fᵢ = nᵢ / N.",
+        "Mode : valeur de plus grand effectif.",
+        "Médiane : valeur du milieu de la série rangée.",
+        "Moyenne : x̄ = Σ nᵢxᵢ / N.",
+        "Variance : V = Σ nᵢxᵢ² / N − x̄² ; écart type σ = √V.",
+        "Série en classes : on travaille avec les centres des classes."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Mode", "back": "Valeur qui a le plus grand effectif" },
+        { "front": "Médiane quand N est impair", "back": "Valeur de rang (N + 1) / 2 dans la série rangée" },
+        { "front": "Médiane quand N est pair", "back": "Moyenne des valeurs de rangs N/2 et N/2 + 1" },
+        { "front": "Formule de la moyenne pondérée", "back": "x̄ = Σ nᵢxᵢ / N" },
+        { "front": "Formule pratique de la variance", "back": "V = Σ nᵢxᵢ² / N − x̄²" },
+        { "front": "Centre de la classe [a ; b[", "back": "(a + b) / 2" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Dans une série, la valeur 5 a pour effectif 2, la valeur 7 a pour effectif 6 et la valeur 9 a pour effectif 4. Quel est le mode ?",
+          "answer": "7",
+          "hint": "Cherche le plus grand effectif.",
+          "steps": ["Le plus grand effectif est 6, celui de la valeur 7.", "Mode = 7."]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Dans une classe de 40 élèves, 8 viennent à l'école à moto. Quelle est la fréquence de ce groupe ?",
+          "choices": [
+            { "id": "a", "label": "8 %", "whyWrong": "8 est l'effectif, pas le pourcentage." },
+            { "id": "b", "label": "20 %" },
+            { "id": "c", "label": "32 %", "whyWrong": "32 = 40 − 8 : c'est l'effectif des autres élèves." }
+          ],
+          "answer": "b",
+          "hint": "f = n / N.",
+          "steps": ["f = 8 / 40 = 0,2.", "0,2 = 20 %."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Ewané a obtenu 10, 12 et 8 à trois devoirs. Quelle note doit-il avoir au 4e devoir pour que sa moyenne des quatre devoirs soit 11 ?",
+          "answer": "14",
+          "hint": "La somme des 4 notes doit valoir 4 × 11.",
+          "steps": ["Somme voulue : 4 × 11 = 44.", "10 + 12 + 8 = 30.", "Note nécessaire : 44 − 30 = 14."]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque indicateur à son rôle.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "Écart type" },
+              { "id": "2", "label": "Mode" },
+              { "id": "3", "label": "Médiane" }
+            ],
+            "right": [
+              { "id": "a", "label": "Valeur la plus fréquente" },
+              { "id": "b", "label": "Mesure de la dispersion autour de la moyenne" },
+              { "id": "c", "label": "Valeur qui partage la série rangée en deux moitiés" }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"a\",\"3\":\"c\"}",
+          "hint": "Un seul de ces indicateurs mesure l'étalement des données.",
+          "steps": ["Écart type : dispersion.", "Mode : valeur la plus fréquente.", "Médiane : valeur du milieu."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Calcule la variance de la série : 3 ; 5 ; 7 ; 9.",
+          "answer": "5",
+          "hint": "Calcule la moyenne, puis la moyenne des carrés des écarts.",
+          "steps": ["x̄ = (3 + 5 + 7 + 9) / 4 = 24 / 4 = 6.", "Écarts au carré : 9 ; 1 ; 1 ; 9.", "V = (9 + 1 + 1 + 9) / 4 = 20 / 4 = 5."]
+        }
+      ]
+    }
+  ]
+}

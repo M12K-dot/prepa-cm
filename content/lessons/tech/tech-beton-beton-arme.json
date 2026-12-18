@@ -1,0 +1,378 @@
+{
+  "slug": "tech-beton-beton-arme",
+  "locale": "fr",
+  "topicCode": "CX.TECH.GC_BETON",
+  "title": "Matériaux du bâtiment : béton et béton armé",
+  "subject": "TECH",
+  "exams": [
+    "BT",
+    "BAC_TECH",
+    "PROBATOIRE_TECH"
+  ],
+  "level": "Première et Terminale F4",
+  "series": [
+    "F4"
+  ],
+  "chapter": "Génie civil : matériaux",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Citer les constituants du béton et son dosage",
+    "Expliquer le rôle des armatures",
+    "Calculer des quantités de matériaux et le poids d'un élément"
+  ],
+  "competences": [
+    "Préparer un devis de béton et lire une caractéristique de béton armé"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F4.GC"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation",
+    "tech-cameroon-tribune-bac-tech-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Fondations, poteaux, dalles, poutres : à Yaoundé comme à Douala, presque tout le bâtiment est en **béton armé**. Savoir de quoi il est fait, pourquoi on y met de l'acier et combien de ciment commander est une compétence de base du technicien en génie civil."
+    },
+    {
+      "type": "definition",
+      "term": "Béton",
+      "md": "Mélange de **ciment** (liant), de **sable**, de **gravillons** (granulats) et d'**eau**. Après le **durcissement** (prise puis durcissement progressif), il devient une pierre artificielle. Le béton de référence est testé à 28 jours."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Dosage et rapport E/C",
+      "md": "- Dosage courant : **350 kg de ciment par m³** de béton.\n- Rapport **E/C** (eau/ciment en masse) : environ **0,5**. Trop d'eau diminue la résistance.\n- Résistance caractéristique à 28 jours **f_c28** : par exemple 25 MPa (béton B25)."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi des armatures ?",
+      "md": "Le béton résiste bien à la **compression** mais mal à la **traction** (environ dix fois moins). Dans une poutre qui fléchit, la partie basse est tendue. On y place des **armatures en acier**, qui reprennent les efforts de traction. L'acier et le béton se dilatent de façon presque identique et adhèrent bien : ils travaillent ensemble. L'**enrobage** (épaisseur de béton autour de l'acier) protège les armatures de la rouille.",
+      "simpler": "Le béton porte la compression, l'acier porte la traction."
+    },
+    {
+      "type": "explain",
+      "title": "Les aciers",
+      "md": "On emploie des barres à **haute adhérence (HA)** pour les armatures principales et des aciers plus fins (cadres, étriers) pour tenir l'ossature. La limite d'élasticité de l'acier courant est **f_e = 400 MPa**. En calcul aux états limites, on divise par un coefficient de sécurité : σ_s = f_e/1,15 ≈ 348 MPa.",
+      "more": "Le poids volumique du béton armé est d'environ 25 kN/m³ (2 500 kg/m³)."
+    },
+    {
+      "type": "method",
+      "title": "Calculer les quantités",
+      "steps": [
+        "Calculer le volume de l'ouvrage en m³ (longueur × largeur × hauteur).",
+        "Ciment = dosage × volume.",
+        "Eau = (E/C) × masse de ciment.",
+        "Nombre de sacs = masse de ciment / 50 kg."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Ciment pour un ouvrage",
+      "statement": "Une dalle de 4 m³ est dosée à 350 kg/m³. Quel ciment ?",
+      "steps": [
+        "350 × 4 = 1 400 kg.",
+        "1 400/50 = 28 sacs de 50 kg."
+      ],
+      "result": "1 400 kg, soit 28 sacs."
+    },
+    {
+      "type": "example",
+      "title": "Eau de gâchage",
+      "statement": "Pour 350 kg de ciment par m³ et E/C = 0,5.",
+      "steps": [
+        "Eau = 0,5 × 350 = 175 kg, soit 175 L."
+      ],
+      "result": "175 L d'eau par m³."
+    },
+    {
+      "type": "example",
+      "title": "Poids d'une poutre",
+      "statement": "Poutre 0,2 m × 0,4 m × 5 m en béton armé (25 kN/m³).",
+      "steps": [
+        "V = 0,2 × 0,4 × 5 = 0,4 m³.",
+        "Poids = 0,4 × 25."
+      ],
+      "result": "Poids = 10 kN."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le béton résiste mal à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la traction"
+          },
+          {
+            "id": "b",
+            "label": "la compression",
+            "whyWrong": "Il résiste bien à la compression."
+          }
+        ],
+        "answer": "a",
+        "hint": "Pour cela, on l'arme.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Masse de ciment (kg) pour 2 m³ dosés à 350 kg/m³ :",
+        "answer": "700",
+        "tolerance": 0,
+        "hint": "350 × 2.",
+        "steps": [
+          "700 kg."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Volume d'eau (L) pour 1 m³ avec 350 kg de ciment et E/C = 0,5 :",
+        "answer": "175",
+        "tolerance": 0,
+        "hint": "0,5 × 350.",
+        "steps": [
+          "175 L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Nombre de sacs de 50 kg pour 1 400 kg de ciment :",
+        "answer": "28",
+        "tolerance": 0,
+        "hint": "1 400/50.",
+        "steps": [
+          "28."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Poids (kN) d'un poteau 0,3 × 0,3 × 3 m en béton armé (25 kN/m³) :",
+        "answer": "6.75",
+        "tolerance": 0.01,
+        "hint": "V = 0,27 m³.",
+        "steps": [
+          "0,27 × 25 = 6,75 kN."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "σ_s = f_e/1,15 pour f_e = 400 MPa (MPa) :",
+        "answer": "347.8",
+        "tolerance": 0.2,
+        "hint": "400/1,15.",
+        "steps": [
+          "≈ 347,8 MPa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Volume (m³) de béton pour une dalle de 6 m × 5 m × 0,15 m :",
+        "answer": "4.5",
+        "tolerance": 0.01,
+        "hint": "6 × 5 × 0,15.",
+        "steps": [
+          "4,5 m³."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ajouter beaucoup d'eau pour que le béton soit plus facile à couler.",
+      "why": "Un excès d'eau augmente la porosité et diminue la résistance finale du béton. Le rapport E/C doit rester proche de 0,5.",
+      "right": "Respecter le dosage et utiliser un vibrateur ou un adjuvant si la mise en œuvre est difficile."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi on met de l'acier dans le béton.",
+      "model": "Le béton supporte bien la compression mais mal la traction. Dans une poutre qui fléchit, le bas est tendu : on y place des barres d'acier qui reprennent la traction. L'acier et le béton adhèrent et se dilatent presque pareil, donc ils travaillent ensemble.",
+      "checklist": [
+        "Compare compression et traction",
+        "Cite la zone tendue",
+        "Parle de l'adhérence ou de la dilatation"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Béton d'une dalle",
+      "situation": "On coule une dalle de 5 m × 4 m × 0,15 m avec un béton dosé à 350 kg de ciment par m³ et un rapport E/C = 0,5.",
+      "tasks": [
+        {
+          "prompt": "Calcule le volume de béton.",
+          "points": 2,
+          "hint": "L × l × e.",
+          "answer": "3 m³."
+        },
+        {
+          "prompt": "Calcule la masse de ciment et le nombre de sacs de 50 kg.",
+          "points": 3,
+          "hint": "350 × 3 puis /50.",
+          "answer": "1 050 kg soit 21 sacs."
+        },
+        {
+          "prompt": "Calcule le volume d'eau.",
+          "points": 3,
+          "hint": "0,5 × 1 050 kg.",
+          "answer": "525 L."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Béton = ciment + sable + gravillons + eau.",
+        "Dosage courant : 350 kg/m³ ; E/C ≈ 0,5.",
+        "Béton : bon en compression, faible en traction.",
+        "Acier HA, f_e = 400 MPa, dans la zone tendue.",
+        "Béton armé : 25 kN/m³."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Constituants du béton",
+          "back": "Ciment, sable, gravillons, eau."
+        },
+        {
+          "front": "Rapport E/C",
+          "back": "≈ 0,5."
+        },
+        {
+          "front": "Traction",
+          "back": "Reprise par l'acier."
+        },
+        {
+          "front": "Béton armé",
+          "back": "25 kN/m³."
+        },
+        {
+          "front": "f_e acier courant",
+          "back": "400 MPa."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Ciment (kg) pour 3 m³ à 350 kg/m³ :",
+          "answer": "1050",
+          "tolerance": 0,
+          "hint": "350 × 3.",
+          "steps": [
+            "1 050 kg."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le rôle des armatures est de reprendre :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la traction"
+            },
+            {
+              "id": "b",
+              "label": "la compression seulement",
+              "whyWrong": "Le béton la reprend déjà bien."
+            }
+          ],
+          "answer": "a",
+          "hint": "Zone tendue.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Sacs de 50 kg pour 700 kg de ciment :",
+          "answer": "14",
+          "tolerance": 0,
+          "hint": "700/50.",
+          "steps": [
+            "14."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Eau (L) pour 700 kg de ciment à E/C = 0,5 :",
+          "answer": "350",
+          "tolerance": 0,
+          "hint": "0,5 × 700.",
+          "steps": [
+            "350 L."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Poids (kN) d'une dalle de 10 m³ en béton armé :",
+          "answer": "250",
+          "tolerance": 0,
+          "hint": "10 × 25.",
+          "steps": [
+            "250 kN."
+          ]
+        }
+      ]
+    }
+  ]
+}

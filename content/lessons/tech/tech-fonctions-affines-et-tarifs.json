@@ -1,0 +1,314 @@
+{
+  "slug": "tech-fonctions-affines-et-tarifs",
+  "locale": "fr",
+  "topicCode": "TE.MATH.AFFINE",
+  "title": "Fonctions affines et comparaison de tarifs",
+  "subject": "MATH",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "CL_1ERE"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4"
+  ],
+  "chapter": "Maths : fonctions affines",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Écrire une fonction affine",
+    "Lire son coefficient directeur",
+    "Comparer deux tarifs"
+  ],
+  "competences": [
+    "Maîtriser : Fonctions affines et comparaison de tarifs"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.AFFINE"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un taxi demande une prise en charge et un prix au kilomètre : c'est une **fonction affine**. Comparer deux offres revient à résoudre une équation."
+    },
+    {
+      "type": "explain",
+      "title": "La fonction affine",
+      "md": "Une fonction affine s'écrit **f(x) = ax + b**. **a** est le **coefficient directeur** (augmentation de f quand x augmente de 1), **b** l'**ordonnée à l'origine** (valeur pour x = 0). Sa représentation est une droite. Avec deux points, **a = (y₂ − y₁)/(x₂ − x₁)**. Si b = 0 la fonction est **linéaire** (proportionnalité)."
+    },
+    {
+      "type": "explain",
+      "title": "Comparer des tarifs",
+      "md": "Tarif A : 500 F par km plus 2 000 F de prise en charge : A(x) = 500x + 2 000. Tarif B : 800 F par km : B(x) = 800x. Les tarifs sont égaux quand 500x + 2 000 = 800x, donc 300x = 2 000 et x ≈ 6,67 km. **Avant** ce point B est moins cher ; **après** A est moins cher. Pour comparer, résous l'équation puis l'inéquation."
+    },
+    {
+      "type": "example",
+      "title": "Lire a et b",
+      "statement": "f(x) = 3x + 5.",
+      "steps": [
+        "a = 3 : f augmente de 3 quand x augmente de 1.",
+        "b = 5 : f(0)."
+      ],
+      "result": "a = 3 ; b = 5."
+    },
+    {
+      "type": "example",
+      "title": "Deux tarifs",
+      "statement": "A(x) = 500x + 2 000 ; B(x) = 800x ; x = 10 km.",
+      "steps": [
+        "A(10) = 7 000.",
+        "B(10) = 8 000."
+      ],
+      "result": "A est moins cher pour 10 km."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "f(4) pour f(x) = 3x + 5 :",
+        "answer": "17",
+        "tolerance": 0,
+        "hint": "12 + 5.",
+        "steps": [
+          "12 + 5. Résultat : 17."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Coefficient directeur de f(x) = 3x + 5 :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "a.",
+        "steps": [
+          "a. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Ordonnée à l'origine de f(x) = 3x + 5 :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "b.",
+        "steps": [
+          "b. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Coefficient directeur par les points (1 ; 2) et (3 ; 8) :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "(8 − 2)/(3 − 1).",
+        "steps": [
+          "(8 − 2)/(3 − 1). Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A(10) pour A(x) = 500x + 2 000 :",
+        "answer": "7000",
+        "tolerance": 0,
+        "hint": "5 000 + 2 000.",
+        "steps": [
+          "5 000 + 2 000. Résultat : 7000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la partie fixe b.",
+      "why": "Le coût total comprend le prix au kilomètre et la prise en charge.",
+      "right": "f(x) = ax + b, pas seulement ax."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Louer une moto",
+      "situation": "Loueur 1 : 5 000 F de départ + 1 000 F par jour. Loueur 2 : 2 000 F de départ + 1 500 F par jour.",
+      "tasks": [
+        {
+          "prompt": "Écris les deux fonctions.",
+          "points": 2,
+          "hint": "ax + b.",
+          "answer": "L1(x) = 1 000x + 5 000 ; L2(x) = 1 500x + 2 000."
+        },
+        {
+          "prompt": "Pour quelle durée sont-ils égaux ?",
+          "points": 3,
+          "hint": "1 000x + 5 000 = 1 500x + 2 000.",
+          "answer": "500x = 3 000, x = 6 jours."
+        },
+        {
+          "prompt": "Pour 10 jours, lequel est le moins cher ?",
+          "points": 2,
+          "hint": "Compare.",
+          "answer": "L1 : 15 000 F contre 17 000 F pour L2, donc L1."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "f(x) = ax + b.",
+        "a = Δy/Δx.",
+        "Droite.",
+        "Linéaire = proportionnelle.",
+        "Comparer : égaliser puis inéquation."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Fonction affine",
+          "back": "f(x) = ax + b."
+        },
+        {
+          "front": "a",
+          "back": "Coefficient directeur."
+        },
+        {
+          "front": "b",
+          "back": "Valeur pour x = 0."
+        },
+        {
+          "front": "Linéaire",
+          "back": "b = 0."
+        },
+        {
+          "front": "Égalité de tarifs",
+          "back": "Résoudre ax + b = a'x + b'."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "B(10) pour B(x) = 800x :",
+          "answer": "8000",
+          "tolerance": 0,
+          "hint": "800 × 10.",
+          "steps": [
+            "800 × 10. Résultat : 8000."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Valeur de x où 2x + 6 = 14 :",
+          "answer": "4",
+          "tolerance": 0,
+          "hint": "x = 8/2.",
+          "steps": [
+            "x = 8/2. Résultat : 4."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Prix (F) pour 15 km avec 300 F/km et 1 000 F de prise en charge :",
+          "answer": "5500",
+          "tolerance": 0,
+          "hint": "4 500 + 1 000.",
+          "steps": [
+            "4 500 + 1 000. Résultat : 5500."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La droite d'une fonction linéaire passe par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le point (0 ; 1)",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'origine"
+            },
+            {
+              "id": "c",
+              "label": "aucun point",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "b = 0.",
+          "steps": [
+            "La bonne réponse est : l'origine."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Le tarif 500x + 2 000 contre 800x : au-delà de 6,67 km, le moins cher est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "800x",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "ils sont égaux toujours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "500x + 2 000"
+            }
+          ],
+          "answer": "c",
+          "hint": "Pente plus faible.",
+          "steps": [
+            "La bonne réponse est : 500x + 2 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

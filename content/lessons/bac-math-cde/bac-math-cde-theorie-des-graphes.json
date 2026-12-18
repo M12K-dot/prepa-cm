@@ -1,0 +1,402 @@
+{
+  "slug": "bac-math-cde-theorie-des-graphes",
+  "locale": "fr",
+  "topicCode": "FM.GRAPHES",
+  "title": "Théorie des graphes",
+  "subject": "MATH",
+  "exams": [
+    "BAC_D",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "D",
+    "TI"
+  ],
+  "chapter": "Graphes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Utiliser le vocabulaire des graphes (sommet, arête, degré, chaîne, cycle)",
+    "Appliquer la formule des degrés et la condition d'Euler",
+    "Utiliser la matrice d'adjacence et la coloration d'un graphe"
+  ],
+  "competences": [
+    "Modéliser un réseau routier ou une planification par un graphe"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.GRA.1"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un chauffeur veut passer **une seule fois** par chacune des routes reliant Yaoundé, Douala, Bafoussam, Bertoua et Garoua. Un directeur d'école veut organiser des examens sans qu'un élève ait deux épreuves au même créneau. Un **graphe** (sommets reliés par des arêtes) modélise ces deux problèmes."
+    },
+    {
+      "type": "definition",
+      "term": "Graphe non orienté",
+      "md": "Un graphe est un ensemble de **sommets** et d'**arêtes** reliant des paires de sommets. Il est **simple** s'il n'a ni boucle ni arêtes multiples, **connexe** si deux sommets sont toujours reliés par une chaîne, **complet** si tous les sommets sont deux à deux adjacents (noté Kₙ)."
+    },
+    {
+      "type": "definition",
+      "term": "Degré",
+      "md": "Le **degré** d(S) d'un sommet S est le nombre d'arêtes issues de S (une boucle compte 2)."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Formule des degrés",
+      "md": "Dans un graphe à m arêtes : **Σ d(S) = 2m**. Il y a donc un nombre **pair** de sommets de degré impair.\n\nKₙ possède n(n − 1)/2 arêtes."
+    },
+    {
+      "type": "explain",
+      "title": "Chaînes, cycles et parcours eulériens",
+      "md": "- Une **chaîne** est une suite d'arêtes consécutives ; son **ordre** est le nombre d'arêtes ; un **cycle** est une chaîne fermée dont toutes les arêtes sont distinctes.\n- Une **chaîne eulérienne** passe **une et une seule fois** par chaque arête.",
+      "simpler": "On dessine le graphe sans lever le crayon ni repasser sur un trait.",
+      "more": "Un graphe connexe a une chaîne eulérienne si et seulement s'il a 0 ou 2 sommets de degré impair."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème d'Euler",
+      "md": "Soit G connexe.\n\n- G admet un **cycle eulérien** (revenir au départ) ⇔ tous ses sommets sont de degré **pair**.\n- G admet une **chaîne eulérienne** non fermée ⇔ il a **exactement deux** sommets de degré impair (départ et arrivée)."
+    },
+    {
+      "type": "explain",
+      "title": "Matrice d'adjacence",
+      "md": "Pour n sommets numérotés, la matrice A = (aᵢⱼ) a aᵢⱼ = 1 si i et j sont reliés, 0 sinon (symétrique, diagonale nulle pour un graphe simple).\n\nLe coefficient (i, j) de **Aᵏ** est le **nombre de chaînes de longueur k** de i à j.",
+      "simpler": "Multiplier la matrice par elle-même compte les trajets en deux étapes, trois étapes, etc."
+    },
+    {
+      "type": "explain",
+      "title": "Coloration",
+      "md": "Colorier un graphe, c'est affecter une couleur à chaque sommet de sorte que **deux sommets adjacents aient des couleurs différentes**. Le **nombre chromatique** χ(G) est le plus petit nombre de couleurs nécessaires.\n\nRésultats : χ(G) ≤ Δ + 1 (Δ : degré maximal) ; χ(Kₙ) = n ; χ(G) ≥ taille d'un plus grand sous-graphe complet.",
+      "simpler": "Chaque couleur est un créneau d'examen ; deux épreuves en conflit ne peuvent pas partager de couleur."
+    },
+    {
+      "type": "method",
+      "title": "Étudier l'existence d'un parcours eulérien",
+      "steps": [
+        "Dresser la liste des degrés de chaque sommet.",
+        "Vérifier la connexité.",
+        "Compter les sommets de degré impair (0, 2, ou plus).",
+        "Conclure avec le théorème d'Euler.",
+        "En cas de chaîne, la commencer à l'un des deux sommets impairs."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Réseau routier",
+      "statement": "Cinq villes A, B, C, D, E ; routes : AB, AC, BC, BD, CD, DE, CE. Existe-t-il une chaîne eulérienne ?",
+      "steps": [
+        "Degrés : A : 2 (AB, AC) ; B : 3 (AB, BC, BD) ; C : 4 (AC, BC, CD, CE) ; D : 3 (BD, CD, DE) ; E : 2 (DE, CE).",
+        "Somme = 14 = 2 × 7 arêtes.",
+        "Deux sommets impairs : B et D ; le graphe est connexe."
+      ],
+      "result": "Chaîne eulérienne possible, de B à D (ou de D à B), pas de cycle eulérien."
+    },
+    {
+      "type": "example",
+      "title": "Chaînes de longueur 2",
+      "statement": "G a trois sommets 1, 2, 3 et les arêtes 12 et 23. Écris A et calcule A².",
+      "steps": [
+        "A = [[0, 1, 0], [1, 0, 1], [0, 1, 0]].",
+        "A² = A × A = [[1, 0, 1], [0, 2, 0], [1, 0, 1]].",
+        "Le coefficient (1, 3) vaut 1 : une seule chaîne de longueur 2 de 1 à 3 (via 2)."
+      ],
+      "result": "A² = [[1,0,1],[0,2,0],[1,0,1]] ; 1 chaîne de longueur 2 entre 1 et 3."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans un graphe à 6 arêtes, la somme des degrés vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "12"
+          },
+          {
+            "id": "b",
+            "label": "6",
+            "whyWrong": "Chaque arête compte deux fois."
+          },
+          {
+            "id": "c",
+            "label": "36",
+            "whyWrong": "Mauvaise formule."
+          }
+        ],
+        "answer": "a",
+        "hint": "Formule des degrés.",
+        "steps": [
+          "2 × 6 = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre d'arêtes de K₆ ?",
+        "answer": "15",
+        "hint": "n(n − 1)/2.",
+        "steps": [
+          "6 × 5/2 = 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Graphe de 5 sommets de degrés 3, 3, 2, 2, 2. Nombre d'arêtes ?",
+        "answer": "6",
+        "hint": "Somme/2.",
+        "steps": [
+          "12/2 = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Le nombre chromatique de K₅ ?",
+        "answer": "5",
+        "hint": "Tous adjacents.",
+        "steps": [
+          "5 couleurs distinctes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un cycle à 5 sommets (pentagone). Son nombre chromatique ?",
+        "answer": "3",
+        "hint": "Cycle impair.",
+        "steps": [
+          "2 couleurs ne suffisent pas pour un cycle impair : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : un graphe connexe dont tous les sommets sont de degré pair possède un cycle eulérien.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Théorème d'Euler.",
+        "steps": [
+          "Condition nécessaire et suffisante."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de vérifier la connexité avant d'appliquer Euler",
+      "why": "Un graphe à degrés pairs mais non connexe n'a pas de cycle passant par toutes les arêtes.",
+      "right": "Euler s'applique aux graphes connexes."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Compter une arête une seule fois dans la somme des degrés",
+      "why": "Chaque arête touche deux sommets.",
+      "right": "Σ d(S) = 2m."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi il faut deux sommets de degré impair pour une chaîne eulérienne non fermée.",
+      "model": "Quand la chaîne traverse un sommet, elle y entre et en sort : elle consomme deux arêtes. Les sommets intermédiaires ont donc un degré pair. Seuls le départ et l'arrivée peuvent avoir un degré impair, car l'un a une sortie sans entrée, l'autre une entrée sans sortie.",
+      "checklist": [
+        "Entrer et sortir consomme deux arêtes",
+        "Sommets intermédiaires de degré pair",
+        "Départ et arrivée impairs",
+        "Cas du cycle : tout pair"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Planification d'examens",
+      "situation": "Cinq épreuves E1 à E5. Les conflits (au moins un élève commun) sont : E1–E2, E1–E3, E2–E3, E3–E4, E4–E5.",
+      "tasks": [
+        {
+          "prompt": "Représenter le graphe des conflits et donner les degrés.",
+          "points": 1,
+          "hint": "Un sommet par épreuve.",
+          "answer": "d(E1) = 2, d(E2) = 2, d(E3) = 3, d(E4) = 2, d(E5) = 1."
+        },
+        {
+          "prompt": "Quel est le nombre chromatique ?",
+          "points": 2,
+          "hint": "E1, E2, E3 sont deux à deux adjacents.",
+          "answer": "Un triangle exige 3 couleurs. 3 couleurs suffisent : χ = 3."
+        },
+        {
+          "prompt": "Proposer un planning avec le minimum de créneaux.",
+          "points": 2,
+          "hint": "Colorie E1, E2, E3 d'abord.",
+          "answer": "Créneau 1 : E1, E4 ; créneau 2 : E2, E5 ; créneau 3 : E3."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Σ d(S) = 2m ; Kₙ a n(n − 1)/2 arêtes.",
+        "Chaîne, cycle, graphe connexe.",
+        "Euler : cycle eulérien ⇔ tous degrés pairs.",
+        "Chaîne eulérienne ⇔ 0 ou 2 sommets impairs.",
+        "(Aᵏ)ᵢⱼ = nombre de chaînes de longueur k de i à j.",
+        "Coloration : sommets adjacents de couleurs différentes ; χ(Kₙ) = n."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule des degrés",
+          "back": "Σ d(S) = 2m"
+        },
+        {
+          "front": "Arêtes de Kₙ",
+          "back": "n(n − 1)/2"
+        },
+        {
+          "front": "Cycle eulérien",
+          "back": "graphe connexe, tous degrés pairs"
+        },
+        {
+          "front": "(Aᵏ)ᵢⱼ",
+          "back": "nombre de chaînes de longueur k de i à j"
+        },
+        {
+          "front": "Nombre chromatique de Kₙ",
+          "back": "n"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Un graphe a 8 arêtes. Somme de ses degrés ?",
+          "answer": "16",
+          "hint": "2m.",
+          "steps": [
+            "16."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "K₇ a combien d'arêtes ?",
+          "answer": "21",
+          "hint": "7 × 6/2.",
+          "steps": [
+            "21."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Un graphe connexe a 4 sommets de degré impair. Il possède :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ni cycle ni chaîne eulérienne"
+            },
+            {
+              "id": "b",
+              "label": "un cycle eulérien",
+              "whyWrong": "Il faudrait 0 sommet impair."
+            },
+            {
+              "id": "c",
+              "label": "une chaîne eulérienne",
+              "whyWrong": "Il faudrait exactement 2 sommets impairs."
+            }
+          ],
+          "answer": "a",
+          "hint": "Compte les sommets impairs.",
+          "steps": [
+            "Plus de 2 sommets impairs : aucun parcours eulérien."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un graphe a pour degrés maximum Δ = 3. Majorant de χ(G) donné par χ ≤ Δ + 1 ?",
+          "answer": "4",
+          "hint": "Δ + 1.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : le nombre de sommets de degré impair est toujours pair.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Conséquence de la formule des degrés.",
+          "steps": [
+            "Somme paire ⇒ nombre pair de sommets impairs."
+          ]
+        }
+      ]
+    }
+  ]
+}

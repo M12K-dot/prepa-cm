@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Jetons sémantiques : source unique de vérité pour les couleurs. Bascule clair/sombre via la classe .dark sur <html>. */
+:root {
+  --bg: oklch(98.5% 0.008 150);
+  --surface: oklch(100% 0 0);
+  --surface-2: oklch(95.6% 0.022 155);
+  --ink: oklch(21% 0.025 260);
+  --muted: oklch(45% 0.025 260);
+  --line: oklch(88% 0.012 255);
+  --brand: oklch(55% 0.13 160);
+  --brand-strong: oklch(48% 0.12 160);
+  --on-brand: oklch(99% 0 0);
+  --accent: oklch(85% 0.14 85);
+  --on-accent: oklch(30% 0.07 75);
+  --ring: oklch(55% 0.13 160);
+  --glow: transparent;
+}
+
+.dark {
+  --bg: oklch(16% 0.02 165);
+  --surface: oklch(22% 0.024 165);
+  --surface-2: oklch(27% 0.032 165);
+  --ink: oklch(96% 0.012 150);
+  --muted: oklch(75% 0.022 160);
+  --line: oklch(34% 0.022 165);
+  --brand: oklch(78% 0.16 162);
+  --brand-strong: oklch(84% 0.16 162);
+  --on-brand: oklch(17% 0.03 165);
+  --accent: oklch(84% 0.15 85);
+  --on-accent: oklch(20% 0.06 75);
+  --ring: oklch(78% 0.16 162);
+  --glow: oklch(78% 0.16 162 / 0.38);
+}
+
+@theme inline {
+  --font-display: var(--font-display-face), system-ui, sans-serif;
+  --font-sans: var(--font-body-face), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-on-brand: var(--on-brand);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-ring: var(--ring);
+}
+
+:root {
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Supervision admin : remplissage des anneaux, barres qui se déploient, apparition des tuiles. */
+@keyframes ring-fill { from { stroke-dashoffset: var(--ring-len); } }
+@keyframes bar-grow { from { transform: scaleX(0); } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+
+@layer base {
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  p, li { text-wrap: pretty; }
+  img, svg, video { max-width: 100%; }
+  table { overflow-wrap: anywhere; }
+}
+
+/* Révélation douce à l'entrée, coupée si l'utilisateur réduit les animations. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { animation: rise 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  .reveal-2 { animation-delay: 0.08s; }
+  .reveal-3 { animation-delay: 0.16s; }
+}

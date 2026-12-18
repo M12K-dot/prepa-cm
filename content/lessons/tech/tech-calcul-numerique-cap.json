@@ -1,0 +1,280 @@
+{
+  "slug": "tech-calcul-numerique-cap",
+  "locale": "fr",
+  "topicCode": "TE.MATH.CALC_NUM",
+  "title": "Calcul numérique (CAP)",
+  "subject": "MATH",
+  "exams": [
+    "CAP"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP"
+  ],
+  "chapter": "Maths : calcul numérique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer avec des fractions",
+    "Appliquer un pourcentage",
+    "Convertir les unités"
+  ],
+  "competences": [
+    "Maîtriser : Calcul numérique (CAP)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.MATH.CALC_NUM"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au CAP, le calcul sert tous les jours : prix, doses, mesures. Il faut être **rapide** et **juste**."
+    },
+    {
+      "type": "explain",
+      "title": "Fractions et pourcentages",
+      "md": "**a/b + c/b = (a + c)/b**. Pour additionner des fractions de dénominateurs différents, on met au même dénominateur : 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Pour multiplier : 2/3 × 3/4 = 6/12 = 1/2. **Pourcentage** : p % de N = N × p/100. 15 % de 2 000 = 300. **Hausse de p %** : × (1 + p/100) ; **baisse** : × (1 − p/100)."
+    },
+    {
+      "type": "explain",
+      "title": "Proportionnalité et unités",
+      "md": "La **règle de trois** : si 3 kg coûtent 1 500 F, 5 kg coûtent 1 500 × 5/3 = 2 500 F. **Conversions** : 1 m = 100 cm = 1 000 mm ; 1 kg = 1 000 g ; 1 L = 1 000 mL ; 1 h = 60 min ; 1 m² = 10 000 cm². **Arrondir** : regarde le chiffre suivant : 5 ou plus, on augmente. 3,456 arrondi au dixième donne 3,5."
+    },
+    {
+      "type": "example",
+      "title": "Règle de trois",
+      "statement": "3 kg de riz coûtent 1 500 F.",
+      "steps": [
+        "1 kg = 500 F.",
+        "5 kg = 5 × 500."
+      ],
+      "result": "5 kg coûtent 2 500 F."
+    },
+    {
+      "type": "example",
+      "title": "Pourcentage",
+      "statement": "Un article de 20 000 F baisse de 15 %.",
+      "steps": [
+        "20 000 × 0,85."
+      ],
+      "result": "Nouveau prix : 17 000 F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "1/2 + 1/3 en sixièmes (numérateur de la fraction sur 6) :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "3/6 + 2/6.",
+        "steps": [
+          "3/6 + 2/6. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "2/3 × 3/4 (valeur décimale) :",
+        "answer": "0.5",
+        "tolerance": 0.001,
+        "hint": "6/12.",
+        "steps": [
+          "6/12. Résultat : 0.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "15 % de 2 000 :",
+        "answer": "300",
+        "tolerance": 0,
+        "hint": "2 000 × 0,15.",
+        "steps": [
+          "2 000 × 0,15. Résultat : 300."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prix (F) après baisse de 15 % de 20 000 F :",
+        "answer": "17000",
+        "tolerance": 0,
+        "hint": "× 0,85.",
+        "steps": [
+          "× 0,85. Résultat : 17000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prix (F) de 5 kg si 3 kg coûtent 1 500 F :",
+        "answer": "2500",
+        "tolerance": 0,
+        "hint": "1 500 × 5/3.",
+        "steps": [
+          "1 500 × 5/3. Résultat : 2500."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir avant de calculer.",
+      "why": "Additionner 2 m et 30 cm sans convertir donne un résultat faux.",
+      "right": "2 m + 0,3 m = 2,3 m."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une commande",
+      "situation": "Un artisan achète 12 m de tissu à 1 800 F le mètre, avec une remise de 10 %, puis ajoute 2 000 F de transport.",
+      "tasks": [
+        {
+          "prompt": "Quel est le prix du tissu avant remise ?",
+          "points": 1,
+          "hint": "12 × 1 800.",
+          "answer": "21 600 F."
+        },
+        {
+          "prompt": "Quel est le prix après remise de 10 % ?",
+          "points": 2,
+          "hint": "× 0,9.",
+          "answer": "19 440 F."
+        },
+        {
+          "prompt": "Quel est le total avec le transport ?",
+          "points": 1,
+          "hint": "+ 2 000.",
+          "answer": "21 440 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Fractions : même dénominateur.",
+        "Pourcentage : × p/100.",
+        "Hausse, baisse : coefficients.",
+        "Règle de trois.",
+        "Convertir avant de calculer."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "p % de N",
+          "back": "N × p/100."
+        },
+        {
+          "front": "Hausse de p %",
+          "back": "× (1 + p/100)."
+        },
+        {
+          "front": "Règle de trois",
+          "back": "Proportionnalité."
+        },
+        {
+          "front": "1 L",
+          "back": "1 000 mL."
+        },
+        {
+          "front": "1 m",
+          "back": "100 cm."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Centimètres dans 2,5 m :",
+          "answer": "250",
+          "tolerance": 0,
+          "hint": "2,5 × 100.",
+          "steps": [
+            "2,5 × 100. Résultat : 250."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Millilitres dans 0,75 L :",
+          "answer": "750",
+          "tolerance": 0,
+          "hint": "0,75 × 1 000.",
+          "steps": [
+            "0,75 × 1 000. Résultat : 750."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Minutes dans 2,5 h :",
+          "answer": "150",
+          "tolerance": 0,
+          "hint": "2,5 × 60.",
+          "steps": [
+            "2,5 × 60. Résultat : 150."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "3,456 arrondi au dixième :",
+          "answer": "3.5",
+          "tolerance": 0.001,
+          "hint": "Chiffre suivant : 5.",
+          "steps": [
+            "Chiffre suivant : 5. Résultat : 3.5."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Prix (F) après hausse de 10 % de 8 000 F :",
+          "answer": "8800",
+          "tolerance": 0,
+          "hint": "× 1,1.",
+          "steps": [
+            "× 1,1. Résultat : 8800."
+          ]
+        }
+      ]
+    }
+  ]
+}

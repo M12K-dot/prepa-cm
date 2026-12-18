@@ -1,0 +1,406 @@
+{
+  "slug": "gce-a-acc-company-accounts-shares-dividends",
+  "locale": "en",
+  "topicCode": "GA.COMPTA.COMPANY",
+  "title": "Company accounts: shares, premium and dividends",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Accounting",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Distinguish ordinary shares, preference shares and debentures",
+    "Record share issues at par and at a premium",
+    "Calculate dividends and prepare the appropriation account"
+  ],
+  "competences": [
+    "Compute share capital and share premium",
+    "Compute dividends from share capital"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ACC.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A company raises capital from many investors by issuing shares. The owners are shareholders; profit is shared as dividends and the rest is kept as retained earnings. This lesson shows how company accounts record it."
+    },
+    {
+      "type": "explain",
+      "title": "Share capital",
+      "md": "**Ordinary shares** carry voting rights and a variable dividend that depends on profit; they bear the most risk. **Preference shares** have a fixed dividend rate paid before ordinary dividends, and usually no vote. **Debentures** are loans to the company: they carry **interest**, which is an expense (not an appropriation of profit) and is paid whether or not the company makes a profit. **Authorised share capital** is the maximum allowed; **issued share capital** is what is issued. A share has a **nominal (par) value**; if sold for more, the difference is the **share premium** (credited to the share premium account, not to profit). Share capital is recorded at nominal value only: for 100 000 shares of 500 FCFA issued at 650 FCFA, share capital = 50 000 000 and share premium = 15 000 000, while cash received = 65 000 000. A **bonus (capitalisation) issue** gives free shares from reserves; a **rights issue** offers shares to existing holders.",
+      "simpler": "Share capital is at nominal value; any excess goes to share premium."
+    },
+    {
+      "type": "explain",
+      "title": "Dividends and the appropriation account",
+      "md": "A **dividend** is the share of profit paid to shareholders. An **interim dividend** is paid during the year and a **final dividend** after the year end. The dividend = rate × nominal value of shares (**dividend on a 8% preference share capital of 20 000 000 is 1 600 000**) or an amount per share × number of shares. The **appropriation account** follows the profit and loss account: net profit for the year, less corporation tax, less dividends paid or proposed, less transfers to reserves, gives the profit **retained**, which is added to the retained earnings (profit and loss reserve). Reserves in the balance sheet are **share premium, general reserve and retained earnings**.",
+      "simpler": "Profit after tax is divided between dividends, reserves and retained profit."
+    },
+    {
+      "type": "definition",
+      "term": "Share premium",
+      "md": "The amount received for a share above its nominal value."
+    },
+    {
+      "type": "definition",
+      "term": "Debenture",
+      "md": "A long-term loan to a company, carrying interest, and shown as a liability."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Share issue",
+      "md": "Share capital = number of shares × nominal value; share premium = number of shares × (issue price − nominal value)."
+    },
+    {
+      "type": "formula",
+      "label": "Preference dividend",
+      "expr": "dividend = rate × nominal value of preference shares"
+    },
+    {
+      "type": "formula",
+      "label": "Dividend per share",
+      "expr": "total dividend ÷ number of shares"
+    },
+    {
+      "type": "method",
+      "title": "Recording a share issue",
+      "steps": [
+        "Multiply the shares by the nominal value for share capital.",
+        "Multiply the shares by the premium per share.",
+        "Debit bank with the total cash received.",
+        "Credit share capital and share premium.",
+        "Check that the totals agree."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Premium",
+      "statement": "A company issues 100 000 shares of 500 FCFA at 650 FCFA. Find the share premium.",
+      "steps": [
+        "Premium per share = 150.",
+        "100 000 × 150."
+      ],
+      "result": "15 000 000 FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Preference dividend",
+      "statement": "Find the dividend on 20 000 000 FCFA of 8% preference shares.",
+      "steps": [
+        "0.08 × 20 000 000."
+      ],
+      "result": "1 600 000 FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Retained profit",
+      "statement": "Net profit after tax is 5 000 000; dividends 2 000 000; transfer to general reserve 1 000 000. Find the retained profit.",
+      "steps": [
+        "5 000 000 − 2 000 000 − 1 000 000."
+      ],
+      "result": "2 000 000 FCFA"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Debenture interest is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "an expense"
+          },
+          {
+            "id": "b",
+            "label": "an appropriation of profit",
+            "whyWrong": "That is for dividends."
+          },
+          {
+            "id": "c",
+            "label": "share capital",
+            "whyWrong": "Not capital."
+          }
+        ],
+        "answer": "a",
+        "hint": "Loan interest.",
+        "steps": [
+          "Expense."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: share premium is part of profit.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "It is a capital reserve.",
+        "steps": [
+          "It is not profit."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "50 000 shares of 1 000 FCFA are issued at 1 200 FCFA. Find the cash received.",
+        "answer": "60000000",
+        "hint": "50 000 × 1 200.",
+        "steps": [
+          "60 000 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Dividends of 6 000 000 FCFA are shared between 2 000 000 shares. Find the dividend per share in FCFA.",
+        "answer": "3",
+        "hint": "Divide.",
+        "steps": [
+          "6 000 000 ÷ 2 000 000 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A company issues 200 000 shares of 250 FCFA at 400 FCFA. Find the share premium.",
+        "answer": "30000000",
+        "hint": "200 000 × 150.",
+        "steps": [
+          "30 000 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A company has 10 000 000 of 6% preference shares. Find the dividend in FCFA.",
+        "answer": "600000",
+        "hint": "6% of 10 000 000.",
+        "steps": [
+          "600 000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Crediting the whole issue price to share capital.",
+      "why": "Share capital must be at nominal value; the premium is a separate reserve.",
+      "right": "Split the issue price into nominal value and premium."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between ordinary and preference shares.",
+      "model": "Preference shares have a fixed dividend, paid first, and usually carry no vote. Ordinary shares carry votes and a variable dividend, so they bear more risk.",
+      "checklist": [
+        "I mentioned the fixed dividend",
+        "I mentioned voting",
+        "I mentioned risk"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A new share issue",
+      "situation": "A company issues 400 000 ordinary shares of 500 FCFA at 575 FCFA.",
+      "tasks": [
+        {
+          "prompt": "Find the share capital.",
+          "points": 1,
+          "hint": "Nominal value.",
+          "answer": "400 000 × 500 = 200 000 000 FCFA."
+        },
+        {
+          "prompt": "Find the share premium.",
+          "points": 2,
+          "hint": "Issue price minus nominal.",
+          "answer": "400 000 × 75 = 30 000 000 FCFA."
+        },
+        {
+          "prompt": "Find the total cash.",
+          "points": 1,
+          "hint": "Issue price.",
+          "answer": "400 000 × 575 = 230 000 000 FCFA."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Ordinary share",
+          "back": "Variable dividend, votes"
+        },
+        {
+          "front": "Preference share",
+          "back": "Fixed dividend, paid first"
+        },
+        {
+          "front": "Debenture",
+          "back": "Loan; interest is an expense"
+        },
+        {
+          "front": "Share premium",
+          "back": "Issue price − nominal value"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Share capital is at nominal value.",
+        "Premium goes to the share premium account.",
+        "Debenture interest is an expense; dividends are appropriations.",
+        "The appropriation account shows retained profit."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which carries a fixed dividend rate?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Preference share"
+            },
+            {
+              "id": "b",
+              "label": "Ordinary share",
+              "whyWrong": "Variable."
+            },
+            {
+              "id": "c",
+              "label": "Bonus share",
+              "whyWrong": "Not fixed."
+            }
+          ],
+          "answer": "a",
+          "hint": "Paid first.",
+          "steps": [
+            "Preference share."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find 5% of 40 000 000 preference share capital.",
+          "answer": "2000000",
+          "hint": "0.05 × 40 000 000.",
+          "steps": [
+            "2 000 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a bonus issue brings new cash into the company.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "f",
+          "hint": "It uses reserves.",
+          "steps": [
+            "False."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Share premium is shown in the balance sheet under:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "reserves"
+            },
+            {
+              "id": "b",
+              "label": "current assets",
+              "whyWrong": "It is not an asset."
+            },
+            {
+              "id": "c",
+              "label": "expenses",
+              "whyWrong": "It is not an expense."
+            }
+          ],
+          "answer": "a",
+          "hint": "Capital reserve.",
+          "steps": [
+            "Reserves."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "30 000 shares of 100 FCFA are issued at 130. Find the premium.",
+          "answer": "900000",
+          "hint": "30 000 × 30.",
+          "steps": [
+            "900 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "slug": "bac-svt-reponses-immunitaires",
+  "locale": "fr",
+  "topicCode": "SVT.IMMUNO",
+  "title": "Soi, non-soi et réponses immunitaires spécifiques",
+  "subject": "SVT",
+  "exams": [
+    "PROBATOIRE_D",
+    "BAC_D",
+    "CL_1ERE",
+    "CL_TLE"
+  ],
+  "level": "Première et Terminale",
+  "series": [
+    "D"
+  ],
+  "chapter": "Identité biologique et défense de l'organisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Distinguer le soi du non-soi et citer les marqueurs du soi",
+    "Décrire la réponse immunitaire à médiation humorale et la réponse à médiation cellulaire",
+    "Expliquer le principe de la vaccination et de la sérothérapie, et l'action du VIH"
+  ],
+  "competences": [
+    "Interpréter des expériences de transfert de sérum ou de lymphocytes",
+    "Sensibiliser son entourage à la vaccination et à la prévention du VIH"
+  ],
+  "prerequisites": [
+    "SVT.CELLULE"
+  ],
+  "syllabusRefs": [
+    "BAC-SVT.1ERE.SOI",
+    "BAC-SVT.1ERE.IMMUNITE",
+    "BAC-SVT.1ERE.VIH"
+  ],
+  "sources": [
+    "bac-svt-kuate-cours-1ere-d",
+    "bac-svt-dres-sud-bac-d-2026",
+    "bac-svt-dres-sud-proba-c-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au centre de santé de Mokolo, l'infirmière rappelle aux mamans le calendrier de vaccination : BCG contre la tuberculose à la naissance, puis vaccins contre le tétanos, la rougeole et d'autres maladies. Pourquoi un vaccin protège-t-il pendant des années ? Et pourquoi le tétanos et la tuberculose ne sont-ils pas combattus par les mêmes cellules ?\n\nPour répondre, il faut comprendre comment l'organisme reconnaît ce qui lui appartient (le **soi**) et ce qui lui est étranger (le **non-soi**)."
+    },
+    {
+      "type": "explain",
+      "title": "Le soi et ses marqueurs",
+      "md": "Le **soi** est l'ensemble des molécules propres à un individu, déterminées par ses gènes. À la surface de ses cellules se trouvent des **marqueurs du soi** :\n\n- les molécules du **CMH** (complexe majeur d'histocompatibilité), appelées **HLA** chez l'Homme, présentes sur presque toutes les cellules nucléées ; elles sont très variables d'un individu à l'autre ;\n- les marqueurs des **groupes sanguins** (ABO, Rhésus) sur les hématies.\n\nLe **non-soi** regroupe tout ce qui est reconnu comme étranger : microbes, toxines, cellules greffées d'un autre individu, cellules du soi modifiées (cellules infectées par un virus, cellules cancéreuses). Une molécule capable de déclencher une réponse immunitaire est un **antigène**.",
+      "simpler": "Chaque cellule porte une « carte d'identité » à sa surface. Les cellules de défense contrôlent cette carte ; si elle est inconnue ou modifiée, elles attaquent.",
+      "more": "C'est pourquoi une greffe de peau entre deux personnes non apparentées est rejetée en une dizaine de jours, alors qu'une autogreffe (donneur = receveur) est acceptée. Entre vrais jumeaux, qui ont les mêmes HLA, la greffe est aussi acceptée."
+    },
+    {
+      "type": "hotspots",
+      "title": "Les acteurs de l'immunité",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><circle cx=\"200\" cy=\"150\" r=\"22\" fill=\"#84cc16\" stroke=\"#3f6212\" stroke-width=\"3\"/><g stroke=\"#3f6212\" stroke-width=\"3\"><path d=\"M200 128 L200 115\"/><path d=\"M222 150 L235 150\"/><path d=\"M178 150 L165 150\"/><path d=\"M200 172 L200 185\"/></g><path d=\"M60 90 Q20 140 60 190 Q110 220 130 170 Q150 120 110 80 Q85 60 60 90Z\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"140\" r=\"14\" fill=\"#c2410c\"/><circle cx=\"320\" cy=\"70\" r=\"35\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><circle cx=\"320\" cy=\"70\" r=\"20\" fill=\"#1d4ed8\"/><g stroke=\"#1d4ed8\" stroke-width=\"4\" fill=\"none\"><path d=\"M265 110 L255 120 M265 110 L275 120 M265 110 L265 128\"/><path d=\"M290 125 L280 135 M290 125 L300 135 M290 125 L290 143\"/></g><circle cx=\"320\" cy=\"230\" r=\"35\" fill=\"#e9d5ff\" stroke=\"#7e22ce\" stroke-width=\"3\"/><circle cx=\"320\" cy=\"230\" r=\"20\" fill=\"#7e22ce\"/></svg>",
+      "alt": "Microbe entouré d'un macrophage, d'un lymphocyte B produisant des anticorps et d'un lymphocyte T tueur.",
+      "points": [
+        {
+          "x": 50.0,
+          "y": 50.0,
+          "label": "Antigène (microbe)",
+          "md": "Molécule étrangère reconnue par le système immunitaire : virus, bactérie, toxine…"
+        },
+        {
+          "x": 21.2,
+          "y": 46.7,
+          "label": "Macrophage (phagocytose)",
+          "md": "Réponse **non spécifique** et immédiate : il englobe et digère le microbe, puis présente l'antigène aux lymphocytes."
+        },
+        {
+          "x": 80.0,
+          "y": 23.3,
+          "label": "Lymphocyte B → plasmocyte",
+          "md": "Réponse spécifique à médiation humorale : les plasmocytes sécrètent des anticorps."
+        },
+        {
+          "x": 68.0,
+          "y": 41.7,
+          "label": "Anticorps",
+          "md": "Protéines en Y qui se fixent sur l'antigène précis et le neutralisent (complexe immun), puis il est phagocyté."
+        },
+        {
+          "x": 80.0,
+          "y": 76.7,
+          "label": "Lymphocyte T cytotoxique",
+          "md": "Réponse à médiation cellulaire : il détruit les cellules infectées. Le VIH détruit les LT4 qui coordonnent ces réponses."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Deux lignes de défense",
+      "md": "**La réponse non spécifique (innée)** est immédiate et agit de la même façon contre tous les intrus : barrières (peau, muqueuses), **réaction inflammatoire** (rougeur, chaleur, gonflement, douleur) et **phagocytose** par les granulocytes et les macrophages.\n\n**Les réponses spécifiques (acquises)** sont plus lentes au premier contact, mais dirigées contre un antigène précis. Elles mobilisent les **lymphocytes**, nés dans la moelle osseuse :\n\n- les **lymphocytes B** (LB), qui deviennent mûrs dans la moelle osseuse ;\n- les **lymphocytes T** (LT), qui deviennent mûrs dans le **thymus**.\n\nChaque lymphocyte porte un récepteur qui reconnaît un seul antigène : récepteur BCR (anticorps membranaire) pour le LB, récepteur **TCR** pour le LT. Le TCR reconnaît un fragment d'antigène présenté par une molécule du CMH."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Réponse à médiation humorale",
+      "md": "1. **Sélection** : un LB dont le récepteur reconnaît l'antigène est activé (avec l'aide des LT4).\n2. **Amplification** : il se multiplie (clone de LB identiques).\n3. **Différenciation** : une partie devient des **plasmocytes** qui sécrètent des **anticorps** circulants ; une autre devient des **LB mémoire**.\n4. **Neutralisation** : les anticorps se fixent sur l'antigène et forment des **complexes immuns**, ensuite éliminés par phagocytose.\n\nElle agit contre les antigènes **libres** dans les liquides du corps : toxines (tétanos, diphtérie), bactéries extracellulaires, virus libres."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Réponse à médiation cellulaire",
+      "md": "Les **LT8** qui reconnaissent un antigène présenté par une cellule infectée se multiplient et se différencient en **LT cytotoxiques** (LTc). Le LTc se fixe sur la cellule infectée et libère de la **perforine**, qui perce sa membrane : la cellule meurt.\n\nElle agit contre les cellules du soi **modifiées** : cellules infectées par un virus ou par des bactéries intracellulaires (bacille de Koch de la tuberculose), cellules cancéreuses, greffons."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Le rôle central des LT4",
+      "md": "Les **LT4** (porteurs de la molécule CD4) reconnaissent l'antigène présenté par un macrophage, se multiplient et deviennent des **LT auxiliaires** qui sécrètent des **interleukines**. Ces messagers stimulent la multiplication et la différenciation des LB et des LT8. Sans LT4, ni la réponse humorale ni la réponse cellulaire ne fonctionnent bien."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 180'><rect x='95' y='10' width='90' height='28' rx='6' fill='#fde68a' stroke='#475569'/><text x='140' y='29' font-size='11' text-anchor='middle'>Antigène</text><rect x='95' y='58' width='90' height='28' rx='6' fill='#e0e7ff' stroke='#475569'/><text x='140' y='77' font-size='11' text-anchor='middle'>LT4 → interleukines</text><line x1='140' y1='38' x2='140' y2='58' stroke='#0f172a'/><line x1='120' y1='86' x2='60' y2='110' stroke='#0f172a'/><line x1='160' y1='86' x2='220' y2='110' stroke='#0f172a'/><rect x='10' y='110' width='100' height='28' rx='6' fill='#bbf7d0' stroke='#475569'/><text x='60' y='129' font-size='11' text-anchor='middle'>LB → plasmocytes</text><rect x='170' y='110' width='100' height='28' rx='6' fill='#fecaca' stroke='#475569'/><text x='220' y='129' font-size='11' text-anchor='middle'>LT8 → LT cytotoxiques</text><text x='60' y='158' font-size='10' text-anchor='middle'>anticorps : réponse humorale</text><text x='220' y='158' font-size='10' text-anchor='middle'>perforine : réponse cellulaire</text></svg>",
+      "alt": "Schéma : l'antigène active les LT4, qui sécrètent des interleukines ; celles-ci stimulent d'un côté les LB qui deviennent plasmocytes (anticorps), de l'autre les LT8 qui deviennent LT cytotoxiques (perforine).",
+      "caption": "Les LT4 coordonnent les deux réponses spécifiques."
+    },
+    {
+      "type": "method",
+      "title": "Interpréter une expérience de transfert",
+      "steps": [
+        "Repérer ce qui est transféré : sérum (il contient des anticorps, pas de cellules) ou lymphocytes.",
+        "Repérer l'agent injecté : toxine ou microbe libre, ou microbe qui vit dans les cellules.",
+        "Si le transfert de sérum protège : la protection est due aux anticorps, réponse humorale.",
+        "Si seul le transfert de lymphocytes protège : réponse cellulaire (LT cytotoxiques).",
+        "Vérifier la spécificité : la protection ne vaut que contre l'antigène rencontré par le donneur."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Tétanos et tuberculose chez la souris",
+      "statement": "Des souris A ont survécu au tétanos, des souris B à la tuberculose. Le sérum de A protège des souris saines contre la toxine tétanique ; les lymphocytes de A ne les protègent pas. Le sérum de B ne protège pas contre le bacille de Koch ; les lymphocytes de B protègent. Interprète.",
+      "steps": [
+        "Le sérum de A contient des anticorps antitoxine tétanique, qui neutralisent la toxine libre : réponse humorale.",
+        "Les lymphocytes de A ne protègent pas immédiatement : ce sont surtout les anticorps déjà fabriqués qui agissent contre la toxine.",
+        "Le bacille de Koch vit à l'intérieur des macrophages : les anticorps du sérum de B ne l'atteignent pas.",
+        "Les lymphocytes de B contiennent des LT cytotoxiques spécifiques qui détruisent les cellules infectées : réponse cellulaire."
+      ],
+      "result": "Contre le tétanos, l'immunité est surtout humorale ; contre la tuberculose, elle est à médiation cellulaire."
+    },
+    {
+      "type": "explain",
+      "title": "Mémoire immunitaire, vaccination et sérothérapie",
+      "md": "Après un premier contact, des **lymphocytes mémoire** persistent longtemps. Au second contact avec le même antigène, la **réponse secondaire** est plus rapide, plus intense et plus durable que la réponse primaire.\n\n- La **vaccination** injecte un antigène rendu inoffensif (microbe tué ou atténué, toxine transformée en anatoxine). Elle provoque une réponse primaire et la formation de cellules mémoire : c'est une protection **active, durable, mais pas immédiate**. Elle est préventive.\n- La **sérothérapie** injecte des anticorps déjà fabriqués (sérum antitétanique, par exemple après une blessure souillée). La protection est **immédiate mais passagère** (quelques semaines) et ne crée pas de mémoire. Elle est curative ou d'urgence.",
+      "simpler": "Le vaccin entraîne ton armée pour plus tard ; le sérum te prête des soldats tout de suite, mais ils repartent vite."
+    },
+    {
+      "type": "example",
+      "title": "Le VIH, un virus qui attaque le chef d'orchestre",
+      "statement": "Explique pourquoi une personne infectée par le VIH et non traitée finit par souffrir de nombreuses infections opportunistes.",
+      "steps": [
+        "Le VIH se fixe sur la molécule CD4 des LT4, fusionne avec leur membrane et injecte son ARN.",
+        "La transcriptase inverse copie l'ARN viral en ADN, qui s'intègre dans l'ADN de la cellule.",
+        "La cellule fabrique de nouveaux virus qui sortent par bourgeonnement ; les LT4 sont progressivement détruits.",
+        "Sans LT4, les LB et les LT8 ne sont plus bien activés : les défenses s'effondrent (sida)."
+      ],
+      "result": "La baisse du nombre de LT4 affaiblit les deux réponses spécifiques : des microbes habituellement bénins (tuberculose, candidose…) deviennent dangereux. Les antirétroviraux freinent la multiplication du virus.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Les structures de reconnaissance de l'antigène à la surface des lymphocytes T sont :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "les molécules du CMH",
+            "whyWrong": "Le CMH présente l'antigène ; ce n'est pas le récepteur du LT."
+          },
+          {
+            "id": "b",
+            "label": "les récepteurs TCR"
+          },
+          {
+            "id": "c",
+            "label": "les anticorps circulants",
+            "whyWrong": "Les anticorps circulants sont produits par les plasmocytes, issus des LB."
+          }
+        ],
+        "answer": "b",
+        "hint": "T-Cell Receptor.",
+        "steps": [
+          "Le LT reconnaît un fragment d'antigène associé au CMH grâce à son récepteur TCR."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la sérothérapie confère une protection durable grâce aux lymphocytes mémoire.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Qu'injecte-t-on lors d'une sérothérapie ?",
+        "steps": [
+          "On injecte des anticorps déjà fabriqués, sans antigène.",
+          "Aucune réponse immunitaire n'est déclenchée chez le receveur, donc pas de mémoire : la protection est passagère."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque cellule à son rôle.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "Plasmocyte"
+            },
+            {
+              "id": "2",
+              "label": "LT cytotoxique"
+            },
+            {
+              "id": "3",
+              "label": "LT4 auxiliaire"
+            },
+            {
+              "id": "4",
+              "label": "Macrophage"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "Sécrète des interleukines"
+            },
+            {
+              "id": "b",
+              "label": "Sécrète des anticorps"
+            },
+            {
+              "id": "c",
+              "label": "Phagocyte et présente l'antigène"
+            },
+            {
+              "id": "d",
+              "label": "Détruit les cellules infectées par la perforine"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"b\",\"2\":\"d\",\"3\":\"a\",\"4\":\"c\"}",
+        "hint": "Le plasmocyte est un LB différencié.",
+        "steps": [
+          "Plasmocyte : anticorps.",
+          "LTc : perforine.",
+          "LT4 : interleukines.",
+          "Macrophage : phagocytose et présentation de l'antigène."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Range dans l'ordre les étapes du cycle du VIH dans un LT4.",
+        "data": {
+          "items": [
+            {
+              "id": "i",
+              "label": "Intégration de l'ADN viral"
+            },
+            {
+              "id": "b",
+              "label": "Bourgeonnement de nouveaux virus"
+            },
+            {
+              "id": "x",
+              "label": "Fixation sur CD4 et fusion"
+            },
+            {
+              "id": "t",
+              "label": "Transcription inverse"
+            },
+            {
+              "id": "p",
+              "label": "Fabrication des protéines virales"
+            }
+          ]
+        },
+        "answer": "x,t,i,p,b",
+        "hint": "L'ARN viral doit d'abord devenir de l'ADN pour s'intégrer.",
+        "steps": [
+          "Fixation et fusion.",
+          "Transcription inverse : ARN → ADN.",
+          "Intégration dans l'ADN du LT4.",
+          "Expression : protéines virales.",
+          "Assemblage et bourgeonnement."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le vaccin contient des anticorps. »",
+      "why": "Le vaccin contient un antigène inoffensif ; ce sont les lymphocytes du vacciné qui fabriquent les anticorps et les cellules mémoire.",
+      "right": "Vaccin = antigène (immunité active) ; sérum = anticorps (immunité passive)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Les anticorps détruisent eux-mêmes les cellules infectées par un virus. »",
+      "why": "Les anticorps neutralisent les antigènes libres ; les cellules infectées sont détruites par les LT cytotoxiques.",
+      "right": "Antigènes libres : anticorps ; cellules infectées : LT cytotoxiques."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Un enfant se blesse au champ avec une houe rouillée ; il n'est pas à jour de ses vaccins. Que fait-on en urgence ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "On injecte seulement le vaccin antitétanique",
+            "whyWrong": "Le vaccin agit trop lentement pour protéger contre une infection en cours."
+          },
+          {
+            "id": "b",
+            "label": "On injecte le sérum antitétanique, puis on reprend la vaccination"
+          },
+          {
+            "id": "c",
+            "label": "On ne fait rien : la réponse non spécifique suffit",
+            "whyWrong": "La toxine tétanique est mortelle ; l'inflammation ne la neutralise pas."
+          }
+        ],
+        "answer": "b",
+        "hint": "Il faut une protection immédiate, puis durable.",
+        "steps": [
+          "Le sérum apporte des anticorps antitoxine tout de suite.",
+          "La vaccination assure ensuite une protection durable."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 4,
+        "prompt": "Quelles affirmations sur la réponse secondaire sont exactes ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Elle est plus rapide que la réponse primaire."
+          },
+          {
+            "id": "b",
+            "label": "Elle produit davantage d'anticorps."
+          },
+          {
+            "id": "c",
+            "label": "Elle repose sur les cellules mémoire."
+          },
+          {
+            "id": "d",
+            "label": "Elle est efficace contre n'importe quel antigène nouveau.",
+            "whyWrong": "La mémoire est spécifique : elle ne concerne que l'antigène déjà rencontré."
+          }
+        ],
+        "answer": "a,b,c",
+        "hint": "La mémoire immunitaire est spécifique.",
+        "steps": [
+          "Les cellules mémoire, nombreuses et prêtes, réagissent vite et fort.",
+          "Elles ne reconnaissent que l'antigène déjà rencontré."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Le soi est défini par les marqueurs HLA (CMH) et les groupes sanguins ; tout ce qui est étranger ou modifié est du non-soi.",
+        "La réponse non spécifique (inflammation, phagocytose) est immédiate et générale.",
+        "Réponse humorale : LB → plasmocytes → anticorps → complexes immuns ; contre les antigènes libres.",
+        "Réponse cellulaire : LT8 → LT cytotoxiques → perforine ; contre les cellules infectées ou anormales.",
+        "Les LT4 coordonnent les deux réponses par les interleukines ; le VIH les détruit.",
+        "Vaccination : immunité active, durable, préventive. Sérothérapie : immunité passive, immédiate, passagère."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Marqueurs du soi",
+          "back": "Molécules du CMH (HLA) et marqueurs des groupes sanguins."
+        },
+        {
+          "front": "Lieu de maturation des LT",
+          "back": "Le thymus."
+        },
+        {
+          "front": "Cellule qui sécrète les anticorps",
+          "back": "Le plasmocyte, issu d'un LB."
+        },
+        {
+          "front": "Arme du LT cytotoxique",
+          "back": "La perforine, qui perce la membrane de la cellule cible."
+        },
+        {
+          "front": "Cible du VIH",
+          "back": "Les LT4, porteurs de la molécule CD4."
+        },
+        {
+          "front": "Vaccin ou sérum : lequel crée une mémoire ?",
+          "back": "Le vaccin."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quelle réponse immunitaire neutralise une toxine circulant dans le sang ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La réponse à médiation humorale"
+            },
+            {
+              "id": "b",
+              "label": "La réponse à médiation cellulaire",
+              "whyWrong": "Elle détruit des cellules infectées, pas des molécules libres."
+            },
+            {
+              "id": "c",
+              "label": "La transcription inverse",
+              "whyWrong": "C'est une étape du cycle du VIH, pas une défense."
+            }
+          ],
+          "answer": "a",
+          "hint": "Une toxine est une molécule libre.",
+          "steps": [
+            "Les anticorps se fixent sur la toxine et la neutralisent : réponse humorale."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : une greffe de peau entre vrais jumeaux est acceptée.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Les vrais jumeaux ont les mêmes gènes.",
+          "steps": [
+            "Les vrais jumeaux ont les mêmes molécules HLA.",
+            "Le greffon est reconnu comme du soi : pas de rejet."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le transfert de lymphocytes, mais pas de sérum, protège des souris contre un microbe. Ce microbe est combattu par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "des anticorps",
+              "whyWrong": "Le sérum, qui contient les anticorps, ne protège pas."
+            },
+            {
+              "id": "b",
+              "label": "des LT cytotoxiques"
+            },
+            {
+              "id": "c",
+              "label": "l'inflammation seule",
+              "whyWrong": "La protection est spécifique et transférable par des lymphocytes."
+            }
+          ],
+          "answer": "b",
+          "hint": "Que contient le sérum ? Que contient le transfert de lymphocytes ?",
+          "steps": [
+            "Le sérum (anticorps) ne protège pas : ce n'est pas l'immunité humorale.",
+            "Les lymphocytes protègent : immunité cellulaire, par les LT cytotoxiques."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Le VIH se fixe sur la molécule [1] des lymphocytes T4. Son enzyme, la [2], copie son ARN en ADN.",
+          "answer": "[\"CD4\",\"transcriptase inverse\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "CD4",
+                  "CD 4"
+                ]
+              },
+              {
+                "accept": [
+                  "transcriptase inverse",
+                  "reverse transcriptase",
+                  "rétrotranscriptase"
+                ]
+              }
+            ]
+          },
+          "hint": "C'est un rétrovirus.",
+          "steps": [
+            "Le récepteur du VIH est la molécule CD4.",
+            "La transcriptase inverse fabrique de l'ADN à partir de l'ARN viral."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Pourquoi une personne vivant avec le VIH sans traitement fabrique-t-elle aussi moins d'anticorps contre les nouveaux microbes ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Parce que le VIH détruit directement les plasmocytes",
+              "whyWrong": "Le VIH cible les cellules porteuses de CD4, essentiellement les LT4."
+            },
+            {
+              "id": "b",
+              "label": "Parce que les LB ne sont plus assez stimulés par les interleukines des LT4"
+            },
+            {
+              "id": "c",
+              "label": "Parce que les anticorps sont détruits par la transcriptase inverse",
+              "whyWrong": "La transcriptase inverse agit sur l'ARN viral, pas sur les anticorps."
+            }
+          ],
+          "answer": "b",
+          "hint": "Pense au rôle de coordination des LT4.",
+          "steps": [
+            "Le VIH détruit les LT4.",
+            "Moins d'interleukines : les LB se multiplient et se différencient moins en plasmocytes.",
+            "La production d'anticorps baisse."
+          ]
+        }
+      ]
+    }
+  ]
+}

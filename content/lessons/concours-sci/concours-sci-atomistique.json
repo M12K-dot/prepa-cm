@@ -1,0 +1,392 @@
+{
+  "slug": "concours-sci-atomistique",
+  "locale": "fr",
+  "topicCode": "CS.CHI.ATOMISTIQUE",
+  "title": "Atomistique : structure de l'atome, configuration électronique et ions",
+  "subject": "CHI",
+  "exams": [
+    "FMSB",
+    "ENS_SCIENCES",
+    "ENSTP",
+    "ENSAI",
+    "ENSET"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Chimie générale : structure de l'atome",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer le nombre de neutrons d'un atome",
+    "Écrire la configuration électronique des 20 premiers éléments",
+    "Déterminer la charge d'un ion et le nombre d'électrons"
+  ],
+  "competences": [
+    "Décrire un atome ou un ion à partir de Z et A"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.CHI.ATOMISTIQUE"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le sel de cuisine, c'est du sodium et du chlore. Pourquoi le sodium donne-t-il facilement un ion Na⁺ et le chlore un ion Cl⁻ ? La réponse se trouve dans la **structure électronique** de l'atome."
+    },
+    {
+      "type": "definition",
+      "term": "Noyau et notation",
+      "md": "Un atome est noté ᴬ_Z X. **Z** = numéro atomique = nombre de protons = nombre d'électrons de l'atome neutre. **A** = nombre de nucléons (protons + neutrons). Nombre de neutrons : **N = A − Z**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Remplissage des couches",
+      "md": "Les électrons occupent les couches dans l'ordre K, L, M, N. Capacités pour les 20 premiers éléments : K : 2 ; L : 8 ; M : 8 ; puis N. Exemples : Na (Z = 11) : K²L⁸M¹ ; Cl (Z = 17) : K²L⁸M⁷ ; Ca (Z = 20) : K²L⁸M⁸N²."
+    },
+    {
+      "type": "explain",
+      "title": "Électrons de valence et ions",
+      "md": "Les **électrons de valence** sont ceux de la dernière couche. Un atome devient stable en ayant 8 électrons sur sa dernière couche (règle de l'octet) ou 2 pour K. Le sodium (1 électron de valence) en perd 1 et forme Na⁺ ; le chlore (7) en gagne 1 et forme Cl⁻.",
+      "simpler": "Un atome perd ou gagne des électrons pour avoir une dernière couche pleine."
+    },
+    {
+      "type": "explain",
+      "title": "Isotopes et masse atomique moyenne",
+      "md": "Deux **isotopes** ont le même Z mais des A différents (donc des nombres de neutrons différents). La masse atomique d'un élément est la moyenne pondérée de ses isotopes : pour le chlore, 35Cl (75 %) et 37Cl (25 %) donnent 35 × 0,75 + 37 × 0,25 = 35,5.",
+      "more": "Les isotopes ont les mêmes propriétés chimiques, car ils ont la même configuration électronique."
+    },
+    {
+      "type": "formula",
+      "label": "Charge d'un ion",
+      "expr": "nombre d'électrons = Z - charge de l'ion",
+      "md": "Pour Na⁺ (Z = 11, charge +1) : 10 électrons. Pour Cl⁻ (Z = 17, charge −1) : 18 électrons."
+    },
+    {
+      "type": "method",
+      "title": "Décrire un atome ou un ion",
+      "steps": [
+        "Lire Z et A.",
+        "Calculer N = A − Z.",
+        "Répartir les Z électrons par couches (2, 8, 8, 2…).",
+        "Compter les électrons de valence.",
+        "Déduire l'ion le plus probable."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Le sodium",
+      "statement": "²³₁₁Na : protons, neutrons, configuration, ion ?",
+      "steps": [
+        "Protons = 11 ; N = 23 − 11 = 12.",
+        "K²L⁸M¹.",
+        "Il perd 1 électron : Na⁺, 10 électrons."
+      ],
+      "result": "11 p, 12 n, K²L⁸M¹, Na⁺."
+    },
+    {
+      "type": "example",
+      "title": "Le chlore",
+      "statement": "Z = 17. Configuration et ion ?",
+      "steps": [
+        "K²L⁸M⁷.",
+        "7 électrons de valence : il gagne 1 électron.",
+        "Cl⁻ : 18 électrons."
+      ],
+      "result": "K²L⁸M⁷ ; Cl⁻ (18 électrons)."
+    },
+    {
+      "type": "example",
+      "title": "Masse atomique moyenne",
+      "statement": "Calcule la masse atomique du chlore (35Cl : 75 %, 37Cl : 25 %).",
+      "steps": [
+        "35 × 0,75 = 26,25.",
+        "37 × 0,25 = 9,25.",
+        "Somme : 35,5."
+      ],
+      "result": "35,5."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre de neutrons de ²⁷₁₃Al ?",
+        "answer": "14",
+        "tolerance": 0,
+        "hint": "A − Z.",
+        "steps": [
+          "27 − 13 = 14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Deux isotopes ont :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "le même Z et des A différents"
+          },
+          {
+            "id": "b",
+            "label": "le même A et des Z différents",
+            "whyWrong": "Ce sont des isobares."
+          }
+        ],
+        "answer": "a",
+        "hint": "Définition.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Z = 12 (magnésium). Électrons de valence ?",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "K²L⁸M².",
+        "steps": [
+          "2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Nombre d'électrons de l'ion Na⁺ (Z = 11) ?",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "Z − 1.",
+        "steps": [
+          "10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre d'électrons de l'ion Cl⁻ (Z = 17) ?",
+        "answer": "18",
+        "tolerance": 0,
+        "hint": "Z + 1.",
+        "steps": [
+          "18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Z = 16 (soufre). Électrons de valence ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "K²L⁸M⁶.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Masse atomique moyenne : isotope 10 (20 %) et isotope 11 (80 %).",
+        "answer": "10.8",
+        "tolerance": 0,
+        "hint": "10 × 0,2 + 11 × 0,8.",
+        "steps": [
+          "2 + 8,8 = 10,8."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire que le nombre de neutrons est égal à Z.",
+      "why": "Le nombre de neutrons est N = A − Z. Seul le nombre de protons est égal à Z. La confusion donne un nombre de neutrons faux pour tous les atomes lourds.",
+      "right": "Utiliser N = A − Z."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi le sodium forme l'ion Na⁺.",
+      "model": "Le sodium a pour configuration K²L⁸M¹ : un seul électron sur la couche M. En perdant cet électron, il retrouve la couche L complète à 8 électrons, qui est stable. Il a alors 11 protons pour 10 électrons : sa charge est +1, donc Na⁺.",
+      "checklist": [
+        "Donne la configuration",
+        "Parle de l'électron perdu",
+        "Conclut sur la charge +1"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le calcium",
+      "situation": "Le calcium a pour représentation ⁴⁰₂₀Ca.",
+      "tasks": [
+        {
+          "prompt": "Donne le nombre de protons, d'électrons et de neutrons de l'atome.",
+          "points": 3,
+          "hint": "Z, Z, A − Z.",
+          "answer": "20 protons, 20 électrons, 20 neutrons."
+        },
+        {
+          "prompt": "Écris la configuration électronique.",
+          "points": 2,
+          "hint": "2, 8, 8, 2.",
+          "answer": "K²L⁸M⁸N²."
+        },
+        {
+          "prompt": "Quel est l'ion stable formé et combien a-t-il d'électrons ?",
+          "points": 3,
+          "hint": "Perd 2 électrons.",
+          "answer": "Ca²⁺ : 18 électrons."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Notation ᴬ_Z X : N = A − Z.",
+        "Atome neutre : Z protons et Z électrons.",
+        "Couches : K : 2, L : 8, M : 8 (pour les 20 premiers).",
+        "Ions : Na⁺, Mg²⁺, Cl⁻ pour une dernière couche pleine.",
+        "Isotopes : même Z, A différent."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "N",
+          "back": "A − Z."
+        },
+        {
+          "front": "Capacité de la couche K",
+          "back": "2 électrons."
+        },
+        {
+          "front": "Capacité de la couche L",
+          "back": "8 électrons."
+        },
+        {
+          "front": "Isotopes",
+          "back": "Même Z, A différents."
+        },
+        {
+          "front": "Électrons de valence",
+          "back": "Électrons de la dernière couche."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Nombre de protons de ³⁵₁₇Cl ?",
+          "answer": "17",
+          "tolerance": 0,
+          "hint": "Z.",
+          "steps": [
+            "17."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un atome qui perd 2 électrons devient :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un ion positif"
+            },
+            {
+              "id": "b",
+              "label": "un ion négatif",
+              "whyWrong": "Perdre des électrons rend positif."
+            }
+          ],
+          "answer": "a",
+          "hint": "Charge +2.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Nombre de neutrons de ⁴⁰₂₀Ca ?",
+          "answer": "20",
+          "tolerance": 0,
+          "hint": "A − Z.",
+          "steps": [
+            "20."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Électrons de l'ion Mg²⁺ (Z = 12) ?",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "Z − 2.",
+          "steps": [
+            "10."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Masse moyenne : 35Cl (75 %), 37Cl (25 %)",
+          "answer": "35.5",
+          "tolerance": 0,
+          "hint": "Moyenne pondérée.",
+          "steps": [
+            "35,5."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "slug": "premiere-dosages-acidobasiques-oxydoreduction",
+  "locale": "fr",
+  "topicCode": "FS.CHI.DOSAGE",
+  "title": "Dosages acido-basiques et d'oxydoréduction",
+  "subject": "CHI",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_D",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Chimie organique et oxydoréduction",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Définir l'équivalence d'un dosage",
+    "Calculer la concentration d'un acide ou d'une base",
+    "Exploiter un dosage d'oxydoréduction"
+  ],
+  "competences": [
+    "Réaliser un bilan de matière à l'équivalence à partir de l'équation de la réaction"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.CHI.REDOX"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une petite savonnerie de Bafoussam doit connaître la concentration exacte de sa soude avant de fabriquer du savon. Trop de soude brûle la peau. La méthode pour la mesurer s'appelle le **dosage**."
+    },
+    {
+      "type": "definition",
+      "term": "Dosage et équivalence",
+      "md": "**Doser** une espèce, c'est déterminer sa concentration. On la fait réagir avec un réactif de concentration connue versé à la burette. L'**équivalence** est atteinte quand les deux réactifs ont été introduits dans les **proportions stœchiométriques**."
+    },
+    {
+      "type": "explain",
+      "title": "Le montage et les qualités de la réaction",
+      "md": "La solution à doser (volume mesuré à la pipette) est dans le bécher ou l'erlenmeyer. La solution connue est dans la **burette**.\n\nLa réaction de dosage doit être **totale**, **rapide** et **unique**. On repère l'équivalence par un changement de couleur ou un suivi au pH-mètre.",
+      "simpler": "On ajoute goutte à goutte jusqu'à ce que tout ce qu'on cherche à mesurer soit juste consommé."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Équivalence : acide fort et base forte",
+      "md": "Réaction : **H₃O⁺ + HO⁻ → 2 H₂O**.\n\nÀ l'équivalence, pour un monoacide et une monobase : **Ca × Va = Cb × VbE**. À 25 °C, le pH à l'équivalence vaut **7**."
+    },
+    {
+      "type": "example",
+      "title": "Doser l'acide chlorhydrique",
+      "statement": "On dose 10,0 mL d'acide chlorhydrique par de la soude à 0,10 mol/L. L'équivalence est obtenue pour 12,0 mL de soude. Calcule Ca.",
+      "steps": [
+        "Ca × Va = Cb × VbE.",
+        "Ca = 0,10 × 12,0 / 10,0.",
+        "Ca = 0,12 mol/L."
+      ],
+      "result": "La concentration de l'acide est 0,12 mol/L."
+    },
+    {
+      "type": "explain",
+      "title": "Choisir un indicateur coloré",
+      "md": "L'indicateur doit changer de couleur au voisinage du pH à l'équivalence. Pour un dosage acide fort – base forte, le **bleu de bromothymol** (zone de virage environ 6,0 à 7,6) convient : jaune en milieu acide, bleu en milieu basique, vert dans la zone de virage."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Dosage d'oxydoréduction : ions fer II par le permanganate",
+      "md": "En milieu acide : **MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺**.\n\nÀ l'équivalence : **n(Fe²⁺) = 5 × n(MnO₄⁻)**. L'ion permanganate est violet : la première teinte rose qui persiste signale l'équivalence."
+    },
+    {
+      "type": "example",
+      "title": "Doser les ions fer II",
+      "statement": "On dose 20,0 mL d'une solution de Fe²⁺ par du permanganate à 0,020 mol/L. La teinte rose persiste à 15,0 mL. Calcule la concentration en Fe²⁺.",
+      "steps": [
+        "n(MnO₄⁻) = 0,020 × 0,0150 = 3,0 × 10⁻⁴ mol.",
+        "n(Fe²⁺) = 5 × 3,0 × 10⁻⁴ = 1,5 × 10⁻³ mol.",
+        "C = 1,5 × 10⁻³ / 0,0200 = 0,075 mol/L."
+      ],
+      "result": "[Fe²⁺] = 0,075 mol/L."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter un dosage",
+      "steps": [
+        "Écrire l'équation équilibrée de la réaction de dosage.",
+        "Écrire la relation entre les quantités de matière à l'équivalence, avec les coefficients.",
+        "Remplacer n par C × V, avec des volumes dans la même unité.",
+        "Isoler l'inconnue et vérifier l'ordre de grandeur."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Où place-t-on la solution de concentration connue ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Dans la burette"
+          },
+          {
+            "id": "b",
+            "label": "Dans le bécher",
+            "whyWrong": "Le bécher contient l'échantillon à doser."
+          },
+          {
+            "id": "c",
+            "label": "Dans la pipette",
+            "whyWrong": "La pipette sert à prélever la solution à doser."
+          }
+        ],
+        "answer": "a",
+        "hint": "C'est elle qu'on verse petit à petit.",
+        "steps": [
+          "La solution titrante est dans la burette."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : à l'équivalence d'un dosage, les deux réactifs sont toujours en quantités de matière égales.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Regarde les coefficients de la réaction permanganate – fer II.",
+        "steps": [
+          "Ils sont dans les proportions des coefficients.",
+          "Exemple : 5 mol de Fe²⁺ pour 1 mol de MnO₄⁻."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "On dose 20 mL de soude par de l'acide chlorhydrique à 0,10 mol/L. VaE = 16 mL. Concentration de la soude en mol/L ?",
+        "answer": "0.08",
+        "hint": "Cb × Vb = Ca × VaE.",
+        "steps": [
+          "Cb = 0,10 × 16/20 = 0,08 mol/L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Le diiode est dosé par le thiosulfate : I₂ + [1] S₂O₃²⁻ → [2] I⁻ + S₄O₆²⁻.",
+        "answer": "[\"2\",\"2\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Équilibre l'iode puis le soufre.",
+        "steps": [
+          "I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire Ca × Va = Cb × Vb avec le volume total contenu dans la burette.",
+      "why": "La relation n'est vraie qu'à l'équivalence.",
+      "right": "Utiliser le volume versé à l'équivalence, VE."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour le dosage par le permanganate, écrire n(Fe²⁺) = n(MnO₄⁻).",
+      "why": "On oublie les coefficients 5 et 1.",
+      "right": "n(Fe²⁺) = 5 × n(MnO₄⁻)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "10 mL de diiode sont dosés par du thiosulfate à 0,050 mol/L ; VE = 8,0 mL. Concentration du diiode en mol/L ?",
+        "answer": "0.02",
+        "hint": "n(I₂) = n(S₂O₃²⁻)/2.",
+        "steps": [
+          "n thiosulfate = 0,050 × 8,0 = 0,40 mmol.",
+          "n(I₂) = 0,20 mmol dans 10 mL : 0,020 mol/L."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une soude S est diluée 10 fois. 10 mL de la solution diluée sont neutralisés par 15 mL d'acide à 0,10 mol/L (monoacide fort). Concentration de S en mol/L ?",
+        "answer": "1.5",
+        "hint": "Calcule la solution diluée, puis multiplie par 10.",
+        "steps": [
+          "C diluée = 0,10 × 15/10 = 0,15 mol/L.",
+          "C(S) = 10 × 0,15 = 1,5 mol/L."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qu'est l'équivalence et comment on la repère.",
+      "model": "À l'équivalence, on a versé juste la quantité de réactif titrant nécessaire pour consommer toute l'espèce dosée, dans les proportions des coefficients de l'équation. Avant, il reste de l'espèce dosée ; après, le réactif versé est en excès. On repère ce passage par un changement de couleur (indicateur ou permanganate) ou au pH-mètre.",
+      "checklist": [
+        "J'ai parlé des proportions stœchiométriques",
+        "J'ai décrit ce qui est en excès avant et après",
+        "J'ai donné un moyen de repérage"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Le degré d'un vinaigre",
+      "situation": "On dilue 10 fois un vinaigre. On dose 10,0 mL de la solution diluée (acide éthanoïque CH₃COOH, M = 60 g/mol) par de la soude à 0,10 mol/L. L'équivalence est atteinte pour 13,0 mL.",
+      "tasks": [
+        {
+          "prompt": "Écris l'équation de la réaction de dosage.",
+          "points": 1,
+          "answer": "**CH₃COOH + HO⁻ → CH₃COO⁻ + H₂O**."
+        },
+        {
+          "prompt": "Calcule la concentration de la solution diluée.",
+          "points": 2,
+          "answer": "C = 0,10 × 13,0/10,0 = **0,13 mol/L**."
+        },
+        {
+          "prompt": "Calcule la concentration molaire puis massique du vinaigre.",
+          "points": 2,
+          "answer": "C vinaigre = 10 × 0,13 = **1,3 mol/L** ; Cm = 1,3 × 60 = **78 g/L**."
+        },
+        {
+          "prompt": "L'acide étant faible, le pH à l'équivalence dépasse 7. Choisis entre l'hélianthine (virage 3,1 – 4,4) et la phénolphtaléine (virage 8,2 – 10).",
+          "points": 1,
+          "answer": "La **phénolphtaléine**, car sa zone de virage est en milieu basique, autour du pH à l'équivalence."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Doser = déterminer une concentration.",
+        "Équivalence : réactifs dans les proportions stœchiométriques.",
+        "Acide fort – base forte : CaVa = CbVbE et pH = 7 à 25 °C.",
+        "Redox : utiliser les coefficients de l'équation.",
+        "La réaction de dosage est totale, rapide et unique."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Équivalence",
+          "back": "Réactifs introduits dans les proportions stœchiométriques."
+        },
+        {
+          "front": "Indicateur pour acide fort – base forte",
+          "back": "Bleu de bromothymol."
+        },
+        {
+          "front": "Permanganate et fer II",
+          "back": "n(Fe²⁺) = 5 n(MnO₄⁻)."
+        },
+        {
+          "front": "Thiosulfate et diiode",
+          "back": "n(S₂O₃²⁻) = 2 n(I₂)."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel instrument délivre le volume précis de solution à doser ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Le bécher",
+              "whyWrong": "Ses graduations sont imprécises."
+            },
+            {
+              "id": "b",
+              "label": "La pipette jaugée"
+            },
+            {
+              "id": "c",
+              "label": "L'entonnoir",
+              "whyWrong": "Il ne mesure aucun volume."
+            }
+          ],
+          "answer": "b",
+          "hint": "On prélève un volume exact.",
+          "steps": [
+            "La pipette jaugée est faite pour cela."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "25 mL d'acide sont dosés par 20 mL de base à 0,50 mol/L (monofonctions fortes). Ca en mol/L ?",
+          "answer": "0.4",
+          "hint": "Ca = Cb × VE / Va.",
+          "steps": [
+            "0,50 × 20/25 = 0,40 mol/L."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : une réaction très lente convient pour un dosage direct.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "On doit voir l'équivalence dès qu'elle est atteinte.",
+          "steps": [
+            "La réaction doit être rapide."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Combien de mol de Fe²⁺ réagissent avec 2 × 10⁻³ mol de MnO₄⁻ ? (écrire en décimal)",
+          "answer": "0.01",
+          "hint": "Multiplie par 5.",
+          "steps": [
+            "5 × 0,002 = 0,010 mol."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "10 mL de Fe²⁺ sont dosés par 12 mL de permanganate à 0,010 mol/L. [Fe²⁺] en mol/L ?",
+          "answer": "0.06",
+          "hint": "n(Fe²⁺) = 5 C V.",
+          "steps": [
+            "n = 5 × 0,010 × 0,012 = 6 × 10⁻⁴ mol.",
+            "C = 6 × 10⁻⁴ / 0,010 = 0,060 mol/L."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "slug": "gce-o-math-mensuration-3d",
+  "locale": "en",
+  "topicCode": "PG.MATH.MENSURATION_3D",
+  "title": "Volumes and surface areas of solids",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Geometry, mensuration and trigonometry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculate volumes of prisms, cylinders, cones, pyramids and spheres",
+    "Calculate surface areas of these solids",
+    "Convert between units of volume and capacity"
+  ],
+  "competences": [
+    "Identify the solid and its relevant dimensions",
+    "Distinguish vertical height from slant height"
+  ],
+  "prerequisites": [
+    "PG.MATH.MENSURATION_2D"
+  ],
+  "syllabusRefs": [
+    "GCE-O.MATH.GEO.3"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A family in Maroua stores water in a cylindrical tank. How many litres does it hold, and how much sheet metal was needed to make it? **Volume** answers the first question, **surface area** the second."
+    },
+    {
+      "type": "definition",
+      "term": "Volume, surface area, prism, slant height",
+      "md": "- **Volume**: space occupied by a solid (cm³, m³).\n- **Total surface area**: sum of the areas of all its faces.\n- **Prism**: solid with the same cross-section all along its length (a cylinder behaves like a circular prism).\n- **Slant height** l of a cone: distance from the apex to the edge of the base, along the surface; l² = r² + h²."
+    },
+    {
+      "type": "explain",
+      "title": "Prisms and cylinders",
+      "md": "Stack identical slices: volume = area of cross-section × length.\n\n- Cuboid: V = lwh; surface area = 2(lw + lh + wh).\n- Cylinder: V = πr²h; curved surface = 2πrh; total surface (closed) = 2πrh + 2πr².",
+      "simpler": "Unroll the label of a tin: it is a rectangle with sides 2πr and h."
+    },
+    {
+      "type": "explain",
+      "title": "Pointed solids and the sphere",
+      "md": "A pyramid or cone holds one third of the prism or cylinder with the same base and height.\n\n- Pyramid: V = ⅓ × base area × vertical height.\n- Cone: V = ⅓πr²h; curved surface = πrl; total = πrl + πr².\n- Sphere: V = (4/3)πr³; surface = 4πr².\n- Hemisphere (solid): V = (2/3)πr³; total surface = 2πr² (curved) + πr² (flat) = 3πr²."
+    },
+    {
+      "type": "formula",
+      "label": "Volume of a cone",
+      "expr": "V = (1/3) × π × r² × h",
+      "md": "h is the vertical height, not the slant height."
+    },
+    {
+      "type": "formula",
+      "label": "Sphere",
+      "expr": "V = (4/3)πr³ ; S = 4πr²"
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Capacity units",
+      "md": "1 cm³ = 1 mL; 1 000 cm³ = 1 L; 1 m³ = 1 000 L = 1 000 000 cm³."
+    },
+    {
+      "type": "method",
+      "title": "Solving a solid problem",
+      "steps": [
+        "Name the solid or split it into known solids.",
+        "Write the radius, vertical height and slant height clearly; convert to one unit.",
+        "If l or h is missing, use l² = r² + h².",
+        "Choose volume (space inside) or surface area (material covering).",
+        "Count only faces that are really there (open top, hidden faces).",
+        "Substitute, then give the unit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Cylindrical tank",
+      "statement": "A closed cylindrical tank has radius 0.7 m and height 2 m. Take π = 22/7. Find its capacity in litres and its total surface area.",
+      "steps": [
+        "V = 22/7 × 0.7² × 2 = 3.08 m³.",
+        "3.08 m³ = 3 080 L.",
+        "Curved surface = 2 × 22/7 × 0.7 × 2 = 8.8 m².",
+        "Two ends = 2 × 22/7 × 0.49 = 3.08 m².",
+        "Total = 11.88 m²."
+      ],
+      "result": "3 080 L; 11.88 m²."
+    },
+    {
+      "type": "example",
+      "title": "Cone",
+      "statement": "A cone has radius 7 cm and vertical height 24 cm. Take π = 22/7. Find its volume and curved surface area.",
+      "steps": [
+        "V = ⅓ × 22/7 × 49 × 24 = 1 232 cm³.",
+        "l = √(7² + 24²) = √625 = 25 cm.",
+        "Curved surface = πrl = 22/7 × 7 × 25 = 550 cm²."
+      ],
+      "result": "Volume 1 232 cm³; curved surface 550 cm²."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a cone and a cylinder with the same radius and height have the same volume.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "How many cones of water fill the cylinder?",
+        "steps": [
+          "V(cone) = ⅓πr²h and V(cylinder) = πr²h.",
+          "The cylinder holds three cones: false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which expression gives the curved surface area of a cylinder?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "πr²h",
+            "whyWrong": "That is the volume."
+          },
+          {
+            "id": "b",
+            "label": "πrl",
+            "whyWrong": "That is the curved surface of a cone."
+          },
+          {
+            "id": "c",
+            "label": "2πrh"
+          }
+        ],
+        "answer": "c",
+        "hint": "Unroll the side into a rectangle.",
+        "steps": [
+          "Rectangle: circumference 2πr by height h."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A cuboid measures 5 cm by 4 cm by 3 cm. Find its total surface area in cm².",
+        "answer": "94",
+        "hint": "2(lw + lh + wh).",
+        "steps": [
+          "2 × (20 + 15 + 12) = 94 cm²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A pyramid has a square base of side 6 cm and vertical height 10 cm. Find its volume in cm³.",
+        "answer": "120",
+        "hint": "⅓ × base area × height.",
+        "steps": [
+          "⅓ × 36 × 10 = 120 cm³."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the slant height in V = ⅓πr²h.",
+      "why": "The volume formula needs the perpendicular (vertical) height. The slant height is longer, so the volume comes out too big.",
+      "right": "Find h = √(l² − r²) first, then use it."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using only 2πr² as the total surface of a solid hemisphere.",
+      "why": "A solid hemisphere also has a flat circular face.",
+      "right": "Total surface = 2πr² + πr² = 3πr²."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the volume, in cm³, of a sphere of radius 21 cm. Take π = 22/7.",
+        "answer": "38808",
+        "hint": "(4/3)πr³.",
+        "steps": [
+          "4/3 × 22/7 × 9 261 = 38 808 cm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A metal cube of side 11 cm is melted and made into a cylinder of radius 11 cm. Take π = 22/7. Find the height of the cylinder in cm.",
+        "answer": "3.5",
+        "hint": "Melting keeps the volume.",
+        "steps": [
+          "Cube volume 1 331 cm³.",
+          "22/7 × 121 × h = 1 331.",
+          "h = 1 331 × 7 / 2 662 = 3.5 cm."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between the vertical height and the slant height of a cone and where each is used.",
+      "model": "The vertical height goes straight from the apex to the centre of the base, at right angles to it. The slant height runs down the side from apex to rim. With the radius they form a right-angled triangle, so l² = r² + h². Volume uses h; curved surface area uses l.",
+      "checklist": [
+        "Describes both heights",
+        "Gives l² = r² + h²",
+        "Says h is for volume and l for curved surface"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A grain silo",
+      "situation": "A silo is a cylinder of radius 3 m and height 5 m topped by a cone of the same radius and vertical height 4 m. Leave answers in terms of π.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the total volume.",
+          "answer": "Cylinder π × 9 × 5 = 45π; cone ⅓ × π × 9 × 4 = 12π; total **57π m³**."
+        },
+        {
+          "prompt": "(b) Find the slant height of the roof.",
+          "answer": "l = √(3² + 4²) = **5 m**."
+        },
+        {
+          "prompt": "(c) Find the area of metal for the wall and roof (no floor).",
+          "answer": "Wall 2π × 3 × 5 = 30π; roof π × 3 × 5 = 15π; total **45π m²**.",
+          "hint": "The circle between cylinder and cone is not covered."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Prism volume = cross-section area × length.",
+        "Cone and pyramid: one third of base area × vertical height.",
+        "Cylinder surface: 2πrh plus the circular ends present.",
+        "Cone curved surface: πrl with l² = r² + h².",
+        "Sphere: V = (4/3)πr³, S = 4πr².",
+        "1 m³ = 1 000 L."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Volume of a cylinder",
+          "back": "πr²h"
+        },
+        {
+          "front": "Volume of a cone",
+          "back": "⅓πr²h"
+        },
+        {
+          "front": "Curved surface of a cone",
+          "back": "πrl"
+        },
+        {
+          "front": "Volume of a sphere",
+          "back": "(4/3)πr³"
+        },
+        {
+          "front": "Surface area of a sphere",
+          "back": "4πr²"
+        },
+        {
+          "front": "1 litre",
+          "back": "1 000 cm³"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the volume, in cm³, of a cube of side 4 cm.",
+          "answer": "64",
+          "hint": "Side cubed.",
+          "steps": [
+            "4³ = 64 cm³."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A prism has a triangular cross-section of area 12 cm² and length 9 cm. Find its volume in cm³.",
+          "answer": "108",
+          "hint": "Cross-section × length.",
+          "steps": [
+            "12 × 9 = 108 cm³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "How many litres does a tank 2 m by 1.5 m by 1 m hold?",
+          "answer": "3000",
+          "hint": "Find m³ first.",
+          "steps": [
+            "V = 3 m³ = 3 000 L."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Find the surface area, in cm², of a sphere of radius 7 cm. Take π = 22/7.",
+          "answer": "616",
+          "hint": "4πr².",
+          "steps": [
+            "4 × 22/7 × 49 = 616 cm²."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A cylinder has volume 1 540 cm³ and radius 7 cm. Take π = 22/7. Find its height in cm.",
+          "answer": "10",
+          "hint": "Rearrange V = πr²h.",
+          "steps": [
+            "πr² = 154.",
+            "h = 1 540/154 = 10 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

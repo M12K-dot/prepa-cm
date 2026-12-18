@@ -1,0 +1,417 @@
+{
+  "slug": "bts-maths-pourcentages-stats",
+  "locale": "fr",
+  "topicCode": "BTS.MATHS_APP",
+  "title": "Pourcentages, taux de variation et statistiques",
+  "subject": "Maths appliquées",
+  "exams": [
+    "BTS",
+    "BTS_CGE",
+    "BTS_GLT",
+    "BTS_BQF",
+    "BTS_ACC",
+    "BTS_GRH",
+    "BTS_ASR",
+    "BTS_CI",
+    "BTS_GL",
+    "BTS_RT",
+    "BTS_ELT",
+    "BTS_EL",
+    "BTS_MIP",
+    "BTS_MAVA",
+    "BTS_GC",
+    "BTS_FC",
+    "BTS_MECA",
+    "BTS_IAA"
+  ],
+  "level": "BTS (filières de gestion et industrielles)",
+  "series": [],
+  "chapter": "Mathématiques et statistiques appliquées",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer un pourcentage et un taux de variation",
+    "Enchaîner des variations successives",
+    "Calculer moyenne et écart-type d'une série"
+  ],
+  "competences": [
+    "Exploiter des données chiffrées de gestion",
+    "Interpréter des indicateurs statistiques"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BTS.TC.MATH.1",
+    "BTS.TC.MATH.2"
+  ],
+  "sources": [
+    "bts-minesup-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans toutes les filières du BTS, on manipule des chiffres : chiffre d'affaires d'une PME de Bafoussam, taux de panne d'une machine, prix d'un article au marché. Savoir calculer un **taux de variation** et lire une **série statistique** est indispensable, en gestion comme à l'atelier."
+    },
+    {
+      "type": "lab",
+      "title": "Taux de variation et évolutions successives",
+      "md": "Fais varier le chiffre d'affaires. Essaie +20 % puis −20 % : on ne revient **pas** au départ.",
+      "params": [
+        {
+          "name": "a",
+          "label": "Valeur de départ",
+          "min": 100000,
+          "max": 1000000,
+          "step": 50000,
+          "value": 500000,
+          "unit": "FCFA"
+        },
+        {
+          "name": "b",
+          "label": "Valeur d'arrivée",
+          "min": 100000,
+          "max": 1000000,
+          "step": 50000,
+          "value": 650000,
+          "unit": "FCFA"
+        },
+        {
+          "name": "u",
+          "label": "Première évolution",
+          "min": -50,
+          "max": 50,
+          "step": 5,
+          "value": 20,
+          "unit": "%"
+        },
+        {
+          "name": "v",
+          "label": "Deuxième évolution",
+          "min": -50,
+          "max": 50,
+          "step": 5,
+          "value": -20,
+          "unit": "%"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Taux de variation",
+          "expr": "100*(b-a)/a",
+          "digits": 1,
+          "unit": "%"
+        },
+        {
+          "label": "Coefficient multiplicateur",
+          "expr": "b/a",
+          "digits": 3
+        },
+        {
+          "label": "Taux global des deux évolutions",
+          "expr": "100*((1+u/100)*(1+v/100)-1)",
+          "digits": 1,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "Taux de variation",
+      "expr": "t = (V_arrivee - V_depart) / V_depart",
+      "md": "On multiplie par 100 pour l'exprimer en %. Positif = hausse, négatif = baisse."
+    },
+    {
+      "type": "explain",
+      "title": "Pourcentage et taux de variation",
+      "md": "Un pourcentage compare une partie à un tout. Un **taux de variation** mesure une évolution entre deux valeurs : `t = (valeur d'arrivée − valeur de départ) / valeur de départ`.",
+      "simpler": "De combien ça a augmenté ou baissé, rapporté à la valeur de départ."
+    },
+    {
+      "type": "explain",
+      "title": "Variations successives",
+      "md": "On **n'additionne pas** les pourcentages. On multiplie les **coefficients multiplicateurs** : +20% → ×1,20 ; −10% → ×0,90. Deux variations : ×1,20 puis ×0,90 = ×1,08, soit +8% au total.",
+      "more": "Le coefficient multiplicateur d'une hausse de t% est (1 + t/100) ; d'une baisse, (1 − t/100)."
+    },
+    {
+      "type": "explain",
+      "title": "Décrire une série statistique",
+      "md": "La **moyenne** résume le centre. L'**écart-type** mesure la dispersion : plus il est grand, plus les valeurs sont éloignées de la moyenne.",
+      "simpler": "La moyenne dit « autour de combien », l'écart-type dit « à quel point ça se disperse »."
+    },
+    {
+      "type": "example",
+      "title": "Calculer un taux de variation",
+      "statement": "Le chiffre d'affaires passe de 500 000 FCFA à 650 000 FCFA. Quel taux de variation ?",
+      "steps": [
+        "t = (650000 − 500000) / 500000 = 150000 / 500000.",
+        "t = 0,30."
+      ],
+      "result": "+30 %."
+    },
+    {
+      "type": "example",
+      "title": "Enchaîner deux variations",
+      "statement": "Un prix augmente de 25 % puis baisse de 20 %. Variation globale ?",
+      "steps": [
+        "×1,25 puis ×0,80.",
+        "1,25 × 0,80 = 1,00."
+      ],
+      "result": "0 % : le prix revient à sa valeur de départ."
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "math-a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un article coûte 2 000 FCFA, il augmente de 15 %. Nouveau prix (en FCFA) ?",
+        "answer": "2300",
+        "tolerance": 0.001,
+        "hint": "×1,15.",
+        "steps": [
+          "2000 × 1,15 = 2300.",
+          "Nouveau prix : 2300 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "math-a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Chiffre d'affaires de 800 000 à 600 000 FCFA. Taux de variation en % (ex : -25) ?",
+        "answer": "-25",
+        "tolerance": 0.001,
+        "hint": "(600000-800000)/800000.",
+        "steps": [
+          "(600000−800000)/800000 = −0,25.",
+          "Soit −25 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "math-p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un prix monte de 10 % puis de 10 %. Taux global en % (arrondi au centième) ?",
+        "answer": "21",
+        "tolerance": 0.01,
+        "hint": "1,10 × 1,10.",
+        "steps": [
+          "1,1 × 1,1 = 1,21.",
+          "Soit +21 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "math-p2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Deux séries ont la même moyenne. La série la plus régulière a :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le plus petit écart-type"
+          },
+          {
+            "id": "b",
+            "label": "Le plus grand écart-type",
+            "whyWrong": "Un grand écart-type = plus dispersé."
+          }
+        ],
+        "answer": "a",
+        "hint": "Régulier = peu dispersé.",
+        "steps": [
+          "Peu de dispersion → petit écart-type.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "math-p3",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Moyenne de la série 4, 6, 8, 10, 12 ?",
+        "answer": "8",
+        "tolerance": 0.001,
+        "hint": "Somme / effectif.",
+        "steps": [
+          "Somme = 40, effectif = 5.",
+          "40/5 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "math-c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Pour enchaîner deux pourcentages, on :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "additionne les pourcentages",
+            "whyWrong": "Faux : on multiplie les coefficients."
+          },
+          {
+            "id": "b",
+            "label": "multiplie les coefficients multiplicateurs"
+          }
+        ],
+        "answer": "b",
+        "hint": "Coefficients.",
+        "steps": [
+          "+20% = ×1,2.",
+          "On multiplie les coefficients."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "math-c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Coefficient multiplicateur d'une baisse de 30 % ?",
+        "answer": "0.7",
+        "tolerance": 0.001,
+        "hint": "1 − 0,30.",
+        "steps": [
+          "1 − 0,3 = 0,7.",
+          "Coefficient : 0,7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "+25 % puis −20 % font +5 %.",
+      "why": "On ne peut pas additionner les pourcentages : ils ne portent pas sur la même base. La seconde variation s'applique à la valeur déjà modifiée.",
+      "right": "On multiplie les coefficients : 1,25 × 0,80 = 1,00, soit 0 %."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Taux de variation = (arrivée − départ) / départ.",
+        "Variations successives : on multiplie les coefficients, on n'additionne pas.",
+        "Hausse de t% → ×(1+t/100) ; baisse → ×(1−t/100).",
+        "Moyenne = centre ; écart-type = dispersion."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Taux de variation",
+          "back": "(valeur d'arrivée − valeur de départ) / valeur de départ."
+        },
+        {
+          "front": "Coefficient d'une hausse de 12 %",
+          "back": "×1,12."
+        },
+        {
+          "front": "Enchaîner deux variations",
+          "back": "Multiplier les coefficients (pas additionner les %)."
+        },
+        {
+          "front": "Écart-type",
+          "back": "Mesure de la dispersion autour de la moyenne."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "math-q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "1500 FCFA + 20 % = ? (FCFA)",
+          "answer": "1800",
+          "tolerance": 0.001,
+          "hint": "×1,2.",
+          "steps": [
+            "1500×1,2=1800.",
+            "1800 FCFA."
+          ]
+        },
+        {
+          "id": "math-q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "De 250 à 200 : taux en % (ex -20) ?",
+          "answer": "-20",
+          "tolerance": 0.001,
+          "hint": "(200-250)/250.",
+          "steps": [
+            "(200−250)/250=−0,2.",
+            "−20 %."
+          ]
+        },
+        {
+          "id": "math-q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Coefficient d'une hausse de 5 % :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1,05"
+            },
+            {
+              "id": "b",
+              "label": "0,95",
+              "whyWrong": "Ça, c'est une baisse de 5 %."
+            }
+          ],
+          "answer": "a",
+          "hint": "1+t/100.",
+          "steps": [
+            "5% → ×1,05.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "math-q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "+50 % puis −50 % : taux global en % (ex -25) ?",
+          "answer": "-25",
+          "tolerance": 0.01,
+          "hint": "1,5×0,5.",
+          "steps": [
+            "1,5×0,5=0,75.",
+            "−25 %."
+          ]
+        },
+        {
+          "id": "math-q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Moyenne de 10, 20, 30 ?",
+          "answer": "20",
+          "tolerance": 0.001,
+          "hint": "Somme/3.",
+          "steps": [
+            "60/3=20.",
+            "Moyenne 20."
+          ]
+        }
+      ]
+    }
+  ]
+}

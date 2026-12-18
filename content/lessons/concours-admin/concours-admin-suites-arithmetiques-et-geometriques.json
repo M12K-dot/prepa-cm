@@ -1,0 +1,296 @@
+{
+  "slug": "concours-admin-suites-arithmetiques-et-geometriques",
+  "locale": "fr",
+  "topicCode": "CG.MATH.SUITES",
+  "title": "Suites et croissance",
+  "subject": "MATH",
+  "exams": [
+    "ESSEC",
+    "ISSEA",
+    "IFORD",
+    "EMIA",
+    "IIA"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Maths : suites",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Reconnaître une suite arithmétique ou géométrique",
+    "Calculer terme général et somme",
+    "Résoudre un problème d'épargne"
+  ],
+  "competences": [
+    "Maîtriser : Suites et croissance"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.MATH.SUITES"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une suite est une liste de nombres rangés. Deux familles couvrent la plupart des concours : **arithmétique** (on ajoute) et **géométrique** (on multiplie). Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Arithmétique et géométrique",
+      "md": "**Suite arithmétique** de raison r : **uₙ = u₀ + n r**. **Somme** des n + 1 premiers termes : **S = (n + 1)(u₀ + uₙ)/2**. Exemple : u₀ = 3, r = 4 : u₁₀ = 43, somme 11 termes = 11 × 46/2 = 253. **Suite géométrique** de raison q : **uₙ = u₀ qⁿ**. **Somme** (q ≠ 1) : **S = u₀(1 − qⁿ⁺¹)/(1 − q)**. Exemple : u₀ = 2, q = 3 : u₄ = 162 ; somme 5 termes = 2(3⁵ − 1)/2 = 242."
+    },
+    {
+      "type": "explain",
+      "title": "Limites et applications",
+      "md": "Pour une suite géométrique : si **|q| < 1**, uₙ → 0 ; si **q > 1** et u₀ > 0, uₙ → +∞. Un capital placé à **intérêts composés** de taux t suit une suite géométrique de raison **1 + t** : 100 000 F à 5 % donnent Cₙ = 100 000 × 1,05ⁿ. Une épargne qui augmente de 10 000 F chaque mois suit une suite **arithmétique** de raison 10 000. Pour savoir quelle suite : calculer **uₙ₊₁ − uₙ** (constant ?) et **uₙ₊₁/uₙ** (constant ?)."
+    },
+    {
+      "type": "example",
+      "title": "Arithmétique",
+      "statement": "u₀ = 3 ; r = 4.",
+      "steps": [
+        "u₁₀ = 3 + 40."
+      ],
+      "result": "u₁₀ = 43."
+    },
+    {
+      "type": "example",
+      "title": "Géométrique",
+      "statement": "u₀ = 2 ; q = 3.",
+      "steps": [
+        "u₄ = 2 × 81."
+      ],
+      "result": "u₄ = 162."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "u₁₀ si u₀ = 3 et r = 4 :",
+        "answer": "43",
+        "tolerance": 0,
+        "hint": "3 + 10 × 4.",
+        "steps": [
+          "3 + 10 × 4. Résultat : 43."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Somme des 11 premiers termes (u₀ = 3, r = 4) :",
+        "answer": "253",
+        "tolerance": 0,
+        "hint": "11 × (3 + 43)/2.",
+        "steps": [
+          "11 × (3 + 43)/2. Résultat : 253."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "u₄ si u₀ = 2 et q = 3 :",
+        "answer": "162",
+        "tolerance": 0,
+        "hint": "2 × 81.",
+        "steps": [
+          "2 × 81. Résultat : 162."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Somme des 5 premiers termes (u₀ = 2, q = 3) :",
+        "answer": "242",
+        "tolerance": 0,
+        "hint": "2(3⁵ − 1)/2.",
+        "steps": [
+          "2(3⁵ − 1)/2. Résultat : 242."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "u₅ si u₀ = 100 et q = 2 :",
+        "answer": "3200",
+        "tolerance": 0,
+        "hint": "100 × 32.",
+        "steps": [
+          "100 × 32. Résultat : 3200."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre raison arithmétique et raison géométrique.",
+      "why": "La raison r s'ajoute ; la raison q multiplie.",
+      "right": "uₙ = u₀ + nr ou u₀ qⁿ."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un plan d'épargne",
+      "situation": "Awa verse 20 000 F le premier mois, puis 5 000 F de plus chaque mois (suite arithmétique).",
+      "tasks": [
+        {
+          "prompt": "Quel est le versement du 12ᵉ mois ?",
+          "points": 2,
+          "hint": "u₁₁ = 20 000 + 11 × 5 000.",
+          "answer": "75 000 F."
+        },
+        {
+          "prompt": "Quelle est la somme des 12 premiers versements ?",
+          "points": 3,
+          "hint": "12 × (20 000 + 75 000)/2.",
+          "answer": "570 000 F."
+        },
+        {
+          "prompt": "Cette suite est-elle arithmétique ou géométrique ?",
+          "points": 1,
+          "hint": "On ajoute.",
+          "answer": "Arithmétique."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Différence ou rapport constant ?",
+        "uₙ arithmétique.",
+        "uₙ géométrique.",
+        "Formules de somme.",
+        "Intérêts composés : q = 1 + t."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Arithmétique",
+          "back": "uₙ = u₀ + n r."
+        },
+        {
+          "front": "Somme arithmétique",
+          "back": "(n + 1)(u₀ + uₙ)/2."
+        },
+        {
+          "front": "Géométrique",
+          "back": "uₙ = u₀ qⁿ."
+        },
+        {
+          "front": "Somme géométrique",
+          "back": "u₀(1 − qⁿ⁺¹)/(1 − q)."
+        },
+        {
+          "front": "|q| < 1",
+          "back": "uₙ → 0."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Capital (F) après 2 ans : 100 000 F à 5 % composés :",
+          "answer": "110250",
+          "tolerance": 0,
+          "hint": "× 1,1025.",
+          "steps": [
+            "× 1,1025. Résultat : 110250."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Épargne (F) après 12 mois : 50 000 F + 10 000 F par mois (u₁₂) :",
+          "answer": "170000",
+          "tolerance": 0,
+          "hint": "50 000 + 12 × 10 000.",
+          "steps": [
+            "50 000 + 12 × 10 000. Résultat : 170000."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Raison de la suite 5, 10, 15 :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "uₙ₊₁ − uₙ.",
+          "steps": [
+            "uₙ₊₁ − uₙ. Résultat : 5."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Raison de la suite 2, 6, 18 :",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "uₙ₊₁/uₙ.",
+          "steps": [
+            "uₙ₊₁/uₙ. Résultat : 3."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Une suite géométrique de raison 0,5 tend vers :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "+∞",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "1",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "0"
+            }
+          ],
+          "answer": "c",
+          "hint": "|q| < 1.",
+          "steps": [
+            "La bonne réponse est : 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

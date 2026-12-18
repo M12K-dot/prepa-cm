@@ -1,0 +1,378 @@
+{
+  "slug": "gce-a-math-poisson-distribution",
+  "locale": "en",
+  "topicCode": "PG.AMATH.POISSON",
+  "title": "The Poisson distribution",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Statistics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "State the conditions for a Poisson model",
+    "Calculate Poisson probabilities with P(X = r) = e⁻λ λʳ / r!",
+    "Use the sum of Poisson variables and the approximation to the binomial"
+  ],
+  "competences": [
+    "Scale λ to the interval of interest",
+    "Choose between binomial and Poisson models"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PG.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Calls reach a mobile-money kiosk in Garoua at an average of 3 per hour. How likely is an hour with no call, or with at least 5? Events that occur at random in time at a steady average rate follow the **Poisson distribution**."
+    },
+    {
+      "type": "explain",
+      "title": "Conditions",
+      "md": "X ~ Po(λ) is a good model when events occur **singly**, **independently** and at a **constant average rate**. λ is the mean number of events in the interval considered. For this distribution, mean = variance = λ.",
+      "simpler": "Random arrivals, no clustering, a steady rate."
+    },
+    {
+      "type": "explain",
+      "title": "Using the model",
+      "md": "If the rate is r per unit time, the mean for an interval of length t is λ = rt. If X ~ Po(a) and Y ~ Po(b) are independent, X + Y ~ Po(a + b). For large n and small p, Bin(n, p) ≈ Po(np).",
+      "simpler": "Change the interval, change λ in proportion."
+    },
+    {
+      "type": "definition",
+      "term": "Poisson distribution",
+      "md": "A discrete distribution on 0, 1, 2, … with P(X = r) = e⁻λ λʳ / r!. Notation X ~ Po(λ)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Properties",
+      "md": "E(X) = Var(X) = λ. Sum of independent Poisson variables is Poisson with the sum of the means."
+    },
+    {
+      "type": "formula",
+      "label": "Probability",
+      "expr": "P(X = r) = e⁻λ λʳ / r!"
+    },
+    {
+      "type": "formula",
+      "label": "At least one",
+      "expr": "P(X ≥ 1) = 1 − e⁻λ"
+    },
+    {
+      "type": "method",
+      "title": "Poisson problems",
+      "steps": [
+        "Check the three conditions.",
+        "Find λ for the interval in the question.",
+        "Use the formula for exact values, or add terms for ‘at most’.",
+        "For ‘at least’, use the complement.",
+        "Round at the end."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Calls per hour",
+      "statement": "Calls reach a kiosk at an average of 3 per hour. Find P(no calls), P(exactly 2 calls) and P(at least one call) in an hour.",
+      "steps": [
+        "P(0) = e⁻³ = 0.0498.",
+        "P(2) = e⁻³ × 9/2 = 0.2240.",
+        "P(≥ 1) = 1 − 0.0498 = 0.9502."
+      ],
+      "result": "0.0498, 0.2240, 0.9502"
+    },
+    {
+      "type": "example",
+      "title": "Changing the interval",
+      "statement": "Customers arrive at 0.5 per minute. Find the probability of exactly 3 arrivals in 4 minutes.",
+      "steps": [
+        "λ = 0.5 × 4 = 2.",
+        "P(3) = e⁻² × 8/6 = 0.1804."
+      ],
+      "result": "0.1804"
+    },
+    {
+      "type": "example",
+      "title": "Binomial approximation",
+      "statement": "In a batch, 1 % of 200 bulbs are faulty. Approximate P(exactly 1 faulty).",
+      "steps": [
+        "Bin(200, 0.01) ≈ Po(2).",
+        "P(1) = 2e⁻² = 0.2707."
+      ],
+      "result": "≈ 0.271"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which is a condition for a Poisson model?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A fixed number of trials",
+            "whyWrong": "That is a binomial condition."
+          },
+          {
+            "id": "b",
+            "label": "Events occur independently at a constant average rate"
+          },
+          {
+            "id": "c",
+            "label": "Only two outcomes are possible",
+            "whyWrong": "That is Bernoulli."
+          }
+        ],
+        "answer": "b",
+        "hint": "Random arrivals.",
+        "steps": [
+          "Independent events, constant average rate."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: for a Poisson distribution the mean equals the variance.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "A defining property.",
+        "steps": [
+          "Both equal λ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "X ~ Po(2). Find P(X = 0) to 4 decimal places.",
+        "tolerance": 0.001,
+        "answer": "0.1353",
+        "hint": "e⁻λ.",
+        "steps": [
+          "e⁻² = 0.1353."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "X ~ Po(1.5). Find P(X ≥ 1) to 4 decimal places.",
+        "tolerance": 0.001,
+        "answer": "0.7769",
+        "hint": "Complement.",
+        "steps": [
+          "1 − e⁻¹·⁵ = 1 − 0.2231."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "X ~ Po(4). Find P(X = 2) to 4 decimal places.",
+        "tolerance": 0.001,
+        "answer": "0.1465",
+        "hint": "e⁻⁴ × 16/2.",
+        "steps": [
+          "0.018316 × 8 = 0.1465."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "X ~ Po(2) and Y ~ Po(3) are independent. Find P(X + Y = 0) to 4 decimal places.",
+        "tolerance": 0.01,
+        "answer": "0.0067",
+        "hint": "X + Y ~ Po(5).",
+        "steps": [
+          "e⁻⁵ = 0.006738."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the hourly mean for a half-hour interval.",
+      "why": "λ must match the length of the interval.",
+      "right": "Scale: λ = rate × time."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain when a Poisson model is better than a binomial model.",
+      "model": "Use Poisson when events happen at random in time or space with no fixed number of trials, such as calls per hour. Binomial needs a fixed number of independent trials, each succeeding with the same probability.",
+      "checklist": [
+        "I mentioned no fixed number of trials",
+        "I mentioned a constant average rate",
+        "I contrasted with fixed n for binomial"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Taxis at a stand",
+      "situation": "Taxis arrive at a stand at an average of 6 per hour, at random.",
+      "tasks": [
+        {
+          "prompt": "Find the probability that no taxi arrives in a 10-minute period.",
+          "points": 2,
+          "hint": "Scale λ.",
+          "answer": "λ = 1, so P(0) = e⁻¹ = 0.3679."
+        },
+        {
+          "prompt": "Find the probability that at least 2 arrive in 10 minutes.",
+          "points": 2,
+          "hint": "Complement.",
+          "answer": "1 − e⁻¹(1 + 1) = 1 − 0.7358 = 0.2642."
+        },
+        {
+          "prompt": "Find the probability that at most 2 arrive in 30 minutes.",
+          "points": 3,
+          "hint": "Add P(0), P(1), P(2).",
+          "answer": "λ = 3: e⁻³(1 + 3 + 4.5) = 0.049787 × 8.5 = 0.4232."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "P(X = r)",
+          "back": "e⁻λ λʳ / r!"
+        },
+        {
+          "front": "Mean and variance",
+          "back": "Both equal λ"
+        },
+        {
+          "front": "Sum of Poisson",
+          "back": "Po(a) + Po(b) = Po(a + b)"
+        },
+        {
+          "front": "Binomial approximation",
+          "back": "n large, p small: Po(np)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Events must be random, independent and at a constant rate.",
+        "λ depends on the interval.",
+        "Mean = variance = λ.",
+        "Independent Poisson variables add.",
+        "Po(np) approximates Bin(n, p)."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "X ~ Po(4). Find Var(X).",
+          "answer": "4",
+          "hint": "Variance equals the mean.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "X ~ Po(1). Find P(X = 1) to 4 decimal places.",
+          "tolerance": 0.001,
+          "answer": "0.3679",
+          "hint": "e⁻¹.",
+          "steps": [
+            "e⁻¹ × 1 = 0.3679."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a Poisson variable can take any non-negative integer value.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "No upper limit.",
+          "steps": [
+            "0, 1, 2, … without limit."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calls arrive at 2 per minute. Find λ for a 90-second interval.",
+          "answer": "3",
+          "hint": "Scale.",
+          "steps": [
+            "2 × 1.5 = 3."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Bin(100, 0.03) is approximated by Po(λ). Find λ.",
+          "answer": "3",
+          "hint": "np.",
+          "steps": [
+            "100 × 0.03 = 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

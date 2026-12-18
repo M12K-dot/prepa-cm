@@ -1,0 +1,476 @@
+{
+  "slug": "bepc-math-systemes-equations",
+  "locale": "fr",
+  "topicCode": "MATH.EQUATIONS",
+  "title": "Systèmes de deux équations à deux inconnues",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Équations, inéquations et systèmes",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Vérifier qu'un couple est solution d'un système",
+    "Résoudre un système de deux équations du premier degré par substitution et par combinaison",
+    "Interpréter graphiquement la solution d'un système"
+  ],
+  "competences": [
+    "Mettre un problème de prix ou de quantités en système et le résoudre",
+    "Contrôler la solution en la remplaçant dans les deux équations"
+  ],
+  "prerequisites": [
+    "MATH.EQUATIONS",
+    "MATH.FONCTIONS_AFF"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.EQ.3",
+    "BEPC-MATH.EQ.4"
+  ],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché central de Yaoundé, Mama Ewodo paie 3 700 FCFA pour 3 kg de riz et 2 litres d'huile. Sa voisine paie 1 500 FCFA pour 1 kg de riz et 1 litre d'huile, aux mêmes prix. Quel est le prix du kilogramme de riz ? Celui du litre d'huile ?\n\nIl y a **deux inconnues** et **deux informations** : on écrit un **système** de deux équations. C'est un grand classique de la partie « situation de vie » du BEPC."
+    },
+    {
+      "type": "lab",
+      "title": "La solution est le point d'intersection",
+      "md": "x = prix du kg de riz, y = prix du litre d'huile. Change les deux montants payés : le croisement des droites donne les prix.",
+      "params": [
+        {
+          "name": "s",
+          "label": "3 kg riz + 2 l huile",
+          "min": 3000,
+          "max": 4500,
+          "step": 100,
+          "value": 3700,
+          "unit": "FCFA"
+        },
+        {
+          "name": "t",
+          "label": "1 kg riz + 1 l huile",
+          "min": 1200,
+          "max": 1800,
+          "step": 50,
+          "value": 1500,
+          "unit": "FCFA"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 1500,
+        "yMin": 0,
+        "yMax": 2000,
+        "xLabel": "riz",
+        "yLabel": "huile",
+        "curves": [
+          {
+            "expr": "(s-3*x)/2",
+            "label": "3x + 2y = s"
+          },
+          {
+            "expr": "t-x",
+            "label": "x + y = t"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Prix du riz x",
+          "expr": "s-2*t",
+          "digits": 0,
+          "unit": "FCFA"
+        },
+        {
+          "label": "Prix de l'huile y",
+          "expr": "3*t-s",
+          "digits": 0,
+          "unit": "FCFA"
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Qu'est-ce qu'un système ?",
+      "md": "Un **système de deux équations à deux inconnues** x et y s'écrit avec une accolade, par exemple :\n\n- x + y = 10\n- x − y = 4\n\nUne **solution** est un **couple** (x ; y) qui vérifie **les deux équations en même temps**. Ici, (7 ; 3) est solution car 7 + 3 = 10 et 7 − 3 = 4. Le couple (6 ; 4) vérifie la première équation mais pas la seconde : il n'est pas solution.",
+      "simpler": "Deux devinettes à la fois : on cherche les deux nombres qui répondent juste aux deux devinettes.",
+      "more": "Chaque équation du type ax + by = c est l'équation d'une droite. Résoudre le système, c'est trouver le point commun aux deux droites."
+    },
+    {
+      "type": "method",
+      "title": "Méthode par substitution",
+      "steps": [
+        "Dans l'une des équations, exprime une inconnue en fonction de l'autre (par exemple y = 10 − x).",
+        "Remplace cette expression dans l'autre équation : on obtient une équation à une seule inconnue.",
+        "Résous cette équation.",
+        "Calcule l'autre inconnue, puis vérifie le couple dans les deux équations."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Le riz et l'huile (substitution)",
+      "statement": "Soit r le prix d'un kg de riz et h celui d'un litre d'huile, en FCFA : 3r + 2h = 3 700 et r + h = 1 500. Résous le système.",
+      "steps": [
+        "Deuxième équation : h = 1 500 − r.",
+        "On remplace dans la première : 3r + 2(1 500 − r) = 3 700.",
+        "3r + 3 000 − 2r = 3 700, donc r = 700.",
+        "h = 1 500 − 700 = 800.",
+        "Vérification : 3 × 700 + 2 × 800 = 2 100 + 1 600 = 3 700."
+      ],
+      "result": "Le riz coûte 700 FCFA le kg et l'huile 800 FCFA le litre."
+    },
+    {
+      "type": "method",
+      "title": "Méthode par combinaison (addition)",
+      "steps": [
+        "Multiplie si besoin une ou les deux équations pour que les coefficients d'une inconnue soient opposés.",
+        "Additionne membre à membre : cette inconnue disparaît.",
+        "Résous l'équation obtenue.",
+        "Remplace dans une équation de départ pour trouver l'autre inconnue, puis vérifie."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Combinaison",
+      "statement": "Résous le système : 2x + 3y = 13 et 5x − 3y = 1.",
+      "steps": [
+        "Les coefficients de y sont 3 et −3, opposés : on additionne.",
+        "(2x + 3y) + (5x − 3y) = 13 + 1, soit 7x = 14, donc x = 2.",
+        "2 × 2 + 3y = 13, donc 3y = 9 et y = 3.",
+        "Vérification : 5 × 2 − 3 × 3 = 10 − 9 = 1."
+      ],
+      "result": "La solution est le couple (2 ; 3)."
+    },
+    {
+      "type": "explain",
+      "title": "Interprétation graphique",
+      "md": "Chaque équation peut s'écrire y = ax + b : c'est une droite. Par exemple x + y = 10 devient y = −x + 10, et x − y = 4 devient y = x − 4.\n\n- Si les droites sont **sécantes**, le système a **une seule solution** : les coordonnées du point d'intersection.\n- Si elles sont **parallèles et distinctes**, il n'y a **aucune solution**.\n- Si elles sont **confondues**, il y a une infinité de solutions.",
+      "simpler": "Deux routes droites se croisent en un seul carrefour, sauf si elles sont parallèles (jamais de carrefour) ou si c'est la même route.",
+      "more": "Le système 2x + 4y = 6 et x + 2y = 5 n'a pas de solution : en multipliant la seconde par 2, on obtient 2x + 4y = 10, ce qui contredit 2x + 4y = 6."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'><line x1='20' y1='180' x2='230' y2='180' stroke='#475569'/><line x1='20' y1='190' x2='20' y2='5' stroke='#475569'/><line x1='20' y1='30' x2='170' y2='180' stroke='#047857' stroke-width='2'/><line x1='80' y1='180' x2='200' y2='60' stroke='#1d4ed8' stroke-width='2'/><circle cx='125' cy='135' r='4' fill='#b45309'/><line x1='125' y1='135' x2='125' y2='180' stroke='#b45309' stroke-dasharray='3 3'/><line x1='20' y1='135' x2='125' y2='135' stroke='#b45309' stroke-dasharray='3 3'/><text x='121' y='194' font-size='11'>7</text><text x='6' y='139' font-size='11'>3</text><text x='131' y='130' font-size='11' fill='#b45309'>(7 ; 3)</text><text x='40' y='40' font-size='11' fill='#047857'>y = −x + 10</text><text x='170' y='56' font-size='11' fill='#1d4ed8'>y = x − 4</text></svg>",
+      "alt": "Deux droites dans un repère : la droite verte y = −x + 10 descend, la droite bleue y = x − 4 monte ; elles se coupent au point orange de coordonnées (7 ; 3).",
+      "caption": "Le point d'intersection (7 ; 3) est la solution du système."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "CLOZE",
+        "difficulty": 1,
+        "prompt": "Résous le système x + y = 5 et 2x − y = 1. Couple solution : x = [1] et y = [2].",
+        "answer": "[\"2\", \"3\"]",
+        "hint": "Teste chaque couple dans les deux équations.",
+        "steps": [
+          "2 + 3 = 5 : vrai.",
+          "2 × 2 − 3 = 1 : vrai.",
+          "(2 ; 3) est solution."
+        ],
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un système de deux équations du premier degré à deux inconnues peut n'avoir aucune solution.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Pense à deux droites parallèles.",
+        "steps": [
+          "Si les deux droites associées sont parallèles et distinctes, elles n'ont aucun point commun.",
+          "Le système n'a alors aucune solution."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Le système x + y = 10 et x − y = 4 a pour solution x = [1] et y = [2].",
+        "answer": "[\"7\",\"3\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "7"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "3"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Additionne les deux équations : y disparaît.",
+        "steps": [
+          "2x = 14, donc x = 7.",
+          "7 + y = 10, donc y = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Résous le système y = 2x et x + y = 12. Donne la valeur de x.",
+        "answer": "4",
+        "hint": "Remplace y par 2x dans la seconde équation.",
+        "steps": [
+          "x + 2x = 12.",
+          "3x = 12, donc x = 4 (et y = 8)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Trouver x = 2 et s'arrêter",
+      "why": "La solution d'un système est un **couple** : il faut aussi calculer y, puis vérifier le couple dans les deux équations.",
+      "right": "x = 2 et y = 3 : la solution est (2 ; 3)"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner 2x + 3y = 13 et 5x + 3y = 19 pour éliminer y",
+      "why": "Les coefficients de y sont égaux, pas opposés : en additionnant, on obtient 7x + 6y = 32 et y ne disparaît pas. Il faut soustraire les équations, ou multiplier l'une par −1.",
+      "right": "(5x + 3y) − (2x + 3y) = 19 − 13 donne 3x = 6"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Résous le système 3x + 2y = 16 et x − 2y = 0. On trouve x = [1] et y = [2].",
+        "answer": "[\"4\",\"2\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Les coefficients de y sont 2 et −2 : additionne.",
+        "steps": [
+          "4x = 16, donc x = 4.",
+          "4 − 2y = 0, donc y = 2.",
+          "Vérification : 3 × 4 + 2 × 2 = 16."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une classe de 3e à Ebolowa compte 40 élèves. Il y a 6 filles de plus que de garçons. Combien y a-t-il de filles ?",
+        "answer": "23",
+        "hint": "f + g = 40 et f − g = 6.",
+        "steps": [
+          "En additionnant : 2f = 46, donc f = 23.",
+          "g = 40 − 23 = 17.",
+          "Vérification : 23 − 17 = 6."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Une solution d'un système est un couple (x ; y) qui vérifie les deux équations.",
+        "Substitution : exprimer une inconnue en fonction de l'autre et remplacer.",
+        "Combinaison : rendre opposés les coefficients d'une inconnue et additionner.",
+        "Graphiquement, la solution est le point d'intersection de deux droites.",
+        "On vérifie toujours le couple dans les deux équations et on répond à la question posée."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Solution d'un système à deux inconnues",
+          "back": "Un couple (x ; y) qui vérifie les deux équations."
+        },
+        {
+          "front": "Principe de la substitution",
+          "back": "Isoler une inconnue dans une équation et la remplacer dans l'autre."
+        },
+        {
+          "front": "Principe de la combinaison",
+          "back": "Rendre opposés les coefficients d'une inconnue puis additionner les équations."
+        },
+        {
+          "front": "Interprétation graphique",
+          "back": "Point d'intersection des deux droites associées."
+        },
+        {
+          "front": "Droites parallèles et distinctes",
+          "back": "Le système n'a aucune solution."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : le couple (1 ; 2) est solution du système x + y = 3 et x − y = −1.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Remplace x par 1 et y par 2.",
+          "steps": [
+            "1 + 2 = 3 : vrai.",
+            "1 − 2 = −1 : vrai."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Résous le système x = 3 et 2x + y = 11. Donne y.",
+          "answer": "5",
+          "hint": "Remplace x par 3.",
+          "steps": [
+            "6 + y = 11.",
+            "y = 5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Résous le système 3x + y = 11 et x − y = 1 : x = [1] et y = [2].",
+          "answer": "[\"3\",\"2\"]",
+          "data": {
+            "blanks": [
+              {
+                "accept": [
+                  "3"
+                ],
+                "numeric": true
+              },
+              {
+                "accept": [
+                  "2"
+                ],
+                "numeric": true
+              }
+            ]
+          },
+          "hint": "Additionne : y disparaît.",
+          "steps": [
+            "4x = 12, donc x = 3.",
+            "3 − y = 1, donc y = 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Pour un match de football à Garoua, un groupe achète 20 tickets : adulte à 1 000 FCFA, enfant à 500 FCFA. Il paie 14 000 FCFA. Combien de tickets adultes a-t-il achetés ?",
+          "answer": "8",
+          "hint": "a + e = 20 et 1 000a + 500e = 14 000.",
+          "steps": [
+            "e = 20 − a.",
+            "1 000a + 500(20 − a) = 14 000, soit 500a + 10 000 = 14 000.",
+            "500a = 4 000, donc a = 8 (et e = 12)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Combien de solutions a le système 2x + 4y = 6 et x + 2y = 5 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Une seule",
+              "whyWrong": "Les deux droites ont le même coefficient directeur : elles ne se coupent pas."
+            },
+            {
+              "id": "b",
+              "label": "Aucune"
+            },
+            {
+              "id": "c",
+              "label": "Une infinité",
+              "whyWrong": "Les droites seraient confondues si 6 était égal à 2 × 5 = 10."
+            }
+          ],
+          "answer": "b",
+          "hint": "Multiplie la seconde équation par 2 et compare.",
+          "steps": [
+            "2 × (x + 2y) = 2 × 5 donne 2x + 4y = 10.",
+            "Or 2x + 4y = 6 : c'est impossible.",
+            "Les droites sont parallèles et distinctes : aucune solution."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "slug": "concours-sci-ondes-photon",
+  "locale": "fr",
+  "topicCode": "CS.PHY.ONDES_PHOTON",
+  "title": "Ondes, photon et effet photoélectrique",
+  "subject": "PHY",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSPT",
+    "ENSTP",
+    "ENSAI",
+    "COLTECH",
+    "IUT",
+    "UCAC_ICAM",
+    "FMSB"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Ondes et physique quantique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Relier longueur d'onde, fréquence et célérité",
+    "Calculer l'énergie d'un photon",
+    "Appliquer l'équation de l'effet photoélectrique",
+    "Calculer une transition entre niveaux d'énergie"
+  ],
+  "competences": [
+    "Résoudre un QCM d'ondes et de physique moderne"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.PHY.PHOTON"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La lumière se comporte à la fois comme une **onde** et comme un flux de **photons**. Cette idée explique l'effet photoélectrique (cellules solaires) et les raies de l'hydrogène. En QCM, tout repose sur trois relations."
+    },
+    {
+      "type": "formula",
+      "label": "Onde périodique",
+      "expr": "v = λ·f",
+      "md": "λ en mètre, f en hertz, v en m/s. Pour la lumière dans le vide : c = 3·10⁸ m/s."
+    },
+    {
+      "type": "formula",
+      "label": "Énergie du photon",
+      "expr": "E = h·ν = h·c/λ",
+      "md": "En électronvolt : E (eV) ≈ 1 240 / λ (nm). Constante de Planck h = 6,63·10⁻³⁴ J·s ; 1 eV = 1,6·10⁻¹⁹ J."
+    },
+    {
+      "type": "explain",
+      "title": "L'effet photoélectrique",
+      "md": "Un métal éclairé par une lumière de fréquence assez élevée émet des électrons. Chaque photon donne toute son énergie à un électron. Si hν est inférieure au **travail d'extraction W₀**, rien ne sort, même avec une lumière très intense. Sinon, l'énergie cinétique maximale est **E_c = hν − W₀**. Le **seuil** est λ₀ = hc/W₀ : au-delà de λ₀, pas d'effet.",
+      "simpler": "Un photon trop faible n'arrache rien, quelle que soit l'intensité."
+    },
+    {
+      "type": "explain",
+      "title": "Niveaux d'énergie de l'atome",
+      "md": "L'énergie de l'atome d'hydrogène est quantifiée : **E_n = −13,6 / n²** (en eV). Une transition d'un niveau n vers un niveau p émet ou absorbe un photon d'énergie |E_n − E_p| = hν. Le niveau fondamental est n = 1 ; l'ionisation correspond à E = 0.",
+      "more": "Raies de Balmer : transitions vers n = 2 (domaine visible)."
+    },
+    {
+      "type": "method",
+      "title": "Calculer l'énergie cinétique d'un électron arraché",
+      "steps": [
+        "Convertir λ en énergie : E (eV) = 1 240/λ (nm).",
+        "Soustraire W₀.",
+        "Si le résultat est négatif, il n'y a pas d'effet.",
+        "Donner E_c en eV."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Longueur d'onde du son",
+      "statement": "Son de 170 Hz dans l'air (v = 340 m/s).",
+      "steps": [
+        "λ = v/f = 340/170."
+      ],
+      "result": "λ = 2 m."
+    },
+    {
+      "type": "example",
+      "title": "Énergie d'un photon rouge",
+      "statement": "λ = 620 nm.",
+      "steps": [
+        "E = 1 240/620."
+      ],
+      "result": "E = 2 eV."
+    },
+    {
+      "type": "example",
+      "title": "Effet photoélectrique",
+      "statement": "Photon de 5 eV sur un métal de travail d'extraction 2 eV.",
+      "steps": [
+        "E_c = 5 − 2."
+      ],
+      "result": "E_c = 3 eV."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Plus la longueur d'onde est petite, plus l'énergie du photon est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "grande"
+          },
+          {
+            "id": "b",
+            "label": "petite",
+            "whyWrong": "E = hc/λ : E augmente quand λ diminue."
+          }
+        ],
+        "answer": "a",
+        "hint": "E = hc/λ.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "λ (m) d'une onde de 170 Hz avec v = 340 m/s :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "v/f.",
+        "steps": [
+          "2 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Énergie (eV) d'un photon de 500 nm (E = 1 240/λ) :",
+        "answer": "2.48",
+        "tolerance": 0.01,
+        "hint": "1 240/500.",
+        "steps": [
+          "2,48 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "E_c (eV) : photon de 5 eV, W₀ = 2 eV.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "hν − W₀.",
+        "steps": [
+          "3 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Longueur d'onde seuil (nm) pour W₀ = 2,48 eV :",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "1 240/2,48.",
+        "steps": [
+          "500 nm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie (eV) du photon pour la transition n = 2 → n = 1 de l'hydrogène :",
+        "answer": "10.2",
+        "tolerance": 0.05,
+        "hint": "13,6 × (1 − 1/4).",
+        "steps": [
+          "10,2 eV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Fréquence (THz) d'une lumière de 600 nm (c = 3·10⁸ m/s) :",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "f = c/λ = 3·10⁸/6·10⁻⁷.",
+        "steps": [
+          "5·10¹⁴ Hz = 500 THz."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser qu'une lumière très intense peut toujours arracher des électrons.",
+      "why": "L'énergie se transmet photon par photon. Si un seul photon n'a pas assez d'énergie (hν < W₀), augmenter le nombre de photons n'y change rien.",
+      "right": "Comparer l'énergie d'un photon à W₀ ; c'est la fréquence qui compte, pas l'intensité."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade ce qu'est le seuil photoélectrique.",
+      "model": "Pour arracher un électron à un métal, il faut qu'un photon ait au moins l'énergie W₀. Cela donne une fréquence minimale, ou une longueur d'onde maximale λ₀ = hc/W₀. Au-delà de λ₀, il n'y a aucun électron émis.",
+      "checklist": [
+        "Parle du travail d'extraction",
+        "Donne λ₀ = hc/W₀",
+        "Dis que l'intensité ne change rien"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une cellule photoélectrique",
+      "situation": "Une cathode de travail d'extraction 2,48 eV est éclairée par une lumière de longueur d'onde 400 nm (E = 1 240/λ en eV).",
+      "tasks": [
+        {
+          "prompt": "Calcule l'énergie d'un photon.",
+          "points": 2,
+          "hint": "1 240/400.",
+          "answer": "3,1 eV."
+        },
+        {
+          "prompt": "Y a-t-il émission d'électrons ?",
+          "points": 2,
+          "hint": "Compare à W₀.",
+          "answer": "Oui : 3,1 > 2,48."
+        },
+        {
+          "prompt": "Calcule E_c max des électrons.",
+          "points": 3,
+          "hint": "hν − W₀.",
+          "answer": "3,1 − 2,48 = 0,62 eV."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "v = λ·f.",
+        "E = hν = hc/λ ; E (eV) ≈ 1 240/λ (nm).",
+        "E_c = hν − W₀ ; pas d'effet si hν < W₀.",
+        "Niveaux de H : E_n = −13,6/n² eV.",
+        "Transition : hν = |E_n − E_p|."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation d'une onde",
+          "back": "v = λ·f."
+        },
+        {
+          "front": "Énergie d'un photon",
+          "back": "hν = hc/λ."
+        },
+        {
+          "front": "Effet photoélectrique",
+          "back": "E_c = hν − W₀."
+        },
+        {
+          "front": "Niveaux de H",
+          "back": "E_n = −13,6/n² eV."
+        },
+        {
+          "front": "Seuil",
+          "back": "λ₀ = hc/W₀."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "λ (m) : v = 340 m/s, f = 340 Hz.",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "v/f.",
+          "steps": [
+            "1 m."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'effet photoélectrique dépend de :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la fréquence de la lumière"
+            },
+            {
+              "id": "b",
+              "label": "seulement de son intensité",
+              "whyWrong": "Sous le seuil, aucune intensité ne suffit."
+            }
+          ],
+          "answer": "a",
+          "hint": "hν > W₀.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Énergie (eV) d'un photon de 310 nm :",
+          "answer": "4",
+          "tolerance": 0,
+          "hint": "1 240/310.",
+          "steps": [
+            "4 eV."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "E_c (eV) : photon de 4 eV, W₀ = 1,5 eV.",
+          "answer": "2.5",
+          "tolerance": 0.01,
+          "hint": "4 − 1,5.",
+          "steps": [
+            "2,5 eV."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Énergie du niveau n = 2 de H (eV) :",
+          "answer": "-3.4",
+          "tolerance": 0.01,
+          "hint": "−13,6/4.",
+          "steps": [
+            "−3,4 eV."
+          ]
+        }
+      ]
+    }
+  ]
+}

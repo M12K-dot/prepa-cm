@@ -1,0 +1,388 @@
+{
+  "slug": "tech-polynomes-racine-evidente",
+  "locale": "fr",
+  "topicCode": "CX.MATH.POLYNOMES_BT",
+  "title": "Polynômes : racine évidente et factorisation",
+  "subject": "MATH",
+  "exams": [
+    "BT",
+    "PROBATOIRE_TECH",
+    "BAC_TECH"
+  ],
+  "level": "Première et Terminale techniques",
+  "series": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "chapter": "Polynômes et équations du troisième degré",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Trouver une racine évidente",
+    "Factoriser un polynôme de degré 3 par (x − a)",
+    "Résoudre l'équation du troisième degré"
+  ],
+  "competences": [
+    "Résoudre une équation de degré 3 en se ramenant au second degré"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.BT.POLYNOMES"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une équation comme x³ − 6x² + 11x − 6 = 0 n'a pas de formule simple à ce niveau. Mais si on **devine une solution**, tout devient accessible : on factorise et on se ramène au second degré, que l'on sait résoudre."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Racine et facteur",
+      "md": "Si P(a) = 0, alors P(x) est divisible par (x − a) : P(x) = (x − a) × Q(x), où Q est un polynôme de degré inférieur d'un. On dit que a est une **racine** de P."
+    },
+    {
+      "type": "explain",
+      "title": "Chercher une racine évidente",
+      "md": "On teste d'abord les petites valeurs entières : 1, −1, 2, −2, 0. Pour un polynôme à coefficients entiers, une racine entière **divise le terme constant**. Pour x³ − 6x² + 11x − 6, le terme constant est −6 : on teste ±1, ±2, ±3, ±6.",
+      "simpler": "On essaie 1, −1, 2, −2… jusqu'à trouver un zéro."
+    },
+    {
+      "type": "explain",
+      "title": "Trouver le quotient Q",
+      "md": "On cherche Q(x) = (polynôme de degré inférieur) par **identification des coefficients**, ou par la division euclidienne. Par exemple pour x³ − 6x² + 11x − 6 = (x − 1)(x² + bx + c), on développe et on compare : b = −5 et c = 6.",
+      "more": "Le schéma de Horner donne les coefficients de Q plus vite."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre une équation de degré 3",
+      "steps": [
+        "Chercher une racine évidente a avec P(a) = 0.",
+        "Écrire P(x) = (x − a)(x² + bx + c) et identifier b et c.",
+        "Résoudre x² + bx + c = 0 avec le discriminant.",
+        "Donner les trois solutions."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Racine 1",
+      "statement": "Résous x³ − 6x² + 11x − 6 = 0.",
+      "steps": [
+        "P(1) = 1 − 6 + 11 − 6 = 0 : 1 est racine.",
+        "P(x) = (x − 1)(x² − 5x + 6).",
+        "x² − 5x + 6 = (x − 2)(x − 3).",
+        "Solutions : 1, 2, 3."
+      ],
+      "result": "S = {1 ; 2 ; 3}."
+    },
+    {
+      "type": "example",
+      "title": "Racine −1",
+      "statement": "Résous 2x³ − 3x² − 3x + 2 = 0.",
+      "steps": [
+        "P(−1) = −2 − 3 + 3 + 2 = 0 : −1 est racine.",
+        "P(x) = (x + 1)(2x² − 5x + 2).",
+        "Δ = 25 − 16 = 9 ; x = (5 ± 3)/4 = 2 ou 1/2.",
+        "Solutions : −1, 2, 1/2."
+      ],
+      "result": "S = {−1 ; 1/2 ; 2}."
+    },
+    {
+      "type": "example",
+      "title": "Somme des racines",
+      "statement": "x³ − 7x + 6 : racine 1, puis les autres ?",
+      "steps": [
+        "x³ − 7x + 6 = (x − 1)(x² + x − 6).",
+        "x² + x − 6 = (x + 3)(x − 2).",
+        "Racines 1, 2, −3 : leur somme vaut 0."
+      ],
+      "result": "Racines 1, 2, −3."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Si P(a) = 0 alors :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "(x − a) divise P(x)"
+          },
+          {
+            "id": "b",
+            "label": "(x + a) divise P(x)",
+            "whyWrong": "Le facteur est (x − a)."
+          }
+        ],
+        "answer": "a",
+        "hint": "Racine = facteur.",
+        "steps": [
+          "P(x) = (x − a)Q(x).",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "P(x) = x² − 5x + 6. P(3) = ?",
+        "answer": "0",
+        "tolerance": 0,
+        "hint": "9 − 15 + 6.",
+        "steps": [
+          "9 − 15 + 6 = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "P(x) = x³ − 6x² + 11x − 6. P(2) = ?",
+        "answer": "0",
+        "tolerance": 0,
+        "hint": "8 − 24 + 22 − 6.",
+        "steps": [
+          "8 − 24 + 22 − 6 = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "x³ − x² − 4x + 4 = (x − 1)(x² − 4). Somme des trois racines ?",
+        "answer": "1",
+        "tolerance": 0,
+        "hint": "Racines 1, 2, −2.",
+        "steps": [
+          "1 + 2 − 2 = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "2x³ − 3x² − 3x + 2 = (x + 1)(2x² + bx + 2). Valeur de b ?",
+        "answer": "-5",
+        "tolerance": 0,
+        "hint": "Développe le terme en x².",
+        "steps": [
+          "Coefficient de x² : 2 + b = −3.",
+          "b = −5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Plus grande racine de 2x² − 5x + 2 = 0 ?",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "Δ = 9.",
+        "steps": [
+          "x = (5 ± 3)/4.",
+          "2 ou 1/2 ; la plus grande est 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "x³ − 7x + 6 = 0 : somme des trois racines ?",
+        "answer": "0",
+        "tolerance": 0,
+        "hint": "Il n'y a pas de terme en x².",
+        "steps": [
+          "Racines 1, 2, −3.",
+          "Somme = 0."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire P(x) = (x + a)Q(x) quand P(a) = 0.",
+      "why": "Le facteur est (x − a). Pour la racine −1, le facteur est (x − (−1)) = (x + 1).",
+      "right": "Racine a : facteur (x − a). Racine −1 : facteur (x + 1)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment résoudre une équation du troisième degré quand on ne connaît pas de formule.",
+      "model": "Je cherche une racine évidente en testant 1, −1, 2, −2. Quand P(a) = 0, je sais que (x − a) est un facteur. J'écris P(x) = (x − a)(x² + bx + c) et je trouve b et c en comparant les coefficients. Il reste une équation du second degré que je résous avec le discriminant. J'obtiens les trois solutions.",
+      "checklist": [
+        "Cherche une racine évidente",
+        "Écrit le facteur (x − a)",
+        "Se ramène au second degré",
+        "Donne les trois solutions"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Équation du troisième degré",
+      "situation": "On considère P(x) = x³ − 4x² + x + 6.",
+      "tasks": [
+        {
+          "prompt": "Montre que −1 est racine de P.",
+          "points": 2,
+          "hint": "Calcule P(−1).",
+          "answer": "P(−1) = −1 − 4 − 1 + 6 = 0."
+        },
+        {
+          "prompt": "Factorise P(x) sous la forme (x + 1)(x² + bx + c).",
+          "points": 3,
+          "hint": "Compare les coefficients.",
+          "answer": "(x + 1)(x² − 5x + 6) = x³ − 4x² + x + 6."
+        },
+        {
+          "prompt": "Résous P(x) = 0.",
+          "points": 3,
+          "hint": "x² − 5x + 6 = (x − 2)(x − 3).",
+          "answer": "S = {−1 ; 2 ; 3}."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "P(a) = 0 équivaut à : (x − a) est un facteur de P.",
+        "Racines entières possibles : diviseurs du terme constant.",
+        "On identifie le quotient Q par comparaison des coefficients.",
+        "On se ramène au second degré avec le discriminant.",
+        "Racine −1 : facteur (x + 1)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Racine de P",
+          "back": "Valeur a telle que P(a) = 0."
+        },
+        {
+          "front": "Racine a, facteur",
+          "back": "(x − a)."
+        },
+        {
+          "front": "Où chercher une racine entière ?",
+          "back": "Parmi les diviseurs du terme constant."
+        },
+        {
+          "front": "Δ d'un trinôme ax² + bx + c",
+          "back": "b² − 4ac."
+        },
+        {
+          "front": "Racines de ax² + bx + c",
+          "back": "(−b ± √Δ)/(2a)."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "P(x) = x³ − 1. P(1) = ?",
+          "answer": "0",
+          "tolerance": 0,
+          "hint": "1 − 1.",
+          "steps": [
+            "0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Si (x − 2) divise P(x), alors :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "P(2) = 0"
+            },
+            {
+              "id": "b",
+              "label": "P(−2) = 0",
+              "whyWrong": "C'est (x + 2)."
+            }
+          ],
+          "answer": "a",
+          "hint": "Racine 2.",
+          "steps": [
+            "Racine 2.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Plus grande racine de x² − 7x + 10 ?",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "(x − 2)(x − 5).",
+          "steps": [
+            "Racines 2 et 5.",
+            "La plus grande est 5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "x³ − 2x² − x + 2 = (x − 1)(x + 1)(x − 2). Combien de racines ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "Trois facteurs distincts.",
+          "steps": [
+            "Racines 1, −1, 2 : trois."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "x³ − 4x² + x + 6 a pour racines −1, 2, 3. Somme des racines ?",
+          "answer": "4",
+          "tolerance": 0,
+          "hint": "−1 + 2 + 3.",
+          "steps": [
+            "4."
+          ]
+        }
+      ]
+    }
+  ]
+}

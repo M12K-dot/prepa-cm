@@ -1,0 +1,468 @@
+{
+  "slug": "bac-svt-groupes-sanguins-pedigrees",
+  "locale": "fr",
+  "topicCode": "FX.SVT.C_GROUPES_SANGUINS",
+  "title": "Hérédité humaine : groupes sanguins et analyse de pedigrees",
+  "subject": "SVT",
+  "exams": [
+    "BAC_D",
+    "BAC_C",
+    "CL_TLE"
+  ],
+  "level": "Terminale",
+  "series": [
+    "D",
+    "C"
+  ],
+  "chapter": "Reproduction et hérédité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Expliquer la transmission des groupes sanguins ABO et Rhésus",
+    "Analyser un arbre généalogique pour déterminer si un allèle est dominant ou récessif, autosomal ou lié au sexe",
+    "Calculer le risque génétique pour un enfant à naître"
+  ],
+  "competences": [
+    "Lire un pedigree et justifier chaque conclusion par un individu précis",
+    "Expliquer l'intérêt du diagnostic prénatal et du conseil génétique"
+  ],
+  "prerequisites": [
+    "SVT.GENETIQUE",
+    "PF.SVT.MEIOSE"
+  ],
+  "syllabusRefs": [
+    "BAC-SVT.TLE.HEREDITE_HUMAINE"
+  ],
+  "sources": [
+    "bac-svt-dres-sud-bac-d-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À l'hôpital Laquintinie de Douala, une maman de groupe A et un papa de groupe B s'étonnent : leur bébé est de groupe O. Le papa s'inquiète… à tort ! La génétique explique très bien cette naissance.\n\nChez l'Homme, on ne peut pas faire de croisements expérimentaux. On étudie donc les familles grâce à des **arbres généalogiques** (pedigrees). Cette leçon t'apprend à les lire, avec l'exemple des groupes sanguins et de quelques maladies héréditaires."
+    },
+    {
+      "type": "explain",
+      "title": "Le système ABO : trois allèles, quatre groupes",
+      "md": "Le groupe sanguin ABO dépend des **marqueurs** présents à la surface des hématies. Ils sont contrôlés par un gène porté par le chromosome 9, qui possède trois allèles principaux : **A**, **B** et **O**.\n\n- A et B sont **codominants** entre eux.\n- A et B sont tous deux **dominants** sur O.\n\nGénotypes et phénotypes :\n\n- groupe A : AA ou AO ;\n- groupe B : BB ou BO ;\n- groupe AB : AB ;\n- groupe O : OO.",
+      "simpler": "A et B s'affichent tous les deux quand ils sont ensemble ; O ne se voit que s'il est en double.",
+      "more": "Le système Rhésus est gouverné par un autre gène (chromosome 1). L'allèle Rh+ (souvent noté D) est dominant sur Rh− (d). Une personne Rh− est donc homozygote dd."
+    },
+    {
+      "type": "hotspots",
+      "title": "Les groupes sanguins ABO",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><g stroke=\"#991b1b\" stroke-width=\"3\" fill=\"#fca5a5\"><circle cx=\"70\" cy=\"150\" r=\"45\"/><circle cx=\"160\" cy=\"150\" r=\"45\"/><circle cx=\"250\" cy=\"150\" r=\"45\"/><circle cx=\"340\" cy=\"150\" r=\"45\"/></g><g fill=\"#2563eb\"><path d=\"M70 100 L62 88 L78 88Z\"/><path d=\"M115 150 L127 142 L127 158Z\"/><path d=\"M25 150 L13 142 L13 158Z\"/><path d=\"M250 100 L242 88 L258 88Z\"/><path d=\"M205 150 L193 142 L193 158Z\"/></g><g fill=\"#16a34a\"><rect x=\"152\" y=\"90\" width=\"16\" height=\"12\"/><rect x=\"200\" y=\"144\" width=\"12\" height=\"12\" transform=\"translate(5 0)\"/><rect x=\"295\" y=\"144\" width=\"12\" height=\"12\" transform=\"translate(-12 0)\"/><rect x=\"242\" y=\"196\" width=\"16\" height=\"12\"/><rect x=\"152\" y=\"198\" width=\"16\" height=\"12\"/></g></svg>",
+      "alt": "Quatre globules rouges portant des marqueurs différents : A, B, A et B, aucun.",
+      "points": [
+        {
+          "x": 17.5,
+          "y": 50.0,
+          "label": "Groupe A",
+          "md": "Marqueurs A sur les globules rouges, anticorps anti-B dans le plasma. Génotypes possibles : AA ou AO."
+        },
+        {
+          "x": 40.0,
+          "y": 50.0,
+          "label": "Groupe B",
+          "md": "Marqueurs B, anticorps anti-A. Génotypes : BB ou BO."
+        },
+        {
+          "x": 62.5,
+          "y": 50.0,
+          "label": "Groupe AB",
+          "md": "Marqueurs A et B, aucun anticorps : receveur universel. Les allèles A et B sont **codominants**."
+        },
+        {
+          "x": 85.0,
+          "y": 50.0,
+          "label": "Groupe O",
+          "md": "Aucun marqueur, anticorps anti-A et anti-B : donneur universel. Génotype OO (allèle O récessif)."
+        },
+        {
+          "x": 17.5,
+          "y": 31.3,
+          "label": "Marqueur (antigène) A",
+          "md": "Molécule de surface fixée par l'allèle A. Une transfusion incompatible provoque l'agglutination des globules rouges."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 170'><rect x='60' y='20' width='22' height='22' fill='#fff' stroke='#0f172a' stroke-width='2'/><circle cx='181' cy='31' r='11' fill='#fff' stroke='#0f172a' stroke-width='2'/><line x1='82' y1='31' x2='170' y2='31' stroke='#0f172a' stroke-width='2'/><line x1='126' y1='31' x2='126' y2='70' stroke='#0f172a' stroke-width='2'/><line x1='70' y1='70' x2='190' y2='70' stroke='#0f172a' stroke-width='2'/><line x1='70' y1='70' x2='70' y2='88' stroke='#0f172a' stroke-width='2'/><line x1='130' y1='70' x2='130' y2='88' stroke='#0f172a' stroke-width='2'/><line x1='190' y1='70' x2='190' y2='88' stroke='#0f172a' stroke-width='2'/><rect x='59' y='88' width='22' height='22' fill='#0f172a'/><circle cx='130' cy='99' r='11' fill='#fff' stroke='#0f172a' stroke-width='2'/><rect x='179' y='88' width='22' height='22' fill='#fff' stroke='#0f172a' stroke-width='2'/><text x='20' y='35' font-size='12'>I</text><text x='20' y='103' font-size='12'>II</text><text x='50' y='135' font-size='10'>carré : homme ; rond : femme</text><text x='50' y='150' font-size='10'>symbole plein : sujet atteint</text><text x='50' y='165' font-size='10'>trait horizontal : union ; vertical : descendance</text></svg>",
+      "alt": "Pedigree simple : à la génération I, un homme et une femme sains unis ; à la génération II, trois enfants dont un garçon atteint (carré noir).",
+      "caption": "Conventions d'un arbre généalogique. Ici, deux parents sains ont un fils atteint : l'allèle en cause est récessif."
+    },
+    {
+      "type": "method",
+      "title": "Analyser un pedigree pas à pas",
+      "steps": [
+        "Dominant ou récessif ? Si deux parents sains ont un enfant atteint, l'allèle de la maladie est récessif (les parents sont porteurs).",
+        "Si un enfant atteint a toujours au moins un parent atteint, sur plusieurs générations, l'allèle est probablement dominant.",
+        "Autosome ou chromosome X ? Une fille atteinte de père sain exclut un allèle récessif lié à X (le père lui aurait transmis son X normal).",
+        "Si seuls des garçons sont atteints, nés de mères saines, envisager un allèle récessif lié à X (mère conductrice).",
+        "Écrire les génotypes de chaque individu, en commençant par les atteints et leurs parents.",
+        "Calculer le risque demandé avec un échiquier."
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Hérédité liée au chromosome X",
+      "md": "Un homme (XY) n'a qu'un seul chromosome X : un seul allèle récessif suffit pour qu'il soit atteint. Une femme (XX) n'est atteinte que si elle a deux allèles récessifs ; avec un seul, elle est **conductrice** (porteuse saine).\n\n- Un père transmet son X à **toutes ses filles** et jamais à ses fils.\n- Une mère conductrice transmet l'allèle à la moitié de ses enfants, en moyenne.\n\nExemples : hémophilie A, daltonisme, myopathie de Duchenne."
+    },
+    {
+      "type": "example",
+      "title": "Un bébé O né de parents A et B",
+      "statement": "La maman est de groupe A, le papa de groupe B, le bébé de groupe O. Détermine les génotypes et les groupes possibles des autres enfants du couple.",
+      "steps": [
+        "Le bébé est OO : il a reçu un allèle O de chaque parent.",
+        "La maman, de groupe A, est donc AO ; le papa, de groupe B, est BO.",
+        "Gamètes : maman ½ A, ½ O ; papa ½ B, ½ O.",
+        "Échiquier : AB (¼), AO (¼), BO (¼), OO (¼)."
+      ],
+      "result": "Le couple AO × BO peut avoir des enfants des quatre groupes, chacun avec une probabilité de 1/4."
+    },
+    {
+      "type": "example",
+      "title": "Hémophilie dans une famille",
+      "statement": "Une femme saine dont le père était hémophile épouse un homme sain. Quel est le risque qu'un de leurs fils soit hémophile ?",
+      "steps": [
+        "Le père de la femme était XʰY : il lui a forcément transmis son Xʰ. Elle est donc conductrice XᴴXʰ.",
+        "Le mari est sain : XᴴY.",
+        "Les fils reçoivent le Y de leur père et un X de leur mère : ½ XᴴY (sain), ½ XʰY (hémophile).",
+        "Les filles reçoivent Xᴴ du père : aucune n'est hémophile, mais la moitié sont conductrices."
+      ],
+      "result": "Chaque fils a une chance sur deux d'être hémophile ; aucune fille n'est atteinte.",
+      "extra": true
+    },
+    {
+      "type": "explain",
+      "title": "Incompatibilité Rhésus et conseil génétique",
+      "md": "Une femme **Rh−** qui attend un enfant **Rh+** peut fabriquer des anticorps anti-Rh après le premier accouchement (des hématies du bébé passent dans son sang). Lors d'une grossesse suivante avec un fœtus Rh+, ces anticorps traversent le placenta et détruisent les hématies du fœtus : c'est la **maladie hémolytique du nouveau-né**. On la prévient en injectant à la mère des anticorps anti-D dans les heures qui suivent l'accouchement d'un enfant Rh+.\n\nPour les maladies héréditaires graves, le **conseil génétique** évalue les risques à partir du pedigree. Le **diagnostic prénatal** (amniocentèse, prélèvement de villosités choriales) permet d'obtenir des cellules fœtales et d'analyser leur ADN ou leur caryotype.",
+      "simpler": "Le corps d'une maman Rh− peut « apprendre » à attaquer le sang Rh+ de son bébé. Une injection après le premier accouchement empêche cet apprentissage."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quels sont les génotypes possibles d'une personne de groupe B ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "BB ou BO"
+          },
+          {
+            "id": "b",
+            "label": "BB seulement",
+            "whyWrong": "B étant dominant sur O, un BO est aussi de groupe B."
+          },
+          {
+            "id": "c",
+            "label": "AB ou BO",
+            "whyWrong": "AB correspond au groupe AB, car A et B sont codominants."
+          }
+        ],
+        "answer": "a",
+        "hint": "B est dominant sur O.",
+        "steps": [
+          "BB et BO expriment tous deux le marqueur B seul : groupe B."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un père atteint d'une maladie récessive liée à X peut transmettre la maladie à son fils.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Quel chromosome sexuel le père donne-t-il à son fils ?",
+        "steps": [
+          "Le fils reçoit le chromosome Y de son père, et son X de sa mère.",
+          "Le père ne peut donc pas lui transmettre un allèle porté par X."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un homme AB épouse une femme OO. Quelle est la probabilité (en décimal) que leur enfant soit de groupe O ?",
+        "answer": "0",
+        "hint": "Quels gamètes produit l'homme AB ?",
+        "steps": [
+          "L'homme AB produit des gamètes A ou B, jamais O.",
+          "Les enfants sont AO (groupe A) ou BO (groupe B).",
+          "Probabilité d'un enfant O : 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Deux parents sains ont une fille atteinte d'une maladie héréditaire. Quelles conclusions sont justes ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L'allèle de la maladie est récessif."
+          },
+          {
+            "id": "b",
+            "label": "L'allèle est porté par un autosome."
+          },
+          {
+            "id": "c",
+            "label": "L'allèle est dominant.",
+            "whyWrong": "Un allèle dominant se verrait chez au moins un parent."
+          },
+          {
+            "id": "d",
+            "label": "Le père est forcément atteint.",
+            "whyWrong": "Le père est sain d'après l'énoncé ; il est porteur hétérozygote."
+          }
+        ],
+        "answer": "a,b",
+        "hint": "Une fille atteinte et récessive liée à X exigerait un père atteint.",
+        "steps": [
+          "Parents sains, enfant atteint : allèle récessif.",
+          "Si l'allèle était lié à X, la fille atteinte XᵐXᵐ aurait reçu Xᵐ de son père, qui serait atteint. Or il est sain.",
+          "L'allèle est donc autosomal récessif."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le bébé est de groupe O alors que les parents sont A et B : ce n'est pas l'enfant du père. »",
+      "why": "Un parent de groupe A peut être AO, un parent de groupe B peut être BO. Ils transmettent chacun un allèle O.",
+      "right": "AO × BO donne un enfant OO dans 1 cas sur 4."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Conclure « lié à X » dès que plusieurs garçons sont atteints.",
+      "why": "Une maladie autosomale peut, par hasard, toucher surtout des garçons dans une petite famille. Il faut chercher un individu qui exclut une hypothèse (par exemple une fille atteinte de père sain).",
+      "right": "Toujours justifier en citant un individu précis du pedigree."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une femme conductrice du daltonisme (XᴰXᵈ) et un homme à la vision normale (XᴰY) attendent un enfant dont on ne connaît pas le sexe. Quelle est la probabilité (en décimal) que ce soit un garçon daltonien ?",
+        "answer": "0.25",
+        "tolerance": 0.001,
+        "hint": "Probabilité d'être un garçon × probabilité qu'il reçoive Xᵈ.",
+        "steps": [
+          "P(garçon) = ½.",
+          "Un garçon reçoit Xᵈ de sa mère avec la probabilité ½.",
+          "P(garçon daltonien) = ½ × ½ = ¼ = 0,25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une femme A Rh− (génotype AO dd) et un homme B Rh+ hétérozygote (BO Dd) ont un enfant. Les deux gènes sont indépendants. Quelle est la probabilité (en décimal) que l'enfant soit O Rh− ?",
+        "answer": "0.125",
+        "tolerance": 0.001,
+        "hint": "Calcule P(OO) et P(dd) séparément, puis multiplie.",
+        "steps": [
+          "AO × BO : P(OO) = ¼.",
+          "dd × Dd : P(dd) = ½.",
+          "Gènes indépendants : ¼ × ½ = 1/8 = 0,125."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "ABO : allèles A et B codominants, tous deux dominants sur O ; quatre groupes A, B, AB, O.",
+        "Rhésus : Rh+ dominant sur Rh− ; une mère Rh− et un fœtus Rh+ exposent au risque d'incompatibilité.",
+        "Deux parents sains avec un enfant atteint : allèle récessif.",
+        "Une fille atteinte de père sain exclut un allèle récessif lié à X.",
+        "Lié à X récessif : surtout des garçons atteints, mères conductrices ; un père ne transmet jamais son X à ses fils.",
+        "Le diagnostic prénatal (amniocentèse, villosités choriales) donne accès aux cellules fœtales."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Génotypes du groupe A",
+          "back": "AA ou AO."
+        },
+        {
+          "front": "Relation entre les allèles A et B",
+          "back": "Codominance."
+        },
+        {
+          "front": "Femme conductrice",
+          "back": "Femme hétérozygote pour un allèle récessif lié à X : saine mais porteuse."
+        },
+        {
+          "front": "Indice d'un allèle récessif",
+          "back": "Deux parents sains ont un enfant atteint."
+        },
+        {
+          "front": "Prévention de l'incompatibilité Rhésus",
+          "back": "Injection d'anticorps anti-D à la mère Rh− après l'accouchement d'un enfant Rh+."
+        },
+        {
+          "front": "Deux techniques de diagnostic prénatal",
+          "back": "Amniocentèse et prélèvement de villosités choriales."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel est le génotype d'une personne de groupe O ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "OO"
+            },
+            {
+              "id": "b",
+              "label": "AO",
+              "whyWrong": "AO est de groupe A, car A domine O."
+            },
+            {
+              "id": "c",
+              "label": "AB",
+              "whyWrong": "AB est le groupe AB."
+            }
+          ],
+          "answer": "a",
+          "hint": "O est récessif.",
+          "steps": [
+            "Un allèle récessif ne s'exprime qu'à l'état homozygote : OO."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un couple AO × BO attend un enfant. Quelle est la probabilité (en décimal) qu'il soit de groupe AB ?",
+          "answer": "0.25",
+          "tolerance": 0.001,
+          "hint": "Il faut un gamète A de la mère et un gamète B du père.",
+          "steps": [
+            "P(A chez la mère) = ½ ; P(B chez le père) = ½.",
+            "P(AB) = ½ × ½ = ¼ = 0,25."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : une personne Rh− est forcément homozygote pour le gène Rhésus.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Rh− est le phénotype récessif.",
+          "steps": [
+            "Rh− est récessif : il ne s'exprime qu'à l'état homozygote dd."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque observation d'un pedigree à la conclusion qu'elle permet.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Deux parents sains ont un enfant atteint"
+              },
+              {
+                "id": "2",
+                "label": "Une fille atteinte a un père sain"
+              },
+              {
+                "id": "3",
+                "label": "Un fils reçoit le chromosome Y de son père"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Le père ne transmet pas d'allèle lié à X à ses fils"
+              },
+              {
+                "id": "b",
+                "label": "L'allèle est récessif"
+              },
+              {
+                "id": "c",
+                "label": "L'allèle n'est pas récessif lié à X"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Pense à ce que chaque parent transmet comme chromosome sexuel.",
+          "steps": [
+            "Parents sains et enfant atteint : allèle récessif.",
+            "Fille atteinte de père sain : exclut le récessif lié à X.",
+            "Le fils reçoit Y de son père : aucune transmission d'allèle lié à X du père au fils."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une femme conductrice de l'hémophilie et un homme hémophile ont une fille. Quelle est la probabilité (en décimal) que cette fille soit hémophile ?",
+          "answer": "0.5",
+          "tolerance": 0.001,
+          "hint": "La fille reçoit forcément le Xʰ de son père ; et de sa mère ?",
+          "steps": [
+            "Le père XʰY donne Xʰ à toutes ses filles.",
+            "La mère XᴴXʰ donne Xʰ avec la probabilité ½.",
+            "La fille est XʰXʰ (hémophile) avec la probabilité ½ = 0,5."
+          ]
+        }
+      ]
+    }
+  ]
+}

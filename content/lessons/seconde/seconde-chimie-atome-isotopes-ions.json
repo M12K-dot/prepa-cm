@@ -1,0 +1,508 @@
+{
+  "slug": "seconde-chimie-atome-isotopes-ions",
+  "locale": "fr",
+  "topicCode": "FX.CHI.NOYAU",
+  "title": "L'atome : noyau, isotopes, répartition électronique et ions",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C",
+    "A"
+  ],
+  "chapter": "Chimie : structure de la matière",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Décrire la composition d'un atome à partir de son symbole ᴬ_Z X",
+    "Reconnaître des isotopes",
+    "Écrire la répartition électronique d'un atome (Z ≤ 18) dans les couches K, L, M",
+    "Prévoir l'ion monoatomique formé par un atome grâce à la règle de l'octet ou du duet"
+  ],
+  "competences": [
+    "Calculer un nombre de neutrons, d'électrons ou une charge à partir de A et Z",
+    "Relier la structure électronique externe à la charge de l'ion formé"
+  ],
+  "prerequisites": [
+    "CHI.ATOME_PH"
+  ],
+  "syllabusRefs": [
+    "CL2.PC.CHI.1"
+  ],
+  "sources": [
+    "seconde-sujetexa-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Édéa, l'usine d'aluminium transforme l'alumine en métal grâce à l'électricité des barrages de la Sanaga. Dans l'alumine, l'aluminium n'est pas sous forme d'atomes mais d'**ions** Al³⁺. Et dans le sel de cuisine que l'on achète au marché, on trouve des ions Na⁺ et Cl⁻.\n\nPourquoi l'aluminium donne-t-il Al³⁺ et le chlore Cl⁻ ? Pour répondre, il faut regarder à l'intérieur de l'atome : son noyau et ses électrons."
+    },
+    {
+      "type": "explain",
+      "title": "Le noyau et le nuage électronique",
+      "md": "Un atome est formé :\n\n- d'un **noyau** très petit, qui contient des **protons** (charge +e) et des **neutrons** (charge nulle) ; protons et neutrons s'appellent des **nucléons** ;\n- d'**électrons** (charge −e) qui se déplacent autour du noyau.\n\nLa charge élémentaire vaut e = 1,6 × 10⁻¹⁹ C. Un atome contient autant d'électrons que de protons : il est **électriquement neutre**.\n\nLa masse d'un proton est voisine de celle d'un neutron, environ 1,67 × 10⁻²⁷ kg, alors que l'électron est environ 1 800 fois plus léger. Presque toute la masse de l'atome est donc dans son noyau.",
+      "simpler": "Le noyau, c'est le cœur lourd et positif de l'atome ; les électrons, légers et négatifs, tournent autour. Autant de + que de − : l'atome est neutre.",
+      "more": "Le noyau est environ 100 000 fois plus petit que l'atome. Si un atome avait la taille d'un stade, le noyau aurait la taille d'une petite bille au centre : l'atome est surtout fait de vide."
+    },
+    {
+      "type": "hotspots",
+      "title": "Modèle de l'atome",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#f8fafc\"/><circle cx=\"200\" cy=\"150\" r=\"120\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><circle cx=\"200\" cy=\"150\" r=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><g stroke=\"#334155\"><circle cx=\"190\" cy=\"142\" r=\"11\" fill=\"#ef4444\"/><circle cx=\"210\" cy=\"142\" r=\"11\" fill=\"#9ca3af\"/><circle cx=\"190\" cy=\"160\" r=\"11\" fill=\"#9ca3af\"/><circle cx=\"210\" cy=\"160\" r=\"11\" fill=\"#ef4444\"/><circle cx=\"200\" cy=\"151\" r=\"11\" fill=\"#ef4444\"/></g><g fill=\"#2563eb\"><circle cx=\"270\" cy=\"150\" r=\"8\"/><circle cx=\"130\" cy=\"150\" r=\"8\"/><circle cx=\"200\" cy=\"30\" r=\"8\"/><circle cx=\"315\" cy=\"190\" r=\"8\"/><circle cx=\"96\" cy=\"210\" r=\"8\"/></g></svg>",
+      "alt": "Atome schématisé : noyau central avec protons et neutrons, électrons sur deux couches circulaires.",
+      "points": [
+        {
+          "x": 47.5,
+          "y": 47.3,
+          "label": "Proton",
+          "md": "Particule du noyau de charge **+e**. Leur nombre Z (numéro atomique) définit l'élément chimique."
+        },
+        {
+          "x": 52.5,
+          "y": 47.3,
+          "label": "Neutron",
+          "md": "Particule du noyau **sans charge**. Deux isotopes ont le même Z mais un nombre de neutrons différent."
+        },
+        {
+          "x": 50,
+          "y": 50.3,
+          "label": "Noyau",
+          "md": "Contient presque toute la masse de l'atome dans un volume minuscule (environ 100 000 fois plus petit que l'atome)."
+        },
+        {
+          "x": 67.5,
+          "y": 50,
+          "label": "Électron",
+          "md": "Charge **−e**, masse très faible. Un atome neutre a autant d'électrons que de protons ; un ion en a gagné ou perdu."
+        },
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Couche externe",
+          "md": "Les électrons de la dernière couche (électrons de valence) déterminent les propriétés chimiques et la charge des ions."
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Numéro atomique et nombre de masse",
+      "md": "Un noyau est noté ᴬ_Z X où X est le symbole de l'élément.\n\n- **Z**, le **numéro atomique**, est le nombre de protons ;\n- **A**, le **nombre de masse**, est le nombre de nucléons (protons + neutrons) ;\n- le nombre de neutrons est **N = A − Z**.\n\nC'est Z qui caractérise l'élément chimique : tous les atomes de chlore ont Z = 17."
+    },
+    {
+      "type": "example",
+      "title": "Composition de l'atome de sodium",
+      "statement": "Donne la composition de l'atome ²³₁₁Na et une valeur approchée de sa masse.",
+      "steps": [
+        "Z = 11 : 11 protons.",
+        "N = A − Z = 23 − 11 = 12 neutrons.",
+        "Atome neutre : 11 électrons.",
+        "Masse ≈ A × 1,67 × 10⁻²⁷ kg = 23 × 1,67 × 10⁻²⁷ ≈ 3,84 × 10⁻²⁶ kg (on néglige les électrons)."
+      ],
+      "result": "11 protons, 12 neutrons, 11 électrons ; masse ≈ 3,84 × 10⁻²⁶ kg."
+    },
+    {
+      "type": "definition",
+      "term": "Isotopes",
+      "md": "Des **isotopes** sont des atomes de même numéro atomique Z mais de nombres de masse A différents : ils ont le même nombre de protons mais pas le même nombre de neutrons. Exemples : ³⁵₁₇Cl et ³⁷₁₇Cl ; ¹²₆C et ¹⁴₆C."
+    },
+    {
+      "type": "explain",
+      "title": "La répartition électronique",
+      "md": "Les électrons se répartissent sur des **couches** notées K, L, M… à partir du noyau. Pour les 18 premiers éléments :\n\n- la couche K contient au plus **2** électrons ;\n- la couche L contient au plus **8** électrons ;\n- la couche M contient au plus **8** électrons (pour Z ≤ 18).\n\nOn remplit K, puis L, puis M. La dernière couche occupée est la **couche externe** ; ses électrons sont les **électrons de valence**. Exemple : le sodium (Z = 11) s'écrit K² L⁸ M¹.",
+      "simpler": "On range les électrons comme des passagers dans les rangées d'un car : on remplit la première rangée (2 places), puis la deuxième (8 places), puis la troisième.",
+      "more": "Les atomes qui ont le même nombre d'électrons externes appartiennent à la même colonne de la classification périodique et ont des propriétés chimiques voisines : c'est le cas de Li, Na et K, qui ont tous 1 électron externe."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'><circle cx='120' cy='100' r='14' fill='#d97706'/><text x='111' y='104' font-size='10' fill='#ffffff'>11+</text><circle cx='120' cy='100' r='35' fill='none' stroke='#475569'/><circle cx='120' cy='100' r='60' fill='none' stroke='#475569'/><circle cx='120' cy='100' r='85' fill='none' stroke='#475569'/><circle cx='120' cy='65' r='4' fill='#047857'/><circle cx='120' cy='135' r='4' fill='#047857'/><circle cx='120' cy='40' r='4' fill='#047857'/><circle cx='120' cy='160' r='4' fill='#047857'/><circle cx='60' cy='100' r='4' fill='#047857'/><circle cx='180' cy='100' r='4' fill='#047857'/><circle cx='78' cy='58' r='4' fill='#047857'/><circle cx='162' cy='142' r='4' fill='#047857'/><circle cx='162' cy='58' r='4' fill='#047857'/><circle cx='78' cy='142' r='4' fill='#047857'/><circle cx='205' cy='100' r='4' fill='#b91c1c'/><text x='150' y='80' font-size='10' fill='#0f172a'>K</text><text x='170' y='60' font-size='10' fill='#0f172a'>L</text><text x='190' y='35' font-size='10' fill='#0f172a'>M</text></svg>",
+      "alt": "Schéma de l'atome de sodium : un noyau orange marqué 11+ au centre, entouré de trois cercles K, L et M. La couche K porte 2 électrons verts, la couche L 8 électrons verts, la couche M un seul électron rouge.",
+      "caption": "Modèle simplifié de l'atome de sodium : K² L⁸ M¹. L'électron rouge, seul sur la couche externe, est facilement perdu."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Règles du duet et de l'octet",
+      "md": "Les gaz nobles (hélium, néon, argon) sont très stables : leur couche externe porte 2 électrons (duet, pour He) ou 8 électrons (octet). Les autres atomes tendent à **gagner ou perdre des électrons** pour acquérir la structure du gaz noble le plus proche.\n\n- Un atome qui **perd** n électrons devient un **cation** de charge +n.\n- Un atome qui **gagne** n électrons devient un **anion** de charge −n.\n\nLe noyau ne change pas : Z reste le même."
+    },
+    {
+      "type": "method",
+      "title": "Prévoir l'ion formé par un atome",
+      "steps": [
+        "Écris la répartition électronique de l'atome à partir de Z.",
+        "Compte les électrons de la couche externe.",
+        "S'il y en a 1, 2 ou 3, l'atome les perd : cation +1, +2 ou +3.",
+        "S'il y en a 5, 6 ou 7, l'atome gagne 3, 2 ou 1 électrons : anion −3, −2 ou −1.",
+        "Vérifie que l'ion a la structure du gaz noble le plus proche."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Les ions du sel de cuisine et de l'alumine",
+      "statement": "Prévois les ions formés par le sodium (Z = 11), le chlore (Z = 17) et l'aluminium (Z = 13).",
+      "steps": [
+        "Na : K² L⁸ M¹, 1 électron externe : il le perd, ion Na⁺ (K² L⁸, comme le néon).",
+        "Cl : K² L⁸ M⁷, 7 électrons externes : il en gagne 1, ion Cl⁻ (K² L⁸ M⁸, comme l'argon).",
+        "Al : K² L⁸ M³, 3 électrons externes : il les perd, ion Al³⁺ (K² L⁸)."
+      ],
+      "result": "Na⁺, Cl⁻ et Al³⁺. Le sel de cuisine NaCl est neutre : une charge + pour une charge −."
+    },
+    {
+      "type": "example",
+      "title": "Électrons d'un ion",
+      "statement": "Combien d'électrons possède l'ion oxyde O²⁻ (Z = 8) ? Écris sa répartition électronique.",
+      "steps": [
+        "L'atome O possède 8 électrons : K² L⁶.",
+        "La charge −2 signifie qu'il a gagné 2 électrons : 8 + 2 = 10 électrons.",
+        "Répartition de l'ion : K² L⁸ (structure du néon)."
+      ],
+      "result": "O²⁻ possède 10 électrons : K² L⁸.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelles particules trouve-t-on dans le noyau d'un atome ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Des protons et des électrons",
+            "whyWrong": "Les électrons sont autour du noyau, pas dedans."
+          },
+          {
+            "id": "b",
+            "label": "Des protons et des neutrons"
+          },
+          {
+            "id": "c",
+            "label": "Seulement des neutrons",
+            "whyWrong": "Le noyau est chargé positivement : il contient des protons."
+          }
+        ],
+        "answer": "b",
+        "hint": "On les appelle les nucléons.",
+        "steps": [
+          "Le noyau contient les nucléons : protons et neutrons.",
+          "Les électrons forment le nuage électronique autour du noyau."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : deux isotopes ont le même nombre de neutrons.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compare ³⁵₁₇Cl et ³⁷₁₇Cl.",
+        "steps": [
+          "Des isotopes ont le même Z (même nombre de protons) mais des A différents.",
+          "³⁵Cl a 18 neutrons et ³⁷Cl en a 20 : le nombre de neutrons diffère."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien de neutrons contient le noyau de fer ⁵⁶₂₆Fe ?",
+        "answer": "30",
+        "hint": "N = A − Z.",
+        "steps": [
+          "N = 56 − 26 = 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Répartition électronique du silicium (Z = 14) : K[1] L[2] M[3].",
+        "answer": "[\"2\",\"8\",\"4\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "8"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "4"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Remplis K (2 max), puis L (8 max), puis M avec ce qui reste.",
+        "steps": [
+          "14 électrons : 2 sur K, 8 sur L.",
+          "Il reste 14 − 10 = 4 électrons sur M.",
+          "K² L⁸ M⁴."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« L'ion Na⁺ a gagné un électron, puisqu'il porte un signe +. »",
+      "why": "Un électron est négatif. Perdre une charge négative rend l'ensemble positif : Na⁺ a perdu un électron.",
+      "right": "Cation (+) : électrons perdus. Anion (−) : électrons gagnés."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« En devenant Cl⁻, l'atome de chlore change de numéro atomique : Z = 18. »",
+      "why": "Seuls les électrons changent quand un ion se forme. Le noyau, donc Z, reste le même ; Z = 18 serait l'argon.",
+      "right": "Cl⁻ a toujours Z = 17 protons, mais 18 électrons."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quel ion forme l'atome de magnésium (Z = 12) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Mg⁺",
+            "whyWrong": "Le magnésium a 2 électrons externes, pas 1."
+          },
+          {
+            "id": "b",
+            "label": "Mg²⁺"
+          },
+          {
+            "id": "c",
+            "label": "Mg²⁻",
+            "whyWrong": "Il est plus simple de perdre 2 électrons que d'en gagner 6 : le magnésium donne un cation."
+          }
+        ],
+        "answer": "b",
+        "hint": "Écris K, L, M pour 12 électrons.",
+        "steps": [
+          "Mg : K² L⁸ M².",
+          "Il perd ses 2 électrons externes : Mg²⁺, de structure K² L⁸ (néon)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien d'électrons possède l'ion sulfure S²⁻ (Z = 16) ?",
+        "answer": "18",
+        "hint": "L'atome a Z électrons ; la charge −2 indique 2 électrons gagnés.",
+        "steps": [
+          "Atome S : 16 électrons (K² L⁸ M⁶).",
+          "S²⁻ : 16 + 2 = 18 électrons (K² L⁸ M⁸, structure de l'argon)."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Atome : noyau (Z protons et A − Z neutrons) entouré de Z électrons ; il est neutre.",
+        "e = 1,6 × 10⁻¹⁹ C ; masse d'un nucléon ≈ 1,67 × 10⁻²⁷ kg ; masse de l'atome ≈ A × 1,67 × 10⁻²⁷ kg.",
+        "Isotopes : même Z, A différents (nombres de neutrons différents).",
+        "Couches K (2 max), L (8 max), M (8 max pour Z ≤ 18), remplies dans l'ordre.",
+        "Règles du duet et de l'octet : l'atome gagne ou perd des électrons pour ressembler au gaz noble le plus proche.",
+        "Cation : électrons perdus ; anion : électrons gagnés ; Z ne change jamais."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Que représente Z ?",
+          "back": "Le numéro atomique : le nombre de protons."
+        },
+        {
+          "front": "Que représente A ?",
+          "back": "Le nombre de masse : le nombre de nucléons (protons + neutrons)."
+        },
+        {
+          "front": "Nombre de neutrons",
+          "back": "N = A − Z"
+        },
+        {
+          "front": "Isotopes",
+          "back": "Atomes de même Z mais de A différents."
+        },
+        {
+          "front": "Capacité des couches K, L, M (Z ≤ 18)",
+          "back": "K : 2 ; L : 8 ; M : 8."
+        },
+        {
+          "front": "Règle de l'octet",
+          "back": "Un atome tend à avoir 8 électrons sur sa couche externe, comme le gaz noble le plus proche."
+        },
+        {
+          "front": "Charge élémentaire",
+          "back": "e = 1,6 × 10⁻¹⁹ C"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Combien de protons contient le noyau d'aluminium ²⁷₁₃Al ?",
+          "answer": "13",
+          "hint": "Le nombre de protons est le nombre écrit en bas.",
+          "steps": [
+            "Z = 13 : 13 protons."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque atome à l'ion qu'il forme.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Sodium (Z = 11)"
+              },
+              {
+                "id": "2",
+                "label": "Chlore (Z = 17)"
+              },
+              {
+                "id": "3",
+                "label": "Oxygène (Z = 8)"
+              },
+              {
+                "id": "4",
+                "label": "Aluminium (Z = 13)"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Al³⁺"
+              },
+              {
+                "id": "b",
+                "label": "O²⁻"
+              },
+              {
+                "id": "c",
+                "label": "Na⁺"
+              },
+              {
+                "id": "d",
+                "label": "Cl⁻"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"c\",\"2\":\"d\",\"3\":\"b\",\"4\":\"a\"}",
+          "hint": "Compte les électrons externes de chaque atome.",
+          "steps": [
+            "Na : M¹ → Na⁺.",
+            "Cl : M⁷ → Cl⁻.",
+            "O : L⁶ → O²⁻.",
+            "Al : M³ → Al³⁺."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les couples d'isotopes.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "¹²₆C et ¹⁴₆C"
+            },
+            {
+              "id": "b",
+              "label": "¹⁴₆C et ¹⁴₇N",
+              "whyWrong": "Z différents (6 et 7) : ce sont deux éléments différents."
+            },
+            {
+              "id": "c",
+              "label": "³⁵₁₇Cl et ³⁷₁₇Cl"
+            },
+            {
+              "id": "d",
+              "label": "⁴⁰₁₈Ar et ⁴⁰₂₀Ca",
+              "whyWrong": "Même A mais Z différents : éléments différents."
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Des isotopes ont le même Z.",
+          "steps": [
+            "a : Z = 6 pour les deux, A différents : isotopes.",
+            "c : Z = 17 pour les deux, A différents : isotopes.",
+            "b et d : Z différents."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "La charge du noyau d'oxygène (Z = 8) s'écrit q × 10⁻¹⁹ C. Donne q.",
+          "answer": "12.8",
+          "tolerance": 0.001,
+          "hint": "Charge du noyau = Z × e, avec e = 1,6 × 10⁻¹⁹ C.",
+          "steps": [
+            "8 × 1,6 × 10⁻¹⁹ = 12,8 × 10⁻¹⁹ C (soit 1,28 × 10⁻¹⁸ C).",
+            "q = 12,8."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "En négligeant les électrons, la masse d'un atome ²⁷Al s'écrit m × 10⁻²⁷ kg. Donne m (masse d'un nucléon : 1,67 × 10⁻²⁷ kg).",
+          "answer": "45.09",
+          "tolerance": 0.005,
+          "hint": "Masse ≈ A × masse d'un nucléon.",
+          "steps": [
+            "27 nucléons × 1,67 × 10⁻²⁷ kg.",
+            "27 × 1,67 = 45,09.",
+            "m ≈ 45,09, soit environ 4,5 × 10⁻²⁶ kg."
+          ]
+        }
+      ]
+    }
+  ]
+}

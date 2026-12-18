@@ -1,0 +1,403 @@
+{
+  "slug": "bac-pc-radioactivite",
+  "locale": "fr",
+  "topicCode": "PHY.NUCLEAIRE",
+  "title": "Radioactivité et décroissance",
+  "subject": "PHY",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Physique nucléaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Écrire les équations de désintégration α, β⁻, β⁺ et γ",
+    "Utiliser la loi de décroissance radioactive et la demi-vie",
+    "Calculer une activité et dater un échantillon"
+  ],
+  "competences": [
+    "Exploiter la loi de décroissance pour une datation ou un usage médical"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.T.NUCLEAIRE"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À l'Hôpital Général de Yaoundé, la médecine nucléaire emploie des noyaux radioactifs pour examiner des organes. Ces noyaux se transforment spontanément et leur nombre diminue de moitié à intervalles réguliers. **Combien de temps le produit reste-t-il actif ?**"
+    },
+    {
+      "type": "explain",
+      "title": "Le noyau et ses isotopes",
+      "md": "Un noyau ᴬ_Z X contient **Z protons** et **A − Z neutrons** ; A est le nombre de nucléons.\n\nDes **isotopes** ont le même Z mais des A différents (carbone 12 et carbone 14).",
+      "simpler": "Z dit quel élément c'est ; A dit combien il y a de particules dans le noyau."
+    },
+    {
+      "type": "definition",
+      "term": "Radioactivité",
+      "md": "Désintégration **spontanée et aléatoire** d'un noyau instable, qui donne un noyau fils en émettant des particules et/ou un rayonnement. Elle ne dépend ni de la température, ni de la pression, ni de la forme chimique."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Lois de conservation (Soddy)",
+      "md": "Dans toute désintégration, on conserve :\n\n- le **nombre de nucléons A** ;\n- le **nombre de charge Z**."
+    },
+    {
+      "type": "explain",
+      "title": "Les types de désintégration",
+      "md": "- **α** : émission d'un noyau d'hélium ⁴₂He ; A diminue de 4, Z de 2.\n- **β⁻** : émission d'un électron ⁰₋₁e et d'un antineutrino ; A constant, Z augmente de 1 (un neutron devient proton).\n- **β⁺** : émission d'un positon ⁰₊₁e et d'un neutrino ; A constant, Z diminue de 1.\n- **γ** : un noyau excité émet un photon ; A et Z inchangés.",
+      "simpler": "Alpha : le noyau perd un petit bloc. Bêta : un neutron et un proton échangent leur rôle. Gamma : le noyau se calme en émettant de la lumière très énergétique."
+    },
+    {
+      "type": "formula",
+      "label": "Loi de décroissance",
+      "expr": "N(t) = N₀ e^(−λt)",
+      "md": "N₀ : noyaux à t = 0 ; λ : constante radioactive en s⁻¹. Elle vient de dN/dt = −λN."
+    },
+    {
+      "type": "formula",
+      "label": "Demi-vie et constante de temps",
+      "expr": "t½ = ln 2 / λ ; τ = 1/λ",
+      "md": "Après n demi-vies, il reste N₀/2ⁿ noyaux."
+    },
+    {
+      "type": "formula",
+      "label": "Activité",
+      "expr": "A(t) = −dN/dt = λ N(t) = A₀ e^(−λt)",
+      "md": "En becquerels : 1 Bq = 1 désintégration par seconde."
+    },
+    {
+      "type": "method",
+      "title": "Dater avec le carbone 14",
+      "steps": [
+        "Admettre que l'organisme vivant a le même rapport en carbone 14 que l'atmosphère (activité A₀).",
+        "À la mort, les échanges cessent et l'activité décroît.",
+        "Mesurer l'activité A d'un échantillon de même masse de carbone.",
+        "Écrire A = A₀ e^(−λt) avec λ = ln 2 / t½.",
+        "Résoudre : t = (t½ / ln 2) × ln(A₀/A)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Équations de désintégration",
+      "statement": "Le radium ²²⁶₈₈Ra est émetteur α et le carbone ¹⁴₆C émetteur β⁻. Écris les deux équations.",
+      "steps": [
+        "α : A = 226 − 4 = 222, Z = 88 − 2 = 86 : radon.",
+        "β⁻ : A = 14, Z = 6 + 1 = 7 : azote."
+      ],
+      "result": "²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He ; ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄."
+    },
+    {
+      "type": "example",
+      "title": "Iode 131 à l'hôpital",
+      "statement": "L'iode 131 a une demi-vie de 8,0 jours. Une source a une activité de 640 MBq. Quelle est son activité 24 jours plus tard ?",
+      "steps": [
+        "24 j = 3 demi-vies.",
+        "A = 640 / 2³ = 80 MBq."
+      ],
+      "result": "A = 80 MBq."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une désintégration α fait varier (A ; Z) de :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "(−4 ; −2)"
+          },
+          {
+            "id": "b",
+            "label": "(0 ; +1)",
+            "whyWrong": "C'est β⁻."
+          },
+          {
+            "id": "c",
+            "label": "(0 ; 0)",
+            "whyWrong": "C'est γ."
+          }
+        ],
+        "answer": "a",
+        "hint": "Un noyau d'hélium part.",
+        "steps": [
+          "⁴₂He emporte 4 nucléons dont 2 protons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien de neutrons dans ¹⁴₆C ?",
+        "answer": "8",
+        "hint": "A − Z.",
+        "steps": [
+          "14 − 6 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Quelle fraction des noyaux reste après 4 demi-vies ? (valeur décimale)",
+        "answer": "0.0625",
+        "hint": "(1/2)ⁿ.",
+        "steps": [
+          "1/16 = 0,0625."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "t½ = 8,0 jours. Calcule λ en jour⁻¹.",
+        "tolerance": 0.02,
+        "answer": "0.0866",
+        "hint": "λ = ln 2 / t½.",
+        "steps": [
+          "0,693 / 8 = 0,0866 j⁻¹."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un bois ancien a une activité égale à 25 % de celle d'un bois vivant. t½(C14) = 5730 ans. Âge en années ?",
+        "answer": "11460",
+        "hint": "25 % = 1/4.",
+        "steps": [
+          "Deux demi-vies : 2 × 5730 = 11 460 ans."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : chauffer un échantillon accélère sa désintégration.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Phénomène nucléaire.",
+        "steps": [
+          "La radioactivité est indépendante de la température."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser qu'après deux demi-vies il ne reste plus rien",
+      "why": "Chaque demi-vie divise par 2 ce qui reste, pas la quantité initiale.",
+      "right": "Après deux demi-vies il reste N₀/4."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser t½ en années et λ en s⁻¹ dans le même calcul",
+      "why": "Les unités ne se compensent pas.",
+      "right": "Mettre λ et t dans des unités inverses ; pour une activité en Bq, λ en s⁻¹."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi on ne peut pas dire quand un noyau précis va se désintégrer, mais on sait prévoir un échantillon.",
+      "model": "Chaque noyau a, à chaque instant, la même probabilité de se désintégrer, quel que soit son âge : on ne peut pas prévoir lequel. Mais avec un très grand nombre de noyaux, la proportion qui se désintègre par unité de temps est stable, ce qui donne la loi exponentielle et la demi-vie.",
+      "checklist": [
+        "Aléatoire pour un noyau",
+        "Même probabilité λ par unité de temps",
+        "Statistique sur un grand nombre",
+        "Loi exponentielle"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Source de cobalt 60",
+      "situation": "Une source de ⁶⁰₂₇Co (β⁻, t½ = 5,27 ans) a une activité A₀ = 4,0 × 10¹³ Bq.",
+      "tasks": [
+        {
+          "prompt": "Écrire l'équation de désintégration (le noyau fils est le nickel).",
+          "points": 2,
+          "hint": "Z augmente de 1.",
+          "answer": "⁶⁰₂₇Co → ⁶⁰₂₈Ni + ⁰₋₁e + ν̄."
+        },
+        {
+          "prompt": "Calculer λ en s⁻¹ (1 an = 3,156 × 10⁷ s).",
+          "points": 2,
+          "hint": "λ = ln 2 / t½.",
+          "answer": "λ = 0,693 / (5,27 × 3,156 × 10⁷) ≈ 4,17 × 10⁻⁹ s⁻¹."
+        },
+        {
+          "prompt": "En combien de temps l'activité tombe-t-elle à 5,0 × 10¹² Bq ?",
+          "points": 2,
+          "hint": "Compare à A₀.",
+          "answer": "A₀/8 : 3 demi-vies, soit 15,8 ans."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A et Z se conservent.",
+        "α : (−4 ; −2). β⁻ : Z + 1. β⁺ : Z − 1. γ : rien ne change.",
+        "N = N₀ e^(−λt).",
+        "t½ = ln 2 / λ ; τ = 1/λ.",
+        "Activité A = λN, en becquerels.",
+        "Après n demi-vies : N₀/2ⁿ."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Loi de décroissance",
+          "back": "N(t) = N₀ e^(−λt)"
+        },
+        {
+          "front": "Demi-vie",
+          "back": "t½ = ln 2 / λ"
+        },
+        {
+          "front": "Activité",
+          "back": "A = λN (Bq)"
+        },
+        {
+          "front": "Désintégration β⁻",
+          "back": "A constant, Z + 1, émission d'un électron"
+        },
+        {
+          "front": "Isotopes",
+          "back": "même Z, A différents"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Z du noyau fils après la désintégration α de ²³⁸₉₂U ?",
+          "answer": "90",
+          "hint": "Z − 2.",
+          "steps": [
+            "92 − 2 = 90 (thorium)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "³²₁₅P est β⁻. Le noyau fils est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "³²₁₆S"
+            },
+            {
+              "id": "b",
+              "label": "³²₁₄Si",
+              "whyWrong": "Ce serait β⁺."
+            },
+            {
+              "id": "c",
+              "label": "²⁸₁₃Al",
+              "whyWrong": "Ce serait α."
+            }
+          ],
+          "answer": "a",
+          "hint": "Z augmente de 1.",
+          "steps": [
+            "A = 32, Z = 16."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "N₀ = 8 × 10⁶ noyaux, t½ = 2 h. Combien en reste-t-il après 6 h ?",
+          "answer": "1000000",
+          "hint": "Trois demi-vies.",
+          "steps": [
+            "8 × 10⁶ / 8 = 10⁶."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "λ = 2,0 × 10⁻³ s⁻¹ et N = 5,0 × 10⁶. Activité en Bq ?",
+          "answer": "10000",
+          "hint": "A = λN.",
+          "steps": [
+            "2 × 10⁻³ × 5 × 10⁶ = 10⁴ Bq."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : l'émission γ change le numéro atomique.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Photon : ni masse ni charge.",
+          "steps": [
+            "A et Z restent inchangés."
+          ]
+        }
+      ]
+    }
+  ]
+}

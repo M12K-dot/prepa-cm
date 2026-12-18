@@ -1,0 +1,380 @@
+{
+  "slug": "concours-sci-neurone-muscle-hormones",
+  "locale": "fr",
+  "topicCode": "CS.SVT.NERF_HORMONES",
+  "title": "Neurone, muscle et hormones : influx nerveux, contraction et glycémie",
+  "subject": "SVT",
+  "exams": [
+    "FMSB",
+    "ENS_SCIENCES",
+    "COLTECH"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Physiologie : communication",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Décrire un neurone et la propagation de l'influx",
+    "Expliquer la synapse",
+    "Décrire la contraction du muscle",
+    "Expliquer la régulation de la glycémie"
+  ],
+  "competences": [
+    "Répondre aux QCM de physiologie nerveuse, musculaire et hormonale"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.SVT.PHYSIO"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Quand tu retires la main d'une casserole chaude, ton cerveau n'a pas le temps de réfléchir : un **influx nerveux** a déjà couru jusqu'au muscle. Plus lentement, des **hormones** réglent par exemple ton taux de sucre dans le sang."
+    },
+    {
+      "type": "explain",
+      "title": "Le neurone et l'influx nerveux",
+      "md": "Un neurone comprend un **corps cellulaire**, des **dendrites** (qui reçoivent) et un **axone** (qui conduit), parfois entouré d'une **gaine de myéline**. Au repos, l'intérieur de la fibre est négatif : **potentiel de repos ≈ −70 mV**. Un stimulus suffisant déclenche un **potentiel d'action** d'environ +30 mV, de durée très brève (1 à 2 ms). Le potentiel d'action obéit à la **loi du tout-ou-rien** et se propage sans diminuer.",
+      "simpler": "Au repos : −70 mV. Quand le neurone s'active : le potentiel monte vers +30 mV, puis redescend."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Vitesse de conduction",
+      "md": "- Fibre **non myélinisée** : environ 1 à 2 m/s.\n- Fibre **myélinisée** : jusqu'à 100 m/s (conduction saltatoire entre les nœuds de Ranvier).\n- Vitesse : **v = d / t**."
+    },
+    {
+      "type": "explain",
+      "title": "La synapse et le muscle",
+      "md": "À la **synapse**, l'influx déclenche la libération d'un **neurotransmetteur** (par exemple l'acétylcholine) qui se fixe sur la cellule suivante. À la **plaque motrice**, l'acétylcholine déclenche la contraction du muscle. La contraction résulte du glissement des filaments d'**actine** et de **myosine**, avec des ions Ca²⁺ et de l'**ATP**. Sans ATP, le muscle reste contracté (rigidité cadavérique).",
+      "more": "Le curare bloque les récepteurs de l'acétylcholine : paralysie musculaire."
+    },
+    {
+      "type": "explain",
+      "title": "La régulation de la glycémie",
+      "md": "La **glycémie** normale est d'environ **1 g/L** de sang à jeun. Après un repas, la glycémie monte : le pancréas sécrète l'**insuline**, qui la fait baisser (stockage du glucose dans le foie sous forme de glycogène). Quand la glycémie diminue, le pancréas sécrète le **glucagon**, qui la fait remonter. Chez le diabétique, l'insuline est absente ou inefficace : la glycémie reste élevée.",
+      "more": "Une hormone est un messager chimique transporté par le sang et agissant sur des cellules cibles."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une vitesse de conduction",
+      "steps": [
+        "Mesurer la distance entre deux points d'enregistrement.",
+        "Mesurer le décalage de temps entre les deux potentiels d'action.",
+        "v = d/t (convertir en m et en s)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Vitesse de l'influx",
+      "statement": "Deux électrodes sont distantes de 0,5 m ; le décalage est de 5 ms.",
+      "steps": [
+        "5 ms = 0,005 s.",
+        "v = 0,5/0,005 = 100."
+      ],
+      "result": "v = 100 m/s : fibre myélinisée rapide."
+    },
+    {
+      "type": "example",
+      "title": "Amplitude du potentiel d'action",
+      "statement": "Le potentiel passe de −70 mV à +30 mV.",
+      "steps": [
+        "Amplitude = 30 − (−70)."
+      ],
+      "result": "100 mV."
+    },
+    {
+      "type": "example",
+      "title": "Diabète",
+      "statement": "Un patient a une glycémie de 2,2 g/L à jeun.",
+      "steps": [
+        "La valeur normale est d'environ 1 g/L.",
+        "L'insuline est absente ou inefficace."
+      ],
+      "result": "Hyperglycémie : signe de diabète à confirmer par le médecin."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'hormone qui fait baisser la glycémie est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "l'insuline"
+          },
+          {
+            "id": "b",
+            "label": "le glucagon",
+            "whyWrong": "Le glucagon fait monter la glycémie."
+          }
+        ],
+        "answer": "a",
+        "hint": "Pancréas.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Potentiel de repos d'un neurone (mV) :",
+        "answer": "-70",
+        "tolerance": 0,
+        "hint": "Valeur classique.",
+        "steps": [
+          "−70 mV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Vitesse (m/s) : 0,5 m parcourus en 5 ms.",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "0,5/0,005.",
+        "steps": [
+          "100 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Amplitude (mV) d'un potentiel d'action de −70 mV à +30 mV :",
+        "answer": "100",
+        "tolerance": 0,
+        "hint": "30 + 70.",
+        "steps": [
+          "100 mV."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Temps (ms) pour qu'un influx parcoure 1,2 m à 60 m/s :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "1,2/60 = 0,02 s.",
+        "steps": [
+          "20 ms."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Distance (m) parcourue en 10 ms à 80 m/s :",
+        "answer": "0.8",
+        "tolerance": 0.01,
+        "hint": "80 × 0,01.",
+        "steps": [
+          "0,8 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un influx de 1 m/s met combien de secondes pour atteindre une cible à 1,5 m ?",
+        "answer": "1.5",
+        "tolerance": 0.01,
+        "hint": "t = d/v.",
+        "steps": [
+          "1,5 s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Penser que le potentiel d'action est plus grand quand le stimulus est plus fort.",
+      "why": "Le potentiel d'action obéit à la loi du tout-ou-rien : au-dessus du seuil, son amplitude est la même. Un stimulus plus fort augmente seulement la fréquence des potentiels.",
+      "right": "Intensité du stimulus codée par la fréquence, pas par l'amplitude."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment l'influx passe d'un neurone à l'autre.",
+      "model": "L'influx arrive à la terminaison de l'axone et déclenche la libération d'un neurotransmetteur dans la fente synaptique. Ce neurotransmetteur se fixe sur les récepteurs du neurone suivant et y provoque un nouveau potentiel d'action. La synapse est à sens unique.",
+      "checklist": [
+        "Cite le neurotransmetteur",
+        "Parle de la fente synaptique",
+        "Dis que le sens est unique"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un enregistrement nerveux",
+      "situation": "On enregistre un nerf avec deux électrodes distantes de 0,6 m. Le potentiel d'action met 6 ms à passer de la première à la seconde.",
+      "tasks": [
+        {
+          "prompt": "Calcule la vitesse de l'influx.",
+          "points": 3,
+          "hint": "d/t.",
+          "answer": "0,6/0,006 = 100 m/s."
+        },
+        {
+          "prompt": "La fibre est-elle myélinisée ?",
+          "points": 2,
+          "hint": "Compare à 1–2 m/s.",
+          "answer": "Oui : 100 m/s est caractéristique d'une fibre myélinisée."
+        },
+        {
+          "prompt": "Que se passe-t-il pour la glycémie après un repas riche en sucre ?",
+          "points": 2,
+          "hint": "Insuline.",
+          "answer": "Elle monte, puis l'insuline la fait redescendre."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Repos : −70 mV ; potentiel d'action : environ +30 mV.",
+        "Tout-ou-rien ; propagation sans atténuation.",
+        "Myéline : conduction rapide ; v = d/t.",
+        "Synapse : neurotransmetteur à sens unique.",
+        "Insuline : baisse la glycémie ; glucagon : l'augmente."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Potentiel de repos",
+          "back": "≈ −70 mV."
+        },
+        {
+          "front": "Loi du tout-ou-rien",
+          "back": "Amplitude fixe au-dessus du seuil."
+        },
+        {
+          "front": "Gaine de myéline",
+          "back": "Accélère la conduction."
+        },
+        {
+          "front": "Insuline",
+          "back": "Fait baisser la glycémie."
+        },
+        {
+          "front": "Glycémie normale",
+          "back": "≈ 1 g/L."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Amplitude (mV) de −60 à +40 :",
+          "answer": "100",
+          "tolerance": 0,
+          "hint": "40 + 60.",
+          "steps": [
+            "100 mV."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La synapse fonctionne par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un neurotransmetteur"
+            },
+            {
+              "id": "b",
+              "label": "un courant continu",
+              "whyWrong": "La transmission est chimique."
+            }
+          ],
+          "answer": "a",
+          "hint": "Fente synaptique.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Vitesse (m/s) : 2 m en 20 ms.",
+          "answer": "100",
+          "tolerance": 0,
+          "hint": "2/0,02.",
+          "steps": [
+            "100 m/s."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Temps (ms) pour 0,3 m à 30 m/s :",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "0,3/30 = 0,01 s.",
+          "steps": [
+            "10 ms."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une glycémie normale vaut environ (g/L) :",
+          "answer": "1",
+          "tolerance": 0,
+          "hint": "Valeur de référence.",
+          "steps": [
+            "1 g/L."
+          ]
+        }
+      ]
+    }
+  ]
+}

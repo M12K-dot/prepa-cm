@@ -1,0 +1,481 @@
+{
+  "slug": "concours-sci-ph-tampons",
+  "locale": "fr",
+  "topicCode": "CS.CHI.PH_TAMPONS",
+  "title": "pH express : formules approchées, solutions tampons et dosages",
+  "subject": "CHI",
+  "exams": [
+    "FMSB",
+    "ENS_SCIENCES",
+    "ENSTP",
+    "ENSAI",
+    "ENSET"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Solutions aqueuses",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer le pH d'un acide faible ou d'une base faible par une formule approchée et vérifier sa validité",
+    "Calculer le pH d'un mélange tampon, y compris quand il est formé par réaction",
+    "Exploiter un dosage : volume équivalent, demi-équivalence et nature du pH à l'équivalence"
+  ],
+  "competences": [
+    "Choisir la bonne formule selon la nature de la solution (fort, faible, tampon)",
+    "Appliquer la relation de Henderson au tampon sanguin et aux tampons de laboratoire"
+  ],
+  "prerequisites": [
+    "CHI.ACIDE_BASE",
+    "FS.CHI.DOSAGE",
+    "FM.LN"
+  ],
+  "syllabusRefs": [
+    "CONC-SCI.CHI.PH",
+    "CONC-SCI.CHI.TAMPONS_DOSAGES"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le pH du sang d'un patient du CHU de Yaoundé doit rester très proche de 7,4. Une variation de quelques dixièmes peut mettre sa vie en danger. Ce qui maintient le pH sanguin stable, c'est un **système tampon**.\n\nAu BAC, tu as défini le pH et le pKa. Au concours de médecine ou d'ingénieur, on attend des calculs immédiats : pH d'un acide faible sans résoudre d'équation du second degré, pH d'un tampon formé par réaction, lecture d'un dosage. On travaille à 25 °C, où pKe = 14."
+    },
+    {
+      "type": "explain",
+      "title": "Quatre formules, quatre situations",
+      "md": "Pour une concentration apportée C (mol/L) :\n\n- **acide fort** : pH = −log C ;\n- **base forte** : pH = 14 + log C ;\n- **acide faible** de constante pKa : pH ≈ ½ (pKa − log C) ;\n- **base faible** dont l'acide conjugué a pour constante pKa : pH ≈ 7 + ½ (pKa + log C).\n\nLes deux dernières formules supposent que l'acide (ou la base) **réagit peu avec l'eau**. Contrôle rapide : la fraction dissociée [H₃O⁺]/C doit rester inférieure à environ 5 % ; en pratique, il faut aussi que le pH trouvé soit inférieur à pKa − 1 pour un acide faible.",
+      "simpler": "Un acide fort se dissocie complètement : [H₃O⁺] = C. Un acide faible se dissocie peu : son pH est plus élevé que celui d'un acide fort de même concentration.",
+      "more": "Origine de la formule de l'acide faible : Ka = [H₃O⁺][A⁻]/[AH] ≈ [H₃O⁺]²/C car [A⁻] = [H₃O⁺] et [AH] ≈ C. D'où [H₃O⁺] = √(Ka C) et pH = ½(pKa − log C)."
+    },
+    {
+      "type": "lab",
+      "title": "Solution tampon : pH = pKa + log([base]/[acide])",
+      "md": "La relation de Henderson-Hasselbalch. Quand base et acide sont en quantités égales, pH = pKa.",
+      "params": [
+        {
+          "name": "pKa",
+          "label": "pKa",
+          "min": 0,
+          "max": 14,
+          "step": 0.1,
+          "value": 4.75
+        },
+        {
+          "name": "ratio",
+          "label": "[base]/[acide]",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "value": 1
+        }
+      ],
+      "outputs": [
+        {
+          "label": "pH = pKa + log(ratio)",
+          "expr": "pKa+log(ratio)",
+          "digits": 2
+        }
+      ],
+      "caption": "Le tampon résiste le mieux autour de pH = pKa (ratio proche de 1)."
+    },
+    {
+      "type": "formula",
+      "label": "Relation de Henderson (tampon)",
+      "expr": "pH = pKa + log([A⁻] / [AH])",
+      "md": "Dans un même volume, on peut remplacer le rapport des concentrations par le rapport des quantités de matière n(A⁻)/n(AH)."
+    },
+    {
+      "type": "definition",
+      "term": "Solution tampon",
+      "md": "Solution dont le pH varie peu lors d'un ajout modéré d'acide ou de base, ou lors d'une dilution modérée. On l'obtient en mélangeant un acide faible et sa base conjuguée en quantités voisines ; son pH est alors proche du pKa du couple."
+    },
+    {
+      "type": "explain",
+      "title": "Tampons formés par réaction et dosages",
+      "md": "**Tampon par réaction.** Si l'on ajoute une base forte à un acide faible en défaut (n(OH⁻) < n(AH)), la réaction AH + OH⁻ → A⁻ + H₂O est totale. Après réaction, il reste n(AH) − n(OH⁻) d'acide et il s'est formé n(OH⁻) de base : on applique Henderson avec ces quantités.\n\n**Dosage d'un acide faible par une base forte.**\n\n- À l'équivalence : C_a V_a = C_b V_E.\n- À la **demi-équivalence** (V = V_E/2) : n(AH) = n(A⁻), donc **pH = pKa**.\n- À l'équivalence, la solution contient la base faible A⁻ : le pH est **supérieur à 7**.\n- Pour un acide fort dosé par une base forte, le pH à l'équivalence vaut 7.",
+      "simpler": "La demi-équivalence est le moment où la moitié de l'acide a été transformée : autant d'acide que de base, donc pH = pKa."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Pouvoir tampon",
+      "md": "Un tampon est d'autant plus efficace que [A⁻]/[AH] est proche de 1 et que les concentrations sont élevées. On choisit un couple dont le pKa est proche du pH à maintenir (à ± 1 unité)."
+    },
+    {
+      "type": "method",
+      "title": "Calculer un pH en QCM",
+      "steps": [
+        "Fais l'inventaire : acide ou base, fort ou faible, ou mélange d'un couple ?",
+        "S'il y a une réaction (acide + base), fais le bilan en moles avant tout calcul de pH.",
+        "Choisis la formule : fort, faible ou Henderson.",
+        "Vérifie la cohérence : un acide donne pH < 7, une base pH > 7, un tampon pH ≈ pKa ± 1."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Le vinaigre dilué",
+      "statement": "Calcule le pH d'une solution d'acide éthanoïque à 0,10 mol/L (pKa = 4,8).",
+      "steps": [
+        "Acide faible : pH ≈ ½ (pKa − log C) = ½ (4,8 + 1).",
+        "pH ≈ 2,9.",
+        "Validité : [H₃O⁺] = 10⁻²·⁹ ≈ 1,3 × 10⁻³ mol/L, soit 1,3 % de C : l'approximation est justifiée."
+      ],
+      "result": "pH ≈ 2,9 (alors qu'un acide fort à 0,10 mol/L aurait pH = 1)."
+    },
+    {
+      "type": "example",
+      "title": "Le tampon du sang",
+      "statement": "Le sang est tamponné par le couple H₂CO₃ / HCO₃⁻, de pKa = 6,1 à 37 °C. Calcule le rapport [HCO₃⁻]/[H₂CO₃] pour un pH de 7,4.",
+      "steps": [
+        "Henderson : 7,4 = 6,1 + log([HCO₃⁻]/[H₂CO₃]).",
+        "log(rapport) = 1,3.",
+        "Rapport = 10¹·³ ≈ 20."
+      ],
+      "result": "Il y a environ 20 fois plus d'ions hydrogénocarbonate que d'acide carbonique."
+    },
+    {
+      "type": "example",
+      "title": "Un tampon fabriqué par réaction",
+      "statement": "On ajoute 0,005 mol de soude à 0,020 mol d'acide éthanoïque (pKa = 4,8), dans un volume total quelconque. Calcule le pH (log 3 ≈ 0,48).",
+      "steps": [
+        "Réaction totale : CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.",
+        "Il reste 0,020 − 0,005 = 0,015 mol d'acide et il se forme 0,005 mol de base.",
+        "pH = 4,8 + log(0,005/0,015) = 4,8 − log 3 ≈ 4,8 − 0,48."
+      ],
+      "result": "pH ≈ 4,3.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Lors du dosage d'un acide faible par une base forte, à la demi-équivalence :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "pH = 7",
+            "whyWrong": "pH = 7 correspond à l'équivalence d'un dosage acide fort / base forte."
+          },
+          {
+            "id": "b",
+            "label": "pH = pKa"
+          },
+          {
+            "id": "c",
+            "label": "pH = 14",
+            "whyWrong": "Ce n'est jamais le cas dans un dosage usuel."
+          },
+          {
+            "id": "d",
+            "label": "pH = pKa / 2",
+            "whyWrong": "Le demi porte sur le volume versé, pas sur le pKa."
+          }
+        ],
+        "answer": "b",
+        "hint": "Compare n(AH) et n(A⁻) à ce moment.",
+        "steps": [
+          "La moitié de l'acide a réagi : n(AH) = n(A⁻).",
+          "Henderson : pH = pKa + log 1 = pKa."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : diluer deux fois une solution tampon ne modifie pratiquement pas son pH.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Que devient le rapport [A⁻]/[AH] lors d'une dilution ?",
+        "steps": [
+          "La dilution divise [A⁻] et [AH] par le même facteur.",
+          "Le rapport, donc le pH donné par Henderson, ne change pas."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule le pH d'une solution d'acide chlorhydrique à 0,010 mol/L.",
+        "answer": "2",
+        "hint": "Acide fort : pH = −log C.",
+        "steps": [
+          "pH = −log(10⁻²) = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule le pH d'une solution d'acide benzoïque à 0,10 mol/L (pKa = 4,2).",
+        "answer": "2.6",
+        "tolerance": 0.02,
+        "hint": "Acide faible : pH ≈ ½ (pKa − log C).",
+        "steps": [
+          "pH ≈ ½ (4,2 + 1) = 2,6.",
+          "Validité : 10⁻²·⁶ ≈ 2,5 × 10⁻³ mol/L, soit 2,5 % de C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un patient en acidose a un pH sanguin de 7,1. Avec pKa = 6,1, calcule le rapport [HCO₃⁻]/[H₂CO₃].",
+        "answer": "10",
+        "hint": "Henderson.",
+        "steps": [
+          "7,1 = 6,1 + log(rapport).",
+          "log(rapport) = 1, donc rapport = 10 (contre 20 à l'état normal)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule le pH d'une solution d'ammoniac à 0,10 mol/L (pKa du couple NH₄⁺/NH₃ = 9,2).",
+        "answer": "11.1",
+        "tolerance": 0.01,
+        "hint": "Base faible : pH ≈ 7 + ½ (pKa + log C).",
+        "steps": [
+          "pH ≈ 7 + ½ (9,2 − 1) = 7 + 4,1 = 11,1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "On dose de l'acide éthanoïque par de la soude. À l'équivalence, le pH est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "égal à 7",
+            "whyWrong": "C'est le cas d'un acide fort dosé par une base forte."
+          },
+          {
+            "id": "b",
+            "label": "inférieur à 7",
+            "whyWrong": "Il ne reste plus d'acide : la solution contient une base faible."
+          },
+          {
+            "id": "c",
+            "label": "supérieur à 7"
+          },
+          {
+            "id": "d",
+            "label": "égal au pKa",
+            "whyWrong": "pH = pKa à la demi-équivalence, pas à l'équivalence."
+          }
+        ],
+        "answer": "c",
+        "hint": "Quelle espèce acido-basique reste en solution à l'équivalence ?",
+        "steps": [
+          "Tout l'acide a été transformé en ions éthanoate CH₃COO⁻.",
+          "C'est une base faible : la solution est basique, pH > 7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "pH d'un acide faible à 0,10 mol/L : pH = −log 0,10 = 1.",
+      "why": "La formule −log C suppose une dissociation totale, valable seulement pour un acide fort.",
+      "right": "Pour un acide faible : pH ≈ ½ (pKa − log C), puis vérifier la validité."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Appliquer Henderson avec les quantités introduites, avant la réaction entre l'acide et la base forte ajoutée.",
+      "why": "La base forte réagit totalement avec l'acide faible : les quantités changent avant que l'équilibre ne s'établisse.",
+      "right": "Faire d'abord le bilan de la réaction totale, puis appliquer Henderson aux quantités restantes et formées."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Acide fort : pH = −log C ; base forte : pH = 14 + log C.",
+        "Acide faible : pH ≈ ½ (pKa − log C) ; base faible : pH ≈ 7 + ½ (pKa + log C).",
+        "Vérifier que la fraction dissociée reste inférieure à environ 5 %.",
+        "Tampon : pH = pKa + log(n(A⁻)/n(AH)), insensible à une dilution modérée.",
+        "Demi-équivalence : pH = pKa ; équivalence acide faible / base forte : pH > 7.",
+        "Sang : pKa = 6,1, rapport HCO₃⁻/H₂CO₃ ≈ 20 à pH 7,4."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "pH d'un acide faible (formule approchée)",
+          "back": "pH ≈ ½ (pKa − log C)"
+        },
+        {
+          "front": "pH d'une base faible (formule approchée)",
+          "back": "pH ≈ 7 + ½ (pKa + log C)"
+        },
+        {
+          "front": "Relation de Henderson",
+          "back": "pH = pKa + log([A⁻]/[AH])"
+        },
+        {
+          "front": "pH à la demi-équivalence (acide faible)",
+          "back": "pH = pKa"
+        },
+        {
+          "front": "pH à l'équivalence acide faible / base forte",
+          "back": "Supérieur à 7"
+        },
+        {
+          "front": "Couple tampon principal du sang",
+          "back": "H₂CO₃ / HCO₃⁻, pKa ≈ 6,1"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule le pH d'une solution de soude à 1,0 × 10⁻³ mol/L.",
+          "answer": "11",
+          "hint": "Base forte : pH = 14 + log C.",
+          "steps": [
+            "pH = 14 + log(10⁻³) = 14 − 3 = 11."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour préparer un tampon de pH 9, quel couple choisir ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "CH₃COOH / CH₃COO⁻ (pKa = 4,8)",
+              "whyWrong": "Son pKa est trop éloigné de 9 : le mélange aurait un pH voisin de 4,8."
+            },
+            {
+              "id": "b",
+              "label": "H₂CO₃ / HCO₃⁻ (pKa = 6,1)",
+              "whyWrong": "Il tamponne autour de 6,1."
+            },
+            {
+              "id": "c",
+              "label": "NH₄⁺ / NH₃ (pKa = 9,2)"
+            },
+            {
+              "id": "d",
+              "label": "HCOOH / HCOO⁻ (pKa = 3,8)",
+              "whyWrong": "Il tamponne autour de 3,8."
+            }
+          ],
+          "answer": "c",
+          "hint": "Le pKa doit être proche du pH visé.",
+          "steps": [
+            "Un tampon est efficace pour pH ≈ pKa ± 1.",
+            "Seul NH₄⁺/NH₃ (9,2) convient."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "On mélange 0,10 mol d'acide éthanoïque et 0,10 mol d'éthanoate de sodium dans 1 L d'eau (pKa = 4,8). Calcule le pH.",
+          "answer": "4.8",
+          "hint": "Rapport des quantités égal à 1.",
+          "steps": [
+            "pH = 4,8 + log(0,10/0,10) = 4,8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Calcule le pH d'une solution d'acide méthanoïque à 0,10 mol/L (pKa = 3,8).",
+          "answer": "2.4",
+          "tolerance": 0.02,
+          "hint": "Acide faible.",
+          "steps": [
+            "pH ≈ ½ (3,8 + 1) = 2,4.",
+            "Validité : 10⁻²·⁴ ≈ 4 × 10⁻³ mol/L, soit 4 % de C : acceptable."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On dose 20,0 mL d'acide éthanoïque par de la soude à 0,10 mol/L. L'équivalence est obtenue pour 15,0 mL. Calcule la concentration de l'acide en mol/L.",
+          "answer": "0.075",
+          "tolerance": 0.01,
+          "hint": "C_a V_a = C_b V_E.",
+          "steps": [
+            "C_a = 0,10 × 15,0 / 20,0 = 0,075 mol/L.",
+            "Le pH vaut pKa pour 7,5 mL versés."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : à concentration égale, une solution d'acide faible a un pH plus élevé qu'une solution d'acide fort.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Lequel libère le plus d'ions H₃O⁺ ?",
+          "steps": [
+            "L'acide faible est peu dissocié : [H₃O⁺] < C.",
+            "Donc pH > −log C, le pH de l'acide fort."
+          ]
+        }
+      ]
+    }
+  ]
+}

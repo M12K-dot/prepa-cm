@@ -1,0 +1,314 @@
+{
+  "slug": "bac-pc-esterification-hydrolyse",
+  "locale": "fr",
+  "topicCode": "FS.CHI.ESTERS",
+  "title": "Estérification, hydrolyse et saponification",
+  "subject": "CHI",
+  "exams": ["BAC_C", "BAC_D", "BAC_E"],
+  "level": "Terminale",
+  "series": ["C", "D", "E"],
+  "chapter": "Chimie organique : acides carboxyliques et dérivés",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Écrire l'équation d'estérification et d'hydrolyse, et nommer un ester",
+    "Connaître les caractéristiques de ces réactions et calculer un rendement",
+    "Écrire l'équation de saponification et expliquer la fabrication d'un savon"
+  ],
+  "competences": [
+    "Identifier l'acide et l'alcool qui conduisent à un ester donné",
+    "Proposer des moyens d'améliorer le rendement d'une estérification"
+  ],
+  "prerequisites": ["FS.CHI.ALCOOLS", "CHI.ORGANIQUE"],
+  "syllabusRefs": ["BAC-PC.CHI.T.ESTERS"],
+  "sources": ["bac-pc-minesec-portail"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'odeur fruitée d'un jus d'ananas, le parfum d'une banane mûre du Moungo : ce sont des **esters**. Et quand une savonnerie artisanale de Bafang chauffe de l'huile de palme avec de la soude, elle réalise une **saponification**, qui transforme un ester naturel en savon.\n\nDans cette leçon, tu apprends à fabriquer un ester à partir d'un acide carboxylique et d'un alcool, à comprendre pourquoi la réaction ne va jamais jusqu'au bout, et comment on obtient un savon."
+    },
+    {
+      "type": "explain",
+      "title": "Le groupe ester et sa nomenclature",
+      "md": "Un **ester** a pour formule générale R–COO–R', où R est un atome d'hydrogène ou un groupe carboné et R' un groupe carboné. Le groupe caractéristique est –COO– relié à deux atomes de carbone (ou à H du côté de R).\n\nLe nom d'un ester se forme en deux parties :\n\n- la partie R–COO– vient de l'acide : on remplace « acide …oïque » par « …oate » ;\n- la partie R' vient de l'alcool : on ajoute « de …yle ».\n\nExemple : CH₃–COO–CH₂–CH₃ est l'**éthanoate d'éthyle** (acide éthanoïque + éthanol).",
+      "simpler": "Pour nommer un ester, coupe-le au niveau de l'oxygène simple : la partie avec C=O donne « …oate », l'autre partie donne « de …yle »."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Estérification et hydrolyse",
+      "md": "Un acide carboxylique réagit avec un alcool pour donner un ester et de l'eau. La réaction inverse est l'**hydrolyse** de l'ester. Les deux réactions se produisent simultanément et conduisent à un **équilibre chimique**.\n\nCaractéristiques : elles sont **lentes**, **limitées** et **athermiques** (pas d'échange de chaleur notable). L'acide sulfurique concentré joue le rôle de **catalyseur** : il accélère l'atteinte de l'équilibre sans le déplacer."
+    },
+    {
+      "type": "formula",
+      "label": "Équation d'estérification et d'hydrolyse",
+      "expr": "R–COOH + R'–OH ⇌ R–COO–R' + H₂O"
+    },
+    {"type":"lab","title":"Déplacer l'équilibre : mettre l'alcool en excès","md":"On part de **1 mol d'acide** et de **n mol d'alcool**. Les rendements du cours en mélange équimolaire (67 % pour un alcool primaire, 60 % pour un secondaire) correspondent à K = 4 et K = 2,25 : ce sont ces valeurs que le curseur propose. Augmente n et observe le rendement (calculé par rapport à l'acide, réactif limitant).","params":[{"name":"n","label":"Alcool introduit pour 1 mol d'acide","unit":"mol","min":1,"max":10,"step":0.5,"value":1},{"name":"K","label":"Constante d'équilibre K","min":1.5,"max":4,"step":0.25,"value":4}],"plot":{"xMin":1,"xMax":10,"yMin":50,"yMax":100,"xLabel":"alcool (mol)","yLabel":"rendement (%)","curves":[{"expr":"100*(K*(1+x)-sqrt(K^2*(1+x)^2-4*(K-1)*K*x))/(2*(K-1))","label":"rendement"}]},"outputs":[{"label":"Ester formé à l'équilibre","expr":"(K*(1+n)-sqrt(K^2*(1+n)^2-4*(K-1)*K*n))/(2*(K-1))","unit":"mol","digits":3},{"label":"Rendement","expr":"100*(K*(1+n)-sqrt(K^2*(1+n)^2-4*(K-1)*K*n))/(2*(K-1))","unit":"%","digits":1}],"caption":"Mélange équimolaire : 67 % (primaire) ou 60 % (secondaire). L'excès d'un réactif augmente le rendement."},
+    {
+      "type": "definition",
+      "term": "Rendement",
+      "md": "Le **rendement** r d'une synthèse est le rapport de la quantité de produit réellement obtenue à la quantité maximale qu'on obtiendrait si la réaction était totale : r = n(obtenu) / n(max). On l'exprime souvent en pourcentage."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Rendement d'un mélange équimolaire",
+      "md": "Pour un mélange initial équimolaire d'acide et d'alcool, le rendement à l'équilibre vaut environ :\n\n- **67 %** avec un alcool primaire ;\n- **60 %** avec un alcool secondaire ;\n- **5 %** avec un alcool tertiaire.\n\nIl dépend de la classe de l'alcool, pas de la température ni du catalyseur."
+    },
+    {
+      "type": "explain",
+      "title": "Améliorer le rendement, et la saponification",
+      "md": "Pour obtenir plus d'ester, on peut :\n\n- mettre un des réactifs en **excès** (souvent le moins cher) ;\n- **éliminer un produit** au fur et à mesure (distiller l'ester, ou piéger l'eau) ;\n- remplacer l'acide par un **anhydride d'acide** ou un **chlorure d'acyle** : la réaction devient rapide et totale.\n\nLa **saponification** est la réaction d'un ester avec les ions hydroxyde (soude ou potasse) : R–COO–R' + OH⁻ → R–COO⁻ + R'–OH. Elle est **lente mais totale**. Avec un corps gras (triester du glycérol), elle donne du glycérol et des ions carboxylate à longue chaîne : c'est le **savon**.",
+      "more": "L'huile de palme contient surtout de la palmitine, triester du glycérol et de l'acide palmitique (C₁₅H₃₁–COOH). Sa saponification par la soude donne du palmitate de sodium, constituant de nombreux savons."
+    },
+    {"type":"hotspots","title":"Montage de distillation simple","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 520\"><image href=\"/dc-assets/physique-chimie/distillation-simple.svg\" width=\"392\" height=\"520\"/></svg>","alt":"Schéma d'un montage de distillation : plaque chauffante sous un bain, ballon surmonté d'une tête de distillation avec thermomètre, réfrigérant incliné où circule l'eau, allonge et récepteur placé dans un bain froid. Les éléments sont numérotés sur l'image, sans légende.","points":[{"x":17.3,"y":88.8,"label":"Plaque chauffante agitatrice","md":"Source de chaleur du montage, ici une plaque chauffante avec agitation magnétique. Elle chauffe le bain qui entoure le ballon."},{"x":23.7,"y":94.2,"label":"Boutons de réglage","md":"Ils règlent **la puissance de chauffe** et la vitesse d'agitation. Un chauffage modéré évite l'ébullition trop vive."},{"x":11.5,"y":84.6,"label":"Bain chauffant","md":"Bain d'huile ou de sable : il répartit la chaleur de façon uniforme autour du ballon."},{"x":23,"y":76.9,"label":"Ballon (bouilleur)","md":"Il contient le mélange à distiller. On le remplit au plus aux deux tiers, avec un régulateur d'ébullition (pierre ponce) ou un barreau aimanté."},{"x":17.3,"y":57.7,"label":"Tête de distillation","md":"Elle guide les vapeurs vers le réfrigérant et porte le thermomètre."},{"x":17.9,"y":46.7,"label":"Thermomètre","md":"Le réservoir est placé **au niveau de la sortie vers le réfrigérant** : il mesure la température des vapeurs, donc la température d'ébullition du corps qui distille."},{"x":53.6,"y":57.7,"label":"Réfrigérant","md":"Les vapeurs se **condensent** au contact de la paroi refroidie par l'eau qui circule autour."},{"x":74.7,"y":49.6,"label":"Arrivée d'eau froide","md":"L'eau entre **par le bas** du réfrigérant, pour que la double enveloppe soit toujours pleine d'eau."},{"x":42.6,"y":40,"label":"Sortie d'eau","md":"L'eau ressort **par le haut**."},{"x":84.9,"y":63.5,"label":"Allonge","md":"Elle relie le réfrigérant au récipient de recueil."},{"x":96.4,"y":66.3,"label":"Prise de vide ou de pression","md":"L'ouverture laisse le montage **ne pas être fermé** : un système clos chauffé risquerait d'exploser."},{"x":89.8,"y":83.1,"label":"Récepteur (distillat)","md":"On peut **éliminer l'ester au fur et à mesure** en le distillant, quand il est plus volatil que les réactifs : l'équilibre se déplace alors dans le sens de la formation de l'ester."},{"x":82.9,"y":88.8,"label":"Bain froid","md":"Un bain d'eau glacée limite la perte des vapeurs les plus volatiles."}]},
+    {
+      "type": "method",
+      "title": "Calculer le rendement d'une estérification",
+      "steps": [
+        "Écrire l'équation et calculer les quantités initiales n = m/M (ou n = ρV/M pour un liquide).",
+        "Trouver le réactif limitant : n(ester)max = la plus petite quantité initiale (coefficients 1 : 1).",
+        "Calculer la quantité d'ester obtenue à partir de sa masse : n = m/M.",
+        "Calculer r = n(obtenu) / n(max) × 100."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Nommer et identifier les réactifs",
+      "statement": "Donne le nom de l'ester H–COO–CH₃ et celui de l'ester CH₃–CH₂–COO–CH₂–CH₂–CH₃, puis les réactifs qui permettent de les obtenir.",
+      "steps": [
+        "H–COO– vient de l'acide méthanoïque ; –CH₃ vient du méthanol : méthanoate de méthyle.",
+        "CH₃–CH₂–COO– vient de l'acide propanoïque ; –CH₂–CH₂–CH₃ vient du propan-1-ol : propanoate de propyle."
+      ],
+      "result": "Méthanoate de méthyle (acide méthanoïque + méthanol) ; propanoate de propyle (acide propanoïque + propan-1-ol)."
+    },
+    {
+      "type": "example",
+      "title": "Masse d'ester obtenue à l'équilibre",
+      "statement": "On chauffe à reflux 1,0 mol d'acide éthanoïque et 1,0 mol d'éthanol avec quelques gouttes d'acide sulfurique. Quelle masse d'éthanoate d'éthyle obtient-on à l'équilibre ? (C = 12 ; H = 1 ; O = 16 g/mol)",
+      "steps": [
+        "Mélange équimolaire avec un alcool primaire : rendement ≈ 67 %.",
+        "n(ester) = 0,67 × 1,0 = 0,67 mol.",
+        "M(C₄H₈O₂) = 4 × 12 + 8 × 1 + 2 × 16 = 88 g/mol.",
+        "m = 0,67 × 88 ≈ 59 g."
+      ],
+      "result": "Environ 59 g d'éthanoate d'éthyle."
+    },
+    {
+      "type": "example",
+      "title": "Saponification d'un ester",
+      "statement": "On saponifie 8,8 g d'éthanoate d'éthyle par un excès de soude. Écris l'équation et calcule la masse d'éthanol formée (M(éthanol) = 46 g/mol).",
+      "steps": [
+        "CH₃–COO–C₂H₅ + OH⁻ → CH₃–COO⁻ + C₂H₅–OH.",
+        "n(ester) = 8,8 / 88 = 0,10 mol ; la réaction est totale et la soude est en excès.",
+        "n(éthanol) = 0,10 mol, donc m = 0,10 × 46 = 4,6 g."
+      ],
+      "result": "m(éthanol) = 4,6 g.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelles sont les caractéristiques de la réaction d'estérification ?",
+        "choices": [
+          { "id": "a", "label": "Rapide, totale, exothermique", "whyWrong": "Ce sont plutôt les caractéristiques de la réaction avec un chlorure d'acyle." },
+          { "id": "b", "label": "Lente, limitée, athermique" },
+          { "id": "c", "label": "Lente, totale, athermique", "whyWrong": "Lente et totale, c'est la saponification." }
+        ],
+        "answer": "b",
+        "hint": "Elle conduit à un équilibre.",
+        "steps": ["L'estérification est lente, limitée par l'hydrolyse, et athermique."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : contrairement à l'hydrolyse, la saponification d'un ester est une réaction totale.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "Que devient l'ion carboxylate formé ?",
+        "steps": ["L'ion carboxylate ne réagit pas avec l'alcool : la réaction inverse n'a pas lieu, la saponification est totale."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule la masse molaire, en g/mol, de l'éthanoate d'éthyle C₄H₈O₂ (C = 12 ; H = 1 ; O = 16).",
+        "answer": "88",
+        "hint": "Additionne les masses molaires atomiques.",
+        "steps": ["M = 4 × 12 + 8 × 1 + 2 × 16 = 48 + 8 + 32 = 88 g/mol."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "L'ester obtenu à partir de l'acide méthanoïque et de l'éthanol s'appelle le [1] d'[2].",
+        "answer": "[\"méthanoate\",\"éthyle\"]",
+        "data": { "blanks": [{ "accept": ["méthanoate", "methanoate"] }, { "accept": ["éthyle", "ethyle"] }] },
+        "hint": "Acide …oïque → …oate ; alcool → …yle.",
+        "steps": ["Acide méthanoïque → méthanoate.", "Éthanol → éthyle.", "Ester : méthanoate d'éthyle, H–COO–CH₂–CH₃."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On mélange 0,50 mol d'acide propanoïque et 0,50 mol de propan-1-ol. À l'équilibre, on obtient 0,33 mol d'ester. Calcule le rendement en %.",
+        "answer": "66",
+        "hint": "r = n(obtenu) / n(max).",
+        "steps": ["n(max) = 0,50 mol (mélange équimolaire).", "r = 0,33 / 0,50 = 0,66, soit 66 %."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Quelle masse, en g, représentent 0,33 mol de propanoate de propyle C₆H₁₂O₂ ? (C = 12 ; H = 1 ; O = 16)",
+        "answer": "38.28",
+        "tolerance": 0.01,
+        "hint": "Calcule d'abord M(C₆H₁₂O₂).",
+        "steps": ["M = 6 × 12 + 12 × 1 + 2 × 16 = 72 + 12 + 32 = 116 g/mol.", "m = 0,33 × 116 ≈ 38 g (38,28 g)."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« L'acide sulfurique augmente le rendement de l'estérification. »",
+      "why": "L'acide sulfurique est un catalyseur : il permet d'atteindre l'équilibre plus vite, mais ne modifie pas la composition finale.",
+      "right": "Pour augmenter le rendement : excès d'un réactif, élimination d'un produit, ou dérivé d'acide (anhydride, chlorure d'acyle)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nommer CH₃–COO–CH₂–CH₃ « éthanoate de méthyle ».",
+      "why": "On a inversé les deux parties : le côté C=O (CH₃–CO–) vient de l'acide éthanoïque, et le groupe lié à l'oxygène (–CH₂–CH₃) vient de l'éthanol.",
+      "right": "CH₃–COO–CH₂–CH₃ est l'éthanoate d'éthyle."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Ester : R–COO–R', nommé « alcanoate d'alkyle ».",
+        "Acide + alcool ⇌ ester + eau : estérification et hydrolyse, lentes, limitées, athermiques.",
+        "Mélange équimolaire : rendement ≈ 67 % (alcool primaire), 60 % (secondaire), 5 % (tertiaire).",
+        "Un catalyseur accélère sans changer le rendement ; un excès de réactif ou l'élimination d'un produit l'augmente.",
+        "Saponification : ester + OH⁻ → carboxylate + alcool, lente et totale ; avec un corps gras, on obtient un savon."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Équation d'estérification", "back": "R–COOH + R'–OH ⇌ R–COO–R' + H₂O" },
+        { "front": "Caractéristiques de l'estérification", "back": "Lente, limitée, athermique." },
+        { "front": "Rendement d'un mélange équimolaire avec un alcool primaire", "back": "Environ 67 %." },
+        { "front": "Équation de saponification", "back": "R–COO–R' + OH⁻ → R–COO⁻ + R'–OH (lente et totale)" },
+        { "front": "Rôle de l'acide sulfurique", "back": "Catalyseur : accélère, ne change pas le rendement." },
+        { "front": "Nom de CH₃–COO–C₂H₅", "back": "Éthanoate d'éthyle." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel groupe caractéristique trouve-t-on dans un ester ?",
+          "choices": [
+            { "id": "a", "label": "–COOH", "whyWrong": "C'est le groupe carboxyle des acides carboxyliques." },
+            { "id": "b", "label": "–COO– lié à un groupe carboné" },
+            { "id": "c", "label": "–OH", "whyWrong": "C'est le groupe hydroxyle des alcools." }
+          ],
+          "answer": "b",
+          "hint": "R–COO–R'.",
+          "steps": ["Le groupe ester est –COO– lié à un groupe carboné R'."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une synthèse devrait donner au maximum 0,30 mol d'ester ; on en obtient 0,20 mol. Quel est le rendement, en % ?",
+          "answer": "66.7",
+          "tolerance": 0.01,
+          "hint": "r = n(obtenu)/n(max) × 100.",
+          "steps": ["r = 0,20 / 0,30 × 100 ≈ 66,7 %."]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Quelle action augmente le rendement d'une estérification ?",
+          "choices": [
+            { "id": "a", "label": "Ajouter davantage d'acide sulfurique", "whyWrong": "C'est un catalyseur : il ne change pas l'état d'équilibre." },
+            { "id": "b", "label": "Chauffer plus fort", "whyWrong": "La réaction est athermique : la température change la vitesse, pas le rendement." },
+            { "id": "c", "label": "Utiliser un excès d'alcool" }
+          ],
+          "answer": "c",
+          "hint": "Il faut déplacer l'équilibre.",
+          "steps": ["Un excès d'un réactif déplace l'équilibre dans le sens de la formation de l'ester."]
+        },
+        {
+          "id": "q4",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque réaction à ses réactifs.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "Estérification" },
+              { "id": "2", "label": "Hydrolyse" },
+              { "id": "3", "label": "Saponification" }
+            ],
+            "right": [
+              { "id": "a", "label": "Ester + eau" },
+              { "id": "b", "label": "Ester + ions hydroxyde" },
+              { "id": "c", "label": "Acide carboxylique + alcool" }
+            ]
+          },
+          "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+          "hint": "Saponification : on utilise la soude.",
+          "steps": ["Estérification : acide + alcool.", "Hydrolyse : ester + eau.", "Saponification : ester + OH⁻."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "On saponifie complètement 17,6 g d'éthanoate d'éthyle (M = 88 g/mol) par un excès de soude. Quelle masse d'éthanol (M = 46 g/mol) obtient-on, en g ?",
+          "answer": "9.2",
+          "hint": "1 mol d'ester donne 1 mol d'éthanol.",
+          "steps": ["n(ester) = 17,6 / 88 = 0,20 mol.", "m(éthanol) = 0,20 × 46 = 9,2 g."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Pour l'estérification de l'acide éthanoïque par l'éthanol, la constante d'équilibre vaut K = 4. On part de 1,0 mol d'acide et 3,0 mol d'alcool. Quelle quantité d'ester, en mol, obtient-on à l'équilibre ? (2 chiffres significatifs)",
+          "answer": "0.903",
+          "tolerance": 0.01,
+          "hint": "K = x² / [(1 − x)(3 − x)] ; résous l'équation du second degré et garde la racine inférieure à 1.",
+          "steps": ["x² = 4 (1 − x)(3 − x) = 4 (3 − 4x + x²).", "3x² − 16x + 12 = 0.", "Δ = 256 − 144 = 112 ; x = (16 − √112) / 6 ≈ (16 − 10,58) / 6 ≈ 0,90 mol (l'autre racine, 4,4 mol, est impossible).", "Le rendement passe de 67 % à 90 % grâce à l'excès d'alcool."]
+        }
+      ]
+    }
+  ]
+}

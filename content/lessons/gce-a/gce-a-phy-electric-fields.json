@@ -1,0 +1,298 @@
+{
+  "slug": "gce-a-phy-electric-fields",
+  "locale": "en",
+  "topicCode": "GA.PHY.ELECTROSTATICS",
+  "title": "Coulomb's law and electric fields",
+  "subject": "PHY",
+  "exams": ["GCE_A"],
+  "level": "Upper Sixth",
+  "series": [],
+  "chapter": "Electric fields",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use Coulomb's law to calculate the force between two point charges",
+    "Define electric field strength and calculate it for a point charge and between parallel plates",
+    "Describe field patterns with field lines and find the force and acceleration of a charge in a uniform field"
+  ],
+  "competences": [
+    "Handle powers of ten and prefixes (μC, nC, mm) correctly in field calculations",
+    "Apply the superposition of fields to locate a neutral point"
+  ],
+  "prerequisites": ["GA.PHY.DIMENSIONS"],
+  "syllabusRefs": ["GCE-A.PHY.FLD.1"],
+  "sources": ["gce-a-camgceb-advanced-level"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "During the harmattan in Garoua, the air is so dry that you can get a small shock when touching a car door, and a plastic comb picks up bits of paper. In the rainy season, storm clouds over Bamenda build up enough charge to produce lightning. A photocopier in a Buea print shop uses charged drums to place toner exactly where the letters should be.\n\nAll these effects come from the forces between electric charges. This lesson quantifies them with **Coulomb's law** and the idea of an **electric field**."
+    },
+    {
+      "type": "explain",
+      "title": "Force between point charges",
+      "md": "Like charges repel; unlike charges attract. For two **point charges** Q₁ and Q₂ separated by a distance r, the force on each:\n- is proportional to the product Q₁Q₂;\n- is inversely proportional to r² (an inverse-square law);\n- acts along the line joining the charges.\n\nThe constant is k = 1/(4πε₀) ≈ 9.0 × 10⁹ N m² C⁻², where ε₀ = 8.85 × 10⁻¹² F m⁻¹ is the permittivity of free space. Charges are often small: 1 μC = 10⁻⁶ C and 1 nC = 10⁻⁹ C.",
+      "simpler": "Double one charge: the force doubles. Double the distance: the force becomes four times smaller.",
+      "more": "Coulomb's law has the same form as Newton's law of gravitation, F = Gm₁m₂/r². The big differences: electric forces can attract or repel, and they are enormously stronger. Between a proton and an electron the electric force is about 10³⁹ times the gravitational force."
+    },
+    {
+      "type": "formula",
+      "label": "Coulomb's law",
+      "expr": "F = k Q₁Q₂ / r² = Q₁Q₂ / (4πε₀ r²)",
+      "md": "F in N, Q in C, r in m, k ≈ 9.0 × 10⁹ N m² C⁻²."
+    },
+    {"type":"lab","title":"The inverse-square law","md":"Two point charges of the same sign repel; with opposite signs the same force attracts. Double the distance r and watch the force fall to one quarter. The defaults (2.0 µC, 3.0 µC, 30 cm) give the 0.60 N of the worked example.","params":[{"name":"q1","label":"Charge Q₁","unit":"µC","min":1,"max":10,"step":0.5,"value":2},{"name":"q2","label":"Charge Q₂","unit":"µC","min":1,"max":10,"step":0.5,"value":3},{"name":"r","label":"Separation r","unit":"cm","min":5,"max":50,"step":1,"value":30}],"plot":{"xMin":5,"xMax":50,"yMin":0,"yMax":40,"xLabel":"r (cm)","yLabel":"F (N)","curves":[{"expr":"90*q1*q2/x^2","label":"force F"}]},"outputs":[{"label":"Force on each charge","expr":"90*q1*q2/r^2","unit":"N","digits":3},{"label":"Field of Q₁ at distance r","expr":"90000000*q1/r^2","unit":"N C⁻¹","digits":0}]},
+    {
+      "type": "definition",
+      "term": "Electric field strength",
+      "md": "The **electric field strength** E at a point is the force per unit **positive** charge placed at that point: E = F/q. It is a vector, in N C⁻¹ (equivalent to V m⁻¹). A field line shows the direction of the force on a small positive charge: lines leave positive charges and end on negative charges."
+    },
+    {
+      "type": "formula",
+      "label": "Field of a point charge and uniform field",
+      "expr": "E = kQ / r² (point charge) ; E = V / d (parallel plates)",
+      "md": "Between two parallel plates with potential difference V and separation d, the field is uniform (equally spaced parallel lines), except near the edges."
+    },
+    {
+      "type": "explain",
+      "title": "Charges in a uniform field",
+      "md": "In a uniform field E, a charge q feels a constant force F = qE. A positive charge is pushed along the field lines, a negative charge (an electron) the opposite way.\n\nBy Newton's second law the acceleration is a = qE/m, constant in size and direction. So a charged particle between plates behaves like a projectile in a gravitational field: if it enters at right angles to the field, its path is a parabola. This is how the beam is deflected in a cathode-ray oscilloscope.",
+      "simpler": "A uniform electric field acts on a charge like gravity acts on a ball: same push everywhere, so constant acceleration.",
+      "more": "For an electron, q = 1.60 × 10⁻¹⁹ C and m = 9.11 × 10⁻³¹ kg. Its weight (about 10⁻²⁹ N) is negligible compared with typical electric forces (around 10⁻¹⁵ N)."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Superposition",
+      "md": "The field due to several charges is the **vector sum** of the fields due to each charge alone. At a **neutral point**, the fields cancel exactly, so a charge placed there feels no resultant force."
+    },
+    {
+      "type": "method",
+      "title": "Solving a field problem",
+      "steps": [
+        "Convert all quantities to SI units (μC → ×10⁻⁶ C, nC → ×10⁻⁹ C, cm or mm → m).",
+        "Draw the charges and mark the direction of each force or field.",
+        "Calculate the size of each force or field with F = kQ₁Q₂/r², E = kQ/r² or E = V/d.",
+        "Combine as vectors (add if same direction, subtract if opposite).",
+        "State the direction of the result and its unit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Force between two charges",
+      "statement": "Charges of +2.0 μC and −3.0 μC are 0.30 m apart in air. Calculate the force between them. (k = 9.0 × 10⁹ N m² C⁻²)",
+      "steps": [
+        "F = kQ₁Q₂/r² = 9.0 × 10⁹ × 2.0 × 10⁻⁶ × 3.0 × 10⁻⁶ / 0.30².",
+        "Numerator: 9.0 × 10⁹ × 6.0 × 10⁻¹² = 5.4 × 10⁻² N m².",
+        "F = 5.4 × 10⁻² / 0.09 = 0.60 N.",
+        "Unlike charges: the force is attractive."
+      ],
+      "result": "F = 0.60 N, attractive."
+    },
+    {
+      "type": "example",
+      "title": "An electron between two plates",
+      "statement": "Two parallel plates 5.0 cm apart are connected to a 2000 V supply. Find the field strength, the force on an electron between the plates and its acceleration. (e = 1.60 × 10⁻¹⁹ C, mₑ = 9.11 × 10⁻³¹ kg)",
+      "steps": [
+        "E = V/d = 2000 / 0.050 = 4.0 × 10⁴ V m⁻¹.",
+        "F = eE = 1.60 × 10⁻¹⁹ × 4.0 × 10⁴ = 6.4 × 10⁻¹⁵ N, towards the positive plate.",
+        "a = F/m = 6.4 × 10⁻¹⁵ / 9.11 × 10⁻³¹ ≈ 7.0 × 10¹⁵ m s⁻²."
+      ],
+      "result": "E = 4.0 × 10⁴ V m⁻¹, F = 6.4 × 10⁻¹⁵ N, a ≈ 7.0 × 10¹⁵ m s⁻²."
+    },
+    {
+      "type": "example",
+      "title": "Finding a neutral point",
+      "statement": "Charges of +4.0 μC and +1.0 μC are 0.60 m apart. Where, on the line joining them, is the field zero?",
+      "steps": [
+        "Between two like charges, the fields point in opposite directions, so the neutral point lies between them. Let it be x from the 4.0 μC charge.",
+        "k × 4.0/x² = k × 1.0/(0.60 − x)² ⇒ 2/x = 1/(0.60 − x) (taking positive square roots).",
+        "2(0.60 − x) = x ⇒ 1.20 = 3x ⇒ x = 0.40 m."
+      ],
+      "result": "0.40 m from the +4.0 μC charge (0.20 m from the +1.0 μC charge).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The distance between two point charges is doubled. The force between them becomes:",
+        "choices": [
+          { "id": "a", "label": "one quarter of its value" },
+          { "id": "b", "label": "half its value", "whyWrong": "The force depends on 1/r², not on 1/r." },
+          { "id": "c", "label": "twice its value", "whyWrong": "The force decreases when the charges move apart." }
+        ],
+        "answer": "a",
+        "hint": "Inverse-square law.",
+        "steps": ["F ∝ 1/r²: doubling r divides F by 2² = 4."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: electric field lines point from negative charges towards positive charges.",
+        "choices": [{ "id": "v", "label": "True" }, { "id": "f", "label": "False" }],
+        "answer": "f",
+        "hint": "Field lines show the force on a small positive test charge.",
+        "steps": ["A positive test charge is pushed away from positive charges and towards negative ones, so lines go from + to −."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A p.d. of 300 V is applied across two parallel plates 2.0 mm apart. Calculate the field strength between them, in V m⁻¹.",
+        "answer": "150000",
+        "tolerance": 0.01,
+        "hint": "Convert 2.0 mm to metres first.",
+        "steps": ["d = 2.0 × 10⁻³ m.", "E = 300 / 2.0 × 10⁻³ = 1.5 × 10⁵ V m⁻¹ = 150 000 V m⁻¹."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A charge of 2.0 μC is placed in a field of strength 500 N C⁻¹. Calculate the force on it, in newtons.",
+        "answer": "0.001",
+        "tolerance": 0.01,
+        "hint": "F = qE.",
+        "steps": ["F = 2.0 × 10⁻⁶ × 500 = 1.0 × 10⁻³ N = 0.001 N."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "F = kQ₁Q₂/r² with Q₁ = 2 and Q₂ = 3 for charges of 2 μC and 3 μC.",
+      "why": "Coulomb's law with k = 9.0 × 10⁹ N m² C⁻² needs charges in coulombs. Forgetting 10⁻⁶ makes the answer 10¹² times too large.",
+      "right": "Use Q₁ = 2 × 10⁻⁶ C and Q₂ = 3 × 10⁻⁶ C."
+    },
+    {
+      "type": "mistake",
+      "wrong": "E = kQ/r with r = 0.2 m, giving E = kQ/0.2.",
+      "why": "The field of a point charge follows an inverse-square law: the distance must be squared.",
+      "right": "E = kQ/r² = kQ/0.04 for r = 0.2 m."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Two small spheres each carry +1.0 μC and are 10 cm apart. Calculate the force between them, in newtons. (k = 9.0 × 10⁹ N m² C⁻²)",
+        "answer": "0.9",
+        "tolerance": 0.01,
+        "hint": "r = 0.10 m, so r² = 0.01 m².",
+        "steps": ["F = 9.0 × 10⁹ × (1.0 × 10⁻⁶)² / 0.01 = 9.0 × 10⁻³ / 0.01 = 0.90 N (repulsive)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Charges of +9.0 μC and +1.0 μC are 0.80 m apart. How far from the +9.0 μC charge, in metres, is the neutral point?",
+        "answer": "0.6",
+        "tolerance": 0.01,
+        "hint": "9/x² = 1/(0.80 − x)², then take square roots.",
+        "steps": ["3/x = 1/(0.80 − x).", "3(0.80 − x) = x ⇒ 2.40 = 4x ⇒ x = 0.60 m."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Coulomb's law: F = kQ₁Q₂/r², k = 1/(4πε₀) ≈ 9.0 × 10⁹ N m² C⁻²; like charges repel, unlike attract.",
+        "Electric field strength E = F/q (force per unit positive charge), unit N C⁻¹ = V m⁻¹.",
+        "Point charge: E = kQ/r²; parallel plates: E = V/d (uniform field).",
+        "In a uniform field a charge has constant acceleration a = qE/m.",
+        "Fields add as vectors; at a neutral point the resultant field is zero.",
+        "Always convert μC, nC, cm and mm to SI units first."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Coulomb's law", "back": "F = kQ₁Q₂/r², k ≈ 9.0 × 10⁹ N m² C⁻²" },
+        { "front": "Definition of electric field strength", "back": "Force per unit positive charge: E = F/q" },
+        { "front": "Field of a point charge", "back": "E = kQ/r²" },
+        { "front": "Field between parallel plates", "back": "E = V/d, uniform" },
+        { "front": "Units of E", "back": "N C⁻¹ or V m⁻¹" },
+        { "front": "Direction of field lines", "back": "From positive to negative charges" },
+        { "front": "Charge of an electron", "back": "−1.60 × 10⁻¹⁹ C" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is a correct unit of electric field strength?",
+          "choices": [
+            { "id": "a", "label": "V m⁻¹" },
+            { "id": "b", "label": "N C", "whyWrong": "E = F/q, so the unit is N per C, not N × C." },
+            { "id": "c", "label": "C m⁻²", "whyWrong": "This is a unit of surface charge density." }
+          ],
+          "answer": "a",
+          "hint": "Think of E = V/d.",
+          "steps": ["E = V/d gives V m⁻¹, equivalent to N C⁻¹."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calculate the field strength, in N C⁻¹, at 0.30 m from a point charge of 2.0 nC. (k = 9.0 × 10⁹ N m² C⁻²)",
+          "answer": "200",
+          "tolerance": 0.01,
+          "hint": "E = kQ/r² with Q = 2.0 × 10⁻⁹ C.",
+          "steps": ["kQ = 9.0 × 10⁹ × 2.0 × 10⁻⁹ = 18 N m² C⁻¹.", "E = 18 / 0.09 = 200 N C⁻¹."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Two charges repel with a force of 0.80 N. Both charges are doubled and their separation is also doubled. What is the new force, in newtons?",
+          "answer": "0.8",
+          "tolerance": 0.01,
+          "hint": "The product Q₁Q₂ is multiplied by 4, and r² by 4.",
+          "steps": ["F' = k(2Q₁)(2Q₂)/(2r)² = 4kQ₁Q₂/(4r²) = F.", "F' = 0.80 N."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "An electron is in a uniform field of 4.0 × 10⁴ V m⁻¹. Give its acceleration in units of 10¹⁵ m s⁻² (e.g. write 2.5 for 2.5 × 10¹⁵). (e = 1.60 × 10⁻¹⁹ C, mₑ = 9.11 × 10⁻³¹ kg)",
+          "answer": "7.03",
+          "tolerance": 0.02,
+          "hint": "a = eE/m.",
+          "steps": ["F = 1.60 × 10⁻¹⁹ × 4.0 × 10⁴ = 6.4 × 10⁻¹⁵ N.", "a = 6.4 × 10⁻¹⁵ / 9.11 × 10⁻³¹ ≈ 7.03 × 10¹⁵ m s⁻²."]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: unlike the gravitational force between masses, the electric force between two charges can be repulsive.",
+          "choices": [{ "id": "v", "label": "True" }, { "id": "f", "label": "False" }],
+          "answer": "v",
+          "hint": "What happens between two positive charges?",
+          "steps": ["Like charges repel, whereas gravity between masses is always attractive."]
+        }
+      ]
+    }
+  ]
+}

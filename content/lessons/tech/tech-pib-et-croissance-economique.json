@@ -1,0 +1,342 @@
+{
+  "slug": "tech-pib-et-croissance-economique",
+  "locale": "fr",
+  "topicCode": "TE.ECO.AGREGATS",
+  "title": "PIB et croissance économique",
+  "subject": "ECO",
+  "exams": [
+    "BAC_TECH",
+    "BTS",
+    "HND"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "BAC_TECH",
+    "BTS"
+  ],
+  "chapter": "Économie : agrégats",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une valeur ajoutée",
+    "Calculer taux de croissance et PIB par habitant",
+    "Distinguer nominal et réel"
+  ],
+  "competences": [
+    "Maîtriser : PIB et croissance économique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.ECO.AGREGATS"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Comment mesurer la richesse d'un pays ? Avec le **PIB**, somme des valeurs ajoutées. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "PIB et valeur ajoutée",
+      "md": "La **valeur ajoutée = production − consommations intermédiaires**. Le **PIB** (produit intérieur brut) mesure la richesse produite sur le territoire en une année : somme des valeurs ajoutées. **PIB par habitant = PIB / population**. **Taux de croissance = (PIB₁ − PIB₀) / PIB₀ × 100**. Une récession est une baisse du PIB sur plusieurs trimestres."
+    },
+    {
+      "type": "explain",
+      "title": "Nominal et réel",
+      "md": "Le **PIB nominal** est mesuré aux prix de l'année ; le **PIB réel** est corrigé de l'inflation. **Croissance réelle ≈ croissance nominale − inflation**. Exemple : PIB nominal +8 %, inflation 3 % → croissance réelle ≈ 5 %. Le PIB ne mesure pas tout : travail domestique, économie informelle, environnement et inégalités sont mal pris en compte."
+    },
+    {
+      "type": "example",
+      "title": "Valeur ajoutée",
+      "statement": "Une boulangerie produit 800 000 F de pain et achète 500 000 F de farine et de sacs.",
+      "steps": [
+        "800 000 − 500 000."
+      ],
+      "result": "Valeur ajoutée : 300 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Croissance réelle",
+      "statement": "PIB nominal +8 % ; inflation 3 %.",
+      "steps": [
+        "8 − 3."
+      ],
+      "result": "Croissance réelle ≈ 5 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Valeur ajoutée (F) : production 800 000, consommations 500 000.",
+        "answer": "300000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 300000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Taux de croissance (%) : PIB de 20 000 à 21 000.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Variation/PIB₀.",
+        "steps": [
+          "Variation/PIB₀. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "PIB par habitant (F) : PIB 3 000 milliards F, 10 millions d'habitants (en milliers de F).",
+        "answer": "300",
+        "tolerance": 0,
+        "hint": "3 000 milliards/10 millions = 300 000 F.",
+        "steps": [
+          "3 000 milliards/10 millions = 300 000 F. Résultat : 300."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Croissance réelle (%) : nominal 8 %, inflation 3 %.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "PIB final (milliards F) : 10 000 avec +4 %.",
+        "answer": "10400",
+        "tolerance": 0,
+        "hint": "× 1,04.",
+        "steps": [
+          "× 1,04. Résultat : 10400."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre production et valeur ajoutée.",
+      "why": "La production compte aussi les consommations intermédiaires : les additionner ferait un double compte.",
+      "right": "Valeur ajoutée = production − consommations intermédiaires."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Calculs d'agrégats",
+      "situation": "Un pays a un PIB de 12 000 milliards F l'an dernier et 12 600 cette année ; sa population est de 24 millions d'habitants ; l'inflation est de 2 %.",
+      "tasks": [
+        {
+          "prompt": "Calcule le taux de croissance nominale.",
+          "points": 2,
+          "hint": "600/12 000.",
+          "answer": "5 %."
+        },
+        {
+          "prompt": "Calcule la croissance réelle.",
+          "points": 2,
+          "hint": "5 − 2.",
+          "answer": "≈ 3 %."
+        },
+        {
+          "prompt": "Calcule le PIB par habitant cette année (en milliers de F).",
+          "points": 3,
+          "hint": "12 600 milliards/24 millions.",
+          "answer": "525 milliers de F, soit 525 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "PIB = somme des valeurs ajoutées.",
+        "Taux de croissance.",
+        "PIB par habitant.",
+        "Réel = nominal − inflation.",
+        "Limites du PIB."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "PIB",
+          "back": "Richesse produite en un an."
+        },
+        {
+          "front": "Valeur ajoutée",
+          "back": "Production − consommations intermédiaires."
+        },
+        {
+          "front": "Taux de croissance",
+          "back": "(PIB₁ − PIB₀)/PIB₀."
+        },
+        {
+          "front": "PIB réel",
+          "back": "Corrigé de l'inflation."
+        },
+        {
+          "front": "Récession",
+          "back": "Baisse du PIB."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le PIB mesure :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la dette",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le nombre d'entreprises",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la richesse produite sur le territoire en un an"
+            }
+          ],
+          "answer": "c",
+          "hint": "Production.",
+          "steps": [
+            "La bonne réponse est : la richesse produite sur le territoire en un an."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une baisse du PIB sur plusieurs trimestres est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une récession"
+            },
+            {
+              "id": "b",
+              "label": "une croissance",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "une inflation",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Contraction.",
+          "steps": [
+            "La bonne réponse est : une récession."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le PIB réel est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "en dollars",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "corrigé de l'inflation"
+            },
+            {
+              "id": "c",
+              "label": "toujours supérieur au nominal",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Prix constants.",
+          "steps": [
+            "La bonne réponse est : corrigé de l'inflation."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le PIB mesure mal :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la production des usines",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "les exportations",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'économie informelle"
+            }
+          ],
+          "answer": "c",
+          "hint": "Limite.",
+          "steps": [
+            "La bonne réponse est : l'économie informelle."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "PIB total (milliards F) : 300 000 F par habitant × 20 millions d'habitants.",
+          "answer": "6000",
+          "tolerance": 0.001,
+          "hint": "300 000 × 20 000 000 = 6 000 milliards.",
+          "steps": [
+            "300 000 × 20 000 000 = 6 000 milliards. Résultat : 6000."
+          ]
+        }
+      ]
+    }
+  ]
+}

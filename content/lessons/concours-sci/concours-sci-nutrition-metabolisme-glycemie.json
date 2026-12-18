@@ -1,0 +1,308 @@
+{
+  "slug": "concours-sci-nutrition-metabolisme-glycemie",
+  "locale": "fr",
+  "topicCode": "CX.SVT.METABOLISME",
+  "title": "Nutrition, métabolisme et glycémie",
+  "subject": "SVT",
+  "exams": [
+    "IDE"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "SVT : nutrition et métabolisme",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer l'énergie d'une ration",
+    "Calculer et interpréter l'IMC",
+    "Expliquer la régulation de la glycémie"
+  ],
+  "competences": [
+    "Maîtriser : Nutrition, métabolisme et glycémie"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.SVT.METABOLISME"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Se nourrir, c'est apporter de l'énergie et des matériaux. Pour le concours IDE, il faut savoir **calculer une ration**, **interpréter un IMC** et **expliquer la glycémie**."
+    },
+    {
+      "type": "explain",
+      "title": "Énergie et IMC",
+      "md": "Valeurs énergétiques : **glucides 4 kcal/g**, **protides 4 kcal/g**, **lipides 9 kcal/g**. L'**IMC = masse (kg) / taille² (m²)** : un adulte est en poids normal entre 18,5 et 25 ; en surpoids de 25 à 30 ; obèse au-delà de 30. Les besoins énergétiques dépendent de l'âge, du sexe et de l'activité."
+    },
+    {
+      "type": "explain",
+      "title": "La glycémie",
+      "md": "La **glycémie** est la concentration de glucose dans le sang : environ **1 g/L** à jeun. Après un repas, elle monte. Le pancréas libère l'**insuline** (hormone **hypoglycémiante**) qui fait baisser la glycémie en stockant le glucose (foie, muscles). Le **glucagon** (hormone **hyperglycémiante**) la fait remonter. Une glycémie à jeun supérieure ou égale à **1,26 g/L** à deux reprises évoque un **diabète**."
+    },
+    {
+      "type": "example",
+      "title": "Ration",
+      "statement": "100 g de glucides, 50 g de lipides, 75 g de protides.",
+      "steps": [
+        "Glucides : 400 kcal ; lipides : 450 ; protides : 300."
+      ],
+      "result": "Énergie totale : 1 150 kcal."
+    },
+    {
+      "type": "example",
+      "title": "IMC",
+      "statement": "Adulte de 70 kg et 1,75 m.",
+      "steps": [
+        "1,75² = 3,0625.",
+        "70/3,0625."
+      ],
+      "result": "IMC ≈ 22,9 : poids normal."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie (kcal) de 50 g de lipides :",
+        "answer": "450",
+        "tolerance": 0,
+        "hint": "50 × 9.",
+        "steps": [
+          "50 × 9. Résultat : 450."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie (kcal) de 100 g de glucides :",
+        "answer": "400",
+        "tolerance": 0,
+        "hint": "100 × 4.",
+        "steps": [
+          "100 × 4. Résultat : 400."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "IMC d'un adulte de 80 kg et 2 m :",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "80/4.",
+        "steps": [
+          "80/4. Résultat : 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "IMC d'un adulte de 70 kg et 1,75 m (valeur approchée) :",
+        "answer": "22.86",
+        "tolerance": 0.01,
+        "hint": "70/1,75².",
+        "steps": [
+          "70/1,75². Résultat : 22.86."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie (kcal) de 100 g de glucides + 50 g de lipides + 75 g de protides :",
+        "answer": "1150",
+        "tolerance": 0,
+        "hint": "400 + 450 + 300.",
+        "steps": [
+          "400 + 450 + 300. Résultat : 1150."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre insuline et glucagon.",
+      "why": "L'insuline fait baisser la glycémie ; le glucagon la fait monter.",
+      "right": "Insuline : hypoglycémiante ; glucagon : hyperglycémiante."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Bilan d'un patient",
+      "situation": "Un patient de 90 kg mesure 1,80 m. Sa glycémie à jeun est de 1,5 g/L deux jours de suite.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'IMC.",
+          "points": 2,
+          "hint": "90/1,8².",
+          "answer": "≈ 27,8 : surpoids."
+        },
+        {
+          "prompt": "Interprète la glycémie.",
+          "points": 2,
+          "hint": "Seuil 1,26 g/L.",
+          "answer": "Elle évoque un diabète."
+        },
+        {
+          "prompt": "Quelle hormone est insuffisante ou inefficace ?",
+          "points": 2,
+          "hint": "Hormone hypoglycémiante.",
+          "answer": "L'insuline."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Glucides 4, protides 4, lipides 9 kcal/g.",
+        "IMC = kg/m².",
+        "Glycémie normale : environ 1 g/L.",
+        "Insuline baisse, glucagon augmente.",
+        "Diabète : ≥ 1,26 g/L à jeun."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Glucides",
+          "back": "4 kcal/g."
+        },
+        {
+          "front": "Lipides",
+          "back": "9 kcal/g."
+        },
+        {
+          "front": "IMC",
+          "back": "Masse/taille²."
+        },
+        {
+          "front": "Insuline",
+          "back": "Hypoglycémiante."
+        },
+        {
+          "front": "Diabète",
+          "back": "Glycémie ≥ 1,26 g/L à jeun."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'hormone qui fait baisser la glycémie est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le glucagon",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'adrénaline",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'insuline"
+            }
+          ],
+          "answer": "c",
+          "hint": "Sécrétée par le pancréas.",
+          "steps": [
+            "La bonne réponse est : l'insuline."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Énergie (kcal) venant des glucides s'ils fournissent 25 % de 2 000 kcal :",
+          "answer": "500",
+          "tolerance": 0,
+          "hint": "25 %.",
+          "steps": [
+            "25 %. Résultat : 500."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Masse (g) de glucides pour fournir 500 kcal :",
+          "answer": "125",
+          "tolerance": 0,
+          "hint": "500/4.",
+          "steps": [
+            "500/4. Résultat : 125."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une glycémie à jeun de 1,4 g/L à deux reprises évoque :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une glycémie normale",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "une hypoglycémie",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "un diabète"
+            }
+          ],
+          "answer": "c",
+          "hint": "Seuil 1,26 g/L.",
+          "steps": [
+            "La bonne réponse est : un diabète."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Énergie (kcal) de 20 g de lipides :",
+          "answer": "180",
+          "tolerance": 0,
+          "hint": "20 × 9.",
+          "steps": [
+            "20 × 9. Résultat : 180."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "slug": "bepc-sci-algorithme-programmation",
+  "locale": "fr",
+  "topicCode": "FS.INFO.PROG",
+  "title": "Algorithmes et programmes simples",
+  "subject": "INFO",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Informatique (reconstitué, à vérifier)",
+  "order": 32,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Définir un algorithme",
+    "Utiliser séquence, test et boucle",
+    "Suivre l'exécution d'un programme à la main"
+  ],
+  "competences": [
+    "Écrire un algorithme en langage naturel",
+    "Calculer le résultat d'une boucle"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.INFO.4"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une recette de cuisine est une suite d'instructions précises : on obtient toujours le plat si on les suit dans l'ordre. Un **algorithme** fait de même pour résoudre un problème, et un **programme** est un algorithme écrit dans un langage que l'ordinateur comprend."
+    },
+    {
+      "type": "definition",
+      "term": "Algorithme",
+      "md": "Un **algorithme** est une suite **finie et ordonnée** d'instructions qui permet de résoudre un problème."
+    },
+    {
+      "type": "definition",
+      "term": "Variable",
+      "md": "Une **variable** est une case mémoire portant un nom, qui contient une valeur pouvant changer (ex. **total ← total + 5**)."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois structures",
+      "md": "- **Séquence** : instructions exécutées l'une après l'autre.\n- **Test (si… alors… sinon…)** : choisir selon une condition.\n- **Boucle (répéter n fois / tant que)** : répéter des instructions.\n\nExemple de test : *si note ≥ 10 alors afficher « admis » sinon afficher « ajourné »*.",
+      "simpler": "Séquence, choix, répétition."
+    },
+    {
+      "type": "explain",
+      "title": "Suivre l'exécution",
+      "md": "On suit un programme en **tableau de suivi** : on note la valeur des variables à chaque étape.\n\nExemple : *s ← 0 ; pour i de 1 à 4 : s ← s + i.* Étapes : s = 1, 3, 6, **10**.",
+      "more": "Scratch, Python ou un tableur utilisent les mêmes idées."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre avec un algorithme",
+      "steps": [
+        "Identifier les données et le résultat attendu.",
+        "Découper en étapes.",
+        "Choisir : séquence, test ou boucle.",
+        "Dérouler à la main avec un exemple.",
+        "Corriger si le résultat est faux."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une boucle",
+      "statement": "Répéter 4 fois : avancer de 10 pas. Combien de pas ?",
+      "steps": [
+        "4 × 10 = 40."
+      ],
+      "result": "40 pas."
+    },
+    {
+      "type": "example",
+      "title": "Somme",
+      "statement": "s ← 0 ; pour i de 1 à 5 : s ← s + i. Valeur finale de s ?",
+      "steps": [
+        "0+1+2+3+4+5 = 15."
+      ],
+      "result": "s = 15."
+    },
+    {
+      "type": "example",
+      "title": "Un test",
+      "statement": "Si x > 10 alors y ← 2x sinon y ← x + 1. Avec x = 7 ?",
+      "steps": [
+        "7 > 10 est faux.",
+        "y = 7 + 1 = 8."
+      ],
+      "result": "y = 8.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mélanger l'ordre des instructions.",
+      "why": "Un algorithme est ordonné : changer l'ordre change le résultat.",
+      "right": "Respecter la séquence."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lire « s ← s + 1 » comme une équation impossible.",
+      "why": "La flèche signifie « devient » : on met à jour la variable.",
+      "right": "s prend l'ancienne valeur de s plus 1."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qu'est une boucle avec un exemple de la vie courante.",
+      "model": "Une boucle répète des instructions plusieurs fois. Pour remplir 10 seaux d'eau, on répète 10 fois : remplir, porter, vider. En programmation, on écrit « répéter 10 fois » au lieu de recopier 10 fois.",
+      "checklist": [
+        "Répétition",
+        "Exemple",
+        "Gain"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Les cartes de recharge",
+      "situation": "Un vendeur vend chaque jour **5 cartes** de **1 000 FCFA** pendant **6 jours**. Il veut programmer le total des ventes.",
+      "tasks": [
+        {
+          "prompt": "Écris les variables et la boucle.",
+          "points": 3,
+          "answer": "total ← 0 ; **répéter 6 fois** : total ← total + 5 × 1 000."
+        },
+        {
+          "prompt": "Que vaut total à la fin ?",
+          "points": 2,
+          "answer": "6 × 5 000 = **30 000 FCFA**."
+        },
+        {
+          "prompt": "Quel test ajouter pour dire « objectif atteint » si total ≥ 25 000 ?",
+          "points": 1,
+          "answer": "**Si total ≥ 25 000 alors afficher « objectif atteint »**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une boucle sert à :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "répéter des instructions"
+          },
+          {
+            "id": "b",
+            "label": "effacer un fichier"
+          },
+          {
+            "id": "c",
+            "label": "choisir un écran"
+          }
+        ],
+        "answer": "a",
+        "hint": "Répétition.",
+        "steps": [
+          "Répéter."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Répéter 4 fois : avancer de 10. Total ?",
+        "answer": "40",
+        "hint": "4 × 10.",
+        "steps": [
+          "40."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "s ← 0 ; pour i de 1 à 5 : s ← s + i. Valeur de s ?",
+        "answer": "15",
+        "hint": "Additionne.",
+        "steps": [
+          "15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "s ← 0 ; pour i de 1 à 10, si i est pair alors s ← s + i. Valeur de s ?",
+        "answer": "30",
+        "hint": "Pairs : 2 à 10.",
+        "steps": [
+          "2+4+6+8+10 = 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un algorithme est une suite ordonnée finie.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Ordre.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Algorithme : suite finie et ordonnée d'instructions.",
+        "Trois structures : séquence, test, boucle.",
+        "Variable : case mémoire dont la valeur change.",
+        "Suivre un programme avec un tableau de suivi."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Algorithme ?",
+          "back": "Suite finie et ordonnée d'instructions."
+        },
+        {
+          "front": "Structure de test ?",
+          "back": "Si… alors… sinon…"
+        },
+        {
+          "front": "Boucle ?",
+          "back": "Répéter des instructions."
+        },
+        {
+          "front": "Variable ?",
+          "back": "Case mémoire à valeur modifiable."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "« Si… alors… sinon » est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un test"
+            },
+            {
+              "id": "b",
+              "label": "une boucle"
+            },
+            {
+              "id": "c",
+              "label": "une variable"
+            }
+          ],
+          "answer": "a",
+          "hint": "Choix.",
+          "steps": [
+            "Un test."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Répéter 7 fois : ajouter 3 à 0. Résultat ?",
+          "answer": "21",
+          "hint": "7 × 3.",
+          "steps": [
+            "21."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "s ← 0 ; pour i de 1 à 4 : s ← s + i × 2. s ?",
+          "answer": "20",
+          "hint": "2+4+6+8.",
+          "steps": [
+            "20."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les structures de base.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Séquence"
+            },
+            {
+              "id": "b",
+              "label": "Boucle"
+            },
+            {
+              "id": "c",
+              "label": "Imprimante"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Structures.",
+          "steps": [
+            "Imprimante : non."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : on peut changer l'ordre des instructions sans changer le résultat.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Ordre.",
+          "steps": [
+            "Non."
+          ]
+        }
+      ]
+    }
+  ]
+}

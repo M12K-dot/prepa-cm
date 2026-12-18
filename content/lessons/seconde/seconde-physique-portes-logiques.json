@@ -1,0 +1,456 @@
+{
+  "slug": "seconde-physique-portes-logiques",
+  "locale": "fr",
+  "topicCode": "PF.PHY.PORTES_LOGIQUES",
+  "title": "Portes logiques et tables de vérité",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Électronique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Définir une variable logique et une porte logique",
+    "Écrire la table de vérité des portes NON, ET, OU, NAND, NOR",
+    "Déterminer la sortie d'un montage simple"
+  ],
+  "competences": [
+    "Construire et lire une table de vérité"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.ELECTRONIQUE"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un ordinateur, une alarme ou un feu tricolore prennent des décisions avec des signaux « oui » ou « non ». En électronique, ces décisions sont prises par de petits circuits appelés portes logiques."
+    },
+    {
+      "type": "definition",
+      "term": "Variable logique",
+      "md": "Une **variable logique** ne prend que deux valeurs : **0** (faux, tension basse) ou **1** (vrai, tension haute). Une **porte logique** est un circuit qui fournit une sortie logique à partir d'une ou plusieurs entrées logiques."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois portes de base",
+      "md": "- **NON (NOT)** : inverse l'entrée. S = Ā.\n- **ET (AND)** : sortie 1 seulement si **toutes** les entrées valent 1. S = A·B.\n- **OU (OR)** : sortie 1 si **au moins une** entrée vaut 1. S = A + B."
+    },
+    {
+      "type": "explain",
+      "title": "Portes dérivées",
+      "md": "- **NAND** : ET suivi de NON : sortie 0 seulement si A = B = 1.\n- **NOR** : OU suivi de NON : sortie 1 seulement si A = B = 0.\n- **OU exclusif (XOR)** : sortie 1 si les deux entrées sont **différentes**."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Table de vérité",
+      "md": "Une **table de vérité** liste toutes les combinaisons des entrées et la sortie correspondante. Avec **n entrées**, il y a **2ⁿ lignes**. Pour A et B : 00, 01, 10, 11.\n\nET : 0, 0, 0, 1. OU : 0, 1, 1, 1. NAND : 1, 1, 1, 0. NOR : 1, 0, 0, 0 (dans l'ordre des lignes 00, 01, 10, 11)."
+    },
+    {
+      "type": "explain",
+      "title": "Applications",
+      "md": "- **Alarme** : sonnerie = (porte ouverte) ET (alarme activée).\n- **Éclairage d'escalier** : OU entre deux interrupteurs.\n- **Ordinateur** : les processeurs sont faits de millions de portes.\nOn associe les portes pour réaliser des fonctions plus complexes."
+    },
+    {
+      "type": "example",
+      "title": "Table du ET",
+      "statement": "Complète la sortie pour A = 1, B = 0.",
+      "steps": [
+        "ET exige A = 1 et B = 1.",
+        "Ici B = 0."
+      ],
+      "result": "S = 0."
+    },
+    {
+      "type": "example",
+      "title": "Lignes d'une table",
+      "statement": "Combien de lignes pour 3 entrées ?",
+      "steps": [
+        "2³ = 8."
+      ],
+      "result": "8 lignes."
+    },
+    {
+      "type": "method",
+      "title": "Étudier un montage logique",
+      "steps": [
+        "Nommer les entrées et la sortie.",
+        "Écrire la table de vérité (2ⁿ lignes).",
+        "Calculer ligne par ligne.",
+        "Interpréter le résultat."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La porte ET donne 1 quand :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Toutes les entrées valent 1"
+          },
+          {
+            "id": "b",
+            "label": "Une seule entrée vaut 1",
+            "whyWrong": "C'est le OU."
+          },
+          {
+            "id": "c",
+            "label": "Aucune entrée ne vaut 1",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "a",
+        "hint": "Condition stricte.",
+        "steps": [
+          "Toutes à 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la porte NON inverse son entrée.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "S = Ā.",
+        "steps": [
+          "Oui."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Sortie du OU pour A = 1 et B = 0 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "0",
+            "whyWrong": "Non."
+          },
+          {
+            "id": "b",
+            "label": "1"
+          },
+          {
+            "id": "c",
+            "label": "Indéterminée",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "b",
+        "hint": "Au moins une entrée à 1.",
+        "steps": [
+          "1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Nombre de lignes de la table pour 2 entrées ?",
+        "answer": "4",
+        "hint": "2².",
+        "steps": [
+          "4."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre ET et OU.",
+      "why": "ET : toutes à 1. OU : au moins une à 1.",
+      "right": "Relire la condition de sortie à 1."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier une ligne de la table.",
+      "why": "Il faut 2ⁿ lignes.",
+      "right": "Vérifier le nombre de combinaisons."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "NAND avec A = 1 et B = 1 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1",
+            "whyWrong": "Ce serait ET."
+          },
+          {
+            "id": "b",
+            "label": "2",
+            "whyWrong": "Impossible."
+          },
+          {
+            "id": "c",
+            "label": "0"
+          }
+        ],
+        "answer": "c",
+        "hint": "Inverse du ET.",
+        "steps": [
+          "0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "NOR avec A = 0 et B = 0 ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "1"
+          },
+          {
+            "id": "b",
+            "label": "0",
+            "whyWrong": "Non."
+          },
+          {
+            "id": "c",
+            "label": "Indéterminée",
+            "whyWrong": "Non."
+          }
+        ],
+        "answer": "a",
+        "hint": "OU = 0 puis NON.",
+        "steps": [
+          "1."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique la différence entre une porte ET et une porte OU.",
+      "model": "Avec ET, la sortie vaut 1 seulement si toutes les entrées valent 1. Avec OU, il suffit qu'une seule entrée soit à 1. ET est plus strict.",
+      "checklist": [
+        "J'ai décrit le ET",
+        "J'ai décrit le OU",
+        "J'ai comparé"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Alarme de coffre",
+      "situation": "Un coffre sonne si la porte est ouverte (A = 1) ET l'alarme est activée (B = 1).",
+      "tasks": [
+        {
+          "prompt": "Quelle porte utiliser ?",
+          "points": 1,
+          "answer": "Une porte **ET**."
+        },
+        {
+          "prompt": "Que vaut la sortie pour A = 1, B = 0 ?",
+          "points": 2,
+          "answer": "**0** : pas de sonnerie."
+        },
+        {
+          "prompt": "Que vaut la sortie pour A = 1, B = 1 ?",
+          "points": 2,
+          "answer": "**1** : la sonnerie retentit."
+        },
+        {
+          "prompt": "Combien de lignes dans la table ?",
+          "points": 1,
+          "answer": "**4**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Variable logique : 0 ou 1.",
+        "NON, ET, OU ; dérivées NAND, NOR, XOR.",
+        "Table de vérité : 2ⁿ lignes.",
+        "ET : toutes à 1 ; OU : au moins une."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Porte ET",
+          "back": "Sortie 1 si toutes les entrées valent 1."
+        },
+        {
+          "front": "Porte OU",
+          "back": "Sortie 1 si au moins une entrée vaut 1."
+        },
+        {
+          "front": "Porte NON",
+          "back": "Inverse l'entrée."
+        },
+        {
+          "front": "2ⁿ",
+          "back": "Nombre de lignes de la table."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Sortie du ET pour A = 0 et B = 1 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0"
+            },
+            {
+              "id": "b",
+              "label": "1",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "2",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "Une entrée à 0.",
+          "steps": [
+            "0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : NOR est un OU suivi d'un NON.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Définition.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Lignes de la table pour 3 entrées ?",
+          "answer": "8",
+          "hint": "2³.",
+          "steps": [
+            "8."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "XOR vaut 1 quand :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Elles sont égales",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "Toutes valent 1",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "c",
+              "label": "Les entrées sont différentes"
+            }
+          ],
+          "answer": "c",
+          "hint": "OU exclusif.",
+          "steps": [
+            "Différentes."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "NON de 1 vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1",
+              "whyWrong": "Non."
+            },
+            {
+              "id": "b",
+              "label": "0"
+            },
+            {
+              "id": "c",
+              "label": "Rien",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "b",
+          "hint": "Inversion.",
+          "steps": [
+            "0."
+          ]
+        }
+      ]
+    }
+  ]
+}

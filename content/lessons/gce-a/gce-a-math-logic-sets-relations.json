@@ -1,0 +1,443 @@
+{
+  "slug": "gce-a-math-logic-sets-relations",
+  "locale": "en",
+  "topicCode": "PG.AMATH.LOGIC_SETS",
+  "title": "Logic, sets and binary relations",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Logic and sets",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use set notation, Venn diagrams and the inclusion-exclusion formula",
+    "Build truth tables and use implication, converse and contrapositive",
+    "Test a binary relation for reflexive, symmetric and transitive properties"
+  ],
+  "competences": [
+    "Count elements of unions and subsets",
+    "Recognise an equivalence relation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PG.5"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A survey in a school finds that some pupils study Physics, some Chemistry and some both. Sets organise such groups, logic decides whether statements are true, and relations describe how elements of a set are linked."
+    },
+    {
+      "type": "explain",
+      "title": "Sets and counting",
+      "md": "A **set** is a collection of distinct objects. Notation: x ∈ A (x belongs to A), A ⊆ B (A is a subset of B), A ∪ B (union), A ∩ B (intersection), A′ (complement), ∅ (empty set). A set with n elements has **2ⁿ subsets**. The number of elements satisfies the **inclusion-exclusion formula**: n(A ∪ B) = n(A) + n(B) − n(A ∩ B). **De Morgan's laws**: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. The Cartesian product A × B has n(A) × n(B) ordered pairs.",
+      "simpler": "Count each element once: add the sets and subtract the overlap."
+    },
+    {
+      "type": "explain",
+      "title": "Propositional logic",
+      "md": "A **proposition** is a statement that is true or false. Connectives: not (¬), and (∧), or (∨), implication p ⇒ q and equivalence p ⇔ q. p ∧ q is true only when both are true; p ∨ q is false only when both are false; **p ⇒ q is false only when p is true and q is false**. For p ⇒ q, the **converse** is q ⇒ p (not equivalent), the **inverse** is ¬p ⇒ ¬q, and the **contrapositive** ¬q ⇒ ¬p is **equivalent** to p ⇒ q. A **tautology** is always true; a **contradiction** is always false. A truth table with n variables has 2ⁿ rows.",
+      "simpler": "An implication is false only when a true statement leads to a false one."
+    },
+    {
+      "type": "explain",
+      "title": "Binary relations",
+      "md": "A **binary relation** R on a set A is a set of ordered pairs (a, b) of elements of A. R is **reflexive** if (a, a) ∈ R for every a; **symmetric** if (a, b) ∈ R implies (b, a) ∈ R; **transitive** if (a, b) and (b, c) in R imply (a, c) ∈ R. A relation with all three properties is an **equivalence relation** and splits A into disjoint **equivalence classes**. Example: 'has the same remainder when divided by 3' on the integers is an equivalence relation.",
+      "simpler": "An equivalence relation sorts a set into classes of 'equal' elements."
+    },
+    {
+      "type": "definition",
+      "term": "Equivalence relation",
+      "md": "A relation that is reflexive, symmetric and transitive."
+    },
+    {
+      "type": "definition",
+      "term": "Contrapositive",
+      "md": "For p ⇒ q, the statement ¬q ⇒ ¬p, which is logically equivalent to the original."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Inclusion-exclusion",
+      "md": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+    },
+    {
+      "type": "formula",
+      "label": "Union of two sets",
+      "expr": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+    },
+    {
+      "type": "formula",
+      "label": "Number of subsets",
+      "expr": "2ⁿ"
+    },
+    {
+      "type": "method",
+      "title": "Solving a Venn diagram problem",
+      "steps": [
+        "Define the sets and the universal set.",
+        "Fill the intersection first.",
+        "Fill the remaining parts of each set by subtraction.",
+        "Fill the outside region with the leftover of the universal set.",
+        "Read off the required number."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Union",
+      "statement": "In a class, 25 pupils study Physics, 18 study Chemistry and 7 study both. How many study at least one?",
+      "steps": [
+        "n(P ∪ C) = 25 + 18 − 7."
+      ],
+      "result": "36 pupils"
+    },
+    {
+      "type": "example",
+      "title": "Contrapositive",
+      "statement": "Write the contrapositive of 'If it rains, the road is wet'.",
+      "steps": [
+        "Negate and swap: if the road is not wet, it did not rain."
+      ],
+      "result": "If the road is not wet, then it did not rain"
+    },
+    {
+      "type": "example",
+      "title": "Relation test",
+      "statement": "Is 'a < b' on the integers symmetric?",
+      "steps": [
+        "3 < 5 but 5 < 3 is false."
+      ],
+      "result": "No, it is not symmetric"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "How many subsets does a set with 4 elements have?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "8",
+            "whyWrong": "That is 2³."
+          },
+          {
+            "id": "b",
+            "label": "16"
+          },
+          {
+            "id": "c",
+            "label": "4",
+            "whyWrong": "That is the number of elements."
+          }
+        ],
+        "answer": "b",
+        "hint": "2ⁿ.",
+        "steps": [
+          "2⁴ = 16."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the contrapositive of p ⇒ q is logically equivalent to p ⇒ q.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "¬q ⇒ ¬p.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "n(A) = 30, n(B) = 22 and n(A ∩ B) = 9. Find n(A ∪ B).",
+        "answer": "43",
+        "hint": "30 + 22 − 9.",
+        "steps": [
+          "43."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "For which values is p ⇒ q false?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "p true, q false"
+          },
+          {
+            "id": "b",
+            "label": "p false, q true",
+            "whyWrong": "Then the implication is true."
+          },
+          {
+            "id": "c",
+            "label": "p false, q false",
+            "whyWrong": "Then the implication is true."
+          }
+        ],
+        "answer": "a",
+        "hint": "Only one row.",
+        "steps": [
+          "p true and q false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A = {1, 2, 3} and B = {a, b, c, d}. How many ordered pairs are in A × B?",
+        "answer": "12",
+        "hint": "3 × 4.",
+        "steps": [
+          "12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The relation 'has the same remainder when divided by 3' on the integers is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "an equivalence relation"
+          },
+          {
+            "id": "b",
+            "label": "only reflexive",
+            "whyWrong": "It has all three properties."
+          },
+          {
+            "id": "c",
+            "label": "not transitive",
+            "whyWrong": "It is transitive."
+          }
+        ],
+        "answer": "a",
+        "hint": "Check the three properties.",
+        "steps": [
+          "Equivalence relation."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating the converse as equivalent to the original implication.",
+      "why": "'If it rains, the road is wet' does not imply 'if the road is wet, it rained' (a truck may have washed it).",
+      "right": "Only the contrapositive is equivalent."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how to count |A ∪ B| correctly.",
+      "model": "Add n(A) and n(B), then subtract the elements in both, because they were counted twice.",
+      "checklist": [
+        "I added both sets",
+        "I subtracted the intersection",
+        "I explained double counting"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Survey of languages",
+      "situation": "In a group of 60 students, 35 speak French, 28 speak English and 10 speak neither.",
+      "tasks": [
+        {
+          "prompt": "How many speak at least one language?",
+          "points": 1,
+          "hint": "Subtract those who speak neither.",
+          "answer": "60 − 10 = 50."
+        },
+        {
+          "prompt": "How many speak both?",
+          "points": 2,
+          "hint": "Use inclusion-exclusion.",
+          "answer": "35 + 28 − 50 = 13."
+        },
+        {
+          "prompt": "How many speak French only?",
+          "points": 1,
+          "hint": "Subtract the overlap.",
+          "answer": "35 − 13 = 22."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "n(A ∪ B)",
+          "back": "n(A) + n(B) − n(A ∩ B)"
+        },
+        {
+          "front": "Subsets of n elements",
+          "back": "2ⁿ"
+        },
+        {
+          "front": "Contrapositive",
+          "back": "¬q ⇒ ¬p, equivalent to p ⇒ q"
+        },
+        {
+          "front": "Equivalence relation",
+          "back": "Reflexive, symmetric, transitive"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Sets are counted with inclusion-exclusion.",
+        "An implication is false only for true-false.",
+        "The contrapositive is equivalent; the converse is not.",
+        "Equivalence relations split a set into classes."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "How many rows has a truth table with 3 variables?",
+          "answer": "8",
+          "hint": "2ⁿ.",
+          "steps": [
+            "2³ = 8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "De Morgan: (A ∪ B)′ equals:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A′ ∩ B′"
+            },
+            {
+              "id": "b",
+              "label": "A′ ∪ B′",
+              "whyWrong": "That is for (A ∩ B)′."
+            },
+            {
+              "id": "c",
+              "label": "A ∩ B",
+              "whyWrong": "Not equal."
+            }
+          ],
+          "answer": "a",
+          "hint": "Swap union and intersection.",
+          "steps": [
+            "A′ ∩ B′."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: p ∨ q is false only when both p and q are false.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Or is true if at least one is true.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A set has 6 elements. How many subsets has it?",
+          "answer": "64",
+          "hint": "2⁶.",
+          "steps": [
+            "64."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A relation that is reflexive, symmetric and transitive is called:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "an equivalence relation"
+            },
+            {
+              "id": "b",
+              "label": "a function",
+              "whyWrong": "Not necessarily."
+            },
+            {
+              "id": "c",
+              "label": "a partial order",
+              "whyWrong": "That needs antisymmetry."
+            }
+          ],
+          "answer": "a",
+          "hint": "Equivalence.",
+          "steps": [
+            "Equivalence relation."
+          ]
+        }
+      ]
+    }
+  ]
+}

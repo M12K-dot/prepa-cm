@@ -1,0 +1,328 @@
+{
+  "slug": "tech-documents-commerciaux",
+  "locale": "fr",
+  "topicCode": "TE.COMM.DOCUMENTS",
+  "title": "Documents commerciaux",
+  "subject": "COMM",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4"
+  ],
+  "chapter": "Commerce : documents",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer les documents",
+    "Calculer une facture",
+    "Appliquer remises et TVA"
+  ],
+  "competences": [
+    "Maîtriser : Documents commerciaux"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.COMM.DOCUMENTS"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une vente laisse des traces : **commande**, **livraison**, **facture**, **règlement**. Chaque document a un rôle. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Les documents",
+      "md": "Le **bon de commande** est émis par l'acheteur. Le **bon de livraison** accompagne la marchandise. La **facture** est émise par le vendeur : elle indique les références, quantités, prix unitaires, remises, **net commercial**, **TVA** et **net à payer TTC**. L'**avoir** annule ou réduit une facture. Le **reçu** prouve un paiement. Conserver ces documents est obligatoire."
+    },
+    {
+      "type": "explain",
+      "title": "Calculs",
+      "md": "**Montant brut = quantité × prix unitaire HT**. **Remise = brut × taux**. **Net commercial = brut − remise**. **TVA = net × 19,25 %**. **TTC = net + TVA**. **Net à payer = TTC − acompte**. Exemple : 10 articles à 5 000 F, remise 10 % : brut 50 000 ; remise 5 000 ; net 45 000 ; TVA 8 662,5 ; TTC 53 662,5 F."
+    },
+    {
+      "type": "example",
+      "title": "Facture",
+      "statement": "10 articles à 5 000 F HT, remise 10 %, TVA 19,25 %.",
+      "steps": [
+        "Brut 50 000.",
+        "Net 45 000.",
+        "TVA = 45 000 × 0,1925."
+      ],
+      "result": "TTC = 53 662,5 F."
+    },
+    {
+      "type": "example",
+      "title": "Document",
+      "statement": "Le client reçoit la marchandise avec un papier à signer.",
+      "steps": [
+        "Il accompagne la livraison."
+      ],
+      "result": "Bon de livraison."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Brut (F) : 10 articles à 5 000 F.",
+        "answer": "50000",
+        "tolerance": 0,
+        "hint": "10 × 5 000.",
+        "steps": [
+          "10 × 5 000. Résultat : 50000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Remise (F) : 10 % de 50 000.",
+        "answer": "5000",
+        "tolerance": 0,
+        "hint": "10 %.",
+        "steps": [
+          "10 %. Résultat : 5000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Net commercial (F) : 50 000 − 5 000.",
+        "answer": "45000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 45000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "TVA (F) à 19,25 % de 45 000 :",
+        "answer": "8662.5",
+        "tolerance": 0,
+        "hint": "× 0,1925.",
+        "steps": [
+          "× 0,1925. Résultat : 8662.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "TTC (F) : net 45 000 + TVA 8 662,5.",
+        "answer": "53662.5",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 53662.5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer la TVA sur le brut au lieu du net commercial.",
+      "why": "La remise est déduite avant la TVA.",
+      "right": "TVA sur le net commercial."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Une facture complète",
+      "situation": "Facture : 20 articles à 2 500 F HT, remise de 20 %, TVA 19,25 %.",
+      "tasks": [
+        {
+          "prompt": "Calcule le brut et la remise.",
+          "points": 2,
+          "hint": "20 × 2 500 puis 20 %.",
+          "answer": "Brut 50 000 ; remise 10 000."
+        },
+        {
+          "prompt": "Calcule le net commercial et la TVA.",
+          "points": 3,
+          "hint": "40 000 × 0,1925.",
+          "answer": "Net 40 000 ; TVA 7 700."
+        },
+        {
+          "prompt": "Calcule le TTC.",
+          "points": 1,
+          "hint": "Net + TVA.",
+          "answer": "47 700 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Commande, livraison, facture, règlement.",
+        "Brut = quantité × prix.",
+        "Net = brut − remise.",
+        "TVA 19,25 % sur le net.",
+        "TTC = net + TVA."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Bon de commande",
+          "back": "Émis par l'acheteur."
+        },
+        {
+          "front": "Bon de livraison",
+          "back": "Accompagne la marchandise."
+        },
+        {
+          "front": "Facture",
+          "back": "Émise par le vendeur."
+        },
+        {
+          "front": "Net commercial",
+          "back": "Brut − remise."
+        },
+        {
+          "front": "TTC",
+          "back": "Net + TVA."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le document émis par l'acheteur est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la facture",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le bon de commande"
+            },
+            {
+              "id": "c",
+              "label": "l'avoir",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Début de l'achat.",
+          "steps": [
+            "La bonne réponse est : le bon de commande."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le document qui accompagne la marchandise est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le reçu",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la facture d'avoir",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "le bon de livraison"
+            }
+          ],
+          "answer": "c",
+          "hint": "Livraison.",
+          "steps": [
+            "La bonne réponse est : le bon de livraison."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'avoir sert à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "réduire ou annuler une facture"
+            },
+            {
+              "id": "b",
+              "label": "commander",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "payer",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Retour de marchandise.",
+          "steps": [
+            "La bonne réponse est : réduire ou annuler une facture."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Net à payer (F) : TTC 100 000 − acompte 30 000.",
+          "answer": "70000",
+          "tolerance": 0,
+          "hint": "Différence.",
+          "steps": [
+            "Différence. Résultat : 70000."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "TVA (F) à 19,25 % de 100 000 :",
+          "answer": "19250",
+          "tolerance": 0,
+          "hint": "× 0,1925.",
+          "steps": [
+            "× 0,1925. Résultat : 19250."
+          ]
+        }
+      ]
+    }
+  ]
+}

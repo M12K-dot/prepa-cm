@@ -1,0 +1,353 @@
+{
+  "slug": "concours-sci-biologie-agriculture-elevage",
+  "locale": "fr",
+  "topicCode": "CS.SVT.AGRO",
+  "title": "Biologie appliquée à l'agriculture et l'élevage",
+  "subject": "SVT",
+  "exams": [
+    "FASA",
+    "ENSAI"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [],
+  "chapter": "SVT : biologie appliquée",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Relier biologie végétale et rendement",
+    "Calculer des indicateurs d'élevage",
+    "Connaître les bases de la santé animale"
+  ],
+  "competences": [
+    "Maîtriser : Biologie appliquée à l'agriculture et l'élevage"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CS.SVT.AGRO"
+  ],
+  "sources": [
+    "recon-concours-sci"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "La biologie sert l'agriculture et l'élevage : une plante bien nourrie produit plus, un poulet bien soigné pond plus. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Plantes et sols",
+      "md": "La **photosynthèse** produit du glucose à partir de CO₂, d'eau et de lumière, avec libération de dioxygène. La plante absorbe l'**eau et les sels minéraux** par ses racines. Un sol fertile contient de l'**humus**, de l'eau, de l'air et des minéraux. Reproduction : **sexuée** (graines) ou **asexuée** (bouturage du manioc, greffage du cacaoyer, drageons du bananier). La **rotation des cultures** et les **légumineuses** (arachide, haricot) enrichissent le sol en azote."
+    },
+    {
+      "type": "explain",
+      "title": "Élevage",
+      "md": "**Indice de consommation = aliment consommé / gain de poids**. **Taux de mortalité = animaux morts / effectif × 100**. **Taux de ponte = œufs / (nombre de poules × nombre de jours) × 100**. La santé animale repose sur la **vaccination** (par exemple contre la maladie de Newcastle chez les volailles), l'hygiène du bâtiment, une alimentation équilibrée et l'accès à l'eau propre."
+    },
+    {
+      "type": "example",
+      "title": "Indice de consommation",
+      "statement": "Un poulet a consommé 6 kg d'aliment et gagné 2 kg.",
+      "steps": [
+        "6/2."
+      ],
+      "result": "Indice de consommation : 3."
+    },
+    {
+      "type": "example",
+      "title": "Taux de ponte",
+      "statement": "100 poules pondent 70 œufs en un jour.",
+      "steps": [
+        "70/(100 × 1) × 100."
+      ],
+      "result": "Taux de ponte : 70 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Indice de consommation : 6 kg d'aliment pour 2 kg de gain.",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "Aliment/gain.",
+        "steps": [
+          "Aliment/gain. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Taux de ponte (%) : 70 œufs, 100 poules, 1 jour.",
+        "answer": "70",
+        "tolerance": 0,
+        "hint": "Œufs/poules × 100.",
+        "steps": [
+          "Œufs/poules × 100. Résultat : 70."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Taux de mortalité (%) : 20 morts sur 400 poussins.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Morts/effectif.",
+        "steps": [
+          "Morts/effectif. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Animaux vivants : 400 poussins, 20 morts.",
+        "answer": "380",
+        "tolerance": 0,
+        "hint": "400 − 20.",
+        "steps": [
+          "400 − 20. Résultat : 380."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Œufs en 2 jours : 100 poules, taux de ponte 60 % (par jour).",
+        "answer": "120",
+        "tolerance": 0,
+        "hint": "60 × 2.",
+        "steps": [
+          "60 × 2. Résultat : 120."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre bouturage et semis.",
+      "why": "Le bouturage reproduit la plante sans graine (asexué) ; le semis utilise des graines.",
+      "right": "Manioc : bouturage ; maïs : semis."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un élevage de poulets",
+      "situation": "Un éleveur a 500 poulets de chair. Pendant la bande, 25 meurent. Les survivants consomment au total 2 850 kg d'aliment et gagnent 1 140 kg de poids.",
+      "tasks": [
+        {
+          "prompt": "Quel est le taux de mortalité ?",
+          "points": 2,
+          "hint": "25/500.",
+          "answer": "5 %."
+        },
+        {
+          "prompt": "Quel est l'indice de consommation ?",
+          "points": 3,
+          "hint": "2 850/1 140.",
+          "answer": "2,5."
+        },
+        {
+          "prompt": "Combien de poulets survivent ?",
+          "points": 1,
+          "hint": "500 − 25.",
+          "answer": "475."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Photosynthèse : CO₂, eau, lumière.",
+        "Humus et sels minéraux.",
+        "Bouturage, greffage, semis.",
+        "Indice = aliment/gain.",
+        "Vaccination des volailles."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Photosynthèse",
+          "back": "CO₂ + eau + lumière → glucose + O₂."
+        },
+        {
+          "front": "Bouturage",
+          "back": "Reproduction asexuée."
+        },
+        {
+          "front": "Légumineuse",
+          "back": "Enrichit le sol en azote."
+        },
+        {
+          "front": "Indice de consommation",
+          "back": "Aliment/gain."
+        },
+        {
+          "front": "Newcastle",
+          "back": "Maladie virale des volailles."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La photosynthèse absorbe :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'oxygène",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le dioxyde de carbone"
+            },
+            {
+              "id": "c",
+              "label": "l'azote gazeux seulement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "CO₂.",
+          "steps": [
+            "La bonne réponse est : le dioxyde de carbone."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le manioc se reproduit par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "semis de graines uniquement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "greffage obligatoire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "bouturage"
+            }
+          ],
+          "answer": "c",
+          "hint": "Tiges.",
+          "steps": [
+            "La bonne réponse est : bouturage."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Les légumineuses enrichissent le sol en :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "azote"
+            },
+            {
+              "id": "b",
+              "label": "calcaire",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "sel",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Nodosités.",
+          "steps": [
+            "La bonne réponse est : azote."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La vaccination protège les volailles contre :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le paludisme",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "la maladie de Newcastle"
+            },
+            {
+              "id": "c",
+              "label": "le diabète",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Prévention.",
+          "steps": [
+            "La bonne réponse est : la maladie de Newcastle."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'humus est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un engrais chimique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "un parasite",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "la matière organique du sol"
+            }
+          ],
+          "answer": "c",
+          "hint": "Fertilité.",
+          "steps": [
+            "La bonne réponse est : la matière organique du sol."
+          ]
+        }
+      ]
+    }
+  ]
+}

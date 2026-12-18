@@ -1,0 +1,417 @@
+{
+  "slug": "cep-math-perimetres-aires",
+  "locale": "fr",
+  "topicCode": "CEP.MATH_GEOMETRIE",
+  "title": "Périmètres et aires du carré, du rectangle, du triangle et du cercle",
+  "subject": "MATH",
+  "exams": [
+    "CEP"
+  ],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Géométrie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer le périmètre (le tour) et l'aire (la surface) d'une figure",
+    "Calculer le périmètre et l'aire du carré, du rectangle, du triangle et du cercle",
+    "Utiliser les unités d'aire et les mesures agraires (ha, a, ca)"
+  ],
+  "competences": [
+    "Choisir la bonne formule selon la figure et la question posée",
+    "Résoudre un problème de clôture ou de terrain"
+  ],
+  "prerequisites": [
+    "CEP.MATH_MESURES"
+  ],
+  "syllabusRefs": [
+    "CEP.MATH.GEO.1",
+    "CEP.MATH.GEO.2"
+  ],
+  "sources": [
+    "cep-minedub-curriculum-primaire-2018"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Monsieur Tchakounté veut clôturer son terrain à Dschang avec du fil barbelé et y planter des choux. Pour acheter le fil, il doit connaître le **tour** du terrain : c'est le **périmètre**. Pour savoir combien de choux planter, il doit connaître la **surface** : c'est l'**aire**.\n\nCette leçon t'apprend les formules et surtout à ne pas confondre les deux."
+    },
+    {
+      "type": "explain",
+      "title": "Périmètre ou aire ?",
+      "md": "- Le **périmètre** est la longueur du **tour** de la figure. C'est une longueur : on l'exprime en m, cm, km…\n- L'**aire** est la mesure de la **surface** à l'intérieur. On l'exprime en **unités carrées** : m², cm², km²…\n\nUn carré de 1 m de côté a une aire de **1 m²** (un mètre carré).",
+      "simpler": "Périmètre : tu marches autour du champ. Aire : tu balaies toute la cour.",
+      "more": "Deux figures peuvent avoir le même périmètre et des aires différentes. Un rectangle de 9 m sur 1 m et un carré de 5 m de côté ont tous deux 20 m de périmètre, mais leurs aires sont 9 m² et 25 m²."
+    },
+    {
+      "type": "lab",
+      "title": "Périmètre et aire d'un rectangle",
+      "md": "Change la longueur L et la largeur l. Le périmètre fait le tour ; l'aire remplit l'intérieur.",
+      "params": [
+        {
+          "name": "L",
+          "label": "longueur L (cm)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 8
+        },
+        {
+          "name": "l",
+          "label": "largeur l (cm)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 5
+        }
+      ],
+      "outputs": [
+        {
+          "label": "périmètre P = 2(L + l)",
+          "expr": "2*(L+l)",
+          "unit": "cm",
+          "digits": 0
+        },
+        {
+          "label": "aire A = L × l",
+          "expr": "L*l",
+          "unit": "cm²",
+          "digits": 0
+        }
+      ],
+      "caption": "Deux rectangles de même périmètre peuvent avoir des aires différentes."
+    },
+    {
+      "type": "formula",
+      "label": "Carré de côté c",
+      "expr": "Périmètre = c × 4 ; Aire = c × c"
+    },
+    {
+      "type": "formula",
+      "label": "Rectangle de longueur L et de largeur l",
+      "expr": "Périmètre = (L + l) × 2 ; Aire = L × l"
+    },
+    {
+      "type": "formula",
+      "label": "Triangle de base b et de hauteur h",
+      "expr": "Aire = (b × h) ÷ 2 ; Périmètre = somme des trois côtés"
+    },
+    {
+      "type": "formula",
+      "label": "Cercle de rayon r et de diamètre d (on prend π ≈ 3,14)",
+      "expr": "Périmètre (circonférence) = d × 3,14 ; Aire = r × r × 3,14",
+      "md": "Le diamètre vaut deux fois le rayon : d = r × 2."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 120'><rect x='10' y='20' width='120' height='70' fill='#d1fae5' stroke='#047857' stroke-width='2'/><text x='55' y='108' font-size='12' fill='#0f172a'>L = 12 m</text><text x='136' y='60' font-size='12' fill='#0f172a'>l = 7 m</text><polygon points='190,90 290,90 230,25' fill='#fde68a' stroke='#b45309' stroke-width='2'/><line x1='230' y1='25' x2='230' y2='90' stroke='#b45309' stroke-dasharray='4 3'/><text x='234' y='65' font-size='12' fill='#0f172a'>h</text><text x='232' y='108' font-size='12' fill='#0f172a'>b</text></svg>",
+      "alt": "À gauche, un rectangle vert de longueur 12 m et de largeur 7 m. À droite, un triangle jaune avec sa base b et sa hauteur h tracée en pointillés.",
+      "caption": "La hauteur d'un triangle est perpendiculaire à la base."
+    },
+    {
+      "type": "example",
+      "title": "Clôturer et cultiver un terrain",
+      "statement": "Le terrain rectangulaire de M. Tchakounté mesure 12 m de long et 7 m de large. Calcule son périmètre et son aire.",
+      "steps": [
+        "Périmètre = (12 + 7) × 2 = 19 × 2 = 38 m.",
+        "Aire = 12 × 7 = 84 m²."
+      ],
+      "result": "Il faut 38 m de fil pour un tour ; le terrain a une aire de 84 m²."
+    },
+    {
+      "type": "example",
+      "title": "Une table ronde",
+      "statement": "Une table ronde a un rayon de 50 cm. Calcule le tour de la table et l'aire de son plateau (π ≈ 3,14).",
+      "steps": [
+        "Diamètre : 50 × 2 = 100 cm.",
+        "Circonférence : 100 × 3,14 = 314 cm.",
+        "Aire : 50 × 50 × 3,14 = 2 500 × 3,14 = 7 850 cm²."
+      ],
+      "result": "Tour : 314 cm ; aire : 7 850 cm²."
+    },
+    {
+      "type": "explain",
+      "title": "Unités d'aire et mesures agraires",
+      "md": "Entre deux unités d'aire voisines, on multiplie par **100** (et non par 10) : 1 m² = 100 dm², 1 dm² = 100 cm².\n\nPour les champs et les terrains, on utilise les **mesures agraires** :\n\n- 1 **hectare** (ha) = 10 000 m² (un carré de 100 m de côté) ;\n- 1 **are** (a) = 100 m² (un carré de 10 m de côté) ;\n- 1 **centiare** (ca) = 1 m².\n\nDonc 1 ha = 100 a.",
+      "simpler": "Une plantation se mesure en hectares, une parcelle en ville en ares ou en mètres carrés."
+    },
+    {
+      "type": "example",
+      "title": "Une plantation en hectares",
+      "statement": "Une cacaoyère rectangulaire mesure 250 m sur 120 m. Exprime son aire en hectares.",
+      "steps": [
+        "Aire = 250 × 120 = 30 000 m².",
+        "1 ha = 10 000 m², donc 30 000 ÷ 10 000 = 3."
+      ],
+      "result": "La cacaoyère couvre 3 ha.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "On veut savoir combien de mètres de grillage il faut pour entourer un jardin. Que doit-on calculer ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le périmètre"
+          },
+          {
+            "id": "b",
+            "label": "L'aire",
+            "whyWrong": "L'aire mesure la surface intérieure, pas le tour."
+          },
+          {
+            "id": "c",
+            "label": "Le diamètre",
+            "whyWrong": "Le diamètre ne concerne que le cercle et ne donne pas le tour."
+          }
+        ],
+        "answer": "a",
+        "hint": "Le grillage fait le tour du jardin.",
+        "steps": [
+          "Entourer = faire le tour : on calcule le périmètre."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 1 m² = 10 dm².",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Un carré de 1 m de côté, c'est un carré de 10 dm sur 10 dm.",
+        "steps": [
+          "1 m² = 10 dm × 10 dm = 100 dm².",
+          "L'affirmation est fausse."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une salle de classe carrée a 9 m de côté. Quelle est son aire en m² ?",
+        "answer": "81",
+        "hint": "Aire du carré = côté × côté.",
+        "steps": [
+          "9 × 9 = 81 m²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un panneau triangulaire a une base de 80 cm et une hauteur de 60 cm. Calcule son aire en cm².",
+        "answer": "2400",
+        "hint": "(base × hauteur) ÷ 2.",
+        "steps": [
+          "80 × 60 = 4 800.",
+          "4 800 ÷ 2 = 2 400 cm²."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire l'aire d'un rectangle de 5 m sur 3 m : 15 m.",
+      "why": "Une aire s'exprime en unités carrées. 15 m serait une longueur.",
+      "right": "Aire = 5 × 3 = 15 m²"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Aire du cercle de rayon 4 cm : 4 × 2 × 3,14 = 25,12 cm².",
+      "why": "On a calculé la circonférence (d × 3,14), pas l'aire. Pour l'aire, on multiplie le rayon par lui-même.",
+      "right": "Aire = 4 × 4 × 3,14 = 50,24 cm²"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un champ rectangulaire de 45 m sur 30 m doit être entouré de 3 rangs de fil barbelé. Quelle longueur de fil faut-il, en mètres ?",
+        "answer": "450",
+        "hint": "Calcule d'abord le périmètre, puis multiplie par le nombre de rangs.",
+        "steps": [
+          "Périmètre = (45 + 30) × 2 = 150 m.",
+          "3 rangs : 150 × 3 = 450 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Un terrain rectangulaire de 40 m sur 25 m est vendu à 15 000 FCFA le mètre carré. Quel est le prix du terrain en FCFA ?",
+        "answer": "15000000",
+        "hint": "Calcule l'aire, puis multiplie par le prix d'un mètre carré.",
+        "steps": [
+          "Aire = 40 × 25 = 1 000 m².",
+          "Prix = 1 000 × 15 000 = 15 000 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Périmètre = longueur du tour (m, cm…) ; aire = surface intérieure (m², cm²…).",
+        "Carré : P = c × 4, A = c × c. Rectangle : P = (L + l) × 2, A = L × l.",
+        "Triangle : A = (b × h) ÷ 2.",
+        "Cercle : P = d × 3,14 ; A = r × r × 3,14 ; d = r × 2.",
+        "1 ha = 100 a = 10 000 m² ; 1 a = 100 m² ; 1 ca = 1 m²."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Périmètre du rectangle",
+          "back": "(L + l) × 2"
+        },
+        {
+          "front": "Aire du triangle",
+          "back": "(base × hauteur) ÷ 2"
+        },
+        {
+          "front": "Circonférence du cercle",
+          "back": "diamètre × 3,14"
+        },
+        {
+          "front": "Aire du disque",
+          "back": "rayon × rayon × 3,14"
+        },
+        {
+          "front": "1 hectare = … m²",
+          "back": "10 000 m²"
+        },
+        {
+          "front": "1 are = … m²",
+          "back": "100 m²"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Quel est le périmètre d'un carré de 6 cm de côté, en cm ?",
+          "answer": "24",
+          "hint": "Côté × 4.",
+          "steps": [
+            "6 × 4 = 24 cm."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un puits rond a un diamètre de 2 m. Quelle est sa circonférence en mètres (π ≈ 3,14) ?",
+          "answer": "6.28",
+          "tolerance": 0.001,
+          "hint": "Circonférence = diamètre × 3,14.",
+          "steps": [
+            "2 × 3,14 = 6,28 m."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque calcul à ce qu'il donne.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "L × l"
+              },
+              {
+                "id": "2",
+                "label": "(L + l) × 2"
+              },
+              {
+                "id": "3",
+                "label": "(b × h) ÷ 2"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Aire du triangle"
+              },
+              {
+                "id": "b",
+                "label": "Aire du rectangle"
+              },
+              {
+                "id": "c",
+                "label": "Périmètre du rectangle"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Une somme puis × 2 donne un tour.",
+          "steps": [
+            "L × l : aire du rectangle.",
+            "(L + l) × 2 : périmètre du rectangle.",
+            "(b × h) ÷ 2 : aire du triangle."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Combien d'ares mesure un terrain de 2 500 m² ?",
+          "answer": "25",
+          "hint": "1 a = 100 m².",
+          "steps": [
+            "2 500 ÷ 100 = 25 a."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Le périmètre d'un terrain rectangulaire est 60 m. Sa longueur est 18 m. Quelle est son aire en m² ?",
+          "answer": "216",
+          "hint": "Le demi-périmètre est L + l. Trouve d'abord la largeur.",
+          "steps": [
+            "Demi-périmètre : 60 ÷ 2 = 30 m.",
+            "Largeur : 30 − 18 = 12 m.",
+            "Aire : 18 × 12 = 216 m²."
+          ]
+        }
+      ]
+    }
+  ]
+}

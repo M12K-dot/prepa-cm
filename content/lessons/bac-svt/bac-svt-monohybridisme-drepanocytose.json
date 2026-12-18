@@ -1,0 +1,351 @@
+{
+  "slug": "bac-svt-monohybridisme-drepanocytose",
+  "locale": "fr",
+  "topicCode": "SVT.GENETIQUE",
+  "title": "Transmission d'un caractère : monohybridisme et drépanocytose",
+  "subject": "SVT",
+  "exams": ["BAC_D", "CL_TLE"],
+  "level": "Terminale",
+  "series": ["D"],
+  "chapter": "Reproduction et hérédité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Interpréter les résultats d'un croisement portant sur un seul caractère (monohybridisme)",
+    "Distinguer dominance, récessivité et codominance",
+    "Utiliser un échiquier de croisement pour calculer un risque génétique, par exemple pour la drépanocytose"
+  ],
+  "competences": [
+    "Établir le génotype des parents à partir des proportions observées dans la descendance",
+    "Conseiller un couple sur le risque d'avoir un enfant drépanocytaire"
+  ],
+  "prerequisites": ["PF.SVT.MEIOSE"],
+  "syllabusRefs": ["BAC-SVT.TLE.MONOHYBRIDISME"],
+  "sources": ["bac-svt-dres-sud-bac-d-2026"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Bafoussam, Mireille et Paul, tous deux en bonne santé, vont se marier. Au centre de santé, on leur propose un test d'électrophorèse de l'hémoglobine : tous les deux sont **AS**. Le médecin leur explique qu'à chaque grossesse, il y a un risque sur quatre que l'enfant soit drépanocytaire (**SS**).\n\nD'où vient ce « un sur quatre » ? C'est exactement ce que la génétique du **monohybridisme** permet de comprendre : la transmission d'un seul caractère, gouverné par un seul gène, d'une génération à l'autre."
+    },
+    {
+      "type": "explain",
+      "title": "Gène, allèles, génotype et phénotype",
+      "md": "Un **gène** est une portion d'ADN qui occupe une place précise, le **locus**, sur un chromosome. Il peut exister sous plusieurs versions : les **allèles**.\n\nChez les êtres diploïdes comme l'Homme, les chromosomes vont par paires : chaque cellule possède donc **deux allèles** de chaque gène (un venu du père, un venu de la mère).\n\n- Si les deux allèles sont identiques, l'individu est **homozygote** (ex. AA).\n- S'ils sont différents, il est **hétérozygote** (ex. AS).\n\nLe **génotype** est la combinaison d'allèles ; le **phénotype** est le caractère observable (forme des hématies, couleur d'une fleur, anémie ou non).",
+      "simpler": "Imagine une recette écrite deux fois dans ton cahier : une copie vient de ta mère, l'autre de ton père. Les deux copies peuvent être identiques ou un peu différentes. Ce que l'on voit chez toi dépend de la façon dont ces deux copies « s'expriment » ensemble.",
+      "more": "Un gamète ne contient qu'un seul allèle de chaque gène, car la méiose sépare les chromosomes homologues. C'est la **pureté des gamètes** : un gamète est toujours « pur » pour un gène donné."
+    },
+    {
+      "type": "hotspots",
+      "title": "Croisement de deux hétérozygotes",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#f8fafc'/><circle cx='120' cy='45' r='28' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><circle cx='111' cy='45' r='8' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='129' cy='45' r='8' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='280' cy='45' r='28' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><circle cx='271' cy='45' r='8' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='289' cy='45' r='8' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='60' cy='130' r='14' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='60' cy='220' r='14' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='175' cy='100' r='14' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='285' cy='100' r='14' fill='#fecaca' stroke='#334155' stroke-width='2'/><rect x='120' y='120' width='110' height='90' rx='6' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><rect x='230' y='120' width='110' height='90' rx='6' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><rect x='120' y='210' width='110' height='80' rx='6' fill='#ddd6fe' stroke='#334155' stroke-width='2'/><rect x='230' y='210' width='110' height='80' rx='6' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='164' cy='165' r='10' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='186' cy='165' r='10' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='274' cy='165' r='10' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='296' cy='165' r='10' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='164' cy='250' r='10' fill='#bfdbfe' stroke='#334155' stroke-width='2'/><circle cx='186' cy='250' r='10' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='274' cy='250' r='10' fill='#fecaca' stroke='#334155' stroke-width='2'/><circle cx='296' cy='250' r='10' fill='#fecaca' stroke='#334155' stroke-width='2'/><path d='M105 72L68 115M75.5 112.2L68 115L69.7 107.2' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/><path d='M135 72L170 85M164.8 79.0L170 85L162.1 86.2' fill='none' stroke='#334155' stroke-width='2' stroke-linecap='round'/></svg>",
+      "alt": "Deux parents hétérozygotes, leurs gamètes sur les bords d'un échiquier à quatre cases.",
+      "points": [
+        {
+          "x": 30,
+          "y": 15,
+          "label": "Parent hétérozygote (AS)",
+          "md": "Il porte l'allèle normal A et l'allèle S. Porteur sain en général, il peut transmettre S."
+        },
+        {
+          "x": 43.8,
+          "y": 33.3,
+          "label": "Gamète portant l'allèle A",
+          "md": "La ségrégation à la méiose donne un seul allèle par gamète : A avec une probabilité de 1/2."
+        },
+        {
+          "x": 71.3,
+          "y": 33.3,
+          "label": "Gamète portant l'allèle S",
+          "md": "L'autre moitié des gamètes porte S."
+        },
+        {
+          "x": 50,
+          "y": 46.7,
+          "label": "Enfant AA (1/4)",
+          "md": "Homozygote normal."
+        },
+        {
+          "x": 78.8,
+          "y": 63.3,
+          "label": "Enfant AS (1/2 au total)",
+          "md": "Deux cases de l'échiquier donnent un hétérozygote AS."
+        },
+        {
+          "x": 78.8,
+          "y": 91.7,
+          "label": "Enfant SS (1/4)",
+          "md": "Homozygote drépanocytaire : il est **malade**."
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Dominance, récessivité et codominance",
+      "md": "Chez un hétérozygote :\n\n- un allèle est **dominant** s'il s'exprime seul dans le phénotype ; l'autre est alors **récessif** ;\n- deux allèles sont **codominants** s'ils s'expriment tous les deux dans le phénotype ;\n- on parle de **dominance incomplète** (ou intermédiaire) quand l'hétérozygote a un phénotype intermédiaire entre ceux des deux homozygotes."
+    },
+    {
+      "type": "explain",
+      "title": "Les deux lois de Mendel en monohybridisme",
+      "md": "On croise deux lignées pures qui diffèrent par un seul caractère (parents P1 et P2).\n\n1. **Uniformité de la F1** : tous les hybrides de première génération ont le même phénotype. S'il ressemble à l'un des parents, l'allèle de ce parent est dominant.\n2. **Disjonction des allèles en F2** : en croisant les F1 entre eux, on obtient en F2 les proportions **3/4 – 1/4** (dominance complète) ou **1/4 – 1/2 – 1/4** (codominance ou dominance incomplète).\n\nCes proportions s'expliquent par la méiose : chaque F1 hétérozygote produit 50 % de gamètes portant un allèle et 50 % portant l'autre, et la fécondation les réunit au hasard.",
+      "simpler": "La F1 est toute pareille. En F2, le caractère caché « réapparaît » chez un quart des descendants."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Croisement-test (test-cross)",
+      "md": "Pour connaître le génotype d'un individu de phénotype dominant, on le croise avec un **homozygote récessif**.\n\n- Descendance 100 % de phénotype dominant → l'individu testé est **homozygote**.\n- Descendance 50 % dominant – 50 % récessif → l'individu testé est **hétérozygote**."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice de monohybridisme",
+      "steps": [
+        "Vérifier qu'un seul caractère est étudié et que les parents sont de lignée pure.",
+        "Analyser la F1 : uniforme ? Quel phénotype ? En déduire la relation de dominance.",
+        "Choisir des symboles d'allèles (majuscule pour le dominant, minuscule pour le récessif ; deux majuscules en cas de codominance).",
+        "Écrire les génotypes des parents, puis leurs gamètes avec leurs proportions.",
+        "Construire l'échiquier de croisement et comparer les proportions théoriques aux résultats observés."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Belle-de-nuit : un cas de dominance incomplète",
+      "statement": "On croise une belle-de-nuit à fleurs rouges (lignée pure) avec une belle-de-nuit à fleurs blanches (lignée pure). Toute la F1 a des fleurs roses. La F2 donne 52 rouges, 101 roses et 49 blanches. Interprète.",
+      "steps": [
+        "La F1 est uniforme (rose) : première loi de Mendel respectée ; le phénotype est intermédiaire, donc aucun allèle ne domine l'autre.",
+        "Allèles : R (rouge) et B (blanc). Parents RR × BB ; F1 : RB (rose).",
+        "Gamètes de F1 : ½ R et ½ B.",
+        "Échiquier F1 × F1 : ¼ RR (rouge), ½ RB (rose), ¼ BB (blanc).",
+        "Effectif total 202 : valeurs attendues 50,5 – 101 – 50,5, très proches des 52 – 101 – 49 observés."
+      ],
+      "result": "Dominance incomplète : proportions 1/4 rouge, 1/2 rose, 1/4 blanc en F2."
+    },
+    {
+      "type": "explain",
+      "title": "La drépanocytose, une maladie génétique fréquente au Cameroun",
+      "md": "L'hémoglobine des globules rouges contient des chaînes β codées par un gène du chromosome 11. L'allèle normal est noté **A** et l'allèle muté **S**.\n\nLa mutation est **ponctuelle** : au 6e codon du gène, GAG devient GTG. Dans la chaîne β, l'acide glutamique est remplacé par la **valine**. Quand l'oxygène manque, l'hémoglobine S forme des fibres qui déforment l'hématie en faucille : elle se bloque dans les petits vaisseaux, d'où les crises douloureuses et l'anémie.\n\n- **AA** : sujet sain, hémoglobine A seule.\n- **AS** : porteur sain (trait drépanocytaire), il fabrique les deux hémoglobines A et S.\n- **SS** : sujet drépanocytaire.\n\nÀ l'échelle de la molécule, A et S sont **codominants** (l'électrophorèse d'un AS montre deux bandes). À l'échelle de la maladie, S est **récessif** : seuls les SS sont malades.",
+      "simpler": "Une seule lettre change dans l'ADN, donc un seul acide aminé change dans l'hémoglobine. Avec un seul allèle S, on reste en bonne santé ; avec deux, on est malade.",
+      "more": "Les porteurs AS résistent mieux aux formes graves du paludisme à *Plasmodium falciparum*. Dans les régions où le paludisme est fréquent, comme au Cameroun, cet avantage explique que l'allèle S se maintienne avec une fréquence élevée dans la population."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 200'><text x='130' y='16' font-size='12' text-anchor='middle' fill='#0f172a'>Parents AS × AS</text><rect x='70' y='30' width='60' height='30' fill='#e2e8f0' stroke='#475569'/><rect x='130' y='30' width='60' height='30' fill='#e2e8f0' stroke='#475569'/><text x='100' y='50' font-size='12' text-anchor='middle'>½ A</text><text x='160' y='50' font-size='12' text-anchor='middle'>½ S</text><rect x='10' y='60' width='60' height='60' fill='#e2e8f0' stroke='#475569'/><rect x='10' y='120' width='60' height='60' fill='#e2e8f0' stroke='#475569'/><text x='40' y='94' font-size='12' text-anchor='middle'>½ A</text><text x='40' y='154' font-size='12' text-anchor='middle'>½ S</text><rect x='70' y='60' width='60' height='60' fill='#bbf7d0' stroke='#475569'/><rect x='130' y='60' width='60' height='60' fill='#fde68a' stroke='#475569'/><rect x='70' y='120' width='60' height='60' fill='#fde68a' stroke='#475569'/><rect x='130' y='120' width='60' height='60' fill='#fecaca' stroke='#475569'/><text x='100' y='94' font-size='13' text-anchor='middle'>AA</text><text x='160' y='94' font-size='13' text-anchor='middle'>AS</text><text x='100' y='154' font-size='13' text-anchor='middle'>AS</text><text x='160' y='154' font-size='13' text-anchor='middle'>SS</text><text x='200' y='94' font-size='10' fill='#0f172a'>¼ sain</text><text x='200' y='124' font-size='10' fill='#0f172a'>½ porteur</text><text x='200' y='154' font-size='10' fill='#b91c1c'>¼ malade</text></svg>",
+      "alt": "Échiquier de croisement à quatre cases : gamètes ½ A et ½ S de chaque parent. Cases AA (vert), deux cases AS (jaune) et SS (rouge).",
+      "caption": "Couple AS × AS : à chaque naissance, ¼ AA, ½ AS et ¼ SS."
+    },
+    {
+      "type": "example",
+      "title": "Le risque du couple Mireille et Paul",
+      "statement": "Mireille et Paul sont tous deux AS. Calcule la probabilité, à chaque grossesse, d'avoir un enfant SS, puis la probabilité qu'un enfant non malade soit porteur.",
+      "steps": [
+        "Chaque parent AS produit ½ gamètes A et ½ gamètes S.",
+        "P(SS) = ½ × ½ = ¼.",
+        "P(AA) = ¼ et P(AS) = ½ (deux cases de l'échiquier).",
+        "Parmi les enfants non malades (AA ou AS, soit ¾), la part de porteurs est (½) / (¾) = 2/3."
+      ],
+      "result": "Risque de 1/4 (25 %) à chaque grossesse ; un enfant non malade a 2 chances sur 3 d'être porteur AS."
+    },
+    {
+      "type": "example",
+      "title": "Couple AS × AA",
+      "statement": "Une femme AS épouse un homme AA. Quels enfants peuvent-ils avoir ?",
+      "steps": [
+        "Gamètes de la mère : ½ A, ½ S. Gamètes du père : 100 % A.",
+        "Enfants : ½ AA et ½ AS."
+      ],
+      "result": "Aucun enfant drépanocytaire possible, mais un enfant sur deux, en moyenne, est porteur.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un individu possède deux allèles différents d'un même gène. On dit qu'il est :",
+        "choices": [
+          { "id": "a", "label": "homozygote", "whyWrong": "Homozygote signifie deux allèles identiques." },
+          { "id": "b", "label": "hétérozygote" },
+          { "id": "c", "label": "haploïde", "whyWrong": "Un haploïde n'a qu'un seul exemplaire de chaque chromosome, donc un seul allèle." }
+        ],
+        "answer": "b",
+        "hint": "« Hétéro » veut dire « différent ».",
+        "steps": ["Deux allèles différents au même locus : l'individu est hétérozygote."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un sujet AS est malade de la drépanocytose.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Au niveau de la maladie, l'allèle S est récessif.",
+        "steps": ["Le sujet AS fabrique assez d'hémoglobine A : il est porteur sain.", "Seul le sujet SS est malade."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un couple AS × AS attend un enfant. Quelle est la probabilité (en décimal) que cet enfant soit porteur AS ?",
+        "answer": "0.5",
+        "tolerance": 0.001,
+        "hint": "Compte les cases AS dans l'échiquier 2 × 2.",
+        "steps": ["Gamètes ½ A et ½ S chez chaque parent.", "AS s'obtient de deux façons : A (père) + S (mère) ou S (père) + A (mère).", "P(AS) = ¼ + ¼ = ½ = 0,5."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Dans l'allèle S, le 6e codon GAG devient GTG : l'acide glutamique est remplacé par la [1]. Ce type de mutation qui touche un seul nucléotide est une mutation [2].",
+        "answer": "[\"valine\",\"ponctuelle\"]",
+        "data": { "blanks": [{ "accept": ["valine", "Val"] }, { "accept": ["ponctuelle", "par substitution", "substitution"] }] },
+        "hint": "GTG code un acide aminé hydrophobe dont l'abréviation est Val.",
+        "steps": ["GTG est un codon de la valine.", "Un seul nucléotide est substitué (A par T) : c'est une mutation ponctuelle par substitution."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le couple AS × AS a eu un enfant SS, donc les trois suivants seront sains. »",
+      "why": "Chaque fécondation est un événement indépendant : la probabilité 1/4 s'applique à chaque grossesse, quels que soient les enfants précédents.",
+      "right": "À chaque grossesse, le risque d'avoir un enfant SS reste de 1/4."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire les gamètes d'un hétérozygote Aa sous la forme « Aa ».",
+      "why": "La méiose sépare les deux allèles : un gamète n'en contient qu'un seul.",
+      "right": "Gamètes d'un Aa : ½ A et ½ a."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Un cobaye à pelage noir (phénotype dominant) croisé avec un cobaye blanc (récessif) donne 6 petits noirs et 5 petits blancs. Le cobaye noir est :",
+        "choices": [
+          { "id": "a", "label": "homozygote NN", "whyWrong": "Un NN ne donnerait que des petits noirs (tous Nb)." },
+          { "id": "b", "label": "hétérozygote Nb" },
+          { "id": "c", "label": "impossible à déterminer", "whyWrong": "C'est justement le but du croisement-test : les proportions proches de 1/1 suffisent." }
+        ],
+        "answer": "b",
+        "hint": "C'est un croisement-test : regarde les proportions de la descendance.",
+        "steps": ["Croisement avec un homozygote récessif bb : croisement-test.", "Descendance proche de 50 % noirs – 50 % blancs.", "Le cobaye noir produit deux sortes de gamètes : il est hétérozygote Nb."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Le couple AS × AS a déjà un enfant non malade. Quelle est la probabilité que cet enfant soit porteur AS ? Donne la valeur décimale arrondie au centième.",
+        "answer": "0.67",
+        "tolerance": 0.01,
+        "hint": "On sait déjà que l'enfant n'est pas SS : on se limite aux génotypes AA et AS.",
+        "steps": ["Sans information : AA = ¼, AS = ½, SS = ¼.", "L'enfant n'est pas SS : on garde AA et AS, soit ¾.", "P(AS sachant non malade) = (½) / (¾) = 2/3 ≈ 0,67."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un gène occupe un locus ; ses versions sont les allèles. Un diploïde porte deux allèles de chaque gène.",
+        "F1 uniforme puis F2 en 3/4 – 1/4 : dominance complète ; F2 en 1/4 – 1/2 – 1/4 : codominance ou dominance incomplète.",
+        "Le croisement-test avec un homozygote récessif révèle le génotype d'un individu de phénotype dominant.",
+        "Drépanocytose : mutation ponctuelle du gène de la chaîne β (Glu → Val) ; seuls les SS sont malades.",
+        "Couple AS × AS : ¼ AA, ½ AS, ¼ SS à chaque grossesse.",
+        "Les porteurs AS sont mieux protégés contre le paludisme grave, ce qui maintient l'allèle S en zone d'endémie."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Allèle", "back": "Une des versions possibles d'un même gène, au même locus." },
+        { "front": "Proportions F2 en dominance complète", "back": "3/4 phénotype dominant, 1/4 phénotype récessif." },
+        { "front": "Proportions F2 en codominance", "back": "1/4 – 1/2 – 1/4." },
+        { "front": "Croisement-test", "back": "Croisement avec un homozygote récessif pour connaître le génotype d'un individu de phénotype dominant." },
+        { "front": "Mutation de la drépanocytose", "back": "6e codon GAG → GTG : acide glutamique remplacé par la valine dans la chaîne β." },
+        { "front": "Risque SS pour un couple AS × AS", "back": "1/4 à chaque grossesse." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "En dominance complète, les proportions phénotypiques attendues en F2 sont :",
+          "choices": [
+            { "id": "a", "label": "1/2 – 1/2", "whyWrong": "Ce sont les proportions d'un croisement-test avec un hétérozygote." },
+            { "id": "b", "label": "3/4 – 1/4" },
+            { "id": "c", "label": "1/4 – 1/2 – 1/4", "whyWrong": "Ces proportions caractérisent la codominance ou la dominance incomplète." }
+          ],
+          "answer": "b",
+          "hint": "Trois génotypes sur quatre portent l'allèle dominant.",
+          "steps": ["F1 Aa × Aa : ¼ AA, ½ Aa, ¼ aa.", "AA et Aa ont le phénotype dominant : ¾ ; aa : ¼."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : à l'électrophorèse, l'hémoglobine d'un sujet AS donne deux bandes, ce qui montre la codominance des allèles A et S au niveau moléculaire.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Le sujet AS fabrique-t-il une seule ou deux sortes d'hémoglobine ?",
+          "steps": ["Le sujet AS fabrique de l'hémoglobine A et de l'hémoglobine S.", "Les deux allèles s'expriment : codominance moléculaire."]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Un homme AA épouse une femme SS. Quelle est la probabilité (en décimal) qu'un de leurs enfants soit AS ?",
+          "answer": "1",
+          "hint": "Chaque parent homozygote ne produit qu'une sorte de gamète.",
+          "steps": ["Gamètes du père : 100 % A ; gamètes de la mère : 100 % S.", "Tous les enfants sont AS : probabilité 1."]
+        },
+        {
+          "id": "q4",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les étapes de la résolution d'un exercice de monohybridisme.",
+          "data": {
+            "items": [
+              { "id": "e", "label": "Construire l'échiquier de croisement" },
+              { "id": "f", "label": "Analyser la F1 et déduire la dominance" },
+              { "id": "g", "label": "Écrire les gamètes des parents" },
+              { "id": "s", "label": "Choisir les symboles des allèles" }
+            ]
+          },
+          "answer": "f,s,g,e",
+          "hint": "On ne peut nommer les allèles qu'après avoir trouvé lequel domine.",
+          "steps": ["Analyse de F1 : dominance.", "Symboles des allèles.", "Génotypes et gamètes des parents.", "Échiquier et comparaison avec les résultats."]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un couple AS × AS prévoit deux enfants. Quelle est la probabilité (en décimal) que les deux soient drépanocytaires SS ?",
+          "answer": "0.0625",
+          "tolerance": 0.001,
+          "hint": "Les deux naissances sont indépendantes : multiplie les probabilités.",
+          "steps": ["P(SS) = ¼ pour chaque enfant.", "Événements indépendants : ¼ × ¼ = 1/16 = 0,0625."]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "slug": "bepc-math-fractions-rationnelles",
+  "locale": "fr",
+  "topicCode": "FM.FRAC_RAT",
+  "title": "Fractions rationnelles : condition d'existence et simplification",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Calcul littéral",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Déterminer la condition d'existence d'une fraction rationnelle",
+    "Simplifier une fraction rationnelle par factorisation",
+    "Calculer sa valeur numérique"
+  ],
+  "competences": [
+    "Factoriser avec les identités remarquables et un facteur commun avant de simplifier"
+  ],
+  "prerequisites": [
+    "MATH.CALC_LITT"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.CL.4"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un prix s'écrit parfois sous la forme « somme à partager ÷ nombre de personnes ». Si le nombre de personnes dépend d'une lettre x, on obtient une **fraction rationnelle**. Elle n'a de sens que si le dénominateur n'est **jamais nul**."
+    },
+    {
+      "type": "definition",
+      "term": "Fraction rationnelle",
+      "md": "Une **fraction rationnelle** est un quotient A / B de deux expressions algébriques (polynômes en x) avec B ≠ 0. Exemple : (x² − 9) / (x − 3)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Condition d'existence (C.E.)",
+      "md": "On ne peut pas diviser par zéro. La fraction A / B n'existe que pour les valeurs de x qui **ne** rendent **pas** B nul. On trouve les **valeurs interdites** en résolvant **B = 0**."
+    },
+    {
+      "type": "explain",
+      "title": "Rappels de factorisation",
+      "md": "Pour simplifier, on **factorise** le numérateur et le dénominateur :\n- facteur commun : ax + ay = a(x + y) ;\n- identité remarquable : a² − b² = (a − b)(a + b) ;\n- a² + 2ab + b² = (a + b)² ;\n- a² − 2ab + b² = (a − b)².",
+      "simpler": "Factoriser, c'est transformer une somme en produit."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Simplifier",
+      "md": "On peut simplifier une fraction rationnelle en divisant le numérateur et le dénominateur par un **facteur commun non nul** : (k × A) / (k × B) = A / B, pour k ≠ 0. La **condition d'existence** reste celle de la fraction de départ."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi la condition d'existence compte",
+      "md": "Prenons 1 / (x − 2). Pour x = 3 : 1 / 1 = 1. Pour x = 2,1 : 1 / 0,1 = 10. Pour x = 2,001 : 1 / 0,001 = 1 000. Plus x s'approche de 2, plus la valeur devient énorme ; **pour x = 2, il n'y a plus de valeur**. C'est pourquoi on exclut cette valeur avant tout calcul.\n\nUne **expression simplifiée** peut exister là où la fraction de départ n'existe pas : c'est une raison de toujours écrire la condition d'existence **au début**.",
+      "simpler": "Valeur interdite : celle qui met 0 en bas de la fraction."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une fraction rationnelle",
+      "steps": [
+        "Chercher les valeurs interdites : résoudre dénominateur = 0.",
+        "Factoriser le numérateur.",
+        "Factoriser le dénominateur.",
+        "Simplifier les facteurs communs en précisant qu'ils sont non nuls.",
+        "Calculer la valeur numérique en vérifiant que la valeur de x est permise."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Simplifier (x² − 9) / (x − 3)",
+      "statement": "Donne la condition d'existence puis simplifie F = (x² − 9) / (x − 3).",
+      "steps": [
+        "C.E. : x − 3 ≠ 0, donc x ≠ 3.",
+        "x² − 9 = (x − 3)(x + 3).",
+        "F = (x − 3)(x + 3) / (x − 3) = x + 3 pour x ≠ 3."
+      ],
+      "result": "C.E. : x ≠ 3 ; F = x + 3."
+    },
+    {
+      "type": "example",
+      "title": "Deux valeurs interdites",
+      "statement": "Simplifie G = (x² + 2x) / (x² − 4).",
+      "steps": [
+        "Dénominateur : x² − 4 = (x − 2)(x + 2) = 0 donne x = 2 ou x = −2 : C.E. x ≠ 2 et x ≠ −2.",
+        "Numérateur : x² + 2x = x(x + 2).",
+        "G = x(x + 2) / ((x − 2)(x + 2)) = x / (x − 2)."
+      ],
+      "result": "C.E. : x ≠ ±2 ; G = x / (x − 2)."
+    },
+    {
+      "type": "example",
+      "title": "Valeur numérique",
+      "statement": "Calcule la valeur de H = (2x) / (x + 4) pour x = 1, puis dis si x = −4 est permis.",
+      "steps": [
+        "Pour x = 1 : 2 / 5 = 0,4.",
+        "Pour x = −4 : le dénominateur vaut 0, donc la valeur est interdite."
+      ],
+      "result": "H(1) = 0,4 ; x = −4 est interdit.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Simplifier (x + 3) / x en « 3 ».",
+      "why": "On ne simplifie que des **facteurs** (produits), pas des termes d'une somme.",
+      "right": "Seuls des facteurs communs se simplifient : (x + 3) / x ne se simplifie pas."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier la condition d'existence après simplification.",
+      "why": "x + 3 existe pour x = 3, mais la fraction de départ non ; les deux expressions ne sont égales que pour x ≠ 3.",
+      "right": "Toujours écrire la C.E. de la fraction de départ."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi on ne peut pas diviser par 0.",
+      "model": "Diviser par 0 n'a **aucun sens** : on cherche un nombre q tel que 0 × q soit égal au numérateur. Or 0 × q vaut toujours 0, donc aucune valeur ne convient si le numérateur est différent de 0. On impose donc que le dénominateur soit **non nul**.",
+      "checklist": [
+        "J'ai parlé du produit 0 × q",
+        "J'ai conclu : dénominateur non nul",
+        "J'ai relié à la condition d'existence"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Étude d'une fraction rationnelle",
+      "situation": "On considère K(x) = (x² − 16) / (x² − 8x + 16).",
+      "tasks": [
+        {
+          "prompt": "Détermine la condition d'existence de K.",
+          "points": 2,
+          "answer": "x² − 8x + 16 = (x − 4)² = 0 donne x = 4 : **C.E. x ≠ 4**."
+        },
+        {
+          "prompt": "Factorise numérateur et dénominateur, puis simplifie K.",
+          "points": 3,
+          "answer": "x² − 16 = (x − 4)(x + 4) ; dénominateur (x − 4)². K(x) = (x + 4) / (x − 4)."
+        },
+        {
+          "prompt": "Calcule K(6) et K(0).",
+          "points": 2,
+          "hint": "Utilise la forme simplifiée.",
+          "answer": "K(6) = 10 / 2 = **5** ; K(0) = 4 / (−4) = **−1**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La fraction 5 / (x − 2) existe si :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "x ≠ 2"
+          },
+          {
+            "id": "b",
+            "label": "x ≠ 5",
+            "whyWrong": "5 est le numérateur."
+          },
+          {
+            "id": "c",
+            "label": "x = 2",
+            "whyWrong": "Alors le dénominateur serait nul."
+          }
+        ],
+        "answer": "a",
+        "hint": "Dénominateur non nul.",
+        "steps": [
+          "x − 2 ≠ 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quelle est la valeur interdite de 5 / (2x − 6) ?",
+        "answer": "3",
+        "hint": "2x − 6 = 0.",
+        "steps": [
+          "x = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Calcule (x + 1) / (x − 2) pour x = 6, sous forme décimale.",
+        "answer": "1.75",
+        "hint": "7 / 4.",
+        "steps": [
+          "7 / 4 = 1,75."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule (x² − 16) / (x − 4) pour x = 10, après simplification.",
+        "answer": "14",
+        "hint": "Simplifie en x + 4.",
+        "steps": [
+          "(x − 4)(x + 4) / (x − 4) = x + 4 = 14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : on peut simplifier (x + 3) / x par x.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Somme, pas produit.",
+        "steps": [
+          "x n'est pas un facteur du numérateur."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Fraction rationnelle : quotient de deux expressions algébriques.",
+        "Condition d'existence : dénominateur différent de 0.",
+        "Pour simplifier, on factorise puis on supprime les facteurs communs.",
+        "On ne simplifie jamais des termes d'une somme.",
+        "Garder la condition d'existence de la fraction de départ."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Valeur interdite ?",
+          "back": "Valeur qui annule le dénominateur."
+        },
+        {
+          "front": "Factorisation de a² − b² ?",
+          "back": "(a − b)(a + b)."
+        },
+        {
+          "front": "Factorisation de a² + 2ab + b² ?",
+          "back": "(a + b)²."
+        },
+        {
+          "front": "Peut-on simplifier une somme ?",
+          "back": "Non, seulement des facteurs."
+        },
+        {
+          "front": "Condition d'existence de 1 / (x + 7) ?",
+          "back": "x ≠ −7."
+        },
+        {
+          "front": "Valeur numérique ?",
+          "back": "Résultat obtenu en remplaçant x par un nombre permis."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Valeur interdite de 3 / (x + 7) ?",
+          "answer": "-7",
+          "hint": "x + 7 = 0.",
+          "steps": [
+            "x = −7."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Après simplification, que vaut (x² − 25)/(x − 5) pour x = 8 ?",
+          "answer": "13",
+          "hint": "(x − 5)(x + 5).",
+          "steps": [
+            "x + 5 = 13."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Laquelle est une simplification correcte ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "(2x + 6) / 2 = x + 3"
+            },
+            {
+              "id": "b",
+              "label": "(x + 3) / x = 3",
+              "whyWrong": "x n'est pas un facteur."
+            },
+            {
+              "id": "c",
+              "label": "(x² + 1) / x = x + 1",
+              "whyWrong": "On ne simplifie pas des termes."
+            }
+          ],
+          "answer": "a",
+          "hint": "Facteur commun 2.",
+          "steps": [
+            "2(x + 3) / 2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Pour (x + 1) / ((x − 1)(x + 2)), quelles valeurs sont interdites ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1"
+            },
+            {
+              "id": "b",
+              "label": "−2"
+            },
+            {
+              "id": "c",
+              "label": "−1",
+              "whyWrong": "Elle annule le numérateur, pas le dénominateur."
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Annuler le dénominateur.",
+          "steps": [
+            "x = 1 ou x = −2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : 0 est une valeur interdite de 1 / x.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Division par 0.",
+          "steps": [
+            "Pour x = 0, le dénominateur est nul."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "slug": "concours-sci-mecanique-qcm",
+  "locale": "fr",
+  "topicCode": "CS.PHY.MECA_QCM",
+  "title": "Mécanique en QCM : homogénéité, projectiles et énergie",
+  "subject": "PHY",
+  "exams": [
+    "ENSP",
+    "ENS_SCIENCES",
+    "ENSET",
+    "ENSTP",
+    "ENSPT",
+    "ENSAI",
+    "FMSB"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D",
+    "E"
+  ],
+  "chapter": "Mécanique en temps limité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Éliminer des réponses fausses par l'analyse dimensionnelle",
+    "Utiliser directement les formules de la flèche et de la portée d'un projectile",
+    "Préférer le théorème de l'énergie cinétique aux équations horaires quand seule une vitesse ou une distance est demandée"
+  ],
+  "competences": [
+    "Exprimer une grandeur en unités de base M, L, T",
+    "Choisir entre lois de Newton et bilan énergétique selon la question posée"
+  ],
+  "prerequisites": [
+    "PHY.MECANIQUE"
+  ],
+  "syllabusRefs": [
+    "CONC-SCI.PHY.DIMENSIONS",
+    "CONC-SCI.PHY.CINEMATIQUE",
+    "CONC-SCI.PHY.ENERGIE"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-fmsb-2021"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au stade Omnisports de Yaoundé, un défenseur dégage le ballon à 20 m/s. À quelle distance retombe-t-il ? Au BAC, tu écrirais les équations horaires puis l'équation de la trajectoire. Au concours, tu dois connaître **le résultat final** et savoir quand l'utiliser.\n\nCette leçon rassemble trois outils de rapidité : l'**homogénéité** (pour rayer des réponses sans calcul), les **formules du projectile** et le **théorème de l'énergie cinétique**. Sauf mention contraire, on prend g = 10 m/s² et on néglige les frottements de l'air."
+    },
+    {
+      "type": "explain",
+      "title": "Outil 1 : l'analyse dimensionnelle",
+      "md": "Toute grandeur mécanique s'exprime avec trois dimensions de base : masse M, longueur L, temps T.\n\n- vitesse : L T⁻¹ ; accélération : L T⁻²\n- force (F = ma) : M L T⁻² (le newton)\n- énergie, travail (F × d) : M L² T⁻² (le joule)\n- puissance (E / t) : M L² T⁻³ (le watt)\n- pression (F / S) : M L⁻¹ T⁻² (le pascal)\n\nUne formule correcte est **homogène** : ses deux membres ont la même dimension, et on n'additionne que des grandeurs de même dimension. Dans un QCM, une proposition non homogène est fausse, même sans faire le calcul.",
+      "simpler": "On ne peut pas comparer des mètres et des secondes. Si une réponse donne une durée en m/s, elle est fausse.",
+      "more": "Les arguments des fonctions sin, cos, exp et ln doivent être sans dimension : dans e^(−t/τ), τ est forcément une durée."
+    },
+    {
+      "type": "lab",
+      "title": "Mouvement uniformément accéléré",
+      "md": "Position x(t) = v₀·t + ½·a·t². La courbe est une parabole quand a ≠ 0. v₀ est la vitesse de départ, a l'accélération.",
+      "params": [
+        {
+          "name": "v0",
+          "label": "vitesse initiale v₀ (m/s)",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "value": 2
+        },
+        {
+          "name": "a",
+          "label": "accélération a (m/s²)",
+          "min": -2,
+          "max": 4,
+          "step": 0.5,
+          "value": 2
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 100,
+        "xLabel": "t (s)",
+        "yLabel": "x (m)",
+        "curves": [
+          {
+            "expr": "v0*x+0.5*a*x^2",
+            "label": "x(t) = v₀t + ½at²"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "vitesse à t = 5 s : v₀ + a·5",
+          "expr": "v0+a*5",
+          "unit": "m/s",
+          "digits": 2
+        }
+      ],
+      "caption": "La vitesse v(t) = v₀ + at est la pente de la courbe position."
+    },
+    {
+      "type": "definition",
+      "term": "Équation aux dimensions",
+      "md": "Écriture d'une grandeur G sous la forme [G] = M^a L^b T^c. Exemple : [énergie] = M L² T⁻²."
+    },
+    {
+      "type": "explain",
+      "title": "Outil 2 : le projectile lancé depuis le sol",
+      "md": "Un projectile est lancé depuis le sol avec une vitesse v₀ faisant l'angle α avec l'horizontale, et retombe au même niveau. Dans le champ de pesanteur uniforme, sans frottement :\n\n- durée de montée : t_m = v₀ sin α / g\n- flèche (hauteur maximale) : H = v₀² sin² α / (2g)\n- portée (distance horizontale) : R = v₀² sin(2α) / g\n\nConséquences très utilisées en QCM :\n\n- la portée est **maximale pour α = 45°** ;\n- deux angles **complémentaires** (30° et 60°, par exemple) donnent la **même portée**, car sin(2α) = sin(180° − 2α) ;\n- la durée totale de vol vaut 2 t_m.",
+      "simpler": "Plus on vise haut, plus le ballon monte, mais il ne va pas forcément plus loin : le meilleur compromis pour la distance est 45°."
+    },
+    {
+      "type": "formula",
+      "label": "Portée d'un projectile (départ et arrivée au même niveau)",
+      "expr": "R = v₀² sin(2α) / g"
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème de l'énergie cinétique",
+      "md": "Dans un référentiel galiléen, la variation d'énergie cinétique d'un solide entre deux instants est égale à la somme des travaux des forces qui s'exercent sur lui :\n\n- ½ m v_B² − ½ m v_A² = Σ W(F)\n\nIl donne directement une vitesse ou une distance **sans passer par le temps**. Sans frottement, une chute de hauteur h donne v = √(2gh), **quelle que soit la forme du chemin** (chute verticale, plan incliné, toboggan)."
+    },
+    {
+      "type": "method",
+      "title": "Choisir le bon outil",
+      "steps": [
+        "Vérifie d'abord l'homogénéité des propositions et raye celles qui ne le sont pas.",
+        "On demande une vitesse ou une distance sans durée : théorème de l'énergie cinétique.",
+        "On demande une durée ou une accélération : deuxième loi de Newton.",
+        "Projectile revenant au même niveau : formules de H et de R directement.",
+        "Contrôle l'ordre de grandeur (un ballon ne monte pas à 500 m)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Le dégagement du défenseur",
+      "statement": "Le ballon part du sol à v₀ = 20 m/s sous un angle α = 30°. Calcule la flèche H et la portée R (g = 10 m/s², sin 60° ≈ 0,866).",
+      "steps": [
+        "H = v₀² sin² α / (2g) = 400 × (0,5)² / 20 = 400 × 0,25 / 20 = 5 m.",
+        "R = v₀² sin(2α) / g = 400 × sin 60° / 10 = 40 × 0,866 ≈ 34,6 m."
+      ],
+      "result": "H = 5 m et R ≈ 34,6 m. Avec α = 60°, la portée serait la même, mais la flèche vaudrait 15 m."
+    },
+    {
+      "type": "example",
+      "title": "Un toboggan au parc d'attractions",
+      "statement": "Un enfant part sans vitesse du haut d'un toboggan de hauteur h = 5 m, sans frottement. Quelle est sa vitesse en bas ?",
+      "steps": [
+        "Seul le poids travaille (la réaction normale est perpendiculaire au mouvement) : W = m g h.",
+        "Théorème de l'énergie cinétique : ½ m v² − 0 = m g h.",
+        "v = √(2gh) = √(2 × 10 × 5) = √100."
+      ],
+      "result": "v = 10 m/s, quelle que soit la forme du toboggan."
+    },
+    {
+      "type": "example",
+      "title": "Plan incliné avec frottement",
+      "statement": "Un colis glisse sur un plan incliné d'angle α tel que sin α = 0,6 et cos α = 0,8. Le coefficient de frottement est μ = 0,5. Calcule son accélération.",
+      "steps": [
+        "Selon la normale : R_N = m g cos α ; la force de frottement vaut f = μ m g cos α.",
+        "Selon la pente : m a = m g sin α − μ m g cos α.",
+        "a = g (sin α − μ cos α) = 10 × (0,6 − 0,5 × 0,8) = 10 × 0,2."
+      ],
+      "result": "a = 2 m/s² ; la masse n'intervient pas.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Exprimé en unités de base du Système international, le joule vaut :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "kg·m·s⁻²",
+            "whyWrong": "C'est le newton (unité de force)."
+          },
+          {
+            "id": "b",
+            "label": "kg·m²·s⁻²"
+          },
+          {
+            "id": "c",
+            "label": "kg·m²·s⁻³",
+            "whyWrong": "C'est le watt (énergie divisée par un temps)."
+          },
+          {
+            "id": "d",
+            "label": "kg·m⁻¹·s⁻²",
+            "whyWrong": "C'est le pascal (force divisée par une surface)."
+          }
+        ],
+        "answer": "b",
+        "hint": "Un travail est une force multipliée par une distance.",
+        "steps": [
+          "1 J = 1 N × 1 m.",
+          "1 N = 1 kg·m·s⁻², donc 1 J = 1 kg·m²·s⁻²."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : avec la même vitesse initiale, un projectile lancé à 30° et un projectile lancé à 60° ont la même portée (départ et arrivée au même niveau).",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Compare sin(60°) et sin(120°).",
+        "steps": [
+          "R est proportionnelle à sin(2α).",
+          "sin 60° = sin 120°, donc les portées sont égales."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Une mangue tombe sans vitesse initiale d'une hauteur de 20 m. Calcule sa vitesse en m/s juste avant le sol (g = 10 m/s², frottements négligés).",
+        "answer": "20",
+        "hint": "v = √(2gh).",
+        "steps": [
+          "v = √(2 × 10 × 20) = √400 = 20 m/s."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un projectile est lancé du sol à 10 m/s sous un angle de 45°. Calcule sa portée en mètres (g = 10 m/s²).",
+        "answer": "10",
+        "hint": "R = v₀² sin(2α)/g.",
+        "steps": [
+          "sin(90°) = 1.",
+          "R = 100 × 1 / 10 = 10 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un projectile est lancé du sol à 20 m/s sous un angle de 60°. Calcule sa flèche en mètres (g = 10 m/s², sin² 60° = 0,75).",
+        "answer": "15",
+        "hint": "H = v₀² sin² α / (2g).",
+        "steps": [
+          "H = 400 × 0,75 / 20 = 15 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "La force de traînée de l'air sur un véhicule rapide s'écrit F = k v². La dimension de k est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "M L T⁻²",
+            "whyWrong": "C'est la dimension de F elle-même ; il faut diviser par celle de v²."
+          },
+          {
+            "id": "b",
+            "label": "M T⁻¹",
+            "whyWrong": "Ce serait le cas pour F = k v (frottement proportionnel à v)."
+          },
+          {
+            "id": "c",
+            "label": "M L⁻¹"
+          },
+          {
+            "id": "d",
+            "label": "sans dimension",
+            "whyWrong": "F et v² n'ont pas la même dimension, donc k en a une."
+          }
+        ],
+        "answer": "c",
+        "hint": "[k] = [F] / [v]².",
+        "steps": [
+          "[F] = M L T⁻² et [v²] = L² T⁻².",
+          "[k] = M L T⁻² / (L² T⁻²) = M L⁻¹ (unité : kg/m)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une voiture de 1 000 kg roule à 72 km/h sur la route de Kribi. Elle freine avec une force constante de 5 000 N. Calcule la distance de freinage en mètres.",
+        "answer": "40",
+        "hint": "Convertis 72 km/h en m/s, puis utilise le théorème de l'énergie cinétique.",
+        "steps": [
+          "72 km/h = 72 / 3,6 = 20 m/s.",
+          "0 − ½ × 1000 × 20² = −5000 × d.",
+          "200 000 = 5000 d, donc d = 40 m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Utiliser v₀ = 72 dans les formules quand la vitesse est donnée en km/h.",
+      "why": "Les formules supposent des unités SI. 72 km/h vaut 20 m/s ; garder 72 multiplie l'énergie cinétique par près de 13.",
+      "right": "Diviser par 3,6 pour passer des km/h aux m/s, avant tout calcul."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Sur un plan incliné sans frottement, plus la pente est forte, plus la vitesse en bas est grande.",
+      "why": "La pente change la durée de la descente, pas le travail du poids, qui ne dépend que de la hauteur h.",
+      "right": "Sans frottement, la vitesse en bas vaut √(2gh) quelle que soit la pente."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Une formule non homogène est fausse : force M L T⁻², énergie M L² T⁻², puissance M L² T⁻³.",
+        "Projectile au même niveau : t_m = v₀ sin α / g, H = v₀² sin² α / (2g), R = v₀² sin 2α / g.",
+        "Portée maximale à 45° ; angles complémentaires : même portée.",
+        "Vitesse ou distance sans durée : théorème de l'énergie cinétique.",
+        "Sans frottement, une descente de hauteur h donne v = √(2gh).",
+        "Plan incliné avec frottement : a = g(sin α − μ cos α), indépendante de la masse."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Dimension d'une force",
+          "back": "M L T⁻²"
+        },
+        {
+          "front": "Dimension d'une puissance",
+          "back": "M L² T⁻³"
+        },
+        {
+          "front": "Portée d'un projectile (même niveau)",
+          "back": "R = v₀² sin(2α) / g"
+        },
+        {
+          "front": "Flèche d'un projectile",
+          "back": "H = v₀² sin² α / (2g)"
+        },
+        {
+          "front": "Angle de portée maximale",
+          "back": "45°"
+        },
+        {
+          "front": "Vitesse après une chute de hauteur h (sans frottement)",
+          "back": "v = √(2gh)"
+        },
+        {
+          "front": "Théorème de l'énergie cinétique",
+          "back": "ΔEc = somme des travaux des forces"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Une pompe solaire d'un village de l'Adamaoua élève 500 kg d'eau de 12 m en 60 s. Calcule sa puissance utile en watts (g = 10 m/s²).",
+          "answer": "1000",
+          "hint": "P = travail / durée, avec W = m g h.",
+          "steps": [
+            "W = 500 × 10 × 12 = 60 000 J.",
+            "P = 60 000 / 60 = 1 000 W."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une balle est lancée verticalement vers le haut à 15 m/s (g = 10 m/s²). Sa durée de montée est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "1,5 s"
+            },
+            {
+              "id": "b",
+              "label": "3 s",
+              "whyWrong": "C'est la durée totale aller-retour."
+            },
+            {
+              "id": "c",
+              "label": "150 s",
+              "whyWrong": "On divise v₀ par g, on ne multiplie pas."
+            },
+            {
+              "id": "d",
+              "label": "0,67 s",
+              "whyWrong": "Tu as calculé g/v₀ : vérifie l'homogénéité, c'est l'inverse d'une durée."
+            }
+          ],
+          "answer": "a",
+          "hint": "La vitesse diminue de 10 m/s chaque seconde.",
+          "steps": [
+            "v(t) = v₀ − g t = 0 au sommet.",
+            "t_m = 15/10 = 1,5 s."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Même balle : lancée verticalement à 15 m/s, quelle hauteur maximale atteint-elle (en m) ?",
+          "answer": "11.25",
+          "hint": "Énergie : ½ m v₀² = m g H.",
+          "steps": [
+            "H = v₀² / (2g) = 225 / 20 = 11,25 m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : sans frottement, la vitesse au bas d'un plan incliné dépend de l'angle d'inclinaison pour une même hauteur de départ.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Quel est le travail du poids ?",
+          "steps": [
+            "W(poids) = m g h ne dépend que de la hauteur.",
+            "La réaction normale ne travaille pas.",
+            "v = √(2gh) : indépendante de l'angle."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pour la période d'un pendule simple de longueur l, laquelle de ces formules est homogène ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "T = 2π √(g/l)",
+              "whyWrong": "√(g/l) a la dimension T⁻¹ : c'est une pulsation, pas une durée."
+            },
+            {
+              "id": "b",
+              "label": "T = 2π √(l/g)"
+            },
+            {
+              "id": "c",
+              "label": "T = 2π l/g",
+              "whyWrong": "l/g a la dimension T², pas T."
+            },
+            {
+              "id": "d",
+              "label": "T = 2π √(l g)",
+              "whyWrong": "√(l g) a la dimension L T⁻¹ : c'est une vitesse."
+            }
+          ],
+          "answer": "b",
+          "hint": "[l/g] = L / (L T⁻²).",
+          "steps": [
+            "[l/g] = T².",
+            "√(l/g) a la dimension d'une durée : seule la proposition b est homogène."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un colis glisse sur un plan incliné tel que sin α = 0,8 et cos α = 0,6, avec μ = 0,5. Calcule son accélération en m/s² (g = 10 m/s²).",
+          "answer": "5",
+          "hint": "a = g(sin α − μ cos α).",
+          "steps": [
+            "a = 10 × (0,8 − 0,5 × 0,6) = 10 × 0,5 = 5 m/s²."
+          ]
+        }
+      ]
+    }
+  ]
+}

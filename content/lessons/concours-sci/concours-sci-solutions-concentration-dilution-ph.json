@@ -1,0 +1,309 @@
+{
+  "slug": "concours-sci-solutions-concentration-dilution-ph",
+  "locale": "fr",
+  "topicCode": "CX.CHI.SOLUTIONS",
+  "title": "Solutions : concentration, dilution, pH",
+  "subject": "CHI",
+  "exams": [
+    "IDE"
+  ],
+  "level": "Concours IDE (post-BAC)",
+  "series": [],
+  "chapter": "Chimie : solutions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer une concentration molaire",
+    "Réaliser une dilution",
+    "Calculer et interpréter un pH"
+  ],
+  "competences": [
+    "Maîtriser : Solutions : concentration, dilution, pH"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.CHI.SOLUTIONS"
+  ],
+  "sources": [
+    "recon-ide"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les solutions injectables et les désinfectants se préparent par **dilution**. Le calcul est le même qu'en chimie : concentration, volume, quantité de matière."
+    },
+    {
+      "type": "explain",
+      "title": "Concentration et quantité de matière",
+      "md": "**n = m / M** (mol, avec m en g et M en g/mol). **C = n / V** (mol/L, V en litres). Donc **n = C × V**. Exemple : 11,7 g de NaCl (M = 58,5 g/mol) dans 0,5 L : n = 0,2 mol ; C = 0,4 mol/L. Pense à convertir les mL en L."
+    },
+    {
+      "type": "explain",
+      "title": "Dilution et pH",
+      "md": "Lors d'une dilution la quantité de matière ne change pas : **C₁V₁ = C₂V₂**. Le **facteur de dilution** est F = C₁/C₂ = V₂/V₁. Le **pH = −log [H₃O⁺]** : [H₃O⁺] = 10⁻ᵖᴴ. pH < 7 : solution acide ; pH = 7 : neutre ; pH > 7 : basique. Une unité de pH correspond à un facteur 10 sur [H₃O⁺]."
+    },
+    {
+      "type": "example",
+      "title": "Concentration",
+      "statement": "On dissout 11,7 g de NaCl (M = 58,5 g/mol) pour obtenir 0,5 L de solution.",
+      "steps": [
+        "n = 11,7/58,5 = 0,2 mol.",
+        "C = 0,2/0,5."
+      ],
+      "result": "C = 0,4 mol/L."
+    },
+    {
+      "type": "example",
+      "title": "Dilution",
+      "statement": "On veut 500 mL de solution à 0,2 mol/L à partir d'une solution à 1 mol/L.",
+      "steps": [
+        "V₁ = C₂V₂/C₁ = 0,2 × 500 / 1.",
+        "Facteur de dilution = 5."
+      ],
+      "result": "Prélever 100 mL de solution mère et compléter à 500 mL avec de l'eau."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Concentration (mol/L) de 0,5 mol dans 2 L :",
+        "answer": "0.25",
+        "tolerance": 0,
+        "hint": "n/V.",
+        "steps": [
+          "n/V. Résultat : 0.25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quantité de matière (mol) de 250 mL à 0,1 mol/L :",
+        "answer": "0.025",
+        "tolerance": 0,
+        "hint": "C × V avec V = 0,25 L.",
+        "steps": [
+          "C × V avec V = 0,25 L. Résultat : 0.025."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Volume mère (mL) à prélever pour 200 mL à 0,5 mol/L depuis 2 mol/L :",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "C₂V₂/C₁.",
+        "steps": [
+          "C₂V₂/C₁. Résultat : 50."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "pH d'une solution avec [H₃O⁺] = 10⁻³ mol/L :",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "−log.",
+        "steps": [
+          "−log. Résultat : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Facteur de dilution : 100 mL complétés à 500 mL.",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "V₂/V₁.",
+        "steps": [
+          "V₂/V₁. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de convertir les mL en L.",
+      "why": "C = n/V avec V en litres : 250 mL = 0,25 L.",
+      "right": "Toujours convertir avant de calculer."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Préparer une solution",
+      "situation": "On prépare 250 mL de solution de glucose à 0,1 mol/L (M = 180 g/mol).",
+      "tasks": [
+        {
+          "prompt": "Quelle quantité de matière ?",
+          "points": 2,
+          "hint": "C × V.",
+          "answer": "0,025 mol."
+        },
+        {
+          "prompt": "Quelle masse de glucose ?",
+          "points": 2,
+          "hint": "n × M.",
+          "answer": "4,5 g."
+        },
+        {
+          "prompt": "Quel est le facteur de dilution pour passer à 0,02 mol/L ?",
+          "points": 3,
+          "hint": "0,1/0,02.",
+          "answer": "5."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "n = m/M ; C = n/V.",
+        "Convertir mL en L.",
+        "Dilution : C₁V₁ = C₂V₂.",
+        "pH = −log [H₃O⁺].",
+        "pH < 7 acide, > 7 basique."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Concentration",
+          "back": "C = n/V."
+        },
+        {
+          "front": "Quantité de matière",
+          "back": "n = m/M."
+        },
+        {
+          "front": "Dilution",
+          "back": "C₁V₁ = C₂V₂."
+        },
+        {
+          "front": "pH",
+          "back": "−log [H₃O⁺]."
+        },
+        {
+          "front": "pH acide",
+          "back": "Inférieur à 7."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une solution de pH 3 est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "acide"
+            },
+            {
+              "id": "b",
+              "label": "basique",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "neutre",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "pH < 7.",
+          "steps": [
+            "La bonne réponse est : acide."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Concentration (mol/L) après dilution de 1 mol/L par 5 :",
+          "answer": "0.2",
+          "tolerance": 0,
+          "hint": "1/5.",
+          "steps": [
+            "1/5. Résultat : 0.2."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "[H₃O⁺] (mol/L) d'une solution de pH 5 :",
+          "answer": "1e-05",
+          "tolerance": 0.001,
+          "hint": "10⁻⁵.",
+          "steps": [
+            "10⁻⁵. Résultat : 1e-05."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Masse (g) de NaCl (58,5 g/mol) pour 0,2 mol :",
+          "answer": "11.7",
+          "tolerance": 0,
+          "hint": "n × M.",
+          "steps": [
+            "n × M. Résultat : 11.7."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Quand on dilue, la quantité de matière :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "double",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "reste constante"
+            },
+            {
+              "id": "c",
+              "label": "diminue de moitié",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "On ajoute seulement de l'eau.",
+          "steps": [
+            "La bonne réponse est : reste constante."
+          ]
+        }
+      ]
+    }
+  ]
+}

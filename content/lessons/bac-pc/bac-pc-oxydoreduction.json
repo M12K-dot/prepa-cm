@@ -1,0 +1,308 @@
+{
+  "slug": "bac-pc-oxydoreduction",
+  "locale": "fr",
+  "topicCode": "CHI.REDOX",
+  "title": "Oxydoréduction : couples, demi-équations et classification",
+  "subject": "CHI",
+  "exams": ["PROBATOIRE_C", "PROBATOIRE_D", "PROBATOIRE_E"],
+  "level": "Première",
+  "series": ["C", "D", "E"],
+  "chapter": "Oxydoréduction",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Définir oxydant, réducteur, oxydation, réduction et couple oxydant/réducteur",
+    "Écrire et équilibrer une demi-équation électronique, y compris en milieu acide",
+    "Prévoir une réaction spontanée à l'aide de la classification des couples"
+  ],
+  "competences": [
+    "Combiner deux demi-équations pour obtenir l'équation-bilan",
+    "Exploiter une équation d'oxydoréduction pour un calcul de quantité de matière ou un dosage"
+  ],
+  "prerequisites": ["CHI.MOLE", "FX.CHI.REACTION"],
+  "syllabusRefs": ["BAC-PC.CHI.1.REDOX"],
+  "sources": ["bac-pc-minesec-portail"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Les tôles des toits de Douala rouillent, alors que celles qui sont galvanisées (recouvertes de zinc) tiennent bien plus longtemps. Un clou en fer plongé dans une solution bleue de sulfate de cuivre se couvre d'un dépôt rouge. La pile de la torche du vendeur de beignets fournit du courant. Tous ces phénomènes sont des **réactions d'oxydoréduction** : des transferts d'électrons entre espèces chimiques."
+    },
+    {
+      "type": "explain",
+      "title": "Une expérience fondatrice",
+      "md": "Plonge une lame de zinc dans une solution de sulfate de cuivre (bleue, contenant les ions Cu²⁺). Au bout de quelques minutes :\n\n- un dépôt rouge de **cuivre métallique** apparaît sur la lame ;\n- la solution se **décolore** : les ions Cu²⁺ disparaissent ;\n- un test à la soude révèle des ions **Zn²⁺** (précipité blanc).\n\nChaque atome de zinc a perdu 2 électrons (Zn → Zn²⁺ + 2e⁻) et chaque ion cuivre en a gagné 2 (Cu²⁺ + 2e⁻ → Cu). Les électrons passent directement du zinc aux ions cuivre.",
+      "simpler": "Le zinc « donne » deux électrons aux ions cuivre : le zinc devient ion, l'ion cuivre devient métal."
+    },
+    {
+      "type": "definition",
+      "term": "Oxydant, réducteur, oxydation, réduction",
+      "md": "Un **oxydant** est une espèce capable de **capter** des électrons ; un **réducteur** est une espèce capable de **céder** des électrons. Une **oxydation** est une perte d'électrons (subie par le réducteur) ; une **réduction** est un gain d'électrons (subi par l'oxydant). Une réaction d'oxydoréduction associe toujours une oxydation et une réduction."
+    },
+    {
+      "type": "formula",
+      "label": "Demi-équation d'un couple Ox/Red",
+      "expr": "Ox + n e⁻ ⇌ Red",
+      "md": "Exemples : Cu²⁺ + 2e⁻ ⇌ Cu ; Fe³⁺ + e⁻ ⇌ Fe²⁺ ; 2H⁺ + 2e⁻ ⇌ H₂."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Équilibrer une demi-équation en milieu acide",
+      "md": "1. Équilibrer l'élément principal (autre que O et H).\n2. Équilibrer l'oxygène avec des molécules d'eau H₂O.\n3. Équilibrer l'hydrogène avec des ions H⁺.\n4. Équilibrer les charges avec des électrons e⁻.\n\nExemple : MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O."
+    },
+    {
+      "type": "explain",
+      "title": "Classification des couples et prévision des réactions",
+      "md": "On range les couples sur un axe vertical selon leur **potentiel standard E°** (en volts), mesuré par rapport au couple H⁺/H₂ (E° = 0 V). Quelques valeurs :\n\n- Ag⁺/Ag : 0,80 V\n- Fe³⁺/Fe²⁺ : 0,77 V\n- Cu²⁺/Cu : 0,34 V\n- H⁺/H₂ : 0,00 V\n- Fe²⁺/Fe : −0,44 V\n- Zn²⁺/Zn : −0,76 V\n\nPlus E° est grand, plus l'oxydant du couple est **fort** ; plus E° est petit, plus le réducteur est **fort**. Une réaction spontanée se produit entre l'**oxydant le plus fort** et le **réducteur le plus fort** (règle du « gamma » : on relie l'oxydant du haut au réducteur du bas).",
+      "more": "C'est pour cela que le zinc protège le fer d'une tôle galvanisée : le zinc, réducteur plus fort que le fer, s'oxyde à sa place."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 170'><line x1='130' y1='160' x2='130' y2='10' stroke='#475569' stroke-width='2'/><polygon points='130,8 125,18 135,18' fill='#475569'/><text x='136' y='16' font-size='12'>E° (V)</text><text x='60' y='45' font-size='12' fill='#b91c1c'>Cu²⁺</text><text x='140' y='45' font-size='12' fill='#1d4ed8'>Cu   0,34</text><text x='60' y='130' font-size='12' fill='#b91c1c'>Zn²⁺</text><text x='140' y='130' font-size='12' fill='#1d4ed8'>Zn   −0,76</text><path d='M85 50 L 135 120' stroke='#d97706' stroke-width='2' fill='none'/><polygon points='135,120 126,116 132,110' fill='#d97706'/><text x='20' y='160' font-size='11' fill='#b91c1c'>oxydants</text><text x='180' y='160' font-size='11' fill='#1d4ed8'>réducteurs</text></svg>",
+      "alt": "Axe vertical des potentiels standards : le couple Cu²⁺/Cu est placé en haut à 0,34 V, le couple Zn²⁺/Zn en bas à −0,76 V. Une flèche orange relie l'oxydant Cu²⁺ (en haut à gauche) au réducteur Zn (en bas à droite).",
+      "caption": "Règle du gamma : Cu²⁺ (oxydant le plus fort) réagit avec Zn (réducteur le plus fort)."
+    },
+    {
+      "type": "method",
+      "title": "Écrire l'équation-bilan d'une réaction d'oxydoréduction",
+      "steps": [
+        "Identifier les deux couples et vérifier que la réaction est spontanée (classification).",
+        "Écrire la demi-équation de réduction de l'oxydant et celle d'oxydation du réducteur.",
+        "Multiplier les demi-équations pour que le nombre d'électrons échangés soit le même.",
+        "Additionner membre à membre : les électrons disparaissent ; simplifier H⁺ et H₂O s'il y en a des deux côtés."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Zinc dans une solution de sulfate de cuivre",
+      "statement": "On plonge 3,27 g de zinc dans un excès de solution de sulfate de cuivre. Écris l'équation-bilan et calcule la masse de cuivre déposée (M(Zn) = 65,4 g/mol ; M(Cu) = 63,5 g/mol).",
+      "steps": [
+        "Réduction : Cu²⁺ + 2e⁻ → Cu. Oxydation : Zn → Zn²⁺ + 2e⁻.",
+        "Bilan : Cu²⁺ + Zn → Cu + Zn²⁺.",
+        "n(Zn) = 3,27 / 65,4 = 5,00 × 10⁻² mol ; le zinc est le réactif limitant.",
+        "n(Cu) = n(Zn) = 5,00 × 10⁻² mol, donc m(Cu) = 5,00 × 10⁻² × 63,5 ≈ 3,18 g."
+      ],
+      "result": "Cu²⁺ + Zn → Cu + Zn²⁺ ; m(Cu) ≈ 3,18 g."
+    },
+    {
+      "type": "example",
+      "title": "Ions permanganate et ions fer(II) en milieu acide",
+      "statement": "Écris l'équation-bilan de la réaction entre les ions permanganate MnO₄⁻ (couple MnO₄⁻/Mn²⁺) et les ions fer(II) (couple Fe³⁺/Fe²⁺) en milieu acide.",
+      "steps": [
+        "Réduction : MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.",
+        "Oxydation : Fe²⁺ → Fe³⁺ + e⁻, à multiplier par 5.",
+        "Somme : MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O."
+      ],
+      "result": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O : 1 mol de MnO₄⁻ oxyde 5 mol de Fe²⁺."
+    },
+    {
+      "type": "example",
+      "title": "Le cuivre est-il attaqué par l'acide chlorhydrique ?",
+      "statement": "Utilise la classification pour prévoir si le cuivre réagit avec une solution d'acide chlorhydrique (ions H⁺).",
+      "steps": [
+        "Couples en présence : H⁺/H₂ (0,00 V) et Cu²⁺/Cu (0,34 V).",
+        "L'oxydant H⁺ est placé plus bas que le couple Cu²⁺/Cu : la règle du gamma n'est pas respectée."
+      ],
+      "result": "Pas de réaction spontanée : le cuivre n'est pas attaqué par l'acide chlorhydrique (contrairement au zinc ou au fer).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un oxydant est une espèce chimique capable de :",
+        "choices": [
+          { "id": "a", "label": "céder des électrons", "whyWrong": "C'est la définition d'un réducteur." },
+          { "id": "b", "label": "capter des électrons" },
+          { "id": "c", "label": "céder des protons H⁺", "whyWrong": "C'est la définition d'un acide (Brønsted)." }
+        ],
+        "answer": "b",
+        "hint": "L'oxydant subit une réduction.",
+        "steps": ["Un oxydant capte des électrons : Ox + n e⁻ → Red."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : un fil de cuivre plongé dans une solution de nitrate d'argent (ions Ag⁺) se recouvre d'argent.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "Compare E°(Ag⁺/Ag) = 0,80 V et E°(Cu²⁺/Cu) = 0,34 V.",
+        "steps": ["Ag⁺ est un oxydant plus fort que Cu²⁺ ; Cu est le réducteur le plus fort en présence.", "Réaction spontanée : 2Ag⁺ + Cu → 2Ag + Cu²⁺."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien d'électrons apparaissent dans la demi-équation du couple Cu²⁺/Cu ?",
+        "answer": "2",
+        "hint": "Équilibre les charges.",
+        "steps": ["Cu²⁺ + 2e⁻ ⇌ Cu : il faut 2 électrons pour annuler la charge 2+."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complète la demi-équation : MnO₄⁻ + [1] H⁺ + 5e⁻ ⇌ Mn²⁺ + [2] H₂O.",
+        "answer": "[\"8\",\"4\"]",
+        "data": { "blanks": [{ "accept": ["8"], "numeric": true }, { "accept": ["4"], "numeric": true }] },
+        "hint": "Équilibre O avec H₂O, puis H avec H⁺.",
+        "steps": ["4 atomes O dans MnO₄⁻ : 4 H₂O à droite.", "8 atomes H dans 4 H₂O : 8 H⁺ à gauche.", "Charges : −1 + 8 − 5 = +2, comme Mn²⁺."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "On plonge 1,31 g de zinc dans un excès de solution de sulfate de cuivre. Quelle masse de cuivre, en g, se dépose ? (M(Zn) = 65,4 g/mol ; M(Cu) = 63,5 g/mol)",
+        "answer": "1.27",
+        "tolerance": 0.01,
+        "hint": "1 mol de Zn donne 1 mol de Cu.",
+        "steps": ["n(Zn) = 1,31 / 65,4 ≈ 2,00 × 10⁻² mol.", "m(Cu) = 2,00 × 10⁻² × 63,5 ≈ 1,27 g."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Lequel de ces métaux est attaqué par une solution d'acide chlorhydrique avec dégagement de dihydrogène ?",
+        "choices": [
+          { "id": "a", "label": "Le cuivre", "whyWrong": "E°(Cu²⁺/Cu) = 0,34 V > 0 : H⁺ ne peut pas oxyder le cuivre." },
+          { "id": "b", "label": "L'argent", "whyWrong": "E°(Ag⁺/Ag) = 0,80 V > 0 : pas de réaction." },
+          { "id": "c", "label": "Le zinc" }
+        ],
+        "answer": "c",
+        "hint": "Le métal doit être un réducteur plus fort que H₂.",
+        "steps": ["E°(Zn²⁺/Zn) = −0,76 V < 0 : H⁺ oxyde le zinc.", "Zn + 2H⁺ → Zn²⁺ + H₂."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "« L'oxydant est l'espèce qui s'oxyde. »",
+      "why": "C'est l'inverse : l'oxydant provoque l'oxydation de l'autre espèce et subit lui-même une réduction (il gagne des électrons).",
+      "right": "L'oxydant est réduit ; le réducteur est oxydé."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Additionner les demi-équations sans égaliser le nombre d'électrons : MnO₄⁻ + 8H⁺ + Fe²⁺ → Mn²⁺ + Fe³⁺ + 4H₂O.",
+      "why": "Les électrons cédés par le réducteur doivent être tous captés par l'oxydant. Ici 5 électrons sont captés mais 1 seul est cédé, et les charges ne sont pas équilibrées.",
+      "right": "Multiplier l'oxydation de Fe²⁺ par 5 : MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Oxydant : capte des électrons (est réduit) ; réducteur : cède des électrons (est oxydé).",
+        "Couple Ox/Red : Ox + n e⁻ ⇌ Red.",
+        "En milieu acide, on équilibre O avec H₂O, H avec H⁺, puis les charges avec e⁻.",
+        "Plus E° est grand, plus l'oxydant est fort ; la réaction spontanée relie l'oxydant le plus fort au réducteur le plus fort.",
+        "Équation-bilan : égaliser les électrons échangés, puis additionner les demi-équations."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Définition d'une oxydation", "back": "Une perte d'électrons." },
+        { "front": "Définition d'une réduction", "back": "Un gain d'électrons." },
+        { "front": "Demi-équation du couple MnO₄⁻/Mn²⁺", "back": "MnO₄⁻ + 8H⁺ + 5e⁻ ⇌ Mn²⁺ + 4H₂O" },
+        { "front": "Règle du gamma", "back": "L'oxydant le plus fort réagit spontanément avec le réducteur le plus fort." },
+        { "front": "Réaction du zinc avec les ions cuivre(II)", "back": "Cu²⁺ + Zn → Cu + Zn²⁺" },
+        { "front": "Pourquoi le zinc protège-t-il le fer ?", "back": "Le zinc est un réducteur plus fort : il s'oxyde à la place du fer." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Dans la réaction Cu²⁺ + Zn → Cu + Zn²⁺, quelle espèce est oxydée ?",
+          "choices": [
+            { "id": "a", "label": "Zn" },
+            { "id": "b", "label": "Cu²⁺", "whyWrong": "Cu²⁺ gagne des électrons : il est réduit." },
+            { "id": "c", "label": "Cu", "whyWrong": "Cu est un produit, formé par réduction." }
+          ],
+          "answer": "a",
+          "hint": "Qui perd des électrons ?",
+          "steps": ["Zn → Zn²⁺ + 2e⁻ : le zinc perd des électrons, il est oxydé."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "D'après MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O, quelle quantité d'ions Fe²⁺, en mol, est oxydée par 2,0 × 10⁻³ mol d'ions MnO₄⁻ ?",
+          "answer": "0.01",
+          "hint": "Coefficients 1 pour MnO₄⁻ et 5 pour Fe²⁺.",
+          "steps": ["n(Fe²⁺) = 5 × n(MnO₄⁻) = 5 × 2,0 × 10⁻³ = 1,0 × 10⁻² mol."]
+        },
+        {
+          "id": "q3",
+          "kind": "ORDER",
+          "difficulty": 2,
+          "prompt": "Range ces oxydants du plus faible au plus fort.",
+          "data": {
+            "items": [
+              { "id": "c", "label": "Cu²⁺ (0,34 V)" },
+              { "id": "z", "label": "Zn²⁺ (−0,76 V)" },
+              { "id": "a", "label": "Ag⁺ (0,80 V)" },
+              { "id": "f", "label": "Fe²⁺ (−0,44 V)" }
+            ]
+          },
+          "answer": "z,f,c,a",
+          "hint": "Le pouvoir oxydant augmente avec E°.",
+          "steps": ["Par E° croissant : Zn²⁺ (−0,76) < Fe²⁺ (−0,44) < Cu²⁺ (0,34) < Ag⁺ (0,80)."]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "On dose 20,0 mL d'une solution d'ions Fe²⁺ par une solution de permanganate de potassium à 2,0 × 10⁻² mol/L en milieu acide. L'équivalence est obtenue pour 12,0 mL. Calcule la concentration en ions Fe²⁺, en mol/L.",
+          "answer": "0.06",
+          "hint": "À l'équivalence : n(Fe²⁺) = 5 n(MnO₄⁻).",
+          "steps": ["n(MnO₄⁻) = 2,0 × 10⁻² × 12,0 × 10⁻³ = 2,4 × 10⁻⁴ mol.", "n(Fe²⁺) = 5 × 2,4 × 10⁻⁴ = 1,2 × 10⁻³ mol.", "C = 1,2 × 10⁻³ / 20,0 × 10⁻³ = 6,0 × 10⁻² mol/L."]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : une lame de cuivre plongée dans une solution de sulfate de zinc se recouvre de zinc.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "f",
+          "hint": "Applique la règle du gamma avec Zn²⁺/Zn (−0,76 V) et Cu²⁺/Cu (0,34 V).",
+          "steps": ["Zn²⁺ est un oxydant plus faible que Cu²⁺, et Cu un réducteur plus faible que Zn.", "La réaction Zn²⁺ + Cu n'est pas spontanée : rien ne se passe."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "On fait réagir 0,654 g de zinc avec un excès d'acide chlorhydrique : Zn + 2H⁺ → Zn²⁺ + H₂. Quel volume de dihydrogène, en L, se dégage ? (M(Zn) = 65,4 g/mol ; volume molaire Vm = 24 L/mol)",
+          "answer": "0.24",
+          "hint": "1 mol de Zn donne 1 mol de H₂.",
+          "steps": ["n(Zn) = 0,654 / 65,4 = 1,00 × 10⁻² mol.", "n(H₂) = 1,00 × 10⁻² mol.", "V = 1,00 × 10⁻² × 24 = 0,24 L."]
+        }
+      ]
+    }
+  ]
+}

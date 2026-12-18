@@ -1,0 +1,386 @@
+{
+  "slug": "gce-a-math-matrices-transformations",
+  "locale": "en",
+  "topicCode": "GA.MATH.MATRICES",
+  "title": "Matrices and linear transformations",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Pure Mathematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Multiply 2×2 matrices and find determinants and inverses",
+    "Solve two simultaneous equations with an inverse matrix",
+    "Describe and combine plane transformations"
+  ],
+  "competences": [
+    "Respect the order of matrix multiplication",
+    "Interpret a determinant as an area factor"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PURE.7"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A phone app that rotates a photo multiplies every point by a small table of numbers: a **matrix**. The same tool solves simultaneous equations, such as finding two unknown prices from two receipts."
+    },
+    {
+      "type": "explain",
+      "title": "Multiplying matrices",
+      "md": "The entry in row i, column j of AB is row i of A times column j of B. In general AB ≠ BA. The identity I = [1 0; 0 1] leaves a matrix unchanged. Here [a b; c d] means first row a, b and second row c, d.",
+      "simpler": "Row times column, one entry at a time."
+    },
+    {
+      "type": "explain",
+      "title": "Matrices as transformations",
+      "md": "The columns of a transformation matrix are the images of (1, 0) and (0, 1). To apply A first and then B, use the product **BA**.",
+      "simpler": "Watch where the two unit arrows land and you know the whole transformation."
+    },
+    {
+      "type": "definition",
+      "term": "Determinant",
+      "md": "For M = [a b; c d], det M = ad − bc. M is **singular** if det M = 0."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Area and orientation",
+      "md": "A transformation multiplies areas by |det M|. A negative determinant reverses orientation."
+    },
+    {
+      "type": "formula",
+      "label": "Inverse of [a b; c d]",
+      "expr": "M⁻¹ = (1/(ad − bc)) [d −b; −c a]"
+    },
+    {
+      "type": "formula",
+      "label": "Rotation by θ anticlockwise about O",
+      "expr": "[cos θ −sin θ; sin θ cos θ]"
+    },
+    {
+      "type": "formula",
+      "label": "Reflections",
+      "expr": "x-axis: [1 0; 0 −1] ; line y = x: [0 1; 1 0]"
+    },
+    {
+      "type": "method",
+      "title": "Solving a system with a matrix",
+      "steps": [
+        "Write the system as MX = C.",
+        "Compute det M; if it is 0 there is no unique solution.",
+        "Write M⁻¹.",
+        "Compute X = M⁻¹C (inverse on the left).",
+        "Check in the original equations."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Two receipts",
+      "statement": "3 notebooks and 2 pens cost 1100 FCFA; 5 notebooks and 4 pens cost 1900 FCFA. Find each price.",
+      "steps": [
+        "M = [3 2; 5 4], det M = 2.",
+        "M⁻¹ = ½[4 −2; −5 3].",
+        "x = ½(4×1100 − 2×1900) = 300.",
+        "y = ½(−5×1100 + 3×1900) = 100."
+      ],
+      "result": "Notebook 300 FCFA, pen 100 FCFA"
+    },
+    {
+      "type": "example",
+      "title": "Combining transformations",
+      "statement": "Describe a rotation of 90° anticlockwise followed by a reflection in the x-axis.",
+      "steps": [
+        "R = [0 −1; 1 0], F = [1 0; 0 −1].",
+        "R first, so the matrix is FR = [0 −1; −1 0].",
+        "(1, 0) goes to (0, −1) and (0, 1) to (−1, 0)."
+      ],
+      "result": "Reflection in the line y = −x"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A square matrix has no inverse when:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "its determinant is 0"
+          },
+          {
+            "id": "b",
+            "label": "it contains a zero",
+            "whyWrong": "A matrix with zeros, such as I, can be invertible."
+          },
+          {
+            "id": "c",
+            "label": "its determinant is negative",
+            "whyWrong": "A negative determinant is allowed."
+          }
+        ],
+        "answer": "a",
+        "hint": "Look at the inverse formula.",
+        "steps": [
+          "Division by det M is impossible if det M = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: for all 2×2 matrices, AB = BA.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Try two reflections or a rotation and a reflection.",
+        "steps": [
+          "Matrix multiplication is not commutative in general."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the determinant of [5 3; 2 4].",
+        "answer": "14",
+        "hint": "ad − bc.",
+        "steps": [
+          "20 − 6 = 14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the x-coordinate of the image of (2, 1) under [3 1; 0 2].",
+        "answer": "7",
+        "hint": "First row times the point.",
+        "steps": [
+          "3×2 + 1×1 = 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "[k 4; 3 6] is singular. Find k.",
+        "answer": "2",
+        "hint": "det = 0.",
+        "steps": [
+          "6k − 12 = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A triangle of area 5 is transformed by [2 1; 1 3]. Find the area of the image.",
+        "answer": "25",
+        "hint": "Area factor |det|.",
+        "steps": [
+          "det = 5, area = 25."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing AB for 'A first, then B'.",
+      "why": "The matrix nearest the vector acts first: B(Av) = (BA)v.",
+      "right": "A then B is the matrix BA."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain how to find the matrix of a transformation without memorising it.",
+      "model": "Find where (1, 0) and (0, 1) go. Write these two images as the first and second columns.",
+      "checklist": [
+        "I used the two unit vectors",
+        "I put the images in columns",
+        "I gave an example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Shearing a square",
+      "situation": "T has matrix [2 1; 1 1] and acts on the unit square.",
+      "tasks": [
+        {
+          "prompt": "Find the images of the four vertices and the area of the image.",
+          "points": 3,
+          "hint": "Multiply each vertex.",
+          "answer": "(0,0), (2,1), (3,2), (1,1); det = 1, so area 1."
+        },
+        {
+          "prompt": "Find T⁻¹.",
+          "points": 2,
+          "hint": "det T = 1.",
+          "answer": "[1 −1; −1 2]."
+        },
+        {
+          "prompt": "Which point is mapped to (7, 4)?",
+          "points": 2,
+          "hint": "Apply the inverse.",
+          "answer": "T⁻¹(7, 4) = (3, 1)."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "det [a b; c d]",
+          "back": "ad − bc"
+        },
+        {
+          "front": "Area scale factor",
+          "back": "|det M|"
+        },
+        {
+          "front": "A then B",
+          "back": "BA"
+        },
+        {
+          "front": "Columns of a transformation matrix",
+          "back": "Images of (1,0) and (0,1)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Multiply row by column; order matters.",
+        "Singular means determinant zero.",
+        "X = M⁻¹C solves MX = C.",
+        "Columns show the images of the unit vectors.",
+        "|det| scales areas."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The matrix of the reflection in y = x is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "[1 0; 0 −1]",
+              "whyWrong": "That reflects in the x-axis."
+            },
+            {
+              "id": "b",
+              "label": "[0 1; 1 0]"
+            },
+            {
+              "id": "c",
+              "label": "[0 −1; 1 0]",
+              "whyWrong": "That is a rotation of 90°."
+            }
+          ],
+          "answer": "b",
+          "hint": "(1, 0) goes to (0, 1).",
+          "steps": [
+            "Columns (0,1) and (1,0)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find det [1 2; 3 4].",
+          "answer": "-2",
+          "hint": "ad − bc.",
+          "steps": [
+            "4 − 6 = −2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the top-left entry of the inverse of [2 0; 0 4].",
+          "answer": "0.5",
+          "hint": "d/det.",
+          "steps": [
+            "4/8 = 0.5."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: a transformation with negative determinant reverses orientation.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Think of a reflection.",
+          "steps": [
+            "Reflections have det −1 and reverse orientation."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "(3, 0) is rotated 90° anticlockwise about O. Give the y-coordinate of the image.",
+          "answer": "3",
+          "hint": "Where does the x-axis go?",
+          "steps": [
+            "Image (0, 3)."
+          ]
+        }
+      ]
+    }
+  ]
+}

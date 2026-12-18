@@ -1,0 +1,433 @@
+{
+  "slug": "gce-a-chem-polymers-spectroscopy",
+  "locale": "en",
+  "topicCode": "PG.ACHEM.POLYMERS_SPECTRO",
+  "title": "Polymers and spectroscopy",
+  "subject": "CHI",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Organic chemistry and analysis",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Distinguish addition and condensation polymers",
+    "Draw repeat units and name common polymers",
+    "Interpret mass spectra, infrared spectra and simple proton NMR spectra"
+  ],
+  "competences": [
+    "Calculate the number of repeat units",
+    "Identify functional groups from IR absorptions"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.CHEM.PG.4"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Plastic bags, nylon ropes and polyester cloth are all polymers, and chemists identify unknown compounds by measuring how molecules respond to radiation. This lesson links polymer structure to analytical methods."
+    },
+    {
+      "type": "explain",
+      "title": "Addition and condensation polymers",
+      "md": "**Addition polymers** form from monomers containing C=C; the double bond opens and the monomers join without losing any molecule: ethene gives poly(ethene), chloroethene gives PVC, tetrafluoroethene gives PTFE, phenylethene gives polystyrene. The repeat unit is shown with the bonds extended through the brackets. **Condensation polymers** form from monomers with two functional groups, with loss of a small molecule (water or HCl). **Polyesters** (Terylene) form from a diol and a dicarboxylic acid; **polyamides** (nylon-6,6) form from hexane-1,6-diamine and hexanedioic acid (or its diacyl chloride). Addition polymers are not biodegradable; polyesters and polyamides can be hydrolysed. Recycling and incineration reduce waste.",
+      "simpler": "Addition: monomers join with nothing lost. Condensation: a small molecule is lost."
+    },
+    {
+      "type": "explain",
+      "title": "Spectroscopy",
+      "md": "**Mass spectrometry**: the molecular ion peak M⁺ (the peak at highest m/z) gives the relative molecular mass, and fragment peaks show pieces of the molecule. **Infrared spectroscopy** identifies functional groups by bond absorptions: **C=O** about 1680–1750 cm⁻¹ (strong, sharp), **O–H in alcohols** 3200–3550 cm⁻¹ (broad), **O–H in carboxylic acids** 2500–3300 cm⁻¹ (very broad), C–H about 2850–3100 cm⁻¹. **¹H NMR**: the number of peaks shows the number of different proton environments; the **integration** shows the ratio of protons; the **splitting** follows the **n + 1 rule** (n neighbouring protons give n + 1 peaks); the **chemical shift δ** (in ppm, relative to TMS at 0) shows the environment.",
+      "simpler": "MS gives the mass, IR the groups, NMR the proton environments."
+    },
+    {
+      "type": "definition",
+      "term": "Monomer",
+      "md": "A small molecule that can join with others to form a polymer."
+    },
+    {
+      "type": "definition",
+      "term": "Repeat unit",
+      "md": "The smallest group of atoms that repeats along a polymer chain."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "n + 1 rule",
+      "md": "A proton with n equivalent neighbouring protons appears as n + 1 peaks."
+    },
+    {
+      "type": "formula",
+      "label": "Degree of polymerisation",
+      "expr": "n = Mr(polymer) ÷ Mr(repeat unit)"
+    },
+    {
+      "type": "method",
+      "title": "Identifying a compound from spectra",
+      "steps": [
+        "Use the molecular ion peak to find Mr.",
+        "Use the IR spectrum to identify functional groups.",
+        "Use NMR to count environments, ratios and neighbours.",
+        "Combine the data to propose a structure.",
+        "Check the structure against all spectra."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Number of repeat units",
+      "statement": "A sample of poly(ethene) has Mr = 28 000. The repeat unit CH₂CH₂ has Mr = 28. Find n.",
+      "steps": [
+        "n = 28 000 ÷ 28."
+      ],
+      "result": "n = 1 000"
+    },
+    {
+      "type": "example",
+      "title": "IR",
+      "statement": "An IR spectrum has a strong peak at 1710 cm⁻¹ and a very broad peak from 2500 to 3300 cm⁻¹. Which group is present?",
+      "steps": [
+        "1710 cm⁻¹ is C=O.",
+        "The very broad band is O–H of a carboxylic acid."
+      ],
+      "result": "A carboxylic acid"
+    },
+    {
+      "type": "example",
+      "title": "Splitting",
+      "statement": "A CH₃ group is next to a CH₂ group. How is the CH₃ peak split?",
+      "steps": [
+        "n = 2 neighbouring protons.",
+        "n + 1 = 3."
+      ],
+      "result": "A triplet"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which polymer is formed by addition polymerisation?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Poly(ethene)"
+          },
+          {
+            "id": "b",
+            "label": "Nylon-6,6",
+            "whyWrong": "It is a condensation polymer."
+          },
+          {
+            "id": "c",
+            "label": "Terylene",
+            "whyWrong": "It is a condensation polymer."
+          }
+        ],
+        "answer": "a",
+        "hint": "C=C monomer.",
+        "steps": [
+          "Poly(ethene)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the molecular ion peak gives the relative molecular mass.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Highest m/z of the molecule.",
+        "steps": [
+          "True."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Nylon-6,6 has a repeat unit of Mr 226. A sample has Mr = 22 600. Find n.",
+        "answer": "100",
+        "hint": "Divide.",
+        "steps": [
+          "22 600 ÷ 226 = 100."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "An absorption at about 1700 cm⁻¹ in IR indicates:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "C=O"
+          },
+          {
+            "id": "b",
+            "label": "O–H of an alcohol",
+            "whyWrong": "That is at 3200–3550 cm⁻¹."
+          },
+          {
+            "id": "c",
+            "label": "C–C",
+            "whyWrong": "Not a key diagnostic peak."
+          }
+        ],
+        "answer": "a",
+        "hint": "Carbonyl.",
+        "steps": [
+          "C=O."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A proton has 3 neighbouring equivalent protons. How many peaks does its signal have?",
+        "answer": "4",
+        "hint": "n + 1.",
+        "steps": [
+          "3 + 1 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Which monomers form nylon-6,6?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Hexane-1,6-diamine and hexanedioic acid"
+          },
+          {
+            "id": "b",
+            "label": "Ethene and propene",
+            "whyWrong": "Those give addition polymers."
+          },
+          {
+            "id": "c",
+            "label": "Ethane-1,2-diol and ethene",
+            "whyWrong": "Not the correct pair."
+          }
+        ],
+        "answer": "a",
+        "hint": "Diamine and diacid.",
+        "steps": [
+          "Diamine and diacid."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying that condensation polymers form by opening a C=C bond.",
+      "why": "Condensation polymers form by joining two functional groups with the loss of a small molecule such as water or HCl; addition polymers use C=C.",
+      "right": "Look for a lost small molecule."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between addition and condensation polymerisation.",
+      "model": "In addition polymerisation, unsaturated monomers join with no loss of atoms. In condensation, monomers with two functional groups join and a small molecule such as water or HCl is lost each time.",
+      "checklist": [
+        "I mentioned C=C monomers",
+        "I mentioned loss of a small molecule",
+        "I gave an example of each"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Analysing a plastic",
+      "situation": "A polymer has repeat unit –CH₂–CHCl–.",
+      "tasks": [
+        {
+          "prompt": "Name the polymer and its monomer.",
+          "points": 2,
+          "hint": "Chloroethene.",
+          "answer": "PVC (poly(chloroethene)) from chloroethene."
+        },
+        {
+          "prompt": "Mr of the repeat unit?",
+          "points": 1,
+          "hint": "Add atomic masses.",
+          "answer": "C₂H₃Cl = 24 + 3 + 35.5 = 62.5."
+        },
+        {
+          "prompt": "Find n for Mr = 62 500.",
+          "points": 1,
+          "hint": "Divide.",
+          "answer": "62 500 ÷ 62.5 = 1 000."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Addition polymer",
+          "back": "From C=C monomers with nothing lost"
+        },
+        {
+          "front": "Condensation polymer",
+          "back": "Joined with loss of H₂O or HCl"
+        },
+        {
+          "front": "IR: C=O",
+          "back": "About 1700 cm⁻¹"
+        },
+        {
+          "front": "n + 1 rule",
+          "back": "n neighbours give n + 1 peaks"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Addition polymers come from alkenes; condensation polymers from two-group monomers.",
+        "MS gives Mr; IR identifies groups; NMR shows proton environments.",
+        "The number of repeat units is Mr(polymer) ÷ Mr(repeat unit)."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "PTFE is made from:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "tetrafluoroethene"
+            },
+            {
+              "id": "b",
+              "label": "chloroethene",
+              "whyWrong": "That gives PVC."
+            },
+            {
+              "id": "c",
+              "label": "styrene",
+              "whyWrong": "That gives polystyrene."
+            }
+          ],
+          "answer": "a",
+          "hint": "Four fluorines.",
+          "steps": [
+            "Tetrafluoroethene."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Mr(polymer) = 56 000 and Mr(repeat unit) = 28. Find n.",
+          "answer": "2000",
+          "hint": "Divide.",
+          "steps": [
+            "2 000."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: an O–H group in a carboxylic acid gives a very broad IR band.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "2500–3300 cm⁻¹.",
+          "steps": [
+            "True."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "TMS is used in NMR as:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "the reference at δ = 0"
+            },
+            {
+              "id": "b",
+              "label": "the solvent",
+              "whyWrong": "It is a reference."
+            },
+            {
+              "id": "c",
+              "label": "the sample",
+              "whyWrong": "It is a standard."
+            }
+          ],
+          "answer": "a",
+          "hint": "Zero.",
+          "steps": [
+            "Reference at 0 ppm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A signal is split into a quartet. How many neighbouring protons are there?",
+          "answer": "3",
+          "hint": "n + 1 = 4.",
+          "steps": [
+            "n = 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

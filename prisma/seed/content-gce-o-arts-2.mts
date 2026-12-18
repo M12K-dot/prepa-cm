@@ -1,0 +1,1045 @@
+// GCE O Level (suite de content-gce-o-arts.mts) : Geography 0550, History 0560, Citizenship 0562,
+// Religious Studies 0585, Logic 0590. Structure des épreuves : docs/sources/scan/gce.md. Exercices originaux.
+import type { TopicSeed } from "./content.mts";
+import { essay, mcq, num, tf, topic } from "./kit.mts";
+
+const O5 = ["GCE_O", "FORM_5"];
+const O45 = [...O5, "FORM_4"];
+const O345 = [...O45, "FORM_3"];
+
+// Grille des questions longues de 20 points (Paper 2).
+const LONG_ANSWER: [string, string, string, number][] = [
+  ["intro", "Introduction : définitions et contexte", "Introduction: definitions and context", 3],
+  ["points", "Points pertinents, chacun expliqué", "Relevant points, each explained", 10],
+  ["examples", "Exemples précis (lieux, dates, faits)", "Precise examples (places, dates, facts)", 5],
+  ["conclusion", "Conclusion et présentation", "Conclusion and presentation", 2],
+];
+
+export const GCE_O_ARTS_2_TOPICS: TopicSeed[] = [
+  // ───────────── Geography 0550 ─────────────
+  topic("GO.GEO.MAP_READING", "GEO", "Lecture de carte : échelle, pente, coordonnées", "Map reading: scale, gradient, grid references", 3, O345, [
+    num({
+      d: 1, diag: true,
+      fr: "Sur une carte au 1/50 000, deux villages sont à 4 cm l'un de l'autre. Quelle est la distance réelle (en km) ?", en: "On a 1:50,000 map, two villages are 4 cm apart. What is the real distance (in km)?",
+      ans: 2,
+      sFr: ["1 cm représente 50 000 cm = 0,5 km.", "4 × 0,5 = 2 km."],
+      sEn: ["1 cm represents 50,000 cm = 0.5 km.", "4 × 0.5 = 2 km."],
+    }),
+    num({
+      d: 2,
+      fr: "Entre deux points distants de 4 km sur le terrain, l'altitude passe de 600 m à 800 m. La pente moyenne vaut 1 sur combien ?", en: "Between two points 4 km apart on the ground, the height rises from 600 m to 800 m. The average gradient is 1 in how many?",
+      ans: 20,
+      sFr: ["Dénivelé : 800 − 600 = 200 m ; distance horizontale : 4 000 m.", "Pente = 200 / 4 000 = 1/20, soit 1 sur 20."],
+      sEn: ["Vertical interval: 800 − 600 = 200 m; horizontal distance: 4,000 m.", "Gradient = 200 / 4,000 = 1/20, i.e. 1 in 20."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Des courbes de niveau très rapprochées indiquent :", en: "Contour lines that are very close together show:",
+      c: [{ fr: "une pente raide", en: "a steep slope" }, { fr: "une pente douce", en: "a gentle slope" }, { fr: "un terrain plat", en: "flat land" }, { fr: "une rivière", en: "a river" }], ok: 0,
+      sFr: ["L'altitude change beaucoup sur une petite distance.", "La pente est donc raide."],
+      sEn: ["Height changes a lot over a short distance.", "So the slope is steep."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Dans une référence de carroyage, on donne d'abord :", en: "In a grid reference, which is given first?",
+      c: [{ fr: "les abscisses (eastings)", en: "eastings" }, { fr: "les ordonnées (northings)", en: "northings" }, { fr: "l'altitude", en: "the height" }, { fr: "l'échelle", en: "the scale" }], ok: 0,
+      sFr: ["On lit d'abord de gauche à droite (eastings), puis de bas en haut (northings).", "Moyen mnémotechnique : « le long du couloir, puis dans l'escalier »."],
+      sEn: ["Read left to right first (eastings), then bottom to top (northings).", "Memory aid: 'along the corridor, then up the stairs'."],
+    }),
+    tf({
+      d: 2,
+      fr: "Une carte au 1/25 000 montre plus de détails qu'une carte au 1/50 000.", en: "A 1:25,000 map shows more detail than a 1:50,000 map.",
+      ok: true,
+      sFr: ["1/25 000 est une échelle plus grande : 1 cm = 250 m au lieu de 500 m.", "Plus grande échelle, plus de détails : vrai."],
+      sEn: ["1:25,000 is a larger scale: 1 cm = 250 m instead of 500 m.", "Larger scale, more detail: true."],
+    }),
+  ]),
+
+  topic("GO.GEO.EARTH", "GEO", "La Terre : forme, rotation, révolution, heure", "The Earth: shape, rotation, revolution, time", 2, O345, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quelle observation prouve que la Terre est sphérique ?", en: "Which observation shows that the Earth is spherical?",
+      c: [
+        { fr: "la coque d'un navire disparaît avant ses mâts à l'horizon", en: "a ship's hull disappears before its mast over the horizon" },
+        { fr: "les marées", en: "the tides" },
+        { fr: "les tremblements de terre", en: "earthquakes" },
+        { fr: "les vents de mousson", en: "monsoon winds" },
+      ], ok: 0,
+      sFr: ["Sur une surface courbe, le bas du navire est caché en premier.", "Autre preuve : l'ombre ronde de la Terre sur la Lune lors d'une éclipse."],
+      sEn: ["On a curved surface, the lower part of the ship is hidden first.", "Another proof: the round shadow of the Earth on the Moon during an eclipse."],
+    }),
+    num({
+      d: 2,
+      fr: "Il est midi (12 h) à Greenwich (0°). Quelle heure locale est-il à 45° Est ? (donne l'heure, de 0 à 24)", en: "It is noon (12:00) at Greenwich (0°). What is the local time at 45° East? (give the hour, 0 to 24)",
+      ans: 15,
+      sFr: ["La Terre tourne de 15° par heure ; 45° = 3 heures.", "À l'est, on est en avance : 12 + 3 = 15 h."],
+      sEn: ["The Earth turns 15° per hour; 45° = 3 hours.", "East is ahead: 12 + 3 = 15:00."],
+    }),
+    num({
+      d: 2,
+      fr: "Combien de minutes faut-il à la Terre pour tourner de 1° ?", en: "How many minutes does the Earth take to rotate through 1°?",
+      ans: 4,
+      sFr: ["360° en 24 h = 1 440 minutes.", "1 440 ÷ 360 = 4 minutes."],
+      sEn: ["360° in 24 h = 1,440 minutes.", "1,440 ÷ 360 = 4 minutes."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Les saisons sont dues à :", en: "The seasons are caused by:",
+      c: [
+        { fr: "la révolution de la Terre et l'inclinaison de son axe", en: "the Earth's revolution and the tilt of its axis" },
+        { fr: "la rotation de la Terre seule", en: "the Earth's rotation alone", whyFr: "La rotation explique le jour et la nuit.", whyEn: "Rotation explains day and night." },
+        { fr: "la distance à la Lune", en: "the distance to the Moon" },
+        { fr: "les courants marins", en: "ocean currents" },
+      ], ok: 0,
+      sFr: ["La Terre tourne autour du Soleil en 365 jours ¼, axe incliné d'environ 23,5°.", "Chaque hémisphère reçoit donc plus ou moins d'énergie selon l'époque."],
+      sEn: ["The Earth orbits the Sun in 365¼ days with its axis tilted about 23.5°.", "Each hemisphere therefore gets more or less energy at different times."],
+    }),
+    tf({
+      d: 1,
+      fr: "La Terre tourne sur elle-même d'ouest en est.", en: "The Earth rotates from west to east.",
+      ok: true,
+      sFr: ["C'est pourquoi le Soleil semble se lever à l'est.", "Vrai."],
+      sEn: ["That is why the Sun seems to rise in the east.", "True."],
+    }),
+  ]),
+
+  topic("GO.GEO.ROCKS", "GEO", "Roches et altération", "Rocks and weathering", 2, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Une roche formée par le refroidissement du magma est :", en: "A rock formed from cooled magma is:",
+      c: [{ fr: "magmatique (ignée)", en: "igneous" }, { fr: "sédimentaire", en: "sedimentary" }, { fr: "métamorphique", en: "metamorphic" }, { fr: "organique", en: "organic" }], ok: 0,
+      sFr: ["Magma refroidi en profondeur : granite ; en surface : basalte.", "Ce sont des roches ignées."],
+      sEn: ["Magma cooled underground: granite; at the surface: basalt.", "These are igneous rocks."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Le marbre provient de la transformation de :", en: "Marble forms from the alteration of:",
+      c: [{ fr: "calcaire", en: "limestone" }, { fr: "granite", en: "granite" }, { fr: "argile", en: "clay", whyFr: "L'argile devient de l'ardoise (schiste).", whyEn: "Clay becomes slate." }, { fr: "basalte", en: "basalt" }], ok: 0,
+      sFr: ["Chaleur et pression transforment le calcaire.", "Le marbre est une roche métamorphique."],
+      sEn: ["Heat and pressure transform limestone.", "Marble is a metamorphic rock."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Dans un désert chaud à fort écart de température jour/nuit, l'altération dominante est :", en: "In a hot desert with a large day-night temperature range, the main weathering is:",
+      c: [{ fr: "la desquamation (exfoliation)", en: "exfoliation" }, { fr: "la carbonatation", en: "carbonation" }, { fr: "l'hydrolyse", en: "hydrolysis" }, { fr: "l'action des racines", en: "root action" }], ok: 0,
+      sFr: ["La roche se dilate le jour et se contracte la nuit.", "Les couches superficielles se détachent : altération physique par exfoliation."],
+      sEn: ["Rock expands by day and contracts by night.", "Outer layers peel off: physical weathering by exfoliation."],
+    }),
+    tf({
+      d: 1,
+      fr: "Le calcaire est une roche sédimentaire.", en: "Limestone is a sedimentary rock.",
+      ok: true,
+      sFr: ["Il se forme par accumulation de débris de coquillages et de calcium au fond des mers.", "Vrai."],
+      sEn: ["It forms from shells and calcium deposits on the sea floor.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Décris trois types d'altération (physique, chimique, biologique) et leurs effets, avec des exemples du Cameroun. (20 points)", en: "Describe three types of weathering (physical, chemical, biological) and their effects, with examples from Cameroon. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Définition : décomposition ou désagrégation des roches sur place.", "Physique : variations de température (exfoliation dans l'Extrême-Nord), formation de blocs.", "Chimique : eau et chaleur de la zone équatoriale (hydrolyse du granite → argile, sols ferrallitiques rouges au Centre et au Sud).", "Biologique : racines qui fendent les roches, termites et vers de terre.", "Conclusion : le climat contrôle le type d'altération dominant."],
+      sEn: ["Definition: breakdown or decay of rocks in place.", "Physical: temperature changes (exfoliation in the Far North), boulder formation.", "Chemical: water and heat of the equatorial zone (hydrolysis of granite → clay, red ferralitic soils in the Centre and South).", "Biological: roots splitting rocks, termites and earthworms.", "Conclusion: climate controls the dominant type of weathering."],
+    }),
+  ]),
+
+  topic("GO.GEO.RIVERS", "GEO", "Les cours d'eau et leurs formes", "Rivers and their landforms", 2, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quelle forme caractérise le cours inférieur d'un fleuve ?", en: "Which landform is typical of a river's lower course?",
+      c: [{ fr: "un bras mort (ox-bow lake)", en: "an ox-bow lake" }, { fr: "une vallée en V", en: "a V-shaped valley", whyFr: "Forme du cours supérieur.", whyEn: "An upper-course landform." }, { fr: "une chute d'eau", en: "a waterfall" }, { fr: "des marmites de géant", en: "potholes" }], ok: 0,
+      sFr: ["En plaine, le fleuve dépose et forme des méandres.", "Un méandre recoupé devient un bras mort."],
+      sEn: ["On the plain the river deposits and forms meanders.", "A cut-off meander becomes an ox-bow lake."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Les rivières qui descendent de tous les côtés du mont Cameroun forment un réseau :", en: "Rivers flowing down all sides of Mount Cameroon form a pattern that is:",
+      c: [{ fr: "radial", en: "radial" }, { fr: "dendritique", en: "dendritic" }, { fr: "en treillis", en: "trellis" }, { fr: "centripète", en: "centripetal" }], ok: 0,
+      sFr: ["Un cône volcanique fait couler l'eau dans toutes les directions depuis le sommet.", "Réseau radial."],
+      sEn: ["A volcanic cone sends water in all directions from the summit.", "Radial pattern."],
+    }),
+    mcq({
+      d: 2,
+      fr: "L'érosion où la charge du fleuve frotte le lit et les berges s'appelle :", en: "Erosion in which the river's load rubs against its bed and banks is:",
+      c: [{ fr: "l'abrasion (corrasion)", en: "abrasion (corrasion)" }, { fr: "l'attrition", en: "attrition", whyFr: "L'attrition est l'usure des cailloux entre eux.", whyEn: "Attrition is pebbles wearing each other down." }, { fr: "la solution", en: "solution" }, { fr: "l'action hydraulique", en: "hydraulic action" }], ok: 0,
+      sFr: ["Les galets transportés raclent le lit comme du papier de verre.", "C'est l'abrasion."],
+      sEn: ["Carried pebbles scrape the bed like sandpaper.", "This is abrasion."],
+    }),
+    tf({
+      d: 2,
+      fr: "Un delta se forme quand un fleuve dépose sa charge à l'embouchure plus vite que les courants ne l'emportent.", en: "A delta forms where a river deposits its load at its mouth faster than currents can remove it.",
+      ok: true,
+      sFr: ["Le ralentissement de l'eau à l'embouchure provoque le dépôt.", "Si les courants marins sont faibles, les dépôts s'accumulent : vrai."],
+      sEn: ["Water slows at the mouth and drops its load.", "If sea currents are weak, deposits build up: true."],
+    }),
+    essay({
+      d: 3,
+      fr: "À l'aide de schémas, explique la formation d'un bras mort (ox-bow lake). (20 points)", en: "With the help of diagrams, explain the formation of an ox-bow lake. (20 marks)",
+      rubric: [
+        ["diagrams", "Schémas annotés des étapes", "Labelled diagrams of the stages", 6],
+        ["process", "Processus : érosion de la rive concave, dépôt sur la rive convexe", "Process: erosion on the outer bend, deposition on the inner bend", 8],
+        ["cutoff", "Recoupement et isolement du méandre", "Cut-off and sealing of the meander", 4],
+        ["presentation", "Présentation", "Presentation", 2],
+      ],
+      sFr: ["Le courant rapide érode la rive concave ; le courant lent dépose sur la rive convexe.", "Le méandre s'accentue et le pédoncule (col) se rétrécit.", "Lors d'une crue, le fleuve traverse le col et prend le chemin le plus court.", "Les dépôts bouchent les extrémités : l'ancien méandre devient un lac en croissant."],
+      sEn: ["Fast flow erodes the outer bend; slow flow deposits on the inner bend.", "The meander grows and its neck narrows.", "In a flood, the river cuts through the neck and takes the shorter path.", "Deposits seal the ends: the old meander becomes a crescent-shaped lake."],
+    }),
+  ]),
+
+  topic("GO.GEO.CLIMATE", "GEO", "Temps, climat et courants marins", "Weather, climate and ocean currents", 2, O345, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quel instrument mesure la pluie ?", en: "Which instrument measures rainfall?",
+      c: [{ fr: "le pluviomètre", en: "rain gauge" }, { fr: "le baromètre", en: "barometer" }, { fr: "l'anémomètre", en: "anemometer" }, { fr: "l'hygromètre", en: "hygrometer" }], ok: 0,
+      sFr: ["Baromètre : pression ; anémomètre : vitesse du vent ; hygromètre : humidité.", "Pluie : pluviomètre."],
+      sEn: ["Barometer: pressure; anemometer: wind speed; hygrometer: humidity.", "Rainfall: rain gauge."],
+    }),
+    num({
+      d: 1,
+      fr: "Le mois le plus chaud d'une station a une moyenne de 28 °C et le plus frais 22 °C. Calcule l'amplitude thermique annuelle (en °C).", en: "A station's hottest month averages 28 °C and its coolest 22 °C. Calculate the annual temperature range (in °C).",
+      ans: 6,
+      sFr: ["Amplitude = maximum − minimum.", "28 − 22 = 6 °C : faible, typique d'un climat équatorial."],
+      sEn: ["Range = maximum − minimum.", "28 − 22 = 6 °C: small, typical of an equatorial climate."],
+    }),
+    num({
+      d: 1,
+      fr: "Températures sur 5 jours : 24, 26, 25, 27 et 23 °C. Calcule la moyenne (en °C).", en: "Temperatures over 5 days: 24, 26, 25, 27 and 23 °C. Calculate the mean (in °C).",
+      ans: 25,
+      sFr: ["Somme : 24 + 26 + 25 + 27 + 23 = 125.", "125 ÷ 5 = 25 °C."],
+      sEn: ["Sum: 24 + 26 + 25 + 27 + 23 = 125.", "125 ÷ 5 = 25 °C."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Quel climat trouve-t-on autour de Maroua, dans l'Extrême-Nord ?", en: "Which climate is found around Maroua in the Far North?",
+      c: [{ fr: "tropical sec (soudano-sahélien)", en: "dry tropical (Sudano-Sahelian)" }, { fr: "équatorial", en: "equatorial", whyFr: "Climat du Sud (Yaoundé, Douala).", whyEn: "The climate of the South (Yaoundé, Douala)." }, { fr: "méditerranéen", en: "Mediterranean" }, { fr: "tempéré", en: "temperate" }], ok: 0,
+      sFr: ["Plus on va vers le nord, plus la saison sèche s'allonge.", "Vers Maroua : longue saison sèche, pluies courtes, grande amplitude thermique."],
+      sEn: ["Going north, the dry season gets longer.", "Around Maroua: long dry season, short rains, large temperature range."],
+    }),
+    tf({
+      d: 2,
+      fr: "Le courant de Benguela est un courant marin froid.", en: "The Benguela current is a cold ocean current.",
+      ok: true,
+      sFr: ["Il remonte le long des côtes de l'Angola et de la Namibie depuis les hautes latitudes.", "Il refroidit l'air et favorise le désert du Namib : vrai."],
+      sEn: ["It flows north along the coasts of Angola and Namibia from high latitudes.", "It cools the air and helps form the Namib desert: true."],
+    }),
+  ]),
+
+  topic("GO.GEO.CAMEROON", "GEO", "Géographie du Cameroun", "Geography of Cameroon", 3, O345, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quel est le plus haut sommet du Cameroun ?", en: "What is the highest mountain in Cameroon?",
+      c: [{ fr: "le mont Cameroun", en: "Mount Cameroon" }, { fr: "le mont Oku", en: "Mount Oku" }, { fr: "le mont Manengouba", en: "Mount Manengouba" }, { fr: "les monts Mandara", en: "the Mandara Mountains" }], ok: 0,
+      sFr: ["Le mont Cameroun, volcan actif près de Buea, dépasse 4 000 m.", "C'est le plus haut sommet d'Afrique de l'Ouest et centrale."],
+      sEn: ["Mount Cameroon, an active volcano near Buea, rises above 4,000 m.", "It is the highest peak in West and Central Africa."],
+    }),
+    num({
+      d: 1,
+      fr: "Combien de régions compte le Cameroun ?", en: "How many regions does Cameroon have?",
+      ans: 10,
+      sFr: ["Adamaoua, Centre, Est, Extrême-Nord, Littoral, Nord, Nord-Ouest, Ouest, Sud, Sud-Ouest.", "Total : 10."],
+      sEn: ["Adamawa, Centre, East, Far North, Littoral, North, North West, West, South, South West.", "Total: 10."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Dans quelle zone le cacao est-il surtout cultivé ?", en: "In which zone is cocoa mainly grown?",
+      c: [{ fr: "la zone forestière (Centre, Sud, Sud-Ouest)", en: "the forest zone (Centre, South, South West)" }, { fr: "l'Extrême-Nord", en: "the Far North" }, { fr: "le plateau de l'Adamaoua", en: "the Adamawa plateau", whyFr: "Zone surtout d'élevage bovin.", whyEn: "Mainly a cattle-rearing area." }, { fr: "le Nord", en: "the North" }], ok: 0,
+      sFr: ["Le cacaoyer demande chaleur, fortes pluies et sols profonds, à l'ombre.", "Ces conditions sont réunies dans la zone forestière du Sud."],
+      sEn: ["Cocoa needs heat, heavy rain and deep soils, in shade.", "These conditions are found in the southern forest zone."],
+    }),
+    tf({
+      d: 1,
+      fr: "Le lac Tchad borde la région de l'Extrême-Nord du Cameroun.", en: "Lake Chad borders the Far North Region of Cameroon.",
+      ok: true,
+      sFr: ["Le Cameroun partage le lac Tchad avec le Tchad, le Niger et le Nigeria.", "Sa rive camerounaise est dans l'Extrême-Nord : vrai."],
+      sEn: ["Cameroon shares Lake Chad with Chad, Niger and Nigeria.", "Its Cameroonian shore is in the Far North: true."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique quatre facteurs favorables à la culture du cacao dans le Sud-Ouest et deux problèmes des planteurs. (20 points)", en: "Explain four factors that favour cocoa growing in the South West Region and two problems faced by farmers. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Facteurs physiques : climat chaud et humide, pluies abondantes, sols volcaniques fertiles autour du mont Cameroun.", "Facteurs humains : main-d'œuvre, savoir-faire ancien, routes et port de Douala pour l'exportation, coopératives.", "Problèmes : baisse et instabilité des prix mondiaux, maladies (pourriture brune), vieillissement des plantations, routes en mauvais état.", "Conclusion : le cacao reste une source majeure de revenus agricoles."],
+      sEn: ["Physical factors: hot, humid climate, heavy rainfall, fertile volcanic soils around Mount Cameroon.", "Human factors: labour, long experience, roads and Douala port for export, cooperatives.", "Problems: falling and unstable world prices, diseases (black pod), ageing farms, poor roads.", "Conclusion: cocoa remains a major source of farm income."],
+    }),
+  ]),
+
+  topic("GO.GEO.DEVELOPMENT", "GEO", "Développement et environnement", "Development and the environment", 2, O5, [
+    num({
+      d: 2, diag: true,
+      fr: "Un pays a un PIB de 40 000 milliards de FCFA et 25 millions d'habitants. Calcule le PIB par habitant (en FCFA).", en: "A country has a GDP of 40,000 billion FCFA and 25 million people. Calculate GDP per head (in FCFA).",
+      ans: 1600000,
+      sFr: ["PIB par habitant = PIB ÷ population.", "40 000 000 000 000 ÷ 25 000 000 = 1 600 000 FCFA."],
+      sEn: ["GDP per head = GDP ÷ population.", "40,000,000,000,000 ÷ 25,000,000 = 1,600,000 FCFA."],
+    }),
+    mcq({
+      d: 2,
+      fr: "L'indice de développement humain (IDH) combine :", en: "The Human Development Index (HDI) combines:",
+      c: [
+        { fr: "espérance de vie, éducation et revenu", en: "life expectancy, education and income" },
+        { fr: "population, superficie et climat", en: "population, area and climate" },
+        { fr: "exportations et importations", en: "exports and imports" },
+        { fr: "nombre de routes et d'usines", en: "number of roads and factories" },
+      ], ok: 0,
+      sFr: ["L'IDH mesure le développement au-delà du seul revenu.", "Santé (espérance de vie), savoir (scolarisation), niveau de vie (revenu)."],
+      sEn: ["The HDI measures development beyond income alone.", "Health (life expectancy), knowledge (schooling), living standard (income)."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Le développement durable consiste à :", en: "Sustainable development means:",
+      c: [
+        { fr: "satisfaire les besoins présents sans compromettre ceux des générations futures", en: "meeting present needs without harming the ability of future generations to meet theirs" },
+        { fr: "produire le plus possible aujourd'hui", en: "producing as much as possible today" },
+        { fr: "interdire toute industrie", en: "banning all industry" },
+        { fr: "exploiter toutes les forêts", en: "exploiting all forests" },
+      ], ok: 0,
+      sFr: ["Définition du rapport Brundtland (1987).", "Elle concilie économie, société et environnement."],
+      sEn: ["Definition from the Brundtland Report (1987).", "It balances economy, society and environment."],
+    }),
+    tf({
+      d: 1,
+      fr: "La déforestation peut provoquer l'érosion des sols.", en: "Deforestation can lead to soil erosion.",
+      ok: true,
+      sFr: ["Sans couvert végétal ni racines, la pluie emporte la terre.", "Vrai."],
+      sEn: ["Without plant cover and roots, rain washes the soil away.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique quatre causes et trois conséquences de la déforestation au Cameroun, puis propose des solutions. (20 points)", en: "Explain four causes and three consequences of deforestation in Cameroon, and suggest solutions. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Causes : exploitation forestière, agriculture itinérante sur brûlis, bois de chauffe, urbanisation et routes.", "Conséquences : érosion des sols, perte de biodiversité (gorilles, plantes médicinales), changement du climat local, baisse des pluies.", "Solutions : reboisement, aires protégées, foyers améliorés, contrôle des permis d'exploitation, sensibilisation.", "Conclusion : protéger la forêt est une condition du développement durable."],
+      sEn: ["Causes: logging, shifting slash-and-burn farming, fuelwood, urbanisation and roads.", "Consequences: soil erosion, loss of biodiversity (gorillas, medicinal plants), local climate change, less rainfall.", "Solutions: reforestation, protected areas, improved stoves, control of logging permits, awareness.", "Conclusion: protecting the forest is a condition of sustainable development."],
+    }),
+  ]),
+
+  // ───────────── History 0560 ─────────────
+  topic("GO.HIST.COLONIAL_AFRICA", "HIST", "Partage et administration coloniale de l'Afrique", "Partition and colonial rule in Africa", 2, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quel administrateur britannique est associé à l'administration indirecte (indirect rule) au Nigeria ?", en: "Which British administrator is associated with indirect rule in Nigeria?",
+      c: ["Frederick Lugard", "Gustav Nachtigal", "Cecil Rhodes", "Otto von Bismarck"], ok: 0,
+      sFr: ["Lugard a gouverné le Nord du Nigeria par l'intermédiaire des émirs.", "Ce système s'appelle l'indirect rule."],
+      sEn: ["Lugard ruled Northern Nigeria through the emirs.", "This system is called indirect rule."],
+    }),
+    num({
+      d: 1,
+      fr: "En quelle année s'est ouverte la conférence de Berlin sur l'Afrique ?", en: "In which year did the Berlin Conference on Africa open?",
+      ans: 1884,
+      sFr: ["Convoquée par Bismarck, elle s'ouvre en novembre 1884 et se termine en février 1885.", "Réponse : 1884."],
+      sEn: ["Called by Bismarck, it opened in November 1884 and closed in February 1885.", "Answer: 1884."],
+    }),
+    mcq({
+      d: 2,
+      fr: "La politique coloniale française visant à faire des Africains des « Français » s'appelait :", en: "The French colonial policy aiming to turn Africans into 'Frenchmen' was called:",
+      c: ["assimilation", "indirect rule", "apartheid", "trusteeship"], ok: 0,
+      sFr: ["Langue, culture et lois françaises étaient imposées.", "Seule une petite élite (les « évolués ») y avait accès ; plus tard, la France parle d'association."],
+      sEn: ["French language, culture and laws were imposed.", "Only a small elite (the 'évolués') benefited; later France spoke of association."],
+    }),
+    tf({
+      d: 2,
+      fr: "Le Liberia n'a pas été colonisé par une puissance européenne.", en: "Liberia was not colonised by a European power.",
+      ok: true,
+      sFr: ["Le Liberia, fondé avec d'anciens esclaves venus d'Amérique, est indépendant depuis 1847.", "Vrai."],
+      sEn: ["Liberia, founded with freed slaves from America, has been independent since 1847.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique quatre raisons du partage de l'Afrique (Scramble for Africa) à la fin du XIXe siècle. (20 points)", en: "Explain four reasons for the Scramble for Africa in the late 19th century. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Économiques : matières premières (huile de palme, caoutchouc), débouchés pour les produits industriels.", "Politiques : prestige national, rivalités entre puissances après 1870.", "Stratégiques : contrôle des routes et des ports (canal de Suez).", "Religieuses et humanitaires : missions chrétiennes, lutte contre la traite.", "Conclusion : la conférence de Berlin (1884–1885) fixe les règles du partage."],
+      sEn: ["Economic: raw materials (palm oil, rubber), markets for industrial goods.", "Political: national prestige, rivalry between powers after 1870.", "Strategic: control of routes and ports (Suez Canal).", "Religious and humanitarian: Christian missions, fight against the slave trade.", "Conclusion: the Berlin Conference (1884–1885) set the rules of partition."],
+    }),
+  ]),
+
+  topic("GO.HIST.GERMAN", "HIST", "Le Kamerun allemand (1884–1916)", "German Kamerun (1884–1916)", 3, O45, [
+    num({
+      d: 1, diag: true,
+      fr: "En quelle année l'Allemagne a-t-elle annexé le Kamerun par le traité germano-douala ?", en: "In which year did Germany annex Kamerun through the Germano-Duala Treaty?",
+      ans: 1884,
+      sFr: ["Traité signé avec les chefs Bell et Akwa le 12 juillet 1884.", "Réponse : 1884."],
+      sEn: ["Treaty signed with Kings Bell and Akwa on 12 July 1884.", "Answer: 1884."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quel explorateur allemand a hissé le drapeau allemand au Kamerun en 1884 ?", en: "Which German explorer raised the German flag in Kamerun in 1884?",
+      c: ["Gustav Nachtigal", "Eugen von Zimmerer", "Jesko von Puttkamer", "Hans Dominik"], ok: 0,
+      sFr: ["Nachtigal, consul impérial, arrive à Douala en juillet 1884.", "Il proclame le protectorat allemand après la signature du traité."],
+      sEn: ["Nachtigal, imperial consul, reached Douala in July 1884.", "He proclaimed the German protectorate after the treaty was signed."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Quel chef douala fut pendu par les Allemands en 1914 pour s'être opposé à l'expropriation des terres ?", en: "Which Duala chief was hanged by the Germans in 1914 for opposing land expropriation?",
+      c: ["Rudolf Duala Manga Bell", "Ruben Um Nyobè", "John Ngu Foncha", "Ahmadou Ahidjo"], ok: 0,
+      sFr: ["Il dénonçait l'expulsion des Douala de leurs terres du plateau Joss.", "Il fut pendu le 8 août 1914 ; c'est un héros national."],
+      sEn: ["He opposed the eviction of the Duala from their land on the Joss plateau.", "He was hanged on 8 August 1914; he is a national hero."],
+    }),
+    tf({
+      d: 1,
+      fr: "La présence allemande au Kamerun a pris fin après la défaite allemande face aux forces britanniques et françaises pendant la Première Guerre mondiale.", en: "German rule in Kamerun ended after the Germans were defeated by British and French forces during the First World War.",
+      ok: true,
+      sFr: ["La campagne du Kamerun dure de 1914 à 1916.", "Les dernières troupes allemandes se retirent en Guinée espagnole en 1916 : vrai."],
+      sEn: ["The Kamerun campaign lasted from 1914 to 1916.", "The last German troops withdrew to Spanish Guinea in 1916: true."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique trois réalisations et trois abus de l'administration allemande au Kamerun. (20 points)", en: "Explain three achievements and three abuses of German rule in Kamerun. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Réalisations : grandes plantations (bananes, cacao, caoutchouc) autour du mont Cameroun ; chemins de fer (lignes du Nord et du Centre depuis Douala) et routes ; écoles et hôpitaux, souvent avec les missions ; Buea comme capitale.", "Abus : travaux forcés sur les plantations et les chantiers ; expropriation des terres (Bakweri, Douala) ; châtiments brutaux et répression des résistances.", "Conclusion : une mise en valeur réelle mais au prix de grandes souffrances."],
+      sEn: ["Achievements: large plantations (bananas, cocoa, rubber) around Mount Cameroon; railways (Northern and Midland lines from Douala) and roads; schools and hospitals, often with missions; Buea as capital.", "Abuses: forced labour on plantations and building sites; land seizure (Bakweri, Duala); brutal punishment and crushing of resistance.", "Conclusion: real development, but at the cost of great suffering."],
+    }),
+  ]),
+
+  topic("GO.HIST.MANDATE", "HIST", "Mandat et tutelle (1916–1960)", "Mandate and trusteeship (1916–1960)", 3, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Après la Première Guerre mondiale, le Kamerun est placé sous mandat de la SDN, administré par :", en: "After the First World War, Kamerun was placed under a League of Nations mandate administered by:",
+      c: [{ fr: "la Grande-Bretagne et la France", en: "Britain and France" }, { fr: "l'Allemagne seule", en: "Germany alone" }, { fr: "la France et la Belgique", en: "France and Belgium" }, { fr: "les États-Unis", en: "the United States" }], ok: 0,
+      sFr: ["Le territoire est partagé en 1916, partage confirmé par les mandats de 1922.", "La Grande-Bretagne et la France l'administrent."],
+      sEn: ["The territory was partitioned in 1916, confirmed by the 1922 mandates.", "Britain and France administered it."],
+    }),
+    num({
+      d: 1,
+      fr: "En quelle année les Cameroun britannique et français deviennent-ils des territoires sous tutelle de l'ONU ?", en: "In which year did British and French Cameroons become UN trust territories?",
+      ans: 1946,
+      sFr: ["L'ONU remplace la SDN en 1945.", "Les accords de tutelle sont approuvés en décembre 1946."],
+      sEn: ["The UN replaced the League in 1945.", "The trusteeship agreements were approved in December 1946."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Le Cameroun britannique était administré comme une partie :", en: "British Cameroons was administered as part of:",
+      c: [{ fr: "du Nigeria", en: "Nigeria" }, { fr: "du Ghana", en: "the Gold Coast" }, { fr: "du Tchad", en: "Chad" }, { fr: "du Gabon", en: "Gabon" }], ok: 0,
+      sFr: ["Pour réduire les coûts, la Grande-Bretagne le rattache au Nigeria voisin.", "Cela entraîne un certain abandon du territoire."],
+      sEn: ["To cut costs, Britain ran it from neighbouring Nigeria.", "This led to some neglect of the territory."],
+    }),
+    tf({
+      d: 1,
+      fr: "La France a reçu la plus grande partie de l'ancien Kamerun allemand.", en: "France received the larger part of former German Kamerun.",
+      ok: true,
+      sFr: ["Environ les quatre cinquièmes reviennent à la France.", "Vrai."],
+      sEn: ["About four-fifths went to France.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Compare l'administration britannique et l'administration française au Cameroun sous mandat et tutelle. (20 points)", en: "Compare British and French administration in Cameroon under mandate and trusteeship. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Méthode : indirect rule par les chefs traditionnels (britanniques) / administration directe et assimilation (français).", "Statut : rattachement au Nigeria / territoire distinct avec un haut-commissaire à Yaoundé.", "Développement : investissements limités, plantations reprises par la CDC / routes, ports et cultures d'exportation plus développés.", "Justice et travail : régime de l'indigénat et travaux forcés côté français jusqu'en 1946.", "Conclusion : deux héritages différents, visibles après la réunification."],
+      sEn: ["Method: indirect rule through traditional chiefs (British) / direct rule and assimilation (French).", "Status: run from Nigeria / a separate territory with a High Commissioner in Yaoundé.", "Development: limited investment, plantations taken over by the CDC / more roads, ports and export crops.", "Justice and labour: the indigénat system and forced labour on the French side until 1946.", "Conclusion: two different legacies, visible after reunification."],
+    }),
+  ]),
+
+  topic("GO.HIST.NATIONALISM", "HIST", "Nationalisme et indépendance", "Nationalism and independence", 3, O5, [
+    num({
+      d: 1, diag: true,
+      fr: "En quelle année l'UPC (Union des populations du Cameroun) a-t-elle été fondée ?", en: "In which year was the UPC (Union of the Peoples of Cameroon) founded?",
+      ans: 1948,
+      sFr: ["L'UPC est créée le 10 avril 1948.", "Réponse : 1948."],
+      sEn: ["The UPC was founded on 10 April 1948.", "Answer: 1948."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quel dirigeant de l'UPC réclamait l'indépendance et la réunification ?", en: "Which UPC leader demanded independence and reunification?",
+      c: ["Ruben Um Nyobè", "Emmanuel Endeley", "André-Marie Mbida", "Salomon Tandeng Muna"], ok: 0,
+      sFr: ["Secrétaire général de l'UPC, il plaide devant l'ONU.", "L'UPC est interdite en 1955 ; il est tué en 1958."],
+      sEn: ["UPC Secretary-General, he pleaded at the UN.", "The UPC was banned in 1955; he was killed in 1958."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Qui a fondé le KNDP en 1955 ?", en: "Who founded the KNDP in 1955?",
+      c: ["John Ngu Foncha", { fr: "Emmanuel Endeley", en: "Emmanuel Endeley", whyFr: "Endeley dirigeait le KNC, favorable à l'union avec le Nigeria.", whyEn: "Endeley led the KNC, which favoured union with Nigeria." }, "Ahmadou Ahidjo", "Paul Biya"], ok: 0,
+      sFr: ["Foncha quitte le KNC et fonde le KNDP, favorable à la réunification.", "Le KNDP gagne les élections de 1959 au Southern Cameroons."],
+      sEn: ["Foncha left the KNC and founded the KNDP, which favoured reunification.", "The KNDP won the 1959 elections in Southern Cameroons."],
+    }),
+    tf({
+      d: 1,
+      fr: "Le Cameroun sous tutelle française devient indépendant le 1er janvier 1960.", en: "French Cameroun became independent on 1 January 1960.",
+      ok: true,
+      sFr: ["Il prend le nom de République du Cameroun.", "Ahmadou Ahidjo en est le premier président : vrai."],
+      sEn: ["It took the name Republic of Cameroun.", "Ahmadou Ahidjo was its first president: true."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique les facteurs qui ont favorisé la montée du nationalisme au Cameroun après 1945. (20 points)", en: "Explain the factors that led to the rise of nationalism in Cameroon after 1945. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Statut de tutelle : la Charte de l'ONU promet l'autonomie, et les pétitions vont à l'ONU.", "Effets de la Seconde Guerre mondiale : anciens combattants, affaiblissement des puissances coloniales.", "Abus coloniaux : travail forcé, indigénat, expropriations.", "Élite instruite, syndicats et partis (UPC 1948, KNC, KNDP).", "Exemple d'autres pays (Inde 1947, Ghana 1957) ; conclusion."],
+      sEn: ["Trusteeship status: the UN Charter promised self-government, and petitions went to the UN.", "Effects of the Second World War: ex-servicemen, weakened colonial powers.", "Colonial abuses: forced labour, the indigénat, land seizures.", "Educated elite, trade unions and parties (UPC 1948, KNC, KNDP).", "Example of other countries (India 1947, Ghana 1957); conclusion."],
+    }),
+  ]),
+
+  topic("GO.HIST.REUNIFICATION", "HIST", "Plébiscite et réunification (1961)", "Plebiscite and reunification (1961)", 3, O5, [
+    num({
+      d: 1, diag: true,
+      fr: "En quelle année a eu lieu le plébiscite au Cameroun britannique ?", en: "In which year was the plebiscite held in British Cameroons?",
+      ans: 1961,
+      sFr: ["Le vote a lieu le 11 février 1961, sous supervision de l'ONU.", "Réponse : 1961."],
+      sEn: ["The vote took place on 11 February 1961, under UN supervision.", "Answer: 1961."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quel fut le résultat du plébiscite ?", en: "What was the result of the plebiscite?",
+      c: [
+        { fr: "Le Southern Cameroons rejoint la République du Cameroun ; le Northern Cameroons rejoint le Nigeria", en: "Southern Cameroons joined the Republic of Cameroun; Northern Cameroons joined Nigeria" },
+        { fr: "Les deux parties rejoignent le Nigeria", en: "Both parts joined Nigeria" },
+        { fr: "Les deux parties deviennent indépendantes", en: "Both parts became independent" },
+        { fr: "Les deux parties rejoignent la République du Cameroun", en: "Both parts joined the Republic of Cameroun" },
+      ], ok: 0,
+      sFr: ["Les deux parties ont voté séparément.", "Le Sud choisit la réunification, le Nord le Nigeria."],
+      sEn: ["The two parts voted separately.", "The South chose reunification, the North chose Nigeria."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Où s'est tenue la conférence de juillet 1961 qui a préparé la constitution fédérale ?", en: "Where was the July 1961 conference that prepared the federal constitution held?",
+      c: ["Foumban", "Buea", "Bamenda", "Yaoundé"], ok: 0,
+      sFr: ["Les délégations d'Ahidjo et de Foncha se réunissent à Foumban.", "La constitution fédérale entre en vigueur le 1er octobre 1961."],
+      sEn: ["Ahidjo's and Foncha's delegations met in Foumban.", "The federal constitution took effect on 1 October 1961."],
+    }),
+    tf({
+      d: 1,
+      fr: "La réunification est entrée en vigueur le 1er octobre 1961, créant la République fédérale du Cameroun.", en: "Reunification took effect on 1 October 1961, creating the Federal Republic of Cameroon.",
+      ok: true,
+      sFr: ["Deux États fédérés : le Cameroun oriental et le Cameroun occidental.", "Vrai."],
+      sEn: ["Two federated states: East Cameroon and West Cameroon.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique pourquoi la majorité des électeurs du Southern Cameroons a choisi la réunification en 1961. (20 points)", en: "Explain why most voters in Southern Cameroons chose reunification in 1961. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Crainte d'être dominés au sein du Nigeria et souvenirs de tensions avec des migrants nigérians.", "Liens historiques : un même territoire sous les Allemands (1884–1916).", "Liens culturels et familiaux de part et d'autre de la frontière.", "Campagne efficace du KNDP de Foncha ; divisions et revirements du camp pro-Nigeria.", "Absence d'option d'indépendance séparée dans le bulletin ; conclusion."],
+      sEn: ["Fear of domination within Nigeria and memories of tension with Nigerian migrants.", "Historical ties: one territory under the Germans (1884–1916).", "Cultural and family links across the boundary.", "Effective campaign by Foncha's KNDP; divisions and shifts in the pro-Nigeria camp.", "No option of separate independence on the ballot; conclusion."],
+    }),
+  ]),
+
+  topic("GO.HIST.UNITARY", "HIST", "De l'État fédéral à l'État unitaire", "From the federal to the unitary state", 2, O5, [
+    num({
+      d: 1, diag: true,
+      fr: "En quelle année le référendum a-t-il remplacé l'État fédéral par un État unitaire ?", en: "In which year did the referendum replace the federal state with a unitary state?",
+      ans: 1972,
+      sFr: ["Référendum du 20 mai 1972 : naissance de la République unie du Cameroun.", "Réponse : 1972."],
+      sEn: ["Referendum of 20 May 1972: birth of the United Republic of Cameroon.", "Answer: 1972."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quelle date est célébrée comme fête nationale ?", en: "Which date is celebrated as National Day?",
+      c: [{ fr: "le 20 mai", en: "20 May" }, { fr: "le 1er janvier", en: "1 January" }, { fr: "le 1er octobre", en: "1 October" }, { fr: "le 11 février", en: "11 February", whyFr: "C'est la fête de la Jeunesse (date du plébiscite).", whyEn: "That is Youth Day (the plebiscite date)." }], ok: 0,
+      sFr: ["La fête nationale commémore le référendum de 1972.", "Le 20 mai."],
+      sEn: ["National Day marks the 1972 referendum.", "20 May."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Qui a succédé à Ahmadou Ahidjo à la présidence en novembre 1982 ?", en: "Who succeeded Ahmadou Ahidjo as president in November 1982?",
+      c: ["Paul Biya", "John Ngu Foncha", "Salomon Tandeng Muna", "Augustine Ngom Jua"], ok: 0,
+      sFr: ["Ahidjo démissionne le 4 novembre 1982.", "Son Premier ministre, Paul Biya, lui succède selon la Constitution."],
+      sEn: ["Ahidjo resigned on 4 November 1982.", "His Prime Minister, Paul Biya, succeeded him under the Constitution."],
+    }),
+    tf({
+      d: 2,
+      fr: "En 1984, le nom « République unie du Cameroun » a été remplacé par « République du Cameroun ».", en: "In 1984 the name 'United Republic of Cameroon' was changed to 'Republic of Cameroon'.",
+      ok: true,
+      sFr: ["Le changement est fait par une loi de février 1984.", "Vrai."],
+      sEn: ["The change was made by a law of February 1984.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique les raisons de l'abandon du fédéralisme en 1972. (20 points)", en: "Explain why the federal system was abolished in 1972. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Coût élevé des doubles institutions (gouvernements, assemblées des deux États fédérés).", "Volonté de renforcer l'unité nationale et de dépasser les clivages anglophone/francophone.", "Centralisation du pouvoir : parti unique (UNC) depuis 1966.", "Recherche d'un développement économique planifié et uniforme.", "Conclusion : le référendum du 20 mai 1972 crée la République unie du Cameroun."],
+      sEn: ["High cost of duplicated institutions (governments and assemblies of both federated states).", "Desire to strengthen national unity and overcome the anglophone/francophone divide.", "Centralisation of power: single party (CNU) since 1966.", "Search for planned, uniform economic development.", "Conclusion: the 20 May 1972 referendum created the United Republic of Cameroon."],
+    }),
+  ]),
+
+  // ───────────── Citizenship Education 0562 ─────────────
+  topic("GO.ECM.INSTITUTIONS", "ECM", "Institutions de l'État camerounais", "State institutions of Cameroon", 3, O345, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Le Parlement camerounais est composé :", en: "The Parliament of Cameroon is made up of:",
+      c: [
+        { fr: "de l'Assemblée nationale et du Sénat", en: "the National Assembly and the Senate" },
+        { fr: "du Sénat et de la Cour suprême", en: "the Senate and the Supreme Court" },
+        { fr: "de l'Assemblée nationale seule", en: "the National Assembly only" },
+        { fr: "du gouvernement et des gouverneurs", en: "the government and the governors" },
+      ], ok: 0,
+      sFr: ["Depuis la Constitution de 1996, le Parlement a deux chambres.", "Assemblée nationale (députés) et Sénat (sénateurs)."],
+      sEn: ["Since the 1996 Constitution, Parliament has two chambers.", "National Assembly (members) and Senate (senators)."],
+    }),
+    num({
+      d: 1,
+      fr: "Selon la Constitution de 1996, quelle est la durée du mandat présidentiel (en années) ?", en: "Under the 1996 Constitution, how long is the presidential term (in years)?",
+      ans: 7,
+      sFr: ["Le Président est élu au suffrage universel direct.", "Mandat de 7 ans."],
+      sEn: ["The President is elected by direct universal suffrage.", "A 7-year term."],
+    }),
+    num({
+      d: 2,
+      fr: "Combien de députés siègent à l'Assemblée nationale ?", en: "How many members sit in the National Assembly?",
+      ans: 180,
+      sFr: ["Les députés sont élus pour 5 ans.", "Ils sont 180."],
+      sEn: ["Members are elected for 5 years.", "There are 180 of them."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Qui représente l'État à la tête d'une région ?", en: "Who represents the State at the head of a region?",
+      c: [{ fr: "le gouverneur", en: "the Governor" }, { fr: "le préfet (SDO)", en: "the Senior Divisional Officer", whyFr: "Il est à la tête d'un département.", whyEn: "He heads a division." }, { fr: "le sous-préfet (DO)", en: "the Divisional Officer" }, { fr: "le maire", en: "the mayor" }], ok: 0,
+      sFr: ["Région → gouverneur ; département → préfet ; arrondissement → sous-préfet.", "Le maire est élu et dirige une commune."],
+      sEn: ["Region → Governor; division → SDO; sub-division → DO.", "The mayor is elected and runs a council."],
+    }),
+    tf({
+      d: 1,
+      fr: "La Constitution du 18 janvier 1996, modifiée depuis, est la loi fondamentale du Cameroun.", en: "The Constitution of 18 January 1996, as amended, is Cameroon's fundamental law.",
+      ok: true,
+      sFr: ["Elle a révisé la Constitution de 1972 et créé le Sénat et les régions.", "Vrai."],
+      sEn: ["It revised the 1972 Constitution and created the Senate and the regions.", "True."],
+    }),
+  ]),
+
+  topic("GO.ECM.SYMBOLS", "ECM", "Symboles nationaux", "National symbols", 2, O345, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quelle est la devise du Cameroun ?", en: "What is the motto of Cameroon?",
+      c: [{ fr: "Paix – Travail – Patrie", en: "Peace – Work – Fatherland" }, { fr: "Unité – Travail – Progrès", en: "Unity – Work – Progress" }, { fr: "Liberté – Égalité – Fraternité", en: "Liberty – Equality – Fraternity" }, { fr: "Union – Discipline – Travail", en: "Union – Discipline – Work" }], ok: 0,
+      sFr: ["La devise figure sur les armoiries.", "Paix – Travail – Patrie."],
+      sEn: ["The motto appears on the coat of arms.", "Peace – Work – Fatherland."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Dans quel ordre sont les bandes verticales du drapeau, à partir du mât ?", en: "In what order are the flag's vertical stripes, starting from the pole?",
+      c: [{ fr: "vert, rouge, jaune", en: "green, red, yellow" }, { fr: "rouge, vert, jaune", en: "red, green, yellow" }, { fr: "jaune, rouge, vert", en: "yellow, red, green" }, { fr: "vert, jaune, rouge", en: "green, yellow, red" }], ok: 0,
+      sFr: ["Vert près du mât, rouge au centre, jaune à l'extérieur.", "Une étoile jaune à cinq branches est au centre de la bande rouge."],
+      sEn: ["Green by the pole, red in the middle, yellow on the outside.", "A yellow five-pointed star sits in the centre of the red stripe."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Quel est le titre de l'hymne national en anglais ?", en: "What is the title of the national anthem in English?",
+      c: ["O Cameroon, Cradle of our Fathers", "Arise, O Compatriots", "God Bless Cameroon", "Land of Glory"], ok: 0,
+      sFr: ["En français : « Ô Cameroun, berceau de nos ancêtres ».", "Version anglaise : 'O Cameroon, Cradle of our Fathers'."],
+      sEn: ["In French: « Ô Cameroun, berceau de nos ancêtres ».", "English version: 'O Cameroon, Cradle of our Fathers'."],
+    }),
+    tf({
+      d: 1,
+      fr: "L'étoile du drapeau national est jaune.", en: "The star on the national flag is yellow.",
+      ok: true,
+      sFr: ["Étoile jaune à cinq branches sur la bande rouge.", "Vrai."],
+      sEn: ["A yellow five-pointed star on the red stripe.", "True."],
+    }),
+    num({
+      d: 1,
+      fr: "La fête nationale est célébrée le ___ mai. Donne le jour.", en: "National Day is celebrated on ___ May. Give the day.",
+      ans: 20,
+      sFr: ["Elle commémore le référendum de 1972.", "Le 20 mai."],
+      sEn: ["It marks the 1972 referendum.", "20 May."],
+    }),
+  ]),
+
+  topic("GO.ECM.SOCIAL_ILLS", "ECM", "Fléaux sociaux : corruption, drogue, fraude, insécurité routière", "Social ills: corruption, drugs, exam fraud, road safety", 3, O345, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Lequel est un exemple de fraude aux examens ?", en: "Which is an example of examination malpractice?",
+      c: [{ fr: "copier sur un autre candidat", en: "copying from another candidate" }, { fr: "réviser en groupe avant l'examen", en: "revising in a group before the exam" }, { fr: "arriver en avance", en: "arriving early" }, { fr: "relire sa copie", en: "checking your script" }], ok: 0,
+      sFr: ["La fraude obtient une note par un moyen malhonnête.", "Copier, utiliser des « bombes » ou un téléphone, se faire remplacer."],
+      sEn: ["Malpractice obtains a mark dishonestly.", "Copying, using 'bombs' or a phone, impersonation."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Quel organisme a été créé pour lutter contre la corruption au Cameroun ?", en: "Which body was created to fight corruption in Cameroon?",
+      c: [{ fr: "la CONAC", en: "CONAC" }, { fr: "ELECAM", en: "ELECAM", whyFr: "ELECAM organise les élections.", whyEn: "ELECAM organises elections." }, { fr: "la CNPS", en: "CNPS" }, { fr: "l'ENAM", en: "ENAM" }], ok: 0,
+      sFr: ["CONAC : Commission nationale anti-corruption.", "Elle reçoit les dénonciations et mène des enquêtes."],
+      sEn: ["CONAC: National Anti-Corruption Commission.", "It receives complaints and carries out investigations."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Sur une route sans trottoir, un piéton doit marcher :", en: "On a road with no pavement, a pedestrian should walk:",
+      c: [
+        { fr: "face aux véhicules qui arrivent", en: "facing oncoming traffic" },
+        { fr: "dans le même sens que les véhicules", en: "in the same direction as the traffic" },
+        { fr: "au milieu de la chaussée", en: "in the middle of the road" },
+        { fr: "en zigzag", en: "in a zigzag" },
+      ], ok: 0,
+      sFr: ["Au Cameroun, on roule à droite ; le piéton marche à gauche.", "Il voit ainsi venir les véhicules et peut s'écarter."],
+      sEn: ["In Cameroon traffic drives on the right; the pedestrian walks on the left.", "He then sees vehicles coming and can step aside."],
+    }),
+    tf({
+      d: 1,
+      fr: "L'usage de drogues peut provoquer des troubles mentaux et l'abandon scolaire.", en: "Drug abuse can cause mental illness and school drop-out.",
+      ok: true,
+      sFr: ["Le cannabis, le tramadol détourné ou les solvants abîment le cerveau.", "Vrai : conséquences sanitaires, scolaires et sociales."],
+      sEn: ["Cannabis, misused tramadol or solvents damage the brain.", "True: health, school and social consequences."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique quatre causes de la corruption au Cameroun et propose des mesures pour la combattre. (20 points)", en: "Explain four causes of corruption in Cameroon and suggest measures to fight it. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Définition : abus d'une fonction pour un avantage personnel (pots-de-vin, détournements).", "Causes : bas salaires, recherche de l'enrichissement rapide, impunité, lourdeurs administratives, perte des valeurs morales.", "Mesures : sanctions exemplaires, rôle de la CONAC et des tribunaux, dématérialisation des procédures, éducation civique.", "Conclusion : chaque citoyen doit refuser de donner ou de recevoir."],
+      sEn: ["Definition: abuse of office for personal gain (bribes, embezzlement).", "Causes: low pay, wish to get rich quickly, impunity, slow administration, loss of moral values.", "Measures: firm punishment, role of CONAC and the courts, online procedures, civic education.", "Conclusion: every citizen must refuse to give or take."],
+    }),
+  ]),
+
+  topic("GO.ECM.RIGHTS", "ECM", "Droits de l'homme, devoirs et nationalité", "Human rights, duties and nationality", 2, O45, [
+    num({
+      d: 1, diag: true,
+      fr: "En quelle année l'ONU a-t-elle adopté la Déclaration universelle des droits de l'homme ?", en: "In which year did the UN adopt the Universal Declaration of Human Rights?",
+      ans: 1948,
+      sFr: ["Adoptée à Paris le 10 décembre 1948.", "Le 10 décembre est la Journée des droits de l'homme."],
+      sEn: ["Adopted in Paris on 10 December 1948.", "10 December is Human Rights Day."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Lequel est un devoir et non un droit du citoyen ?", en: "Which is a duty rather than a right of the citizen?",
+      c: [{ fr: "payer ses impôts", en: "paying taxes" }, { fr: "aller à l'école", en: "going to school" }, { fr: "s'exprimer librement", en: "speaking freely" }, { fr: "être soigné", en: "receiving health care" }], ok: 0,
+      sFr: ["Les droits sont ce que la société garantit ; les devoirs, ce que le citoyen doit à la société.", "Payer l'impôt est un devoir civique."],
+      sEn: ["Rights are what society guarantees; duties are what the citizen owes society.", "Paying tax is a civic duty."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Un étranger qui obtient la nationalité camerounaise sur demande, après des années de résidence, l'acquiert par :", en: "A foreigner who obtains Cameroonian nationality by application, after years of residence, acquires it by:",
+      c: [{ fr: "naturalisation", en: "naturalisation" }, { fr: "filiation", en: "descent", whyFr: "La filiation concerne l'enfant né d'un parent camerounais.", whyEn: "Descent concerns a child born to a Cameroonian parent." }, { fr: "adoption d'un prénom", en: "taking a first name" }, { fr: "achat d'un terrain", en: "buying land" }], ok: 0,
+      sFr: ["La nationalité s'acquiert par la naissance (filiation) ou par décision de l'État.", "Sur demande après résidence : naturalisation."],
+      sEn: ["Nationality is gained by birth (descent) or by State decision.", "By application after residence: naturalisation."],
+    }),
+    tf({
+      d: 1,
+      fr: "La liberté d'expression n'a aucune limite.", en: "Freedom of expression has no limits.",
+      ok: false,
+      sFr: ["Elle est limitée par la loi : diffamation, incitation à la haine ou à la violence.", "Faux : la liberté s'arrête où commencent les droits d'autrui."],
+      sEn: ["It is limited by law: defamation, incitement to hatred or violence.", "False: freedom stops where others' rights begin."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique trois droits et trois devoirs du citoyen camerounais. (20 points)", en: "Explain three rights and three duties of a Cameroonian citizen. (20 marks)",
+      rubric: LONG_ANSWER,
+      sFr: ["Droits : droit à la vie et à la sécurité, droit à l'éducation, droit de vote à partir de 20 ans.", "Devoirs : respecter les lois, payer l'impôt, défendre la patrie et protéger les biens publics.", "Lien : les droits n'existent que si chacun remplit ses devoirs.", "Conclusion : la citoyenneté est un équilibre entre droits et devoirs."],
+      sEn: ["Rights: right to life and security, right to education, right to vote from age 20.", "Duties: obey the law, pay taxes, defend the nation and protect public property.", "Link: rights exist only if everyone performs their duties.", "Conclusion: citizenship is a balance of rights and duties."],
+    }),
+  ]),
+
+  // ───────────── Religious Studies 0585 ─────────────
+  topic("GO.RELIG.OT", "RELIG", "Ancien Testament : Abraham, Moïse, Samuel", "Old Testament: Abraham, Moses, Samuel", 2, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Qui était la mère de Samuel ?", en: "Who was Samuel's mother?",
+      c: ["Hannah", "Sarah", "Ruth", "Rebecca"], ok: 0,
+      sFr: ["Anne (Hannah), épouse d'Elqana, était stérile et pria au sanctuaire de Silo.", "Dieu exauça sa prière : elle nomma son fils Samuel."],
+      sEn: ["Hannah, wife of Elkanah, was barren and prayed at the shrine of Shiloh.", "God answered her prayer: she named her son Samuel."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quel prêtre de Silo éleva Samuel ?", en: "Which priest at Shiloh brought up Samuel?",
+      c: ["Eli", "Aaron", "Nathan", "Elijah"], ok: 0,
+      sFr: ["Anne confia Samuel au service du Seigneur, auprès d'Éli.", "Samuel y entendit l'appel de Dieu."],
+      sEn: ["Hannah gave Samuel to the Lord's service, under Eli.", "There Samuel heard God's call."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Sur quelle montagne Moïse reçut-il les Dix Commandements ?", en: "On which mountain did Moses receive the Ten Commandments?",
+      c: ["Mount Sinai", "Mount Carmel", "Mount of Olives", "Mount Zion"], ok: 0,
+      sFr: ["Après la sortie d'Égypte, le peuple campe au pied du Sinaï.", "Dieu y conclut l'alliance et donne la Loi."],
+      sEn: ["After the Exodus, the people camped at the foot of Sinai.", "There God made the covenant and gave the Law."],
+    }),
+    tf({
+      d: 1,
+      fr: "Dieu appela Abraham à quitter son pays pour une terre qu'il lui montrerait.", en: "God called Abraham to leave his country for a land He would show him.",
+      ok: true,
+      sFr: ["Abraham obéit avec foi et partit vers Canaan.", "Vrai : il devient le modèle de la foi."],
+      sEn: ["Abraham obeyed in faith and set out for Canaan.", "True: he became the model of faith."],
+    }),
+    essay({
+      d: 3,
+      fr: "Raconte brièvement la naissance de Samuel et dégage trois leçons pour les croyants d'aujourd'hui. (20 points)", en: "Briefly narrate the birth of Samuel and draw three lessons for believers today. (20 marks)",
+      rubric: [
+        ["narrative", "Récit exact des faits", "Accurate account of events", 8],
+        ["lessons", "Trois leçons pertinentes", "Three relevant lessons", 9],
+        ["presentation", "Présentation", "Presentation", 3],
+      ],
+      sFr: ["Anne, stérile, est moquée par Peninna ; elle prie avec ferveur à Silo et fait un vœu.", "Éli la croit ivre, puis la bénit ; elle conçoit et met au monde Samuel.", "Elle le consacre au Seigneur au temple de Silo.", "Leçons : persévérer dans la prière ; tenir ses promesses envers Dieu ; ne pas se moquer des personnes en difficulté."],
+      sEn: ["Hannah, barren, is mocked by Peninnah; she prays earnestly at Shiloh and makes a vow.", "Eli thinks she is drunk, then blesses her; she conceives and gives birth to Samuel.", "She dedicates him to the Lord at the shrine in Shiloh.", "Lessons: persevere in prayer; keep promises made to God; do not mock people in difficulty."],
+    }),
+  ]),
+
+  topic("GO.RELIG.NT", "RELIG", "Nouveau Testament : vie et enseignement de Jésus", "New Testament: life and teaching of Jesus", 2, O45, [
+    num({
+      d: 1, diag: true,
+      fr: "Combien d'apôtres Jésus a-t-il choisis ?", en: "How many apostles did Jesus choose?",
+      ans: 12,
+      sFr: ["Jésus choisit douze disciples pour être avec lui et prêcher.", "Réponse : 12."],
+      sEn: ["Jesus chose twelve disciples to be with him and to preach.", "Answer: 12."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Où Jésus fut-il baptisé par Jean ?", en: "Where was Jesus baptised by John?",
+      c: ["in the River Jordan", "in the Sea of Galilee", "in the Temple", "in the River Nile"], ok: 0,
+      sFr: ["Jean baptisait dans le Jourdain.", "L'Esprit descend sur Jésus comme une colombe."],
+      sEn: ["John baptised in the Jordan.", "The Spirit came down on Jesus like a dove."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Lors de la présentation au Temple, quel vieil homme reconnut en Jésus le Messie ?", en: "At the presentation in the Temple, which old man recognised Jesus as the Messiah?",
+      c: ["Simeon", "Zacchaeus", "Nicodemus", "Lazarus"], ok: 0,
+      sFr: ["Siméon attendait la consolation d'Israël ; il prend l'enfant dans ses bras et bénit Dieu.", "La prophétesse Anne témoigne aussi."],
+      sEn: ["Simeon was waiting for Israel's consolation; he took the child in his arms and praised God.", "The prophetess Anna also bore witness."],
+    }),
+    tf({
+      d: 1,
+      fr: "Dans la parabole du bon Samaritain, le prêtre et le lévite aident l'homme blessé.", en: "In the parable of the Good Samaritan, the priest and the Levite help the wounded man.",
+      ok: false,
+      sFr: ["Le prêtre et le lévite passent de l'autre côté.", "Seul le Samaritain, pourtant méprisé, s'arrête et le soigne : faux."],
+      sEn: ["The priest and the Levite pass by on the other side.", "Only the Samaritan, though despised, stops and cares for him: false."],
+    }),
+    essay({
+      d: 3,
+      fr: "Résume la parabole du fils prodigue et explique trois leçons que les chrétiens en tirent. (20 points)", en: "Summarise the parable of the Prodigal Son and explain three lessons Christians learn from it. (20 marks)",
+      rubric: [
+        ["narrative", "Résumé exact", "Accurate summary", 8],
+        ["lessons", "Trois leçons expliquées", "Three lessons explained", 9],
+        ["presentation", "Présentation", "Presentation", 3],
+      ],
+      sFr: ["Le fils cadet réclame son héritage, le gaspille au loin, tombe dans la misère.", "Il rentre en se repentant ; le père court l'embrasser et organise une fête.", "Le fils aîné se fâche ; le père l'invite à se réjouir.", "Leçons : l'amour et le pardon de Dieu ; la valeur de la repentance ; éviter la jalousie envers ceux qui reviennent."],
+      sEn: ["The younger son claims his inheritance, wastes it far away and falls into misery.", "He returns repentant; the father runs to embrace him and holds a feast.", "The elder son is angry; the father invites him to rejoice.", "Lessons: God's love and forgiveness; the value of repentance; avoid jealousy toward those who return."],
+    }),
+  ]),
+
+  topic("GO.RELIG.ISLAM", "RELIG", "Islam : piliers, Coran, Prophète", "Islam: pillars, Qur'an, the Prophet", 2, O45, [
+    num({
+      d: 1, diag: true,
+      fr: "Combien de piliers compte l'islam ?", en: "How many pillars does Islam have?",
+      ans: 5,
+      sFr: ["Profession de foi, prière, aumône, jeûne du Ramadan, pèlerinage à La Mecque.", "Cinq piliers."],
+      sEn: ["Declaration of faith, prayer, almsgiving, fasting in Ramadan, pilgrimage to Mecca.", "Five pillars."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quel ange transmit le Coran au prophète Muhammad ?", en: "Which angel delivered the Qur'an to the Prophet Muhammad?",
+      c: ["Jibril (Gabriel)", "Mika'il (Michael)", "Israfil", "Malik"], ok: 0,
+      sFr: ["La première révélation a lieu dans la grotte de Hira.", "L'ange Jibril transmet le message."],
+      sEn: ["The first revelation took place in the cave of Hira.", "The angel Jibril delivered the message."],
+    }),
+    num({
+      d: 2,
+      fr: "En quelle année de l'ère chrétienne a eu lieu l'Hégire (émigration de La Mecque à Médine) ?", en: "In which year AD did the Hijra (migration from Mecca to Medina) take place?",
+      ans: 622,
+      sFr: ["Persécuté à La Mecque, Muhammad émigre à Médine.", "L'Hégire, en 622, marque le début du calendrier musulman."],
+      sEn: ["Persecuted in Mecca, Muhammad moved to Medina.", "The Hijra, in 622, marks the start of the Islamic calendar."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Pendant quel mois les musulmans jeûnent-ils du lever au coucher du soleil ?", en: "During which month do Muslims fast from dawn to sunset?",
+      c: ["Ramadan", "Muharram", "Shawwal", "Dhul-Hijja"], ok: 0,
+      sFr: ["Le jeûne (sawm) est le quatrième pilier.", "Il a lieu pendant le Ramadan."],
+      sEn: ["Fasting (sawm) is the fourth pillar.", "It takes place during Ramadan."],
+    }),
+    tf({
+      d: 2,
+      fr: "Le Coran compte 114 sourates.", en: "The Qur'an has 114 surahs.",
+      ok: true,
+      sFr: ["La première sourate est Al-Fatiha.", "Il y a 114 sourates : vrai."],
+      sEn: ["The first surah is Al-Fatiha.", "There are 114 surahs: true."],
+    }),
+  ]),
+
+  topic("GO.RELIG.ETHICS", "RELIG", "Éthique : conscience, amitié, mariage, religion traditionnelle", "Ethics: conscience, friendship, marriage, traditional religion", 2, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "La conscience morale est :", en: "Conscience is:",
+      c: [
+        { fr: "le sens intérieur du bien et du mal", en: "the inner sense of right and wrong" },
+        { fr: "la peur de la police", en: "fear of the police" },
+        { fr: "l'intelligence scolaire", en: "school intelligence" },
+        { fr: "l'avis de la majorité", en: "the majority's opinion" },
+      ], ok: 0,
+      sFr: ["Elle juge nos actes avant et après que nous les accomplissons.", "Elle se forme par l'éducation, la religion et l'expérience."],
+      sEn: ["It judges our actions before and after we do them.", "It is shaped by upbringing, religion and experience."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Quelle qualité est essentielle chez un véritable ami ?", en: "Which quality is essential in a true friend?",
+      c: [{ fr: "la loyauté", en: "loyalty" }, { fr: "la richesse", en: "wealth" }, { fr: "la popularité", en: "popularity" }, { fr: "la flatterie", en: "flattery" }], ok: 0,
+      sFr: ["Un vrai ami reste fidèle, dit la vérité et aide dans les difficultés.", "Exemple biblique : l'amitié de David et Jonathan."],
+      sEn: ["A true friend stays faithful, tells the truth and helps in hard times.", "Biblical example: the friendship of David and Jonathan."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Dans la religion traditionnelle africaine, les ancêtres sont souvent vus comme :", en: "In African Traditional Religion, the ancestors are often seen as:",
+      c: [
+        { fr: "des intermédiaires entre les vivants et Dieu", en: "intermediaries between the living and God" },
+        { fr: "des dieux supérieurs au Créateur", en: "gods above the Creator" },
+        { fr: "des esprits sans lien avec la famille", en: "spirits with no link to the family" },
+        { fr: "des personnages imaginaires sans rôle", en: "imaginary figures with no role" },
+      ], ok: 0,
+      sFr: ["Les ancêtres restent membres de la communauté.", "On les honore par des libations et des offrandes ; ils protègent et intercèdent."],
+      sEn: ["The ancestors remain members of the community.", "They are honoured with libations and offerings; they protect and intercede."],
+    }),
+    tf({
+      d: 1,
+      fr: "Dans la plupart des enseignements religieux, le mariage repose sur l'amour, le respect et la fidélité des époux.", en: "In most religious teaching, marriage rests on the spouses' love, respect and faithfulness.",
+      ok: true,
+      sFr: ["Le christianisme, l'islam et la religion traditionnelle valorisent la fidélité.", "Vrai."],
+      sEn: ["Christianity, Islam and traditional religion all value faithfulness.", "True."],
+    }),
+    essay({
+      d: 3,
+      fr: "Explique l'importance du mariage et trois problèmes qui menacent les mariages aujourd'hui. (20 points)", en: "Explain the importance of marriage and three problems that threaten marriages today. (20 marks)",
+      rubric: [
+        ["importance", "Importance du mariage expliquée", "Importance of marriage explained", 7],
+        ["problems", "Trois problèmes expliqués", "Three problems explained", 9],
+        ["presentation", "Présentation", "Presentation", 4],
+      ],
+      sFr: ["Importance : union stable et compagnonnage, cadre pour avoir et éduquer des enfants, alliance entre familles.", "Problèmes : infidélité ; difficultés financières et chômage ; ingérence des familles ou dot excessive.", "Autres : manque de dialogue, violences conjugales.", "Solutions : dialogue, conseil religieux, préparation au mariage."],
+      sEn: ["Importance: stable union and companionship, setting for having and raising children, alliance between families.", "Problems: unfaithfulness; financial hardship and unemployment; interference by relatives or excessive bride price.", "Others: lack of communication, domestic violence.", "Solutions: dialogue, religious counselling, marriage preparation."],
+    }),
+  ]),
+
+  // ───────────── Logic 0590 ─────────────
+  topic("GO.LOGIC.TERMS", "LOGIC", "Les termes et la division logique", "Terms and logical division", 2, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "« Père » et « fils » sont des termes :", en: "'Father' and 'son' are:",
+      c: [{ fr: "relatifs", en: "relative terms" }, { fr: "contradictoires", en: "contradictory terms" }, { fr: "contraires", en: "contrary terms" }, { fr: "collectifs", en: "collective terms" }], ok: 0,
+      sFr: ["L'un ne se comprend que par rapport à l'autre.", "Ce sont des termes relatifs (corrélatifs)."],
+      sEn: ["Each can only be understood in relation to the other.", "They are relative (correlative) terms."],
+    }),
+    mcq({
+      d: 2,
+      fr: "« Mortel » et « immortel » sont des termes :", en: "'Mortal' and 'immortal' are:",
+      c: [{ fr: "contradictoires", en: "contradictory" }, { fr: "contraires", en: "contrary", whyFr: "Des contraires admettent un milieu (chaud / froid / tiède).", whyEn: "Contraries allow a middle (hot / cold / warm)." }, { fr: "relatifs", en: "relative" }, { fr: "synonymes", en: "synonymous" }], ok: 0,
+      sFr: ["Un être est soit mortel, soit non mortel : pas de milieu.", "Termes contradictoires (A / non-A)."],
+      sEn: ["A being is either mortal or not mortal: no middle ground.", "Contradictory terms (A / not-A)."],
+    }),
+    mcq({
+      d: 2,
+      fr: "La dénotation (extension) du terme « élève » est :", en: "The denotation of the term 'student' is:",
+      c: [
+        { fr: "l'ensemble des individus auxquels le terme s'applique", en: "all the individuals to whom the term applies" },
+        { fr: "les qualités communes aux élèves", en: "the qualities common to students", whyFr: "C'est la connotation (compréhension).", whyEn: "That is the connotation." },
+        { fr: "l'étymologie du mot", en: "the origin of the word" },
+        { fr: "la traduction du mot", en: "the translation of the word" },
+      ], ok: 0,
+      sFr: ["Dénotation = extension = les objets désignés.", "Connotation = compréhension = les attributs."],
+      sEn: ["Denotation = extension = the objects referred to.", "Connotation = intension = the attributes."],
+    }),
+    tf({
+      d: 1,
+      fr: "Dans une division logique, les classes obtenues doivent s'exclure mutuellement.", en: "In a logical division, the resulting classes must be mutually exclusive.",
+      ok: true,
+      sFr: ["Aucun membre ne doit appartenir à deux classes à la fois.", "Vrai : sinon il y a chevauchement."],
+      sEn: ["No member may belong to two classes at once.", "True: otherwise the classes overlap."],
+    }),
+    mcq({
+      d: 3,
+      fr: "Diviser les élèves en « garçons, filles et délégués » est fautif car :", en: "Dividing students into 'boys, girls and prefects' is faulty because:",
+      c: [
+        { fr: "on utilise deux principes de division (division croisée)", en: "two bases of division are used (cross division)" },
+        { fr: "la division est trop courte", en: "the division is too short" },
+        { fr: "les filles ne sont pas des élèves", en: "girls are not students" },
+        { fr: "il faut toujours deux classes", en: "there must always be two classes" },
+      ], ok: 0,
+      sFr: ["Le sexe et la fonction sont deux critères différents.", "Un délégué est aussi garçon ou fille : les classes se chevauchent."],
+      sEn: ["Sex and office are two different criteria.", "A prefect is also a boy or a girl: the classes overlap."],
+    }),
+  ]),
+
+  topic("GO.LOGIC.PROPOSITIONS", "LOGIC", "Propositions catégoriques et carré logique", "Categorical propositions and the square of opposition", 3, O45, [
+    mcq({
+      d: 1, diag: true,
+      fr: "« Tous les Camerounais sont des Africains » est une proposition de type :", en: "'All Cameroonians are Africans' is a proposition of type:",
+      c: ["A", "E", "I", "O"], ok: 0,
+      sFr: ["Universelle (tous) et affirmative (sont).", "Type A."],
+      sEn: ["Universal (all) and affirmative (are).", "Type A."],
+    }),
+    mcq({
+      d: 1,
+      fr: "« Aucun poisson n'est un mammifère » est de type :", en: "'No fish is a mammal' is of type:",
+      c: ["E", "A", "I", "O"], ok: 0,
+      sFr: ["Universelle négative.", "Type E."],
+      sEn: ["Universal negative.", "Type E."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Dans une proposition E, quels termes sont distribués ?", en: "In an E proposition, which terms are distributed?",
+      c: [{ fr: "le sujet et le prédicat", en: "both subject and predicate" }, { fr: "le sujet seulement", en: "the subject only" }, { fr: "le prédicat seulement", en: "the predicate only" }, { fr: "aucun", en: "neither" }], ok: 0,
+      sFr: ["« Aucun S n'est P » exclut tous les S de tous les P.", "Les deux termes sont distribués."],
+      sEn: ["'No S is P' excludes every S from every P.", "Both terms are distributed."],
+    }),
+    tf({
+      d: 2,
+      fr: "Les propositions A et O sont contradictoires.", en: "A and O propositions are contradictories.",
+      ok: true,
+      sFr: ["« Tous les S sont P » et « Quelques S ne sont pas P » ne peuvent être ni vraies ni fausses ensemble.", "Vrai."],
+      sEn: ["'All S are P' and 'Some S are not P' cannot both be true or both be false.", "True."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Si « Tous les enseignants sont honnêtes » (A) est vraie, alors « Quelques enseignants sont honnêtes » (I) est :", en: "If 'All teachers are honest' (A) is true, then 'Some teachers are honest' (I) is:",
+      c: [{ fr: "vraie", en: "true" }, { fr: "fausse", en: "false" }, { fr: "indéterminée", en: "undetermined" }, { fr: "contradictoire", en: "contradictory" }], ok: 0,
+      sFr: ["Relation de subalternation : si l'universelle est vraie, la particulière l'est aussi.", "I est vraie."],
+      sEn: ["Subalternation: if the universal is true, the particular is also true.", "I is true."],
+    }),
+  ]),
+
+  topic("GO.LOGIC.INFERENCE", "LOGIC", "Inférences immédiates", "Immediate inferences", 2, O5, [
+    mcq({
+      d: 1, diag: true,
+      fr: "Quelle est la converse de « Aucun avocat n'est cultivateur » ?", en: "What is the converse of 'No lawyer is a farmer'?",
+      c: ["No farmer is a lawyer.", "Some farmers are lawyers.", "All farmers are lawyers.", "Some lawyers are not farmers."], ok: 0,
+      sFr: ["La conversion échange sujet et prédicat sans changer la qualité.", "E se convertit simplement : « Aucun cultivateur n'est avocat »."],
+      sEn: ["Conversion swaps subject and predicate without changing quality.", "E converts simply: 'No farmer is a lawyer'."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Quelle est l'obverse de « Tous les élèves sont travailleurs » ?", en: "What is the obverse of 'All students are hardworking'?",
+      c: ["No students are non-hardworking.", "All hardworking people are students.", "Some students are hardworking.", "No students are hardworking."], ok: 0,
+      sFr: ["Obversion : on change la qualité et on remplace le prédicat par son contradictoire.", "A devient E : « Aucun élève n'est non-travailleur »."],
+      sEn: ["Obversion: change the quality and replace the predicate by its contradictory.", "A becomes E: 'No students are non-hardworking'."],
+    }),
+    mcq({
+      d: 2,
+      fr: "La converse valide de « Tous les chiens sont des animaux » est :", en: "The valid converse of 'All dogs are animals' is:",
+      c: ["Some animals are dogs.", "All animals are dogs.", "No animals are dogs.", "Some dogs are not animals."], ok: 0,
+      sFr: ["Le prédicat « animaux » n'est pas distribué dans A ; il ne peut pas le devenir.", "Conversion par limitation : A devient I, « Quelques animaux sont des chiens »."],
+      sEn: ["The predicate 'animals' is undistributed in A and cannot become distributed.", "Conversion by limitation: A becomes I, 'Some animals are dogs'."],
+    }),
+    tf({
+      d: 2,
+      fr: "Une proposition O ne peut pas être convertie validement.", en: "An O proposition cannot be validly converted.",
+      ok: true,
+      sFr: ["Le sujet de O n'est pas distribué ; en devenant prédicat d'une négative, il le serait.", "Vrai (on peut seulement la contraposer)."],
+      sEn: ["The subject of O is undistributed; as predicate of a negative it would become distributed.", "True (it can only be contraposed)."],
+    }),
+    mcq({
+      d: 3,
+      fr: "Quelle est la contraposée de « Tous les S sont P » ?", en: "What is the contrapositive of 'All S are P'?",
+      c: ["All non-P are non-S.", "All P are S.", "Some P are S.", "No S are non-S."], ok: 0,
+      sFr: ["Contraposition = obversion, puis conversion, puis obversion.", "Résultat : « Tous les non-P sont non-S »."],
+      sEn: ["Contraposition = obversion, then conversion, then obversion.", "Result: 'All non-P are non-S'."],
+    }),
+  ]),
+
+  topic("GO.LOGIC.SYLLOGISM", "LOGIC", "Le syllogisme catégorique", "The categorical syllogism", 3, O5, [
+    mcq({
+      d: 1, diag: true,
+      fr: "« Tous les agriculteurs de Ndop cultivent le riz ; Tanyi est un agriculteur de Ndop ; donc Tanyi cultive le riz. » Quel est le moyen terme ?", en: "'All farmers in Ndop grow rice; Tanyi is a farmer in Ndop; therefore Tanyi grows rice.' What is the middle term?",
+      c: [{ fr: "agriculteur de Ndop", en: "farmer in Ndop" }, { fr: "Tanyi", en: "Tanyi" }, { fr: "qui cultive le riz", en: "one who grows rice" }, { fr: "Ndop seul", en: "Ndop alone" }], ok: 0,
+      sFr: ["Le moyen terme figure dans les deux prémisses mais pas dans la conclusion.", "C'est « agriculteur de Ndop »."],
+      sEn: ["The middle term appears in both premises but not in the conclusion.", "It is 'farmer in Ndop'."],
+    }),
+    mcq({
+      d: 1,
+      fr: "Dans le même syllogisme, quel est le petit terme (mineur) ?", en: "In the same syllogism, what is the minor term?",
+      c: [{ fr: "Tanyi", en: "Tanyi" }, { fr: "qui cultive le riz", en: "one who grows rice", whyFr: "C'est le grand terme : prédicat de la conclusion.", whyEn: "That is the major term: predicate of the conclusion." }, { fr: "agriculteur de Ndop", en: "farmer in Ndop" }, { fr: "donc", en: "therefore" }], ok: 0,
+      sFr: ["Le petit terme est le sujet de la conclusion.", "C'est « Tanyi »."],
+      sEn: ["The minor term is the subject of the conclusion.", "It is 'Tanyi'."],
+    }),
+    num({
+      d: 1,
+      fr: "Combien de termes un syllogisme catégorique valide contient-il ?", en: "How many terms does a valid categorical syllogism contain?",
+      ans: 3,
+      sFr: ["Grand terme, petit terme et moyen terme.", "Exactement 3 (sinon : sophisme des quatre termes)."],
+      sEn: ["Major, minor and middle terms.", "Exactly 3 (otherwise: fallacy of four terms)."],
+    }),
+    mcq({
+      d: 2,
+      fr: "« Tous les chats sont des animaux ; tous les chiens sont des animaux ; donc tous les chiens sont des chats. » Quel sophisme ?", en: "'All cats are animals; all dogs are animals; therefore all dogs are cats.' Which fallacy?",
+      c: [{ fr: "moyen terme non distribué", en: "undistributed middle" }, { fr: "quatre termes", en: "four terms" }, { fr: "majeur illicite", en: "illicit major" }, { fr: "prémisses négatives", en: "negative premises" }], ok: 0,
+      sFr: ["Le moyen terme « animaux » est prédicat de deux propositions A : il n'est jamais distribué.", "Sophisme du moyen terme non distribué."],
+      sEn: ["The middle term 'animals' is the predicate of two A propositions: never distributed.", "Fallacy of the undistributed middle."],
+    }),
+    tf({
+      d: 2,
+      fr: "Si les deux prémisses d'un syllogisme sont négatives, aucune conclusion ne suit.", en: "If both premises of a syllogism are negative, no conclusion follows.",
+      ok: true,
+      sFr: ["Deux négatives ne relient pas le grand et le petit terme par le moyen.", "Règle : de deux négatives, rien ne s'ensuit. Vrai."],
+      sEn: ["Two negatives fail to link the major and minor terms through the middle.", "Rule: from two negatives nothing follows. True."],
+    }),
+  ]),
+];

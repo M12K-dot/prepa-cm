@@ -1,0 +1,374 @@
+{
+  "slug": "gce-o-amath-permutations-combinations",
+  "locale": "en",
+  "topicCode": "GO.AMATH.COMB",
+  "title": "Permutations and combinations",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Algebra",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Use factorial notation and the multiplication principle",
+    "Calculate permutations ⁿPᵣ and combinations ⁿCᵣ",
+    "Decide whether order matters in a problem",
+    "Solve selection problems with conditions"
+  ],
+  "competences": [
+    "Arrange objects with repeated items",
+    "Use 'total minus unwanted' for 'at least' problems"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.AMATH.ALG.3"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A class of 10 students must choose a president, a secretary and a treasurer. Another class must choose a committee of 3. In the first case order matters (who gets which post), in the second it does not. **Permutations** and **combinations** count each case."
+    },
+    {
+      "type": "definition",
+      "term": "Factorial",
+      "md": "n! = n × (n − 1) × … × 2 × 1, and 0! = 1. For example 5! = 120."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Multiplication principle",
+      "md": "If one task can be done in m ways and a second task in n ways, then both together can be done in **m × n** ways."
+    },
+    {
+      "type": "formula",
+      "label": "Permutations (order matters)",
+      "expr": "ⁿPᵣ = n! ÷ (n − r)!",
+      "md": "The number of ways of arranging r objects chosen from n different objects."
+    },
+    {
+      "type": "formula",
+      "label": "Combinations (order does not matter)",
+      "expr": "ⁿCᵣ = n! ÷ [r!(n − r)!]",
+      "md": "The number of ways of choosing r objects from n. Note ⁿCᵣ = ⁿCₙ₋ᵣ."
+    },
+    {
+      "type": "explain",
+      "title": "Arranging n different objects",
+      "md": "All n different objects can be arranged in n! ways. With repeated objects divide by the factorial of each repetition: the letters of a word with n letters of which p are alike can be arranged in n!/p! ways.",
+      "simpler": "Counting every order, then dividing out the orders that look the same."
+    },
+    {
+      "type": "explain",
+      "title": "Choosing with conditions",
+      "md": "For 'at least one' problems, count **all** selections and subtract those you do not want. For 'exactly' problems, multiply the choices from each group. For people who must stand together, treat them as a single block and then arrange the people inside the block."
+    },
+    {
+      "type": "method",
+      "title": "Choosing the right tool",
+      "steps": [
+        "Ask: does the order of selection change the outcome?",
+        "Order matters: use ⁿPᵣ (or n! if all are used).",
+        "Order does not matter: use ⁿCᵣ.",
+        "Several groups: multiply the numbers of ways for each group.",
+        "'At least': total minus the complement."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Posts in a class",
+      "statement": "In how many ways can a president, a secretary and a treasurer be chosen from 10 students (no one holds two posts)?",
+      "steps": [
+        "Order matters: 10P3.",
+        "10P3 = 10 × 9 × 8 = 720."
+      ],
+      "result": "720 ways."
+    },
+    {
+      "type": "example",
+      "title": "A committee",
+      "statement": "A committee of 3 is chosen from 4 boys and 3 girls. How many committees contain at least one girl?",
+      "steps": [
+        "Total committees: 7C3 = 35.",
+        "Committees with no girl: 4C3 = 4.",
+        "35 − 4 = 31."
+      ],
+      "result": "31 committees."
+    },
+    {
+      "type": "example",
+      "title": "Repeated letters",
+      "statement": "Find the number of arrangements of the letters of the word CAMEROON.",
+      "steps": [
+        "There are 8 letters; the letter O appears twice.",
+        "8!/2! = 40 320/2 = 20 160."
+      ],
+      "result": "20 160 arrangements."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Choosing 3 students from 10 to form a committee is a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "combination"
+          },
+          {
+            "id": "b",
+            "label": "permutation",
+            "whyWrong": "A committee has no ordered posts."
+          },
+          {
+            "id": "c",
+            "label": "factorial only",
+            "whyWrong": "Factorial arranges all objects."
+          }
+        ],
+        "answer": "a",
+        "hint": "Does order matter?",
+        "steps": [
+          "The same three people form the same committee."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: 6C2 = 6C4.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "ⁿCᵣ = ⁿCₙ₋ᵣ.",
+        "steps": [
+          "Choosing 2 to take is the same as choosing 4 to leave: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate 6C2.",
+        "answer": "15",
+        "hint": "6 × 5 ÷ 2.",
+        "steps": [
+          "30 ÷ 2 = 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Evaluate 8P2.",
+        "answer": "56",
+        "hint": "8 × 7.",
+        "steps": [
+          "56."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using ⁿPᵣ to count a committee.",
+      "why": "A permutation counts different orders of the same people as different.",
+      "right": "Use ⁿCᵣ: divide ⁿPᵣ by r!."
+    },
+    {
+      "type": "mistake",
+      "wrong": "0! = 0.",
+      "why": "The empty arrangement is counted as one.",
+      "right": "0! = 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "How many four-digit codes can be made from the digits 1 to 5 if no digit is repeated?",
+        "answer": "120",
+        "hint": "5P4.",
+        "steps": [
+          "5 × 4 × 3 × 2 = 120."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A team of 5 is chosen from 4 boys and 5 girls with exactly 2 boys. How many teams?",
+        "answer": "60",
+        "hint": "Multiply two combinations.",
+        "steps": [
+          "4C2 × 5C3 = 6 × 10 = 60."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the difference between a permutation and a combination using the football team and the captain.",
+      "model": "A combination counts only which players are in the team: the order of the names does not matter. A permutation counts order too: the captain and vice-captain chosen from the same two players in different order are different results. So we use combinations for teams and permutations for ranked or titled posts.",
+      "checklist": [
+        "States order does not matter for combinations",
+        "States order matters for permutations",
+        "Gives a clear example"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A school quiz team",
+      "situation": "A school has 6 form 5 students and 4 form 4 students. A team of 4 is chosen.",
+      "tasks": [
+        {
+          "prompt": "(a) How many different teams can be chosen?",
+          "answer": "10C4 = **210**."
+        },
+        {
+          "prompt": "(b) How many teams have exactly 2 students from each form?",
+          "answer": "6C2 × 4C2 = 15 × 6 = **90**."
+        },
+        {
+          "prompt": "(c) How many teams have at least one student from form 4?",
+          "answer": "210 − 6C4 = 210 − 15 = **195**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "n! counts arrangements of n different objects.",
+        "ⁿPᵣ = n!/(n − r)! when order matters.",
+        "ⁿCᵣ = n!/[r!(n − r)!] when order does not matter.",
+        "ⁿCᵣ = ⁿCₙ₋ᵣ.",
+        "'At least' means total minus the unwanted selections.",
+        "Repeated objects divide the count by their factorials."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "5!",
+          "back": "120"
+        },
+        {
+          "front": "ⁿPᵣ",
+          "back": "n!/(n − r)!"
+        },
+        {
+          "front": "ⁿCᵣ",
+          "back": "n!/[r!(n − r)!]"
+        },
+        {
+          "front": "0!",
+          "back": "1"
+        },
+        {
+          "front": "Arrangements of a word with p repeated letters",
+          "back": "n!/p!"
+        },
+        {
+          "front": "Relation of ⁿCᵣ and ⁿPᵣ",
+          "back": "ⁿCᵣ = ⁿPᵣ ÷ r!"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Evaluate 5!.",
+          "answer": "120",
+          "hint": "5 × 4 × 3 × 2 × 1.",
+          "steps": [
+            "120."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "In how many ways can 5 books be arranged on a shelf?",
+          "answer": "120",
+          "hint": "5!.",
+          "steps": [
+            "5! = 120."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Evaluate 10C8.",
+          "answer": "45",
+          "hint": "10C8 = 10C2.",
+          "steps": [
+            "10 × 9 ÷ 2 = 45."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "How many ways can a president and a vice-president be chosen from 7 members?",
+          "answer": "42",
+          "hint": "7P2.",
+          "steps": [
+            "7 × 6 = 42."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "How many different arrangements are there of the letters of BANANA?",
+          "answer": "60",
+          "hint": "6!/(3! 2!).",
+          "steps": [
+            "720/(6 × 2) = 60."
+          ]
+        }
+      ]
+    }
+  ]
+}

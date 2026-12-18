@@ -1,0 +1,374 @@
+{
+  "slug": "bepc-sci-tableur-bases",
+  "locale": "fr",
+  "topicCode": "FS.INFO.TABLEUR",
+  "title": "Le tableur : cellules, formules et fonctions",
+  "subject": "INFO",
+  "exams": [
+    "CL_4E",
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Informatique (reconstitué, à vérifier)",
+  "order": 33,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Repérer une cellule (colonne + ligne)",
+    "Écrire une formule et une fonction simple",
+    "Recopier une formule et lire un résultat"
+  ],
+  "competences": [
+    "Calculer à la main le résultat de =SOMME et =MOYENNE",
+    "Construire un petit tableau de calculs"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.INFO.5"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un commerçant note ses ventes chaque jour. Avec un **tableur** (Excel, LibreOffice Calc), les totaux et moyennes se calculent seuls, et un graphique se fait en quelques clics."
+    },
+    {
+      "type": "definition",
+      "term": "Cellule",
+      "md": "Une **cellule** est l'intersection d'une **colonne** (lettre) et d'une **ligne** (numéro) : **B3** = colonne B, ligne 3. Une **plage** comme **B2:B6** désigne les cellules de B2 à B6."
+    },
+    {
+      "type": "definition",
+      "term": "Formule",
+      "md": "Une **formule** commence toujours par **=**. Exemples : **=A1+B1**, **=A1*B1**, **=SOMME(B2:B6)**, **=MOYENNE(B2:B6)**."
+    },
+    {
+      "type": "explain",
+      "title": "Opérateurs et fonctions",
+      "md": "Opérateurs : **+ − * /**. Fonctions de base : **SOMME** (total), **MOYENNE**, **MIN**, **MAX**, **NB** (compter). Les formules se **recalculent seules** si une valeur change.",
+      "simpler": "Toujours commencer par =."
+    },
+    {
+      "type": "explain",
+      "title": "Recopier, trier, graphique",
+      "md": "En **recopiant** une formule vers le bas, les références s'adaptent (=A1*B1 devient =A2*B2). On peut **trier** un tableau (ordre croissant/décroissant) et créer un **graphique** (histogramme, courbe, secteurs) pour visualiser les données.",
+      "more": "Pour fixer une cellule lors de la recopie, on écrit $B$1."
+    },
+    {
+      "type": "method",
+      "title": "Construire un calcul",
+      "steps": [
+        "Saisir les données dans des cellules.",
+        "Cliquer la cellule résultat et taper =.",
+        "Écrire la formule avec les références.",
+        "Valider puis recopier si besoin.",
+        "Vérifier le résultat à la main."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Somme",
+      "statement": "B2:B6 contient 12, 8, 15, 5, 10. Que donne =SOMME(B2:B6) ?",
+      "steps": [
+        "12+8+15+5+10 = 50."
+      ],
+      "result": "50."
+    },
+    {
+      "type": "example",
+      "title": "Moyenne",
+      "statement": "Que donne =MOYENNE(B2:B6) avec ces valeurs ?",
+      "steps": [
+        "50 / 5 = 10."
+      ],
+      "result": "10."
+    },
+    {
+      "type": "example",
+      "title": "Produit",
+      "statement": "A1 = 1 500 (prix) et B1 = 3 (quantité). Que donne =A1*B1 ?",
+      "steps": [
+        "1 500 × 3 = 4 500."
+      ],
+      "result": "4 500.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le signe = au début.",
+      "why": "Sans =, le tableur lit un texte.",
+      "right": "=A1+B1."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Taper les nombres dans la formule au lieu des références.",
+      "why": "Le résultat ne se met plus à jour.",
+      "right": "Utiliser les références de cellules."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique l'intérêt d'une formule par rapport à un résultat tapé à la main.",
+      "model": "Une formule utilise les cellules : si on change une valeur, le résultat se recalcule seul. Elle évite les erreurs et fait gagner du temps.",
+      "checklist": [
+        "Recalcul automatique",
+        "Références",
+        "Gain de temps"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Les ventes de la semaine",
+      "situation": "Les ventes (FCFA) de lundi à vendredi sont en B2:B6 : **12 000 ; 8 000 ; 15 000 ; 5 000 ; 10 000**.",
+      "tasks": [
+        {
+          "prompt": "Quelle formule pour le total ? Quelle valeur ?",
+          "points": 2,
+          "answer": "**=SOMME(B2:B6)** = 50 000 FCFA."
+        },
+        {
+          "prompt": "Quelle formule pour la moyenne ? Quelle valeur ?",
+          "points": 2,
+          "answer": "**=MOYENNE(B2:B6)** = 10 000 FCFA."
+        },
+        {
+          "prompt": "Quelle fonction donne la meilleure journée ?",
+          "points": 2,
+          "answer": "**=MAX(B2:B6)** = 15 000 FCFA."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une formule commence par :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "="
+          },
+          {
+            "id": "b",
+            "label": "+"
+          },
+          {
+            "id": "c",
+            "label": "@"
+          }
+        ],
+        "answer": "a",
+        "hint": "Premier signe.",
+        "steps": [
+          "Le signe =."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "=SOMME(A1:A3) avec 4, 5 et 6 ?",
+        "answer": "15",
+        "hint": "Additionne.",
+        "steps": [
+          "15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "=MOYENNE(A1:A4) avec 2, 4, 6, 8 ?",
+        "answer": "5",
+        "hint": "Total / 4.",
+        "steps": [
+          "20/4 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prix 1 500 × 3 puis remise de 10 %. Montant ?",
+        "answer": "4050",
+        "hint": "4 500 × 0,9.",
+        "steps": [
+          "4 050."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : B3 désigne la colonne 3, ligne B.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Lettre = colonne.",
+        "steps": [
+          "Colonne B, ligne 3."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Cellule = colonne + ligne (B3).",
+        "Une formule commence par =.",
+        "SOMME, MOYENNE, MIN, MAX.",
+        "Recopier adapte les références.",
+        "Graphiques : histogramme, courbe, secteurs."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Total de A1 à A5 ?",
+          "back": "=SOMME(A1:A5)"
+        },
+        {
+          "front": "Moyenne ?",
+          "back": "=MOYENNE(plage)"
+        },
+        {
+          "front": "Une plage ?",
+          "back": "Un groupe de cellules, ex. B2:B6."
+        },
+        {
+          "front": "Début d'une formule ?",
+          "back": "Le signe =."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quelle fonction donne la plus grande valeur ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "MAX"
+            },
+            {
+              "id": "b",
+              "label": "MIN"
+            },
+            {
+              "id": "c",
+              "label": "SOMME"
+            }
+          ],
+          "answer": "a",
+          "hint": "Maximum.",
+          "steps": [
+            "MAX."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "=A1*B1 avec A1 = 25, B1 = 4 ?",
+          "answer": "100",
+          "hint": "25 × 4.",
+          "steps": [
+            "100."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "=SOMME(B1:B4)/4 avec 10, 20, 30, 40 ?",
+          "answer": "25",
+          "hint": "100/4.",
+          "steps": [
+            "25."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les fonctions.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "SOMME"
+            },
+            {
+              "id": "b",
+              "label": "MOYENNE"
+            },
+            {
+              "id": "c",
+              "label": "CLAVIER"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Fonctions.",
+          "steps": [
+            "Clavier : non."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : une formule se recalcule si on change une valeur.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Recalcul.",
+          "steps": [
+            "Oui."
+          ]
+        }
+      ]
+    }
+  ]
+}

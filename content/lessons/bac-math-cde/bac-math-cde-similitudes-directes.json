@@ -1,0 +1,432 @@
+{
+  "slug": "bac-math-cde-similitudes-directes",
+  "locale": "fr",
+  "topicCode": "FM.SIMILITUDES",
+  "title": "Similitudes directes du plan",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_E"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Géométrie et nombres complexes",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Reconnaître une similitude directe à partir de son écriture complexe z' = az + b",
+    "Déterminer son rapport, son angle et son centre",
+    "Construire la similitude connaissant deux points et leurs images"
+  ],
+  "competences": [
+    "Utiliser une similitude directe pour résoudre un problème de géométrie"
+  ],
+  "prerequisites": [
+    "MATH.COMPLEXES"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.GEO.1",
+    "BAC-MATH-CDE.CPX.4"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un dessinateur de pagnes à Douala agrandit un motif, le fait tourner et le déplace : la forme reste la même, seules la taille et la position changent. Cette transformation est une **similitude directe**. En nombres complexes, elle tient en une ligne : **z' = az + b**."
+    },
+    {
+      "type": "definition",
+      "term": "Similitude directe",
+      "md": "Transformation du plan qui multiplie toutes les distances par un réel k > 0 (le **rapport**) et conserve les angles orientés."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Écriture complexe",
+      "md": "Les similitudes directes sont exactement les transformations M(z) ↦ M'(z') avec **z' = az + b**, où a et b sont complexes et **a ≠ 0**.\n\n- rapport : k = |a| ;\n- angle : θ = arg(a)."
+    },
+    {
+      "type": "explain",
+      "title": "Nature selon a",
+      "md": "- **a = 1** : translation de vecteur d'affixe b.\n- **a ≠ 1** : un unique point invariant Ω, le **centre**.\n  - a réel : homothétie de centre Ω et de rapport a ;\n  - |a| = 1 : rotation de centre Ω et d'angle arg(a) ;\n  - sinon : similitude de centre Ω, rapport |a|, angle arg(a).",
+      "simpler": "On regarde le nombre a : son module agrandit, son argument tourne.",
+      "more": "Une homothétie de rapport négatif a pour rapport de similitude |a| et pour angle π."
+    },
+    {
+      "type": "formula",
+      "label": "Centre (a ≠ 1)",
+      "expr": "ω = b / (1 − a)",
+      "md": "ω est la solution de ω = aω + b. On a alors z' − ω = a(z − ω)."
+    },
+    {
+      "type": "explain",
+      "title": "Propriétés géométriques",
+      "md": "Une similitude directe de rapport k :\n\n- transforme une droite en droite, un segment en segment, et conserve les milieux et le parallélisme ;\n- transforme un cercle de rayon R en un cercle de rayon kR ;\n- multiplie les aires par **k²**.\n\nPour M ≠ Ω : ΩM' = k ΩM et l'angle (ΩM, ΩM') vaut θ.",
+      "simpler": "Les longueurs sont multipliées par k, les surfaces par k × k."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Détermination par deux points",
+      "md": "Si A ≠ B et A' ≠ B', il existe une **unique** similitude directe envoyant A sur A' et B sur B'. Son rapport est A'B'/AB et son angle (AB, A'B')."
+    },
+    {
+      "type": "method",
+      "title": "Identifier z' = az + b",
+      "steps": [
+        "Vérifier que l'expression est en z et non en z̄.",
+        "Si a = 1 : translation, c'est fini.",
+        "Calculer k = |a| et θ = arg(a).",
+        "Résoudre ω = aω + b pour trouver le centre.",
+        "Conclure en donnant centre, rapport et angle."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Reconnaître une similitude",
+      "statement": "Donne les éléments caractéristiques de z' = (1 + i)z + 2.",
+      "steps": [
+        "a = 1 + i : |a| = √2 et arg(a) = π/4.",
+        "ω = 2 / (1 − 1 − i) = 2 / (−i) = 2i."
+      ],
+      "result": "Similitude directe de centre d'affixe 2i, rapport √2, angle π/4."
+    },
+    {
+      "type": "example",
+      "title": "Trouver l'écriture complexe",
+      "statement": "Détermine la similitude directe qui envoie A(0) sur A'(1) et B(1) sur B'(1 + 2i).",
+      "steps": [
+        "f(0) = 1 donne b = 1.",
+        "f(1) = a + 1 = 1 + 2i donne a = 2i.",
+        "|a| = 2, arg(a) = π/2.",
+        "ω = 1/(1 − 2i) = (1 + 2i)/5."
+      ],
+      "result": "z' = 2iz + 1 : rapport 2, angle π/2, centre d'affixe (1 + 2i)/5."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le rapport de la similitude z' = az + b est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "|a|"
+          },
+          {
+            "id": "b",
+            "label": "|b|",
+            "whyWrong": "b ne règle que le déplacement."
+          },
+          {
+            "id": "c",
+            "label": "arg(a)",
+            "whyWrong": "arg(a) est l'angle."
+          }
+        ],
+        "answer": "a",
+        "hint": "Compare M'N' et MN.",
+        "steps": [
+          "|z'₁ − z'₂| = |a| × |z₁ − z₂|."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Quel est le rapport de z' = (3 + 4i)z − 1 ?",
+        "answer": "5",
+        "hint": "Module de a.",
+        "steps": [
+          "|3 + 4i| = √25 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "z' = 3z − 4 est une homothétie. Quelle est l'abscisse de son centre ?",
+        "answer": "2",
+        "hint": "Résous ω = 3ω − 4.",
+        "steps": [
+          "2ω = 4, ω = 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une similitude de rapport 3 transforme un triangle d'aire 5 cm². Quelle est l'aire de l'image (en cm²) ?",
+        "answer": "45",
+        "hint": "Les aires sont multipliées par k².",
+        "steps": [
+          "5 × 9 = 45."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "La transformation z' = iz + 2 est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la rotation de centre 1 + i et d'angle π/2"
+          },
+          {
+            "id": "b",
+            "label": "la rotation de centre O et d'angle π/2",
+            "whyWrong": "O n'est pas invariant : son image a pour affixe 2."
+          },
+          {
+            "id": "c",
+            "label": "une translation",
+            "whyWrong": "a ≠ 1."
+          }
+        ],
+        "answer": "a",
+        "hint": "|i| = 1 ; cherche le point fixe.",
+        "steps": [
+          "ω = 2/(1 − i) = 1 + i, angle arg(i) = π/2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : z' = 2z̄ + 1 est une similitude directe.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Regarde le conjugué.",
+        "steps": [
+          "Avec z̄, les angles orientés sont inversés : similitude indirecte."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Donner le rapport a au lieu de |a|",
+      "why": "Un rapport de similitude est un réel strictement positif.",
+      "right": "Pour z' = −2z : rapport 2, angle π."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre b pour l'affixe du centre",
+      "why": "b est l'image de l'origine, pas le point invariant.",
+      "right": "Centre : ω = b/(1 − a)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique comment le nombre complexe a décrit à la fois l'agrandissement et la rotation.",
+      "model": "Autour du centre Ω, on a z' − ω = a(z − ω). Multiplier par a multiplie le module par |a| et ajoute arg(a) à l'argument. La distance au centre est donc multipliée par |a| et le point tourne de arg(a).",
+      "checklist": [
+        "z' − ω = a(z − ω)",
+        "Modules multipliés",
+        "Arguments additionnés",
+        "Centre = point invariant"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un carré transformé",
+      "situation": "Dans un repère orthonormé direct, A a pour affixe 1, B pour affixe 3. La similitude s envoie A sur A'(2i) et B sur B'(4i).",
+      "tasks": [
+        {
+          "prompt": "Déterminer l'écriture complexe de s.",
+          "points": 3,
+          "hint": "Écris a + b = 2i et 3a + b = 4i.",
+          "answer": "2a = 2i donc a = i, b = i : z' = iz + i."
+        },
+        {
+          "prompt": "Donner les éléments caractéristiques de s.",
+          "points": 2,
+          "hint": "Module, argument, point fixe.",
+          "answer": "Rotation d'angle π/2 de centre ω = i/(1 − i) = (−1 + i)/2."
+        },
+        {
+          "prompt": "Quelle est l'aire de l'image du carré de côté AB ?",
+          "points": 1,
+          "hint": "k = 1.",
+          "answer": "AB = 2, aire 4 ; une rotation conserve les aires : 4."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "z' = az + b (a ≠ 0) : similitude directe.",
+        "Rapport |a|, angle arg(a).",
+        "a = 1 : translation ; sinon centre ω = b/(1 − a).",
+        "z' − ω = a(z − ω).",
+        "Longueurs × k, aires × k².",
+        "Deux points et leurs images déterminent une unique similitude directe."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Écriture complexe d'une similitude directe",
+          "back": "z' = az + b, a ≠ 0"
+        },
+        {
+          "front": "Rapport et angle",
+          "back": "k = |a| ; θ = arg(a)"
+        },
+        {
+          "front": "Centre",
+          "back": "ω = b/(1 − a), a ≠ 1"
+        },
+        {
+          "front": "Effet sur les aires",
+          "back": "multipliées par k²"
+        },
+        {
+          "front": "Cas a = 1",
+          "back": "translation de vecteur d'affixe b"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Rapport de z' = −5z + 1 ?",
+          "answer": "5",
+          "hint": "|a|.",
+          "steps": [
+            "|−5| = 5."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Angle de z' = (−1 + i)z ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "3π/4"
+            },
+            {
+              "id": "b",
+              "label": "π/4",
+              "whyWrong": "La partie réelle est négative."
+            },
+            {
+              "id": "c",
+              "label": "−π/4",
+              "whyWrong": "Mauvais quadrant."
+            }
+          ],
+          "answer": "a",
+          "hint": "Place −1 + i dans le plan.",
+          "steps": [
+            "arg(−1 + i) = 3π/4."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "z' = z + 3 − i est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une translation"
+            },
+            {
+              "id": "b",
+              "label": "une rotation",
+              "whyWrong": "a = 1 : aucun point invariant."
+            },
+            {
+              "id": "c",
+              "label": "une homothétie",
+              "whyWrong": "a = 1 avec b ≠ 0."
+            }
+          ],
+          "answer": "a",
+          "hint": "Regarde a.",
+          "steps": [
+            "a = 1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un cercle de rayon 2 a pour image par z' = (1 − i√3)z + 4 un cercle de rayon ?",
+          "answer": "4",
+          "hint": "k = |1 − i√3|.",
+          "steps": [
+            "k = √(1 + 3) = 2, rayon 2 × 2 = 4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une similitude directe conserve les milieux.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Écriture affine.",
+          "steps": [
+            "(az₁ + b + az₂ + b)/2 = a(z₁ + z₂)/2 + b."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "slug": "bepc-sci-machines-simples",
+  "locale": "fr",
+  "topicCode": "PF.PHY.MACHINES_SIMPLES",
+  "title": "Machines simples : levier, poulie et palan",
+  "subject": "PHY",
+  "exams": [
+    "CL_3E",
+    "BEPC"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Mécanique",
+  "order": 21,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Identifier un levier, une poulie et un palan",
+    "Appliquer la relation d'équilibre du levier F₁ × d₁ = F₂ × d₂",
+    "Calculer l'effort nécessaire avec un palan"
+  ],
+  "competences": [
+    "Choisir la machine adaptée pour réduire un effort",
+    "Calculer une force ou une distance à partir de la relation du levier"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.MEC.4"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour soulever un lourd fût d'huile de palme, un ouvrier glisse une longue barre sous le fût et appuie à l'autre bout : le fût se lève presque sans effort. Cette barre est un **levier**, la plus ancienne des **machines simples**."
+    },
+    {
+      "type": "definition",
+      "term": "Machine simple",
+      "md": "Une **machine simple** est un dispositif qui permet de **soulever ou déplacer une charge avec un effort plus petit** ou dans une direction plus commode : levier, poulie, palan, plan incliné."
+    },
+    {
+      "type": "definition",
+      "term": "Levier",
+      "md": "Un **levier** est une barre rigide qui peut tourner autour d'un point fixe appelé **pivot**. On distingue la **charge** (force à vaincre) et l'**effort** (force exercée). La distance d'une force au pivot est son **bras de levier**."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Condition d'équilibre du levier",
+      "md": "Un levier est en équilibre quand **F₁ × d₁ = F₂ × d₂** (force × distance au pivot, de chaque côté). Plus le bras de levier de l'effort est long, plus l'effort nécessaire est petit."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois genres de leviers",
+      "md": "- **1er genre** : le pivot est entre la charge et l'effort (balançoire, ciseaux, pied-de-biche).\n- **2e genre** : la charge est entre le pivot et l'effort (brouette, casse-noix).\n- **3e genre** : l'effort est entre le pivot et la charge (pince à épiler, canne à pêche).\n\nLe 2e genre réduit toujours l'effort ; le 3e genre sert surtout à gagner en précision ou en amplitude.",
+      "simpler": "Pivot au milieu, charge au milieu ou effort au milieu : trois genres."
+    },
+    {
+      "type": "explain",
+      "title": "Poulies et palans",
+      "md": "Une **poulie fixe** change seulement la **direction** de la force : F = P (on tire vers le bas pour monter la charge). Une **poulie mobile** partage le poids entre deux brins de corde. Un **palan** associe plusieurs poulies : avec **n brins porteurs**, l'effort vaut environ **F = P / n** (sans frottements).\n\nCe que l'on gagne en force, on le perd en longueur de corde à tirer : pour monter la charge de h, il faut tirer **n × h** de corde.",
+      "more": "Aucune machine simple ne diminue le travail fourni (force × distance) : elle le répartit autrement."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice sur le levier ou le palan",
+      "steps": [
+        "Identifier la machine et le schéma (pivot, charge, effort ; nombre de brins).",
+        "Placer les données dans les mêmes unités (N, m).",
+        "Écrire la relation : F₁ × d₁ = F₂ × d₂ ou F = P / n.",
+        "Isoler l'inconnue et calculer.",
+        "Vérifier : l'effort est-il plus petit que la charge ? Donner l'unité."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Levier pour soulever un fût",
+      "statement": "Un fût de 600 N est à 0,4 m du pivot. Où appuyer, et avec quelle force, si le bras de l'effort mesure 1,2 m ?",
+      "steps": [
+        "F₁ × d₁ = F₂ × d₂ : 600 × 0,4 = F × 1,2.",
+        "F = 240 / 1,2 = 200 N."
+      ],
+      "result": "Il suffit d'un effort de 200 N."
+    },
+    {
+      "type": "example",
+      "title": "Palan à 4 brins",
+      "statement": "Un palan à 4 brins porteurs soulève une charge de 800 N de 1,5 m. Calcule l'effort et la longueur de corde tirée.",
+      "steps": [
+        "F = P / n = 800 / 4 = 200 N.",
+        "Corde tirée = 4 × 1,5 = 6 m."
+      ],
+      "result": "Effort : 200 N ; corde tirée : 6 m."
+    },
+    {
+      "type": "example",
+      "title": "La brouette",
+      "statement": "Une brouette porte 500 N à 0,6 m de la roue (pivot). Les poignées sont à 1,5 m. Quel effort aux poignées ?",
+      "steps": [
+        "500 × 0,6 = F × 1,5.",
+        "F = 300 / 1,5 = 200 N."
+      ],
+      "result": "Effort de 200 N (au lieu de 500 N).",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mesurer le bras de levier entre la charge et l'effort.",
+      "why": "Les distances se comptent depuis le pivot jusqu'à chaque force.",
+      "right": "d₁ = pivot → charge ; d₂ = pivot → effort."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Un palan diminue le travail à fournir. »",
+      "why": "Il diminue l'effort mais il faut tirer plus de corde : le travail reste le même.",
+      "right": "Gain en force = perte en distance."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi une longue barre permet de soulever un gros rocher avec un petit effort.",
+      "model": "Le levier est en équilibre quand charge × bras de la charge = effort × bras de l'effort. Si le bras de l'effort est beaucoup plus long que celui de la charge, l'effort nécessaire est beaucoup plus petit que la charge. Mais il faut parcourir une plus grande distance en appuyant.",
+      "checklist": [
+        "Relation F₁ × d₁ = F₂ × d₂",
+        "Idée du long bras de levier",
+        "Gain en force, perte en distance"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Déplacer un fût au marché",
+      "situation": "Au marché de Bafoussam, un commerçant doit lever un fût de **900 N**. Il utilise une barre de **2 m** dont le pivot est placé à **0,5 m du fût**.",
+      "tasks": [
+        {
+          "prompt": "Quel est le bras de levier de l'effort ?",
+          "points": 1,
+          "answer": "2 − 0,5 = **1,5 m**."
+        },
+        {
+          "prompt": "Calcule l'effort nécessaire.",
+          "points": 2,
+          "hint": "F₁ × d₁ = F₂ × d₂.",
+          "answer": "900 × 0,5 = F × 1,5, donc F = 450 / 1,5 = **300 N**."
+        },
+        {
+          "prompt": "Quel bras de levier faudrait-il pour un effort de 150 N ?",
+          "points": 2,
+          "answer": "d = 900 × 0,5 / 150 = **3 m**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que fait une poulie fixe ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Elle change la direction de la force"
+          },
+          {
+            "id": "b",
+            "label": "Elle divise l'effort par 2"
+          },
+          {
+            "id": "c",
+            "label": "Elle multiplie la charge"
+          }
+        ],
+        "answer": "a",
+        "hint": "F = P.",
+        "steps": [
+          "Une poulie fixe change seulement la direction."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Charge 300 N à 0,2 m du pivot. L'effort est à 0,6 m. Calcule l'effort en N.",
+        "answer": "100",
+        "hint": "F₁d₁ = F₂d₂.",
+        "steps": [
+          "300 × 0,2 = F × 0,6 ; F = 100 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un palan à 5 brins porteurs soulève 1 000 N. Quel effort en N ?",
+        "answer": "200",
+        "hint": "F = P / n.",
+        "steps": [
+          "1 000 / 5 = 200 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un effort de 80 N est exercé à 1,5 m du pivot. La charge est à 0,4 m. Quelle charge (N) est en équilibre ?",
+        "answer": "300",
+        "hint": "Isole F₁.",
+        "steps": [
+          "F₁ = 80 × 1,5 / 0,4 = 300 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : dans une brouette, la charge est entre le pivot et l'effort.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Levier du 2e genre.",
+        "steps": [
+          "La roue est le pivot, la charge est entre la roue et les poignées."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Une machine simple réduit l'effort ou change sa direction.",
+        "Équilibre du levier : F₁ × d₁ = F₂ × d₂ (distances au pivot).",
+        "Trois genres de leviers selon la place du pivot, de la charge et de l'effort.",
+        "Poulie fixe : F = P. Palan à n brins : F = P / n.",
+        "On gagne en force ce que l'on perd en distance."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Relation d'équilibre du levier ?",
+          "back": "F₁ × d₁ = F₂ × d₂."
+        },
+        {
+          "front": "Rôle d'une poulie fixe ?",
+          "back": "Changer la direction de la force (F = P)."
+        },
+        {
+          "front": "Effort avec un palan à n brins ?",
+          "back": "F = P / n (sans frottements)."
+        },
+        {
+          "front": "Exemple de levier du 2e genre ?",
+          "back": "La brouette."
+        },
+        {
+          "front": "Bras de levier ?",
+          "back": "Distance entre le pivot et la force."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le pivot d'un levier est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "son point fixe de rotation"
+            },
+            {
+              "id": "b",
+              "label": "la charge à lever"
+            },
+            {
+              "id": "c",
+              "label": "l'effort exercé"
+            }
+          ],
+          "answer": "a",
+          "hint": "Autour de lui, la barre tourne.",
+          "steps": [
+            "Le pivot est le point fixe."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Palan à 4 brins, charge 1 200 N. Effort (N) ?",
+          "answer": "300",
+          "hint": "F = P / n.",
+          "steps": [
+            "1 200 / 4 = 300 N."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "F₁ = 50 N à d₁ = 0,6 m ; d₂ = 0,3 m. Calcule F₂ (N).",
+          "answer": "100",
+          "hint": "F₂ = F₁d₁/d₂.",
+          "steps": [
+            "50 × 0,6 / 0,3 = 100 N."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les leviers du 1er genre.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Ciseaux"
+            },
+            {
+              "id": "b",
+              "label": "Balançoire"
+            },
+            {
+              "id": "c",
+              "label": "Brouette"
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Pivot entre charge et effort.",
+          "steps": [
+            "La brouette est du 2e genre."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : une poulie fixe diminue la force à exercer.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Elle change la direction.",
+          "steps": [
+            "Elle ne diminue pas la force."
+          ]
+        }
+      ]
+    }
+  ]
+}

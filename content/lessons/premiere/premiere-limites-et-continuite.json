@@ -1,0 +1,405 @@
+{
+  "slug": "premiere-limites-et-continuite",
+  "locale": "fr",
+  "topicCode": "PF.MATH.LIMITES_1",
+  "title": "Limites et continuité",
+  "subject": "MATH",
+  "exams": [
+    "CL_1ERE",
+    "PROBATOIRE_C",
+    "PROBATOIRE_E"
+  ],
+  "level": "Première",
+  "series": [
+    "C",
+    "E"
+  ],
+  "chapter": "Algèbre et analyse",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer une limite en un réel ou à l'infini",
+    "Lever une forme indéterminée simple",
+    "Étudier la continuité d'une fonction en un point"
+  ],
+  "competences": [
+    "Choisir la technique adaptée (substitution, factorisation, quantité conjuguée, terme dominant)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CL1.MATH.FONC_RAT"
+  ],
+  "sources": [
+    "premiere-liste-manuels-2025-2026"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur l'axe Douala–Yaoundé, le compteur d'un bus indique la vitesse **à un instant précis**. Pourtant une vitesse se calcule sur une durée. L'astuce : prendre des durées de plus en plus petites et regarder vers quel nombre on **se rapproche**. Ce nombre est une **limite**."
+    },
+    {
+      "type": "definition",
+      "term": "Limite en un réel",
+      "md": "On dit que f(x) a pour **limite L** quand x tend vers a si f(x) est aussi proche de L qu'on veut dès que x est assez proche de a. La fonction n'a pas besoin d'être définie en a."
+    },
+    {
+      "type": "explain",
+      "title": "Les limites faciles",
+      "md": "Pour un polynôme, la limite en a est P(a). Pour une fonction rationnelle, c'est f(a) si le dénominateur n'est pas nul en a.\n\nÀ l'infini :\n\n- un polynôme a la limite de son **terme de plus haut degré** ;\n- une fonction rationnelle a la limite du **quotient des termes de plus haut degré**.",
+      "simpler": "Quand x est énorme, le plus grand exposant écrase tous les autres termes."
+    },
+    {
+      "type": "example",
+      "title": "Limites à l'infini",
+      "statement": "Calcule la limite en +∞ de f(x) = −2x³ + x² et de g(x) = (3x² − x)/(x² + 5).",
+      "steps": [
+        "f : le terme dominant est −2x³, qui tend vers −∞.",
+        "g : le quotient dominant est 3x²/x² = 3."
+      ],
+      "result": "lim f = −∞ et lim g = 3."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Limite à gauche, limite à droite",
+      "md": "Quand le dénominateur tend vers 0 et le numérateur vers un réel non nul, la limite est infinie. Son signe dépend du **côté** : on étudie le signe du dénominateur à gauche et à droite de a."
+    },
+    {
+      "type": "explain",
+      "title": "Les formes indéterminées",
+      "md": "Les écritures 0/0, ∞/∞, ∞ − ∞ et 0 × ∞ ne donnent pas la réponse. Il faut **transformer** l'expression.\n\n- 0/0 avec des polynômes : factoriser par (x − a) et simplifier.\n- 0/0 avec une racine : multiplier par la **quantité conjuguée**."
+    },
+    {
+      "type": "example",
+      "title": "Lever une indétermination",
+      "statement": "Calcule la limite en 2 de (x² − 4)/(x − 2), puis la limite en 0 de (√(x + 1) − 1)/x.",
+      "steps": [
+        "En 2 on obtient 0/0. x² − 4 = (x − 2)(x + 2), donc le quotient vaut x + 2 pour x ≠ 2.",
+        "La limite est 4.",
+        "En 0 on obtient 0/0. On multiplie haut et bas par √(x + 1) + 1.",
+        "Le quotient devient x/[x(√(x + 1) + 1)] = 1/(√(x + 1) + 1).",
+        "La limite est 1/2."
+      ],
+      "result": "Les limites valent 4 et 1/2."
+    },
+    {
+      "type": "definition",
+      "term": "Continuité en un point",
+      "md": "f est **continue en a** si f est définie en a et si la limite de f(x) quand x tend vers a est égale à **f(a)**. Graphiquement : on trace la courbe en a sans lever le crayon."
+    },
+    {
+      "type": "example",
+      "title": "Prolonger par continuité",
+      "statement": "f(x) = (x² − 9)/(x − 3) pour x ≠ 3, et f(3) = m. Quelle valeur de m rend f continue en 3 ?",
+      "steps": [
+        "Pour x ≠ 3, f(x) = x + 3.",
+        "La limite en 3 vaut 6.",
+        "f est continue en 3 si f(3) = 6."
+      ],
+      "result": "m = 6."
+    },
+    {
+      "type": "method",
+      "title": "Calculer une limite",
+      "steps": [
+        "Remplacer x par sa valeur (ou regarder le terme dominant à l'infini).",
+        "Si le résultat est clair, conclure.",
+        "Si on obtient une forme indéterminée, factoriser ou utiliser la quantité conjuguée.",
+        "Si on a « non nul sur 0 », étudier le signe à gauche et à droite."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est la limite en +∞ de 5 − 4x² + x ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "+∞",
+            "whyWrong": "Le terme dominant est −4x², de signe négatif."
+          },
+          {
+            "id": "b",
+            "label": "−∞"
+          },
+          {
+            "id": "c",
+            "label": "5",
+            "whyWrong": "5 est la valeur en 0, pas la limite à l'infini."
+          }
+        ],
+        "answer": "b",
+        "hint": "Regarde le terme de degré 2.",
+        "steps": [
+          "La limite est celle de −4x², soit −∞."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 0/0 vaut toujours 1.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Pense à (x² − 4)/(x − 2).",
+        "steps": [
+          "0/0 est indéterminée : ici la limite vaut 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Limite en 1 de (x² − 1)/(x − 1) ?",
+        "answer": "2",
+        "hint": "Factorise x² − 1.",
+        "steps": [
+          "(x − 1)(x + 1)/(x − 1) = x + 1, qui tend vers 2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Limite en +∞ de (6x + 1)/(2x − 5) ?",
+        "answer": "3",
+        "hint": "Quotient des termes dominants.",
+        "steps": [
+          "6x/(2x) = 3."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Pour (x² − 9)/(x − 3) en 3, conclure que la limite n'existe pas car le dénominateur est nul.",
+      "why": "Le numérateur est nul aussi : c'est une forme indéterminée, qu'on peut lever.",
+      "right": "Factoriser : le quotient vaut x + 3 et la limite est 6."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire qu'à l'infini x² − x vaut ∞ − ∞ = 0.",
+      "why": "∞ − ∞ est une forme indéterminée.",
+      "right": "Garder le terme dominant : x² − x tend vers +∞."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Limite de 3/(x − 2) quand x tend vers 2 par valeurs inférieures ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "−∞"
+          },
+          {
+            "id": "b",
+            "label": "+∞",
+            "whyWrong": "Pour x < 2, x − 2 est négatif."
+          },
+          {
+            "id": "c",
+            "label": "0",
+            "whyWrong": "Le dénominateur tend vers 0 : le quotient devient très grand en valeur absolue."
+          }
+        ],
+        "answer": "a",
+        "hint": "Quel est le signe de x − 2 si x < 2 ?",
+        "steps": [
+          "x − 2 tend vers 0 en restant négatif, et 3 > 0 : limite −∞."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Limite en 4 de (√x − 2)/(x − 4) ? (réponse décimale)",
+        "answer": "0.25",
+        "hint": "x − 4 = (√x − 2)(√x + 2).",
+        "steps": [
+          "Le quotient vaut 1/(√x + 2).",
+          "En 4 : 1/4 = 0,25."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qu'est une forme indéterminée et ce qu'on fait quand on en rencontre une.",
+      "model": "Une forme indéterminée (0/0, ∞/∞, ∞ − ∞, 0 × ∞) est un résultat qui ne permet pas de conclure : la limite peut être n'importe quoi ou ne pas exister. On transforme alors l'écriture : factorisation, simplification, quantité conjuguée ou terme dominant, puis on recalcule.",
+      "checklist": [
+        "J'ai cité au moins deux formes indéterminées",
+        "J'ai dit qu'on ne peut pas conclure directement",
+        "J'ai donné au moins une technique de transformation"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Un tarif sans saut",
+      "situation": "Un cybercafé facture f(x) francs pour x minutes : f(x) = 100x si 0 ≤ x ≤ 10, et f(x) = ax + 400 si x > 10. Le gérant veut un tarif continu en 10.",
+      "tasks": [
+        {
+          "prompt": "Calcule f(10).",
+          "points": 1,
+          "answer": "f(10) = 100 × 10 = **1 000 F**."
+        },
+        {
+          "prompt": "Détermine a pour que f soit continue en 10.",
+          "points": 2,
+          "hint": "Les limites à gauche et à droite doivent être égales à f(10).",
+          "answer": "La limite à droite vaut 10a + 400. Il faut 10a + 400 = 1 000, donc **a = 60**."
+        },
+        {
+          "prompt": "Calcule le prix de 25 minutes.",
+          "points": 1,
+          "answer": "f(25) = 60 × 25 + 400 = **1 900 F**."
+        },
+        {
+          "prompt": "Calcule la limite en +∞ du prix moyen f(x)/x et interprète.",
+          "points": 2,
+          "answer": "f(x)/x = 60 + 400/x, qui tend vers **60** : pour une très longue durée, la minute revient à environ 60 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "À l'infini, un polynôme ou une fraction rationnelle se comporte comme ses termes dominants.",
+        "0/0, ∞/∞, ∞ − ∞, 0 × ∞ : formes indéterminées.",
+        "On lève l'indétermination par factorisation ou quantité conjuguée.",
+        "Non nul sur 0 : limite infinie, signe à étudier de chaque côté.",
+        "f continue en a : la limite en a existe et vaut f(a)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Limite d'un polynôme à l'infini",
+          "back": "Celle de son terme de plus haut degré."
+        },
+        {
+          "front": "Quatre formes indéterminées",
+          "back": "0/0, ∞/∞, ∞ − ∞, 0 × ∞."
+        },
+        {
+          "front": "Quantité conjuguée de √a − b",
+          "back": "√a + b."
+        },
+        {
+          "front": "Continuité en a",
+          "back": "lim f(x) = f(a) quand x tend vers a."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Limite en 3 de x² − 2x ?",
+          "answer": "3",
+          "hint": "Substitue.",
+          "steps": [
+            "9 − 6 = 3."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Limite en +∞ de (x + 7)/(x² + 1) ?",
+          "answer": "0",
+          "hint": "Compare les degrés.",
+          "steps": [
+            "x/x² = 1/x tend vers 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Limite en 5 de (x² − 25)/(x − 5) ?",
+          "answer": "10",
+          "hint": "Factorise.",
+          "steps": [
+            "x + 5 tend vers 10."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Limite de 1/(x − 1)² quand x tend vers 1 ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "−∞",
+              "whyWrong": "Un carré est positif des deux côtés."
+            },
+            {
+              "id": "b",
+              "label": "+∞"
+            },
+            {
+              "id": "c",
+              "label": "Elle dépend du côté",
+              "whyWrong": "(x − 1)² reste positif à gauche comme à droite."
+            }
+          ],
+          "answer": "b",
+          "hint": "Quel est le signe d'un carré ?",
+          "steps": [
+            "Le dénominateur tend vers 0 par valeurs positives."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "f(x) = x + 1 si x ≤ 2, f(x) = ax − 1 si x > 2. Quelle valeur de a rend f continue en 2 ?",
+          "answer": "2",
+          "hint": "Égale les deux valeurs en 2.",
+          "steps": [
+            "À gauche : 3. À droite : 2a − 1.",
+            "2a − 1 = 3 donne a = 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

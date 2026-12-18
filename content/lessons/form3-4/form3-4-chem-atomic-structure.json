@@ -1,0 +1,453 @@
+{
+  "slug": "form3-4-chem-atomic-structure",
+  "locale": "en",
+  "topicCode": "GO.CHEM.ATOMS",
+  "title": "Atomic structure, isotopes and electron configuration",
+  "subject": "CHI",
+  "exams": [
+    "FORM_3",
+    "FORM_4"
+  ],
+  "level": "Form 3",
+  "series": [],
+  "chapter": "Atoms and the periodic table",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Describe the proton, neutron and electron by their charge, mass and position",
+    "Use the atomic number and the mass number to count the particles in an atom",
+    "Write the electron configuration of the first 20 elements and explain isotopes"
+  ],
+  "competences": [
+    "Read the notation ᴬ_Z X and deduce the numbers of protons, neutrons and electrons",
+    "Calculate a relative atomic mass from the abundances of isotopes"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "F34.CHEM.ATO.1"
+  ],
+  "sources": [
+    "form3-4-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "The aluminium of a cooking pot sold in Bamenda, the salt on a plate of grilled fish in Limbe and the oxygen we breathe are all made of **atoms**. An atom is far too small to see, yet chemists know exactly what is inside it.\n\nIn this lesson you open the atom: three kinds of particles, two key numbers, and a simple rule for arranging electrons in shells. This is the foundation of the whole chemistry course."
+    },
+    {
+      "type": "explain",
+      "title": "Inside the atom",
+      "md": "An atom has a tiny, dense **nucleus** at its centre, surrounded by **electrons** moving in **shells** (energy levels).\n\n- **Proton**: in the nucleus, relative charge +1, relative mass 1.\n- **Neutron**: in the nucleus, charge 0, relative mass 1.\n- **Electron**: in the shells, relative charge −1, relative mass about 1/1840 (almost nothing).\n\nAlmost all the mass of an atom is in its nucleus.",
+      "simpler": "Picture the nucleus as a small heavy ball of protons and neutrons, with very light electrons around it.",
+      "more": "An atom is electrically **neutral**: it has as many electrons as protons, so the charges cancel. An atom that loses or gains electrons becomes an **ion**. Sodium loses one electron to form Na⁺; chlorine gains one to form Cl⁻."
+    },
+    {
+      "type": "definition",
+      "term": "Atomic number and mass number",
+      "md": "- The **atomic number Z** is the number of protons in the nucleus. It identifies the element: every atom with Z = 6 is carbon.\n- The **mass number A** is the total number of protons and neutrons.\n- Number of neutrons = A − Z.\n\nNotation: ᴬ_Z X, for example ²³₁₁Na (sodium, Z = 11, A = 23)."
+    },
+    {
+      "type": "example",
+      "title": "Counting the particles in sodium",
+      "statement": "Find the numbers of protons, neutrons and electrons in a neutral atom of ²³₁₁Na.",
+      "steps": [
+        "Protons = Z = 11.",
+        "Neutrons = A − Z = 23 − 11 = 12.",
+        "The atom is neutral, so electrons = protons = 11."
+      ],
+      "result": "11 protons, 12 neutrons and 11 electrons."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Filling electron shells (first 20 elements)",
+      "md": "Electrons fill the shells from the one nearest the nucleus outwards:\n\n- 1st shell: up to **2** electrons;\n- 2nd shell: up to **8** electrons;\n- 3rd shell: up to **8** electrons (for the first 20 elements);\n- the remaining electrons go into the 4th shell.\n\nThe electron configuration is written as numbers separated by commas: sodium (11 electrons) is **2, 8, 1**."
+    },
+    {
+      "type": "lab",
+      "title": "Build an atom",
+      "md": "Choose the number of protons and neutrons of a **neutral** atom. Read its mass number and how its electrons fill the shells.",
+      "params": [
+        {
+          "name": "Z",
+          "label": "Protons (atomic number Z)",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 11
+        },
+        {
+          "name": "N",
+          "label": "Neutrons",
+          "min": 0,
+          "max": 22,
+          "step": 1,
+          "value": 12
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Mass number A",
+          "expr": "Z+N",
+          "digits": 0
+        },
+        {
+          "label": "1st shell electrons",
+          "expr": "(Z+2-abs(Z-2))/2",
+          "digits": 0
+        },
+        {
+          "label": "2nd shell electrons",
+          "expr": "(abs(Z-2)-abs(Z-10)+8)/2",
+          "digits": 0
+        },
+        {
+          "label": "3rd shell electrons",
+          "expr": "(abs(Z-10)-abs(Z-18)+8)/2",
+          "digits": 0
+        },
+        {
+          "label": "4th shell electrons",
+          "expr": "(Z-18+abs(Z-18))/2",
+          "digits": 0
+        }
+      ],
+      "caption": "Changing N gives an isotope: the electron arrangement does not change. Not every combination of Z and N exists in nature."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'><circle cx='120' cy='120' r='22' fill='#d97706' fill-opacity='0.3' stroke='#d97706' stroke-width='2'/><text x='103' y='118' font-size='10' fill='#0f172a'>11 p</text><text x='103' y='131' font-size='10' fill='#0f172a'>12 n</text><circle cx='120' cy='120' r='45' fill='none' stroke='#475569'/><circle cx='120' cy='120' r='75' fill='none' stroke='#475569'/><circle cx='120' cy='120' r='105' fill='none' stroke='#475569'/><circle cx='120' cy='75' r='4' fill='#047857'/><circle cx='120' cy='165' r='4' fill='#047857'/><circle cx='120' cy='45' r='4' fill='#047857'/><circle cx='120' cy='195' r='4' fill='#047857'/><circle cx='45' cy='120' r='4' fill='#047857'/><circle cx='195' cy='120' r='4' fill='#047857'/><circle cx='67' cy='67' r='4' fill='#047857'/><circle cx='173' cy='173' r='4' fill='#047857'/><circle cx='173' cy='67' r='4' fill='#047857'/><circle cx='67' cy='173' r='4' fill='#047857'/><circle cx='225' cy='120' r='4' fill='#b91c1c'/></svg>",
+      "alt": "Shell diagram of a sodium atom: a nucleus with 11 protons and 12 neutrons, 2 electrons on the first shell, 8 on the second and 1 (in red) on the third.",
+      "caption": "Sodium: 2, 8, 1. The single outer electron explains why sodium easily forms Na⁺."
+    },
+    {
+      "type": "explain",
+      "title": "Why the outer shell matters",
+      "md": "The electrons in the **outermost shell** decide how an element reacts. Elements with the same number of outer electrons behave in similar ways and are placed in the same **group** of the periodic table. The number of occupied shells gives the **period**.\n\nExamples:\n\n- Lithium (3): 2, 1 → group 1, period 2.\n- Sodium (11): 2, 8, 1 → group 1, period 3.\n- Chlorine (17): 2, 8, 7 → group 7, period 3.\n- Calcium (20): 2, 8, 8, 2 → group 2, period 4.",
+      "simpler": "Last number of the configuration = group; how many numbers there are = period."
+    },
+    {
+      "type": "definition",
+      "term": "Isotopes",
+      "md": "**Isotopes** are atoms of the same element with the **same number of protons** but **different numbers of neutrons**, so different mass numbers. They have the same chemical properties because they have the same electron configuration.\n\nExamples: carbon-12 (6 p, 6 n) and carbon-14 (6 p, 8 n); chlorine-35 and chlorine-37."
+    },
+    {
+      "type": "formula",
+      "label": "Relative atomic mass (RAM) from isotopes",
+      "expr": "RAM = (A₁ × %₁ + A₂ × %₂) / 100",
+      "md": "The RAM is the average mass of the atoms of an element, weighted by the abundance of each isotope."
+    },
+    {
+      "type": "example",
+      "title": "Relative atomic mass of chlorine",
+      "statement": "Natural chlorine contains 75 % of chlorine-35 and 25 % of chlorine-37. Calculate its relative atomic mass.",
+      "steps": [
+        "RAM = (35 × 75 + 37 × 25) / 100.",
+        "35 × 75 = 2 625 and 37 × 25 = 925.",
+        "RAM = 3 550 / 100 = 35.5."
+      ],
+      "result": "The relative atomic mass of chlorine is 35.5. It is not a whole number because it is an average.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which particle carries a negative charge?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Proton",
+            "whyWrong": "The proton is positive (+1)."
+          },
+          {
+            "id": "b",
+            "label": "Neutron",
+            "whyWrong": "The neutron has no charge."
+          },
+          {
+            "id": "c",
+            "label": "Electron"
+          }
+        ],
+        "answer": "c",
+        "hint": "It is found in the shells, not in the nucleus.",
+        "steps": [
+          "The electron has a relative charge of −1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: isotopes of an element have the same number of neutrons.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "What is different between carbon-12 and carbon-14?",
+        "steps": [
+          "Isotopes have the same number of protons but different numbers of neutrons.",
+          "The statement is false."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "An aluminium atom has Z = 13 and A = 27. How many neutrons does it contain?",
+        "answer": "14",
+        "hint": "Neutrons = A − Z.",
+        "steps": [
+          "27 − 13 = 14 neutrons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Magnesium (Z = 12) has the configuration 2, 8, [1]. Sulphur (Z = 16) has the configuration 2, 8, [2].",
+        "answer": "[\"2\",\"6\"]",
+        "data": {
+          "blanks": [
+            {
+              "accept": [
+                "2"
+              ],
+              "numeric": true
+            },
+            {
+              "accept": [
+                "6"
+              ],
+              "numeric": true
+            }
+          ]
+        },
+        "hint": "Fill 2, then 8, then put the rest in the third shell.",
+        "steps": [
+          "Magnesium: 12 − 2 − 8 = 2, so 2, 8, 2.",
+          "Sulphur: 16 − 2 − 8 = 6, so 2, 8, 6."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "The mass number of ²³₁₁Na is the number of neutrons, so sodium has 23 neutrons.",
+      "why": "The mass number counts protons and neutrons together. The protons must be subtracted.",
+      "right": "Neutrons = 23 − 11 = 12."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Potassium (19 electrons) is 2, 8, 9.",
+      "why": "For the first 20 elements the third shell holds at most 8 electrons before the fourth shell starts filling.",
+      "right": "Potassium is 2, 8, 8, 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "An element has two isotopes: mass number 63 (70 %) and mass number 65 (30 %). Calculate its relative atomic mass.",
+        "answer": "63.6",
+        "tolerance": 0.001,
+        "hint": "RAM = (A₁ × %₁ + A₂ × %₂) / 100.",
+        "steps": [
+          "63 × 70 = 4 410 and 65 × 30 = 1 950.",
+          "RAM = (4 410 + 1 950) / 100 = 6 360 / 100 = 63.6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each particle with its relative charge.",
+        "data": {
+          "left": [
+            {
+              "id": "1",
+              "label": "Proton"
+            },
+            {
+              "id": "2",
+              "label": "Neutron"
+            },
+            {
+              "id": "3",
+              "label": "Electron"
+            }
+          ],
+          "right": [
+            {
+              "id": "a",
+              "label": "0"
+            },
+            {
+              "id": "b",
+              "label": "−1"
+            },
+            {
+              "id": "c",
+              "label": "+1"
+            }
+          ]
+        },
+        "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+        "hint": "Neutron: neutral.",
+        "steps": [
+          "Proton: +1.",
+          "Neutron: 0.",
+          "Electron: −1."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Nucleus: protons (+1, mass 1) and neutrons (0, mass 1); electrons (−1, mass ≈ 1/1840) are in shells.",
+        "Atomic number Z = protons; mass number A = protons + neutrons; neutrons = A − Z.",
+        "In a neutral atom, electrons = protons.",
+        "Shells fill as 2, 8, 8, then the 4th shell (first 20 elements).",
+        "Isotopes: same Z, different numbers of neutrons; RAM is the weighted average of their mass numbers."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Atomic number Z",
+          "back": "Number of protons in the nucleus"
+        },
+        {
+          "front": "Mass number A",
+          "back": "Number of protons + neutrons"
+        },
+        {
+          "front": "Number of neutrons",
+          "back": "A − Z"
+        },
+        {
+          "front": "Maximum electrons in the 1st and 2nd shells",
+          "back": "2 and 8"
+        },
+        {
+          "front": "Isotopes",
+          "back": "Atoms of the same element with different numbers of neutrons"
+        },
+        {
+          "front": "Electron configuration of chlorine (Z = 17)",
+          "back": "2, 8, 7"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "How many electrons are there in a neutral atom of potassium (Z = 19)?",
+          "answer": "19",
+          "hint": "Neutral atom: electrons = protons.",
+          "steps": [
+            "Z = 19 protons, so 19 electrons."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "What is the electron configuration of an atom with 11 electrons?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2, 9",
+              "whyWrong": "The second shell holds at most 8 electrons."
+            },
+            {
+              "id": "b",
+              "label": "2, 8, 1"
+            },
+            {
+              "id": "c",
+              "label": "8, 2, 1",
+              "whyWrong": "The first shell holds only 2 electrons and fills first."
+            }
+          ],
+          "answer": "b",
+          "hint": "2 first, then 8, then the rest.",
+          "steps": [
+            "11 = 2 + 8 + 1.",
+            "Configuration: 2, 8, 1."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "How many protons are there in an atom of carbon-14 (Z = 6)?",
+          "answer": "6",
+          "hint": "The mass number does not change the number of protons.",
+          "steps": [
+            "All carbon atoms have Z = 6, so 6 protons.",
+            "Carbon-14 differs only by its 8 neutrons."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "How many neutrons are there in ⁴⁰₂₀Ca?",
+          "answer": "20",
+          "hint": "A − Z.",
+          "steps": [
+            "40 − 20 = 20 neutrons."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Element X has two isotopes, ¹⁰X and ¹¹X. Its relative atomic mass is 10.8. What is the percentage of ¹¹X?",
+          "answer": "80",
+          "hint": "Call x the percentage of ¹¹X; the other isotope makes up (100 − x) %.",
+          "steps": [
+            "10.8 = [10(100 − x) + 11x] / 100.",
+            "1 080 = 1 000 − 10x + 11x = 1 000 + x.",
+            "x = 80 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

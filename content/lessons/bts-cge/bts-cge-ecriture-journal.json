@@ -1,0 +1,455 @@
+{
+  "slug": "bts-cge-ecriture-journal",
+  "locale": "fr",
+  "topicCode": "BTS.COMPTA_SYSCOHADA",
+  "title": "Enregistrer une opération au journal (SYSCOHADA)",
+  "subject": "Comptabilité",
+  "exams": [
+    "BTS_CGE",
+    "BTS_BQF"
+  ],
+  "level": "BTS CGE",
+  "series": [
+    "CGE"
+  ],
+  "chapter": "Comptabilité générale SYSCOHADA",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Identifier les comptes OHADA d'une opération",
+    "Respecter la partie double",
+    "Passer une écriture d'achat et de vente"
+  ],
+  "competences": [
+    "Enregistrer les opérations courantes au journal",
+    "Vérifier l'équilibre débit = crédit"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BTS.CGE.COMPTA.1",
+    "BTS.CGE.COMPTA.2"
+  ],
+  "sources": [
+    "bts-minesup-offre-formation",
+    "bts-ohada-syscohada-audcif"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une quincaillerie de Douala achète des marchandises et les revend. Chaque opération doit être **enregistrée au journal** selon le plan comptable **OHADA (SYSCOHADA révisé)**. Savoir passer une écriture, c'est la base du métier de comptable — et le cœur de l'épreuve professionnelle du BTS CGE."
+    },
+    {
+      "type": "definition",
+      "term": "Partie double",
+      "md": "Toute opération s'enregistre sur au moins deux comptes : un **débit** et un **crédit** de même montant total. Le journal est toujours équilibré : total débit = total crédit."
+    },
+    {
+      "type": "explain",
+      "title": "Les classes de comptes OHADA",
+      "md": "Le plan comptable range les comptes en 8 classes. Les plus utilisées au quotidien : **classe 4** (tiers : clients 411, fournisseurs 401), **classe 5** (trésorerie : banque 521, caisse 571), **classe 6** (charges : achats 601), **classe 7** (produits : ventes 701).",
+      "simpler": "Chaque chose a un numéro : le fournisseur c'est 401, la caisse 571, les achats 601, les ventes 701."
+    },
+    {
+      "type": "explain",
+      "title": "Débit ou crédit ?",
+      "md": "Un compte d'**actif** ou de **charge** augmente au **débit**. Un compte de **passif** ou de **produit** augmente au **crédit**. Acheter des marchandises : on débite 601 (charge) ; si on paie plus tard, on crédite 401 (dette fournisseur).",
+      "more": "Astuce : « ce qui rentre / ce que je consomme » au débit des comptes de charges ; « ce que je dois » au crédit des comptes de tiers passif."
+    },
+    {
+      "type": "method",
+      "title": "Passer une écriture",
+      "steps": [
+        "Identifier les comptes concernés et leur numéro.",
+        "Dire lesquels augmentent (débit) et lesquels augmentent (crédit).",
+        "Écrire les montants : débit à gauche, crédit à droite.",
+        "Vérifier : total débit = total crédit."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Achat de marchandises à crédit",
+      "statement": "Achat de marchandises pour 300 000 FCFA, à payer plus tard au fournisseur.",
+      "steps": [
+        "Charge d'achat → débit 601 Achats de marchandises : 300 000.",
+        "Dette envers le fournisseur → crédit 401 Fournisseurs : 300 000.",
+        "Débit = crédit = 300 000."
+      ],
+      "result": "601 débité 300 000 / 401 crédité 300 000."
+    },
+    {
+      "type": "example",
+      "title": "Vente au comptant en caisse",
+      "statement": "Vente de marchandises 180 000 FCFA, encaissées en espèces.",
+      "steps": [
+        "Entrée d'argent → débit 571 Caisse : 180 000.",
+        "Produit de la vente → crédit 701 Ventes de marchandises : 180 000."
+      ],
+      "result": "571 débité 180 000 / 701 crédité 180 000."
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "cge-a1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le compte fournisseurs (dette) porte le numéro :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "401"
+          },
+          {
+            "id": "b",
+            "label": "411",
+            "whyWrong": "411, c'est les clients."
+          },
+          {
+            "id": "c",
+            "label": "601",
+            "whyWrong": "601, ce sont les achats."
+          }
+        ],
+        "answer": "a",
+        "hint": "Classe 4, fournisseurs.",
+        "steps": [
+          "Fournisseurs = 401.",
+          "Clients = 411."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "cge-a2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque compte à son numéro OHADA.",
+        "answer": "{\"cli\":\"411\",\"cai\":\"571\",\"ven\":\"701\"}",
+        "data": {
+          "left": [
+            {
+              "id": "cli",
+              "label": "Clients"
+            },
+            {
+              "id": "cai",
+              "label": "Caisse"
+            },
+            {
+              "id": "ven",
+              "label": "Ventes de marchandises"
+            }
+          ],
+          "right": [
+            {
+              "id": "411",
+              "label": "411"
+            },
+            {
+              "id": "571",
+              "label": "571"
+            },
+            {
+              "id": "701",
+              "label": "701"
+            }
+          ]
+        },
+        "hint": "Classe 4 tiers, 5 trésorerie, 7 produits.",
+        "steps": [
+          "Clients 411.",
+          "Caisse 571, Ventes 701."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "cge-p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Achat de marchandises 450 000 FCFA à crédit. Montant porté au crédit du compte 401 (FCFA) ?",
+        "answer": "450000",
+        "tolerance": 0.001,
+        "hint": "Partie double.",
+        "steps": [
+          "Débit 601 = 450000.",
+          "Crédit 401 = 450000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "cge-p2",
+        "kind": "ORDER",
+        "difficulty": 3,
+        "prompt": "Remets les étapes d'une écriture dans l'ordre.",
+        "answer": "id,dc,mt,vf",
+        "data": {
+          "items": [
+            {
+              "id": "id",
+              "label": "Identifier les comptes"
+            },
+            {
+              "id": "dc",
+              "label": "Choisir débit / crédit"
+            },
+            {
+              "id": "mt",
+              "label": "Inscrire les montants"
+            },
+            {
+              "id": "vf",
+              "label": "Vérifier l'équilibre"
+            }
+          ]
+        },
+        "hint": "On finit par la vérification.",
+        "steps": [
+          "D'abord les comptes.",
+          "On vérifie en dernier."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "cge-p3",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "Vente encaissée en banque : quel compte est débité ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "521 Banque"
+          },
+          {
+            "id": "b",
+            "label": "701 Ventes",
+            "whyWrong": "701 est crédité (produit)."
+          }
+        ],
+        "answer": "a",
+        "hint": "L'argent entre en banque.",
+        "steps": [
+          "Entrée d'argent → débit 521.",
+          "Le produit 701 est au crédit."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "cge-c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans toute écriture :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "total débit = total crédit"
+          },
+          {
+            "id": "b",
+            "label": "le débit est toujours plus grand",
+            "whyWrong": "Non : ils sont égaux."
+          }
+        ],
+        "answer": "a",
+        "hint": "Partie double.",
+        "steps": [
+          "L'écriture est équilibrée.",
+          "Débit = crédit."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "cge-c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Achat 300 000 au débit de 601. Combien au crédit de 401 (FCFA) ?",
+        "answer": "300000",
+        "tolerance": 0.001,
+        "hint": "Équilibre.",
+        "steps": [
+          "Débit = crédit.",
+          "300000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Débiter le compte 701 Ventes lors d'une vente.",
+      "why": "701 est un compte de produit : il augmente au CRÉDIT. Le débiter reviendrait à enregistrer une diminution des ventes, ce qui fausse le résultat.",
+      "right": "Créditer 701 (produit) et débiter le compte d'encaissement (571 caisse ou 521 banque)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Partie double : total débit = total crédit.",
+        "Actif/charge augmentent au débit ; passif/produit au crédit.",
+        "Comptes clés : 401 fournisseurs, 411 clients, 521 banque, 571 caisse, 601 achats, 701 ventes.",
+        "Toujours vérifier l'équilibre de l'écriture."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Compte fournisseurs",
+          "back": "401 (classe 4, passif, augmente au crédit)."
+        },
+        {
+          "front": "Compte caisse",
+          "back": "571 (trésorerie, actif, augmente au débit)."
+        },
+        {
+          "front": "Achats de marchandises",
+          "back": "601 (charge, augmente au débit)."
+        },
+        {
+          "front": "Ventes de marchandises",
+          "back": "701 (produit, augmente au crédit)."
+        },
+        {
+          "front": "Règle d'or du journal",
+          "back": "Total débit = total crédit."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "cge-q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Numéro du compte Achats de marchandises :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "601"
+            },
+            {
+              "id": "b",
+              "label": "701",
+              "whyWrong": "701 = ventes."
+            }
+          ],
+          "answer": "a",
+          "hint": "Classe 6 charges.",
+          "steps": [
+            "Achats 601.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "cge-q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un produit augmente au :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "crédit"
+            },
+            {
+              "id": "b",
+              "label": "débit",
+              "whyWrong": "Les produits augmentent au crédit."
+            }
+          ],
+          "answer": "a",
+          "hint": "Produit = crédit.",
+          "steps": [
+            "701 au crédit.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "cge-q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Vente comptant 120 000 en caisse : montant débité au 571 (FCFA) ?",
+          "answer": "120000",
+          "tolerance": 0.001,
+          "hint": "Caisse débitée.",
+          "steps": [
+            "Débit 571 = 120000.",
+            "Crédit 701 = 120000."
+          ]
+        },
+        {
+          "id": "cge-q4",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe compte et numéro.",
+          "answer": "{\"f\":\"401\",\"b\":\"521\"}",
+          "data": {
+            "left": [
+              {
+                "id": "f",
+                "label": "Fournisseurs"
+              },
+              {
+                "id": "b",
+                "label": "Banque"
+              }
+            ],
+            "right": [
+              {
+                "id": "401",
+                "label": "401"
+              },
+              {
+                "id": "521",
+                "label": "521"
+              }
+            ]
+          },
+          "hint": "Classes 4 et 5.",
+          "steps": [
+            "Fournisseurs 401.",
+            "Banque 521."
+          ]
+        },
+        {
+          "id": "cge-q5",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Ordre d'une écriture :",
+          "answer": "i,v",
+          "data": {
+            "items": [
+              {
+                "id": "i",
+                "label": "Identifier comptes"
+              },
+              {
+                "id": "v",
+                "label": "Vérifier équilibre"
+              }
+            ]
+          },
+          "hint": "Vérifier en dernier.",
+          "steps": [
+            "Comptes d'abord.",
+            "Vérification ensuite."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "slug": "concours-sci-optique-oeil",
+  "locale": "fr",
+  "topicCode": "CS.PHY.OPTIQUE_OEIL",
+  "title": "Optique géométrique et œil : lentilles, vergence et défauts de vision",
+  "subject": "PHY",
+  "exams": [
+    "FMSB",
+    "ENSP",
+    "ENS_SCIENCES",
+    "IUT"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Optique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Appliquer la relation de conjugaison et le grandissement",
+    "Calculer une vergence",
+    "Corriger la myopie et l'hypermétropie"
+  ],
+  "competences": [
+    "Résoudre un exercice d'optique et d'œil de concours de médecine"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.PHY.OPTIQUE"
+  ],
+  "sources": [
+    "concours-sci-kamerpower-enspy",
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'œil est une lentille convergente qui forme l'image sur la rétine. Quand l'image se forme devant ou derrière la rétine, la vision est floue : il faut corriger avec des lunettes. Tout le chapitre repose sur la **relation de conjugaison**."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Lentille mince",
+      "md": "- Relation de conjugaison (valeurs algébriques) : **1/OA' − 1/OA = 1/f'**.\n- Grandissement : **γ = OA'/OA**. γ < 0 : image renversée.\n- Vergence : **C = 1/f'** en dioptries (δ), f' en mètres. Convergente : C > 0 ; divergente : C < 0."
+    },
+    {
+      "type": "formula",
+      "label": "Lentilles accolées",
+      "expr": "C = C₁ + C₂",
+      "md": "Deux lentilles minces en contact ont une vergence égale à la somme des vergences."
+    },
+    {
+      "type": "explain",
+      "title": "L'œil réduit",
+      "md": "L'œil se comporte comme une lentille convergente de vergence variable (accommodation) qui forme l'image sur la rétine. Le **punctum remotum (PR)** est le point le plus lointain vu nettement sans accommoder ; le **punctum proximum (PP)** est le plus proche. Un œil normal a son PR à l'infini et son PP vers 25 cm.",
+      "simpler": "L'œil change sa vergence pour voir net de près."
+    },
+    {
+      "type": "explain",
+      "title": "Les défauts de vision",
+      "md": "- **Myopie** : l'œil est trop convergent, le PR est à distance finie ; on corrige par un verre **divergent** qui donne d'un objet à l'infini une image au PR.\n- **Hypermétropie** : l'œil n'est pas assez convergent ; on corrige par un verre **convergent**.\n- **Presbytie** : le PP s'éloigne avec l'âge ; on corrige par un verre convergent pour voir de près.",
+      "more": "Vergence du verre correcteur d'un myope : C = −1/PR (en m, lentille collée à l'œil)."
+    },
+    {
+      "type": "method",
+      "title": "Image donnée par une lentille",
+      "steps": [
+        "Choisir un sens positif (celui de la lumière).",
+        "Écrire OA (négatif pour un objet réel) et f'.",
+        "1/OA' = 1/f' + 1/OA.",
+        "Calculer OA' puis γ = OA'/OA."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Vergence",
+      "statement": "f' = 25 cm.",
+      "steps": [
+        "f' = 0,25 m ; C = 1/0,25."
+      ],
+      "result": "C = 4 δ."
+    },
+    {
+      "type": "example",
+      "title": "Image d'un objet",
+      "statement": "Objet à 30 cm devant une lentille de f' = 20 cm.",
+      "steps": [
+        "OA = −0,30 m ; 1/OA' = 1/0,20 − 1/0,30 = 5 − 3,33 = 1,67.",
+        "OA' = 0,60 m ; γ = 0,60/(−0,30) = −2."
+      ],
+      "result": "Image réelle à 60 cm, renversée, grandissement −2."
+    },
+    {
+      "type": "example",
+      "title": "Correction de la myopie",
+      "statement": "Un myope a son PR à 50 cm.",
+      "steps": [
+        "Verre divergent collé à l'œil.",
+        "C = −1/0,5 = −2 δ."
+      ],
+      "result": "C = −2 δ."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "On corrige la myopie avec un verre :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "divergent"
+          },
+          {
+            "id": "b",
+            "label": "convergent",
+            "whyWrong": "Un verre convergent augmenterait encore la convergence de l'œil."
+          }
+        ],
+        "answer": "a",
+        "hint": "Œil trop convergent.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Vergence (δ) d'une lentille de f' = 50 cm :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "1/0,5.",
+        "steps": [
+          "2 δ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Deux lentilles accolées de vergences 3 δ et 2 δ. Vergence totale (δ) :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "5 δ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "OA = −30 cm, f' = 20 cm. Position OA' (cm) :",
+        "answer": "60",
+        "tolerance": 0,
+        "hint": "1/OA' = 1/20 − 1/30.",
+        "steps": [
+          "OA' = 60 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Grandissement dans la même situation (OA = −30 cm, OA' = 60 cm) :",
+        "answer": "-2",
+        "tolerance": 0,
+        "hint": "OA'/OA.",
+        "steps": [
+          "60/(−30) = −2."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Myope de PR = 40 cm. Vergence du verre correcteur (δ) :",
+        "answer": "-2.5",
+        "tolerance": 0.01,
+        "hint": "−1/0,4.",
+        "steps": [
+          "−2,5 δ."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Objet de 3 cm de haut, grandissement −2. Hauteur de l'image (cm, valeur algébrique) :",
+        "answer": "-6",
+        "tolerance": 0,
+        "hint": "A'B' = γ × AB.",
+        "steps": [
+          "−6 cm : image renversée de 6 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le signe de OA pour un objet réel.",
+      "why": "Dans la relation de conjugaison algébrique, un objet réel placé avant la lentille a OA < 0. Un oubli de signe donne une position fausse.",
+      "right": "Écrire OA = −30 cm, pas +30 cm."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment on corrige la myopie.",
+      "model": "Le myope a un œil trop convergent : l'image d'un objet lointain se forme devant la rétine. On place un verre divergent qui diminue la convergence totale. Un verre de vergence −1/PR donne d'un objet à l'infini une image au punctum remotum, que l'œil voit nettement.",
+      "checklist": [
+        "Dis que l'œil est trop convergent",
+        "Cite le verre divergent",
+        "Donne C = −1/PR"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Lunettes d'un myope",
+      "situation": "Un élève myope ne voit pas net au-delà de 80 cm.",
+      "tasks": [
+        {
+          "prompt": "Où se trouve son punctum remotum ?",
+          "points": 1,
+          "hint": "Distance maximale.",
+          "answer": "À 80 cm."
+        },
+        {
+          "prompt": "Quel type de verre doit-il porter ?",
+          "points": 2,
+          "hint": "Myopie.",
+          "answer": "Divergent."
+        },
+        {
+          "prompt": "Quelle vergence ? (verre collé à l'œil)",
+          "points": 3,
+          "hint": "−1/PR.",
+          "answer": "−1/0,8 = −1,25 δ."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "1/OA' − 1/OA = 1/f'.",
+        "γ = OA'/OA ; γ < 0 : image renversée.",
+        "C = 1/f' en dioptries.",
+        "Myopie : verre divergent, C = −1/PR.",
+        "Hypermétropie, presbytie : verre convergent."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vergence",
+          "back": "C = 1/f' (δ)."
+        },
+        {
+          "front": "Grandissement",
+          "back": "γ = OA'/OA."
+        },
+        {
+          "front": "Myopie",
+          "back": "Verre divergent."
+        },
+        {
+          "front": "Hypermétropie",
+          "back": "Verre convergent."
+        },
+        {
+          "front": "Lentilles accolées",
+          "back": "C = C₁ + C₂."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Vergence (δ) de f' = 20 cm :",
+          "answer": "5",
+          "tolerance": 0,
+          "hint": "1/0,2.",
+          "steps": [
+            "5 δ."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une lentille de vergence négative est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "divergente"
+            },
+            {
+              "id": "b",
+              "label": "convergente",
+              "whyWrong": "C > 0 pour une lentille convergente."
+            }
+          ],
+          "answer": "a",
+          "hint": "Signe de C.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f' (cm) d'une lentille de 4 δ :",
+          "answer": "25",
+          "tolerance": 0,
+          "hint": "1/4 m.",
+          "steps": [
+            "25 cm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Myope de PR = 25 cm. Vergence correctrice (δ) :",
+          "answer": "-4",
+          "tolerance": 0,
+          "hint": "−1/0,25.",
+          "steps": [
+            "−4 δ."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "OA = −40 cm, f' = 20 cm. OA' (cm) :",
+          "answer": "40",
+          "tolerance": 0,
+          "hint": "1/OA' = 1/20 − 1/40 = 1/40.",
+          "steps": [
+            "40 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

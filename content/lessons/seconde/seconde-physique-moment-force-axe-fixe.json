@@ -1,0 +1,379 @@
+{
+  "slug": "seconde-physique-moment-force-axe-fixe",
+  "locale": "fr",
+  "topicCode": "PF.PHY.MOMENT",
+  "title": "Moment d'une force et équilibre autour d'un axe fixe",
+  "subject": "PHY",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Mouvements et interactions mécaniques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Calculer le moment d'une force par rapport à un axe",
+    "Appliquer le théorème des moments",
+    "Reconnaître un couple de forces"
+  ],
+  "competences": [
+    "Prévoir la condition d'équilibre d'un levier ou d'une barre"
+  ],
+  "prerequisites": [
+    "FX.PHY.FORCES"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.PHY.2.MOUVEMENT"
+  ],
+  "sources": [
+    "bac-pc-minesec-physique-2nde-c",
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un chantier de Kribi, un maçon soulève un gros bloc avec une barre de fer posée sur une pierre. Avec une barre plus longue, il force moins. L'effet de rotation d'une force dépend de son intensité **et** de la distance à l'axe."
+    },
+    {
+      "type": "definition",
+      "term": "Moment d'une force",
+      "md": "Le **moment** d'une force par rapport à un axe mesure sa capacité à faire tourner un solide autour de cet axe. Il s'étudie ici pour une force située dans un plan perpendiculaire à l'axe."
+    },
+    {
+      "type": "formula",
+      "label": "Moment",
+      "expr": "M = F × d",
+      "md": "F en newtons ; d en mètres : distance entre l'axe et la **droite d'action** de la force (bras de levier) ; M en N·m."
+    },
+    {
+      "type": "explain",
+      "title": "Le bras de levier",
+      "md": "d se mesure **perpendiculairement** à la droite d'action, et non jusqu'au point d'application.\n\nSi la force fait un angle α avec la barre et s'applique à la distance L de l'axe : d = L sin α.\n\nUne force dont la droite d'action **coupe l'axe** ou lui est **parallèle** n'a pas d'effet de rotation : moment nul.",
+      "simpler": "Pousse une porte près des gonds : c'est dur. Pousse près de la poignée : c'est facile."
+    },
+    {
+      "type": "explain",
+      "title": "Le signe du moment",
+      "md": "On choisit un **sens positif** de rotation. Le moment est positif si la force tend à faire tourner dans ce sens, négatif sinon. On additionne ensuite les moments avec leur signe."
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Théorème des moments",
+      "md": "Un solide mobile autour d'un axe fixe est en équilibre si la **somme algébrique des moments** de toutes les forces par rapport à cet axe est nulle : **ΣM = 0**."
+    },
+    {
+      "type": "example",
+      "title": "La balançoire",
+      "statement": "Une planche pivote en son milieu. Un enfant de poids 300 N est assis à 2,0 m de l'axe. À quelle distance, de l'autre côté, doit s'asseoir un adulte de poids 600 N pour l'équilibre ?",
+      "steps": [
+        "Le poids de la planche et la réaction passent par l'axe : moments nuls.",
+        "Moment de l'enfant : 300 × 2,0 = 600 N·m.",
+        "Équilibre : 600 × d = 600.",
+        "d = 1,0 m."
+      ],
+      "result": "L'adulte s'assied à 1,0 m de l'axe."
+    },
+    {
+      "type": "example",
+      "title": "Force inclinée",
+      "statement": "On exerce 50 N à l'extrémité d'une clé de 0,30 m, en faisant 30° avec le manche. Calcule le moment.",
+      "steps": [
+        "Bras de levier : d = 0,30 × sin 30° = 0,15 m.",
+        "M = 50 × 0,15 = 7,5 N·m."
+      ],
+      "result": "Le moment vaut 7,5 N·m."
+    },
+    {
+      "type": "definition",
+      "term": "Couple de forces",
+      "md": "Un **couple** est un ensemble de deux forces parallèles, de sens opposés, de même intensité F, sur des droites d'action distantes de d. Son moment vaut **C = F × d**, quel que soit l'axe perpendiculaire à leur plan. Exemple : les deux mains sur un volant."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un problème d'équilibre avec axe",
+      "steps": [
+        "Isoler le solide et repérer l'axe.",
+        "Faire le bilan des forces.",
+        "Choisir un sens positif et calculer chaque moment.",
+        "Écrire ΣM = 0 et résoudre.",
+        "Pour la réaction de l'axe, utiliser en plus la somme vectorielle des forces nulle."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité du moment d'une force ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "N/m",
+            "whyWrong": "On multiplie la force par une distance, on ne divise pas."
+          },
+          {
+            "id": "b",
+            "label": "N·m"
+          },
+          {
+            "id": "c",
+            "label": "N",
+            "whyWrong": "C'est l'unité de la force seule."
+          }
+        ],
+        "answer": "b",
+        "hint": "M = F × d.",
+        "steps": [
+          "Newton multiplié par mètre."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : une force dont la droite d'action passe par l'axe peut faire tourner le solide.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Que vaut alors le bras de levier ?",
+        "steps": [
+          "d = 0, donc M = 0."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Force de 40 N, bras de levier 0,5 m. Moment en N·m ?",
+        "answer": "20",
+        "hint": "M = F d.",
+        "steps": [
+          "40 × 0,5 = 20 N·m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Il faut 36 N·m pour desserrer un écrou. Quelle force appliquer perpendiculairement au bout d'une clé de 0,24 m, en N ?",
+        "answer": "150",
+        "hint": "F = M/d.",
+        "steps": [
+          "36/0,24 = 150 N."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prendre pour d la distance entre l'axe et le point d'application, même si la force est inclinée.",
+      "why": "Le bras de levier est la distance à la droite d'action.",
+      "right": "d = L sin α, où α est l'angle entre la force et la barre."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le poids de la barre quand l'axe n'est pas en son milieu.",
+      "why": "Le poids s'applique au centre de gravité et a alors un moment non nul.",
+      "right": "Ajouter le moment du poids de la barre dans ΣM."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Levier : un bloc de 900 N est à 0,20 m du point d'appui. On pousse à 1,2 m de l'appui, perpendiculairement. Force nécessaire en N ?",
+        "answer": "150",
+        "hint": "Égale les moments.",
+        "steps": [
+          "900 × 0,20 = 180 N·m.",
+          "F = 180/1,2 = 150 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une barre homogène de 100 N et 2,0 m pivote autour d'une extrémité. Elle est maintenue horizontale par une force verticale à l'autre extrémité. Valeur de cette force en N ?",
+        "answer": "50",
+        "hint": "Le poids s'applique au milieu.",
+        "steps": [
+          "100 × 1,0 = F × 2,0.",
+          "F = 50 N."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi la poignée d'une porte est placée loin des gonds.",
+      "model": "L'effet de rotation d'une force est son moment M = F × d, où d est la distance entre l'axe et la droite d'action. Loin des gonds, d est grand : pour obtenir le même moment, il suffit d'une petite force.",
+      "checklist": [
+        "J'ai parlé du moment",
+        "J'ai écrit M = F × d",
+        "J'ai conclu qu'une plus petite force suffit"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "La barrière du péage",
+      "situation": "Une barrière homogène de 3,0 m et 12 kg pivote autour d'un axe situé à 0,5 m d'une extrémité. On veut l'équilibrer, à l'horizontale, par un contrepoids fixé à cette extrémité. g = 10 N/kg.",
+      "tasks": [
+        {
+          "prompt": "Où s'applique le poids de la barrière et à quelle distance de l'axe ?",
+          "points": 1,
+          "answer": "Au milieu, à 1,5 m de l'extrémité, donc à **1,0 m** de l'axe."
+        },
+        {
+          "prompt": "Calcule le moment du poids de la barrière.",
+          "points": 2,
+          "answer": "P = 120 N ; M = 120 × 1,0 = **120 N·m**."
+        },
+        {
+          "prompt": "Quelle masse doit avoir le contrepoids ?",
+          "points": 2,
+          "hint": "Applique le théorème des moments.",
+          "answer": "F × 0,5 = 120 donc F = 240 N, soit une masse de **24 kg**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "M = F × d, en N·m.",
+        "d : distance de l'axe à la droite d'action.",
+        "Droite d'action coupant l'axe ou parallèle à l'axe : moment nul.",
+        "Équilibre autour d'un axe fixe : ΣM = 0.",
+        "Couple : C = F × d, d distance entre les deux droites d'action."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Bras de levier",
+          "back": "Distance de l'axe à la droite d'action."
+        },
+        {
+          "front": "Théorème des moments",
+          "back": "À l'équilibre, ΣM = 0."
+        },
+        {
+          "front": "Force inclinée d'un angle α",
+          "back": "d = L sin α."
+        },
+        {
+          "front": "Couple de forces",
+          "back": "Deux forces opposées parallèles ; C = F d."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "F = 10 N, d = 3 m. Moment en N·m ?",
+          "answer": "30",
+          "hint": "Produit.",
+          "steps": [
+            "30 N·m."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Pour forcer moins avec un levier, il faut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Allonger le bras de levier"
+            },
+            {
+              "id": "b",
+              "label": "Pousser plus près de l'appui",
+              "whyWrong": "Le bras de levier diminuerait : il faudrait plus de force."
+            },
+            {
+              "id": "c",
+              "label": "Pousser le long de la barre",
+              "whyWrong": "Le moment serait nul."
+            }
+          ],
+          "answer": "a",
+          "hint": "M = F d est fixé par la charge.",
+          "steps": [
+            "Plus d grand, plus F petite."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Les deux mains exercent chacune 20 N sur un volant de diamètre 0,40 m (couple). Moment du couple en N·m ?",
+          "answer": "8",
+          "hint": "C = F × distance entre les mains.",
+          "steps": [
+            "20 × 0,40 = 8 N·m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Balançoire : 250 N à 1,6 m d'un côté. À quelle distance placer 400 N de l'autre côté, en m ?",
+          "answer": "1",
+          "hint": "Égale les moments.",
+          "steps": [
+            "400 N·m = 400 × d, d = 1 m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Force de 80 N à 0,50 m de l'axe, faisant 30° avec la barre. Moment en N·m ?",
+          "answer": "20",
+          "hint": "d = L sin α.",
+          "steps": [
+            "d = 0,25 m, M = 20 N·m."
+          ]
+        }
+      ]
+    }
+  ]
+}

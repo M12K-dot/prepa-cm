@@ -1,0 +1,381 @@
+{
+  "slug": "concours-sci-cellule-organites-membrane",
+  "locale": "fr",
+  "topicCode": "CS.SVT.CELLULE",
+  "title": "La cellule : organites, membrane plasmique et échanges",
+  "subject": "SVT",
+  "exams": [
+    "FMSB",
+    "FASA",
+    "ENS_SCIENCES",
+    "ENSAI",
+    "COLTECH"
+  ],
+  "level": "Post-BAC (concours)",
+  "series": [
+    "C",
+    "D"
+  ],
+  "chapter": "Biologie cellulaire",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Distinguer cellule procaryote et eucaryote",
+    "Associer chaque organite à sa fonction",
+    "Décrire la membrane plasmique et les transports"
+  ],
+  "competences": [
+    "Répondre aux QCM de biologie cellulaire de médecine"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "CONC-SCI.SVT.CELLULE"
+  ],
+  "sources": [
+    "concours-sci-minesup-fmsb-2021",
+    "concours-sci-minesup-ens-yde-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Tout être vivant est fait de cellules. Au concours de médecine, on te demande de reconnaître les **organites**, leur rôle et la façon dont la **membrane** laisse passer les substances."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Procaryote et eucaryote",
+      "md": "- **Procaryote** (bactérie) : pas de noyau, ADN libre dans le cytoplasme, petite taille (1 à 10 µm), pas d'organites membranaires.\n- **Eucaryote** (animal, végétal, champignon) : noyau délimité par une enveloppe, organites, taille 10 à 100 µm."
+    },
+    {
+      "type": "explain",
+      "title": "Les organites et leur fonction",
+      "md": "- **Noyau** : contient l'ADN, commande la cellule.\n- **Mitochondrie** : respiration cellulaire, production d'ATP.\n- **Chloroplaste** (végétal) : photosynthèse.\n- **Ribosome** : synthèse des protéines.\n- **Réticulum endoplasmique** : transport et synthèse de lipides ou de protéines.\n- **Appareil de Golgi** : maturation et tri des protéines.\n- **Lysosome** : digestion intracellulaire.\n- **Paroi** (végétal) et **vacuole** : soutien et réserve.",
+      "simpler": "Chaque organite a un métier : noyau = chef, mitochondrie = usine à énergie."
+    },
+    {
+      "type": "explain",
+      "title": "La membrane plasmique",
+      "md": "Selon le modèle de la **mosaïque fluide**, la membrane est une double couche de phospholipides où flottent des protéines. Elle est à **perméabilité sélective**. Le **transport passif** (diffusion, osmose) se fait selon le gradient de concentration, sans dépense d'énergie. Le **transport actif** va contre le gradient et consomme de l'ATP (pompe Na⁺/K⁺).",
+      "more": "L'osmose est la diffusion de l'eau à travers une membrane semi-perméable, du milieu le moins concentré vers le plus concentré."
+    },
+    {
+      "type": "formula",
+      "label": "Grossissement",
+      "expr": "G = taille de l'image / taille réelle",
+      "md": "Au microscope : G = G_objectif × G_oculaire."
+    },
+    {
+      "type": "method",
+      "title": "Lire un schéma de cellule",
+      "steps": [
+        "Repérer la paroi et les chloroplastes : végétale ou animale ?",
+        "Chercher un noyau délimité : eucaryote.",
+        "Nommer chaque organite par sa forme.",
+        "Associer à la fonction."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Grossissement du microscope",
+      "statement": "Objectif ×40 et oculaire ×10.",
+      "steps": [
+        "G = 40 × 10."
+      ],
+      "result": "G = 400."
+    },
+    {
+      "type": "example",
+      "title": "Calcul de taille réelle",
+      "statement": "Une cellule mesure 5 cm sur la photo, grossissement 1 000.",
+      "steps": [
+        "Taille réelle = 5 cm / 1 000 = 0,005 cm = 50 µm."
+      ],
+      "result": "50 µm."
+    },
+    {
+      "type": "example",
+      "title": "Plasmolyse",
+      "statement": "Une cellule végétale est placée dans de l'eau très salée.",
+      "steps": [
+        "Le milieu extérieur est plus concentré.",
+        "L'eau sort de la cellule par osmose."
+      ],
+      "result": "La cellule se rétracte : plasmolyse."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "L'organite de la respiration cellulaire est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la mitochondrie"
+          },
+          {
+            "id": "b",
+            "label": "le lysosome",
+            "whyWrong": "Le lysosome digère."
+          }
+        ],
+        "answer": "a",
+        "hint": "Usine à ATP.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "G pour un objectif ×40 et un oculaire ×10 :",
+        "answer": "400",
+        "tolerance": 0,
+        "hint": "40 × 10.",
+        "steps": [
+          "400."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Taille réelle (µm) d'une cellule : image de 2 cm, grossissement 400.",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "2 cm = 20 000 µm ; / 400.",
+        "steps": [
+          "500 µm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "20 µm en mm :",
+        "answer": "0.02",
+        "tolerance": 0.001,
+        "hint": "1 µm = 10⁻³ mm.",
+        "steps": [
+          "0,02 mm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Taille réelle (µm) : image de 5 cm, grossissement 1 000.",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "50 000 µm / 1 000.",
+        "steps": [
+          "50 µm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "G d'un objectif ×100 avec un oculaire ×15 :",
+        "answer": "1500",
+        "tolerance": 0,
+        "hint": "100 × 15.",
+        "steps": [
+          "1 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Une bactérie de 2 µm est observée avec G = 1 000. Taille de l'image (mm) :",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "2 000 µm = 2 mm.",
+        "steps": [
+          "2 mm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que les bactéries ont un noyau.",
+      "why": "Les bactéries sont des procaryotes : leur ADN est libre dans le cytoplasme, sans enveloppe nucléaire.",
+      "right": "Seules les cellules eucaryotes ont un vrai noyau."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade la différence entre transport passif et transport actif.",
+      "model": "Le transport passif suit le gradient de concentration, du plus concentré vers le moins concentré, sans énergie : diffusion, osmose. Le transport actif va contre le gradient et consomme de l'ATP, par exemple la pompe sodium-potassium.",
+      "checklist": [
+        "Parle du gradient",
+        "Cite l'ATP",
+        "Donne un exemple de chaque"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Observation au microscope",
+      "situation": "On observe une cellule d'oignon avec un objectif ×40 et un oculaire ×10. L'image d'une cellule mesure 4 cm.",
+      "tasks": [
+        {
+          "prompt": "Calcule le grossissement.",
+          "points": 2,
+          "hint": "G_obj × G_oc.",
+          "answer": "400."
+        },
+        {
+          "prompt": "Calcule la taille réelle de la cellule.",
+          "points": 3,
+          "hint": "4 cm / 400.",
+          "answer": "0,01 cm = 100 µm."
+        },
+        {
+          "prompt": "Cette cellule est-elle végétale ? Justifie par une structure.",
+          "points": 2,
+          "hint": "Paroi ?",
+          "answer": "Oui : l'oignon est un végétal ; on voit une paroi autour de la membrane."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Procaryote : pas de noyau délimité ; eucaryote : noyau et organites.",
+        "Mitochondrie : respiration ; chloroplaste : photosynthèse ; ribosome : protéines.",
+        "Membrane : bicouche de phospholipides, perméabilité sélective.",
+        "Passif : sans énergie ; actif : consomme de l'ATP.",
+        "G = image / réel."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Mitochondrie",
+          "back": "Respiration, ATP."
+        },
+        {
+          "front": "Chloroplaste",
+          "back": "Photosynthèse."
+        },
+        {
+          "front": "Ribosome",
+          "back": "Synthèse des protéines."
+        },
+        {
+          "front": "Osmose",
+          "back": "Diffusion de l'eau vers le milieu le plus concentré."
+        },
+        {
+          "front": "Transport actif",
+          "back": "Contre le gradient, avec ATP."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "G : objectif ×10, oculaire ×10.",
+          "answer": "100",
+          "tolerance": 0,
+          "hint": "10 × 10.",
+          "steps": [
+            "100."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une bactérie est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "un procaryote"
+            },
+            {
+              "id": "b",
+              "label": "un eucaryote",
+              "whyWrong": "Elle n'a pas de noyau délimité."
+            }
+          ],
+          "answer": "a",
+          "hint": "Pas de noyau.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Taille réelle (µm) : image de 1 cm, G = 1 000.",
+          "answer": "10",
+          "tolerance": 0,
+          "hint": "10 000 µm / 1 000.",
+          "steps": [
+            "10 µm."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "50 µm en mm :",
+          "answer": "0.05",
+          "tolerance": 0.001,
+          "hint": "50 × 10⁻³.",
+          "steps": [
+            "0,05 mm."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une image de 3 cm correspond à une cellule de 30 µm. Grossissement :",
+          "answer": "1000",
+          "tolerance": 0,
+          "hint": "30 000 µm / 30 µm.",
+          "steps": [
+            "1 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

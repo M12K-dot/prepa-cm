@@ -1,0 +1,401 @@
+{
+  "slug": "bac-math-cde-derivation-etude-fonctions",
+  "locale": "fr",
+  "topicCode": "MATH.DERIVATION",
+  "title": "Dérivation et étude de fonctions",
+  "subject": "MATH",
+  "exams": [
+    "BAC_C",
+    "BAC_D",
+    "BAC_E",
+    "BAC_TI"
+  ],
+  "level": "Terminale",
+  "series": [
+    "C",
+    "D",
+    "E",
+    "TI"
+  ],
+  "chapter": "Dérivation et étude de fonctions",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer la dérivée d'une somme, d'un produit, d'un quotient et d'une composée",
+    "Déterminer une équation de tangente",
+    "Étudier les variations et les extremums d'une fonction"
+  ],
+  "competences": [
+    "Conduire une étude complète de fonction et tracer sa courbe"
+  ],
+  "prerequisites": [
+    "MATH.LIMITES"
+  ],
+  "syllabusRefs": [
+    "BAC-MATH-CDE.DER.1"
+  ],
+  "sources": [
+    "bac-math-cde-obc-bac-d-ti-2019"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un menuisier de Bafoussam veut fabriquer une caisse sans couvercle à partir d'une plaque carrée de 60 cm de côté, en découpant un carré de côté x à chaque coin. **Quel x donne la caisse la plus grande ?**\n\nLe volume est une fonction de x. La **dérivée** dit quand cette fonction monte, quand elle descend, et donc où elle atteint son maximum."
+    },
+    {
+      "type": "explain",
+      "title": "Nombre dérivé et tangente",
+      "md": "f est **dérivable en a** si le taux d'accroissement (f(a + h) − f(a)) / h a une limite **finie** quand h tend vers 0. Cette limite est le **nombre dérivé** f'(a).\n\nf'(a) est le **coefficient directeur de la tangente** à la courbe au point d'abscisse a.",
+      "simpler": "La dérivée en a, c'est la pente de la courbe juste en ce point.",
+      "more": "Dérivable en a implique continue en a. La réciproque est fausse : x ↦ |x| est continue en 0 mais n'y est pas dérivable (pente −1 à gauche, +1 à droite)."
+    },
+    {
+      "type": "definition",
+      "term": "Fonction dérivée",
+      "md": "Si f est dérivable en tout x d'un intervalle I, la fonction x ↦ f'(x) est la **fonction dérivée** de f sur I."
+    },
+    {
+      "type": "formula",
+      "label": "Tangente au point d'abscisse a",
+      "expr": "y = f'(a)(x − a) + f(a)"
+    },
+    {
+      "type": "formula",
+      "label": "Dérivées usuelles",
+      "expr": "(xⁿ)' = n xⁿ⁻¹ ; (1/x)' = −1/x² ; (√x)' = 1/(2√x) ; (eˣ)' = eˣ ; (ln x)' = 1/x ; (sin x)' = cos x ; (cos x)' = −sin x",
+      "md": "1/x : x ≠ 0 ; √x et ln x : x > 0 pour dériver."
+    },
+    {
+      "type": "formula",
+      "label": "Opérations",
+      "expr": "(u + v)' = u' + v' ; (ku)' = k u' ; (uv)' = u'v + uv' ; (u/v)' = (u'v − uv') / v²",
+      "md": "Le quotient suppose v ≠ 0."
+    },
+    {
+      "type": "formula",
+      "label": "Dérivée d'une composée",
+      "expr": "(v ∘ u)'(x) = u'(x) × v'(u(x))",
+      "md": "Cas utiles : (uⁿ)' = n u' uⁿ⁻¹ ; (√u)' = u'/(2√u) avec u > 0 ; (eᵘ)' = u' eᵘ ; (ln u)' = u'/u avec u > 0."
+    },
+    {
+      "type": "explain",
+      "title": "Signe de la dérivée et variations",
+      "md": "Sur un **intervalle** I :\n\n- f' > 0 (sauf éventuellement en des points isolés) : f est strictement croissante ;\n- f' < 0 (même réserve) : f est strictement décroissante ;\n- f' = 0 partout : f est constante.\n\nSi f' **s'annule en changeant de signe** en a, f admet un **extremum local** en a : maximum si f' passe de + à −, minimum si f' passe de − à +.",
+      "simpler": "Pente positive : ça monte. Pente négative : ça descend. La pente change de signe : sommet ou creux.",
+      "more": "f'(a) = 0 ne suffit pas : pour f(x) = x³, f'(0) = 0 mais f reste croissante."
+    },
+    {
+      "type": "method",
+      "title": "Étudier une fonction",
+      "steps": [
+        "Donner l'ensemble de définition ; repérer parité ou périodicité pour réduire l'étude.",
+        "Calculer les limites aux bornes et en déduire les asymptotes.",
+        "Calculer f'(x) et la factoriser.",
+        "Étudier le signe de f'(x).",
+        "Dresser le tableau de variations avec les valeurs des extremums et les limites.",
+        "Placer les points remarquables, les tangentes et les asymptotes, puis tracer."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "La caisse du menuisier",
+      "statement": "V(x) = x(60 − 2x)² pour x ∈ ]0 ; 30[. Pour quel x le volume (en cm³) est-il maximal ?",
+      "steps": [
+        "Produit : V'(x) = (60 − 2x)² + x × 2 × (−2)(60 − 2x).",
+        "Factoriser : V'(x) = (60 − 2x)(60 − 6x).",
+        "Sur ]0 ; 30[, 60 − 2x > 0 : V' a le signe de 60 − 6x, positif avant 10, négatif après.",
+        "V(10) = 10 × 40² = 16 000."
+      ],
+      "result": "Maximum pour x = 10 cm : V = 16 000 cm³, soit 16 L."
+    },
+    {
+      "type": "example",
+      "title": "Étude d'une fraction rationnelle",
+      "statement": "f(x) = (x² + 3) / (x − 1) sur ]1 ; +∞[. Étudie les variations.",
+      "steps": [
+        "Quotient : f'(x) = [2x(x − 1) − (x² + 3)] / (x − 1)².",
+        "f'(x) = (x² − 2x − 3) / (x − 1)² = (x − 3)(x + 1) / (x − 1)².",
+        "Sur ]1 ; +∞[, x + 1 > 0 : f' a le signe de x − 3.",
+        "f(3) = 12 / 2 = 6. De plus f(x) = x + 1 + 4/(x − 1)."
+      ],
+      "result": "f décroît sur ]1 ; 3], croît sur [3 ; +∞[, minimum 6. Asymptotes : x = 1 et y = x + 1."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que représente f'(a) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "L'ordonnée du point d'abscisse a",
+            "whyWrong": "L'ordonnée est f(a)."
+          },
+          {
+            "id": "b",
+            "label": "Le coefficient directeur de la tangente au point d'abscisse a"
+          },
+          {
+            "id": "c",
+            "label": "L'aire sous la courbe",
+            "whyWrong": "L'aire relève de l'intégrale."
+          }
+        ],
+        "answer": "b",
+        "hint": "Pense à la pente.",
+        "steps": [
+          "f'(a) est la pente de la tangente en a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "f(x) = x³ − 4x. Calcule f'(2).",
+        "answer": "8",
+        "hint": "f'(x) = 3x² − 4.",
+        "steps": [
+          "f'(2) = 3 × 4 − 4 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "g(x) = (2x + 1)³. Calcule g'(1).",
+        "answer": "54",
+        "hint": "(uⁿ)' = n u' uⁿ⁻¹.",
+        "steps": [
+          "g'(x) = 3 × 2 × (2x + 1)².",
+          "g'(1) = 6 × 9 = 54."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "La tangente à la courbe de f(x) = x² au point d'abscisse 3 coupe l'axe des ordonnées en y = ?",
+        "answer": "-9",
+        "hint": "Écris y = f'(3)(x − 3) + f(3).",
+        "steps": [
+          "Tangente : y = 6(x − 3) + 9 = 6x − 9.",
+          "En x = 0 : y = −9."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "f(x) = x e⁻ˣ. En quelle valeur de x f atteint-elle son maximum ?",
+        "answer": "1",
+        "hint": "Dérive le produit et factorise e⁻ˣ.",
+        "steps": [
+          "f'(x) = e⁻ˣ − x e⁻ˣ = (1 − x) e⁻ˣ.",
+          "f' passe de + à − en x = 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 3,
+        "prompt": "Vrai ou faux : si f'(a) = 0, alors f admet toujours un extremum en a.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Pense à x³ en 0.",
+        "steps": [
+          "Il faut que f' change de signe en a."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire (uv)' = u' × v'",
+      "why": "La dérivée d'un produit n'est pas le produit des dérivées : avec u = v = x, on trouverait 1 au lieu de 2x.",
+      "right": "(uv)' = u'v + uv'."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dériver (3x + 2)⁵ en 5(3x + 2)⁴",
+      "why": "On oublie la dérivée de la fonction intérieure.",
+      "right": "(uⁿ)' = n u' uⁿ⁻¹, donc 15(3x + 2)⁴."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment la dérivée permet de trouver le maximum d'une fonction.",
+      "model": "La dérivée donne la pente de la courbe. Tant qu'elle est positive, la fonction monte ; quand elle devient négative, la fonction descend. Le maximum est là où la dérivée s'annule en passant du positif au négatif. On factorise f', on étudie son signe, on dresse le tableau de variations, puis on calcule la valeur de f en ce point.",
+      "checklist": [
+        "La dérivée est une pente",
+        "Le signe de f' donne le sens de variation",
+        "Il faut un changement de signe",
+        "La valeur du maximum est f(a), pas f'(a)"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Coût moyen d'un atelier",
+      "situation": "Un atelier de Douala fabrique x centaines de pièces par jour (x > 0). Le coût moyen d'une pièce, en dizaines de FCFA, est C(x) = x + 16/x.",
+      "tasks": [
+        {
+          "prompt": "Calculer C'(x) et factoriser.",
+          "points": 2,
+          "hint": "Réduis au même dénominateur x².",
+          "answer": "C'(x) = 1 − 16/x² = (x − 4)(x + 4)/x²."
+        },
+        {
+          "prompt": "Dresser les variations de C et donner le coût moyen minimal.",
+          "points": 2,
+          "hint": "Sur ]0 ; +∞[, regarde le signe de x − 4.",
+          "answer": "C décroît sur ]0 ; 4], croît sur [4 ; +∞[. Minimum C(4) = 8, soit 80 FCFA pour 400 pièces."
+        },
+        {
+          "prompt": "Montrer que la droite y = x est asymptote à la courbe en +∞.",
+          "points": 1,
+          "hint": "Calcule C(x) − x.",
+          "answer": "C(x) − x = 16/x tend vers 0 en +∞."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "f'(a) est la pente de la tangente : y = f'(a)(x − a) + f(a).",
+        "(uv)' = u'v + uv' ; (u/v)' = (u'v − uv')/v².",
+        "Composée : (v∘u)' = u' × v'(u).",
+        "Signe de f' sur un intervalle : sens de variation de f.",
+        "Extremum local : f' s'annule en changeant de signe.",
+        "Dérivable implique continue, pas l'inverse."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Équation de la tangente en a",
+          "back": "y = f'(a)(x − a) + f(a)"
+        },
+        {
+          "front": "(u/v)'",
+          "back": "(u'v − uv') / v²"
+        },
+        {
+          "front": "(eᵘ)' et (ln u)'",
+          "back": "u' eᵘ et u'/u (u > 0)"
+        },
+        {
+          "front": "Condition d'extremum local",
+          "back": "f' s'annule en changeant de signe"
+        },
+        {
+          "front": "(√u)'",
+          "back": "u' / (2√u), u > 0"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f(x) = 5x² − 3x + 7. Calcule f'(1).",
+          "answer": "7",
+          "hint": "f'(x) = 10x − 3.",
+          "steps": [
+            "f'(1) = 10 − 3 = 7."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f(x) = (x + 1)/(x − 2). Calcule f'(3).",
+          "answer": "-3",
+          "hint": "(u'v − uv')/v².",
+          "steps": [
+            "f'(x) = −3/(x − 2)².",
+            "f'(3) = −3."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "f(x) = ln(x² + 1). Calcule f'(1).",
+          "answer": "1",
+          "hint": "(ln u)' = u'/u.",
+          "steps": [
+            "f'(x) = 2x/(x² + 1), donc f'(1) = 1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Quelle est la valeur du minimum de f(x) = x² − 6x + 11 ?",
+          "answer": "2",
+          "hint": "Trouve où f' s'annule puis calcule f.",
+          "steps": [
+            "f'(x) = 2x − 6 = 0 pour x = 3.",
+            "f(3) = 9 − 18 + 11 = 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une fonction continue en a est forcément dérivable en a.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Pense à la valeur absolue.",
+          "steps": [
+            "x ↦ |x| est continue mais non dérivable en 0."
+          ]
+        }
+      ]
+    }
+  ]
+}

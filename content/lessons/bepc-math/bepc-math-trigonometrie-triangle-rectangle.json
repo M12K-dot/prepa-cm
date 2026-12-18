@@ -1,0 +1,406 @@
+{
+  "slug": "bepc-math-trigonometrie-triangle-rectangle",
+  "locale": "fr",
+  "topicCode": "MATH.THALES_TRIGO",
+  "title": "Cosinus, sinus et tangente d'un angle aigu",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Triangle rectangle",
+  "order": 2,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Écrire le cosinus, le sinus et la tangente d'un angle aigu dans un triangle rectangle",
+    "Calculer une longueur ou la mesure d'un angle avec la calculatrice",
+    "Utiliser les relations cos²x + sin²x = 1 et tan x = sin x / cos x"
+  ],
+  "competences": [
+    "Choisir le bon rapport trigonométrique selon les données",
+    "Résoudre un problème concret de hauteur ou de pente"
+  ],
+  "prerequisites": [
+    "MATH.PYTHAGORE"
+  ],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.3"
+  ],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur la plage de Kribi, Nadège fait voler un cerf-volant. La ficelle, bien tendue, mesure 50 m et fait un angle de 30° avec le sol. À quelle hauteur vole le cerf-volant ? Pythagore ne suffit pas : on connaît une seule longueur, mais aussi un **angle**. La **trigonométrie** relie angles et longueurs dans le triangle rectangle.\n\nAu BEPC, elle complète souvent un exercice de Pythagore ou de Thalès."
+    },
+    {
+      "type": "explain",
+      "title": "Côté adjacent, côté opposé, hypoténuse",
+      "md": "Dans un triangle ABC rectangle en A, on s'intéresse à l'angle aigu B (noté aussi ABC avec un chapeau). Par rapport à cet angle :\n\n- l'**hypoténuse** est [BC], opposée à l'angle droit ;\n- le **côté adjacent** à l'angle B est [AB] : il touche B et n'est pas l'hypoténuse ;\n- le **côté opposé** à l'angle B est [AC] : il ne touche pas B.",
+      "simpler": "Place-toi au sommet B. Le côté qui part de toi (sauf l'hypoténuse) est adjacent ; celui qui est en face de toi est opposé.",
+      "more": "Les mots adjacent et opposé dépendent de l'angle choisi : pour l'angle C, [AC] devient adjacent et [AB] devient opposé."
+    },
+    {
+      "type": "lab",
+      "title": "Cosinus, sinus et tangente d'un angle",
+      "caption": "Dans un triangle rectangle d'hypoténuse h : côté adjacent = h × cos, côté opposé = h × sin.",
+      "params": [
+        {
+          "name": "a",
+          "label": "angle",
+          "min": 5,
+          "max": 85,
+          "step": 1,
+          "value": 30,
+          "unit": "°"
+        },
+        {
+          "name": "h",
+          "label": "hypoténuse h",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 10,
+          "unit": "cm"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "cos",
+          "expr": "cos(a*pi/180)",
+          "digits": 3
+        },
+        {
+          "label": "sin",
+          "expr": "sin(a*pi/180)",
+          "digits": 3
+        },
+        {
+          "label": "tan",
+          "expr": "tan(a*pi/180)",
+          "digits": 3
+        },
+        {
+          "label": "Côté adjacent",
+          "expr": "h*cos(a*pi/180)",
+          "digits": 2,
+          "unit": "cm"
+        },
+        {
+          "label": "Côté opposé",
+          "expr": "h*sin(a*pi/180)",
+          "digits": 2,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Les trois rapports trigonométriques",
+      "md": "Dans un triangle rectangle, pour un angle aigu x :\n\n- cos x = côté adjacent / hypoténuse\n- sin x = côté opposé / hypoténuse\n- tan x = côté opposé / côté adjacent\n\nMoyen mnémotechnique : **CAH-SOH-TOA** (Cosinus = Adjacent/Hypoténuse, Sinus = Opposé/Hypoténuse, Tangente = Opposé/Adjacent)."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 170'><polygon points='40,140 220,140 220,40' fill='#ecfdf5' stroke='#047857' stroke-width='2'/><rect x='206' y='126' width='14' height='14' fill='none' stroke='#0f172a'/><path d='M70 140 A 30 30 0 0 0 67 126' fill='none' stroke='#b45309' stroke-width='2'/><text x='74' y='134' font-size='12' fill='#b45309'>x</text><text x='26' y='154' font-size='14' fill='#0f172a'>B</text><text x='224' y='154' font-size='14' fill='#0f172a'>A</text><text x='224' y='36' font-size='14' fill='#0f172a'>C</text><text x='110' y='158' font-size='12' fill='#0f172a'>adjacent</text><text x='226' y='94' font-size='12' fill='#0f172a'>opposé</text><text x='90' y='80' font-size='12' fill='#0f172a'>hypoténuse</text></svg>",
+      "alt": "Triangle rectangle en A ; l'angle x est marqué en B ; le côté [BA] est appelé adjacent, le côté [AC] opposé et le côté [BC] hypoténuse.",
+      "caption": "Les noms des côtés par rapport à l'angle x en B."
+    },
+    {
+      "type": "example",
+      "title": "Calculer une longueur",
+      "statement": "ABC est rectangle en A, BC = 10 cm et l'angle B mesure 35°. Calcule AB et AC, arrondis au centième.",
+      "steps": [
+        "AB est adjacent à B et BC est l'hypoténuse : cos 35° = AB / BC.",
+        "AB = 10 × cos 35° ≈ 10 × 0,8192 ≈ 8,19 cm.",
+        "AC est opposé à B : sin 35° = AC / BC.",
+        "AC = 10 × sin 35° ≈ 10 × 0,5736 ≈ 5,74 cm."
+      ],
+      "result": "AB ≈ 8,19 cm et AC ≈ 5,74 cm."
+    },
+    {
+      "type": "example",
+      "title": "Calculer un angle",
+      "statement": "ABC est rectangle en A avec AB = 4 cm et AC = 3 cm. Calcule l'angle B au dixième de degré.",
+      "steps": [
+        "On connaît l'opposé AC et l'adjacent AB à l'angle B : on utilise la tangente.",
+        "tan B = AC / AB = 3 / 4 = 0,75.",
+        "À la calculatrice (touche tan⁻¹ ou Arctan) : B ≈ 36,9°."
+      ],
+      "result": "L'angle B mesure environ 36,9°."
+    },
+    {
+      "type": "explain",
+      "title": "Valeurs particulières et relations",
+      "md": "Pour un angle aigu x, cos x et sin x sont **compris entre 0 et 1**, car un côté de l'angle droit est plus court que l'hypoténuse.\n\nDeux relations à connaître :\n\n- (cos x)² + (sin x)² = 1\n- tan x = sin x / cos x\n\nValeurs utiles : cos 60° = sin 30° = 0,5 ; tan 45° = 1 ; cos 30° = sin 60° = √3/2.",
+      "simpler": "La première relation, c'est Pythagore déguisé : on divise AB² + AC² = BC² par BC².",
+      "more": "Si x et y sont complémentaires (x + y = 90°), alors cos x = sin y. Par exemple cos 30° = sin 60°."
+    },
+    {
+      "type": "proof",
+      "title": "Pourquoi cos²x + sin²x = 1",
+      "md": "ABC rectangle en A, x l'angle en B. cos x = AB/BC et sin x = AC/BC. Donc cos²x + sin²x = AB²/BC² + AC²/BC² = (AB² + AC²)/BC². D'après Pythagore, AB² + AC² = BC², donc la somme vaut BC²/BC² = 1."
+    },
+    {
+      "type": "method",
+      "title": "Choisir le bon rapport",
+      "steps": [
+        "Repère l'angle aigu concerné et nomme les côtés : hypoténuse, adjacent, opposé.",
+        "Entoure les deux côtés qui interviennent (celui connu et celui cherché).",
+        "Choisis le rapport qui les contient : CAH, SOH ou TOA.",
+        "Écris l'égalité, isole l'inconnue et calcule (calculatrice en mode degrés)."
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "ABC est rectangle en A. Que vaut cos B ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "AC / BC",
+            "whyWrong": "AC est opposé à B : c'est sin B."
+          },
+          {
+            "id": "b",
+            "label": "AB / BC"
+          },
+          {
+            "id": "c",
+            "label": "AC / AB",
+            "whyWrong": "Opposé sur adjacent : c'est tan B."
+          }
+        ],
+        "answer": "b",
+        "hint": "Cosinus = adjacent / hypoténuse.",
+        "steps": [
+          "Le côté adjacent à B est AB, l'hypoténuse est BC.",
+          "cos B = AB / BC."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : le sinus d'un angle aigu peut valoir 1,2.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compare le côté opposé et l'hypoténuse.",
+        "steps": [
+          "Le côté opposé est plus court que l'hypoténuse.",
+          "Donc sin x = opposé / hypoténuse est strictement inférieur à 1."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "ABC est rectangle en A, BC = 12 cm et l'angle B mesure 60°. Calcule AB en cm.",
+        "answer": "6",
+        "hint": "AB est adjacent à B ; cos 60° = 0,5.",
+        "steps": [
+          "cos 60° = AB / 12.",
+          "AB = 12 × 0,5 = 6 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "ABC est rectangle en A, AB = 5 cm et l'angle B mesure 45°. Calcule AC en cm.",
+        "answer": "5",
+        "hint": "Opposé et adjacent : tangente. tan 45° = 1.",
+        "steps": [
+          "tan 45° = AC / AB.",
+          "AC = 5 × 1 = 5 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "cos B = AC / BC quand ABC est rectangle en A",
+      "why": "AC est le côté opposé à B, pas le côté adjacent. On a confondu cosinus et sinus.",
+      "right": "cos B = AB / BC et sin B = AC / BC"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Obtenir cos 60° = −0,95 à la calculatrice",
+      "why": "La calculatrice est réglée en radians ou en grades. Au BEPC, les angles sont en degrés.",
+      "right": "Mettre la calculatrice en mode degrés (DEG) : cos 60° = 0,5"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "La ficelle tendue du cerf-volant de Nadège mesure 50 m et fait un angle de 30° avec le sol horizontal. À quelle hauteur, en m, se trouve le cerf-volant (on néglige la taille de Nadège) ?",
+        "answer": "25",
+        "hint": "La hauteur est le côté opposé à l'angle de 30°, la ficelle est l'hypoténuse.",
+        "steps": [
+          "sin 30° = h / 50.",
+          "h = 50 × 0,5 = 25 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "x est un angle aigu tel que cos x = 0,6. Calcule la valeur exacte de sin x.",
+        "answer": "0.8",
+        "hint": "Utilise cos²x + sin²x = 1 ; sin x est positif.",
+        "steps": [
+          "sin²x = 1 − 0,6² = 1 − 0,36 = 0,64.",
+          "sin x = √0,64 = 0,8."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "cos = adjacent / hypoténuse, sin = opposé / hypoténuse, tan = opposé / adjacent.",
+        "Pour un angle aigu, 0 < cos x < 1 et 0 < sin x < 1.",
+        "cos²x + sin²x = 1 et tan x = sin x / cos x.",
+        "Pour trouver un angle, on utilise cos⁻¹, sin⁻¹ ou tan⁻¹ de la calculatrice.",
+        "La calculatrice doit être en mode degrés."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "CAH",
+          "back": "Cosinus = Adjacent / Hypoténuse"
+        },
+        {
+          "front": "SOH",
+          "back": "Sinus = Opposé / Hypoténuse"
+        },
+        {
+          "front": "TOA",
+          "back": "Tangente = Opposé / Adjacent"
+        },
+        {
+          "front": "cos²x + sin²x = ?",
+          "back": "1"
+        },
+        {
+          "front": "cos 60° et tan 45°",
+          "back": "cos 60° = 0,5 et tan 45° = 1"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Dans un triangle rectangle, la tangente d'un angle aigu est égale à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "opposé / adjacent"
+            },
+            {
+              "id": "b",
+              "label": "adjacent / opposé",
+              "whyWrong": "C'est l'inverse de la tangente."
+            },
+            {
+              "id": "c",
+              "label": "opposé / hypoténuse",
+              "whyWrong": "C'est le sinus."
+            }
+          ],
+          "answer": "a",
+          "hint": "TOA.",
+          "steps": [
+            "tan x = côté opposé / côté adjacent."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Dans un triangle rectangle, l'hypoténuse mesure 20 cm et un angle aigu mesure 30°. Calcule en cm le côté opposé à cet angle.",
+          "answer": "10",
+          "hint": "sin 30° = 0,5.",
+          "steps": [
+            "opposé = 20 × sin 30° = 20 × 0,5 = 10 cm."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "ABC est rectangle en A avec AB = 6 cm et BC = 10 cm. Calcule l'angle B, arrondi au degré.",
+          "answer": "53",
+          "hint": "AB est adjacent à B et BC est l'hypoténuse.",
+          "steps": [
+            "cos B = 6 / 10 = 0,6.",
+            "B = cos⁻¹(0,6) ≈ 53,13°, soit 53° arrondi au degré."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Une rampe pour fauteuil roulant mesure 4 m de long et fait un angle de 10° avec le sol. De quelle hauteur, en m, monte-t-elle ? Arrondis au centième.",
+          "answer": "0.69",
+          "tolerance": 0.01,
+          "hint": "La rampe est l'hypoténuse, la hauteur est le côté opposé.",
+          "steps": [
+            "sin 10° = h / 4.",
+            "h = 4 × sin 10° ≈ 4 × 0,1736 ≈ 0,69 m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "x est un angle aigu tel que sin x = 0,6. Calcule tan x.",
+          "answer": "0.75",
+          "hint": "Calcule d'abord cos x avec cos²x + sin²x = 1.",
+          "steps": [
+            "cos²x = 1 − 0,36 = 0,64, donc cos x = 0,8.",
+            "tan x = sin x / cos x = 0,6 / 0,8 = 0,75."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "slug": "bepc-sci-energie-electrique-facture",
+  "locale": "fr",
+  "topicCode": "FS.PHY.ENERGIE_ELEC",
+  "title": "Puissance, énergie électrique et facture d'électricité",
+  "subject": "PHY",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "3e",
+  "series": [],
+  "chapter": "Électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Lire la puissance nominale d'un appareil et calculer P = U × I",
+    "Calculer l'énergie consommée E = P × t en joules et en kilowattheures",
+    "Calculer le montant d'une consommation à partir des index d'un compteur"
+  ],
+  "competences": [
+    "Comparer la consommation de plusieurs appareils domestiques",
+    "Proposer des gestes simples pour réduire une facture d'électricité"
+  ],
+  "prerequisites": [
+    "PHY.ELEC_BASE"
+  ],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.ELE.3"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À Bafoussam, la famille Tchinda reçoit sa facture d'électricité : le montant a presque doublé depuis l'achat d'un congélateur. Le père se demande s'il faut accuser le congélateur, le fer à repasser ou les ampoules restées allumées toute la nuit.\n\nPour trancher, il faut savoir lire la **puissance** d'un appareil et calculer l'**énergie** qu'il consomme. C'est l'objet de cette leçon.\n\n*Dans les exercices, le prix du kilowattheure est fixé à 80 FCFA pour simplifier ; le tarif réel dépend de l'abonnement.*"
+    },
+    {
+      "type": "explain",
+      "title": "La puissance électrique",
+      "md": "Sur chaque appareil, une plaque signalétique indique deux valeurs **nominales** : la tension d'utilisation (par exemple 220 V) et la **puissance** (par exemple 1 000 W). La puissance indique la « rapidité » avec laquelle l'appareil consomme l'énergie.\n\nL'unité de puissance est le **watt (W)** ; on utilise aussi le kilowatt : 1 kW = 1 000 W.\n\nEn courant continu (et pour les appareils de chauffage en courant alternatif), la puissance est égale au produit de la tension par l'intensité.",
+      "simpler": "Un appareil puissant « avale » beaucoup d'énergie en peu de temps : un fer à repasser (environ 1 000 W) consomme bien plus vite qu'une ampoule basse consommation (environ 10 W)."
+    },
+    {
+      "type": "lab",
+      "title": "Calcule ta facture d'électricité",
+      "caption": "E = P × t. Une ampoule de 100 W allumée 10 h consomme 1 kWh.",
+      "params": [
+        {
+          "name": "P",
+          "label": "puissance de l'appareil",
+          "min": 10,
+          "max": 2000,
+          "step": 10,
+          "value": 100,
+          "unit": "W"
+        },
+        {
+          "name": "t",
+          "label": "durée par jour",
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "value": 5,
+          "unit": "h"
+        },
+        {
+          "name": "j",
+          "label": "nombre de jours",
+          "min": 1,
+          "max": 31,
+          "step": 1,
+          "value": 30
+        },
+        {
+          "name": "q",
+          "label": "prix du kWh",
+          "min": 50,
+          "max": 120,
+          "step": 1,
+          "value": 79,
+          "unit": "FCFA"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "Énergie consommée",
+          "expr": "P*t*j/1000",
+          "digits": 1,
+          "unit": "kWh"
+        },
+        {
+          "label": "Coût",
+          "expr": "P*t*j/1000*q",
+          "digits": 0,
+          "unit": "FCFA"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "Puissance électrique",
+      "expr": "P = U × I",
+      "md": "P en watts (W), U en volts (V), I en ampères (A)."
+    },
+    {
+      "type": "explain",
+      "title": "L'énergie électrique consommée",
+      "md": "L'énergie consommée dépend de la puissance de l'appareil **et** de sa durée de fonctionnement.\n\n- Si P est en watts et t en secondes, E est en **joules (J)**, unité SI.\n- Si P est en kilowatts et t en heures, E est en **kilowattheures (kWh)**, unité de la facture.\n\nUn kilowattheure est l'énergie consommée par un appareil de 1 kW pendant 1 h : 1 kWh = 1 000 W × 3 600 s = **3 600 000 J**.",
+      "simpler": "Énergie = puissance × temps. Une petite lampe allumée très longtemps peut consommer autant qu'un gros appareil utilisé peu de temps.",
+      "more": "Le compteur électrique additionne en permanence l'énergie consommée par toute la maison. Son affichage s'appelle l'**index**."
+    },
+    {
+      "type": "formula",
+      "label": "Énergie électrique",
+      "expr": "E = P × t",
+      "md": "J = W × s, ou kWh = kW × h. 1 kWh = 3 600 000 J."
+    },
+    {
+      "type": "definition",
+      "term": "Index d'un compteur",
+      "md": "L'**index** est le nombre de kilowattheures affiché par le compteur depuis sa mise en service. La consommation d'une période est la **différence** entre le nouvel index et l'ancien index."
+    },
+    {
+      "type": "method",
+      "title": "Calculer le montant d'une facture",
+      "steps": [
+        "Calculer la consommation : nouvel index − ancien index (en kWh), ou additionner les énergies E = P × t de chaque appareil (P en kW, t en h).",
+        "Multiplier la consommation par le prix d'un kilowattheure.",
+        "Ajouter, s'il y a lieu, les frais fixes et les taxes indiqués."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Le fer à repasser",
+      "statement": "Un fer à repasser de 1 000 W fonctionne 2 h. Calcule l'énergie consommée en kWh, puis son coût à 80 FCFA le kWh.",
+      "steps": [
+        "P = 1 000 W = 1 kW.",
+        "E = P × t = 1 × 2 = 2 kWh.",
+        "Coût : 2 × 80 = 160 FCFA."
+      ],
+      "result": "E = 2 kWh, soit 160 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Un ventilateur pendant un mois",
+      "statement": "Un ventilateur de 60 W fonctionne 8 h par jour pendant 30 jours. Calcule l'énergie consommée en kWh.",
+      "steps": [
+        "Durée totale : t = 8 × 30 = 240 h.",
+        "P = 60 W = 0,06 kW.",
+        "E = 0,06 × 240 = 14,4 kWh."
+      ],
+      "result": "E = 14,4 kWh, soit 14,4 × 80 = 1 152 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Puissance d'une lampe",
+      "statement": "Une lampe branchée sous 220 V est traversée par un courant de 0,5 A. Calcule sa puissance, puis l'énergie consommée en joules en 10 minutes.",
+      "steps": [
+        "P = U × I = 220 × 0,5 = 110 W.",
+        "t = 10 min = 600 s.",
+        "E = 110 × 600 = 66 000 J."
+      ],
+      "result": "P = 110 W et E = 66 000 J.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans quelle unité l'énergie électrique est-elle comptée sur une facture ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le watt (W)",
+            "whyWrong": "Le watt est l'unité de puissance, pas d'énergie."
+          },
+          {
+            "id": "b",
+            "label": "Le kilowattheure (kWh)"
+          },
+          {
+            "id": "c",
+            "label": "Le volt (V)",
+            "whyWrong": "Le volt est l'unité de tension."
+          }
+        ],
+        "answer": "b",
+        "hint": "Énergie = puissance × temps.",
+        "steps": [
+          "Sur la facture, E = P (kW) × t (h) s'exprime en kilowattheures."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un appareil fonctionne sous 220 V et il est traversé par 0,3 A. Calcule sa puissance en watts.",
+        "answer": "66",
+        "hint": "P = U × I.",
+        "steps": [
+          "P = 220 × 0,3 = 66 W."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un téléviseur de 100 W reste allumé 5 h. Calcule l'énergie consommée en kWh.",
+        "answer": "0.5",
+        "tolerance": 0.01,
+        "hint": "Convertis 100 W en kW.",
+        "steps": [
+          "P = 100 W = 0,1 kW.",
+          "E = 0,1 × 5 = 0,5 kWh."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un réfrigérateur de 150 W fonctionne en moyenne 24 h par jour pendant 30 jours. Calcule le coût de cette consommation en FCFA, à 80 FCFA le kWh.",
+        "answer": "8640",
+        "hint": "Calcule d'abord le nombre total d'heures, puis l'énergie en kWh.",
+        "steps": [
+          "t = 24 × 30 = 720 h.",
+          "E = 0,15 kW × 720 h = 108 kWh.",
+          "Coût = 108 × 80 = 8 640 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : 1 kWh = 3 600 J.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "1 kWh = 1 000 W pendant 3 600 s.",
+        "steps": [
+          "1 kWh = 1 000 × 3 600 = 3 600 000 J.",
+          "3 600 J correspond à 1 Wh seulement."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ventilateur de 60 W pendant 240 h : E = 60 × 240 = 14 400 kWh.",
+      "why": "Avec P en watts et t en heures, le résultat est en wattheures (Wh), pas en kilowattheures.",
+      "right": "E = 14 400 Wh = 14,4 kWh (ou directement 0,06 kW × 240 h)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un fer de 1 000 W utilisé 30 min : E = 1 × 30 = 30 kWh.",
+      "why": "La durée doit être en heures pour obtenir des kWh. 30 min = 0,5 h.",
+      "right": "E = 1 kW × 0,5 h = 0,5 kWh."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Puissance : P = U × I, en watts (W) ; 1 kW = 1 000 W.",
+        "Énergie : E = P × t, en joules (W × s) ou en kWh (kW × h).",
+        "1 kWh = 3 600 000 J.",
+        "Consommation = nouvel index − ancien index.",
+        "Montant = consommation (kWh) × prix du kWh.",
+        "Éteindre les appareils inutiles et préférer les lampes basse consommation réduit la facture."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule de la puissance électrique",
+          "back": "P = U × I"
+        },
+        {
+          "front": "Formule de l'énergie électrique",
+          "back": "E = P × t"
+        },
+        {
+          "front": "1 kWh en joules",
+          "back": "3 600 000 J"
+        },
+        {
+          "front": "Unité SI de puissance",
+          "back": "Le watt (W)"
+        },
+        {
+          "front": "Consommation d'une période",
+          "back": "Nouvel index − ancien index"
+        },
+        {
+          "front": "Énergie d'un appareil de 1 kW pendant 1 h",
+          "back": "1 kWh"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MATCH",
+          "difficulty": 1,
+          "prompt": "Associe chaque grandeur à son unité SI.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Puissance"
+              },
+              {
+                "id": "2",
+                "label": "Énergie"
+              },
+              {
+                "id": "3",
+                "label": "Intensité"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Joule (J)"
+              },
+              {
+                "id": "b",
+                "label": "Ampère (A)"
+              },
+              {
+                "id": "c",
+                "label": "Watt (W)"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
+          "hint": "Le kWh n'est pas l'unité SI de l'énergie.",
+          "steps": [
+            "Puissance : watt.",
+            "Énergie : joule.",
+            "Intensité : ampère."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une lampe de 100 W reste allumée 1 minute. Calcule l'énergie consommée en joules.",
+          "answer": "6000",
+          "hint": "1 min = 60 s.",
+          "steps": [
+            "E = 100 × 60 = 6 000 J."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "L'ancien index du compteur est 12 450 kWh et le nouvel index 12 630 kWh. Calcule la consommation en kWh.",
+          "answer": "180",
+          "hint": "Fais la différence des index.",
+          "steps": [
+            "12 630 − 12 450 = 180 kWh."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Pour la consommation de 180 kWh de la question précédente, le prix est de 80 FCFA le kWh et les frais fixes s'élèvent à 1 000 FCFA. Calcule le montant total en FCFA.",
+          "answer": "15400",
+          "hint": "Calcule le coût de l'énergie, puis ajoute les frais fixes.",
+          "steps": [
+            "Coût de l'énergie : 180 × 80 = 14 400 FCFA.",
+            "Total : 14 400 + 1 000 = 15 400 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : une lampe de 60 W allumée 10 h consomme plus d'énergie qu'un fer de 1 000 W utilisé 30 min.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Calcule les deux énergies en kWh.",
+          "steps": [
+            "Lampe : 0,06 kW × 10 h = 0,6 kWh.",
+            "Fer : 1 kW × 0,5 h = 0,5 kWh.",
+            "0,6 > 0,5 : la lampe consomme plus."
+          ]
+        }
+      ]
+    }
+  ]
+}

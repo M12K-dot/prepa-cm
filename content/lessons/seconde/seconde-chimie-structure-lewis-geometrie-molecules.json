@@ -1,0 +1,383 @@
+{
+  "slug": "seconde-chimie-structure-lewis-geometrie-molecules",
+  "locale": "fr",
+  "topicCode": "PF.CHI.LEWIS",
+  "title": "Structure de Lewis et géométrie des molécules",
+  "subject": "CHI",
+  "exams": [
+    "CL_2NDE"
+  ],
+  "level": "2nde",
+  "series": [
+    "C"
+  ],
+  "chapter": "Chimie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Déterminer le nombre d'électrons de valence et de doublets d'une molécule",
+    "Écrire la représentation de Lewis d'une molécule simple",
+    "Prévoir sa géométrie avec la règle de répulsion des doublets"
+  ],
+  "competences": [
+    "Écrire une formule de Lewis et en déduire la forme d'une molécule"
+  ],
+  "prerequisites": [
+    "FS.CHI.STRUCTURE"
+  ],
+  "syllabusRefs": [
+    "BAC-PC.CHI.2.STRUCTURE"
+  ],
+  "sources": [
+    "bac-pc-minesec-portail"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "L'eau est coudée, le dioxyde de carbone est linéaire, le méthane est un tétraèdre : la forme d'une molécule explique son comportement. Avant de prévoir cette forme, il faut savoir où sont les **doublets d'électrons**. C'est le rôle de la représentation de Lewis."
+    },
+    {
+      "type": "definition",
+      "term": "Électrons de valence",
+      "md": "Les **électrons de valence** sont les électrons de la couche externe. Ils sont responsables des liaisons. Exemples : H (1), C (4), N (5), O (6), Cl (7)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Règles du duet et de l'octet",
+      "md": "Les atomes de numéro atomique Z ≤ 5 (H, He...) cherchent à avoir **2 électrons** sur leur couche externe (**duet**). Les autres atomes (C, N, O, F, Cl...) cherchent à en avoir **8** (**octet**). Pour cela, ils s'associent par des **liaisons covalentes**."
+    },
+    {
+      "type": "definition",
+      "term": "Doublets liants et non liants",
+      "md": "Une **liaison covalente** est la mise en commun d'un doublet d'électrons entre deux atomes : c'est un **doublet liant**. Un **doublet non liant** est un doublet qui reste porté par un seul atome. Le nombre de liaisons habituelles est : **H : 1 ; C : 4 ; N : 3 ; O : 2 ; Cl : 1**."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi les atomes s'associent",
+      "md": "Les gaz nobles (hélium, néon, argon) sont très stables : leur couche externe est complète (2 ou 8 électrons). Les autres atomes tendent à acquérir cette configuration en partageant des électrons : c'est l'origine de la **liaison covalente**. L'oxygène, avec 6 électrons de valence, en partage 2 ; l'azote, avec 5, en partage 3. C'est pourquoi on trouve H₂O et NH₃ et non H₃O ou NH₂."
+    },
+    {
+      "type": "method",
+      "title": "Écrire la formule de Lewis",
+      "steps": [
+        "Compter les électrons de valence de tous les atomes ; le nombre de doublets est égal à ce total divisé par 2.",
+        "Relier les atomes par des liaisons selon leur valence habituelle.",
+        "Compléter par des doublets non liants pour que chaque atome (sauf H) ait 8 électrons autour de lui.",
+        "Vérifier : le nombre total de doublets (liants + non liants) correspond à celui du début."
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Exemples fondamentaux",
+      "md": "- **H₂O** : 2 + 6 = 8 électrons, 4 doublets : 2 liants, 2 non liants (sur O).\n- **NH₃** : 3 + 5 = 8 électrons, 4 doublets : 3 liants, 1 non liant (sur N).\n- **CH₄** : 4 + 4 = 8 électrons, 4 doublets liants.\n- **CO₂** : 4 + 12 = 16 électrons, 8 doublets : 2 liaisons **doubles** C=O et 2 doublets non liants sur chaque O.\n- **N₂** : 10 électrons, 5 doublets : une liaison **triple** et un doublet non liant sur chaque N.\n- **HCl** : 1 + 7 = 8 électrons, 4 doublets : 1 liant, 3 non liants (sur Cl)."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Géométrie : répulsion des doublets",
+      "md": "Les doublets d'électrons (liants et non liants) autour d'un atome central se repoussent et se placent **le plus loin possible** les uns des autres. On décrit la forme de la molécule par la position des **atomes** :\n- **CH₄** : 4 doublets liants → **tétraédrique**, angle ≈ 109,5° ;\n- **NH₃** : 3 liants + 1 non liant → **pyramidale**, angle ≈ 107° ;\n- **H₂O** : 2 liants + 2 non liants → **coudée**, angle ≈ 104,5° ;\n- **CO₂** : 2 liaisons doubles autour de C → **linéaire**, 180°."
+    },
+    {
+      "type": "example",
+      "title": "Lewis de NH₃",
+      "statement": "Écris la formule de Lewis de l'ammoniac et prévois sa géométrie.",
+      "steps": [
+        "Électrons de valence : 3 × 1 + 5 = 8, soit 4 doublets.",
+        "N est entouré de 3 liaisons N–H (3 doublets liants) et 1 doublet non liant : octet respecté.",
+        "4 doublets autour de N, dont 3 liants : forme **pyramidale**."
+      ],
+      "result": "N lié à 3 H avec un doublet non liant ; pyramide à base triangulaire."
+    },
+    {
+      "type": "example",
+      "title": "Lewis de CO₂",
+      "statement": "Dénombre les doublets de CO₂ et justifie sa linéarité.",
+      "steps": [
+        "Électrons de valence : 4 + 2 × 6 = 16, soit 8 doublets.",
+        "Liaisons O=C=O : 4 doublets liants ; il reste 4 doublets non liants, 2 sur chaque O.",
+        "C n'a aucun doublet non liant ; ses 2 liaisons doubles se repoussent au maximum."
+      ],
+      "result": "O=C=O est linéaire (180°)."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Combien de liaisons covalentes l'oxygène forme-t-il habituellement ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "2"
+          },
+          {
+            "id": "b",
+            "label": "1",
+            "whyWrong": "C'est le cas de H ou Cl."
+          },
+          {
+            "id": "c",
+            "label": "4",
+            "whyWrong": "C'est le cas du carbone."
+          }
+        ],
+        "answer": "a",
+        "hint": "6 électrons de valence, 2 manquent pour l'octet.",
+        "steps": [
+          "O forme 2 liaisons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la molécule d'eau est linéaire.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "f",
+        "hint": "Il y a 2 doublets non liants sur O.",
+        "steps": [
+          "Elle est coudée (≈ 104,5°)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Combien d'électrons de valence compte la molécule HCl ?",
+        "answer": "8",
+        "hint": "1 + 7.",
+        "steps": [
+          "8 électrons, soit 4 doublets."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Combien de doublets non liants porte l'atome d'azote dans NH₃ ?",
+        "answer": "1",
+        "hint": "5 électrons de valence, 3 engagés.",
+        "steps": [
+          "Un doublet non liant."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier les doublets non liants en comptant les électrons.",
+      "why": "On obtient une formule où l'octet n'est pas atteint.",
+      "right": "Compter tous les électrons de valence et placer les doublets non liants."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que CH₄ est plane.",
+      "why": "Les 4 doublets liants se repoussent dans l'espace.",
+      "right": "CH₄ est tétraédrique, angle de 109,5°."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien de doublets liants dans N₂ ?",
+        "answer": "3",
+        "hint": "Triple liaison.",
+        "steps": [
+          "3 doublets liants."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Combien d'électrons de valence compte CH₄ ?",
+        "answer": "8",
+        "hint": "4 + 4 × 1.",
+        "steps": [
+          "8 électrons, 4 doublets."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique pourquoi la molécule d'eau est coudée et pas linéaire.",
+      "model": "L'atome d'oxygène porte 4 doublets : 2 liants avec les H et 2 non liants. Ces 4 doublets se repoussent et se placent comme dans un tétraèdre. Les 2 atomes H occupent deux sommets : la molécule est donc coudée, avec un angle d'environ 104,5°.",
+      "checklist": [
+        "J'ai compté 4 doublets autour de O",
+        "J'ai dit que les doublets se repoussent",
+        "J'ai conclu à la forme coudée"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Molécules de la vie courante",
+      "situation": "Pour H₂O, NH₃ et CO₂ :",
+      "tasks": [
+        {
+          "prompt": "Donne le nombre d'électrons de valence et de doublets de chaque molécule.",
+          "points": 3,
+          "answer": "H₂O : 8 e⁻, 4 doublets ; NH₃ : 8 e⁻, 4 doublets ; CO₂ : 16 e⁻, 8 doublets."
+        },
+        {
+          "prompt": "Précise les doublets liants et non liants de H₂O et NH₃.",
+          "points": 2,
+          "answer": "H₂O : 2 liants, 2 non liants. NH₃ : 3 liants, 1 non liant."
+        },
+        {
+          "prompt": "Donne la géométrie de chaque molécule.",
+          "points": 2,
+          "answer": "H₂O coudée ; NH₃ pyramidale ; CO₂ linéaire."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "H 1, C 4, N 3, O 2, Cl 1 : valences habituelles.",
+        "Duet pour H, octet pour les autres.",
+        "Nombre de doublets = électrons de valence / 2.",
+        "Doublets liants et non liants se repoussent.",
+        "CH₄ tétraèdre ; NH₃ pyramide ; H₂O coudée ; CO₂ linéaire."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Doublet liant",
+          "back": "Doublet partagé entre deux atomes."
+        },
+        {
+          "front": "Doublet non liant",
+          "back": "Doublet porté par un seul atome."
+        },
+        {
+          "front": "Forme de H₂O",
+          "back": "Coudée, ≈ 104,5°."
+        },
+        {
+          "front": "Forme de CH₄",
+          "back": "Tétraédrique, ≈ 109,5°."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Combien d'électrons de valence dans H₂O ?",
+          "answer": "8",
+          "hint": "2 + 6.",
+          "steps": [
+            "8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La molécule CO₂ est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Linéaire"
+            },
+            {
+              "id": "b",
+              "label": "Coudée",
+              "whyWrong": "C n'a pas de doublet non liant."
+            },
+            {
+              "id": "c",
+              "label": "Tétraédrique",
+              "whyWrong": "C'est CH₄."
+            }
+          ],
+          "answer": "a",
+          "hint": "Deux liaisons doubles.",
+          "steps": [
+            "O=C=O, 180°."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Doublets non liants dans H₂O ?",
+          "answer": "2",
+          "hint": "4 doublets − 2 liants.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : NH₃ est pyramidale.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "3 liants + 1 non liant.",
+          "steps": [
+            "Oui."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Nombre total de doublets dans CO₂ ?",
+          "answer": "8",
+          "hint": "16/2.",
+          "steps": [
+            "8."
+          ]
+        }
+      ]
+    }
+  ]
+}

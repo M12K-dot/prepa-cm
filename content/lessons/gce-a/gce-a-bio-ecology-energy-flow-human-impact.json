@@ -1,0 +1,421 @@
+{
+  "slug": "gce-a-bio-ecology-energy-flow-human-impact",
+  "locale": "en",
+  "topicCode": "GA.SVT.ECOLOGY",
+  "title": "Ecology: energy flow and human impact",
+  "subject": "SVT",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Ecology",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe energy flow, trophic levels and pyramids",
+    "Calculate the efficiency of energy transfer",
+    "Explain eutrophication, deforestation and climate change"
+  ],
+  "competences": [
+    "Use productivity data",
+    "Evaluate the effects of human activity on ecosystems"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.BIO.ECO.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Mount Cameroon's forest slopes, Lake Barombi and the savanna of the north all depend on energy from the Sun passing from plants to consumers. Humans change this flow with farming, fishing and pollution."
+    },
+    {
+      "type": "explain",
+      "title": "Energy flow",
+      "md": "Producers capture about 1–2 % of the sunlight reaching them. **Gross primary productivity (GPP)** is the total energy fixed; **net primary productivity (NPP)** = GPP − respiration (R). Energy passes along food chains, but only about 10 % is transferred to the next trophic level; the rest is lost as heat from respiration, in faeces and in uneaten parts. So food chains are short, and pyramids of energy are always pyramid-shaped. Pyramids of numbers and biomass can be inverted. Efficiency of transfer = (energy in the next level ÷ energy in the previous level) × 100.",
+      "simpler": "Most energy is lost at each step, so there are few trophic levels."
+    },
+    {
+      "type": "explain",
+      "title": "Human impact",
+      "md": "**Eutrophication:** fertiliser run-off adds nitrate and phosphate, algae bloom, light is blocked, plants die, bacteria decompose them and use up oxygen (high biological oxygen demand), and fish die. **Deforestation** reduces biodiversity, raises soil erosion and run-off, and reduces carbon uptake. **Greenhouse gases** (CO₂, CH₄) trap heat, causing global warming. Conservation includes protected areas, sustainable farming and reforestation.",
+      "simpler": "More nutrients lead to algae, then oxygen shortage, then fish deaths."
+    },
+    {
+      "type": "definition",
+      "term": "Net primary productivity",
+      "md": "The rate at which producers store energy as biomass after respiration: NPP = GPP − R."
+    },
+    {
+      "type": "definition",
+      "term": "Eutrophication",
+      "md": "Enrichment of water with nutrients, leading to algal growth and oxygen depletion."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Ten per cent rule",
+      "md": "About 10 % of the energy at one trophic level is transferred to the next."
+    },
+    {
+      "type": "formula",
+      "label": "Net productivity",
+      "expr": "NPP = GPP − R"
+    },
+    {
+      "type": "formula",
+      "label": "Efficiency",
+      "expr": "efficiency (%) = (energy in next level / energy in previous level) × 100"
+    },
+    {
+      "type": "method",
+      "title": "Energy transfer calculations",
+      "steps": [
+        "Identify the energy at each trophic level.",
+        "Divide the lower value by the upper one and multiply by 100.",
+        "Check units, usually kJ m⁻² year⁻¹.",
+        "Explain losses: respiration, heat, faeces."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Net productivity",
+      "statement": "A crop has GPP = 20 000 kJ m⁻² year⁻¹ and R = 8000. Find NPP.",
+      "steps": [
+        "NPP = 20 000 − 8000."
+      ],
+      "result": "12 000 kJ m⁻² year⁻¹"
+    },
+    {
+      "type": "example",
+      "title": "Efficiency",
+      "statement": "Producers fix 12 000 kJ and primary consumers receive 1200 kJ. Find the efficiency.",
+      "steps": [
+        "1200/12 000 × 100."
+      ],
+      "result": "10 %"
+    },
+    {
+      "type": "example",
+      "title": "Eutrophication",
+      "statement": "Explain why fish die after fertiliser enters a lake.",
+      "steps": [
+        "Nutrients cause an algal bloom that blocks light.",
+        "Plants die, decomposers use up oxygen, and fish suffocate."
+      ],
+      "result": "Oxygen depletion"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "About what percentage of energy is passed to the next trophic level?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "10 %"
+          },
+          {
+            "id": "b",
+            "label": "90 %",
+            "whyWrong": "That is lost."
+          },
+          {
+            "id": "c",
+            "label": "50 %",
+            "whyWrong": "Too high."
+          }
+        ],
+        "answer": "a",
+        "hint": "The ten per cent rule.",
+        "steps": [
+          "10 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: pyramids of energy can be inverted.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Energy is lost at each stage.",
+        "steps": [
+          "They are never inverted."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "GPP is 15 000 and respiration is 6000 kJ m⁻² year⁻¹. Find NPP.",
+        "answer": "9000",
+        "hint": "GPP − R.",
+        "steps": [
+          "9000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Energy of 5000 kJ passes to the next level as 450 kJ. Find the efficiency in %.",
+        "answer": "9",
+        "hint": "450/5000.",
+        "steps": [
+          "9 %."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Producers contain 80 000 kJ. Using 10 % transfer, find the energy in secondary consumers (two transfers) in kJ.",
+        "answer": "800",
+        "hint": "10 % twice.",
+        "steps": [
+          "8000 then 800."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Which is the main cause of fish deaths in eutrophication?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "oxygen depletion by decomposers"
+          },
+          {
+            "id": "b",
+            "label": "too much oxygen",
+            "whyWrong": "The opposite."
+          },
+          {
+            "id": "c",
+            "label": "too much light",
+            "whyWrong": "Light is blocked."
+          }
+        ],
+        "answer": "a",
+        "hint": "BOD.",
+        "steps": [
+          "Low oxygen."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Saying energy is recycled in an ecosystem.",
+      "why": "Energy flows one way and is lost as heat; only nutrients are recycled.",
+      "right": "Say energy flows, matter cycles."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why food chains rarely have more than five links.",
+      "model": "At each transfer only about 10 % of the energy passes on, the rest is lost in respiration, heat and waste. After four or five links there is too little energy to support another level.",
+      "checklist": [
+        "I mentioned about 10 % transfer",
+        "I listed the losses",
+        "I linked it to chain length"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A crop field",
+      "situation": "A maize field has GPP = 30 000 kJ m⁻² year⁻¹ and R = 12 000. Cattle eating the maize gain 1800 kJ m⁻² year⁻¹.",
+      "tasks": [
+        {
+          "prompt": "Find the NPP.",
+          "points": 1,
+          "hint": "GPP − R.",
+          "answer": "30 000 − 12 000 = 18 000 kJ m⁻² year⁻¹."
+        },
+        {
+          "prompt": "Find the efficiency of transfer to the cattle.",
+          "points": 2,
+          "hint": "Next level over previous.",
+          "answer": "1800/18 000 × 100 = 10 %."
+        },
+        {
+          "prompt": "Suggest two ways the energy is lost.",
+          "points": 2,
+          "hint": "Think of the losses.",
+          "answer": "Respiration and heat; uneaten parts and faeces."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "NPP",
+          "back": "GPP − R"
+        },
+        {
+          "front": "Energy transfer",
+          "back": "About 10 %"
+        },
+        {
+          "front": "Eutrophication",
+          "back": "Nutrients → algae → low O₂"
+        },
+        {
+          "front": "Greenhouse gases",
+          "back": "CO₂, CH₄"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Energy flows one way and about 10 % passes on.",
+        "NPP = GPP − R.",
+        "Eutrophication lowers oxygen.",
+        "Deforestation and greenhouse gases affect climate and biodiversity."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which is always a pyramid shape?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "pyramid of energy"
+            },
+            {
+              "id": "b",
+              "label": "pyramid of numbers",
+              "whyWrong": "Can be inverted."
+            },
+            {
+              "id": "c",
+              "label": "pyramid of biomass",
+              "whyWrong": "Can be inverted."
+            }
+          ],
+          "answer": "a",
+          "hint": "Energy is lost.",
+          "steps": [
+            "Energy."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find efficiency (%) when 200 kJ passes from 4000 kJ.",
+          "answer": "5",
+          "hint": "200/4000.",
+          "steps": [
+            "5 %."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: decomposers are important in recycling nutrients.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Break down dead matter.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which gas is produced by decomposition in waterlogged soil and is a greenhouse gas?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "methane"
+            },
+            {
+              "id": "b",
+              "label": "nitrogen",
+              "whyWrong": "Not a greenhouse gas."
+            },
+            {
+              "id": "c",
+              "label": "oxygen",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "CH₄.",
+          "steps": [
+            "Methane."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "NPP is 9000 and respiration is 3000. Find GPP.",
+          "answer": "12000",
+          "hint": "GPP = NPP + R.",
+          "steps": [
+            "12 000."
+          ]
+        }
+      ]
+    }
+  ]
+}

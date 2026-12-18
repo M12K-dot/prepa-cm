@@ -1,0 +1,313 @@
+{
+  "slug": "tech-caf-van-choix-investissement",
+  "locale": "fr",
+  "topicCode": "CX.COMPTA.INVESTISSEMENT",
+  "title": "CAF et choix d'investissement",
+  "subject": "COMPTA",
+  "exams": [
+    "BAC_TECH",
+    "BTS"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "F4",
+    "G1"
+  ],
+  "chapter": "Gestion : investissement",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer la CAF",
+    "Calculer délai de récupération et VAN",
+    "Décider d'un investissement"
+  ],
+  "competences": [
+    "Maîtriser : CAF et choix d'investissement"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.COMPTA.INVESTISSEMENT"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Investir, c'est dépenser aujourd'hui pour gagner demain. Trois outils pour décider : la **CAF**, le **délai de récupération**, la **VAN**."
+    },
+    {
+      "type": "explain",
+      "title": "CAF et délai de récupération",
+      "md": "La **capacité d'autofinancement** : **CAF = résultat net + dotations aux amortissements** (les amortissements sont une charge sans sortie d'argent). L'**amortissement linéaire** = valeur / durée. **Délai de récupération** = investissement / CAF annuelle constante : en combien d'années on récupère la mise."
+    },
+    {
+      "type": "explain",
+      "title": "VAN et indice",
+      "md": "La **valeur actuelle nette** : **VAN = somme des CAF actualisées − investissement**, avec CAF/(1 + i)ⁿ pour l'année n. Si **VAN > 0**, le projet est rentable. **Indice de profitabilité = somme des CAF actualisées / investissement** : supérieur à 1 si le projet est rentable. À taux 0 %, VAN = somme des CAF − investissement."
+    },
+    {
+      "type": "example",
+      "title": "CAF",
+      "statement": "Résultat net 300 000 F ; dotations 200 000 F.",
+      "steps": [
+        "CAF = 300 000 + 200 000."
+      ],
+      "result": "CAF = 500 000 F."
+    },
+    {
+      "type": "example",
+      "title": "VAN",
+      "statement": "Investissement 1 000 ; CAF de 600 en année 1 et en année 2 ; taux 10 % (en milliers de F).",
+      "steps": [
+        "600/1,1 = 545,45.",
+        "600/1,21 = 495,87.",
+        "Total 1 041,32 ; VAN = 41,32."
+      ],
+      "result": "VAN = 41,32 milliers de F > 0 : projet acceptable."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "CAF (F) : résultat net 300 000 + amortissements 200 000.",
+        "answer": "500000",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 500000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Délai de récupération (ans) : 1 000 000 F et CAF de 400 000 F.",
+        "answer": "2.5",
+        "tolerance": 0,
+        "hint": "Invest/CAF.",
+        "steps": [
+          "Invest/CAF. Résultat : 2.5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Amortissement linéaire (F) : 1 200 000 F sur 5 ans.",
+        "answer": "240000",
+        "tolerance": 0,
+        "hint": "Valeur/durée.",
+        "steps": [
+          "Valeur/durée. Résultat : 240000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "CAF (F) : résultat net 150 000 + amortissement 240 000.",
+        "answer": "390000",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 390000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "VAN (en milliers de F) : invest. 1 000 ; CAF 600 et 600 à 10 %.",
+        "answer": "41.32",
+        "tolerance": 0.01,
+        "hint": "Actualiser.",
+        "steps": [
+          "Actualiser. Résultat : 41.32."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier de soustraire l'investissement dans la VAN.",
+      "why": "La VAN mesure le gain net : somme des CAF actualisées moins la dépense initiale.",
+      "right": "VAN = somme actualisée − investissement."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un projet de machine",
+      "situation": "Un projet coûte 900 000 F et rapporte une CAF de 450 000 F pendant 3 ans (taux 0 % pour simplifier).",
+      "tasks": [
+        {
+          "prompt": "Quel est le délai de récupération ?",
+          "points": 2,
+          "hint": "Invest/CAF.",
+          "answer": "2 ans."
+        },
+        {
+          "prompt": "Quelle est la VAN à 0 % ?",
+          "points": 2,
+          "hint": "1 350 000 − 900 000.",
+          "answer": "450 000 F."
+        },
+        {
+          "prompt": "Le projet est-il rentable ?",
+          "points": 1,
+          "hint": "Signe de la VAN.",
+          "answer": "Oui, VAN > 0."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "CAF = résultat net + dotations.",
+        "Délai = invest/CAF.",
+        "VAN = CAF actualisées − invest.",
+        "VAN > 0 : rentable.",
+        "Indice > 1 : rentable."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "CAF",
+          "back": "Résultat net + amortissements."
+        },
+        {
+          "front": "Délai de récupération",
+          "back": "Invest/CAF."
+        },
+        {
+          "front": "VAN",
+          "back": "CAF actualisées − invest."
+        },
+        {
+          "front": "VAN > 0",
+          "back": "Projet rentable."
+        },
+        {
+          "front": "Indice de profitabilité",
+          "back": "CAF actualisées/invest."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "VAN à taux 0 % : invest. 1 000 ; CAF 400 pendant 3 ans.",
+          "answer": "200",
+          "tolerance": 0,
+          "hint": "1 200 − 1 000.",
+          "steps": [
+            "1 200 − 1 000. Résultat : 200."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Indice de profitabilité : CAF actualisées 1 200 ; invest. 1 000.",
+          "answer": "1.2",
+          "tolerance": 0,
+          "hint": "Rapport.",
+          "steps": [
+            "Rapport. Résultat : 1.2."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Si la VAN est positive :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le projet est à rejeter",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le projet est rentable"
+            },
+            {
+              "id": "c",
+              "label": "le taux est nul",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Gain net.",
+          "steps": [
+            "La bonne réponse est : le projet est rentable."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "CAF cumulée (F) sur 3 ans à 350 000 F par an :",
+          "answer": "1050000",
+          "tolerance": 0,
+          "hint": "3 × 350 000.",
+          "steps": [
+            "3 × 350 000. Résultat : 1050000."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "La CAF contient les amortissements parce que :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "ce sont des charges sans décaissement"
+            },
+            {
+              "id": "b",
+              "label": "ils rapportent des intérêts",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "ils sont des produits",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Pas de sortie d'argent.",
+          "steps": [
+            "La bonne réponse est : ce sont des charges sans décaissement."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "slug": "form3-4-math-pythagoras-trig-ratios",
+  "locale": "en",
+  "topicCode": "GO.MATH.GEOM_TRIG",
+  "title": "Pythagoras' theorem and the trigonometric ratios",
+  "subject": "MATH",
+  "exams": [
+    "FORM_4"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Geometry and trigonometry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Use Pythagoras' theorem to find a missing side of a right-angled triangle",
+    "Name the hypotenuse, opposite and adjacent sides relative to an angle",
+    "Use sine, cosine and tangent to find a side or an angle"
+  ],
+  "competences": [
+    "Choose between Pythagoras and a trigonometric ratio according to the data",
+    "Solve height and distance problems with an angle of elevation"
+  ],
+  "prerequisites": [
+    "GO.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "F34.MATH.GEO.1"
+  ],
+  "sources": [
+    "form3-4-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A painter in Buea leans a 5 m ladder against a wall, with its foot 3 m from the wall. How high up the wall does it reach? A surveyor in Bamenda stands 20 m from a tree and looks up at its top. How tall is the tree?\n\nBoth problems involve a **right-angled triangle**. Pythagoras' theorem links its three sides; the trigonometric ratios link its sides and angles."
+    },
+    {
+      "type": "definition",
+      "term": "Hypotenuse",
+      "md": "In a right-angled triangle, the **hypotenuse** is the side opposite the right angle. It is always the **longest side**."
+    },
+    {
+      "type": "lab",
+      "title": "Trig ratios of an angle",
+      "caption": "In a right-angled triangle with hypotenuse h: adjacent = h cos θ, opposite = h sin θ (SOH CAH TOA).",
+      "params": [
+        {
+          "name": "a",
+          "label": "angle θ",
+          "min": 5,
+          "max": 85,
+          "step": 1,
+          "value": 30,
+          "unit": "°"
+        },
+        {
+          "name": "h",
+          "label": "hypotenuse h",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "value": 10,
+          "unit": "cm"
+        }
+      ],
+      "outputs": [
+        {
+          "label": "sin θ",
+          "expr": "sin(a*pi/180)",
+          "digits": 3
+        },
+        {
+          "label": "cos θ",
+          "expr": "cos(a*pi/180)",
+          "digits": 3
+        },
+        {
+          "label": "tan θ",
+          "expr": "tan(a*pi/180)",
+          "digits": 3
+        },
+        {
+          "label": "Opposite",
+          "expr": "h*sin(a*pi/180)",
+          "digits": 2,
+          "unit": "cm"
+        },
+        {
+          "label": "Adjacent",
+          "expr": "h*cos(a*pi/180)",
+          "digits": 2,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "theoreme",
+      "title": "Pythagoras' theorem",
+      "md": "In a triangle ABC right-angled at C, with hypotenuse c and the other two sides a and b:\n\n**c² = a² + b²**\n\nConversely, if c² = a² + b² for the three sides of a triangle, then the triangle is right-angled (converse of Pythagoras)."
+    },
+    {
+      "type": "explain",
+      "title": "Using Pythagoras in both directions",
+      "md": "- To find the **hypotenuse**, add the squares: c = √(a² + b²).\n- To find a **shorter side**, subtract: a = √(c² − b²).\n\nFor the ladder: the ladder (5 m) is the hypotenuse and the ground (3 m) is one side. Height = √(5² − 3²) = √(25 − 9) = √16 = 4 m.",
+      "simpler": "Longest side wanted: add. Shorter side wanted: subtract the smaller square from the bigger one. Then take the square root.",
+      "more": "Some whole-number triples satisfy the theorem exactly: 3, 4, 5; 5, 12, 13; 8, 15, 17; 7, 24, 25. Any multiple also works, for example 6, 8, 10."
+    },
+    {
+      "type": "example",
+      "title": "Distance across a field",
+      "statement": "A rectangular football field in Limbe measures 24 m by 7 m. A pupil walks straight along the diagonal. How far does she walk?",
+      "steps": [
+        "The diagonal is the hypotenuse of a right-angled triangle with sides 24 m and 7 m.",
+        "d² = 24² + 7² = 576 + 49 = 625.",
+        "d = √625 = 25."
+      ],
+      "result": "She walks 25 m."
+    },
+    {
+      "type": "explain",
+      "title": "Opposite, adjacent and the three ratios",
+      "md": "Choose an acute angle θ in the right-angled triangle. Then:\n\n- the **opposite** side faces θ;\n- the **adjacent** side touches θ and is not the hypotenuse;\n- the **hypotenuse** faces the right angle.\n\nThe ratios of these sides depend only on θ, not on the size of the triangle. Remember them with **SOH CAH TOA**.",
+      "simpler": "Stand at the angle θ. The side you are looking across at is the opposite; the side under your feet (not the longest) is the adjacent."
+    },
+    {
+      "type": "formula",
+      "label": "SOH CAH TOA",
+      "expr": "sin θ = opposite / hypotenuse ; cos θ = adjacent / hypotenuse ; tan θ = opposite / adjacent",
+      "md": "Useful exact values: sin 30° = 0.5, cos 60° = 0.5, tan 45° = 1."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 190'><polygon points='40,160 260,160 260,40' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='246' y='146' width='14' height='14' fill='none' stroke='#0f172a'/><path d='M80 160 A 40 40 0 0 0 76 143' fill='none' stroke='#d97706' stroke-width='2'/><text x='86' y='152' font-size='14' fill='#d97706'>θ</text><text x='120' y='180' font-size='13' fill='#047857'>adjacent</text><text x='266' y='105' font-size='13' fill='#047857'>opposite</text><text x='105' y='90' font-size='13' fill='#b91c1c'>hypotenuse</text></svg>",
+      "alt": "Right-angled triangle with the right angle at the bottom right. The angle theta is at the bottom left. The bottom side is labelled adjacent, the right vertical side opposite and the sloping side hypotenuse.",
+      "caption": "The names opposite and adjacent depend on which angle θ you use; the hypotenuse never changes."
+    },
+    {
+      "type": "method",
+      "title": "Solving a right-angled triangle with trigonometry",
+      "steps": [
+        "Mark the angle θ and label the sides H, O and A.",
+        "Note the two sides involved: the one you know and the one you want.",
+        "Choose the ratio that contains both: O and H → sin, A and H → cos, O and A → tan.",
+        "Write the equation, then solve for the side, or use sin⁻¹, cos⁻¹ or tan⁻¹ for an angle.",
+        "Check that the hypotenuse is the longest side."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Height of a tree",
+      "statement": "A surveyor stands 20 m from the foot of a tree on level ground. The angle of elevation of the top of the tree is 35°. Find the height of the tree to 1 decimal place. (tan 35° ≈ 0.7002)",
+      "steps": [
+        "Relative to the 35° angle: the height h is opposite, the 20 m is adjacent.",
+        "Opposite and adjacent: use tan.",
+        "tan 35° = h / 20, so h = 20 × tan 35°.",
+        "h ≈ 20 × 0.7002 = 14.004."
+      ],
+      "result": "The tree is about 14.0 m tall."
+    },
+    {
+      "type": "example",
+      "title": "Finding an angle",
+      "statement": "A ramp at a health centre in Kumba is 10 m long and rises 5 m. Find the angle between the ramp and the ground.",
+      "steps": [
+        "The ramp (10 m) is the hypotenuse; the rise (5 m) is opposite the angle θ.",
+        "sin θ = 5 / 10 = 0.5.",
+        "θ = sin⁻¹(0.5) = 30°."
+      ],
+      "result": "The ramp makes an angle of 30° with the ground.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In a right-angled triangle, which side is the hypotenuse?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The side next to the angle θ",
+            "whyWrong": "That describes the adjacent side."
+          },
+          {
+            "id": "b",
+            "label": "The side opposite the right angle"
+          },
+          {
+            "id": "c",
+            "label": "The shortest side",
+            "whyWrong": "The hypotenuse is the longest side."
+          }
+        ],
+        "answer": "b",
+        "hint": "It faces the 90° angle.",
+        "steps": [
+          "The hypotenuse is opposite the right angle and is the longest side."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a triangle with sides 3 cm, 4 cm and 6 cm is right-angled.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Compare the square of the longest side with the sum of the other two squares.",
+        "steps": [
+          "3² + 4² = 9 + 16 = 25.",
+          "6² = 36 ≠ 25.",
+          "By the converse of Pythagoras, the triangle is not right-angled."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "The two shorter sides of a right-angled triangle are 5 cm and 12 cm. Find the hypotenuse in cm.",
+        "answer": "13",
+        "hint": "c² = a² + b².",
+        "steps": [
+          "c² = 25 + 144 = 169.",
+          "c = √169 = 13 cm."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "The hypotenuse of a right-angled triangle is 17 cm and one side is 8 cm. Find the third side in cm.",
+        "answer": "15",
+        "hint": "You want a shorter side: subtract.",
+        "steps": [
+          "a² = 17² − 8² = 289 − 64 = 225.",
+          "a = √225 = 15 cm."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Finding a shorter side by adding: a = √(17² + 8²).",
+      "why": "Adding the squares gives a side longer than 17, but the hypotenuse must be the longest side. Adding is only for finding the hypotenuse.",
+      "right": "a = √(17² − 8²) = √225 = 15"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the hypotenuse as the adjacent side in tan θ.",
+      "why": "tan uses only the two sides that are not the hypotenuse: opposite and adjacent. The adjacent side touches θ but is never the hypotenuse.",
+      "right": "Label H first, then O (facing θ), then A (the remaining side)."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "In a right-angled triangle, the side adjacent to θ is 8 cm and the hypotenuse is 10 cm. Find cos θ as a decimal.",
+        "answer": "0.8",
+        "hint": "CAH: cos = adjacent / hypotenuse.",
+        "steps": [
+          "cos θ = 8 / 10.",
+          "cos θ = 0.8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A road rises 3 m over a horizontal distance of 4 m. Find the angle of the slope with the horizontal, to the nearest degree.",
+        "answer": "37",
+        "tolerance": 0.02,
+        "hint": "You know the opposite and adjacent sides: use tan.",
+        "steps": [
+          "tan θ = 3 / 4 = 0.75.",
+          "θ = tan⁻¹(0.75) ≈ 36.87°.",
+          "To the nearest degree, θ ≈ 37°."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The hypotenuse faces the right angle and is the longest side.",
+        "Pythagoras: c² = a² + b²; add to find the hypotenuse, subtract to find a shorter side.",
+        "If c² = a² + b², the triangle is right-angled (converse).",
+        "SOH CAH TOA: sin = O/H, cos = A/H, tan = O/A.",
+        "Choose the ratio that contains the side you know and the side you want."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Pythagoras' theorem",
+          "back": "In a right-angled triangle, hypotenuse² = sum of the squares of the other two sides."
+        },
+        {
+          "front": "sin θ",
+          "back": "opposite / hypotenuse"
+        },
+        {
+          "front": "cos θ",
+          "back": "adjacent / hypotenuse"
+        },
+        {
+          "front": "tan θ",
+          "back": "opposite / adjacent"
+        },
+        {
+          "front": "sin 30°",
+          "back": "0.5"
+        },
+        {
+          "front": "tan 45°",
+          "back": "1"
+        },
+        {
+          "front": "A Pythagorean triple",
+          "back": "3, 4, 5 (also 5, 12, 13 and 8, 15, 17)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A man walks 9 km east and then 12 km north. How far is he from his starting point, in km?",
+          "answer": "15",
+          "hint": "The two walks are at right angles.",
+          "steps": [
+            "d² = 9² + 12² = 81 + 144 = 225.",
+            "d = 15 km."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which ratio links the opposite side and the adjacent side of an angle θ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "sin θ",
+              "whyWrong": "sin uses opposite and hypotenuse."
+            },
+            {
+              "id": "b",
+              "label": "cos θ",
+              "whyWrong": "cos uses adjacent and hypotenuse."
+            },
+            {
+              "id": "c",
+              "label": "tan θ"
+            }
+          ],
+          "answer": "c",
+          "hint": "TOA.",
+          "steps": [
+            "tan θ = opposite / adjacent."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "In a right-angled triangle, the side opposite θ is 7 cm and the hypotenuse is 25 cm. Find sin θ as a decimal.",
+          "answer": "0.28",
+          "hint": "SOH.",
+          "steps": [
+            "sin θ = 7 / 25.",
+            "sin θ = 0.28."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "From a point 20 m from the foot of a pole on level ground, the angle of elevation of the top is 45°. Find the height of the pole in m.",
+          "answer": "20",
+          "hint": "tan 45° = 1.",
+          "steps": [
+            "tan 45° = h / 20.",
+            "h = 20 × 1 = 20 m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "An isosceles triangle has two equal sides of 13 cm and a base of 10 cm. Find its height (from the apex to the base) in cm.",
+          "answer": "12",
+          "hint": "The height cuts the base into two equal halves and makes two right-angled triangles.",
+          "steps": [
+            "Half the base: 10 ÷ 2 = 5 cm.",
+            "Each half-triangle has hypotenuse 13 cm and one side 5 cm.",
+            "h² = 13² − 5² = 169 − 25 = 144.",
+            "h = 12 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

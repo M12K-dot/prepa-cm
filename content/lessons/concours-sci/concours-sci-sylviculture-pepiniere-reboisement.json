@@ -1,0 +1,323 @@
+{
+  "slug": "concours-sci-sylviculture-pepiniere-reboisement",
+  "locale": "fr",
+  "topicCode": "CX.SVT.SYLVICULTURE",
+  "title": "Sylviculture : pépinière, régénération, reboisement",
+  "subject": "SVT",
+  "exams": [
+    "EAUX_FORETS"
+  ],
+  "level": "Concours Eaux et Forêts (post-BAC)",
+  "series": [],
+  "chapter": "SVT : sylviculture",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Gérer une pépinière",
+    "Calculer taux de germination et nombre de plants",
+    "Distinguer régénération naturelle et artificielle"
+  ],
+  "competences": [
+    "Maîtriser : Sylviculture : pépinière, régénération, reboisement"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CX.SVT.SYLVICULTURE"
+  ],
+  "sources": [
+    "recon-eaux-forets"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Pour remplacer les arbres coupés, il faut **produire des plants** et les installer. La sylviculture est la science de la conduite des forêts. Contenu reconstitué : à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "De la graine au plant",
+      "md": "Le forestier **récolte des graines** sur de bons arbres, les **sème** en pépinière (germoir ou sachets), arrose, ombre, puis **repique** les jeunes plants. Après quelques mois, les plants sont **endurcis** (moins d'ombre) avant la **mise en terre**. **Taux de germination = graines germées / graines semées × 100**. **Taux de survie = plants vivants / plants plantés × 100**."
+    },
+    {
+      "type": "explain",
+      "title": "Reboisement et régénération",
+      "md": "La **régénération naturelle** laisse la forêt se renouveler seule (semis, rejets) ; la **régénération artificielle** passe par la **plantation**. La **densité** dépend de l'écartement : un espacement de **3 m × 3 m** donne environ **1 111 plants par hectare** (10 000 m² / 9 m²). Le **nombre de plants nécessaire** = surface × densité, majoré pour remplacer les plants morts. Entretien : **dégagement** des herbes, **éclaircie**, protection contre le feu."
+    },
+    {
+      "type": "example",
+      "title": "Germination",
+      "statement": "On sème 800 graines : 600 germent.",
+      "steps": [
+        "600/800 × 100."
+      ],
+      "result": "Taux de germination : 75 %."
+    },
+    {
+      "type": "example",
+      "title": "Densité",
+      "statement": "Plantation à 3 m × 3 m sur 2 ha.",
+      "steps": [
+        "1 plant par 9 m².",
+        "20 000 m² / 9 ≈ 2 222."
+      ],
+      "result": "Environ 2 222 plants."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Taux de germination (%) : 600 graines germées sur 800.",
+        "answer": "75",
+        "tolerance": 0,
+        "hint": "Germées/semées.",
+        "steps": [
+          "Germées/semées. Résultat : 75."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Plants par hectare à 3 m × 3 m (valeur approchée) :",
+        "answer": "1111",
+        "tolerance": 0.01,
+        "hint": "10 000/9.",
+        "steps": [
+          "10 000/9. Résultat : 1111."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Plants par hectare à 2 m × 5 m :",
+        "answer": "1000",
+        "tolerance": 0,
+        "hint": "10 000/10.",
+        "steps": [
+          "10 000/10. Résultat : 1000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Plants pour 5 ha à 1 000 plants/ha :",
+        "answer": "5000",
+        "tolerance": 0,
+        "hint": "5 × 1 000.",
+        "steps": [
+          "5 × 1 000. Résultat : 5000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Taux de survie (%) : 900 plants vivants sur 1 000 plantés.",
+        "answer": "90",
+        "tolerance": 0,
+        "hint": "Vivants/plantés.",
+        "steps": [
+          "Vivants/plantés. Résultat : 90."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre germoir et plantation.",
+      "why": "Le germoir sert à faire lever les graines ; la plantation installe les plants en terrain définitif.",
+      "right": "Graine → germoir/pépinière → plant → mise en terre."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un chantier de reboisement",
+      "situation": "Une pépinière doit fournir les plants pour 3 ha à l'écartement de 3 m × 3 m (environ 1 111 plants/ha), avec 10 % de plants de remplacement.",
+      "tasks": [
+        {
+          "prompt": "Combien de plants pour 3 ha ?",
+          "points": 2,
+          "hint": "3 × 1 111.",
+          "answer": "3 333."
+        },
+        {
+          "prompt": "Combien de plants de remplacement ?",
+          "points": 2,
+          "hint": "10 % de 3 333.",
+          "answer": "≈ 333."
+        },
+        {
+          "prompt": "Combien de graines à semer si 75 % germent (3 666 plants visés) ?",
+          "points": 3,
+          "hint": "3 666/0,75.",
+          "answer": "≈ 4 888."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Graine → pépinière → repiquage → plantation.",
+        "Germination = germées/semées.",
+        "Densité = 10 000 / surface par plant.",
+        "Naturelle ou artificielle.",
+        "Dégagement et éclaircie."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Taux de germination",
+          "back": "Germées/semées × 100."
+        },
+        {
+          "front": "Repiquage",
+          "back": "Déplacer les jeunes plants."
+        },
+        {
+          "front": "Densité 3 × 3",
+          "back": "≈ 1 111 plants/ha."
+        },
+        {
+          "front": "Régénération naturelle",
+          "back": "Sans plantation."
+        },
+        {
+          "front": "Éclaircie",
+          "back": "Retirer des arbres pour laisser grandir les autres."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Graines à semer pour obtenir 600 plants avec 75 % de germination :",
+          "answer": "800",
+          "tolerance": 0,
+          "hint": "600/0,75.",
+          "steps": [
+            "600/0,75. Résultat : 800."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La régénération naturelle est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la plantation de jeunes plants",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le renouvellement sans plantation"
+            },
+            {
+              "id": "c",
+              "label": "la coupe rase seule",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Rejets et semis.",
+          "steps": [
+            "La bonne réponse est : le renouvellement sans plantation."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'endurcissement des plants avant la plantation consiste à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les arroser davantage",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "les mettre à l'ombre totale",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "réduire l'ombrage et l'arrosage"
+            }
+          ],
+          "answer": "c",
+          "hint": "Préparation au plein soleil.",
+          "steps": [
+            "La bonne réponse est : réduire l'ombrage et l'arrosage."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Le dégagement consiste à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "supprimer les herbes concurrentes"
+            },
+            {
+              "id": "b",
+              "label": "couper les jeunes arbres",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "arroser",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Entretien.",
+          "steps": [
+            "La bonne réponse est : supprimer les herbes concurrentes."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Surface (m²) occupée par un plant à 4 m × 2 m :",
+          "answer": "8",
+          "tolerance": 0,
+          "hint": "Produit.",
+          "steps": [
+            "Produit. Résultat : 8."
+          ]
+        }
+      ]
+    }
+  ]
+}

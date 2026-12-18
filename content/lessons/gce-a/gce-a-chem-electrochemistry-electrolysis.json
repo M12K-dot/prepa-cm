@@ -1,0 +1,401 @@
+{
+  "slug": "gce-a-chem-electrochemistry-electrolysis",
+  "locale": "en",
+  "topicCode": "PG.ACHEM.ELECTROCHEM",
+  "title": "Electrochemistry: electrode potentials, cells and electrolysis",
+  "subject": "CHI",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Physical chemistry",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Use standard electrode potentials to find E°cell and predict feasibility",
+    "Describe electrochemical cells and the standard hydrogen electrode",
+    "Calculate the mass of product from Faraday's laws"
+  ],
+  "competences": [
+    "Write half-equations",
+    "Link E°cell to free-energy change"
+  ],
+  "prerequisites": [
+    "GA.CHI.EQUILIBRIUM"
+  ],
+  "syllabusRefs": [
+    "GCE-A.CHEM.PG.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A torch cell and the zinc coating that protects a roofing sheet in Douala both depend on electron transfer. Electrochemistry measures how strongly substances push or pull electrons, and uses electricity to force reactions. Data: F = 96 500 C mol⁻¹."
+    },
+    {
+      "type": "explain",
+      "title": "Electrode potentials",
+      "md": "A half-cell has a **standard electrode potential** E° measured against the standard hydrogen electrode (H⁺ 1 mol dm⁻³, H₂ at 1 atm, 298 K, E° = 0.00 V). A more positive E° means the species is more easily reduced. Selected values (V): Mg²⁺/Mg −2.37; Zn²⁺/Zn −0.76; Fe²⁺/Fe −0.44; H⁺/H₂ 0.00; Cu²⁺/Cu +0.34; I₂/I⁻ +0.54; Fe³⁺/Fe²⁺ +0.77; Ag⁺/Ag +0.80.",
+      "simpler": "A high E° means the ion grabs electrons strongly."
+    },
+    {
+      "type": "explain",
+      "title": "Cells and electrolysis",
+      "md": "In a cell, oxidation happens at the anode (negative) and reduction at the cathode (positive). E°cell = E°(reduction) − E°(oxidation). A reaction is feasible if E°cell > 0. ΔG° = −nFE°cell. In **electrolysis**, electricity drives a non-spontaneous change: Q = It, and the mass deposited is m = (Q/(nF)) × M.",
+      "simpler": "Positive E°cell means the reaction goes by itself."
+    },
+    {
+      "type": "definition",
+      "term": "Standard electrode potential",
+      "md": "The e.m.f. of a half-cell, under standard conditions, connected to a standard hydrogen electrode."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Faraday's law of electrolysis",
+      "md": "The amount of substance deposited is proportional to the charge passed: n(substance) = Q/(zF), where z is the number of electrons per ion."
+    },
+    {
+      "type": "formula",
+      "label": "Cell potential",
+      "expr": "E°cell = E°(cathode) − E°(anode)"
+    },
+    {
+      "type": "formula",
+      "label": "Charge",
+      "expr": "Q = I t"
+    },
+    {
+      "type": "formula",
+      "label": "Moles of product",
+      "expr": "n = Q / (z F)"
+    },
+    {
+      "type": "formula",
+      "label": "Free energy",
+      "expr": "ΔG° = −z F E°cell"
+    },
+    {
+      "type": "method",
+      "title": "Electrolysis calculation",
+      "steps": [
+        "Calculate Q = It (t in seconds).",
+        "Divide by F to get moles of electrons.",
+        "Divide by z (electrons per ion) to get moles of product.",
+        "Multiply by the molar mass (or 24 dm³ mol⁻¹ for gases at room conditions)."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Daniell cell",
+      "statement": "Zn | Zn²⁺ ‖ Cu²⁺ | Cu. Find E°cell.",
+      "steps": [
+        "Cathode (reduction): Cu²⁺/Cu, +0.34 V.",
+        "Anode (oxidation): Zn²⁺/Zn, −0.76 V.",
+        "E° = 0.34 − (−0.76)."
+      ],
+      "result": "E°cell = +1.10 V"
+    },
+    {
+      "type": "example",
+      "title": "Copper deposit",
+      "statement": "A current of 2.0 A flows for 30 minutes through copper(II) sulfate. Find the mass of copper deposited (A_r = 63.5).",
+      "steps": [
+        "Q = 2.0 × 1800 = 3600 C.",
+        "n(e⁻) = 3600/96 500 = 0.0373 mol.",
+        "n(Cu) = 0.01865 mol, m = 63.5 × 0.01865."
+      ],
+      "result": "m = 1.18 g"
+    },
+    {
+      "type": "example",
+      "title": "Feasibility",
+      "statement": "Can Fe³⁺ oxidise iodide ions to iodine?",
+      "steps": [
+        "E°cell = 0.77 − 0.54 = +0.23 V > 0."
+      ],
+      "result": "Yes, feasible"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Oxidation takes place at the:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "anode"
+          },
+          {
+            "id": "b",
+            "label": "cathode",
+            "whyWrong": "Reduction occurs there."
+          },
+          {
+            "id": "c",
+            "label": "salt bridge",
+            "whyWrong": "It only completes the circuit."
+          }
+        ],
+        "answer": "a",
+        "hint": "AN OX.",
+        "steps": [
+          "Anode."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: a positive E°cell shows that a reaction is thermodynamically feasible.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "ΔG° = −zFE°.",
+        "steps": [
+          "A negative ΔG° corresponds to a positive E°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find E°cell for Mg | Mg²⁺ ‖ Ag⁺ | Ag in volts.",
+        "answer": "3.17",
+        "hint": "0.80 − (−2.37).",
+        "steps": [
+          "3.17 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the charge in coulombs when 0.50 A flows for 1930 s.",
+        "answer": "965",
+        "hint": "It.",
+        "steps": [
+          "965 C."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A current of 0.20 A flows for 4825 s through silver nitrate. Find the mass of silver in g (A_r = 108).",
+        "answer": "1.08",
+        "hint": "Q = 965 C.",
+        "steps": [
+          "n(e⁻) = 0.0100 mol, so n(Ag) = 0.0100.",
+          "m = 1.08 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find ΔG° in kJ mol⁻¹ for the Daniell cell (E° = 1.10 V, z = 2), to 1 decimal place.",
+        "tolerance": 0.005,
+        "answer": "-212.3",
+        "hint": "−zFE°.",
+        "steps": [
+          "−2 × 96 500 × 1.10 = −212 300 J."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Reversing the sign convention and subtracting the wrong electrode.",
+      "why": "E°cell = E°(cathode) − E°(anode), where the cathode is the more positive electrode.",
+      "right": "Identify the reduction first, then subtract."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain the role of the salt bridge.",
+      "model": "It lets ions move between the two half-cells so that charge does not build up, which completes the circuit and keeps the cell working.",
+      "checklist": [
+        "I said it completes the circuit",
+        "I mentioned ion movement",
+        "I mentioned charge balance"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Silver plating",
+      "situation": "A spoon is silver-plated with a current of 1.5 A. The required mass of silver is 2.00 g (A_r = 108).",
+      "tasks": [
+        {
+          "prompt": "Find the moles of silver required.",
+          "points": 1,
+          "hint": "n = m/M.",
+          "answer": "2.00/108 = 0.0185 mol."
+        },
+        {
+          "prompt": "Find the charge needed.",
+          "points": 2,
+          "hint": "One electron per ion.",
+          "answer": "Ag⁺ + e⁻ → Ag, so Q = 0.0185 × 96 500 = 1787 C."
+        },
+        {
+          "prompt": "Find the time needed.",
+          "points": 2,
+          "hint": "t = Q/I.",
+          "answer": "t = 1787/1.5 = 1191 s ≈ 19.9 min."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "E°cell",
+          "back": "E°(cathode) − E°(anode)"
+        },
+        {
+          "front": "Anode",
+          "back": "Oxidation"
+        },
+        {
+          "front": "Q",
+          "back": "It"
+        },
+        {
+          "front": "n(product)",
+          "back": "Q/(zF)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "E° measures tendency to be reduced.",
+        "E°cell > 0 means feasible.",
+        "Anode oxidation, cathode reduction.",
+        "Faraday: n = Q/(zF)."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "In a cell, the electrons flow:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "from the cathode to the anode through the wire",
+              "whyWrong": "The wrong way."
+            },
+            {
+              "id": "b",
+              "label": "from the anode to the cathode through the wire"
+            },
+            {
+              "id": "c",
+              "label": "through the salt bridge",
+              "whyWrong": "Ions carry the charge there."
+            }
+          ],
+          "answer": "b",
+          "hint": "Oxidation releases electrons.",
+          "steps": [
+            "Anode to cathode."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find E°cell for Fe | Fe²⁺ ‖ Cu²⁺ | Cu in volts.",
+          "answer": "0.78",
+          "hint": "0.34 + 0.44.",
+          "steps": [
+            "0.78 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a salt bridge allows ions to move and completes the circuit.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Charge balance.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the mass of aluminium in g produced by 289 500 C (Al³⁺ + 3e⁻ → Al, A_r = 27).",
+          "answer": "27",
+          "hint": "n(e⁻) = 3.00 mol.",
+          "steps": [
+            "n(Al) = 1.00 mol, m = 27 g."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the charge in coulombs needed to deposit 0.10 mol of copper from Cu²⁺.",
+          "answer": "19300",
+          "hint": "z = 2.",
+          "steps": [
+            "0.10 × 2 × 96 500 = 19 300."
+          ]
+        }
+      ]
+    }
+  ]
+}

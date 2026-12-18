@@ -1,0 +1,353 @@
+{
+  "slug": "concours-admin-assurance-et-couverture-des-risques",
+  "locale": "fr",
+  "topicCode": "CG.ECO.ASSURANCE",
+  "title": "Notions d'assurance",
+  "subject": "ECO",
+  "exams": [
+    "IIA",
+    "ESSEC"
+  ],
+  "level": "Concours administratifs (post-BAC)",
+  "series": [],
+  "chapter": "Économie : assurance",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Expliquer le principe de l'assurance",
+    "Calculer prime et indemnité",
+    "Distinguer assurances obligatoires et facultatives"
+  ],
+  "competences": [
+    "Maîtriser : Notions d'assurance"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.CG.ECO.ASSURANCE"
+  ],
+  "sources": [
+    "recon-concours-admin"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un accident coûte cher. L'**assurance** transforme un risque individuel en une dépense **partagée** et prévisible. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Principe et vocabulaire",
+      "md": "L'**assuré** paie une **prime** (ou cotisation) à l'**assureur**. En cas de **sinistre** (accident, incendie, vol), l'assureur verse une **indemnité**. Le principe est la **mutualisation** : beaucoup de personnes paient peu, quelques-unes touchent beaucoup. Le contrat est la **police d'assurance**. La **franchise** reste à la charge de l'assuré. Un **expert** évalue le dommage. La **déclaration** du sinistre doit se faire dans le délai prévu (souvent 5 jours ouvrés, à vérifier dans le contrat)."
+    },
+    {
+      "type": "explain",
+      "title": "Types et règles",
+      "md": "**Assurances de dommages** (voiture, maison, récolte) et **de personnes** (vie, santé, accident). L'**assurance automobile** est **obligatoire** au Cameroun (responsabilité civile) ; les compagnies relèvent du **code CIMA** (Conférence interafricaine des marchés d'assurances). **Indemnité = dommage − franchise** (dans la limite du capital assuré). **Règle proportionnelle** : si l'assuré a déclaré une valeur inférieure à la valeur réelle, l'indemnité est réduite. Exemple : bien valant 10 M assuré pour 5 M ; dommage 2 M ; indemnité = 2 M × 5/10 = 1 M."
+    },
+    {
+      "type": "example",
+      "title": "Indemnité",
+      "statement": "Dommage de 800 000 F, franchise de 50 000 F, capital suffisant.",
+      "steps": [
+        "800 000 − 50 000."
+      ],
+      "result": "Indemnité : 750 000 F."
+    },
+    {
+      "type": "example",
+      "title": "Règle proportionnelle",
+      "statement": "Bien de 10 M assuré pour 5 M ; dommage de 2 M.",
+      "steps": [
+        "2 M × 5/10."
+      ],
+      "result": "Indemnité : 1 M F."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Indemnité (F) : dommage 800 000, franchise 50 000.",
+        "answer": "750000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 750000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Indemnité (F) : bien 10 M assuré 5 M, dommage 2 M (règle proportionnelle).",
+        "answer": "1000000",
+        "tolerance": 0,
+        "hint": "2 M × 5/10.",
+        "steps": [
+          "2 M × 5/10. Résultat : 1000000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Prime annuelle (F) : 2 % d'un capital de 5 000 000 F.",
+        "answer": "100000",
+        "tolerance": 0,
+        "hint": "5 M × 0,02.",
+        "steps": [
+          "5 M × 0,02. Résultat : 100000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Prime mensuelle (F) pour une prime annuelle de 120 000 F :",
+        "answer": "10000",
+        "tolerance": 0,
+        "hint": "120 000/12.",
+        "steps": [
+          "120 000/12. Résultat : 10000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Indemnité (F) : dommage 300 000, franchise 20 000.",
+        "answer": "280000",
+        "tolerance": 0,
+        "hint": "Différence.",
+        "steps": [
+          "Différence. Résultat : 280000."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Sous-assurer son bien pour payer moins.",
+      "why": "En cas de sinistre, la règle proportionnelle réduit l'indemnité.",
+      "right": "Assurer la valeur réelle."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un sinistre auto",
+      "situation": "Une voiture de 6 000 000 F assurée en valeur réelle subit 1 500 000 F de dommages ; franchise de 100 000 F ; prime annuelle de 3 % de la valeur.",
+      "tasks": [
+        {
+          "prompt": "Calcule l'indemnité.",
+          "points": 2,
+          "hint": "1 500 000 − 100 000.",
+          "answer": "1 400 000 F."
+        },
+        {
+          "prompt": "Calcule la prime annuelle.",
+          "points": 2,
+          "hint": "6 000 000 × 0,03.",
+          "answer": "180 000 F."
+        },
+        {
+          "prompt": "Combien l'assuré a-t-il payé au total sur l'année (prime + franchise) ?",
+          "points": 2,
+          "hint": "180 000 + 100 000.",
+          "answer": "280 000 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Prime en échange du risque.",
+        "Indemnité = dommage − franchise.",
+        "Règle proportionnelle.",
+        "Assurance auto obligatoire.",
+        "CIMA."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Prime",
+          "back": "Paiement de l'assuré."
+        },
+        {
+          "front": "Sinistre",
+          "back": "Événement dommageable."
+        },
+        {
+          "front": "Indemnité",
+          "back": "Versée par l'assureur."
+        },
+        {
+          "front": "Franchise",
+          "back": "Part gardée par l'assuré."
+        },
+        {
+          "front": "Mutualisation",
+          "back": "Partage des risques."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "La prime est payée par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'assuré"
+            },
+            {
+              "id": "b",
+              "label": "l'assureur",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "l'expert",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Cotisation.",
+          "steps": [
+            "La bonne réponse est : l'assuré."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "L'indemnité est versée par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "l'assuré",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'assureur"
+            },
+            {
+              "id": "c",
+              "label": "l'État toujours",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Après sinistre.",
+          "steps": [
+            "La bonne réponse est : l'assureur."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Un incendie est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "une prime",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "une franchise",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "un sinistre"
+            }
+          ],
+          "answer": "c",
+          "hint": "Événement dommageable.",
+          "steps": [
+            "La bonne réponse est : un sinistre."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "La mutualisation consiste à :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "partager les risques entre de nombreux assurés"
+            },
+            {
+              "id": "b",
+              "label": "faire payer un seul assuré",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "supprimer le risque",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "a",
+          "hint": "Principe.",
+          "steps": [
+            "La bonne réponse est : partager les risques entre de nombreux assurés."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "L'assurance obligatoire au Cameroun concerne :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "les vacances",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "l'automobile (responsabilité civile)"
+            },
+            {
+              "id": "c",
+              "label": "les loisirs",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Code CIMA.",
+          "steps": [
+            "La bonne réponse est : l'automobile (responsabilité civile)."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "slug": "bepc-sci-masse-volumique",
+  "locale": "fr",
+  "topicCode": "FX.CHI.ETATS_4E",
+  "title": "États de la matière, changements d'état et masse volumique",
+  "subject": "CHI",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "La matière et ses transformations",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Nommer les trois états de la matière et les changements d'état",
+    "Calculer une masse volumique avec ρ = m / V et convertir g/cm³ en kg/m³",
+    "Mesurer le volume d'un solide irrégulier par déplacement d'eau"
+  ],
+  "competences": [
+    "Utiliser une balance et une éprouvette graduée pour caractériser une substance",
+    "Prévoir si un objet flotte ou coule en comparant des masses volumiques"
+  ],
+  "prerequisites": [
+    "PF.MATH.RELATIFS_4E"
+  ],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.MAT.2"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché Mokolo de Yaoundé, une commerçante vend l'huile de palme au litre. Un client remarque qu'un bidon de 20 litres d'huile est **plus léger** qu'un bidon de 20 litres d'eau. Pourquoi deux liquides qui occupent le même volume n'ont-ils pas la même masse ?\n\nLa réponse tient en une grandeur : la **masse volumique**. Dans cette leçon, tu revois aussi les états de la matière et les changements d'état, qui reviennent souvent au BEPC."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois états de la matière",
+      "md": "La matière existe sous trois états physiques :\n\n- **Solide** : forme propre et volume propre (un morceau de fer, un glaçon).\n- **Liquide** : pas de forme propre (il prend la forme du récipient) mais un volume propre ; sa surface libre au repos est plane et horizontale (l'eau, l'huile).\n- **Gaz** : ni forme propre ni volume propre ; il occupe tout le volume disponible et il est compressible (l'air, le butane d'une bouteille de gaz domestique).\n\nLe passage d'un état à un autre s'appelle un **changement d'état**. Pendant un changement d'état d'un corps pur, la **masse se conserve** et la **température reste constante** (l'eau pure fond à 0 °C et bout à 100 °C sous la pression atmosphérique normale).",
+      "simpler": "Un solide garde sa forme, un liquide coule et prend la forme du récipient, un gaz s'étale partout. Quand on chauffe ou refroidit, on peut passer d'un état à l'autre, sans perdre de matière.",
+      "more": "Le volume, lui, peut changer lors d'un changement d'état : l'eau qui gèle augmente de volume, c'est pourquoi une bouteille pleine d'eau oubliée au congélateur peut éclater."
+    },
+    {
+      "type": "lab",
+      "title": "Masse, volume et masse volumique",
+      "caption": "ρ = m / V. Tous les objets d'une même matière sont sur la même droite : la pente est la masse volumique. ρ < 1 g/cm³ : l'objet flotte sur l'eau.",
+      "params": [
+        {
+          "name": "r",
+          "label": "masse volumique ρ",
+          "min": 0.5,
+          "max": 11,
+          "step": 0.1,
+          "value": 1,
+          "unit": "g/cm³"
+        },
+        {
+          "name": "V",
+          "label": "volume V",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "value": 20,
+          "unit": "cm³"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 100,
+        "yMin": 0,
+        "yMax": 500,
+        "curves": [
+          {
+            "expr": "r*x"
+          }
+        ],
+        "xLabel": "V (cm³)",
+        "yLabel": "m (g)"
+      },
+      "outputs": [
+        {
+          "label": "Masse m = ρ × V",
+          "expr": "r*V",
+          "digits": 1,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Noms des changements d'état",
+      "md": "- Solide → liquide : **fusion**\n- Liquide → solide : **solidification**\n- Liquide → gaz : **vaporisation** (ébullition ou évaporation)\n- Gaz → liquide : **liquéfaction** (on dit aussi condensation liquide)\n- Solide → gaz : **sublimation**\n- Gaz → solide : **condensation** (solide)"
+    },
+    {
+      "type": "explain",
+      "title": "Masse et volume : deux grandeurs différentes",
+      "md": "La **masse** m mesure la quantité de matière ; elle se mesure avec une balance, en kilogramme (kg) ou en gramme (g). Le **volume** V mesure la place occupée ; il se mesure en mètre cube (m³), en litre (L) ou en centimètre cube (cm³).\n\nÀ retenir : 1 L = 1 dm³ = 1 000 cm³ et 1 m³ = 1 000 L. Enfin 1 mL = 1 cm³.\n\nPour un même volume, des substances différentes ont des masses différentes : 1 L d'eau a une masse d'environ 1 kg, alors que 1 L d'huile de palme a une masse d'environ 0,9 kg. La grandeur qui permet de comparer est la masse d'une unité de volume : c'est la **masse volumique**.",
+      "simpler": "La masse volumique répond à la question : combien pèse (en masse) un seul centimètre cube ou un seul mètre cube de cette matière ?"
+    },
+    {
+      "type": "definition",
+      "term": "Masse volumique",
+      "md": "La **masse volumique** ρ (lettre grecque « rhô ») d'une substance est le quotient de sa masse m par son volume V. Elle caractérise la substance : elle permet de l'identifier."
+    },
+    {
+      "type": "formula",
+      "label": "Masse volumique",
+      "expr": "ρ = m / V    donc    m = ρ × V    et    V = m / ρ",
+      "md": "Unité SI : le kilogramme par mètre cube (kg/m³). Unité pratique : le gramme par centimètre cube (g/cm³). Conversion : 1 g/cm³ = 1 000 kg/m³."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Flotter ou couler",
+      "md": "Un objet plein et homogène **flotte** sur un liquide si sa masse volumique est **inférieure** à celle du liquide ; il **coule** si elle est **supérieure**.\n\nQuelques valeurs (approximatives) : eau 1 000 kg/m³ ; huile de palme environ 900 kg/m³ ; pétrole lampant environ 800 kg/m³ ; aluminium 2 700 kg/m³ ; fer 7 870 kg/m³ ; or 19 300 kg/m³."
+    },
+    {
+      "type": "method",
+      "title": "Mesurer la masse volumique d'un solide irrégulier",
+      "steps": [
+        "Peser le solide avec une balance : on obtient m.",
+        "Verser de l'eau dans une éprouvette graduée et lire le volume V₁.",
+        "Plonger doucement le solide dans l'eau (il doit être entièrement immergé) et lire le nouveau volume V₂.",
+        "Calculer le volume du solide : V = V₂ − V₁.",
+        "Calculer ρ = m / V, puis comparer avec un tableau de valeurs pour identifier la substance."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "L'huile de palme du marché",
+      "statement": "Un bidon contient 20 L d'huile de palme. La masse de l'huile seule est 18 kg. Calcule la masse volumique de cette huile en kg/m³ puis en g/cm³.",
+      "steps": [
+        "Conversion du volume : 20 L = 20 dm³ = 0,020 m³.",
+        "ρ = m / V = 18 kg / 0,020 m³ = 900 kg/m³.",
+        "En g/cm³ : 900 / 1 000 = 0,9 g/cm³.",
+        "0,9 g/cm³ < 1 g/cm³ : l'huile flotte sur l'eau, ce que l'on observe dans une marmite."
+      ],
+      "result": "ρ = 900 kg/m³ = 0,9 g/cm³."
+    },
+    {
+      "type": "example",
+      "title": "Identifier un caillou",
+      "statement": "Ngono pèse un caillou ramassé près d'une carrière : 54 g. Elle le plonge dans une éprouvette contenant 50 mL d'eau ; le niveau monte à 70 mL. Calcule la masse volumique du caillou.",
+      "steps": [
+        "Volume du caillou : V = 70 − 50 = 20 mL = 20 cm³.",
+        "ρ = m / V = 54 g / 20 cm³ = 2,7 g/cm³.",
+        "En kg/m³ : 2,7 × 1 000 = 2 700 kg/m³."
+      ],
+      "result": "ρ = 2,7 g/cm³, valeur proche de celle des roches comme le granite."
+    },
+    {
+      "type": "example",
+      "title": "Trouver une masse à partir du volume",
+      "statement": "Quelle est la masse de 5 L de pétrole lampant de masse volumique 800 kg/m³ ?",
+      "steps": [
+        "5 L = 0,005 m³.",
+        "m = ρ × V = 800 × 0,005 = 4 kg."
+      ],
+      "result": "m = 4 kg.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quelle est l'unité de la masse volumique dans le Système international (SI) ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "g/cm³",
+            "whyWrong": "C'est une unité pratique, très utilisée, mais pas l'unité SI."
+          },
+          {
+            "id": "b",
+            "label": "kg/m³"
+          },
+          {
+            "id": "c",
+            "label": "kg/L",
+            "whyWrong": "Le litre n'est pas l'unité SI de volume."
+          },
+          {
+            "id": "d",
+            "label": "N/kg",
+            "whyWrong": "C'est l'unité de l'intensité de la pesanteur g."
+          }
+        ],
+        "answer": "b",
+        "hint": "Unité SI de masse : kg ; unité SI de volume : m³.",
+        "steps": [
+          "ρ = m / V avec m en kg et V en m³, donc ρ s'exprime en kg/m³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Un sirop de 250 cm³ a une masse de 300 g. Calcule sa masse volumique en g/cm³.",
+        "answer": "1.2",
+        "tolerance": 0.01,
+        "hint": "Applique ρ = m / V avec m en g et V en cm³.",
+        "steps": [
+          "ρ = 300 / 250 = 1,2 g/cm³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "L'éthanol a une masse volumique de 0,79 g/cm³. Exprime-la en kg/m³.",
+        "answer": "790",
+        "hint": "1 g/cm³ = 1 000 kg/m³.",
+        "steps": [
+          "0,79 × 1 000 = 790 kg/m³."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une tige de fer a un volume de 50 cm³. La masse volumique du fer est 7,8 g/cm³. Calcule la masse de la tige en grammes.",
+        "answer": "390",
+        "hint": "m = ρ × V.",
+        "steps": [
+          "m = 7,8 × 50 = 390 g."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : quand 100 g de glace fondent complètement, on obtient 100 g d'eau liquide.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Que devient la masse lors d'un changement d'état ?",
+        "steps": [
+          "Lors d'un changement d'état, la masse se conserve : 100 g de glace donnent 100 g d'eau.",
+          "Seul le volume change un peu."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Un bidon de 20 L d'huile a une masse de 20 kg, comme 20 L d'eau.",
+      "why": "L'égalité « 1 L = 1 kg » n'est vraie (environ) que pour l'eau. Chaque substance a sa propre masse volumique.",
+      "right": "m = ρ × V : pour l'huile (900 kg/m³), 20 L = 0,020 m³ ont une masse de 18 kg."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer ρ = 54 g / 70 cm³ en prenant le niveau final de l'éprouvette comme volume du solide.",
+      "why": "Le niveau final contient l'eau et le solide. Le volume du solide est seulement la montée du niveau.",
+      "right": "V = V₂ − V₁ = 70 − 50 = 20 cm³, puis ρ = 54 / 20 = 2,7 g/cm³."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Trois états : solide (forme et volume propres), liquide (volume propre seulement), gaz (ni forme ni volume propres).",
+        "Fusion, solidification, vaporisation, liquéfaction, sublimation, condensation.",
+        "Pendant un changement d'état d'un corps pur, la masse se conserve et la température reste constante.",
+        "ρ = m / V ; unité SI kg/m³ ; 1 g/cm³ = 1 000 kg/m³.",
+        "Volume d'un solide irrégulier : V = V₂ − V₁ par déplacement d'eau.",
+        "Un objet flotte si sa masse volumique est inférieure à celle du liquide."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Formule de la masse volumique",
+          "back": "ρ = m / V"
+        },
+        {
+          "front": "1 g/cm³ = ? kg/m³",
+          "back": "1 000 kg/m³"
+        },
+        {
+          "front": "Masse volumique de l'eau",
+          "back": "1 000 kg/m³ soit 1 g/cm³"
+        },
+        {
+          "front": "Liquide → gaz",
+          "back": "Vaporisation"
+        },
+        {
+          "front": "Gaz → liquide",
+          "back": "Liquéfaction"
+        },
+        {
+          "front": "1 L = ? cm³",
+          "back": "1 000 cm³ (et 1 mL = 1 cm³)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le beurre de karité laissé au soleil devient liquide. Comment s'appelle ce changement d'état ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "La solidification",
+              "whyWrong": "La solidification est le passage liquide → solide."
+            },
+            {
+              "id": "b",
+              "label": "La fusion"
+            },
+            {
+              "id": "c",
+              "label": "La vaporisation",
+              "whyWrong": "La vaporisation est le passage liquide → gaz."
+            }
+          ],
+          "answer": "b",
+          "hint": "On passe de l'état solide à l'état liquide.",
+          "steps": [
+            "Solide → liquide : c'est la fusion."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une pièce d'aluminium (ρ = 2,7 g/cm³) a une masse de 540 g. Calcule son volume en cm³.",
+          "answer": "200",
+          "hint": "V = m / ρ.",
+          "steps": [
+            "V = 540 / 2,7 = 200 cm³."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MATCH",
+          "difficulty": 2,
+          "prompt": "Associe chaque passage à son nom.",
+          "data": {
+            "left": [
+              {
+                "id": "1",
+                "label": "Liquide → solide"
+              },
+              {
+                "id": "2",
+                "label": "Gaz → liquide"
+              },
+              {
+                "id": "3",
+                "label": "Solide → gaz"
+              }
+            ],
+            "right": [
+              {
+                "id": "a",
+                "label": "Sublimation"
+              },
+              {
+                "id": "b",
+                "label": "Solidification"
+              },
+              {
+                "id": "c",
+                "label": "Liquéfaction"
+              }
+            ]
+          },
+          "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
+          "hint": "Pense à la buée sur une bouteille fraîche pour gaz → liquide.",
+          "steps": [
+            "Liquide → solide : solidification.",
+            "Gaz → liquide : liquéfaction.",
+            "Solide → gaz : sublimation."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : un bloc de bois de masse volumique 650 kg/m³ coule dans l'eau.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "f",
+          "hint": "Compare 650 kg/m³ avec la masse volumique de l'eau.",
+          "steps": [
+            "650 kg/m³ < 1 000 kg/m³.",
+            "Le bois a une masse volumique plus faible que l'eau : il flotte."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Une éprouvette vide a une masse de 120 g. Remplie de 50 mL d'une huile, elle a une masse de 166 g. Calcule la masse volumique de l'huile en g/cm³.",
+          "answer": "0.92",
+          "tolerance": 0.01,
+          "hint": "Trouve d'abord la masse de l'huile seule.",
+          "steps": [
+            "Masse de l'huile : 166 − 120 = 46 g.",
+            "V = 50 mL = 50 cm³.",
+            "ρ = 46 / 50 = 0,92 g/cm³."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range les étapes pour déterminer la masse volumique d'un caillou.",
+          "data": {
+            "items": [
+              {
+                "id": "c",
+                "label": "Calculer ρ = m / V"
+              },
+              {
+                "id": "p",
+                "label": "Peser le caillou"
+              },
+              {
+                "id": "i",
+                "label": "Immerger le caillou et lire V₂"
+              },
+              {
+                "id": "l",
+                "label": "Lire le volume d'eau V₁ dans l'éprouvette"
+              },
+              {
+                "id": "v",
+                "label": "Calculer V = V₂ − V₁"
+              }
+            ]
+          },
+          "answer": "p,l,i,v,c",
+          "hint": "On pèse le caillou sec avant de le mouiller.",
+          "steps": [
+            "Peser le caillou sec.",
+            "Lire V₁.",
+            "Immerger et lire V₂.",
+            "V = V₂ − V₁.",
+            "ρ = m / V."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "slug": "bepc-sci-masse-poids",
+  "locale": "fr",
+  "topicCode": "FX.PHY.POIDS_4E",
+  "title": "Masse et poids : la relation P = m × g",
+  "subject": "PHY",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Mécanique",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer la masse et le poids",
+    "Mesurer une masse et un poids avec le bon appareil",
+    "Utiliser la relation P = m × g"
+  ],
+  "competences": [
+    "Calculer un poids ou une masse en convertissant les unités",
+    "Comparer le poids d'un même objet sur la Terre et sur la Lune"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.MEC.1"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au marché de Mokolo, la commerçante pèse un sac de riz sur une balance : « 25 kilos ». Un astronaute de 60 kg pèserait pourtant beaucoup moins sur la Lune. Pourquoi sa balance dirait-elle la même chose, mais pas un autre appareil ? Il faut séparer **masse** et **poids**."
+    },
+    {
+      "type": "definition",
+      "term": "Masse",
+      "md": "La **masse** m mesure la **quantité de matière** d'un objet. Elle ne change pas d'un lieu à l'autre. Unité : le **kilogramme (kg)** ; instrument : la **balance**. 1 t = 1 000 kg ; 1 kg = 1 000 g."
+    },
+    {
+      "type": "definition",
+      "term": "Poids",
+      "md": "Le **poids** P est la **force** d'attraction exercée par un astre (la Terre, la Lune…) sur un objet. Unité : le **newton (N)** ; instrument : le **dynamomètre**. Le poids **change** selon l'astre où l'on se trouve."
+    },
+    {
+      "type": "explain",
+      "title": "Les caractéristiques du poids",
+      "md": "Le poids est une force **verticale**, dirigée **vers le bas** (vers le centre de la Terre). Son point d'application est le **centre de gravité** de l'objet. Sa valeur dépend de la masse et du lieu.\n\nUn objet suspendu à un fil tire sur le fil : le poids est l'action de la Terre sur l'objet.",
+      "simpler": "La masse, c'est « combien de matière ». Le poids, c'est « combien la Terre tire dessus »."
+    },
+    {
+      "type": "formula",
+      "label": "Relation entre poids et masse",
+      "expr": "P = m × g    donc    m = P / g",
+      "md": "P en newtons (N), m en kilogrammes (kg), g en N/kg. **g** est l'intensité de la pesanteur : environ **9,8 N/kg** sur la Terre, arrondi à **10 N/kg** dans les exercices ; environ **1,6 N/kg** sur la Lune."
+    },
+    {
+      "type": "lab",
+      "title": "Le poids change, pas la masse",
+      "md": "P = m × g. Choisis la masse et la valeur de g de l'astre : g = 10 N/kg sur la Terre (valeur du cours), 1,6 N/kg sur la Lune.",
+      "params": [
+        {
+          "name": "m",
+          "label": "Masse m",
+          "unit": "kg",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "value": 50
+        },
+        {
+          "name": "g",
+          "label": "g de l'astre",
+          "unit": "N/kg",
+          "min": 1.6,
+          "max": 10,
+          "step": 0.1,
+          "value": 10
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 100,
+        "yMin": 0,
+        "yMax": 1000,
+        "xLabel": "masse (kg)",
+        "yLabel": "poids (N)",
+        "curves": [
+          {
+            "expr": "x*g",
+            "label": "astre choisi"
+          },
+          {
+            "expr": "x*10",
+            "label": "Terre (g = 10)"
+          },
+          {
+            "expr": "x*1.6",
+            "label": "Lune (g = 1,6)"
+          }
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Poids P = m × g",
+          "expr": "m*g",
+          "unit": "N",
+          "digits": 1
+        },
+        {
+          "label": "Masse sur cet astre",
+          "expr": "m",
+          "unit": "kg",
+          "digits": 0
+        }
+      ],
+      "caption": "Les valeurs par défaut donnent le sac de ciment du cours : 50 kg → 500 N."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi g change selon l'astre",
+      "md": "Tout objet qui a une masse attire les autres : plus un astre est massif, plus son attraction est forte. La Lune est environ 80 fois moins massive que la Terre : son attraction à la surface est environ **6 fois plus faible**, d'où g ≈ 1,6 N/kg. Sur la Terre, g varie très légèrement avec l'altitude et le lieu, mais on prend 10 N/kg en exercice.\n\nEn pesant un objet sur Terre puis sur la Lune avec un dynamomètre, on lit deux poids différents pour **la même masse**.",
+      "more": "Dans l'espace, loin de tout astre, un objet n'a pratiquement plus de poids, mais il garde sa masse."
+    },
+    {
+      "type": "method",
+      "title": "Calculer un poids ou une masse",
+      "steps": [
+        "Identifier ce qui est donné : m, P ou g.",
+        "Convertir la masse en kg (g ÷ 1 000 ; t × 1 000).",
+        "Écrire la relation adaptée : P = m × g ou m = P / g.",
+        "Remplacer par les valeurs et calculer.",
+        "Donner le résultat avec l'unité : N pour un poids, kg pour une masse."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Poids d'un sac de ciment",
+      "statement": "Un sac de ciment a une masse de 50 kg. Calcule son poids sur la Terre (g = 10 N/kg).",
+      "steps": [
+        "P = m × g = 50 × 10.",
+        "P = 500 N."
+      ],
+      "result": "Le poids du sac est de 500 N."
+    },
+    {
+      "type": "example",
+      "title": "Masse à partir du poids",
+      "statement": "Un dynamomètre indique 250 N pour un colis. Quelle est sa masse (g = 10 N/kg) ?",
+      "steps": [
+        "m = P / g = 250 / 10.",
+        "m = 25 kg."
+      ],
+      "result": "La masse du colis est de 25 kg."
+    },
+    {
+      "type": "example",
+      "title": "Sur la Lune",
+      "statement": "Un élève de 45 kg se rend sur la Lune (g = 1,6 N/kg). Calcule son poids sur la Lune, puis sa masse là-bas.",
+      "steps": [
+        "P = 45 × 1,6 = 72 N.",
+        "La masse ne dépend pas du lieu : elle reste 45 kg."
+      ],
+      "result": "P = 72 N ; m = 45 kg.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire « Mon poids est de 60 kg ».",
+      "why": "Le kilogramme est l'unité de masse. Dans la vie courante on dit « poids » à la place de « masse », mais en physique ce sont deux grandeurs différentes.",
+      "right": "Ma masse est de 60 kg ; mon poids est d'environ 600 N."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Sur la Lune, la masse d'un objet diminue. »",
+      "why": "La quantité de matière ne change pas ; seule l'attraction de l'astre est plus faible.",
+      "right": "La masse est la même ; le poids est environ 6 fois plus petit."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi un astronaute « pèse moins » sur la Lune mais ne maigrit pas.",
+      "model": "Sur la Lune, l'attraction est plus faible que sur la Terre : l'intensité de la pesanteur g est d'environ 1,6 N/kg contre 10 N/kg. Son **poids** diminue donc. Mais il contient toujours la même quantité de matière : sa **masse** reste la même.",
+      "checklist": [
+        "J'ai distingué masse et poids",
+        "J'ai parlé de g plus petit sur la Lune",
+        "J'ai dit que la masse ne change pas"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "Le chargement du camion",
+      "situation": "À Bertoua, un camion transporte **40 sacs de cacao** de **60 kg** chacun. On prend g = 10 N/kg. Le pont qu'il doit traverser est limité à une masse de **3 t**.",
+      "tasks": [
+        {
+          "prompt": "Calcule la masse totale du chargement en kg puis en tonnes.",
+          "points": 2,
+          "answer": "40 × 60 = 2 400 kg = **2,4 t**."
+        },
+        {
+          "prompt": "Calcule le poids du chargement.",
+          "points": 2,
+          "hint": "P = m × g.",
+          "answer": "P = 2 400 × 10 = **24 000 N**."
+        },
+        {
+          "prompt": "Le camion à vide a une masse de 1,2 t. Peut-il passer le pont ? Justifie.",
+          "points": 2,
+          "answer": "Masse totale : 2,4 + 1,2 = 3,6 t, plus que 3 t : **il ne peut pas passer**."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Quel instrument mesure un poids ?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Le dynamomètre"
+          },
+          {
+            "id": "b",
+            "label": "La balance",
+            "whyWrong": "La balance mesure une masse."
+          },
+          {
+            "id": "c",
+            "label": "L'ampèremètre",
+            "whyWrong": "Il mesure une intensité électrique."
+          }
+        ],
+        "answer": "a",
+        "hint": "Le poids est une force.",
+        "steps": [
+          "Un poids se mesure avec un dynamomètre, en newtons."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Calcule le poids, en newtons, d'un objet de masse 8 kg (g = 10 N/kg).",
+        "answer": "80",
+        "hint": "P = m × g.",
+        "steps": [
+          "P = 8 × 10 = 80 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Un objet a un poids de 350 N (g = 10 N/kg). Calcule sa masse en kg.",
+        "answer": "35",
+        "hint": "m = P / g.",
+        "steps": [
+          "m = 350 / 10 = 35 kg."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Un sac a une masse de 750 g. Calcule son poids en newtons (g = 10 N/kg).",
+        "answer": "7.5",
+        "hint": "Convertis 750 g en kg.",
+        "steps": [
+          "750 g = 0,75 kg.",
+          "P = 0,75 × 10 = 7,5 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : la masse d'un objet est la même sur la Terre et sur la Lune.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Quantité de matière.",
+        "steps": [
+          "La masse ne dépend pas du lieu ; seul le poids change."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "La masse (kg, balance) est la quantité de matière ; elle ne change pas.",
+        "Le poids (N, dynamomètre) est l'attraction de l'astre ; il change selon le lieu.",
+        "Le poids est vertical, dirigé vers le bas.",
+        "P = m × g avec g ≈ 10 N/kg sur la Terre et ≈ 1,6 N/kg sur la Lune.",
+        "Toujours convertir la masse en kg avant de calculer."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité de la masse ?",
+          "back": "Le kilogramme (kg)."
+        },
+        {
+          "front": "Unité du poids ?",
+          "back": "Le newton (N)."
+        },
+        {
+          "front": "Relation entre P et m ?",
+          "back": "P = m × g."
+        },
+        {
+          "front": "Valeur de g sur la Terre ?",
+          "back": "Environ 9,8 N/kg, arrondie à 10 N/kg."
+        },
+        {
+          "front": "Direction du poids ?",
+          "back": "Verticale, vers le bas."
+        },
+        {
+          "front": "Instrument pour mesurer un poids ?",
+          "back": "Le dynamomètre."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Le poids d'un objet s'exprime en :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "newtons"
+            },
+            {
+              "id": "b",
+              "label": "kilogrammes",
+              "whyWrong": "Unité de masse."
+            },
+            {
+              "id": "c",
+              "label": "litres",
+              "whyWrong": "Unité de volume."
+            }
+          ],
+          "answer": "a",
+          "hint": "Une force.",
+          "steps": [
+            "Le poids est une force : newton."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Poids, en N, d'un enfant de 32 kg (g = 10 N/kg) ?",
+          "answer": "320",
+          "hint": "P = m × g.",
+          "steps": [
+            "32 × 10 = 320 N."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Un sac de 2,5 t : quel poids en newtons (g = 10 N/kg) ?",
+          "answer": "25000",
+          "hint": "2,5 t = 2 500 kg.",
+          "steps": [
+            "2 500 × 10 = 25 000 N."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les affirmations vraies.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Le poids dépend de l'astre"
+            },
+            {
+              "id": "b",
+              "label": "La masse se mesure avec une balance"
+            },
+            {
+              "id": "c",
+              "label": "Le poids se mesure en kilogrammes",
+              "whyWrong": "Il se mesure en newtons."
+            }
+          ],
+          "answer": "a,b",
+          "hint": "Unités et instruments.",
+          "steps": [
+            "Poids : N, dynamomètre ; masse : kg, balance."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : le poids est une force verticale dirigée vers le bas.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Vers le centre de la Terre.",
+          "steps": [
+            "C'est l'attraction vers le centre de l'astre."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "slug": "bepc-math-racines-carrees",
+  "locale": "fr",
+  "topicCode": "FM.RADICAUX",
+  "title": "Racines carrées : définition, propriétés et simplification",
+  "subject": "MATH",
+  "exams": ["BEPC", "CL_3E"],
+  "level": "3e",
+  "series": [],
+  "chapter": "Racines carrées",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Connaître la définition de la racine carrée d'un nombre positif",
+    "Utiliser les propriétés du produit et du quotient pour simplifier une écriture",
+    "Rendre rationnel le dénominateur d'une fraction"
+  ],
+  "competences": [
+    "Écrire un nombre sous la forme a√b avec b entier le plus petit possible",
+    "Calculer avec des racines carrées en utilisant les identités remarquables"
+  ],
+  "prerequisites": ["PF.MATH.RELATIFS_4E", "MATH.CALC_LITT"],
+  "syllabusRefs": ["BEPC-MATH.NC.3"],
+  "sources": [],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Un menuisier de Nkongsamba doit fabriquer une table carrée de 2 m² de surface. Quelle doit être la longueur du côté ? Il cherche un nombre dont le carré vaut 2 : c'est **√2**, environ 1,414 m. Aucune fraction ne donne exactement ce nombre.\n\nLes racines carrées apparaissent dès qu'on utilise Pythagore ou qu'on calcule une diagonale. Au BEPC, on demande souvent de les **simplifier** et de **rendre rationnel** un dénominateur."
+    },
+    {
+      "type": "lab",
+      "title": "Produit : oui. Somme : non.",
+      "md": "Compare les quatre résultats. √(a × b) = √a × √b, mais √(a + b) n'est pas √a + √b.",
+      "params": [
+        {
+          "name": "a",
+          "label": "a",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "value": 9
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "value": 16
+        }
+      ],
+      "outputs": [
+        {
+          "label": "√(a × b)",
+          "expr": "sqrt(a*b)",
+          "digits": 3
+        },
+        {
+          "label": "√a × √b",
+          "expr": "sqrt(a)*sqrt(b)",
+          "digits": 3
+        },
+        {
+          "label": "√(a + b)",
+          "expr": "sqrt(a+b)",
+          "digits": 3
+        },
+        {
+          "label": "√a + √b",
+          "expr": "sqrt(a)+sqrt(b)",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Racine carrée",
+      "md": "Soit a un nombre **positif ou nul**. La **racine carrée** de a, notée √a, est le nombre **positif** dont le carré est a.\n\nAinsi √a ≥ 0 et (√a)² = a. Exemples : √49 = 7 ; √0,25 = 0,5 ; √0 = 0. Un nombre négatif n'a pas de racine carrée."
+    },
+    {
+      "type": "explain",
+      "title": "Racine carrée et carré",
+      "md": "Pour tout nombre a ≥ 0 : (√a)² = a et √(a²) = a.\n\nAttention, si le nombre est négatif : √((−5)²) = √25 = 5, et non −5. La racine carrée donne **toujours** un résultat positif.\n\nLes carrés parfaits à connaître : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144.",
+      "simpler": "La racine carrée « défait » le carré : si l'aire d'un carré est 36 m², son côté est √36 = 6 m.",
+      "more": "√2, √3, √5… ne sont pas des nombres décimaux ni des fractions : ce sont des nombres **irrationnels**. On garde la valeur exacte √2 dans les calculs et on n'arrondit qu'à la fin."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Produit et quotient",
+      "md": "Pour tous nombres a ≥ 0 et b ≥ 0 :\n\n- √(a × b) = √a × √b\n- √(a / b) = √a / √b, pour b > 0\n\n**Mais en général, √(a + b) ≠ √a + √b.**"
+    },
+    {
+      "type": "example",
+      "title": "Simplifier une racine carrée",
+      "statement": "Écris √50 et √72 sous la forme a√b, avec b entier le plus petit possible.",
+      "steps": [
+        "On cherche le plus grand carré parfait qui divise le nombre.",
+        "50 = 25 × 2, donc √50 = √25 × √2 = 5√2.",
+        "72 = 36 × 2, donc √72 = √36 × √2 = 6√2."
+      ],
+      "result": "√50 = 5√2 et √72 = 6√2."
+    },
+    {
+      "type": "method",
+      "title": "Réduire une somme de racines carrées",
+      "steps": [
+        "Simplifie chaque racine sous la forme a√b.",
+        "Regroupe les termes qui ont le même radical √b, comme des termes semblables.",
+        "Additionne ou soustrais les coefficients : 2√3 + 3√3 = 5√3.",
+        "Les racines différentes (√2 et √3) ne se regroupent pas."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Somme de racines carrées",
+      "statement": "Écris A = √12 + √27 − √75 sous la forme a√3.",
+      "steps": [
+        "√12 = √4 × √3 = 2√3.",
+        "√27 = √9 × √3 = 3√3.",
+        "√75 = √25 × √3 = 5√3.",
+        "A = 2√3 + 3√3 − 5√3 = 0√3 = 0."
+      ],
+      "result": "A = 0."
+    },
+    {
+      "type": "explain",
+      "title": "Rendre rationnel un dénominateur",
+      "md": "On préfère écrire une fraction **sans racine au dénominateur**. On multiplie le numérateur et le dénominateur par la même racine :\n\n- 6 / √3 = (6 × √3) / (√3 × √3) = 6√3 / 3 = 2√3.\n\nPour un dénominateur comme √5 − 1, on utilise l'identité (a − b)(a + b) = a² − b² : on multiplie par √5 + 1, et (√5 − 1)(√5 + 1) = 5 − 1 = 4.",
+      "simpler": "Multiplier en haut et en bas par le même nombre ne change pas la fraction, et √3 × √3 = 3 fait disparaître la racine.",
+      "more": "Exemple complet : 8 / (√5 − 1) = 8(√5 + 1) / 4 = 2(√5 + 1) = 2√5 + 2."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 180'><rect x='40' y='40' width='100' height='100' fill='#ecfdf5' stroke='#047857' stroke-width='2'/><line x1='40' y1='140' x2='140' y2='40' stroke='#b45309' stroke-width='2'/><text x='84' y='158' font-size='13'>1</text><text x='24' y='94' font-size='13'>1</text><text x='96' y='84' font-size='13' fill='#b45309'>√2</text><text x='150' y='94' font-size='11' fill='#0f172a'>aire 1</text></svg>",
+      "alt": "Carré de côté 1 avec une diagonale en orange qui mesure √2.",
+      "caption": "La diagonale d'un carré de côté 1 mesure √(1² + 1²) = √2."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Que vaut √49 ?",
+        "choices": [
+          { "id": "a", "label": "7" },
+          { "id": "b", "label": "−7", "whyWrong": "Une racine carrée est toujours positive." },
+          { "id": "c", "label": "24,5", "whyWrong": "La racine carrée n'est pas la moitié du nombre." }
+        ],
+        "answer": "a",
+        "hint": "Quel nombre positif a pour carré 49 ?",
+        "steps": ["7² = 49 et 7 ≥ 0, donc √49 = 7."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : √9 + √16 = √25.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "f",
+        "hint": "Calcule chaque membre.",
+        "steps": ["√9 + √16 = 3 + 4 = 7.", "√25 = 5.", "7 ≠ 5 : on ne peut pas additionner sous la racine."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complète : √50 = [1]√2.",
+        "answer": "[\"5\"]",
+        "data": { "blanks": [{ "accept": ["5"], "numeric": true }] },
+        "hint": "50 = 25 × 2.",
+        "steps": ["√50 = √25 × √2 = 5√2."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complète : √12 + √27 = [1]√3.",
+        "answer": "[\"5\"]",
+        "data": { "blanks": [{ "accept": ["5"], "numeric": true }] },
+        "hint": "12 = 4 × 3 et 27 = 9 × 3.",
+        "steps": ["√12 = 2√3 et √27 = 3√3.", "2√3 + 3√3 = 5√3."]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "√(16 + 9) = √16 + √9 = 7",
+      "why": "La racine carrée ne se distribue pas sur une somme. √(16 + 9) = √25 = 5.",
+      "right": "√(a + b) ≠ √a + √b ; seule √(ab) = √a × √b est vraie"
+    },
+    {
+      "type": "mistake",
+      "wrong": "2√3 + 3√2 = 5√5",
+      "why": "On ne peut regrouper que des termes ayant le même radical, comme on ne regroupe que des x avec des x.",
+      "right": "2√3 + 3√2 ne se simplifie pas"
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Calcule (√5 + 1)(√5 − 1).",
+        "answer": "4",
+        "hint": "(a + b)(a − b) = a² − b².",
+        "steps": ["(√5)² − 1² = 5 − 1 = 4."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Rends rationnel le dénominateur : 6 / √3 = [1]√3.",
+        "answer": "[\"2\"]",
+        "data": { "blanks": [{ "accept": ["2"], "numeric": true }] },
+        "hint": "Multiplie en haut et en bas par √3.",
+        "steps": ["6 / √3 = 6√3 / (√3 × √3) = 6√3 / 3.", "6√3 / 3 = 2√3."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "√a (a ≥ 0) est le nombre positif dont le carré vaut a.",
+        "√(ab) = √a × √b et √(a/b) = √a / √b ; mais √(a + b) ≠ √a + √b.",
+        "Pour simplifier, on extrait le plus grand carré parfait : √72 = 6√2.",
+        "On ne regroupe que les termes de même radical.",
+        "Pour rendre rationnel un dénominateur, on multiplie par la racine (ou par l'expression conjuguée)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "(√a)² pour a ≥ 0", "back": "a" },
+        { "front": "√(a × b)", "back": "√a × √b (a et b positifs)" },
+        { "front": "Simplifier √18", "back": "√9 × √2 = 3√2" },
+        { "front": "Rendre rationnel 1 / √2", "back": "√2 / 2" },
+        { "front": "√((−3)²)", "back": "3 (une racine carrée est toujours positive)" }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Calcule √0,25.",
+          "answer": "0.5",
+          "hint": "Quel nombre positif a pour carré 0,25 ?",
+          "steps": ["0,5² = 0,25, donc √0,25 = 0,5."]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Calcule (2√3)².",
+          "answer": "12",
+          "hint": "(ab)² = a² × b².",
+          "steps": ["(2√3)² = 2² × (√3)² = 4 × 3 = 12."]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète : √72 = [1]√2.",
+          "answer": "[\"6\"]",
+          "data": { "blanks": [{ "accept": ["6"], "numeric": true }] },
+          "hint": "Cherche le plus grand carré parfait qui divise 72.",
+          "steps": ["72 = 36 × 2.", "√72 = 6√2."]
+        },
+        {
+          "id": "q4",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète : 3√8 − √18 = [1]√2.",
+          "answer": "[\"3\"]",
+          "data": { "blanks": [{ "accept": ["3"], "numeric": true }] },
+          "hint": "√8 = 2√2 et √18 = 3√2.",
+          "steps": ["3√8 = 3 × 2√2 = 6√2.", "√18 = 3√2.", "6√2 − 3√2 = 3√2."]
+        },
+        {
+          "id": "q5",
+          "kind": "CLOZE",
+          "difficulty": 4,
+          "prompt": "Développe : (√3 + 2)² = [1] + [2]√3.",
+          "answer": "[\"7\",\"4\"]",
+          "data": { "blanks": [{ "accept": ["7"], "numeric": true }, { "accept": ["4"], "numeric": true }] },
+          "hint": "(a + b)² = a² + 2ab + b².",
+          "steps": ["(√3)² = 3 ; 2 × √3 × 2 = 4√3 ; 2² = 4.", "(√3 + 2)² = 3 + 4√3 + 4 = 7 + 4√3."]
+        }
+      ]
+    }
+  ]
+}

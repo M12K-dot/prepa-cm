@@ -1,0 +1,399 @@
+{
+  "slug": "gce-o-ict-spreadsheets",
+  "locale": "en",
+  "topicCode": "GO.ICT.SPREADSHEET",
+  "title": "Spreadsheets: formulas, cell references and functions",
+  "subject": "INFO",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4",
+    "FORM_3"
+  ],
+  "level": "Form 4",
+  "series": [],
+  "chapter": "Productivity software",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Describe cells, ranges, rows and columns",
+    "Write formulas and use the order of operations",
+    "Distinguish relative and absolute cell references",
+    "Use SUM, AVERAGE, MAX, MIN, COUNT and IF"
+  ],
+  "competences": [
+    "Predict the result of copying a formula",
+    "Build a simple price, total and percentage table"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.ICT.SOF.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A shopkeeper in Bamenda lists 40 items with quantities and prices. A calculator would need every total typed by hand; a **spreadsheet** calculates all of them once she writes the first formula, and recalculates automatically when a price changes."
+    },
+    {
+      "type": "definition",
+      "term": "Cell, range, formula",
+      "md": "A spreadsheet is a grid of **columns** (letters) and **rows** (numbers). A **cell** is where a column and a row meet and is named by its **cell reference**, such as B3. A **range** is a block of cells, written B2:B6. A **formula** starts with = and calculates a value from other cells."
+    },
+    {
+      "type": "explain",
+      "title": "Formulas and order of operations",
+      "md": "A formula such as **=B2*C2** multiplies the contents of two cells. The operators are +, −, *, / and ^. Calculations follow the usual order: brackets, powers, then multiplication and division, then addition and subtraction. So **=A1+B1*2** multiplies first, while **=(A1+B1)*2** adds first.",
+      "simpler": "Always start with =; use brackets to force the order you want."
+    },
+    {
+      "type": "explain",
+      "title": "Common functions",
+      "md": "- **=SUM(B2:B6)**: adds the numbers in the range.\n- **=AVERAGE(B2:B6)**: the mean.\n- **=MAX(B2:B6)** and **=MIN(B2:B6)**: largest and smallest.\n- **=COUNT(B2:B6)**: how many cells contain numbers (text is not counted).\n- **=IF(C2>=10,\"Pass\",\"Fail\")**: gives one result if the condition is true and another if it is false.\n\nA range B2:D5 has 3 columns × 4 rows = 12 cells."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Relative and absolute references",
+      "md": "A **relative reference** (B2) changes when the formula is copied: copying =B2*C2 one row down gives =B3*C3. An **absolute reference** (**$B$1**) stays fixed. Use it for a value used by many formulas, such as a tax rate or an exchange rate. A mixed reference such as $B1 fixes only the column."
+    },
+    {
+      "type": "method",
+      "title": "Building a calculation table",
+      "steps": [
+        "Type headings in row 1 and the data below.",
+        "Write the formula in the first result cell, starting with =.",
+        "Use an absolute reference for any constant cell.",
+        "Copy the formula down the column (fill handle).",
+        "Check one result by hand; format cells as currency or percentage if useful."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Totals and functions",
+      "statement": "Cells B2 to B6 contain 12, 15, 9, 14 and 10. Give the results of =SUM(B2:B6), =AVERAGE(B2:B6) and =MAX(B2:B6).",
+      "steps": [
+        "SUM = 12 + 15 + 9 + 14 + 10 = 60.",
+        "AVERAGE = 60 ÷ 5 = 12.",
+        "MAX = 15."
+      ],
+      "result": "60, 12 and 15."
+    },
+    {
+      "type": "example",
+      "title": "Absolute reference",
+      "statement": "Cell B1 holds a discount rate of 10 %. Column A holds prices from A3 downwards. Write the formula for the discount in B3 that can be copied down.",
+      "steps": [
+        "The rate must stay fixed: use $B$1.",
+        "Discount = price × rate: =A3*$B$1.",
+        "Copied down, it becomes =A4*$B$1, and so on."
+      ],
+      "result": "=A3*$B$1."
+    },
+    {
+      "type": "example",
+      "title": "IF",
+      "statement": "Write a formula in D2 that shows \"Pass\" when the mark in C2 is 10 or more and \"Fail\" otherwise.",
+      "steps": [
+        "Condition: C2>=10.",
+        "=IF(C2>=10,\"Pass\",\"Fail\")."
+      ],
+      "result": "=IF(C2>=10,\"Pass\",\"Fail\")."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: every formula in a spreadsheet must begin with the = sign.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "How does the program know it is a formula?",
+        "steps": [
+          "Without =, the entry is treated as text: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which reference never changes when the formula is copied?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "$B$1"
+          },
+          {
+            "id": "b",
+            "label": "B1",
+            "whyWrong": "A relative reference changes."
+          },
+          {
+            "id": "c",
+            "label": "B$1",
+            "whyWrong": "Only the row is fixed."
+          }
+        ],
+        "answer": "a",
+        "hint": "Dollar signs fix the reference.",
+        "steps": [
+          "$B$1 is an absolute reference."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A1 contains 4 and B1 contains 3. Find the value of =A1+B1*2.",
+        "answer": "10",
+        "hint": "Multiply first.",
+        "steps": [
+          "B1 × 2 = 6.",
+          "4 + 6 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "How many cells are in the range B2:D5?",
+        "answer": "12",
+        "hint": "Columns × rows.",
+        "steps": [
+          "3 columns × 4 rows = 12."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "=SUM(B2,B6) adds all the cells from B2 to B6.",
+      "why": "A comma lists only the two named cells. A colon denotes the range.",
+      "right": "=SUM(B2:B6)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Copying =A2*B1 down, where B1 holds a constant, and expecting B1 to stay.",
+      "why": "B1 is a relative reference and moves down with the formula (B2, B3 …).",
+      "right": "Use =A2*$B$1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Cells A1 to A4 contain 8, 6, 10 and text \"n/a\". Find the result of =COUNT(A1:A4).",
+        "answer": "3",
+        "hint": "Only numbers are counted.",
+        "steps": [
+          "8, 6 and 10 are numbers; the text is ignored."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "B1 holds 18 (the VAT rate in %), A2 holds the price 20 000. The formula in C2 is =A2*$B$1/100. Find the value in C2.",
+        "answer": "3600",
+        "hint": "Substitute.",
+        "steps": [
+          "20 000 × 18 ÷ 100 = 3 600."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a spreadsheet is better than a calculator for a shop's weekly sales.",
+      "model": "A spreadsheet stores the data and the formulas. When a price or a quantity changes, every total is recalculated automatically. We can copy a formula down hundreds of rows, avoid retyping and reduce mistakes, and we can draw charts from the same cells.",
+      "checklist": [
+        "Mentions automatic recalculation",
+        "Mentions copying formulas",
+        "Mentions fewer mistakes or charts"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A market stall sheet",
+      "situation": "Row 1 has headings: Item (A), Quantity (B), Unit price in FCFA (C), Total (D). Rows 2 to 5 hold: tomatoes 10 and 500, onions 8 and 250, plantains 5 and 1 200, eggs 6 and 100.",
+      "tasks": [
+        {
+          "prompt": "(a) Write the formula for the total of tomatoes in D2.",
+          "answer": "**=B2*C2**."
+        },
+        {
+          "prompt": "(b) Find the value of =SUM(D2:D5).",
+          "answer": "5 000 + 2 000 + 6 000 + 600 = **13 600**."
+        },
+        {
+          "prompt": "(c) Write a formula in D6 that applies a 5 % discount stored in cell F1 to that sum.",
+          "answer": "**=SUM(D2:D5)*(1-$F$1)**, with F1 = 5 % (0.05)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A cell reference names the column then the row, such as C4.",
+        "Formulas begin with = and follow the usual order of operations.",
+        "SUM, AVERAGE, MAX, MIN, COUNT and IF are the main functions.",
+        "Relative references change when copied; absolute references ($B$1) do not.",
+        "A range uses a colon: B2:B6.",
+        "Spreadsheets recalculate automatically."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Cell reference",
+          "back": "Column letter + row number, e.g. C4"
+        },
+        {
+          "front": "Range B2:D5 size",
+          "back": "12 cells"
+        },
+        {
+          "front": "Absolute reference",
+          "back": "$B$1, fixed when copied"
+        },
+        {
+          "front": "SUM",
+          "back": "Adds a range of numbers"
+        },
+        {
+          "front": "COUNT",
+          "back": "Counts cells that contain numbers"
+        },
+        {
+          "front": "IF function",
+          "back": "=IF(condition, result if true, result if false)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which formula adds the numbers in cells A1 to A5?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "=SUM(A1:A5)"
+            },
+            {
+              "id": "b",
+              "label": "=A1:A5",
+              "whyWrong": "It is not a formula that adds."
+            },
+            {
+              "id": "c",
+              "label": "SUM A1 to A5",
+              "whyWrong": "Formulas must start with = and use brackets."
+            }
+          ],
+          "answer": "a",
+          "hint": "Function and range.",
+          "steps": [
+            "=SUM(A1:A5)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A1 = 5, B1 = 4. Find =(A1+B1)*2.",
+          "answer": "18",
+          "hint": "Bracket first.",
+          "steps": [
+            "(5 + 4) × 2 = 18."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The formula =A2*B2 is copied from row 2 to row 3. It becomes",
+          "choices": [
+            {
+              "id": "a",
+              "label": "=A2*B2",
+              "whyWrong": "That is the original."
+            },
+            {
+              "id": "b",
+              "label": "=A3*B2",
+              "whyWrong": "Both references move."
+            },
+            {
+              "id": "c",
+              "label": "=A3*B3"
+            }
+          ],
+          "answer": "c",
+          "hint": "Relative references.",
+          "steps": [
+            "Both references shift down one row."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Cells C1 to C4 contain 10, 20, 30, 40. Find =AVERAGE(C1:C4).",
+          "answer": "25",
+          "hint": "Sum then divide.",
+          "steps": [
+            "100 ÷ 4 = 25."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "D1 = 12. The formula =IF(D1>=10,D1*2,D1/2) is entered in E1. Find the result.",
+          "answer": "24",
+          "hint": "Test the condition.",
+          "steps": [
+            "12 ≥ 10 is true.",
+            "So the result is 12 × 2 = 24."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "slug": "gce-o-eco-elasticity",
+  "locale": "en",
+  "topicCode": "GO.ECO.ELASTICITY",
+  "title": "Price elasticity of demand and supply",
+  "subject": "ECO",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Markets and prices",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Define price elasticity of demand (PED) and of supply (PES)",
+    "Calculate PED and PES and interpret the value",
+    "Explain the factors that influence elasticity",
+    "Predict the effect of a price change on total revenue"
+  ],
+  "competences": [
+    "Compute percentage changes correctly",
+    "Advise a seller on a price change using elasticity"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.ECO.MKT.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "When the price of salt rises, people still buy about the same amount. When the price of tomatoes rises a little, many buyers switch to other vegetables. **Elasticity** measures how strongly quantity reacts to a price change."
+    },
+    {
+      "type": "definition",
+      "term": "Price elasticity of demand (PED)",
+      "md": "PED measures the responsiveness of quantity demanded to a change in price: **PED = % change in quantity demanded ÷ % change in price**. We ignore the minus sign and quote the absolute value."
+    },
+    {
+      "type": "definition",
+      "term": "Price elasticity of supply (PES)",
+      "md": "PES measures the responsiveness of quantity supplied to a change in price: **PES = % change in quantity supplied ÷ % change in price**. It is positive, because suppliers produce more at higher prices."
+    },
+    {
+      "type": "explain",
+      "title": "Interpreting the value",
+      "md": "- PED > 1: **elastic**; quantity changes by a larger percentage than price (luxuries, goods with substitutes).\n- PED < 1: **inelastic**; quantity changes by a smaller percentage (necessities such as salt).\n- PED = 1: **unitary elasticity**.\n- PED = 0: **perfectly inelastic** (vertical demand curve).\n- PED = ∞: **perfectly elastic** (horizontal demand curve).",
+      "simpler": "Elastic means stretchy: buyers react a lot."
+    },
+    {
+      "type": "explain",
+      "title": "Determinants of PED",
+      "md": "1. Availability of **substitutes**: more substitutes, more elastic.\n2. **Necessity or luxury**: necessities are inelastic.\n3. **Share of income** spent: a small item such as matches is inelastic.\n4. **Time**: demand is more elastic in the long run, when buyers can adapt.\n5. Habit or addiction makes demand inelastic."
+    },
+    {
+      "type": "explain",
+      "title": "Determinants of PES",
+      "md": "- **Time**: supply is more elastic in the long run.\n- **Stocks and spare capacity**: with spare capacity, output can rise quickly.\n- **Perishability**: fresh produce is harder to store.\n- **Production period**: crops such as cocoa or coffee trees take years, so supply is inelastic in the short run, while a tailor can sew more shirts quickly."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Elasticity and total revenue",
+      "md": "Total revenue = price × quantity.\n- **Elastic demand**: raising price **lowers** revenue (lowering price raises it).\n- **Inelastic demand**: raising price **raises** revenue.\n- **Unitary**: revenue does not change."
+    },
+    {
+      "type": "method",
+      "title": "Calculating elasticity",
+      "steps": [
+        "Find the change in quantity and in price (new − old).",
+        "Divide each change by the original value and multiply by 100 to get percentages.",
+        "Divide % change in quantity by % change in price.",
+        "Ignore the sign for PED.",
+        "Classify the result against 1."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Tomatoes",
+      "statement": "The price of tomatoes rises from 200 FCFA to 250 FCFA per kg. Quantity demanded falls from 400 kg to 300 kg. Find the PED.",
+      "steps": [
+        "% change in price = 50/200 × 100 = 25 %.",
+        "% change in quantity = −100/400 × 100 = −25 %.",
+        "PED = 25/25 = 1."
+      ],
+      "result": "PED = 1: unitary elasticity."
+    },
+    {
+      "type": "example",
+      "title": "Revenue effect",
+      "statement": "A seller of salt raises the price by 10 % and sales fall by 4 %. Find the PED and the effect on revenue.",
+      "steps": [
+        "PED = 4/10 = 0.4: inelastic.",
+        "Revenue = price × quantity: factor 1.10 × 0.96 = 1.056.",
+        "Revenue rises by 5.6 %."
+      ],
+      "result": "PED = 0.4 and revenue rises."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: if demand is inelastic, a price increase raises total revenue.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Quantity falls by a smaller percentage than price rises.",
+        "steps": [
+          "The price effect outweighs the quantity effect: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which good is most likely to have inelastic demand?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Salt"
+          },
+          {
+            "id": "b",
+            "label": "A branded luxury perfume",
+            "whyWrong": "A luxury with many substitutes is elastic."
+          },
+          {
+            "id": "c",
+            "label": "One brand of bottled water among many",
+            "whyWrong": "Many close substitutes make demand elastic."
+          }
+        ],
+        "answer": "a",
+        "hint": "A cheap necessity.",
+        "steps": [
+          "Salt is a necessity with few substitutes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Price rises by 20 % and quantity demanded falls by 30 %. Find the PED (absolute value).",
+        "answer": "1.5",
+        "hint": "30 ÷ 20.",
+        "steps": [
+          "PED = 30/20 = 1.5: elastic."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Price rises by 10 % and quantity supplied rises by 15 %. Find the PES.",
+        "answer": "1.5",
+        "hint": "15 ÷ 10.",
+        "steps": [
+          "PES = 15/10 = 1.5: elastic."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculating the percentage change using the new value as the base.",
+      "why": "The percentage change is measured on the original value.",
+      "right": "Percentage change = change ÷ original × 100."
+    },
+    {
+      "type": "mistake",
+      "wrong": "A PED of 0.4 means demand is elastic.",
+      "why": "Values below 1 are inelastic: quantity responds less than price.",
+      "right": "Elastic means PED > 1."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Price rises from 50 FCFA to 60 FCFA and quantity demanded falls from 200 to 150 units. Find the PED.",
+        "answer": "1.25",
+        "hint": "% changes first.",
+        "steps": [
+          "Price: 10/50 = 20 %.",
+          "Quantity: 50/200 = 25 %.",
+          "PED = 25/20 = 1.25."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "A seller charges 100 FCFA and sells 500 units. PED is 2. After a 10 % price cut, find the new total revenue in FCFA.",
+        "answer": "54000",
+        "hint": "Quantity rises by 20 %.",
+        "steps": [
+          "New price 90; quantity 500 × 1.2 = 600.",
+          "Revenue = 90 × 600 = 54 000 FCFA (before: 50 000)."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why a farmer's supply of cocoa is inelastic in the short run.",
+      "model": "Cocoa trees take several years to grow and bear pods. When the price rises, the farmer cannot produce much more this season, so quantity supplied changes little. Over several years new trees can be planted, so supply becomes more elastic in the long run.",
+      "checklist": [
+        "Mentions the long production period",
+        "Says output cannot rise quickly",
+        "Contrasts short run and long run"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A shop's pricing",
+      "situation": "A shop sells 400 bags of rice per week at 20 000 FCFA. After a rise to 22 000 FCFA it sells 360 bags.",
+      "tasks": [
+        {
+          "prompt": "(a) Find the percentage change in price and in quantity.",
+          "answer": "Price: 2 000/20 000 = **+10 %**. Quantity: −40/400 = **−10 %**."
+        },
+        {
+          "prompt": "(b) Find the PED and describe demand.",
+          "answer": "PED = 10/10 = **1**: unitary elasticity."
+        },
+        {
+          "prompt": "(c) Compare weekly revenue before and after.",
+          "answer": "Before 400 × 20 000 = 8 000 000; after 360 × 22 000 = 7 920 000. Revenue is **almost unchanged (slightly lower)**."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "PED = % change in quantity demanded ÷ % change in price.",
+        "PED > 1 elastic; < 1 inelastic; = 1 unitary.",
+        "Substitutes, necessity, income share and time affect PED.",
+        "PES = % change in quantity supplied ÷ % change in price.",
+        "Supply is more elastic with time, stocks and spare capacity.",
+        "Inelastic demand: a price rise raises revenue."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "PED formula",
+          "back": "% change Qd ÷ % change in price"
+        },
+        {
+          "front": "Elastic demand",
+          "back": "PED greater than 1"
+        },
+        {
+          "front": "Inelastic demand",
+          "back": "PED less than 1"
+        },
+        {
+          "front": "Effect of price rise on revenue when demand is elastic",
+          "back": "Revenue falls"
+        },
+        {
+          "front": "Main determinant of PED",
+          "back": "Availability of substitutes"
+        },
+        {
+          "front": "Why farm supply is inelastic in the short run",
+          "back": "Long production period"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Price rises by 5 % and quantity demanded falls by 10 %. Find the PED.",
+          "answer": "2",
+          "hint": "10 ÷ 5.",
+          "steps": [
+            "10/5 = 2."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "PED = 0.3. Demand is",
+          "choices": [
+            {
+              "id": "a",
+              "label": "elastic",
+              "whyWrong": "Elastic needs a value above 1."
+            },
+            {
+              "id": "b",
+              "label": "inelastic"
+            },
+            {
+              "id": "c",
+              "label": "unitary",
+              "whyWrong": "Unitary needs exactly 1."
+            }
+          ],
+          "answer": "b",
+          "hint": "Below 1.",
+          "steps": [
+            "0.3 < 1: inelastic."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which would make demand more elastic?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "A habit or addiction",
+              "whyWrong": "This makes demand inelastic."
+            },
+            {
+              "id": "b",
+              "label": "The good is a necessity",
+              "whyWrong": "This makes demand inelastic."
+            },
+            {
+              "id": "c",
+              "label": "Many close substitutes"
+            }
+          ],
+          "answer": "c",
+          "hint": "Easy to switch.",
+          "steps": [
+            "Buyers can easily switch to substitutes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Quantity supplied rises from 100 to 130 when price rises from 20 to 24. Find the PES.",
+          "answer": "1.5",
+          "hint": "30 % ÷ 20 %.",
+          "steps": [
+            "Quantity +30 %; price +20 %.",
+            "PES = 30/20 = 1.5."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "PED is 0.5. By what percentage does quantity demanded fall when price rises by 8 %?",
+          "answer": "4",
+          "hint": "% Qd = PED × % P.",
+          "steps": [
+            "0.5 × 8 = 4 %."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "slug": "gce-a-math-moments-equilibrium",
+  "locale": "en",
+  "topicCode": "PG.AMATH.MOMENTS",
+  "title": "Moments, equilibrium and centres of mass",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Mechanics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Calculate the moment of a force about a point",
+    "Use the two conditions for equilibrium of a rigid body",
+    "Find the centre of mass of a system of particles"
+  ],
+  "competences": [
+    "Choose a pivot that removes unknown forces",
+    "Resolve forces perpendicular to a lever arm"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.MATH.PG.4"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Two porters in Kumba carry a 6 m plank loaded with sacks. Who feels the heavier load? The answer depends on **moments**: the turning effect of forces. Take g = 9.8 m s⁻²."
+    },
+    {
+      "type": "explain",
+      "title": "Moment of a force",
+      "md": "The moment of a force F about a point O is F × d, where d is the **perpendicular distance** from O to the line of action of F. Unit: N m. A force at angle θ to a rod of length l has moment F l sin θ.",
+      "simpler": "A longer lever or a harder push turns more."
+    },
+    {
+      "type": "explain",
+      "title": "Equilibrium",
+      "md": "A rigid body is in equilibrium if (1) the resultant force is zero and (2) the sum of moments about any point is zero (clockwise = anticlockwise). Taking moments about a point where an unknown force acts removes that force from the equation. The weight of a uniform body acts at its centre.",
+      "simpler": "Nothing pushes it along and nothing turns it."
+    },
+    {
+      "type": "definition",
+      "term": "Centre of mass",
+      "md": "The point where the whole weight of a body can be taken to act. For particles mᵢ at positions xᵢ: x̄ = Σmᵢxᵢ / Σmᵢ."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Principle of moments",
+      "md": "For equilibrium: sum of clockwise moments = sum of anticlockwise moments, and sum of upward forces = sum of downward forces."
+    },
+    {
+      "type": "formula",
+      "label": "Moment",
+      "expr": "M = F d = F l sin θ"
+    },
+    {
+      "type": "formula",
+      "label": "Centre of mass",
+      "expr": "x̄ = Σmx / Σm"
+    },
+    {
+      "type": "method",
+      "title": "Beam problems",
+      "steps": [
+        "Draw all forces: weights, loads and reactions.",
+        "Choose a pivot at an unknown force.",
+        "Write clockwise moments = anticlockwise moments.",
+        "Solve, then use the vertical force balance for the other reaction.",
+        "Check that reactions are positive."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Loaded beam",
+      "statement": "A uniform beam of length 6 m and weight 196 N rests on supports at its ends A and B. A load of 294 N is placed 2 m from A. Find the reactions.",
+      "steps": [
+        "Moments about A: R_B × 6 = 196 × 3 + 294 × 2 = 1176.",
+        "R_B = 196 N.",
+        "R_A = 490 − 196 = 294 N."
+      ],
+      "result": "R_A = 294 N, R_B = 196 N"
+    },
+    {
+      "type": "example",
+      "title": "Centre of mass",
+      "statement": "Masses of 2 kg, 3 kg and 5 kg are at x = 0, 4 m and 10 m. Find the centre of mass.",
+      "steps": [
+        "x̄ = (0 + 12 + 50)/10."
+      ],
+      "result": "x̄ = 6.2 m"
+    },
+    {
+      "type": "example",
+      "title": "Seesaw",
+      "statement": "A 30 kg child sits 2 m from the pivot. A second child sits 1.5 m on the other side. Find the mass for balance.",
+      "steps": [
+        "30 × 2 = m × 1.5."
+      ],
+      "result": "m = 40 kg"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A rigid body is in equilibrium when:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "the resultant force and the resultant moment are both zero"
+          },
+          {
+            "id": "b",
+            "label": "only the resultant force is zero",
+            "whyWrong": "It might still rotate."
+          },
+          {
+            "id": "c",
+            "label": "only the moments are zero",
+            "whyWrong": "It might still accelerate."
+          }
+        ],
+        "answer": "a",
+        "hint": "Two conditions.",
+        "steps": [
+          "Both."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: the moment of a force depends on the perpendicular distance from the pivot to its line of action.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "M = F d.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A force of 50 N acts at a perpendicular distance of 0.4 m from a pivot. Find its moment in N m.",
+        "answer": "20",
+        "hint": "F × d.",
+        "steps": [
+          "20 N m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A force of 20 N acts at 30° to a rod 0.5 m long, from the pivot. Find its moment in N m.",
+        "answer": "5",
+        "hint": "F l sin θ.",
+        "steps": [
+          "20 × 0.5 × 0.5 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A uniform plank AB of length 4 m and weight 80 N rests on supports at A and at C, 3 m from A. Find the reaction at C in newtons to 1 decimal place.",
+        "tolerance": 0.005,
+        "answer": "53.3",
+        "hint": "Moments about A.",
+        "steps": [
+          "R_C × 3 = 80 × 2.",
+          "R_C = 53.3 N."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A child of mass 25 kg sits 1.8 m from the pivot of a seesaw. Find the mass in kg of a child 1.5 m on the other side for balance.",
+        "answer": "30",
+        "hint": "25 × 1.8 = m × 1.5.",
+        "steps": [
+          "m = 30."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the length along the rod as the lever arm for an inclined force.",
+      "why": "The moment uses the **perpendicular** distance, or l sin θ.",
+      "right": "Resolve or use d = l sin θ."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why we take moments about a support when solving beam problems.",
+      "model": "The force at the pivot has zero moment about it (zero distance), so that unknown disappears from the moment equation and we can solve for another unknown directly.",
+      "checklist": [
+        "I said the force at the pivot has no moment",
+        "I said an unknown is eliminated",
+        "I mentioned solving for the other unknown"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Plank over a stream",
+      "situation": "A uniform plank of length 6 m and mass 40 kg rests on supports at A (one end) and at B, 5 m from A. A man of mass 60 kg stands at the other end, 1 m beyond B.",
+      "tasks": [
+        {
+          "prompt": "Find the reaction at A.",
+          "points": 3,
+          "hint": "Weights: 392 N at the centre and 588 N at the end.",
+          "answer": "Moments about B: R_A × 5 + 588 × 1 = 392 × 2, so R_A = 39.2 N."
+        },
+        {
+          "prompt": "Find the reaction at B.",
+          "points": 1,
+          "hint": "Vertical balance.",
+          "answer": "R_B = 980 − 39.2 = 940.8 N."
+        },
+        {
+          "prompt": "Show that the plank cannot tip, however the man stands on it beyond B.",
+          "points": 3,
+          "hint": "Set R_A = 0.",
+          "answer": "Tipping needs R_A = 0, so 392 × 2 = 588 × d, d = 1.33 m beyond B, but only 1 m is available."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Moment",
+          "back": "Force × perpendicular distance"
+        },
+        {
+          "front": "Equilibrium",
+          "back": "ΣF = 0 and Σ moments = 0"
+        },
+        {
+          "front": "Centre of mass",
+          "back": "Σmx/Σm"
+        },
+        {
+          "front": "Uniform body",
+          "back": "Weight acts at its midpoint"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Moment = F d, with d perpendicular.",
+        "Two conditions for equilibrium.",
+        "Take moments about an unknown force.",
+        "Centre of mass: weighted mean position."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The unit of moment is:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "N m"
+            },
+            {
+              "id": "b",
+              "label": "N",
+              "whyWrong": "That is the unit of force."
+            },
+            {
+              "id": "c",
+              "label": "J",
+              "whyWrong": "Work uses the same dimensions but moment is not energy."
+            }
+          ],
+          "answer": "a",
+          "hint": "Force × distance.",
+          "steps": [
+            "N m."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A force of 600 N acts 1.5 m from a pivot. What distance in metres from the pivot balances a 450 N force on the other side?",
+          "answer": "2",
+          "hint": "600 × 1.5 = 450 × d.",
+          "steps": [
+            "d = 2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the centre of mass of a uniform rod is at its midpoint.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Symmetry.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Masses of 1 kg at x = 0 and 3 kg at x = 4 m. Find the centre of mass in metres.",
+          "answer": "3",
+          "hint": "Σmx/Σm.",
+          "steps": [
+            "12/4 = 3."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A force of 40 N acts perpendicular to a spanner 0.25 m long. Find the moment in N m.",
+          "answer": "10",
+          "hint": "F d.",
+          "steps": [
+            "10."
+          ]
+        }
+      ]
+    }
+  ]
+}

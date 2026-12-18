@@ -1,0 +1,413 @@
+{
+  "slug": "tech-liaisons-mecaniques-degres-liberte",
+  "locale": "fr",
+  "topicCode": "CX.TECH.LIAISONS",
+  "title": "Liaisons mécaniques et degrés de liberté",
+  "subject": "TECH",
+  "exams": [
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BT"
+  ],
+  "level": "Première et Terminale F1, F4",
+  "series": [
+    "F1",
+    "F4"
+  ],
+  "chapter": "Mécanique et construction : liaisons",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Compter les degrés de liberté d'une liaison",
+    "Reconnaître les liaisons usuelles",
+    "Déduire le nombre d'actions supprimées"
+  ],
+  "competences": [
+    "Identifier la liaison entre deux pièces d'un mécanisme"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F1.LIAISONS"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une porte tourne autour de ses charnières. Un tiroir glisse dans ses rails. Une rotule de direction pivote dans plusieurs sens. Chaque fois, deux pièces sont reliées de façon à **autoriser certains mouvements** et à en interdire d'autres. En dessin technique, on nomme ces **liaisons**."
+    },
+    {
+      "type": "definition",
+      "term": "Degrés de liberté (DDL)",
+      "md": "Un solide libre dans l'espace possède **6 degrés de liberté** : 3 translations (T) le long des axes x, y, z et 3 rotations (R) autour de ces axes. Une **liaison** supprime certains de ces mouvements."
+    },
+    {
+      "type": "formula",
+      "label": "Mouvements supprimés",
+      "expr": "Mouvements supprimés = 6 - degrés de liberté",
+      "md": "Un encastrement supprime les 6 mouvements ; une pivot en supprime 5."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Liaisons normalisées usuelles",
+      "md": "- **Encastrement** : 0 DDL.\n- **Pivot** : 1 DDL (1 rotation).\n- **Glissière** : 1 DDL (1 translation).\n- **Hélicoïdale** : 1 DDL (rotation et translation liées).\n- **Pivot glissant** : 2 DDL (1 rotation et 1 translation de même axe).\n- **Rotule (sphérique)** : 3 DDL (3 rotations).\n- **Appui plan** : 3 DDL (2 translations et 1 rotation).\n- **Ponctuelle** : 5 DDL."
+    },
+    {
+      "type": "explain",
+      "title": "Reconnaître une liaison dans un mécanisme",
+      "md": "On se demande quels mouvements sont possibles pour une pièce par rapport à l'autre. Un arbre qui tourne dans un palier lisse sans bouger le long de l'axe : **pivot**. Un tiroir qui coulisse sans tourner : **glissière**. Une vis dans un écrou : **hélicoïdale**. Deux pièces boulonnées : **encastrement**.",
+      "simpler": "On regarde ce qui peut bouger : une rotation, une translation, les deux, ou rien."
+    },
+    {
+      "type": "explain",
+      "title": "Degrés de liberté et schéma",
+      "md": "Au schéma cinématique, chaque liaison a un **symbole normalisé**. Le nombre de DDL de la liaison dit si le mécanisme peut transmettre un mouvement de rotation (pivot), de translation (glissière) ou aucun (encastrement).",
+      "more": "Les liaisons à 5 DDL (ponctuelle) sont rares ; elles apparaissent par exemple avec une bille sur un plan."
+    },
+    {
+      "type": "method",
+      "title": "Identifier une liaison",
+      "steps": [
+        "Définir les deux pièces et un repère.",
+        "Lister les translations possibles de l'une par rapport à l'autre.",
+        "Lister les rotations possibles.",
+        "Compter les DDL puis chercher la liaison correspondante dans le tableau normalisé."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Une porte",
+      "statement": "Une porte tourne autour d'un axe vertical et ne peut ni translater ni tourner autrement. Quelle liaison et combien de DDL ?",
+      "steps": [
+        "Une seule rotation possible : 1 DDL.",
+        "Liaison pivot.",
+        "Mouvements supprimés : 6 − 1 = 5."
+      ],
+      "result": "Pivot, 1 DDL, 5 mouvements supprimés."
+    },
+    {
+      "type": "example",
+      "title": "Un tiroir",
+      "statement": "Un tiroir coulisse dans une rainure sans pouvoir tourner. Liaison ?",
+      "steps": [
+        "Une seule translation possible : 1 DDL.",
+        "Liaison glissière."
+      ],
+      "result": "Glissière, 1 DDL."
+    },
+    {
+      "type": "example",
+      "title": "Un vérin",
+      "statement": "La tige d'un vérin se déplace dans son corps et peut aussi tourner autour de son axe. Liaison et DDL ?",
+      "steps": [
+        "Une translation et une rotation de même axe : 2 DDL.",
+        "Liaison pivot glissant.",
+        "Mouvements supprimés : 4."
+      ],
+      "result": "Pivot glissant, 2 DDL."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Nombre de degrés de liberté d'un solide libre dans l'espace ?",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "3 T + 3 R.",
+        "steps": [
+          "6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Un encastrement supprime :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "les 6 mouvements"
+          },
+          {
+            "id": "b",
+            "label": "une seule rotation",
+            "whyWrong": "C'est trop peu : il bloque tout."
+          }
+        ],
+        "answer": "a",
+        "hint": "0 DDL.",
+        "steps": [
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Une liaison pivot a 1 DDL. Combien de mouvements supprime-t-elle ?",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "6 − 1.",
+        "steps": [
+          "5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Combien de DDL pour une rotule ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "3 rotations.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Combien de DDL pour un appui plan ?",
+        "answer": "3",
+        "tolerance": 0,
+        "hint": "2 T + 1 R.",
+        "steps": [
+          "3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Une liaison supprime 4 mouvements. Combien de DDL lui reste-t-il ?",
+        "answer": "2",
+        "tolerance": 0,
+        "hint": "6 − 4.",
+        "steps": [
+          "2 : par exemple un pivot glissant."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Un arbre tourne dans un palier et peut aussi coulisser dans le sens de son axe. Liaison :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "pivot glissant"
+          },
+          {
+            "id": "b",
+            "label": "pivot",
+            "whyWrong": "Un pivot interdit la translation de l'axe."
+          },
+          {
+            "id": "c",
+            "label": "glissière",
+            "whyWrong": "Il y a aussi une rotation."
+          }
+        ],
+        "answer": "a",
+        "hint": "1 T + 1 R.",
+        "steps": [
+          "Une translation et une rotation de même axe : pivot glissant.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre pivot et pivot glissant.",
+      "why": "Le pivot n'autorise qu'une rotation ; le pivot glissant autorise en plus une translation le long du même axe. Se tromper change le nombre de DDL (1 ou 2).",
+      "right": "Compter translations et rotations possibles avant de nommer la liaison."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade comment trouver le nombre de degrés de liberté d'une liaison.",
+      "model": "Je compare une pièce à l'autre. Je regarde les trois translations possibles le long des axes puis les trois rotations autour des axes, et je compte les mouvements autorisés. Un solide libre en a 6. Une liaison en supprime certains : une pivot en autorise 1 et en supprime 5, un encastrement n'en laisse aucun.",
+      "checklist": [
+        "Parle de 6 mouvements possibles",
+        "Compte translations et rotations autorisées",
+        "Donne un exemple de liaison"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Étude d'un mécanisme de porte",
+      "situation": "Une porte est montée sur un cadre par deux charnières alignées. Son verrou est un pêne qui coulisse dans une rainure. Une poignée est articulée sur la porte et peut s'orienter dans toutes les directions.",
+      "tasks": [
+        {
+          "prompt": "Quelle liaison entre porte et cadre ? Combien de DDL ?",
+          "points": 2,
+          "hint": "Une rotation autour de l'axe des charnières.",
+          "answer": "Pivot, 1 DDL."
+        },
+        {
+          "prompt": "Quelle liaison entre le pêne et son logement ?",
+          "points": 2,
+          "hint": "Une translation seule.",
+          "answer": "Glissière, 1 DDL."
+        },
+        {
+          "prompt": "Quelle liaison pour la poignée ? Combien de mouvements supprimés ?",
+          "points": 3,
+          "hint": "3 rotations.",
+          "answer": "Rotule, 3 DDL ; mouvements supprimés = 6 − 3 = 3."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un solide libre a 6 DDL : 3 translations et 3 rotations.",
+        "Mouvements supprimés = 6 − DDL.",
+        "Encastrement : 0 ; pivot : 1 ; glissière : 1 ; pivot glissant : 2 ; rotule : 3 ; appui plan : 3.",
+        "Pour reconnaître une liaison, lister les mouvements possibles.",
+        "Chaque liaison a un symbole normalisé au schéma cinématique."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "DDL d'un solide libre",
+          "back": "6 (3 translations et 3 rotations)."
+        },
+        {
+          "front": "Pivot",
+          "back": "1 DDL : une rotation."
+        },
+        {
+          "front": "Glissière",
+          "back": "1 DDL : une translation."
+        },
+        {
+          "front": "Pivot glissant",
+          "back": "2 DDL : une translation et une rotation de même axe."
+        },
+        {
+          "front": "Rotule",
+          "back": "3 DDL : trois rotations."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "DDL d'un encastrement ?",
+          "answer": "0",
+          "tolerance": 0,
+          "hint": "Aucun mouvement.",
+          "steps": [
+            "0."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Un tiroir qui coulisse est une liaison :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "glissière"
+            },
+            {
+              "id": "b",
+              "label": "pivot",
+              "whyWrong": "Pas de rotation."
+            }
+          ],
+          "answer": "a",
+          "hint": "Une translation.",
+          "steps": [
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "DDL d'une pivot glissant ?",
+          "answer": "2",
+          "tolerance": 0,
+          "hint": "T + R.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Une liaison de 3 DDL supprime combien de mouvements ?",
+          "answer": "3",
+          "tolerance": 0,
+          "hint": "6 − 3.",
+          "steps": [
+            "3."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Quelle liaison autorise 3 rotations et aucune translation ?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "rotule"
+            },
+            {
+              "id": "b",
+              "label": "appui plan",
+              "whyWrong": "Il autorise 2 translations et 1 rotation."
+            }
+          ],
+          "answer": "a",
+          "hint": "Sphère.",
+          "steps": [
+            "Rotule."
+          ]
+        }
+      ]
+    }
+  ]
+}

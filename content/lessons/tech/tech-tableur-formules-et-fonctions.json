@@ -1,0 +1,328 @@
+{
+  "slug": "tech-tableur-formules-et-fonctions",
+  "locale": "fr",
+  "topicCode": "TE.BUREAU.TABLEUR",
+  "title": "Tableur : formules et fonctions",
+  "subject": "BUREAU",
+  "exams": [
+    "CAP",
+    "PROBATOIRE_TECH",
+    "BAC_TECH",
+    "BTS"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP",
+    "F4"
+  ],
+  "chapter": "Bureautique : tableur",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Écrire une formule",
+    "Utiliser SOMME, MOYENNE, MAX, SI",
+    "Distinguer référence relative et absolue"
+  ],
+  "competences": [
+    "Maîtriser : Tableur : formules et fonctions"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.BUREAU.TABLEUR"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Le **tableur** calcule à ta place. Il faut savoir écrire la formule et prévoir son résultat. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Formules et fonctions",
+      "md": "Une cellule se repère par sa **colonne et sa ligne** (B3). Une formule commence par **=**. Opérateurs : + − * / ^. Fonctions : **=SOMME(B2:B6)** additionne la plage, **=MOYENNE(B2:B6)**, **=MAX(B2:B6)**, **=MIN(B2:B6)**, **=NB(B2:B6)** (nombre de valeurs). **=SI(test ; valeur si vrai ; valeur si faux)** : =SI(B2>=10 ; \"Admis\" ; \"Refusé\")."
+    },
+    {
+      "type": "explain",
+      "title": "Références",
+      "md": "Une **référence relative** (B2) change quand on recopie la formule vers le bas (B3, B4…). Une **référence absolue** ($B$2) reste fixe : =C2*$F$1 recopiée vers le bas multiplie toujours par F1 (par exemple un taux de TVA). Une **plage** B2:B6 contient 5 cellules. Pour un pourcentage : =B2/$B$7 puis format %. Le résultat d'une division par 0 est une erreur."
+    },
+    {
+      "type": "example",
+      "title": "Somme",
+      "statement": "Les cellules B2 à B6 contiennent 10, 12, 8, 15, 5.",
+      "steps": [
+        "=SOMME(B2:B6)."
+      ],
+      "result": "Résultat : 50 ; =MOYENNE(B2:B6) donne 10."
+    },
+    {
+      "type": "example",
+      "title": "SI",
+      "statement": "B2 = 12. =SI(B2>=10 ; \"Admis\" ; \"Refusé\").",
+      "steps": [
+        "12 ≥ 10 est vrai."
+      ],
+      "result": "Résultat : Admis."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "=SOMME(B2:B6) avec 10, 12, 8, 15, 5 :",
+        "answer": "50",
+        "tolerance": 0,
+        "hint": "Somme.",
+        "steps": [
+          "Somme. Résultat : 50."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "=MOYENNE(B2:B6) avec 10, 12, 8, 15, 5 :",
+        "answer": "10",
+        "tolerance": 0,
+        "hint": "50/5.",
+        "steps": [
+          "50/5. Résultat : 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "=MAX(B2:B6) avec 10, 12, 8, 15, 5 :",
+        "answer": "15",
+        "tolerance": 0,
+        "hint": "Plus grand.",
+        "steps": [
+          "Plus grand. Résultat : 15."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "=MIN(B2:B6) avec 10, 12, 8, 15, 5 :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Plus petit.",
+        "steps": [
+          "Plus petit. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Nombre de cellules de la plage B2:B6 :",
+        "answer": "5",
+        "tolerance": 0,
+        "hint": "Compter.",
+        "steps": [
+          "Compter. Résultat : 5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Oublier le signe =.",
+      "why": "Sans =, le tableur lit du texte et ne calcule pas.",
+      "right": "Toujours commencer par =."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Un relevé de notes",
+      "situation": "Colonne B : 8, 12, 14, 6, 10 (notes de 5 élèves).",
+      "tasks": [
+        {
+          "prompt": "Quelle formule donne la moyenne ?",
+          "points": 2,
+          "hint": "Fonction.",
+          "answer": "=MOYENNE(B2:B6)"
+        },
+        {
+          "prompt": "Quelle est cette moyenne ?",
+          "points": 2,
+          "hint": "Somme 50 / 5.",
+          "answer": "10."
+        },
+        {
+          "prompt": "Quelle formule affiche « Admis » à partir de 10 ?",
+          "points": 3,
+          "hint": "=SI.",
+          "answer": "=SI(B2>=10 ; \"Admis\" ; \"Refusé\")"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Formule = commence par =.",
+        "SOMME, MOYENNE, MAX, MIN.",
+        "SI(test ; vrai ; faux).",
+        "Relative / absolue.",
+        "Plage B2:B6."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "=SOMME",
+          "back": "Additionne une plage."
+        },
+        {
+          "front": "=SI",
+          "back": "Test avec deux résultats."
+        },
+        {
+          "front": "$B$2",
+          "back": "Référence absolue."
+        },
+        {
+          "front": "Plage",
+          "back": "Groupe de cellules."
+        },
+        {
+          "front": "=",
+          "back": "Début d'une formule."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "=SI(B2>=10 ; \"Admis\" ; \"Refusé\") avec B2 = 8 donne :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Admis",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "Refusé"
+            },
+            {
+              "id": "c",
+              "label": "8",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Test faux.",
+          "steps": [
+            "La bonne réponse est : Refusé."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Une référence absolue s'écrit :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "B2",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "B$2$",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "$B$2"
+            }
+          ],
+          "answer": "c",
+          "hint": "Dollars.",
+          "steps": [
+            "La bonne réponse est : $B$2."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "=A1*2 avec A1 = 7 :",
+          "answer": "14",
+          "tolerance": 0,
+          "hint": "Produit.",
+          "steps": [
+            "Produit. Résultat : 14."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Une formule commence par :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "+ seulement",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "="
+            },
+            {
+              "id": "c",
+              "label": "un nombre",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "Syntaxe.",
+          "steps": [
+            "La bonne réponse est : =."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "=A1+A2*A3 avec A1 = 2, A2 = 3, A3 = 4 :",
+          "answer": "14",
+          "tolerance": 0,
+          "hint": "Multiplication d'abord.",
+          "steps": [
+            "Multiplication d'abord. Résultat : 14."
+          ]
+        }
+      ]
+    }
+  ]
+}

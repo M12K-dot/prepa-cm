@@ -1,0 +1,448 @@
+{
+  "slug": "bepc-sci-circuits-serie-derivation",
+  "locale": "fr",
+  "topicCode": "FX.PHY.CIRCUITS_4E",
+  "title": "Intensité et tension : circuits en série et en dérivation",
+  "subject": "PHY",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Électricité",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Distinguer un montage en série d'un montage en dérivation",
+    "Mesurer une intensité et une tension",
+    "Appliquer les lois de l'intensité et de la tension"
+  ],
+  "competences": [
+    "Prévoir les valeurs d'intensité et de tension dans un circuit simple",
+    "Choisir le montage adapté à une installation"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-SCI.PCT.ELE.1"
+  ],
+  "sources": [
+    "bepc-sci-cameroon-tribune-apc-2022"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Chez Ngo Bayiha, à Édéa, quand l'ampoule du salon grille, celle de la cuisine continue de briller. Pourtant, dans une vieille guirlande, une seule ampoule grillée éteint toutes les autres. La différence vient du **montage** : en dérivation à la maison, en série dans la guirlande."
+    },
+    {
+      "type": "definition",
+      "term": "Montage en série et montage en dérivation",
+      "md": "- **En série** : les dipôles sont branchés les uns à la suite des autres et forment **une seule boucle**.\n- **En dérivation** (en parallèle) : les dipôles sont branchés **aux deux mêmes points**, appelés **nœuds** ; il y a plusieurs boucles. La branche qui contient le générateur est la **branche principale**."
+    },
+    {
+      "type": "hotspots",
+      "title": "Un circuit électrique simple",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 49.894897 38\"><image href=\"/dc-assets/physique-chimie/circuit-electrique-simple.svg\" width=\"49.894897\" height=\"38\"/></svg>",
+      "alt": "Schéma d'un circuit en une seule boucle : une pile avec ses bornes + et −, un interrupteur représenté ouvert, une lampe et les fils qui les relient.",
+      "points": [
+        {
+          "x": 50,
+          "y": 22.8,
+          "label": "Pile (générateur)",
+          "md": "Elle fournit l'énergie électrique : c'est un **dipôle actif**."
+        },
+        {
+          "x": 38.4,
+          "y": 10.7,
+          "label": "Borne −",
+          "md": "Borne négative de la pile. Le courant conventionnel **y revient** après avoir traversé la lampe."
+        },
+        {
+          "x": 58.4,
+          "y": 10.7,
+          "label": "Borne +",
+          "md": "Borne positive de la pile. Le courant conventionnel **en sort**."
+        },
+        {
+          "x": 88.2,
+          "y": 52.9,
+          "label": "Interrupteur",
+          "md": "Dessiné **ouvert** : la boucle est coupée, aucun courant ne circule et la lampe est éteinte. Fermé, il laisse passer le courant."
+        },
+        {
+          "x": 51.3,
+          "y": 79.6,
+          "label": "Lampe",
+          "md": "Elle reçoit l'énergie électrique et la transforme en lumière et en chaleur : c'est un **dipôle passif** (récepteur)."
+        },
+        {
+          "x": 12.6,
+          "y": 51.2,
+          "label": "Fils de connexion",
+          "md": "Ils relient les dipôles. Il faut une **boucle fermée** contenant le générateur pour que le courant circule."
+        },
+        {
+          "x": 75,
+          "y": 22.8,
+          "label": "Sens du courant",
+          "md": "Hors du générateur, le courant conventionnel va de la borne **+** vers la borne **−** : ici il traverse l'interrupteur puis la lampe. **Une seule boucle**, donc un seul chemin : c'est le montage en **série** le plus simple. L'intensité y est la même partout."
+        }
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Mesurer l'intensité et la tension",
+      "md": "- L'**intensité** I se mesure en **ampères (A)** avec un **ampèremètre** branché **en série**.\n- La **tension** U se mesure en **volts (V)** avec un **voltmètre** branché **en dérivation** aux bornes du dipôle.\n\nAvec un appareil numérique, la borne d'entrée (A ou V) se relie du côté de la borne **+** du générateur et la borne **COM** du côté de la borne **−**. On commence toujours par le calibre le plus grand.",
+      "simpler": "L'ampèremètre se met dans le chemin du courant. Le voltmètre se met à cheval sur le dipôle."
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Lois dans un circuit en série",
+      "md": "- **Unicité de l'intensité** : l'intensité est **la même** en tout point du circuit.\n- **Additivité des tensions** : la tension aux bornes du générateur est égale à la **somme** des tensions aux bornes des récepteurs."
+    },
+    {
+      "type": "formula",
+      "label": "Circuit en série",
+      "expr": "I = I1 = I2    et    U = U1 + U2"
+    },
+    {
+      "type": "rule",
+      "kind": "loi",
+      "title": "Lois dans un circuit en dérivation",
+      "md": "- **Unicité de la tension** : des dipôles branchés en dérivation entre les mêmes nœuds ont **la même tension** à leurs bornes.\n- **Loi des nœuds** : la somme des intensités des courants qui **arrivent** à un nœud est égale à la somme des intensités des courants qui en **repartent**."
+    },
+    {
+      "type": "formula",
+      "label": "Circuit en dérivation",
+      "expr": "U = U1 = U2    et    I = I1 + I2"
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi la maison est câblée en dérivation",
+      "md": "En dérivation, chaque appareil reçoit la tension du secteur et fonctionne **indépendamment** des autres. En série, les appareils se partageraient la tension et la panne de l'un couperait tous les autres.\n\nMais chaque appareil ajouté en dérivation **augmente l'intensité** dans la branche principale : trop d'appareils sur une même multiprise font chauffer les fils. Le **fusible** ou le **disjoncteur**, placé en série dans la branche principale, coupe alors le courant.",
+      "more": "Un court-circuit relie directement les deux bornes du générateur par un fil : l'intensité devient très grande et il y a risque d'incendie."
+    },
+    {
+      "type": "method",
+      "title": "Résoudre un exercice de circuit",
+      "steps": [
+        "Dessiner le schéma avec les symboles normalisés.",
+        "Repérer les nœuds : aucun nœud signifie série ; des nœuds signifient dérivation.",
+        "Écrire la loi qui convient pour la grandeur cherchée (intensité ou tension).",
+        "Remplacer par les valeurs, dans la même unité, puis calculer.",
+        "Vérifier : en dérivation, l'intensité principale est plus grande que celle de chaque branche."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Deux lampes en série",
+      "statement": "Un générateur de 12 V alimente deux lampes L1 et L2 en série. On mesure U1 = 4,5 V et I1 = 0,3 A. Trouve U2 et I2.",
+      "steps": [
+        "En série : U = U1 + U2, donc U2 = 12 − 4,5 = 7,5 V.",
+        "En série, l'intensité est la même partout : I2 = I1 = 0,3 A."
+      ],
+      "result": "U2 = 7,5 V et I2 = 0,3 A."
+    },
+    {
+      "type": "example",
+      "title": "Deux lampes en dérivation",
+      "statement": "Une pile de 4,5 V alimente deux lampes en dérivation. L'intensité principale vaut 0,5 A et la lampe L1 est traversée par 0,2 A. Trouve I2 et U2.",
+      "steps": [
+        "Loi des nœuds : I = I1 + I2, donc I2 = 0,5 − 0,2 = 0,3 A.",
+        "En dérivation, la tension est la même : U2 = 4,5 V."
+      ],
+      "result": "I2 = 0,3 A et U2 = 4,5 V."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Brancher l'ampèremètre aux bornes de la pile, comme un voltmètre.",
+      "why": "L'ampèremètre a une résistance presque nulle : il met la pile en court-circuit et peut être détruit.",
+      "right": "L'ampèremètre se branche toujours en série avec un récepteur."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« Le courant s'use : il y en a moins après la première lampe. »",
+      "why": "La lampe transforme de l'énergie, mais elle ne consomme pas de courant.",
+      "right": "En série, l'intensité est la même avant et après chaque dipôle."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade de 5e pourquoi, à la maison, une ampoule grillée n'éteint pas les autres.",
+      "model": "Les ampoules de la maison sont branchées en **dérivation** : chacune a sa propre boucle avec le secteur. Si l'une grille, seule sa boucle est coupée. Les autres restent fermées et gardent la même tension.",
+      "checklist": [
+        "J'ai dit que le montage est en dérivation",
+        "J'ai parlé de boucles indépendantes",
+        "J'ai dit que la tension reste la même"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "situation",
+      "title": "L'éclairage de la boutique de Fotso",
+      "situation": "Fotso éclaire sa boutique avec une batterie de **12 V** et **trois lampes identiques de 12 V**. Chaque lampe, sous 12 V, est traversée par **0,5 A**. La batterie est protégée par un fusible de **2 A**.",
+      "tasks": [
+        {
+          "prompt": "Comment brancher les trois lampes pour qu'elles brillent normalement ? Justifie.",
+          "points": 2,
+          "answer": "En **dérivation** : chacune reçoit alors 12 V. En série, chacune n'aurait que 12 / 3 = 4 V."
+        },
+        {
+          "prompt": "Calcule l'intensité fournie par la batterie.",
+          "points": 2,
+          "hint": "Loi des nœuds.",
+          "answer": "I = 0,5 + 0,5 + 0,5 = **1,5 A**."
+        },
+        {
+          "prompt": "Peut-il ajouter deux lampes identiques ?",
+          "points": 2,
+          "answer": "Non : 5 × 0,5 = **2,5 A**, plus que 2 A. Le fusible fondrait."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Dans un circuit en série, l'intensité du courant est :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la même en tout point"
+          },
+          {
+            "id": "b",
+            "label": "plus grande près de la borne +",
+            "whyWrong": "Le courant ne s'use pas le long de la boucle."
+          },
+          {
+            "id": "c",
+            "label": "partagée entre les lampes",
+            "whyWrong": "C'est la tension qui se partage en série."
+          }
+        ],
+        "answer": "a",
+        "hint": "Une seule boucle.",
+        "steps": [
+          "En série, il n'y a qu'un chemin : même intensité partout."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Deux résistors en série sont alimentés sous 9 V. La tension aux bornes du premier vaut 3,5 V. Calcule la tension aux bornes du second, en volts.",
+        "answer": "5.5",
+        "hint": "U = U1 + U2.",
+        "steps": [
+          "U2 = 9 − 3,5 = 5,5 V."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Deux branches en dérivation sont traversées par 250 mA et 150 mA. Calcule l'intensité principale en mA.",
+        "answer": "400",
+        "hint": "Loi des nœuds.",
+        "steps": [
+          "I = 250 + 150 = 400 mA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "L'intensité principale vaut 1,2 A. Elle se partage entre trois branches : I1 = 0,45 A, I2 = 300 mA et I3. Calcule I3 en ampères.",
+        "answer": "0.45",
+        "hint": "Convertis 300 mA en A.",
+        "steps": [
+          "I2 = 0,3 A.",
+          "I3 = 1,2 − 0,45 − 0,3 = 0,45 A."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : un voltmètre se branche en dérivation.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Il compare deux points.",
+        "steps": [
+          "Le voltmètre se branche aux bornes du dipôle."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Série : une seule boucle ; dérivation : plusieurs boucles reliées par des nœuds.",
+        "Ampèremètre en série, voltmètre en dérivation.",
+        "Série : I identique partout, les tensions s'additionnent.",
+        "Dérivation : U identique, les intensités s'additionnent.",
+        "Les installations domestiques sont en dérivation, protégées par fusible ou disjoncteur."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Unité et appareil de mesure de l'intensité ?",
+          "back": "Ampère (A), ampèremètre en série."
+        },
+        {
+          "front": "Unité et appareil de mesure de la tension ?",
+          "back": "Volt (V), voltmètre en dérivation."
+        },
+        {
+          "front": "Loi des nœuds ?",
+          "back": "Somme des intensités entrantes = somme des intensités sortantes."
+        },
+        {
+          "front": "Tensions dans un circuit série ?",
+          "back": "U générateur = U1 + U2 + …"
+        },
+        {
+          "front": "Tensions en dérivation ?",
+          "back": "La même aux bornes de chaque branche."
+        },
+        {
+          "front": "Rôle du fusible ?",
+          "back": "Couper le circuit si l'intensité est trop forte."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Des dipôles branchés en dérivation ont en commun :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "la même tension"
+            },
+            {
+              "id": "b",
+              "label": "la même intensité",
+              "whyWrong": "C'est vrai en série."
+            },
+            {
+              "id": "c",
+              "label": "la même résistance",
+              "whyWrong": "Le montage n'impose pas la résistance."
+            }
+          ],
+          "answer": "a",
+          "hint": "Mêmes nœuds.",
+          "steps": [
+            "Ils sont reliés aux mêmes deux points : même tension."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Trois lampes identiques en série sont alimentées sous 13,5 V. Tension aux bornes de chacune, en volts ?",
+          "answer": "4.5",
+          "hint": "Elles se partagent la tension à parts égales.",
+          "steps": [
+            "13,5 / 3 = 4,5 V."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "I principal = 0,8 A et I1 = 0,35 A dans un montage à deux branches. Calcule I2 en A.",
+          "answer": "0.45",
+          "hint": "I = I1 + I2.",
+          "steps": [
+            "I2 = 0,8 − 0,35 = 0,45 A."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les affirmations vraies pour un montage en dérivation.",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Les appareils fonctionnent indépendamment"
+            },
+            {
+              "id": "b",
+              "label": "Les tensions des branches s'additionnent",
+              "whyWrong": "En dérivation la tension est la même."
+            },
+            {
+              "id": "c",
+              "label": "Ajouter une branche augmente l'intensité principale"
+            }
+          ],
+          "answer": "a,c",
+          "hint": "Pense à la maison.",
+          "steps": [
+            "Branches indépendantes et intensités qui s'additionnent."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : dans une guirlande en série, une lampe grillée coupe tout le circuit.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Une seule boucle.",
+          "steps": [
+            "La boucle est ouverte : plus de courant."
+          ]
+        }
+      ]
+    }
+  ]
+}

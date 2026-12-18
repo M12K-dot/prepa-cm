@@ -1,0 +1,401 @@
+{
+  "slug": "tech-moteur-asynchrone-glissement-puissances",
+  "locale": "fr",
+  "topicCode": "TE.TECH.ASYNC",
+  "title": "Moteur asynchrone triphasé : vitesse, glissement et puissances",
+  "subject": "TECH",
+  "exams": [
+    "BT",
+    "BAC_TECH",
+    "PROBATOIRE_TECH"
+  ],
+  "level": "Première et Terminale F3",
+  "series": [
+    "F3"
+  ],
+  "chapter": "Électrotechnique : machines électriques",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Calculer la vitesse de synchronisme et le glissement",
+    "Calculer la puissance absorbée et le rendement",
+    "Relier couple, puissance utile et vitesse"
+  ],
+  "competences": [
+    "Analyser le fonctionnement d'un moteur asynchrone à partir de sa plaque signalétique"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TECH.F3.MACHINES"
+  ],
+  "sources": [
+    "tech-minesec-offre-formation"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Dans un atelier de Douala, un moteur asynchrone entraîne une scie à bois. Sa plaque indique la tension, la fréquence, la vitesse et la puissance. Pour savoir s'il est bien chargé, on compare sa **vitesse réelle** à la **vitesse de synchronisme** et sa **puissance utile** à sa **puissance absorbée**."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 108'><line x1='20' y1='62' x2='300' y2='62' stroke='#334155' stroke-width='2'/><path d='M300 62 l-9 -4 v8 z' fill='#334155'/><text x='16' y='78' font-size='11' text-anchor='middle' fill='#64748b'>0</text><line x1='248' y1='54' x2='248' y2='70' stroke='#047857' stroke-width='2'/><circle cx='248' cy='62' r='4' fill='#047857'/><text x='248' y='84' font-size='12' text-anchor='middle' fill='#047857'>n = 1455</text><line x1='280' y1='54' x2='280' y2='70' stroke='#1d4ed8' stroke-width='2'/><circle cx='280' cy='62' r='4' fill='#1d4ed8'/><text x='280' y='98' font-size='12' text-anchor='middle' fill='#1d4ed8'>ns = 1500</text><line x1='248' y1='42' x2='280' y2='42' stroke='#b45309' stroke-width='1.5'/><text x='264' y='36' font-size='11' text-anchor='middle' fill='#b45309'>glissement</text><text x='120' y='30' font-size='13' fill='#0f172a'>g = (ns − n) / ns</text></svg>",
+      "alt": "Axe des vitesses de rotation. Le rotor tourne à n = 1455 tr/min, juste en dessous de la vitesse de synchronisme ns = 1500 tr/min. L'écart entre les deux est le glissement, g = (ns − n)/ns.",
+      "caption": "Le rotor tourne toujours un peu moins vite que le champ : glissement g = (ns − n)/ns (ici ≈ 0,03, soit 3 %)."
+    },
+    {
+      "type": "formula",
+      "label": "Vitesse de synchronisme",
+      "expr": "ns = 60 f / p (en tr/min)",
+      "md": "f : fréquence du réseau en Hz ; p : nombre de paires de pôles."
+    },
+    {
+      "type": "formula",
+      "label": "Glissement",
+      "expr": "g = (ns - n) / ns",
+      "md": "n : vitesse réelle du rotor (tr/min). g s'exprime en nombre sans unité ou en %."
+    },
+    {
+      "type": "formula",
+      "label": "Puissance absorbée (triphasé)",
+      "expr": "Pa = racine(3) × U × I × cos φ",
+      "md": "U : tension entre phases ; I : courant de ligne ; cos φ : facteur de puissance. On prend √3 ≈ 1,73."
+    },
+    {
+      "type": "formula",
+      "label": "Rendement et couple utile",
+      "expr": "η = Pu / Pa ; Cu = Pu / Ω avec Ω = 2π n / 60",
+      "md": "Ω en rad/s ; Pu en W ; Cu en N·m."
+    },
+    {
+      "type": "explain",
+      "title": "Pourquoi « asynchrone »",
+      "md": "Le champ tournant créé par le stator tourne à ns. Le rotor, lui, tourne **un peu moins vite** : si le rotor tournait à ns, il n'y aurait plus de courant induit ni de couple. Le glissement mesure cet écart ; en fonctionnement normal, il vaut quelques pourcents (par exemple 3 à 5 %).",
+      "simpler": "Le rotor court toujours un peu derrière le champ tournant."
+    },
+    {
+      "type": "explain",
+      "title": "Les puissances",
+      "md": "La puissance **absorbée** Pa vient du réseau. Une partie se perd (pertes dans le cuivre, le fer, mécaniques) et le reste est la puissance **utile** Pu disponible sur l'arbre. Le **rendement** η = Pu / Pa est toujours inférieur à 1.",
+      "more": "À puissance utile donnée, un meilleur cos φ réduit le courant absorbé."
+    },
+    {
+      "type": "method",
+      "title": "Exploiter la plaque d'un moteur",
+      "steps": [
+        "Déterminer p à partir de ns, ou ns = 60 f / p.",
+        "Calculer le glissement g = (ns − n)/ns.",
+        "Calculer Pa = √3 U I cos φ.",
+        "Calculer η = Pu / Pa.",
+        "Calculer Ω puis le couple utile Cu = Pu / Ω."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Vitesse de synchronisme et glissement",
+      "statement": "Moteur de 2 paires de pôles sur 50 Hz, tournant à 1 440 tr/min. Calcule ns et g.",
+      "steps": [
+        "ns = 60 × 50 / 2 = 1 500 tr/min.",
+        "g = (1 500 − 1 440)/1 500 = 0,04, soit 4 %."
+      ],
+      "result": "ns = 1 500 tr/min ; g = 4 %."
+    },
+    {
+      "type": "example",
+      "title": "Puissance absorbée et rendement",
+      "statement": "U = 400 V, I = 10 A, cos φ = 0,8 (√3 = 1,73). Puis Pu = 4 800 W avec Pa = 6 000 W : rendement ?",
+      "steps": [
+        "Pa = 1,73 × 400 × 10 × 0,8 = 5 536 W.",
+        "η = 4 800 / 6 000 = 0,8, soit 80 %."
+      ],
+      "result": "Pa = 5 536 W ; η = 0,8."
+    },
+    {
+      "type": "example",
+      "title": "Couple utile",
+      "statement": "Pu = 3 140 W à 1 500 tr/min (π = 3,14). Couple utile ?",
+      "steps": [
+        "Ω = 2 × 3,14 × 1 500 / 60 = 157 rad/s.",
+        "Cu = 3 140 / 157 = 20 N·m."
+      ],
+      "result": "Cu = 20 N·m."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "La vitesse de synchronisme dépend de :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "la fréquence et du nombre de paires de pôles"
+          },
+          {
+            "id": "b",
+            "label": "la charge mécanique du moteur",
+            "whyWrong": "C'est la vitesse réelle qui dépend de la charge."
+          }
+        ],
+        "answer": "a",
+        "hint": "ns = 60f/p.",
+        "steps": [
+          "ns ne dépend que de f et de p.",
+          "Réponse a."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "f = 50 Hz, p = 3. ns (en tr/min) ?",
+        "answer": "1000",
+        "tolerance": 0,
+        "hint": "60 × 50 / 3.",
+        "steps": [
+          "3 000 / 3 = 1 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f = 50 Hz, p = 1. ns (en tr/min) ?",
+        "answer": "3000",
+        "tolerance": 0,
+        "hint": "60f/p.",
+        "steps": [
+          "60 × 50 / 1 = 3 000."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "ns = 1 500 tr/min et g = 0,02. Vitesse réelle n (en tr/min) ?",
+        "answer": "1470",
+        "tolerance": 0,
+        "hint": "n = ns (1 − g).",
+        "steps": [
+          "n = 1 500 × 0,98 = 1 470."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "ns = 1 000 tr/min et n = 950 tr/min. Glissement g ?",
+        "answer": "0.05",
+        "tolerance": 0,
+        "hint": "(ns − n)/ns.",
+        "steps": [
+          "50 / 1 000 = 0,05."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "U = 400 V, I = 10 A, cos φ = 0,8, √3 = 1,73. Pa (en W) ?",
+        "answer": "5536",
+        "tolerance": 0,
+        "hint": "√3 U I cos φ.",
+        "steps": [
+          "1,73 × 400 × 10 × 0,8 = 5 536."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p4",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "Pu = 3 140 W à n = 1 500 tr/min (π = 3,14). Couple Cu (en N·m) ?",
+        "answer": "20",
+        "tolerance": 0,
+        "hint": "Ω = 2π n/60.",
+        "steps": [
+          "Ω = 157 rad/s.",
+          "Cu = 3 140 / 157 = 20."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre la vitesse de synchronisme ns avec la vitesse réelle n du rotor.",
+      "why": "ns est la vitesse du champ tournant et n celle du rotor, toujours plus faible en moteur. Si on utilise ns à la place de n, on obtient un glissement nul, ce qui est impossible.",
+      "right": "Calculer g = (ns − n)/ns avec n lu sur la plaque."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique à un camarade pourquoi un moteur asynchrone ne peut pas tourner exactement à la vitesse de synchronisme.",
+      "model": "Le stator crée un champ qui tourne à ns. Ce champ ne produit du courant dans le rotor que s'il y a un mouvement relatif entre le champ et le rotor. Si le rotor tournait à ns, il n'y aurait plus de variation de flux, donc plus de courant induit et plus de couple. Le rotor ralentit donc un peu : cet écart est le glissement.",
+      "checklist": [
+        "Parle du champ tournant",
+        "Parle du courant induit",
+        "Conclut que le rotor tourne à n < ns"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Plaque d'un moteur de scierie",
+      "situation": "Un moteur asynchrone triphasé de 4 pôles (p = 2) est alimenté en 400 V, 50 Hz. Il tourne à 1 455 tr/min et absorbe 12,5 A avec un facteur de puissance de 0,8. Sa puissance utile est 5 536 W (√3 = 1,73).",
+      "tasks": [
+        {
+          "prompt": "Calcule ns et le glissement.",
+          "points": 3,
+          "hint": "ns = 60f/p.",
+          "answer": "ns = 1 500 tr/min ; g = 45 / 1 500 = 0,03."
+        },
+        {
+          "prompt": "Calcule la puissance absorbée.",
+          "points": 3,
+          "hint": "√3 U I cos φ.",
+          "answer": "Pa = 1,73 × 400 × 12,5 × 0,8 = 6 920 W."
+        },
+        {
+          "prompt": "Calcule le rendement.",
+          "points": 2,
+          "hint": "Pu / Pa.",
+          "answer": "η = 5 536 / 6 920 = 0,8."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "ns = 60 f / p.",
+        "g = (ns − n)/ns ; n < ns en moteur.",
+        "Pa = √3 U I cos φ.",
+        "η = Pu / Pa < 1.",
+        "Cu = Pu / Ω avec Ω = 2π n / 60."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vitesse de synchronisme",
+          "back": "ns = 60 f / p (tr/min)."
+        },
+        {
+          "front": "Glissement",
+          "back": "g = (ns − n)/ns."
+        },
+        {
+          "front": "Puissance absorbée triphasée",
+          "back": "√3 U I cos φ."
+        },
+        {
+          "front": "Rendement",
+          "back": "Pu / Pa."
+        },
+        {
+          "front": "Couple utile",
+          "back": "Cu = Pu / Ω, Ω = 2π n / 60."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "f = 50 Hz, p = 2. ns (en tr/min) ?",
+          "answer": "1500",
+          "tolerance": 0,
+          "hint": "60 × 50 / 2.",
+          "steps": [
+            "1 500."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "En fonctionnement moteur, le glissement est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "positif et petit"
+            },
+            {
+              "id": "b",
+              "label": "nul",
+              "whyWrong": "Un glissement nul supprimerait le couple."
+            }
+          ],
+          "answer": "a",
+          "hint": "n < ns.",
+          "steps": [
+            "n est légèrement inférieur à ns.",
+            "Réponse a."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "ns = 1 500 et n = 1 425. g ?",
+          "answer": "0.05",
+          "tolerance": 0,
+          "hint": "75 / 1 500.",
+          "steps": [
+            "0,05."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "U = 400 V, I = 5 A, cos φ = 0,8, √3 = 1,73. Pa (en W) ?",
+          "answer": "2768",
+          "tolerance": 0,
+          "hint": "√3 U I cos φ.",
+          "steps": [
+            "1,73 × 400 × 5 × 0,8 = 2 768."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Pa = 5 000 W et η = 0,9. Pu (en W) ?",
+          "answer": "4500",
+          "tolerance": 0,
+          "hint": "η × Pa.",
+          "steps": [
+            "0,9 × 5 000 = 4 500."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "slug": "gce-a-math-projectiles",
+  "locale": "en",
+  "topicCode": "GA.MATH.PROJECTILES",
+  "title": "Projectiles: motion under gravity in two dimensions",
+  "subject": "MATH",
+  "exams": [
+    "GCE_A"
+  ],
+  "level": "Lower Sixth",
+  "series": [],
+  "chapter": "Mechanics: kinematics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Resolve the initial velocity of a projectile into horizontal and vertical components",
+    "Apply the constant-acceleration equations separately to horizontal and vertical motion",
+    "Calculate time of flight, greatest height, range and the velocity at any instant"
+  ],
+  "competences": [
+    "Model a moving object as a particle with no air resistance",
+    "Link horizontal and vertical motion through the common time t"
+  ],
+  "prerequisites": [
+    "GA.MATH.FRICTION"
+  ],
+  "syllabusRefs": [
+    "GCE-A.MATH.MEC.2"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level",
+    "gce-a-775-further-maths-aims"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At the Limbe Omnisport Stadium, a goalkeeper kicks the ball upfield. How far will it travel? How high will it rise? From the escarpment above Bamenda, a boy throws a stone horizontally: where will it land?\n\nIn each case the object, once released, moves only under gravity. It is a **projectile**. The key idea of this lesson is simple and powerful: treat the horizontal and the vertical motions **separately**, linked only by time."
+    },
+    {
+      "type": "explain",
+      "title": "Two independent motions",
+      "md": "We model the object as a particle and ignore air resistance. The only force is its weight, which acts vertically downwards. So:\n- **horizontally** there is no acceleration: the horizontal velocity stays u cos α all the time;\n- **vertically** the acceleration is g downwards: the vertical velocity starts at u sin α and decreases by g every second.\n\nHere u is the speed of projection and α the angle above the horizontal. Take g = 10 m s⁻² unless told otherwise (9.8 m s⁻² is also common: read the question).",
+      "simpler": "Imagine two shadows of the ball: one on the ground, moving at constant speed, and one on a wall, going up and down like a ball thrown straight up. The real ball combines both.",
+      "more": "At the greatest height the vertical velocity is zero, but the horizontal velocity is not: the ball is still moving at u cos α. So the speed at the top is u cos α, not zero."
+    },
+    {
+      "type": "lab",
+      "title": "Projectile launched at an angle",
+      "caption": "Without air resistance the path is a parabola. For a given speed the range is greatest at 45°.",
+      "params": [
+        {
+          "name": "v",
+          "label": "speed u",
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "value": 15,
+          "unit": "m/s"
+        },
+        {
+          "name": "a",
+          "label": "angle θ",
+          "min": 10,
+          "max": 80,
+          "step": 5,
+          "value": 45,
+          "unit": "°"
+        }
+      ],
+      "plot": {
+        "xMin": 0,
+        "xMax": 95,
+        "yMin": 0,
+        "yMax": 50,
+        "curves": [
+          {
+            "expr": "x*tan(a*pi/180) - 9.8*x^2/(2*v^2*cos(a*pi/180)^2)"
+          }
+        ],
+        "xLabel": "x (m)",
+        "yLabel": "y (m)"
+      },
+      "outputs": [
+        {
+          "label": "Range",
+          "expr": "v^2*sin(2*a*pi/180)/9.8",
+          "digits": 1,
+          "unit": "m"
+        },
+        {
+          "label": "Maximum height",
+          "expr": "v^2*sin(a*pi/180)^2/(2*9.8)",
+          "digits": 1,
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "label": "Position and velocity at time t",
+      "expr": "x = (u cos α) t ; y = (u sin α) t − ½ g t² ; vₓ = u cos α ; v_y = u sin α − g t",
+      "md": "Origin at the point of projection, y measured upwards."
+    },
+    {
+      "type": "formula",
+      "label": "Results for landing at the same level",
+      "expr": "T = 2u sin α / g ; H = u² sin² α / (2g) ; R = u² sin 2α / g",
+      "md": "T is the time of flight, H the greatest height, R the horizontal range. They are valid only when the projectile lands at the height it was launched from."
+    },
+    {
+      "type": "explain",
+      "title": "Where the level-ground results come from",
+      "md": "**Time of flight**: the particle lands when y = 0, so (u sin α)t − ½gt² = 0, i.e. t(u sin α − ½gt) = 0. Apart from t = 0, this gives T = 2u sin α / g.\n\n**Greatest height**: the top is reached when v_y = 0, at t = u sin α / g (half of T). Substituting in y gives H = u² sin² α / g − u² sin² α / (2g) = u² sin² α / (2g).\n\n**Range**: R = (u cos α) × T = 2u² sin α cos α / g = u² sin 2α / g, using 2 sin α cos α = sin 2α.",
+      "simpler": "You do not need to memorise these results: set y = 0 to find when it lands, set v_y = 0 to find the top, then multiply the time by the horizontal speed.",
+      "more": "Eliminating t between x and y gives the equation of the path: y = x tan α − g x² / (2u² cos² α). It is a parabola, which is why the trajectory is symmetric about the highest point on level ground."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Maximum range",
+      "md": "For a given speed u, on level ground, the range R = u² sin 2α / g is largest when sin 2α = 1, i.e. α = 45°. The maximum range is then u²/g."
+    },
+    {
+      "type": "method",
+      "title": "Solving a projectile problem",
+      "steps": [
+        "Draw a diagram, choose the origin and the positive directions.",
+        "Resolve the initial velocity: horizontal u cos α, vertical u sin α.",
+        "Use the vertical equation to find the time t for the event asked (top, landing, given height).",
+        "Use that t in the horizontal equation x = (u cos α) t.",
+        "For a velocity, combine vₓ and v_y: speed √(vₓ² + v_y²), direction tan θ = v_y / vₓ."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A goal kick in Limbe",
+      "statement": "A ball is kicked from the ground at 20 m s⁻¹ at 30° above the horizontal. Find the time of flight, the greatest height and the range. (g = 10 m s⁻²)",
+      "steps": [
+        "Components: horizontal 20 cos 30° ≈ 17.32 m s⁻¹; vertical 20 sin 30° = 10 m s⁻¹.",
+        "Landing: y = 0 ⇒ 10t − 5t² = 0 ⇒ t = 2 s.",
+        "Top: v_y = 0 ⇒ t = 1 s, and H = 10 × 1 − 5 × 1² = 5 m.",
+        "Range: R = 17.32 × 2 ≈ 34.6 m (check: 20² sin 60° / 10 ≈ 34.6 m)."
+      ],
+      "result": "Time of flight 2 s, greatest height 5 m, range ≈ 34.6 m."
+    },
+    {
+      "type": "example",
+      "title": "A stone thrown from the Bamenda escarpment",
+      "statement": "A stone is thrown horizontally at 12 m s⁻¹ from a point 45 m above level ground. Find the time to reach the ground, the horizontal distance travelled and the speed on impact. (g = 10 m s⁻²)",
+      "steps": [
+        "Vertical: initial vertical velocity 0, so the drop is ½ g t² = 5t² = 45 ⇒ t² = 9 ⇒ t = 3 s.",
+        "Horizontal: x = 12 × 3 = 36 m.",
+        "On impact: vₓ = 12 m s⁻¹, v_y = 10 × 3 = 30 m s⁻¹ downwards.",
+        "Speed = √(12² + 30²) = √1044 ≈ 32.3 m s⁻¹."
+      ],
+      "result": "3 s, 36 m, about 32.3 m s⁻¹."
+    },
+    {
+      "type": "example",
+      "title": "Direction of motion during the flight",
+      "statement": "For the goal kick above (20 m s⁻¹ at 30°), find the direction of motion after 1.5 s.",
+      "steps": [
+        "vₓ = 17.32 m s⁻¹; v_y = 10 − 10 × 1.5 = −5 m s⁻¹ (moving downwards).",
+        "tan θ = 5 / 17.32 ≈ 0.2887 ⇒ θ ≈ 16.1°."
+      ],
+      "result": "The ball moves at about 16.1° below the horizontal.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Ignoring air resistance, what is the horizontal acceleration of a projectile?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "0"
+          },
+          {
+            "id": "b",
+            "label": "g",
+            "whyWrong": "g acts vertically, not horizontally."
+          },
+          {
+            "id": "c",
+            "label": "g cos α",
+            "whyWrong": "The weight has no horizontal component, whatever the angle of projection."
+          }
+        ],
+        "answer": "a",
+        "hint": "Which force acts on the projectile, and in which direction?",
+        "steps": [
+          "The only force is the weight, which is vertical, so the horizontal acceleration is 0 and the horizontal velocity is constant."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: on level ground, for a fixed speed of projection, the range is greatest when the angle of projection is 45°.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "R = u² sin 2α / g.",
+        "steps": [
+          "sin 2α is at most 1, reached when 2α = 90°, i.e. α = 45°."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A marble rolls off a table 0.8 m high with a horizontal speed of 1.5 m s⁻¹. How far from the foot of the table does it land, in metres? (g = 10 m s⁻²)",
+        "answer": "0.6",
+        "tolerance": 0.01,
+        "hint": "Find the time to fall 0.8 m first.",
+        "steps": [
+          "5t² = 0.8 ⇒ t² = 0.16 ⇒ t = 0.4 s.",
+          "x = 1.5 × 0.4 = 0.6 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A projectile is launched at 20 m s⁻¹ at 60° above the horizontal. Find its greatest height above the point of projection, in metres. (g = 10 m s⁻²)",
+        "answer": "15",
+        "tolerance": 0.01,
+        "hint": "H = u² sin² α / (2g), with sin² 60° = 3/4.",
+        "steps": [
+          "H = 400 × 0.75 / 20 = 15 m."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "At the highest point the velocity of the ball is zero.",
+      "why": "Only the vertical component is zero at the top. The horizontal component u cos α is unchanged throughout the flight.",
+      "right": "At the highest point the speed is u cos α, directed horizontally."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using R = u² sin 2α / g for a stone thrown from the top of a cliff.",
+      "why": "The range formula assumes the projectile lands at the same level as it was launched. From a cliff it falls further, so the time and range are larger.",
+      "right": "Use y = (u sin α)t − ½gt² with y equal to minus the height of the cliff, find t, then x = (u cos α)t."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A javelin is thrown at 25 m s⁻¹ at 45° from ground level (treat it as a particle). Find its range on level ground, in metres. (g = 10 m s⁻²)",
+        "answer": "62.5",
+        "tolerance": 0.01,
+        "hint": "At 45°, R = u²/g.",
+        "steps": [
+          "R = 25² × sin 90° / 10 = 625 / 10 = 62.5 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A particle is projected from level ground at 40 m s⁻¹ at 30° to the horizontal. Find its time of flight in seconds. (g = 10 m s⁻²)",
+        "answer": "4",
+        "tolerance": 0.01,
+        "hint": "T = 2u sin α / g.",
+        "steps": [
+          "Vertical component: 40 × 0.5 = 20 m s⁻¹.",
+          "T = 2 × 20 / 10 = 4 s."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A projectile moves under gravity only: horizontal acceleration 0, vertical acceleration g downwards.",
+        "Resolve the initial velocity: u cos α horizontally, u sin α vertically.",
+        "x = (u cos α)t and y = (u sin α)t − ½gt²; time links the two motions.",
+        "At the top v_y = 0; the speed there is u cos α.",
+        "Level ground: T = 2u sin α/g, H = u² sin²α/(2g), R = u² sin 2α/g, maximum range at 45°.",
+        "From a height, solve the vertical equation directly instead of using the range formula."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Horizontal component of velocity",
+          "back": "u cos α, constant throughout the flight"
+        },
+        {
+          "front": "Vertical velocity at time t",
+          "back": "v_y = u sin α − gt"
+        },
+        {
+          "front": "Time of flight on level ground",
+          "back": "T = 2u sin α / g"
+        },
+        {
+          "front": "Greatest height",
+          "back": "H = u² sin² α / (2g)"
+        },
+        {
+          "front": "Range on level ground",
+          "back": "R = u² sin 2α / g, maximum u²/g at α = 45°"
+        },
+        {
+          "front": "Speed from components",
+          "back": "√(vₓ² + v_y²)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A ball is projected at 50 m s⁻¹ at 60° to the horizontal. Find the horizontal component of its velocity, in m s⁻¹.",
+          "answer": "25",
+          "hint": "u cos α, with cos 60° = 0.5.",
+          "steps": [
+            "50 × 0.5 = 25 m s⁻¹."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "What is the vertical component of velocity at the greatest height?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "0"
+            },
+            {
+              "id": "b",
+              "label": "u sin α",
+              "whyWrong": "That is the vertical component at the start."
+            },
+            {
+              "id": "c",
+              "label": "u cos α",
+              "whyWrong": "That is the horizontal component, which stays constant."
+            }
+          ],
+          "answer": "a",
+          "hint": "The particle stops rising.",
+          "steps": [
+            "At the top the particle stops rising and starts falling, so v_y = 0."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A stone is thrown horizontally at 8 m s⁻¹ from a height of 20 m. How far does it travel horizontally before hitting the ground, in metres? (g = 10 m s⁻²)",
+          "answer": "16",
+          "tolerance": 0.01,
+          "hint": "5t² = 20.",
+          "steps": [
+            "t² = 4 ⇒ t = 2 s.",
+            "x = 8 × 2 = 16 m."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "For the stone in the previous question, find its speed on hitting the ground, in m s⁻¹, to 3 significant figures.",
+          "answer": "21.5",
+          "tolerance": 0.01,
+          "hint": "v_y = gt after 2 s.",
+          "steps": [
+            "vₓ = 8 m s⁻¹, v_y = 10 × 2 = 20 m s⁻¹.",
+            "Speed = √(64 + 400) = √464 ≈ 21.5 m s⁻¹."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "A particle is projected at 20 m s⁻¹ at angle α with sin α = 0.6 and cos α = 0.8. Find its height, in metres, when it has travelled 16 m horizontally. (g = 10 m s⁻²)",
+          "answer": "7",
+          "tolerance": 0.01,
+          "hint": "Find t from the horizontal motion first.",
+          "steps": [
+            "Horizontal velocity 20 × 0.8 = 16 m s⁻¹, so t = 16 / 16 = 1 s.",
+            "Vertical: y = 20 × 0.6 × 1 − 5 × 1² = 12 − 5 = 7 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

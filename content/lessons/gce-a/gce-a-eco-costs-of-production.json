@@ -1,0 +1,409 @@
+{
+  "slug": "gce-a-eco-costs-of-production",
+  "locale": "en",
+  "topicCode": "GA.ECO.COSTS",
+  "title": "Costs of production in the short and long run",
+  "subject": "ECO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Microeconomics",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Define and calculate total, average and marginal cost",
+    "Explain the law of diminishing returns and economies of scale",
+    "Use costs to decide output and the shutdown point"
+  ],
+  "competences": [
+    "Build a cost table",
+    "Use the MC–AC relationship"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.ECO.MIC.3"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A bakery in Douala pays rent whether it bakes one loaf or two thousand; flour, however, is paid per loaf. Separating these costs tells the owner how much to produce and when to stop."
+    },
+    {
+      "type": "explain",
+      "title": "Fixed and variable costs",
+      "md": "Fixed costs (FC) do not change with output in the short run: rent, loan payments. Variable costs (VC) change with output: flour, wages for extra hours. Total cost TC = FC + VC.",
+      "simpler": "Fixed: you pay even with zero output. Variable: you pay as you produce."
+    },
+    {
+      "type": "explain",
+      "title": "Average and marginal cost",
+      "md": "Average cost AC = TC/Q. Marginal cost MC is the extra cost of one more unit: MC = ΔTC/ΔQ. MC cuts AC at its minimum: when MC < AC, AC falls; when MC > AC, AC rises. Diminishing returns make MC rise.",
+      "simpler": "If the next unit costs less than the average, the average falls."
+    },
+    {
+      "type": "definition",
+      "term": "Law of diminishing returns",
+      "md": "In the short run, as more of a variable input is added to fixed inputs, the extra output from each additional unit of input eventually falls."
+    },
+    {
+      "type": "definition",
+      "term": "Economies of scale",
+      "md": "Falls in long-run average cost as output rises, for example from bulk buying and specialisation."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Short-run output decision",
+      "md": "A competitive firm produces where MC = P, provided that P ≥ AVC. If P < AVC, it should shut down in the short run."
+    },
+    {
+      "type": "formula",
+      "label": "Costs",
+      "expr": "TC = FC + VC ; AC = TC/Q ; AVC = VC/Q ; MC = ΔTC/ΔQ"
+    },
+    {
+      "type": "formula",
+      "label": "Break-even quantity",
+      "expr": "Q = FC / (P − AVC)"
+    },
+    {
+      "type": "method",
+      "title": "Using a cost table",
+      "steps": [
+        "Subtract FC from TC to get VC.",
+        "Compute AC = TC/Q and AVC = VC/Q.",
+        "Compute MC from the change in TC.",
+        "Compare price with MC and AVC to choose the output.",
+        "Check the profit: TR − TC."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A cost table",
+      "statement": "FC = 100. TC for Q = 1 to 6 is 150, 190, 220, 260, 320, 390. Find MC and AC at each output.",
+      "steps": [
+        "MC: 50, 40, 30, 40, 60, 70 (from TC(0) = 100).",
+        "AC: 150, 95, 73.3, 65, 64, 65."
+      ],
+      "result": "MC falls then rises; AC is lowest at Q = 5 (64)"
+    },
+    {
+      "type": "example",
+      "title": "Profit",
+      "statement": "At a price of 80 and Q = 5, find the profit.",
+      "steps": [
+        "TR = 5 × 80 = 400.",
+        "TC = 320."
+      ],
+      "result": "Profit = 80"
+    },
+    {
+      "type": "example",
+      "title": "Short-run decision",
+      "statement": "Price is 45. Use the table above to find the output of a competitive firm.",
+      "steps": [
+        "Produce while MC ≤ P: MC at Q = 4 is 40 and at Q = 5 is 60.",
+        "Q = 4: TR = 180, VC = 160, so TR > VC."
+      ],
+      "result": "Q = 4; a loss of 80, but it covers VC so it continues"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Marginal cost is:",
+        "choices": [
+          {
+            "id": "a",
+            "label": "the extra cost of producing one more unit"
+          },
+          {
+            "id": "b",
+            "label": "total cost divided by output",
+            "whyWrong": "That is average cost."
+          },
+          {
+            "id": "c",
+            "label": "the fixed cost per unit",
+            "whyWrong": "That is AFC."
+          }
+        ],
+        "answer": "a",
+        "hint": "ΔTC/ΔQ.",
+        "steps": [
+          "Extra cost of one more unit."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: fixed costs change with output in the short run.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "f",
+        "hint": "Rent does not depend on output.",
+        "steps": [
+          "By definition they stay constant."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "TC = 500 and Q = 50. Find AC.",
+        "answer": "10",
+        "hint": "TC/Q.",
+        "steps": [
+          "500/50 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "TC rises from 410 to 428 when output rises from 20 to 21. Find MC.",
+        "answer": "18",
+        "hint": "ΔTC/ΔQ.",
+        "steps": [
+          "18/1 = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "FC = 200 and VC = 300 at Q = 10. Find AC.",
+        "answer": "50",
+        "hint": "TC/Q.",
+        "steps": [
+          "TC = 500 so AC = 50."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A bakery has FC = 60 000 FCFA and constant AVC = 50 FCFA per loaf. Selling price is 90 FCFA. Find the break-even number of loaves.",
+        "answer": "1500",
+        "hint": "FC/(P − AVC).",
+        "steps": [
+          "60 000/40 = 1500."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Including fixed cost when finding the marginal cost.",
+      "why": "Fixed cost does not change when one extra unit is made.",
+      "right": "MC = change in TC (equal to the change in VC)."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why MC cuts AC at the minimum of AC.",
+      "model": "If the extra unit costs less than the average, it pulls the average down; if it costs more, it pulls it up. So AC is at its lowest where MC = AC.",
+      "checklist": [
+        "I compared MC with AC",
+        "I explained pulling the average up or down",
+        "I concluded that they meet at the minimum"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A bakery",
+      "situation": "A bakery in Douala has fixed costs of 60 000 FCFA per month and variable costs of 50 FCFA per loaf.",
+      "tasks": [
+        {
+          "prompt": "Find the total cost of 2000 loaves.",
+          "points": 1,
+          "hint": "TC = FC + VC.",
+          "answer": "60 000 + 100 000 = 160 000 FCFA."
+        },
+        {
+          "prompt": "Find the average cost at that output.",
+          "points": 1,
+          "hint": "TC/Q.",
+          "answer": "160 000/2000 = 80 FCFA."
+        },
+        {
+          "prompt": "The price is 90 FCFA. Find the break-even output and say what happens above it.",
+          "points": 3,
+          "hint": "Contribution per loaf = 40.",
+          "answer": "Q = 60 000/40 = 1500 loaves. Above that, each loaf adds 40 FCFA of profit."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "TC",
+          "back": "FC + VC"
+        },
+        {
+          "front": "MC",
+          "back": "ΔTC/ΔQ"
+        },
+        {
+          "front": "Short-run shutdown",
+          "back": "P < AVC"
+        },
+        {
+          "front": "Economies of scale",
+          "back": "Long-run AC falls as output rises"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "TC = FC + VC.",
+        "MC is the cost of one more unit.",
+        "MC cuts AC and AVC at their minima.",
+        "Produce where MC = P if P ≥ AVC.",
+        "Long-run economies of scale lower AC."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "When MC is less than AC:",
+          "choices": [
+            {
+              "id": "a",
+              "label": "AC is rising",
+              "whyWrong": "AC falls when MC is below it."
+            },
+            {
+              "id": "b",
+              "label": "AC is falling"
+            },
+            {
+              "id": "c",
+              "label": "AC is at its minimum",
+              "whyWrong": "That is when MC = AC."
+            }
+          ],
+          "answer": "b",
+          "hint": "Think of pulling the average.",
+          "steps": [
+            "AC falls."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "TC = 350, VC = 210 and Q = 7. Find FC.",
+          "answer": "140",
+          "hint": "TC − VC.",
+          "steps": [
+            "350 − 210 = 140."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: in the short run a firm should shut down if price is below average variable cost.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "It cannot even cover VC.",
+          "steps": [
+            "It would lose less by producing nothing, losing only FC."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "VC = 210 and Q = 7. Find AVC.",
+          "answer": "30",
+          "hint": "VC/Q.",
+          "steps": [
+            "30."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Which is an economy of scale?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Higher wages for every worker",
+              "whyWrong": "That is a cost rise."
+            },
+            {
+              "id": "b",
+              "label": "Lower average cost from bulk buying"
+            },
+            {
+              "id": "c",
+              "label": "Rising marginal cost from crowding",
+              "whyWrong": "That is diminishing returns."
+            }
+          ],
+          "answer": "b",
+          "hint": "Long-run cost fall.",
+          "steps": [
+            "Bulk buying."
+          ]
+        }
+      ]
+    }
+  ]
+}

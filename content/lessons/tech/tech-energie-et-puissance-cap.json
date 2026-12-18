@@ -1,0 +1,309 @@
+{
+  "slug": "tech-energie-et-puissance-cap",
+  "locale": "fr",
+  "topicCode": "TE.PHY.ENERGIE",
+  "title": "Énergie et puissance électriques (CAP)",
+  "subject": "PHY",
+  "exams": [
+    "CAP"
+  ],
+  "level": "Enseignement technique",
+  "series": [
+    "CAP"
+  ],
+  "chapter": "Physique : énergie",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 45,
+  "objectives": [
+    "Calculer puissance et énergie",
+    "Calculer un rendement",
+    "Calculer une consommation en kWh"
+  ],
+  "competences": [
+    "Maîtriser : Énergie et puissance électriques (CAP)"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "REC.TE.PHY.ENERGIE"
+  ],
+  "sources": [
+    "recon-tech-commun"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Une lampe, un moteur, une cuisinière : tous **consomment de l'énergie**. Le CAP demande surtout des **calculs de consommation** et de **rendement**. Contenu reconstitué, à vérifier par un enseignant."
+    },
+    {
+      "type": "explain",
+      "title": "Puissance et énergie",
+      "md": "**Puissance P** en **watts (W)** ; **énergie E** en **joules (J)** ou en **wattheures (Wh)**. **E = P × t** (t en secondes pour des joules, en heures pour des Wh). **1 kWh = 1 000 Wh = 3,6 × 10⁶ J**. Un appareil de 2 000 W qui fonctionne 3 h consomme 6 kWh. Formes d'énergie : mécanique, thermique, électrique, chimique, lumineuse ; elles se **transforment** mais ne se perdent pas."
+    },
+    {
+      "type": "explain",
+      "title": "Rendement et facture",
+      "md": "**Rendement η = énergie utile / énergie consommée** (nombre inférieur à 1 ou pourcentage). Un moteur qui consomme 1 000 J et fournit 800 J utiles a un rendement de 80 %. **Coût = énergie (kWh) × prix du kWh**. Si le kWh coûte 100 F, 6 kWh coûtent 600 F. Pour économiser : éteindre, choisir des appareils économes, régler les durées de fonctionnement."
+    },
+    {
+      "type": "example",
+      "title": "Énergie consommée",
+      "statement": "Un fer à repasser de 1 000 W fonctionne 2 h.",
+      "steps": [
+        "E = P × t = 1 000 × 2."
+      ],
+      "result": "2 000 Wh, soit 2 kWh."
+    },
+    {
+      "type": "example",
+      "title": "Rendement",
+      "statement": "Un moteur consomme 1 000 J et fournit 800 J utiles.",
+      "steps": [
+        "800/1 000."
+      ],
+      "result": "Rendement 0,8, soit 80 %."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q0",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie (kWh) : 2 000 W pendant 3 h.",
+        "answer": "6",
+        "tolerance": 0,
+        "hint": "2 × 3.",
+        "steps": [
+          "2 × 3. Résultat : 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "q1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Énergie (Wh) : 100 W pendant 5 h.",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "100 × 5.",
+        "steps": [
+          "100 × 5. Résultat : 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Énergie (J) : 50 W pendant 10 s.",
+        "answer": "500",
+        "tolerance": 0,
+        "hint": "50 × 10.",
+        "steps": [
+          "50 × 10. Résultat : 500."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q3",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Rendement (%) : 800 J utiles sur 1 000 J.",
+        "answer": "80",
+        "tolerance": 0,
+        "hint": "Utile/consommée.",
+        "steps": [
+          "Utile/consommée. Résultat : 80."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "q4",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Énergie utile (J) : rendement 60 %, énergie consommée 500 J.",
+        "answer": "300",
+        "tolerance": 0,
+        "hint": "500 × 0,6.",
+        "steps": [
+          "500 × 0,6. Résultat : 300."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Confondre puissance et énergie.",
+      "why": "La puissance est un débit d'énergie (W) ; l'énergie est une quantité (Wh, J).",
+      "right": "E = P × t."
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Facture d'électricité",
+      "situation": "Un atelier utilise une meule de 1 500 W pendant 4 h par jour et 6 lampes de 50 W pendant 8 h par jour. Le kWh coûte 100 F.",
+      "tasks": [
+        {
+          "prompt": "Énergie de la meule par jour (kWh).",
+          "points": 2,
+          "hint": "1,5 × 4.",
+          "answer": "6 kWh."
+        },
+        {
+          "prompt": "Énergie des lampes par jour (kWh).",
+          "points": 2,
+          "hint": "6 × 50 × 8 = 2 400 Wh.",
+          "answer": "2,4 kWh."
+        },
+        {
+          "prompt": "Coût journalier total (F).",
+          "points": 2,
+          "hint": "(6 + 2,4) × 100.",
+          "answer": "840 F."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "W et J.",
+        "E = P × t.",
+        "1 kWh = 1 000 Wh.",
+        "Rendement ≤ 1.",
+        "Coût = kWh × prix."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Puissance",
+          "back": "Watt (W)."
+        },
+        {
+          "front": "E = P × t",
+          "back": "Énergie en Wh ou J."
+        },
+        {
+          "front": "1 kWh",
+          "back": "1 000 Wh."
+        },
+        {
+          "front": "Rendement",
+          "back": "Utile/consommée."
+        },
+        {
+          "front": "Coût",
+          "back": "kWh × prix."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Coût (F) : 6 kWh à 100 F le kWh.",
+          "answer": "600",
+          "tolerance": 0,
+          "hint": "6 × 100.",
+          "steps": [
+            "6 × 100. Résultat : 600."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Wh dans 2,5 kWh :",
+          "answer": "2500",
+          "tolerance": 0,
+          "hint": "× 1 000.",
+          "steps": [
+            "× 1 000. Résultat : 2500."
+          ]
+        },
+        {
+          "id": "q7",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Puissance (W) d'un appareil qui consomme 3 000 Wh en 2 h.",
+          "answer": "1500",
+          "tolerance": 0,
+          "hint": "E/t.",
+          "steps": [
+            "E/t. Résultat : 1500."
+          ]
+        },
+        {
+          "id": "q8",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "L'unité d'énergie du système international est :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le watt",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "le joule"
+            },
+            {
+              "id": "c",
+              "label": "le volt",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            }
+          ],
+          "answer": "b",
+          "hint": "J.",
+          "steps": [
+            "La bonne réponse est : le joule."
+          ]
+        },
+        {
+          "id": "q9",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Le rendement est toujours :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "supérieur à 1",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "b",
+              "label": "négatif",
+              "whyWrong": "Relis la leçon : cette réponse ne convient pas."
+            },
+            {
+              "id": "c",
+              "label": "inférieur ou égal à 1"
+            }
+          ],
+          "answer": "c",
+          "hint": "Pertes.",
+          "steps": [
+            "La bonne réponse est : inférieur ou égal à 1."
+          ]
+        }
+      ]
+    }
+  ]
+}

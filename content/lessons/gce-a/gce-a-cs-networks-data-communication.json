@@ -1,0 +1,406 @@
+{
+  "slug": "gce-a-cs-networks-data-communication",
+  "locale": "en",
+  "topicCode": "GA.INFO.ICT_NETWORKS",
+  "title": "Networks and data communication",
+  "subject": "INFO",
+  "exams": [
+    "GCE_A",
+    "LOWER_6"
+  ],
+  "level": "Lower and Upper Sixth",
+  "series": [],
+  "chapter": "Networks",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 60,
+  "objectives": [
+    "Describe LAN, WAN and network topologies",
+    "Explain the TCP/IP layers and common protocols",
+    "Calculate transmission time and the number of hosts in a subnet"
+  ],
+  "competences": [
+    "Convert units correctly (bytes, bits, Mbps)",
+    "Interpret an IP address and a subnet mask"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-A.INF.NET.1"
+  ],
+  "sources": [
+    "gce-a-camgceb-advanced-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A cyber café in Yaoundé connects computers to a router and the Internet. Data travels in packets using agreed rules called protocols. IP addresses and subnet masks identify devices and groups of devices."
+    },
+    {
+      "type": "explain",
+      "title": "Networks and layers",
+      "md": "A **LAN** covers a small area (a building) and a **WAN** a large area (the Internet is the biggest). Topologies: bus, star (a central switch; most common), ring and mesh. The **TCP/IP model** has four layers: application (HTTP, HTTPS, FTP, SMTP, DNS), transport (TCP: reliable, UDP: fast), internet (IP: addressing and routing) and network access (Ethernet, Wi-Fi). Data is split into **packets**, each with a header holding addresses; routers forward them.",
+      "simpler": "Each layer has a job, and packets find their way using IP addresses."
+    },
+    {
+      "type": "explain",
+      "title": "Addressing and speed",
+      "md": "An IPv4 address has 32 bits, written as four decimal numbers. The **subnet mask** shows which bits are the network part: /24 means 24 network bits. A subnet with h host bits has 2^h − 2 usable host addresses (the first is the network address, the last the broadcast address). Transmission time = data size in bits ÷ bandwidth in bits per second. 1 byte = 8 bits.",
+      "simpler": "Fewer network bits mean more hosts."
+    },
+    {
+      "type": "definition",
+      "term": "Protocol",
+      "md": "A set of rules that devices follow to communicate."
+    },
+    {
+      "type": "definition",
+      "term": "Bandwidth",
+      "md": "The maximum rate of data transfer of a link, in bits per second."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Usable hosts",
+      "md": "Usable hosts = 2^h − 2, where h = 32 − prefix length."
+    },
+    {
+      "type": "formula",
+      "label": "Transmission time",
+      "expr": "t = data size (bits) / bandwidth (bits per second)"
+    },
+    {
+      "type": "formula",
+      "label": "Hosts in subnet",
+      "expr": "hosts = 2^(32 − prefix) − 2"
+    },
+    {
+      "type": "method",
+      "title": "Network calculations",
+      "steps": [
+        "Convert the data size to bits (× 8 for bytes).",
+        "Divide by the bandwidth in bits per second.",
+        "For subnets, find the host bits = 32 − prefix.",
+        "Compute 2^h − 2."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Transmission time",
+      "statement": "A 1.5 MB file is sent over a 2 Mbps link. Find the time.",
+      "steps": [
+        "1.5 MB = 12 Mbit.",
+        "t = 12/2."
+      ],
+      "result": "6 s"
+    },
+    {
+      "type": "example",
+      "title": "Hosts",
+      "statement": "How many usable hosts does a /26 network have?",
+      "steps": [
+        "Host bits = 32 − 26 = 6.",
+        "2⁶ − 2 = 62."
+      ],
+      "result": "62 hosts"
+    },
+    {
+      "type": "example",
+      "title": "Subnets",
+      "statement": "A /24 network is split into /26 subnets. How many subnets are there?",
+      "steps": [
+        "The prefix gains 2 bits, 2² = 4."
+      ],
+      "result": "4 subnets"
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which protocol translates domain names into IP addresses?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "DNS"
+          },
+          {
+            "id": "b",
+            "label": "SMTP",
+            "whyWrong": "Sends email."
+          },
+          {
+            "id": "c",
+            "label": "FTP",
+            "whyWrong": "Transfers files."
+          }
+        ],
+        "answer": "a",
+        "hint": "Name lookup.",
+        "steps": [
+          "DNS."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: TCP provides reliable delivery.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "Acknowledgements.",
+        "steps": [
+          "Yes."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A 5 MB file is sent over a 10 Mbps link. Find the time in seconds.",
+        "answer": "4",
+        "hint": "5 × 8 = 40 Mbit.",
+        "steps": [
+          "40/10 = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the usable hosts in a /24 network.",
+        "answer": "254",
+        "hint": "2⁸ − 2.",
+        "steps": [
+          "254."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the usable hosts in a /28 network.",
+        "answer": "14",
+        "hint": "Host bits 4.",
+        "steps": [
+          "2⁴ − 2 = 14."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A 250 KB file (1 KB = 1000 bytes) is sent at 1 Mbps. Find the time in seconds.",
+        "answer": "2",
+        "hint": "250 000 × 8 bits.",
+        "steps": [
+          "2 000 000 bits / 1 000 000 = 2 s."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Forgetting to multiply bytes by 8 for the transmission time.",
+      "why": "Bandwidth is in bits per second, while file sizes are in bytes.",
+      "right": "Convert bytes to bits first."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why data is sent in packets.",
+      "model": "Splitting data into packets lets many users share the links, allows packets to take different routes, and means only a damaged packet needs resending.",
+      "checklist": [
+        "I mentioned sharing links",
+        "I mentioned routes",
+        "I mentioned resending lost packets"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "A school network",
+      "situation": "A school has the network 192.168.10.0/24 and wants 4 equal subnets.",
+      "tasks": [
+        {
+          "prompt": "Find the new prefix length.",
+          "points": 2,
+          "hint": "24 + 2.",
+          "answer": "/26, since 4 = 2² needs 2 extra bits."
+        },
+        {
+          "prompt": "Find the usable hosts per subnet.",
+          "points": 2,
+          "hint": "Host bits 6.",
+          "answer": "2⁶ − 2 = 62."
+        },
+        {
+          "prompt": "Find the time to send a 20 MB file over a 16 Mbps link.",
+          "points": 2,
+          "hint": "Convert to bits.",
+          "answer": "20 × 8 = 160 Mbit; 160/16 = 10 s."
+        }
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "IPv4",
+          "back": "32 bits"
+        },
+        {
+          "front": "Hosts",
+          "back": "2^h − 2"
+        },
+        {
+          "front": "TCP",
+          "back": "Reliable"
+        },
+        {
+          "front": "UDP",
+          "back": "Fast, no guarantee"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "LANs and WANs are linked by routers and switches.",
+        "TCP/IP has four layers.",
+        "Usable hosts = 2^h − 2.",
+        "Transmission time = bits / bandwidth."
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Which topology uses a central switch?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "star"
+            },
+            {
+              "id": "b",
+              "label": "bus",
+              "whyWrong": "Single cable."
+            },
+            {
+              "id": "c",
+              "label": "ring",
+              "whyWrong": "Closed loop."
+            }
+          ],
+          "answer": "a",
+          "hint": "Central device.",
+          "steps": [
+            "Star."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the usable hosts in a /30 network.",
+          "answer": "2",
+          "hint": "2² − 2.",
+          "steps": [
+            "2."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: HTTPS encrypts web traffic.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "answer": "v",
+          "hint": "Secure HTTP.",
+          "steps": [
+            "Yes."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A 100 Mbit file is sent over 25 Mbps. Find the time in seconds.",
+          "answer": "4",
+          "hint": "Divide.",
+          "steps": [
+            "4."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which device forwards packets between networks?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "router"
+            },
+            {
+              "id": "b",
+              "label": "hub",
+              "whyWrong": "Repeats signals."
+            },
+            {
+              "id": "c",
+              "label": "printer",
+              "whyWrong": "No."
+            }
+          ],
+          "answer": "a",
+          "hint": "Gateway.",
+          "steps": [
+            "Router."
+          ]
+        }
+      ]
+    }
+  ]
+}

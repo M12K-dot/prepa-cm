@@ -1,0 +1,391 @@
+{
+  "slug": "bepc-math-translations-vecteurs",
+  "locale": "fr",
+  "topicCode": "PF.MATH.TRANSLATION_4E",
+  "title": "Translations et vecteurs",
+  "subject": "MATH",
+  "exams": [
+    "BEPC",
+    "CL_4E",
+    "CL_3E"
+  ],
+  "level": "4e-3e",
+  "series": [],
+  "chapter": "Géométrie plane",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 50,
+  "objectives": [
+    "Construire l'image d'une figure par une translation",
+    "Utiliser les coordonnées d'un vecteur",
+    "Appliquer la relation de Chasles et reconnaître un parallélogramme"
+  ],
+  "competences": [
+    "Calculer avec des vecteurs dans un repère"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "BEPC-MATH.GP.6"
+  ],
+  "sources": [
+    "bepc-math-supernova-repere-3e"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Sur un plan de ville, aller de la gare à la poste, c'est se déplacer d'une certaine **distance**, dans une certaine **direction** et un certain **sens**. Les mathématiques résument cela avec un **vecteur**."
+    },
+    {
+      "type": "definition",
+      "term": "Vecteur",
+      "md": "Le vecteur AB (noté AB avec une flèche) est défini par une **direction** (celle de la droite (AB)), un **sens** (de A vers B) et une **norme** (la longueur AB). Deux vecteurs sont **égaux** s'ils ont même direction, même sens et même norme."
+    },
+    {
+      "type": "definition",
+      "term": "Translation",
+      "md": "La **translation** qui transforme A en B fait glisser **tous** les points de la même façon : l'image de M est le point M′ tel que MM′ = AB (vecteurs égaux). Une translation conserve les **longueurs**, les **angles**, les **aires** et le **parallélisme**."
+    },
+    {
+      "type": "explain",
+      "title": "Coordonnées d'un vecteur",
+      "md": "Dans un repère, si A(x_A ; y_A) et B(x_B ; y_B), le vecteur AB a pour coordonnées **(x_B − x_A ; y_B − y_A)**.\n\nSi la translation de vecteur u(a ; b) envoie M(x ; y) sur M′, alors M′ a pour coordonnées **(x + a ; y + b)**.\n\nLa **norme** du vecteur (a ; b) est √(a² + b²).",
+      "simpler": "On soustrait « arrivée − départ ». Pour translater, on ajoute les coordonnées du vecteur."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Relation de Chasles et somme de vecteurs",
+      "md": "Pour tous points A, B, C : **AB + BC = AC**. Les coordonnées d'une somme sont les sommes des coordonnées : (a ; b) + (c ; d) = (a + c ; b + d)."
+    },
+    {
+      "type": "rule",
+      "kind": "propriete",
+      "title": "Parallélogramme",
+      "md": "Les points A, B, D, C forment un **parallélogramme** ABDC (dans cet ordre) si et seulement si **AB = CD** (vecteurs égaux). Le **milieu** I de [AB] a pour coordonnées ((x_A + x_B)/2 ; (y_A + y_B)/2)."
+    },
+    {
+      "type": "explain",
+      "title": "Construire l'image d'une figure par translation",
+      "md": "Pour translater un triangle ABC par le vecteur u :\n1. Pour chaque sommet, on se déplace de la longueur de u, dans sa direction et son sens ; on obtient A′, B′, C′.\n2. On relie A′, B′, C′.\n\nLes côtés de l'image sont **parallèles** à ceux de la figure de départ et de **même longueur**. Un **quadrilatère** ABB′A′ construit avec un vecteur AA′ = BB′ est un **parallélogramme**.",
+      "simpler": "La figure glisse sans tourner ni se déformer."
+    },
+    {
+      "type": "method",
+      "title": "Trouver le quatrième sommet d'un parallélogramme",
+      "steps": [
+        "Écrire l'égalité vectorielle imposée par l'ordre des sommets.",
+        "Calculer les coordonnées du vecteur connu.",
+        "Écrire les coordonnées de l'autre vecteur avec l'inconnue (x_D − x_C ; y_D − y_C).",
+        "Égaler les coordonnées, résoudre.",
+        "Vérifier avec les milieux des diagonales."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Coordonnées d'un vecteur et image par translation",
+      "statement": "A(1 ; 2), B(4 ; 6) et M(−1 ; 5). Calcule AB puis l'image M′ de M par la translation de vecteur AB.",
+      "steps": [
+        "AB (4 − 1 ; 6 − 2) = (3 ; 4).",
+        "M′ (−1 + 3 ; 5 + 4) = (2 ; 9).",
+        "Norme de AB : √(3² + 4²) = 5."
+      ],
+      "result": "AB (3 ; 4) ; M′ (2 ; 9) ; AB = 5."
+    },
+    {
+      "type": "example",
+      "title": "Parallélogramme ABDC",
+      "statement": "A(0 ; 0), B(4 ; 1), C(1 ; 3). Trouve D pour que ABDC soit un parallélogramme.",
+      "steps": [
+        "AB = CD.",
+        "AB (4 ; 1).",
+        "CD (x − 1 ; y − 3) = (4 ; 1).",
+        "x = 5 et y = 4."
+      ],
+      "result": "D (5 ; 4)."
+    },
+    {
+      "type": "example",
+      "title": "Relation de Chasles",
+      "statement": "Simplifie AB + BC + CD.",
+      "steps": [
+        "AB + BC = AC.",
+        "AC + CD = AD."
+      ],
+      "result": "AD.",
+      "extra": true
+    },
+    {
+      "type": "mistake",
+      "wrong": "Calculer AB (x_A − x_B ; y_A − y_B).",
+      "why": "On a inversé départ et arrivée : on obtient le vecteur BA.",
+      "right": "Toujours arrivée − départ : (x_B − x_A ; y_B − y_A)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "« ABDC est un parallélogramme si AB = DC (vecteurs). »",
+      "why": "Le sens compte : DC est l'opposé de CD.",
+      "right": "AB = CD, ou AC = BD."
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explique ce qu'est une translation à un camarade.",
+      "model": "C'est un **glissement** : chaque point de la figure se déplace de la **même distance**, dans la **même direction** et le **même sens**, donnés par un vecteur. La figure garde exactement sa forme et sa taille, elle change seulement de place.",
+      "checklist": [
+        "J'ai parlé de glissement",
+        "J'ai cité direction, sens et distance",
+        "J'ai dit que la figure garde sa forme"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "La carte du parc",
+      "situation": "Dans un repère (unité : 1 cm), les entrées d'un parc sont A(−2 ; 1), B(4 ; 3) et C(0 ; −3).",
+      "tasks": [
+        {
+          "prompt": "Calcule les coordonnées de AB et de AC.",
+          "points": 2,
+          "answer": "AB (6 ; 2) ; AC (2 ; −4)."
+        },
+        {
+          "prompt": "Détermine D pour que ABDC soit un parallélogramme.",
+          "points": 3,
+          "hint": "AB = CD.",
+          "answer": "CD (x − 0 ; y + 3) = (6 ; 2) : x = 6 et y = −1. **D (6 ; −1)**."
+        },
+        {
+          "prompt": "Calcule les coordonnées du milieu I de [AD] et du milieu J de [BC]. Que remarques-tu ?",
+          "points": 3,
+          "answer": "I (2 ; 0) et J (2 ; 0) : les diagonales se coupent en leur milieu, ce qui confirme le parallélogramme."
+        }
+      ]
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Une translation conserve :",
+        "choices": [
+          {
+            "id": "a",
+            "label": "les longueurs et les angles"
+          },
+          {
+            "id": "b",
+            "label": "seulement les angles",
+            "whyWrong": "Les longueurs aussi."
+          },
+          {
+            "id": "c",
+            "label": "rien",
+            "whyWrong": "La figure reste identique."
+          }
+        ],
+        "answer": "a",
+        "hint": "Même forme, même taille.",
+        "steps": [
+          "Longueurs, angles, aires, parallélisme."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A(2 ; −1), B(7 ; 3). Quelle est l'abscisse du vecteur AB ?",
+        "answer": "5",
+        "hint": "x_B − x_A.",
+        "steps": [
+          "7 − 2 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "M(3 ; −2), translation de vecteur (−4 ; 5). Quelle est l'ordonnée de M′ ?",
+        "answer": "3",
+        "hint": "y + b.",
+        "steps": [
+          "−2 + 5 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A(−1 ; 2), B(3 ; 5), C(0 ; −1). ABDC est un parallélogramme. Quelle est l'abscisse de D ?",
+        "answer": "4",
+        "hint": "AB = CD.",
+        "steps": [
+          "AB (4 ; 3).",
+          "x_D − 0 = 4, donc x_D = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "Vrai ou faux : AB + BC = AC quels que soient A, B, C.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "Vrai"
+          },
+          {
+            "id": "f",
+            "label": "Faux"
+          }
+        ],
+        "answer": "v",
+        "hint": "Chasles.",
+        "steps": [
+          "C'est la relation de Chasles."
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Un vecteur a une direction, un sens et une norme.",
+        "AB (x_B − x_A ; y_B − y_A).",
+        "Translation de vecteur u(a ; b) : M(x ; y) devient M′(x + a ; y + b).",
+        "Chasles : AB + BC = AC.",
+        "ABDC est un parallélogramme si AB = CD."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Coordonnées de AB ?",
+          "back": "(x_B − x_A ; y_B − y_A)."
+        },
+        {
+          "front": "Norme du vecteur (a ; b) ?",
+          "back": "√(a² + b²)."
+        },
+        {
+          "front": "Relation de Chasles ?",
+          "back": "AB + BC = AC."
+        },
+        {
+          "front": "Quand ABDC est-il un parallélogramme ?",
+          "back": "Quand AB = CD."
+        },
+        {
+          "front": "Milieu de [AB] ?",
+          "back": "((x_A + x_B)/2 ; (y_A + y_B)/2)."
+        },
+        {
+          "front": "Ce que conserve une translation ?",
+          "back": "Longueurs, angles, aires, parallélisme."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Norme du vecteur (6 ; 8) ?",
+          "answer": "10",
+          "hint": "√(36 + 64).",
+          "steps": [
+            "√100 = 10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Milieu de [AB], A(2 ; 4), B(8 ; 10) : quelle est son abscisse ?",
+          "answer": "5",
+          "hint": "(2 + 8)/2.",
+          "steps": [
+            "5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Somme des vecteurs (2 ; −3) et (5 ; 4) : quelle est l'ordonnée ?",
+          "answer": "1",
+          "hint": "−3 + 4.",
+          "steps": [
+            "1."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "AB + BC + CA vaut :",
+          "choices": [
+            {
+              "id": "a",
+              "label": "le vecteur nul"
+            },
+            {
+              "id": "b",
+              "label": "AC",
+              "whyWrong": "AB + BC = AC, puis + CA revient en A."
+            },
+            {
+              "id": "c",
+              "label": "BA",
+              "whyWrong": "Non."
+            }
+          ],
+          "answer": "a",
+          "hint": "On revient au départ.",
+          "steps": [
+            "AC + CA = vecteur nul."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : AB et BA sont des vecteurs opposés.",
+          "choices": [
+            {
+              "id": "v",
+              "label": "Vrai"
+            },
+            {
+              "id": "f",
+              "label": "Faux"
+            }
+          ],
+          "answer": "v",
+          "hint": "Sens contraire.",
+          "steps": [
+            "Même direction et norme, sens contraire."
+          ]
+        }
+      ]
+    }
+  ]
+}

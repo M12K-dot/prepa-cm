@@ -1,0 +1,378 @@
+{
+  "slug": "gce-o-math-number-bases",
+  "locale": "en",
+  "topicCode": "PG.MATH.BASES",
+  "title": "Number bases",
+  "subject": "MATH",
+  "exams": [
+    "GCE_O",
+    "FORM_5",
+    "FORM_4"
+  ],
+  "level": "Form 5",
+  "series": [],
+  "chapter": "Number and arithmetic",
+  "order": 1,
+  "status": "PUBLISHED",
+  "durationMin": 55,
+  "objectives": [
+    "Convert numbers from base ten to other bases and back",
+    "Add, subtract and multiply in a given base",
+    "Solve simple equations to find an unknown base"
+  ],
+  "competences": [
+    "Use place values as powers of the base",
+    "Check an answer by converting to base ten"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "GCE-O.MATH.NUM.2",
+    "F34.MATH.NUM.2"
+  ],
+  "sources": [
+    "gce-o-camgceb-ordinary-level"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "We count in tens because we have ten fingers, but computers count in twos (on/off). Writing numbers in other **bases** shows how our usual system works and how a computer reads numbers."
+    },
+    {
+      "type": "definition",
+      "term": "Base and place value",
+      "md": "In **base n** a number uses the digits 0 to n − 1, and each place is worth a power of n. We write 213₅ for a number in base 5. In base ten (denary), 345 = 3 × 10² + 4 × 10 + 5. In base 2 (binary) only the digits 0 and 1 are used."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Base n to base ten",
+      "md": "Multiply each digit by the power of n for its place (starting from n⁰ on the right) and add. Example: 1011₂ = 1 × 8 + 0 × 4 + 1 × 2 + 1 = 11."
+    },
+    {
+      "type": "explain",
+      "title": "Why computers use base two",
+      "md": "A computer circuit has two states, on and off, so it stores each digit as 1 or 0. A group of 8 binary digits (a byte) can hold 2⁸ = 256 different values. Base 8 and base 16 are used as shorthand because one digit stands for exactly three or four binary digits."
+    },
+    {
+      "type": "method",
+      "title": "Base ten to base n (repeated division)",
+      "steps": [
+        "Divide the number by n and write the remainder.",
+        "Divide the quotient by n again and write the next remainder.",
+        "Continue until the quotient is 0.",
+        "Read the remainders from the **last to the first**.",
+        "Check by converting back to base ten."
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Calculations in a given base",
+      "md": "Add and subtract column by column as in base ten, but **carry or borrow n** instead of ten. Or convert to base ten, calculate, and convert back. Always give the answer in the base requested."
+    },
+    {
+      "type": "example",
+      "title": "Base ten to binary",
+      "statement": "Convert 25 to base two.",
+      "steps": [
+        "25 ÷ 2 = 12 remainder 1.",
+        "12 ÷ 2 = 6 remainder 0.",
+        "6 ÷ 2 = 3 remainder 0.",
+        "3 ÷ 2 = 1 remainder 1.",
+        "1 ÷ 2 = 0 remainder 1.",
+        "Read upwards: 11001."
+      ],
+      "result": "25 = 11001₂."
+    },
+    {
+      "type": "example",
+      "title": "Addition in base five",
+      "statement": "Calculate 34₅ + 23₅.",
+      "steps": [
+        "34₅ = 3 × 5 + 4 = 19; 23₅ = 2 × 5 + 3 = 13.",
+        "Sum in base ten = 32.",
+        "32 ÷ 5 = 6 r 2; 6 ÷ 5 = 1 r 1; 1 ÷ 5 = 0 r 1.",
+        "Read upwards: 112."
+      ],
+      "result": "34₅ + 23₅ = 112₅."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Which digit cannot appear in a base 6 number?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "6"
+          },
+          {
+            "id": "b",
+            "label": "0",
+            "whyWrong": "0 is allowed in every base."
+          },
+          {
+            "id": "c",
+            "label": "5",
+            "whyWrong": "5 is the largest digit in base 6."
+          }
+        ],
+        "answer": "a",
+        "hint": "Digits go from 0 to n − 1.",
+        "steps": [
+          "Base 6 uses 0, 1, 2, 3, 4, 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "True or false: 110₂ equals 6 in base ten.",
+        "choices": [
+          {
+            "id": "v",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "answer": "v",
+        "hint": "4 + 2 + 0.",
+        "steps": [
+          "1 × 4 + 1 × 2 + 0 = 6: true."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convert 345₈ to base ten.",
+        "answer": "229",
+        "hint": "Powers of 8: 64, 8, 1.",
+        "steps": [
+          "3 × 64 + 4 × 8 + 5 = 192 + 32 + 5 = 229."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Convert 110101₂ to base ten.",
+        "answer": "53",
+        "hint": "32 + 16 + 4 + 1.",
+        "steps": [
+          "32 + 16 + 0 + 4 + 0 + 1 = 53."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Reading the remainders from first to last when converting.",
+      "why": "The first remainder is the units digit, so the order is reversed.",
+      "right": "Read the remainders from the last to the first."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Writing 8 as a digit in base 8 (e.g. 18₈).",
+      "why": "Base 8 digits stop at 7; 8 is written 10₈.",
+      "right": "Carry: eight is 10₈."
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the value in base ten of 52₈ − 37₈. Give your answer in base ten.",
+        "answer": "11",
+        "hint": "Convert both numbers first.",
+        "steps": [
+          "52₈ = 42; 37₈ = 31.",
+          "42 − 31 = 11 (which is 13₈)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 4,
+        "prompt": "21ₙ = 11 in base ten. Find the base n.",
+        "answer": "5",
+        "hint": "2n + 1 = 11.",
+        "steps": [
+          "2n + 1 = 11.",
+          "n = 5."
+        ]
+      }
+    },
+    {
+      "type": "teachback",
+      "prompt": "Explain why the place values in base 2 are 1, 2, 4, 8, 16 … and not 1, 10, 100.",
+      "model": "In any base n, each place to the left is worth n times the one before. In base ten n is 10, giving 1, 10, 100. In base two n is 2, so the places are 1, 2, 4, 8, 16 and each digit is only 0 or 1.",
+      "checklist": [
+        "Says each place is n times the previous",
+        "Gives powers of 2",
+        "States only digits 0 and 1"
+      ]
+    },
+    {
+      "type": "problem",
+      "style": "exam",
+      "title": "Binary in a computer lab",
+      "situation": "A teacher writes 101101₂ on the board.",
+      "tasks": [
+        {
+          "prompt": "(a) Convert it to base ten.",
+          "answer": "32 + 0 + 8 + 4 + 0 + 1 = **45**."
+        },
+        {
+          "prompt": "(b) Convert 45 + 19 to binary.",
+          "answer": "64 = 1000000₂ (64 ÷ 2 repeated gives 1000000)."
+        },
+        {
+          "prompt": "(c) How many digits does 64 need in binary?",
+          "answer": "64 = 2⁶, so **7 digits** (1000000)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Base n uses digits 0 to n − 1.",
+        "Each place is a power of the base.",
+        "To base ten: multiply digits by place values and add.",
+        "From base ten: divide repeatedly, read remainders upwards.",
+        "Carry or borrow n, not ten, in other bases.",
+        "Check by converting to base ten."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Digits in base 5",
+          "back": "0, 1, 2, 3, 4"
+        },
+        {
+          "front": "Place values in binary",
+          "back": "…, 16, 8, 4, 2, 1"
+        },
+        {
+          "front": "10₂ in base ten",
+          "back": "2"
+        },
+        {
+          "front": "Converting from base ten",
+          "back": "Repeated division, remainders read upwards"
+        },
+        {
+          "front": "Binary for 8",
+          "back": "1000₂"
+        },
+        {
+          "front": "Carry in base 8",
+          "back": "Carry one for every eight"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Convert 1011₂ to base ten.",
+          "answer": "11",
+          "hint": "8 + 2 + 1.",
+          "steps": [
+            "8 + 0 + 2 + 1 = 11."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "What is 100₇ in base ten?",
+          "choices": [
+            {
+              "id": "a",
+              "label": "7",
+              "whyWrong": "That is 10₇."
+            },
+            {
+              "id": "b",
+              "label": "49"
+            },
+            {
+              "id": "c",
+              "label": "100",
+              "whyWrong": "The base is 7, not 10."
+            }
+          ],
+          "answer": "b",
+          "hint": "7² = 49.",
+          "steps": [
+            "1 × 7² = 49."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Convert 13 to base two and give the number of 1s in it.",
+          "answer": "3",
+          "hint": "13 = 1101₂.",
+          "steps": [
+            "13 = 8 + 4 + 1 = 1101₂.",
+            "There are three 1s."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Convert 100 to base 8 and give the value of its first (leftmost) digit.",
+          "answer": "1",
+          "hint": "64 + 32 + 4.",
+          "steps": [
+            "100 = 1 × 64 + 4 × 8 + 4 = 144₈.",
+            "The leftmost digit is 1."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "101ₙ = 26 in base ten. Find the base n.",
+          "answer": "5",
+          "hint": "101ₙ = n² + 1.",
+          "steps": [
+            "n² + 1 = 26.",
+            "n² = 25, so n = 5."
+          ]
+        }
+      ]
+    }
+  ]
+}
