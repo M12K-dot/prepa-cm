@@ -1,0 +1,347 @@
+{
+  "slug": "gce-tvee-compta-bills-of-exchange",
+  "locale": "en",
+  "topicCode": "TV.COMPTA.BILLS",
+  "title": "Bills of exchange: discounting and net proceeds",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Bookkeeping: commercial paper",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Define a bill of exchange and name the parties",
+    "Compute the discount on a bill discounted before maturity",
+    "Find the net proceeds received from the bank"
+  ],
+  "competences": [
+    "Decide whether to hold, endorse or discount a bill",
+    "Compute the cost of early cash from a bill"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.COMPTA.BILLS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A supplier who sells on credit may receive a **bill of exchange**: a written promise that the customer will pay a fixed sum on a fixed date. If the supplier needs cash earlier, the bank will **discount** the bill — pay now, less a charge."
+    },
+    {
+      "type": "explain",
+      "title": "What a bill of exchange is",
+      "md": "A **bill of exchange** is an order in writing, signed by the **drawer** (creditor), telling the **drawee** (debtor) to pay a stated sum on a stated date to the **payee**.\n- The **face (nominal) value** is the amount due at maturity.\n- The **maturity date** is when it must be paid.\n- A bill can be **endorsed** (passed on to settle another debt) or **discounted** at a bank for early cash.",
+      "simpler": "A bill is a dated 'I will pay' note. You can keep it, pass it on, or sell it to the bank for cash now."
+    },
+    {
+      "type": "explain",
+      "title": "Discounting a bill",
+      "md": "To **discount** a bill is to hand it to a bank before maturity and receive cash now. The bank keeps a **discount** charge for the waiting time:\n\ndiscount = face value × rate × time\n\nwith time in years (e.g. 3 months = 3/12 = 0.25 year). The trader receives the **net proceeds**:\n\nnet proceeds = face value − discount.",
+      "more": "Discounting gives cash early but costs the discount — a trade-off between liquidity and cost."
+    },
+    {
+      "type": "formula",
+      "label": "Discount and net proceeds",
+      "expr": "discount = face × rate × time ;  net proceeds = face - discount"
+    },
+    {
+      "type": "example",
+      "title": "Discounting a bill",
+      "statement": "A bill of 500 000 FCFA is discounted 3 months before maturity at 12% per year. Find the discount and the net proceeds.",
+      "steps": [
+        "time = 3/12 = 0.25 year.",
+        "discount = 500 000 × 0.12 × 0.25 = 15 000 FCFA.",
+        "net proceeds = 500 000 − 15 000 = 485 000 FCFA."
+      ],
+      "result": "Discount 15 000 FCFA; net proceeds 485 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Six-month discount",
+      "statement": "A bill of 600 000 FCFA is discounted 6 months early at 10% per year. Find the net proceeds.",
+      "steps": [
+        "discount = 600 000 × 0.10 × 6/12 = 600 000 × 0.10 × 0.5 = 30 000 FCFA.",
+        "net proceeds = 600 000 − 30 000 = 570 000 FCFA."
+      ],
+      "result": "Net proceeds 570 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The person who draws (writes) a bill of exchange is the:",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Drawer"
+          },
+          {
+            "id": "b",
+            "label": "Drawee",
+            "whyWrong": "The drawee is the one ordered to pay."
+          },
+          {
+            "id": "c",
+            "label": "Banker",
+            "whyWrong": "The bank only discounts the bill."
+          }
+        ],
+        "hint": "Who writes it?",
+        "steps": [
+          "The drawer writes the bill; the drawee must pay it."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: discounting a bill gives the trader cash before the maturity date.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Early cash or late?",
+        "steps": [
+          "The bank pays now and keeps a discount charge."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A bill of 400 000 FCFA is discounted 4 months early at 9% per year. Find the discount, in FCFA.",
+        "answer": "12000",
+        "hint": "face × rate × time.",
+        "steps": [
+          "discount = 400 000 × 0.09 × 4/12 = 12 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For the bill in a1, find the net proceeds, in FCFA.",
+        "answer": "388000",
+        "hint": "face − discount.",
+        "steps": [
+          "net = 400 000 − 12 000 = 388 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A bill of 1 000 000 FCFA is discounted 3 months early at 6% per year. Find the discount, in FCFA.",
+        "answer": "15000",
+        "hint": "face × rate × time.",
+        "steps": [
+          "discount = 1 000 000 × 0.06 × 0.25 = 15 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A bill of 800 000 FCFA is discounted 2 months early at 15% per year. Find the net proceeds, in FCFA.",
+        "answer": "780000",
+        "hint": "Find the discount first.",
+        "steps": [
+          "discount = 800 000 × 0.15 × 2/12 = 20 000 FCFA.",
+          "net = 800 000 − 20 000 = 780 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using the number of months directly as the time (e.g. time = 3) in discount = face × rate × time.",
+      "why": "The rate is per YEAR, so the time must be in years: 3 months = 3/12 = 0.25 year.",
+      "right": "discount = face × rate × (months/12)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A bill of exchange is a signed order to pay a fixed sum on a fixed date.",
+        "Parties: drawer (writes it), drawee (pays it), payee (receives it).",
+        "Discount = face value × rate × time (time in years).",
+        "Net proceeds = face value − discount.",
+        "Discounting trades a cost (the discount) for early cash."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Bill of exchange",
+          "back": "Signed order to pay a fixed sum on a fixed date"
+        },
+        {
+          "front": "Drawer vs drawee",
+          "back": "Drawer writes it; drawee must pay it"
+        },
+        {
+          "front": "Discount on a bill",
+          "back": "discount = face × rate × time (years)"
+        },
+        {
+          "front": "Net proceeds",
+          "back": "face value − discount"
+        },
+        {
+          "front": "3 months as a fraction of a year",
+          "back": "3/12 = 0.25"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A bill of 1 200 000 FCFA is discounted 6 months early at 10% per year. Find the discount, in FCFA.",
+          "answer": "60000",
+          "hint": "face × rate × time.",
+          "steps": [
+            "1 200 000 × 0.10 × 0.5 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For q1, find the net proceeds, in FCFA.",
+          "answer": "1140000",
+          "hint": "face − discount.",
+          "steps": [
+            "1 200 000 − 60 000 = 1 140 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The party ordered to pay a bill is the:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Drawer",
+              "whyWrong": "The drawer writes the bill."
+            },
+            {
+              "id": "b",
+              "label": "Drawee"
+            },
+            {
+              "id": "c",
+              "label": "Payee",
+              "whyWrong": "The payee receives the money."
+            }
+          ],
+          "hint": "The debtor.",
+          "steps": [
+            "The drawee is the debtor who must pay."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A bill of 900 000 FCFA is discounted 4 months early at 12% per year. Find the net proceeds, in FCFA.",
+          "answer": "864000",
+          "hint": "Find the discount first.",
+          "steps": [
+            "discount = 900 000 × 0.12 × 4/12 = 36 000; net = 864 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: endorsing a bill means passing it to someone else to settle a debt.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Pass it on.",
+          "steps": [
+            "Endorsement transfers the bill to a new holder."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the longer the time to maturity, the larger the discount charged.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Time is a factor in the formula.",
+          "steps": [
+            "discount = face × rate × time, so more time means more discount."
+          ]
+        }
+      ]
+    }
+  ]
+}

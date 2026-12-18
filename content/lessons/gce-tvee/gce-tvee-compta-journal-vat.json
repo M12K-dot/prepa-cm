@@ -1,0 +1,352 @@
+{
+  "slug": "gce-tvee-compta-journal-vat",
+  "locale": "en",
+  "topicCode": "TV.COMPTA.JOURNAL",
+  "title": "The trader's journal, double entry and VAT (OHADA)",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Bookkeeping: journal and VAT",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Apply the double-entry rule (debit = credit)",
+    "Record a simple transaction in the general journal",
+    "Compute VAT at the Cameroon standard rate of 19.25%"
+  ],
+  "competences": [
+    "Journalise a purchase or sale with VAT",
+    "Separate the net amount, the VAT and the gross (VAT-inclusive) amount"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.COMPTA.JOURNAL"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A trader in Douala records every transaction in the **journal** before posting to the ledger, following the **SYSCOHADA** (OHADA) chart of accounts. Each entry obeys one golden rule — **debit equals credit** — and most sales and purchases carry **VAT (TVA)** at the Cameroon standard rate of **19.25%**."
+    },
+    {
+      "type": "explain",
+      "title": "The double-entry rule",
+      "md": "Every transaction affects **two (or more) accounts**, with total **debits equal to total credits**.\n- Assets and expenses **increase on the debit** side.\n- Liabilities, capital and income **increase on the credit** side.\n\nA journal entry lists the accounts debited, then the accounts credited, with a short narration.",
+      "simpler": "Money (or value) always comes from somewhere (credit) and goes somewhere (debit). The two sides must be equal."
+    },
+    {
+      "type": "explain",
+      "title": "VAT at 19.25%",
+      "md": "**VAT (value added tax, TVA)** is added to the price of most goods and services. In Cameroon the standard rate is **19.25%**.\n- VAT = net amount × 19.25% = net × 0.1925.\n- Gross (VAT-inclusive) = net + VAT = net × 1.1925.\n- To get the net from a VAT-inclusive total: net = gross ÷ 1.1925.\n\nA registered trader charges **output VAT** on sales and recovers **input VAT** on purchases; only the difference is paid to the tax office.",
+      "more": "On a sales invoice: Net + VAT = Total due. The customer pays the total; the VAT is held for the State."
+    },
+    {
+      "type": "formula",
+      "label": "VAT at 19.25%",
+      "expr": "VAT = net × 0.1925 ;  gross = net × 1.1925 ;  net = gross / 1.1925"
+    },
+    {
+      "type": "example",
+      "title": "VAT on a sale",
+      "statement": "A trader sells goods for 100 000 FCFA excluding VAT. Find the VAT and the total the customer pays.",
+      "steps": [
+        "VAT = 100 000 × 0.1925 = 19 250 FCFA.",
+        "Total = 100 000 + 19 250 = 119 250 FCFA."
+      ],
+      "result": "VAT 19 250 FCFA; total 119 250 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "A journal entry",
+      "statement": "Goods are bought for cash: net 50 000 FCFA plus VAT at 19.25%. Show the journal entry.",
+      "steps": [
+        "VAT = 50 000 × 0.1925 = 9 625 FCFA; total = 59 625 FCFA.",
+        "Debit Purchases 50 000 (expense increases).",
+        "Debit VAT recoverable 9 625 (input VAT).",
+        "Credit Cash 59 625 (asset decreases).",
+        "Check: debits 50 000 + 9 625 = 59 625 = credit. OK"
+      ],
+      "result": "Dr Purchases 50 000, Dr VAT 9 625, Cr Cash 59 625.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In double-entry bookkeeping, total debits must:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Be greater than credits",
+            "whyWrong": "The two sides must be equal."
+          },
+          {
+            "id": "b",
+            "label": "Equal total credits"
+          },
+          {
+            "id": "c",
+            "label": "Be ignored",
+            "whyWrong": "The equality is the core rule."
+          }
+        ],
+        "hint": "The golden rule.",
+        "steps": [
+          "Every entry keeps debits equal to credits."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: an asset account increases on the debit side.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Debit or credit for an asset?",
+        "steps": [
+          "Assets and expenses increase on the debit side."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find the VAT at 19.25% on a net amount of 200 000 FCFA.",
+        "answer": "38500",
+        "hint": "net × 0.1925.",
+        "steps": [
+          "VAT = 200 000 × 0.1925 = 38 500 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Goods cost 400 000 FCFA net. Find the VAT-inclusive total, in FCFA.",
+        "answer": "477000",
+        "hint": "net × 1.1925.",
+        "steps": [
+          "Total = 400 000 × 1.1925 = 477 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the VAT at 19.25% on 80 000 FCFA.",
+        "answer": "15400",
+        "hint": "net × 0.1925.",
+        "steps": [
+          "VAT = 80 000 × 0.1925 = 15 400 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A VAT-inclusive total is 238 500 FCFA. Find the net amount, in FCFA.",
+        "answer": "200000",
+        "hint": "Divide the gross by 1.1925.",
+        "steps": [
+          "net = 238 500 / 1.1925 = 200 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Taking 19.25% of a VAT-inclusive total to find the VAT it contains.",
+      "why": "The 19.25% is applied to the NET amount, not the gross. To extract VAT from a gross figure, first divide by 1.1925 to get the net.",
+      "right": "net = gross / 1.1925; VAT = gross − net."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Double entry: total debits = total credits for every transaction.",
+        "Assets and expenses increase on the debit side; income, liabilities and capital on the credit side.",
+        "Cameroon standard VAT rate = 19.25%.",
+        "VAT = net × 0.1925; gross = net × 1.1925; net = gross / 1.1925.",
+        "Output VAT on sales, input VAT on purchases; pay the difference to the State."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Golden rule of double entry",
+          "back": "Total debits = total credits"
+        },
+        {
+          "front": "Which side increases an asset?",
+          "back": "The debit side"
+        },
+        {
+          "front": "Cameroon standard VAT rate",
+          "back": "19.25%"
+        },
+        {
+          "front": "VAT from a net amount",
+          "back": "VAT = net × 0.1925"
+        },
+        {
+          "front": "Net from a gross amount",
+          "back": "net = gross / 1.1925"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find the VAT at 19.25% on 1 000 000 FCFA net.",
+          "answer": "192500",
+          "hint": "net × 0.1925.",
+          "steps": [
+            "1 000 000 × 0.1925 = 192 500 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "On a sales invoice, the customer pays:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Only the net amount",
+              "whyWrong": "VAT is added for the customer to pay."
+            },
+            {
+              "id": "b",
+              "label": "Only the VAT",
+              "whyWrong": "The net is also payable."
+            },
+            {
+              "id": "c",
+              "label": "The net plus the VAT (the gross)"
+            }
+          ],
+          "hint": "Total due.",
+          "steps": [
+            "The gross = net + VAT."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Goods net 120 000 FCFA. Find the gross (VAT-inclusive), in FCFA.",
+          "answer": "143100",
+          "hint": "net × 1.1925.",
+          "steps": [
+            "120 000 × 1.1925 = 143 100 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: income (sales) increases on the credit side.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Credit side accounts.",
+          "steps": [
+            "Income, liabilities and capital increase on the credit side."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A gross total is 119 250 FCFA. Find the VAT it contains, in FCFA.",
+          "answer": "19250",
+          "hint": "Find the net first, then subtract.",
+          "steps": [
+            "net = 119 250 / 1.1925 = 100 000; VAT = 119 250 − 100 000 = 19 250 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "A trader pays to the tax office:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "All output VAT, ignoring input VAT",
+              "whyWrong": "Input VAT is recoverable."
+            },
+            {
+              "id": "b",
+              "label": "Output VAT minus input VAT"
+            },
+            {
+              "id": "c",
+              "label": "All input VAT",
+              "whyWrong": "Input VAT is recovered, not paid over."
+            }
+          ],
+          "hint": "Difference of the two.",
+          "steps": [
+            "Output VAT on sales minus input VAT on purchases."
+          ]
+        }
+      ]
+    }
+  ]
+}

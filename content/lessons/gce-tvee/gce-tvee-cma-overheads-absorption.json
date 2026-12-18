@@ -1,0 +1,335 @@
+{
+  "slug": "gce-tvee-cma-overheads-absorption",
+  "locale": "en",
+  "topicCode": "TV.CMA.OVERHEADS",
+  "title": "Overheads: apportionment and absorption",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Cost accounting: overheads",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Apportion overheads to departments on a fair basis",
+    "Compute an overhead absorption rate (OAR)",
+    "Find over- or under-absorbed overhead"
+  ],
+  "competences": [
+    "Charge overhead to a job using an OAR",
+    "Decide whether overhead was over- or under-absorbed"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.CMA.OVERHEADS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A workshop's rent, power and supervision are **overheads** — costs that cannot be traced to one job directly. Cost accounting shares (apportions) them to departments, then **absorbs** them into each job through an **overhead absorption rate**."
+    },
+    {
+      "type": "explain",
+      "title": "Apportioning overheads",
+      "md": "**Apportionment** shares a common overhead between departments on a **fair basis**:\n- rent and lighting → **floor area**;\n- machine insurance → **machine value**;\n- canteen cost → **number of employees**.\n\nEach department receives a share in proportion to its share of the chosen basis.",
+      "simpler": "Split a shared cost by something fair: rent by floor space, canteen by head count."
+    },
+    {
+      "type": "explain",
+      "title": "Absorption and over/under-absorption",
+      "md": "The **overhead absorption rate (OAR)** charges overhead to jobs:\n\nOAR = budgeted overhead / budgeted base (e.g. labour hours).\n\nOverhead **absorbed** = OAR × actual base used. Comparing it with the **actual overhead**:\n- absorbed > actual → **over-absorbed** (too much charged);\n- absorbed < actual → **under-absorbed** (too little charged).",
+      "more": "Over- or under-absorption arises because the OAR uses budgeted figures, while actual activity and actual cost differ."
+    },
+    {
+      "type": "formula",
+      "label": "Overhead absorption",
+      "expr": "OAR = budgeted overhead / budgeted base ;  absorbed = OAR × actual base ;  over/(under) = absorbed - actual"
+    },
+    {
+      "type": "example",
+      "title": "Overhead absorption rate",
+      "statement": "Budgeted overhead is 400 000 FCFA; budgeted labour hours are 20 000. Find the OAR per labour hour.",
+      "steps": [
+        "OAR = budgeted overhead / budgeted hours.",
+        "= 400 000 / 20 000 = 20 FCFA per labour hour."
+      ],
+      "result": "OAR = 20 FCFA per labour hour."
+    },
+    {
+      "type": "example",
+      "title": "Apportioning rent",
+      "statement": "Rent of 600 000 FCFA is apportioned by floor area between Dept A (300 m²) and Dept B (100 m²). Find each share.",
+      "steps": [
+        "Total area = 300 + 100 = 400 m²; rate = 600 000 / 400 = 1 500 FCFA per m².",
+        "Dept A = 300 × 1 500 = 450 000 FCFA.",
+        "Dept B = 100 × 1 500 = 150 000 FCFA.",
+        "Check: 450 000 + 150 000 = 600 000. OK"
+      ],
+      "result": "Dept A 450 000 FCFA; Dept B 150 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A fair basis to apportion factory rent between departments is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Number of machines",
+            "whyWrong": "That suits machine-related costs, not rent."
+          },
+          {
+            "id": "b",
+            "label": "Floor area"
+          },
+          {
+            "id": "c",
+            "label": "Sales value",
+            "whyWrong": "Sales do not drive the use of floor space."
+          }
+        ],
+        "hint": "Rent relates to space.",
+        "steps": [
+          "Rent relates to space, so floor area is fair."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: if overhead absorbed is more than the actual overhead, it is over-absorbed.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "More charged than incurred.",
+        "steps": [
+          "Absorbed > actual means over-absorbed."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Budgeted overhead 300 000 FCFA; budgeted labour hours 15 000. Find the OAR per hour, in FCFA.",
+        "answer": "20",
+        "hint": "overhead / hours.",
+        "steps": [
+          "300 000 / 15 000 = 20 FCFA per hour."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A job uses 10 labour hours and the OAR is 20 FCFA per hour. Find the overhead absorbed by the job, in FCFA.",
+        "answer": "200",
+        "hint": "OAR × hours.",
+        "steps": [
+          "10 × 20 = 200 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Rent 800 000 FCFA is apportioned by floor area: Dept A 600 m², Dept B 200 m². Find Dept A's share, in FCFA.",
+        "answer": "600000",
+        "hint": "Rate per m², then × area.",
+        "steps": [
+          "Total 800 m²; rate = 800 000 / 800 = 1 000 FCFA/m²; A = 600 × 1 000 = 600 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Overhead absorbed is 500 000 FCFA; actual overhead is 480 000 FCFA. Find the over-absorbed overhead, in FCFA.",
+        "answer": "20000",
+        "hint": "absorbed − actual.",
+        "steps": [
+          "over-absorbed = absorbed − actual = 500 000 − 480 000 = 20 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Computing the OAR from actual overhead and actual hours.",
+      "why": "The OAR is set in advance from BUDGETED figures, so jobs can be costed before the actual results are known.",
+      "right": "OAR = budgeted overhead / budgeted base."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Overheads cannot be traced to one job directly.",
+        "Apportion shared overheads on a fair basis (rent by floor area, canteen by employees).",
+        "OAR = budgeted overhead / budgeted base (e.g. labour hours).",
+        "Overhead absorbed = OAR × actual base.",
+        "Absorbed > actual = over-absorbed; absorbed < actual = under-absorbed."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Overhead",
+          "back": "A cost not traceable to one job directly"
+        },
+        {
+          "front": "Apportion rent by",
+          "back": "Floor area"
+        },
+        {
+          "front": "Overhead absorption rate (OAR)",
+          "back": "budgeted overhead / budgeted base"
+        },
+        {
+          "front": "Overhead absorbed",
+          "back": "OAR × actual base used"
+        },
+        {
+          "front": "Over-absorbed",
+          "back": "absorbed > actual overhead"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Budgeted overhead 500 000 FCFA; budgeted machine hours 25 000. OAR per machine hour, in FCFA?",
+          "answer": "20",
+          "hint": "overhead / hours.",
+          "steps": [
+            "500 000 / 25 000 = 20 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A job uses 15 hours; OAR 20 FCFA/hour. Overhead absorbed, in FCFA?",
+          "answer": "300",
+          "hint": "OAR × hours.",
+          "steps": [
+            "15 × 20 = 300 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Canteen costs are best apportioned on the basis of:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Floor area",
+              "whyWrong": "Floor area suits rent, not the canteen."
+            },
+            {
+              "id": "b",
+              "label": "Number of employees"
+            },
+            {
+              "id": "c",
+              "label": "Machine hours",
+              "whyWrong": "Machines do not eat in the canteen."
+            }
+          ],
+          "hint": "Who uses the canteen?",
+          "steps": [
+            "The canteen serves employees, so head count is fair."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Rent 900 000 FCFA by floor area: Dept A 600 m², Dept B 300 m². Dept B's share, in FCFA?",
+          "answer": "300000",
+          "hint": "Rate per m², then × area.",
+          "steps": [
+            "Total 900 m²; rate 1 000 FCFA/m²; B = 300 × 1 000 = 300 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Overhead absorbed 400 000 FCFA; actual overhead 420 000 FCFA. Find the under-absorbed overhead, in FCFA.",
+          "answer": "20000",
+          "hint": "actual − absorbed.",
+          "steps": [
+            "under-absorbed = actual − absorbed = 420 000 − 400 000 = 20 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: the OAR is based on budgeted, not actual, figures.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Set in advance.",
+          "steps": [
+            "The rate is set in advance from budgets."
+          ]
+        }
+      ]
+    }
+  ]
+}

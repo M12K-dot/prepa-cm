@@ -1,0 +1,384 @@
+{
+  "slug": "gce-tvee-fa-cash-flow-statement",
+  "locale": "en",
+  "topicCode": "TV.FA.CASHFLOW",
+  "title": "The statement of cash flows",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Financial accounting: cash flows",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Classify cash flows into operating, investing and financing",
+    "Compute the net change in cash",
+    "Find the closing cash balance"
+  ],
+  "competences": [
+    "Classify a transaction by cash-flow activity",
+    "Build a simple cash-flow summary"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.FA.CASHFLOW"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A profitable business can still run out of cash. The **statement of cash flows** shows where cash came from and where it went, grouped into three activities: **operating**, **investing** and **financing**."
+    },
+    {
+      "type": "explain",
+      "title": "The three activities",
+      "md": "- **Operating**: cash from the day-to-day trade — cash from customers, payments to suppliers and staff.\n- **Investing**: cash used to buy or received from selling **fixed assets** (machines, buildings, vehicles).\n- **Financing**: cash from or to the **providers of finance** — loans received or repaid, new capital, dividends/drawings.\n\nEach activity gives a net inflow (+) or outflow (−).",
+      "simpler": "Operating = running the business. Investing = buying/selling big assets. Financing = loans and owners' money."
+    },
+    {
+      "type": "explain",
+      "title": "Net change and closing cash",
+      "md": "The **net change in cash** is the sum of the three activities:\n\nnet change = operating + investing + financing.\n\nThe **closing cash** = opening cash + net change. If more cash went out than came in, the net change is negative and the cash balance falls.",
+      "more": "A business may show a profit yet a fall in cash — for example after buying expensive machinery (a large investing outflow)."
+    },
+    {
+      "type": "formula",
+      "label": "Cash flow",
+      "expr": "net change = operating + investing + financing ;  closing cash = opening cash + net change"
+    },
+    {
+      "type": "example",
+      "title": "Net change and closing cash",
+      "statement": "Operating +500 000, investing −200 000, financing −100 000 (FCFA). Opening cash 50 000 FCFA. Find the net change and closing cash.",
+      "steps": [
+        "net change = 500 000 − 200 000 − 100 000 = 200 000 FCFA.",
+        "closing cash = 50 000 + 200 000 = 250 000 FCFA."
+      ],
+      "result": "Net change +200 000 FCFA; closing cash 250 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Classifying flows",
+      "statement": "Classify: (a) cash received from customers, (b) cash paid to buy a machine, (c) a bank loan received.",
+      "steps": [
+        "(a) from customers → operating.",
+        "(b) buy a machine (fixed asset) → investing.",
+        "(c) loan received → financing."
+      ],
+      "result": "Operating; investing; financing.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Buying a new machine for cash is a:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Operating cash flow",
+            "whyWrong": "Operating is day-to-day trade."
+          },
+          {
+            "id": "b",
+            "label": "Investing cash flow"
+          },
+          {
+            "id": "c",
+            "label": "Financing cash flow",
+            "whyWrong": "Financing is loans and owners' money."
+          }
+        ],
+        "hint": "Fixed asset.",
+        "steps": [
+          "Buying a fixed asset is an investing cash flow."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a bank loan received is a financing cash flow.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Source of finance.",
+        "steps": [
+          "Loans are financing cash flows."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Operating +300 000, investing −120 000, financing 0 (FCFA). Find the net change in cash, in FCFA.",
+        "answer": "180000",
+        "hint": "Add the three activities.",
+        "steps": [
+          "300 000 − 120 000 + 0 = 180 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For a1, opening cash is 100 000 FCFA. Find the closing cash, in FCFA.",
+        "answer": "280000",
+        "hint": "Opening + net change.",
+        "steps": [
+          "closing = 100 000 + 180 000 = 280 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Match each item to its cash-flow activity.",
+        "answer": "{\"a\":\"x\",\"b\":\"y\",\"c\":\"z\"}",
+        "data": {
+          "left": [
+            {
+              "id": "a",
+              "label": "Cash from customers"
+            },
+            {
+              "id": "b",
+              "label": "Sale of a vehicle"
+            },
+            {
+              "id": "c",
+              "label": "Repaying a loan"
+            }
+          ],
+          "right": [
+            {
+              "id": "x",
+              "label": "Operating"
+            },
+            {
+              "id": "y",
+              "label": "Investing"
+            },
+            {
+              "id": "z",
+              "label": "Financing"
+            }
+          ]
+        },
+        "hint": "Trade / assets / finance.",
+        "steps": [
+          "Cash from customers → operating.",
+          "Sale of a vehicle → investing.",
+          "Repaying a loan → financing."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Operating +400 000, investing −500 000, financing +200 000 (FCFA). Find the net change in cash, in FCFA.",
+        "answer": "100000",
+        "hint": "Sum them, watch the signs.",
+        "steps": [
+          "400 000 − 500 000 + 200 000 = 100 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Treating the purchase of a machine as an operating cash flow.",
+      "why": "Buying or selling fixed assets is an INVESTING activity, not part of day-to-day operations.",
+      "right": "Fixed-asset purchases/sales = investing cash flows."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Cash flows are grouped as operating, investing and financing.",
+        "Operating = day-to-day trade; investing = fixed assets; financing = loans and owners' money.",
+        "net change = operating + investing + financing.",
+        "closing cash = opening cash + net change.",
+        "A profitable business can still see its cash fall (e.g. after big investing outflows)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Operating cash flows",
+          "back": "Day-to-day trade (customers, suppliers, staff)"
+        },
+        {
+          "front": "Investing cash flows",
+          "back": "Buying/selling fixed assets"
+        },
+        {
+          "front": "Financing cash flows",
+          "back": "Loans, new capital, dividends/drawings"
+        },
+        {
+          "front": "Net change in cash",
+          "back": "operating + investing + financing"
+        },
+        {
+          "front": "Closing cash",
+          "back": "opening cash + net change"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Cash received from customers is a:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Operating cash flow"
+            },
+            {
+              "id": "b",
+              "label": "Investing cash flow",
+              "whyWrong": "Investing is fixed assets."
+            },
+            {
+              "id": "c",
+              "label": "Financing cash flow",
+              "whyWrong": "Financing is loans and owners' money."
+            }
+          ],
+          "hint": "Day-to-day trade.",
+          "steps": [
+            "It is operating (day-to-day trade)."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Operating +250 000, investing −100 000, financing −50 000 (FCFA). Net change, in FCFA?",
+          "answer": "100000",
+          "hint": "Sum with signs.",
+          "steps": [
+            "250 000 − 100 000 − 50 000 = 100 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For q2, opening cash 20 000 FCFA. Closing cash, in FCFA?",
+          "answer": "120000",
+          "hint": "Opening + net change.",
+          "steps": [
+            "20 000 + 100 000 = 120 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Repaying part of a bank loan is a:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Operating cash flow",
+              "whyWrong": "It is not day-to-day trade."
+            },
+            {
+              "id": "b",
+              "label": "Investing cash flow",
+              "whyWrong": "It is not a fixed asset."
+            },
+            {
+              "id": "c",
+              "label": "Financing cash flow"
+            }
+          ],
+          "hint": "Source of finance.",
+          "steps": [
+            "Loan repayment is a financing outflow."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Operating +600 000, investing −700 000, financing +300 000 (FCFA). Net change, in FCFA?",
+          "answer": "200000",
+          "hint": "Watch the signs.",
+          "steps": [
+            "600 000 − 700 000 + 300 000 = 200 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a business can make a profit but still have a fall in cash.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Profit ≠ cash.",
+          "steps": [
+            "Profit and cash differ; e.g. large investing outflows reduce cash."
+          ]
+        }
+      ]
+    }
+  ]
+}

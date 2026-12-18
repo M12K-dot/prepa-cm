@@ -1,0 +1,339 @@
+{
+  "slug": "gce-tvee-compta-stock-valuation",
+  "locale": "en",
+  "topicCode": "TV.COMPTA.STOCK",
+  "title": "Stock cards: FIFO and weighted average cost",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Bookkeeping: inventory",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Keep a stock (store) card of receipts and issues",
+    "Value issues and closing stock using FIFO",
+    "Value issues and closing stock using the weighted average cost (WAC)"
+  ],
+  "competences": [
+    "Compute the cost of goods issued and of closing stock",
+    "Compare FIFO and weighted average results"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.COMPTA.STOCK"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A hardware shop in Limbe buys the same item at different prices over time. When it sells some, **at which price** are they costed? A **stock card** records receipts and issues, and two common methods — **FIFO** and **weighted average** — value the issues and the closing stock."
+    },
+    {
+      "type": "explain",
+      "title": "FIFO (first in, first out)",
+      "md": "**FIFO** assumes the **oldest stock is issued first**. Issues are costed at the earliest purchase prices; the closing stock is therefore valued at the **most recent** prices.\n\nThis mirrors how perishable goods are actually sold and gives a closing stock close to current cost.",
+      "simpler": "Sell the oldest batch first. What is left on the shelf is the newest (and usually dearest) stock."
+    },
+    {
+      "type": "explain",
+      "title": "Weighted average cost (WAC)",
+      "md": "The **weighted average cost** recomputes an average unit cost after each receipt:\n\nWAC per unit = total cost of stock held ÷ total units held.\n\nEvery issue is costed at this average, and so is the closing stock. WAC smooths out price changes.",
+      "more": "With rising prices, FIFO gives a higher closing stock value than WAC, because FIFO leaves the newest, dearest units in stock."
+    },
+    {
+      "type": "formula",
+      "label": "Weighted average cost",
+      "expr": "WAC per unit = total cost of units held / total units held"
+    },
+    {
+      "type": "example",
+      "title": "FIFO issue",
+      "statement": "Opening stock 100 units at 1 000 FCFA. Buy 100 units at 1 200 FCFA. Issue 150 units. Cost the issue by FIFO and value the closing stock.",
+      "steps": [
+        "FIFO issues the oldest first: 100 at 1 000 = 100 000, then 50 at 1 200 = 60 000.",
+        "Issue value = 100 000 + 60 000 = 160 000 FCFA.",
+        "Closing stock = 50 units at 1 200 = 60 000 FCFA."
+      ],
+      "result": "Issue 160 000 FCFA; closing stock 60 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Weighted average",
+      "statement": "Same data (100 at 1 000, then 100 at 1 200, issue 150). Use the weighted average cost.",
+      "steps": [
+        "Total held = 100 000 + 120 000 = 220 000 FCFA for 200 units.",
+        "WAC = 220 000 / 200 = 1 100 FCFA per unit.",
+        "Issue 150 × 1 100 = 165 000 FCFA.",
+        "Closing stock 50 × 1 100 = 55 000 FCFA."
+      ],
+      "result": "Issue 165 000 FCFA; closing stock 55 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Under FIFO, the units issued first are costed at the price of the:",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Oldest purchase"
+          },
+          {
+            "id": "b",
+            "label": "Newest purchase",
+            "whyWrong": "That would be LIFO."
+          },
+          {
+            "id": "c",
+            "label": "Average",
+            "whyWrong": "That is the weighted average method."
+          }
+        ],
+        "hint": "First in, first out.",
+        "steps": [
+          "FIFO issues the oldest stock first."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: the weighted average cost is recomputed after each new receipt.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Does a new batch change the average?",
+        "steps": [
+          "A new purchase at a different price changes the average."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Stock held: 200 units at 50 FCFA and 300 units at 60 FCFA. Find the weighted average cost per unit, in FCFA.",
+        "answer": "56",
+        "hint": "Total cost / total units.",
+        "steps": [
+          "Total = 200×50 + 300×60 = 10 000 + 18 000 = 28 000 for 500 units.",
+          "WAC = 28 000 / 500 = 56 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Opening 40 units at 10 FCFA, buy 60 units at 12 FCFA, issue 70 units. Cost the issue by FIFO, in FCFA.",
+        "answer": "760",
+        "hint": "Oldest first: all 40, then 30 of the newer.",
+        "steps": [
+          "FIFO: 40×10 + 30×12 = 400 + 360 = 760 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For a2, value the closing stock by FIFO, in FCFA.",
+        "answer": "360",
+        "hint": "What is left is the newest batch.",
+        "steps": [
+          "Remaining = 30 units at 12 = 360 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Stock held: 100 units at 20 FCFA and 100 units at 30 FCFA. Find the WAC per unit, in FCFA.",
+        "answer": "25",
+        "hint": "Total cost / total units.",
+        "steps": [
+          "Total = 2 000 + 3 000 = 5 000 for 200 units; WAC = 25 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Under FIFO, valuing the closing stock at the oldest prices.",
+      "why": "FIFO issues the OLDEST units, so the ones LEFT are the most recent — closing stock is valued at the newest prices.",
+      "right": "FIFO: issues at old prices, closing stock at recent prices."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A stock card records receipts and issues with quantities and values.",
+        "FIFO issues the oldest stock first; closing stock is at the newest prices.",
+        "WAC per unit = total cost held / total units held, recomputed after each receipt.",
+        "Issues and closing stock are both costed by the chosen method.",
+        "With rising prices, FIFO gives a higher closing stock than WAC."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "FIFO",
+          "back": "First in, first out — oldest issued first"
+        },
+        {
+          "front": "FIFO closing stock",
+          "back": "Valued at the most recent prices"
+        },
+        {
+          "front": "Weighted average cost",
+          "back": "Total cost held / total units held"
+        },
+        {
+          "front": "When is WAC recomputed?",
+          "back": "After each new receipt"
+        },
+        {
+          "front": "FIFO vs WAC with rising prices",
+          "back": "FIFO gives a higher closing stock value"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "FIFO stands for:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Fixed Interest, Fixed Output",
+              "whyWrong": "Not an accounting term."
+            },
+            {
+              "id": "b",
+              "label": "First In, First Out"
+            },
+            {
+              "id": "c",
+              "label": "Final In, First Out",
+              "whyWrong": "FIFO is first in, first out."
+            }
+          ],
+          "hint": "Oldest first.",
+          "steps": [
+            "First In, First Out."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "100 units at 40 FCFA and 100 units at 60 FCFA. Find the WAC per unit, in FCFA.",
+          "answer": "50",
+          "hint": "Total / units.",
+          "steps": [
+            "Total = 4 000 + 6 000 = 10 000 for 200 units; WAC = 50 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Opening 50 units at 20 FCFA, buy 50 units at 24 FCFA, issue 60 units. Cost the issue by FIFO, in FCFA.",
+          "answer": "1240",
+          "hint": "All 50 old, then 10 new.",
+          "steps": [
+            "50×20 + 10×24 = 1 000 + 240 = 1 240 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "For q3, value the closing stock by FIFO, in FCFA.",
+          "answer": "960",
+          "hint": "40 of the newest batch remain.",
+          "steps": [
+            "Remaining 40 units at 24 = 960 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: under FIFO the oldest stock is issued first.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "First in, first out.",
+          "steps": [
+            "That is the definition of FIFO."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "300 units at 10 FCFA and 200 units at 15 FCFA. Find the WAC per unit, in FCFA.",
+          "answer": "12",
+          "hint": "Total / units.",
+          "steps": [
+            "Total = 3 000 + 3 000 = 6 000 for 500 units; WAC = 12 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "slug": "gce-tvee-cma-process-costing",
+  "locale": "en",
+  "topicCode": "TV.CMA.PROCESS",
+  "title": "Process costing: losses and equivalent units",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Cost accounting: process costing",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Explain normal and abnormal loss in a process",
+    "Compute the cost per unit of good output",
+    "Compute equivalent units for part-finished work"
+  ],
+  "competences": [
+    "Find the expected output after a normal loss",
+    "Value an abnormal loss"
+  ],
+  "prerequisites": [
+    "TV.CMA.OVERHEADS"
+  ],
+  "syllabusRefs": [
+    "TVEE.CMA.PROCESS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A soap factory makes bars in a continuous **process**: materials go in at one end and finished bars come out the other, with some unavoidable loss along the way. **Process costing** finds the cost per bar and deals with losses and part-finished work."
+    },
+    {
+      "type": "explain",
+      "title": "Normal and abnormal loss",
+      "md": "Some loss is expected (evaporation, trimming): this is **normal loss**, a planned percentage of input. The cost of normal loss is spread over the **good output**.\n\n- expected output = input − normal loss.\n- cost per unit = total process cost / expected (good) output.\n\nLoss **beyond** the normal level is **abnormal loss** — a problem, valued at the cost per unit and written off separately.",
+      "simpler": "Some loss is planned (normal); extra loss is a fault (abnormal). Spread the cost over the good units."
+    },
+    {
+      "type": "explain",
+      "title": "Equivalent units",
+      "md": "At the period end, some units are only **part finished**. To share cost fairly, convert them to **equivalent units (EU)**: a unit that is 50% complete counts as 0.5 of a finished unit.\n\nEU = fully complete units + (part-finished units × their % completion).",
+      "more": "Cost per equivalent unit = total cost / equivalent units; this values both finished goods and closing work-in-progress."
+    },
+    {
+      "type": "formula",
+      "label": "Process costing",
+      "expr": "expected output = input - normal loss ;  cost per unit = total cost / good output ;  EU = complete + (WIP × %)"
+    },
+    {
+      "type": "example",
+      "title": "Normal loss and cost per unit",
+      "statement": "Input 1 000 units; normal loss 10%; total process cost 450 000 FCFA (loss has no scrap value). Find the expected output and the cost per good unit.",
+      "steps": [
+        "normal loss = 10% × 1 000 = 100 units.",
+        "expected output = 1 000 − 100 = 900 units.",
+        "cost per unit = 450 000 / 900 = 500 FCFA."
+      ],
+      "result": "Expected output 900 units; cost per unit 500 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Equivalent units",
+      "statement": "A process has 800 fully complete units and 200 units that are 50% complete. Find the equivalent units.",
+      "steps": [
+        "EU = complete + (WIP × %).",
+        "= 800 + (200 × 0.5) = 800 + 100 = 900 EU."
+      ],
+      "result": "900 equivalent units.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Normal loss in a process is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "An unexpected fault",
+            "whyWrong": "That is abnormal loss."
+          },
+          {
+            "id": "b",
+            "label": "The expected, unavoidable loss"
+          },
+          {
+            "id": "c",
+            "label": "Always zero",
+            "whyWrong": "Most processes expect some loss."
+          }
+        ],
+        "hint": "Planned loss.",
+        "steps": [
+          "It is the expected, unavoidable loss."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a unit that is 50% complete counts as 0.5 of an equivalent unit.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Half done = half a unit.",
+        "steps": [
+          "EU weights part-finished units by their completion."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Input 2 000 units; normal loss 5%. Find the expected output, in units.",
+        "answer": "1900",
+        "hint": "input − normal loss.",
+        "steps": [
+          "normal loss = 5% × 2 000 = 100; expected = 2 000 − 100 = 1 900 units."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Total process cost 380 000 FCFA; good output 1 900 units. Find the cost per unit, in FCFA.",
+        "answer": "200",
+        "hint": "cost / good output.",
+        "steps": [
+          "380 000 / 1 900 = 200 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A process has 600 complete units and 400 units 25% complete. Find the equivalent units.",
+        "answer": "700",
+        "hint": "complete + WIP × %.",
+        "steps": [
+          "600 + (400 × 0.25) = 600 + 100 = 700 EU."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Input 1 000 units; normal loss 100 units; actual good output 880 units. Find the abnormal loss, in units.",
+        "answer": "20",
+        "hint": "Expected good output − actual good output.",
+        "steps": [
+          "expected output = 900; abnormal loss = 900 − 880 = 20 units."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dividing the total cost by the full input to get the cost per unit.",
+      "why": "The cost of normal loss is absorbed by the GOOD units, so divide by the expected (good) output, not the whole input.",
+      "right": "cost per unit = total cost / good output."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Process costing values continuous output with unavoidable losses.",
+        "Normal loss is expected; abnormal loss is a fault beyond it.",
+        "expected output = input − normal loss.",
+        "cost per unit = total process cost / good output.",
+        "Equivalent units = complete units + (part-finished × % complete)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Normal loss",
+          "back": "Expected, unavoidable loss (a planned %)"
+        },
+        {
+          "front": "Abnormal loss",
+          "back": "Loss beyond the normal level (a fault)"
+        },
+        {
+          "front": "Expected output",
+          "back": "input − normal loss"
+        },
+        {
+          "front": "Cost per unit",
+          "back": "total process cost / good output"
+        },
+        {
+          "front": "Equivalent units",
+          "back": "complete + (part-finished × % complete)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Input 5 000 units; normal loss 10%. Expected output, in units?",
+          "answer": "4500",
+          "hint": "input − normal loss.",
+          "steps": [
+            "loss 500; expected 5 000 − 500 = 4 500 units."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Total cost 900 000 FCFA; good output 4 500 units. Cost per unit, in FCFA?",
+          "answer": "200",
+          "hint": "cost / good output.",
+          "steps": [
+            "900 000 / 4 500 = 200 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "700 complete units and 600 units 50% complete. Equivalent units?",
+          "answer": "1000",
+          "hint": "complete + WIP × %.",
+          "steps": [
+            "700 + (600 × 0.5) = 700 + 300 = 1 000 EU."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "The cost of normal loss is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Written off as abnormal",
+              "whyWrong": "Only abnormal loss is written off separately."
+            },
+            {
+              "id": "b",
+              "label": "Spread over the good output"
+            },
+            {
+              "id": "c",
+              "label": "Ignored entirely",
+              "whyWrong": "It is absorbed by good units, raising their unit cost."
+            }
+          ],
+          "hint": "Who bears it?",
+          "steps": [
+            "It is absorbed by the good output."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Input 2 000 units; normal loss 200; actual good output 1 750. Abnormal loss, in units?",
+          "answer": "50",
+          "hint": "Expected − actual good output.",
+          "steps": [
+            "expected = 1 800; abnormal = 1 800 − 1 750 = 50 units."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: abnormal loss is loss beyond the normal expected level.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Beyond normal.",
+          "steps": [
+            "Abnormal loss exceeds the planned normal loss."
+          ]
+        }
+      ]
+    }
+  ]
+}

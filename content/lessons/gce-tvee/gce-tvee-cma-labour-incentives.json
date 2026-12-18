@@ -1,0 +1,328 @@
+{
+  "slug": "gce-tvee-cma-labour-incentives",
+  "locale": "en",
+  "topicCode": "TV.CMA.LABOUR",
+  "title": "Labour cost and incentive schemes",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Cost accounting: labour",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Compute pay under time rate and piece rate",
+    "Apply the Halsey incentive scheme",
+    "Apply the Rowan incentive scheme"
+  ],
+  "competences": [
+    "Compute a worker's pay with a bonus for time saved",
+    "Compare Halsey and Rowan bonuses"
+  ],
+  "prerequisites": [
+    "TV.CMA.OVERHEADS"
+  ],
+  "syllabusRefs": [
+    "TVEE.CMA.LABOUR"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A factory must pay fairly and encourage speed without sacrificing quality. **Time rate** pays for hours worked; **piece rate** pays per unit; **incentive schemes** (Halsey, Rowan) add a **bonus for time saved** against an allowed time."
+    },
+    {
+      "type": "explain",
+      "title": "Time rate and piece rate",
+      "md": "- **Time rate**: pay = hours worked × rate per hour. Simple, but gives no reward for speed.\n- **Piece rate**: pay = units produced × rate per unit. Rewards output, but may push workers to rush.\n\nBoth are the base for the incentive schemes that follow.",
+      "simpler": "Time rate pays for time; piece rate pays for pieces."
+    },
+    {
+      "type": "explain",
+      "title": "Halsey and Rowan schemes",
+      "md": "Both pay the basic wage for time taken, plus a **bonus** for finishing inside the **allowed (standard) time**. Let time saved = allowed − taken.\n\n- **Halsey**: bonus = 50% × time saved × rate.\n- **Rowan**: bonus = (time taken / allowed) × time saved × rate.\n\nPay = (time taken × rate) + bonus.",
+      "more": "Rowan protects the employer when time saved is large; Halsey gives a bigger bonus once more than half the time is saved."
+    },
+    {
+      "type": "formula",
+      "label": "Incentive bonuses",
+      "expr": "Halsey bonus = 0.5 × (allowed - taken) × rate ;  Rowan bonus = (taken / allowed) × (allowed - taken) × rate"
+    },
+    {
+      "type": "example",
+      "title": "Halsey bonus",
+      "statement": "Allowed time 10 h, time taken 8 h, rate 500 FCFA/h. Find the Halsey bonus and the total pay.",
+      "steps": [
+        "time saved = 10 − 8 = 2 h.",
+        "basic = 8 × 500 = 4 000 FCFA.",
+        "bonus = 0.5 × 2 × 500 = 500 FCFA.",
+        "pay = 4 000 + 500 = 4 500 FCFA."
+      ],
+      "result": "Bonus 500 FCFA; total pay 4 500 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Rowan bonus",
+      "statement": "Same data (allowed 10 h, taken 8 h, rate 500 FCFA/h). Find the Rowan bonus and the total pay.",
+      "steps": [
+        "time saved = 2 h.",
+        "bonus = (8 / 10) × 2 × 500 = 0.8 × 1 000 = 800 FCFA.",
+        "pay = (8 × 500) + 800 = 4 000 + 800 = 4 800 FCFA."
+      ],
+      "result": "Bonus 800 FCFA; total pay 4 800 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Under a time rate, pay is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Units × rate per unit",
+            "whyWrong": "That is a piece rate."
+          },
+          {
+            "id": "b",
+            "label": "Hours worked × rate per hour"
+          },
+          {
+            "id": "c",
+            "label": "A fixed salary regardless of hours",
+            "whyWrong": "Time rate depends on hours."
+          }
+        ],
+        "hint": "Pay for time.",
+        "steps": [
+          "Time rate pays for hours worked."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: both Halsey and Rowan pay a bonus for time saved against the allowed time.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Reward for finishing early.",
+        "steps": [
+          "Both reward finishing inside the allowed time."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Time rate: 40 hours worked at 500 FCFA/hour. Find the pay, in FCFA.",
+        "answer": "20000",
+        "hint": "hours × rate.",
+        "steps": [
+          "40 × 500 = 20 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Piece rate: 200 units at 50 FCFA per unit. Find the pay, in FCFA.",
+        "answer": "10000",
+        "hint": "units × rate.",
+        "steps": [
+          "200 × 50 = 10 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Halsey: allowed 12 h, taken 9 h, rate 400 FCFA/h. Find the bonus, in FCFA.",
+        "answer": "600",
+        "hint": "0.5 × saved × rate.",
+        "steps": [
+          "saved = 3 h; bonus = 0.5 × 3 × 400 = 600 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For p1, find the total pay, in FCFA.",
+        "answer": "4200",
+        "hint": "basic + bonus.",
+        "steps": [
+          "basic = 9 × 400 = 3 600; pay = 3 600 + 600 = 4 200 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "In the Halsey bonus, multiplying the whole allowed time by the rate instead of the time saved.",
+      "why": "The bonus rewards only the time SAVED (allowed − taken), at 50%, not the whole allowed time.",
+      "right": "Halsey bonus = 0.5 × (allowed − taken) × rate."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Time rate: pay = hours × rate per hour.",
+        "Piece rate: pay = units × rate per unit.",
+        "Time saved = allowed time − time taken.",
+        "Halsey bonus = 0.5 × time saved × rate.",
+        "Rowan bonus = (time taken / allowed) × time saved × rate; pay = basic + bonus."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Time rate pay",
+          "back": "hours worked × rate per hour"
+        },
+        {
+          "front": "Piece rate pay",
+          "back": "units produced × rate per unit"
+        },
+        {
+          "front": "Time saved",
+          "back": "allowed time − time taken"
+        },
+        {
+          "front": "Halsey bonus",
+          "back": "0.5 × time saved × rate"
+        },
+        {
+          "front": "Rowan bonus",
+          "back": "(taken / allowed) × time saved × rate"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Time rate: 35 hours at 600 FCFA/hour. Pay, in FCFA?",
+          "answer": "21000",
+          "hint": "hours × rate.",
+          "steps": [
+            "35 × 600 = 21 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Halsey: allowed 10 h, taken 6 h, rate 500 FCFA/h. Bonus, in FCFA?",
+          "answer": "1000",
+          "hint": "0.5 × saved × rate.",
+          "steps": [
+            "saved = 4 h; bonus = 0.5 × 4 × 500 = 1 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Rowan: allowed 10 h, taken 8 h, rate 600 FCFA/h. Bonus, in FCFA?",
+          "answer": "960",
+          "hint": "(taken/allowed) × saved × rate.",
+          "steps": [
+            "saved = 2 h; bonus = (8/10) × 2 × 600 = 0.8 × 1 200 = 960 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Piece rate rewards a worker for:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Hours spent",
+              "whyWrong": "That is time rate."
+            },
+            {
+              "id": "b",
+              "label": "Units produced"
+            },
+            {
+              "id": "c",
+              "label": "Years of service",
+              "whyWrong": "That is not a piece rate."
+            }
+          ],
+          "hint": "Per unit.",
+          "steps": [
+            "Piece rate pays per unit produced."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Piece rate: 150 units at 80 FCFA per unit. Pay, in FCFA?",
+          "answer": "12000",
+          "hint": "units × rate.",
+          "steps": [
+            "150 × 80 = 12 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Halsey: allowed 8 h, taken 5 h, rate 400 FCFA/h. Total pay, in FCFA?",
+          "answer": "2600",
+          "hint": "basic + bonus.",
+          "steps": [
+            "saved = 3 h; bonus = 0.5 × 3 × 400 = 600; basic = 5 × 400 = 2 000; pay = 2 600 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "slug": "gce-tvee-fa-partnership-appropriation",
+  "locale": "en",
+  "topicCode": "TV.FA.PARTNERSHIP",
+  "title": "Partnership accounts: appropriation of profit",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Financial accounting: partnerships",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Explain the capital and current accounts of partners",
+    "Appropriate profit: interest on capital, salaries and profit shares",
+    "Compute each partner's total share of profit"
+  ],
+  "competences": [
+    "Prepare a simple profit appropriation",
+    "Compute residual profit shared in an agreed ratio"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.FA.PARTNERSHIP"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Two friends run a printing business in Bafoussam as a **partnership**. The profit is not simply split in half: the partnership agreement may give **interest on capital**, a **salary** to an active partner, and then share the rest in an agreed ratio. This is the **appropriation of profit**."
+    },
+    {
+      "type": "explain",
+      "title": "Capital and current accounts",
+      "md": "Each partner has:\n- a **capital account** — the fixed capital they put in;\n- a **current account** — their share of profits, salary and interest, less drawings.\n\nThe partnership agreement states how profit is shared. If there is no agreement, profits are shared equally.",
+      "simpler": "Capital account = what you invested. Current account = your running share of profit minus what you took out."
+    },
+    {
+      "type": "explain",
+      "title": "Appropriation of profit",
+      "md": "The **appropriation account** divides the net profit:\n1. **interest on capital** to each partner;\n2. **salary** to any working partner;\n3. the **residual profit** shared in the agreed ratio.\n\nresidual = net profit − total interest on capital − total salaries.\n\nEach partner's total = their interest on capital + salary + share of residual.",
+      "more": "Interest on drawings (a charge to the partner) is sometimes added back to the profit to be shared."
+    },
+    {
+      "type": "formula",
+      "label": "Appropriation",
+      "expr": "residual = net profit - interest on capital - salaries ;  partner's total = interest + salary + share of residual"
+    },
+    {
+      "type": "example",
+      "title": "Full appropriation",
+      "statement": "Profit is 1 000 000 FCFA. Interest on capital: A 50 000, B 30 000. Salary: A 100 000. Residual shared equally. Find each partner's total share.",
+      "steps": [
+        "residual = 1 000 000 − (50 000 + 30 000) − 100 000 = 1 000 000 − 180 000 = 820 000 FCFA.",
+        "Each share of residual = 820 000 / 2 = 410 000 FCFA.",
+        "A = 50 000 + 100 000 + 410 000 = 560 000 FCFA.",
+        "B = 30 000 + 410 000 = 440 000 FCFA.",
+        "Check: 560 000 + 440 000 = 1 000 000. OK"
+      ],
+      "result": "A 560 000 FCFA; B 440 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Residual in a ratio",
+      "statement": "After salaries of 300 000 FCFA, a profit of 900 000 FCFA leaves a residual shared 2:1 between A and B. Find each share of the residual.",
+      "steps": [
+        "residual = 900 000 − 300 000 = 600 000 FCFA.",
+        "Ratio 2:1 means 3 parts; one part = 600 000 / 3 = 200 000.",
+        "A = 2 × 200 000 = 400 000 FCFA; B = 1 × 200 000 = 200 000 FCFA."
+      ],
+      "result": "A 400 000 FCFA; B 200 000 FCFA of the residual.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "If a partnership has no profit-sharing agreement, profits are shared:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "In proportion to capital",
+            "whyWrong": "That applies only if agreed."
+          },
+          {
+            "id": "b",
+            "label": "Equally"
+          },
+          {
+            "id": "c",
+            "label": "All to the senior partner",
+            "whyWrong": "No partner takes all by default."
+          }
+        ],
+        "hint": "The default rule.",
+        "steps": [
+          "With no agreement, the default is equal sharing."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: interest on capital is given to partners before the residual profit is shared.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Order of appropriation.",
+        "steps": [
+          "Interest and salaries come first; the residual is then shared."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Net profit 600 000 FCFA; salary to A 100 000 FCFA; no interest on capital; residual shared equally between A and B. Find the residual, in FCFA.",
+        "answer": "500000",
+        "hint": "Profit − salaries − interest.",
+        "steps": [
+          "residual = 600 000 − 100 000 = 500 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For a1, find partner A's total share, in FCFA.",
+        "answer": "350000",
+        "hint": "Salary + half the residual.",
+        "steps": [
+          "A = salary 100 000 + residual share 250 000 (= 500 000/2) = 350 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Interest on capital is 5% of a partner's 400 000 FCFA capital. Find the interest, in FCFA.",
+        "answer": "20000",
+        "hint": "rate × capital.",
+        "steps": [
+          "5% × 400 000 = 20 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A residual profit of 600 000 FCFA is shared 2:1 between A and B. Find B's share, in FCFA.",
+        "answer": "200000",
+        "hint": "Divide into 3 parts.",
+        "steps": [
+          "3 parts; one part = 200 000; B = 1 part = 200 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Sharing the whole net profit in the profit-sharing ratio, before interest and salaries.",
+      "why": "Interest on capital and salaries are appropriated FIRST; only the residual is shared in the ratio.",
+      "right": "residual = profit − interest − salaries, THEN share the residual."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Partners have a capital account (investment) and a current account (running share).",
+        "With no agreement, profits are shared equally.",
+        "Appropriation order: interest on capital, then salaries, then residual in the agreed ratio.",
+        "residual = net profit − interest on capital − salaries.",
+        "Each partner's total = interest + salary + share of residual."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Capital vs current account",
+          "back": "Capital = investment; current = running share less drawings"
+        },
+        {
+          "front": "Default profit sharing",
+          "back": "Equally, if there is no agreement"
+        },
+        {
+          "front": "Appropriation order",
+          "back": "Interest on capital, salaries, then residual"
+        },
+        {
+          "front": "Residual profit",
+          "back": "net profit − interest on capital − salaries"
+        },
+        {
+          "front": "Partner's total share",
+          "back": "interest + salary + share of residual"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Net profit 800 000 FCFA; total interest on capital 120 000 FCFA; salaries 80 000 FCFA. Find the residual, in FCFA.",
+          "answer": "600000",
+          "hint": "Profit − interest − salaries.",
+          "steps": [
+            "800 000 − 120 000 − 80 000 = 600 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A residual of 600 000 FCFA is shared equally between two partners. Find each share, in FCFA.",
+          "answer": "300000",
+          "hint": "Divide by 2.",
+          "steps": [
+            "600 000 / 2 = 300 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A residual of 900 000 FCFA is shared 2:1 between A and B. Find A's share, in FCFA.",
+          "answer": "600000",
+          "hint": "Ratio 2:1 → 3 parts.",
+          "steps": [
+            "3 parts; one part = 300 000; A = 2 parts = 600 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Interest on capital is calculated on a partner's:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Drawings",
+              "whyWrong": "Interest on drawings is a separate charge."
+            },
+            {
+              "id": "b",
+              "label": "Capital"
+            },
+            {
+              "id": "c",
+              "label": "Salary",
+              "whyWrong": "Salary is a fixed appropriation, not the base for interest."
+            }
+          ],
+          "hint": "Interest on what you invested.",
+          "steps": [
+            "It is a percentage of the capital invested."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Interest on capital is 6% of 500 000 FCFA. Find the interest, in FCFA.",
+          "answer": "30000",
+          "hint": "rate × capital.",
+          "steps": [
+            "6% × 500 000 = 30 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a partner's salary in a partnership is an appropriation of profit, not a business expense.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Where is it shown?",
+          "steps": [
+            "Partners' salaries are appropriations of profit, not trading expenses."
+          ]
+        }
+      ]
+    }
+  ]
+}

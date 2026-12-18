@@ -1,0 +1,367 @@
+{
+  "slug": "gce-tvee-compta-payroll",
+  "locale": "en",
+  "topicCode": "TV.COMPTA.PAYROLL",
+  "title": "Staff costs and payroll: from gross to net pay",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Bookkeeping: payroll",
+  "order": 5,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Distinguish gross pay, deductions and net pay",
+    "Name the usual deductions (CNPS, income tax)",
+    "Compute net pay and record the payroll"
+  ],
+  "competences": [
+    "Prepare a simple payslip",
+    "Compute an employee's net pay from gross pay and deductions"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.COMPTA.PAYROLL"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At the end of the month, an employer must pay staff and send the right amounts to the State and to the **CNPS** (social insurance). The **payslip** shows how the **gross pay** becomes the **net pay** the worker actually receives."
+    },
+    {
+      "type": "explain",
+      "title": "Gross pay, deductions and net pay",
+      "md": "- **Gross pay** = basic salary + allowances + overtime, before anything is taken off.\n- **Deductions** are taken from the gross pay. The usual ones are:\n  - **CNPS** (the employee's share of social-insurance / old-age pension contributions),\n  - **income tax** (IRPP, pay-as-you-earn).\n- **Net pay** = gross pay − total deductions. This is what the employee receives.",
+      "simpler": "Start from the full pay (gross), take off CNPS and tax, and what is left is the net pay in hand."
+    },
+    {
+      "type": "explain",
+      "title": "Recording the payroll",
+      "md": "The employer records:\n- the **gross pay** as a staff-cost expense;\n- the **deductions** as amounts owed to the CNPS and the tax office (liabilities, to be paid over);\n- the **net pay** as cash paid to the employee.\n\nThe employer also pays its OWN contributions (employer's share) on top of the gross pay — an extra cost, not a deduction from the employee.",
+      "more": "Total cost to the employer = gross pay + employer's contributions, which is more than the net pay received by the worker."
+    },
+    {
+      "type": "formula",
+      "label": "Net pay",
+      "expr": "net pay = gross pay - total deductions"
+    },
+    {
+      "type": "example",
+      "title": "From gross to net",
+      "statement": "An employee has a gross pay of 200 000 FCFA. Deductions (CNPS + income tax) total 35 000 FCFA. Find the net pay.",
+      "steps": [
+        "net pay = gross − deductions.",
+        "= 200 000 − 35 000 = 165 000 FCFA."
+      ],
+      "result": "Net pay = 165 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Payslip with two deductions",
+      "statement": "Gross pay 300 000 FCFA; CNPS deduction 12 600 FCFA; income tax 40 000 FCFA. Find the total deductions and the net pay.",
+      "steps": [
+        "total deductions = 12 600 + 40 000 = 52 600 FCFA.",
+        "net pay = 300 000 − 52 600 = 247 400 FCFA."
+      ],
+      "result": "Deductions 52 600 FCFA; net pay 247 400 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Net pay is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Pay before deductions",
+            "whyWrong": "That is gross pay."
+          },
+          {
+            "id": "b",
+            "label": "Pay after deductions"
+          },
+          {
+            "id": "c",
+            "label": "The employer's own contribution",
+            "whyWrong": "That is an extra employer cost, not net pay."
+          }
+        ],
+        "hint": "What the worker takes home.",
+        "steps": [
+          "Net pay = gross pay − deductions."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: CNPS and income tax are examples of deductions from gross pay.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What is taken off the gross?",
+        "steps": [
+          "Both are taken from the gross pay."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Gross pay 150 000 FCFA, total deductions 30 000 FCFA. Find the net pay, in FCFA.",
+        "answer": "120000",
+        "hint": "gross − deductions.",
+        "steps": [
+          "150 000 − 30 000 = 120 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Gross pay 250 000 FCFA; CNPS 10 500 FCFA; income tax 34 500 FCFA. Find the net pay, in FCFA.",
+        "answer": "205000",
+        "hint": "Add the deductions, then subtract.",
+        "steps": [
+          "deductions = 10 500 + 34 500 = 45 000; net = 250 000 − 45 000 = 205 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Gross pay 180 000 FCFA, total deductions 25 000 FCFA. Find the net pay, in FCFA.",
+        "answer": "155000",
+        "hint": "gross − deductions.",
+        "steps": [
+          "180 000 − 25 000 = 155 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The employer's own social contributions are:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Deducted from the employee's gross pay",
+            "whyWrong": "The employee's share is deducted; the employer's share is extra."
+          },
+          {
+            "id": "b",
+            "label": "An extra cost on top of gross pay"
+          },
+          {
+            "id": "c",
+            "label": "Equal to the net pay",
+            "whyWrong": "There is no such relationship."
+          }
+        ],
+        "hint": "Who bears the employer's share?",
+        "steps": [
+          "They are an extra cost for the employer, paid on top of gross pay, not deducted from the worker."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thinking the total cost of an employee equals their net pay.",
+      "why": "The employer also pays the gross (not just the net) plus its own contributions. Net pay is only what the worker receives after deductions.",
+      "right": "Employer cost = gross pay + employer contributions; net pay = gross − employee deductions."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Gross pay = basic + allowances + overtime (before deductions).",
+        "Deductions: employee CNPS share and income tax (IRPP).",
+        "Net pay = gross pay − total deductions = what the worker receives.",
+        "Deductions are owed by the employer to the CNPS and the tax office.",
+        "Employer cost = gross pay + employer's own contributions."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Gross pay",
+          "back": "Pay before any deductions (basic + allowances + overtime)"
+        },
+        {
+          "front": "Net pay",
+          "back": "Gross pay − total deductions"
+        },
+        {
+          "front": "Usual deductions",
+          "back": "Employee CNPS share and income tax (IRPP)"
+        },
+        {
+          "front": "Employer's contributions",
+          "back": "Extra cost on top of gross pay (not a deduction)"
+        },
+        {
+          "front": "Total cost of an employee",
+          "back": "Gross pay + employer's contributions"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Gross 220 000 FCFA, deductions 40 000 FCFA. Find net pay, in FCFA.",
+          "answer": "180000",
+          "hint": "gross − deductions.",
+          "steps": [
+            "220 000 − 40 000 = 180 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Which of these is a deduction from an employee's gross pay?",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "The employer's own contribution",
+              "whyWrong": "That is an extra employer cost, not a deduction from the worker."
+            },
+            {
+              "id": "b",
+              "label": "Income tax (IRPP)"
+            },
+            {
+              "id": "c",
+              "label": "An overtime allowance",
+              "whyWrong": "Allowances are added to gross pay, not deducted."
+            }
+          ],
+          "hint": "Taken off the gross.",
+          "steps": [
+            "The employee's income tax (IRPP) is deducted from gross pay."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Gross 400 000 FCFA; CNPS 16 800 FCFA; tax 63 200 FCFA. Find net pay, in FCFA.",
+          "answer": "320000",
+          "hint": "Add deductions, then subtract.",
+          "steps": [
+            "deductions = 16 800 + 63 200 = 80 000; net = 400 000 − 80 000 = 320 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: gross pay is the amount before deductions.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Before or after?",
+          "steps": [
+            "Gross is before deductions; net is after."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An employee's net pay is 170 000 FCFA after deductions of 30 000 FCFA. Find the gross pay, in FCFA.",
+          "answer": "200000",
+          "hint": "Work backwards.",
+          "steps": [
+            "gross = net + deductions = 170 000 + 30 000 = 200 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Deducted CNPS and income tax are, for the employer:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Income of the employer",
+              "whyWrong": "They are not the employer's income."
+            },
+            {
+              "id": "b",
+              "label": "Liabilities to be paid to the CNPS and tax office"
+            },
+            {
+              "id": "c",
+              "label": "An asset",
+              "whyWrong": "They are owed out, not owned."
+            }
+          ],
+          "hint": "Owed to whom?",
+          "steps": [
+            "Amounts owed to the CNPS and the tax office until paid over."
+          ]
+        }
+      ]
+    }
+  ]
+}

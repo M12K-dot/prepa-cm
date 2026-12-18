@@ -1,0 +1,362 @@
+{
+  "slug": "gce-tvee-compta-returnable-packaging",
+  "locale": "en",
+  "topicCode": "TV.COMPTA.PACKAGING",
+  "title": "Returnable (deposit) packaging",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level (Technical)",
+  "series": [],
+  "chapter": "Bookkeeping: returnable packaging",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 45,
+  "objectives": [
+    "Explain returnable packaging consigned with a deposit",
+    "Account for the deposit, the return and packaging kept by the customer",
+    "Compute refunds and the value of packaging retained"
+  ],
+  "competences": [
+    "Record a consignment of returnable packaging",
+    "Compute the refund due when packaging is returned"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.COMPTA.PACKAGING"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A drinks distributor in Yaoundé delivers soft drinks in **crates and bottles** that must come back. To make sure they return, the customer pays a **deposit** on the packaging — refunded when the empties are brought back. This is **returnable (consigned) packaging**."
+    },
+    {
+      "type": "explain",
+      "title": "Consigned packaging with a deposit",
+      "md": "When goods are delivered in **returnable packaging**, the supplier **consigns** the packaging to the customer at a **deposit price** per unit. The deposit is **not a sale**: it is a temporary charge.\n- The customer owes the deposit (a liability for the supplier to refund).\n- When the empties are **returned**, the deposit is **refunded**.\n- Packaging **kept** (not returned) is **charged** to the customer — it becomes a sale of packaging.",
+      "simpler": "You pay a deposit on the crate. Bring it back and get your money; keep it and you have bought it."
+    },
+    {
+      "type": "explain",
+      "title": "Returns, retentions and differences",
+      "md": "If packaging is returned at a **lower value** than it was consigned (wear, or agreed return price below deposit), the difference is a **gain for the supplier / expense for the customer**.\n\nIn simple cases:\n- refund = units returned × deposit price;\n- value kept = units not returned × deposit price (charged to the customer).",
+      "more": "Returnable packaging is tracked separately from the goods, because it is expected to come back."
+    },
+    {
+      "type": "formula",
+      "label": "Deposit, refund and retention",
+      "expr": "deposit = units × price ;  refund = returned × price ;  kept = (units - returned) × price"
+    },
+    {
+      "type": "example",
+      "title": "Consigning crates",
+      "statement": "A distributor consigns 100 crates at a deposit of 500 FCFA each. Find the total deposit charged.",
+      "steps": [
+        "deposit = units × price.",
+        "= 100 × 500 = 50 000 FCFA."
+      ],
+      "result": "Deposit charged = 50 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Returns and retentions",
+      "statement": "Of the 100 crates above, 80 are returned and 20 are kept by the customer. Find the refund and the value of the crates kept.",
+      "steps": [
+        "refund = 80 × 500 = 40 000 FCFA.",
+        "kept (charged as a sale) = 20 × 500 = 10 000 FCFA.",
+        "Check: 40 000 + 10 000 = 50 000 = original deposit. OK"
+      ],
+      "result": "Refund 40 000 FCFA; kept 10 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A deposit charged on returnable packaging is, at first, treated as:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A sale of goods",
+            "whyWrong": "The deposit is refundable, not a sale."
+          },
+          {
+            "id": "b",
+            "label": "A refundable charge (liability)"
+          },
+          {
+            "id": "c",
+            "label": "An expense of the customer",
+            "whyWrong": "It is refundable while the packaging can be returned."
+          }
+        ],
+        "hint": "Can the money come back?",
+        "steps": [
+          "It is a refundable charge (a liability), not yet a sale."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: packaging kept by the customer is charged to them (a sale of packaging).",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "What if the crate is not returned?",
+        "steps": [
+          "Packaging not returned is treated as sold to the customer."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "200 crates are consigned at a deposit of 300 FCFA each. Find the total deposit, in FCFA.",
+        "answer": "60000",
+        "hint": "units × price.",
+        "steps": [
+          "200 × 300 = 60 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Of the 200 crates, 150 are returned. Find the refund, in FCFA.",
+        "answer": "45000",
+        "hint": "returned × price.",
+        "steps": [
+          "refund = 150 × 300 = 45 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For the same 200 crates, find the value of the crates kept by the customer, in FCFA.",
+        "answer": "15000",
+        "hint": "Not returned × price.",
+        "steps": [
+          "kept = (200 − 150) × 300 = 50 × 300 = 15 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Why does a supplier charge a deposit on returnable packaging?",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "To increase sales of goods",
+            "whyWrong": "The deposit is not a sale of goods."
+          },
+          {
+            "id": "b",
+            "label": "To encourage the return of the packaging"
+          },
+          {
+            "id": "c",
+            "label": "To pay the VAT",
+            "whyWrong": "The deposit is unrelated to VAT settlement."
+          }
+        ],
+        "hint": "What makes customers bring crates back?",
+        "steps": [
+          "The deposit gives the customer a reason to return the packaging."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Recording the deposit on returnable packaging as a sale straight away.",
+      "why": "The deposit is refundable while the packaging can be returned, so it is a liability, not a sale — until the packaging is kept.",
+      "right": "Deposit = liability; only packaging kept becomes a sale."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Returnable packaging is consigned to the customer at a deposit price.",
+        "The deposit is a refundable charge (a liability), not a sale.",
+        "Returned packaging → deposit refunded.",
+        "Packaging kept → charged to the customer (sale of packaging).",
+        "refund = returned × price; kept = not returned × price."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Returnable packaging",
+          "back": "Crates/bottles consigned with a refundable deposit"
+        },
+        {
+          "front": "Nature of the deposit",
+          "back": "A refundable charge (liability), not a sale"
+        },
+        {
+          "front": "Packaging returned",
+          "back": "Deposit refunded to the customer"
+        },
+        {
+          "front": "Packaging kept",
+          "back": "Charged to the customer (sale of packaging)"
+        },
+        {
+          "front": "Why a deposit?",
+          "back": "To encourage return of the packaging"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "150 crates are consigned at 400 FCFA each. Find the total deposit, in FCFA.",
+          "answer": "60000",
+          "hint": "units × price.",
+          "steps": [
+            "150 × 400 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Of those 150 crates, 120 are returned. Find the refund, in FCFA.",
+          "answer": "48000",
+          "hint": "returned × price.",
+          "steps": [
+            "120 × 400 = 48 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For q2, find the value of crates kept, in FCFA.",
+          "answer": "12000",
+          "hint": "Not returned × price.",
+          "steps": [
+            "(150 − 120) × 400 = 30 × 400 = 12 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: a deposit on returnable packaging is refunded when the packaging comes back.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Bring it back, get money back.",
+          "steps": [
+            "Return of the empties triggers the refund."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Returnable packaging is recorded:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "As part of the goods sold",
+              "whyWrong": "It is tracked separately from the goods."
+            },
+            {
+              "id": "b",
+              "label": "Separately from the goods"
+            },
+            {
+              "id": "c",
+              "label": "As a fixed asset of the customer",
+              "whyWrong": "It remains the supplier's packaging until kept."
+            }
+          ],
+          "hint": "Goods or packaging?",
+          "steps": [
+            "Separately, because it is expected to be returned."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "True or false: if a customer never returns the packaging, it is treated as sold to them.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Kept = bought.",
+          "steps": [
+            "Packaging kept becomes a sale of packaging."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "slug": "gce-tvee-cma-marginal-costing-cvp",
+  "locale": "en",
+  "topicCode": "TV.CMA.CVP",
+  "title": "Marginal costing: contribution and break-even",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Cost accounting: marginal costing",
+  "order": 5,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Compute contribution per unit",
+    "Find the break-even point in units and in sales value",
+    "Compute the margin of safety"
+  ],
+  "competences": [
+    "Compute the break-even point",
+    "Use contribution to judge a decision"
+  ],
+  "prerequisites": [
+    "TV.CMA.OVERHEADS"
+  ],
+  "syllabusRefs": [
+    "TVEE.CMA.CVP"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "How many units must a workshop sell before it stops making a loss? **Marginal costing** answers this with **contribution** — the part of each sale that is left after variable cost to cover the fixed costs and then make profit."
+    },
+    {
+      "type": "explain",
+      "title": "Contribution",
+      "md": "**Contribution per unit** = selling price − variable cost per unit.\n\nIt is what each unit **contributes** first towards the **fixed costs**, and then (once fixed costs are covered) towards **profit**.\n\ntotal contribution = contribution per unit × units sold; profit = total contribution − fixed costs.",
+      "simpler": "Each sale leaves 'contribution' = price − variable cost. Pile it up until it covers fixed costs; after that it is profit."
+    },
+    {
+      "type": "explain",
+      "title": "Break-even and margin of safety",
+      "md": "The **break-even point (BEP)** is where total contribution just covers fixed costs — no profit, no loss:\n\nBEP (units) = fixed costs / contribution per unit.\n\nThe **contribution/sales (C/S) ratio** = contribution / selling price; BEP (sales value) = fixed costs / C/S ratio.\n\nThe **margin of safety** = budgeted sales − break-even sales: how far sales can fall before a loss.",
+      "more": "A higher contribution per unit lowers the break-even point — fewer units are needed to cover the fixed costs."
+    },
+    {
+      "type": "formula",
+      "label": "Marginal costing",
+      "expr": "contribution = price - variable cost ;  BEP units = fixed costs / contribution ;  margin of safety = budget - BEP"
+    },
+    {
+      "type": "example",
+      "title": "Contribution and break-even",
+      "statement": "Selling price 1 000 FCFA, variable cost 600 FCFA per unit, fixed costs 200 000 FCFA. Find the contribution per unit and the break-even point in units.",
+      "steps": [
+        "contribution = 1 000 − 600 = 400 FCFA per unit.",
+        "BEP (units) = fixed costs / contribution = 200 000 / 400 = 500 units."
+      ],
+      "result": "Contribution 400 FCFA; break-even 500 units."
+    },
+    {
+      "type": "example",
+      "title": "C/S ratio and margin of safety",
+      "statement": "Using the data above, find the C/S ratio, the break-even sales value, and the margin of safety if 800 units are budgeted.",
+      "steps": [
+        "C/S ratio = 400 / 1 000 = 0.4.",
+        "BEP (sales) = 200 000 / 0.4 = 500 000 FCFA (= 500 units × 1 000).",
+        "margin of safety = 800 − 500 = 300 units."
+      ],
+      "result": "C/S ratio 0.4; BEP sales 500 000 FCFA; margin of safety 300 units.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Contribution per unit is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Selling price − fixed cost",
+            "whyWrong": "Fixed cost is covered by total contribution, not per unit."
+          },
+          {
+            "id": "b",
+            "label": "Selling price − variable cost per unit"
+          },
+          {
+            "id": "c",
+            "label": "Selling price + variable cost",
+            "whyWrong": "Variable cost is subtracted, not added."
+          }
+        ],
+        "hint": "Price less variable cost.",
+        "steps": [
+          "Contribution = selling price − variable cost per unit."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: at the break-even point, total contribution equals total fixed costs.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "No profit, no loss.",
+        "steps": [
+          "BEP is where contribution just covers fixed costs."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Selling price 500 FCFA, variable cost 300 FCFA. Find the contribution per unit, in FCFA.",
+        "answer": "200",
+        "hint": "price − variable cost.",
+        "steps": [
+          "500 − 300 = 200 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Fixed costs 100 000 FCFA; contribution 200 FCFA per unit. Find the break-even point, in units.",
+        "answer": "500",
+        "hint": "fixed / contribution.",
+        "steps": [
+          "100 000 / 200 = 500 units."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Selling price 500 FCFA, contribution 200 FCFA. Find the C/S ratio.",
+        "answer": "0.4",
+        "hint": "contribution / price.",
+        "steps": [
+          "C/S = 200 / 500 = 0.4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Budgeted sales 700 units; break-even 500 units. Find the margin of safety, in units.",
+        "answer": "200",
+        "hint": "budget − break-even.",
+        "steps": [
+          "margin of safety = 700 − 500 = 200 units."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Subtracting fixed cost per unit to find the contribution.",
+      "why": "Contribution uses only VARIABLE cost. Fixed costs are covered by the TOTAL contribution, not deducted unit by unit.",
+      "right": "contribution per unit = selling price − variable cost per unit."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Contribution per unit = selling price − variable cost per unit.",
+        "profit = total contribution − fixed costs.",
+        "BEP (units) = fixed costs / contribution per unit.",
+        "C/S ratio = contribution / selling price; BEP (sales) = fixed costs / C/S ratio.",
+        "Margin of safety = budgeted sales − break-even sales."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Contribution per unit",
+          "back": "selling price − variable cost per unit"
+        },
+        {
+          "front": "Profit (marginal costing)",
+          "back": "total contribution − fixed costs"
+        },
+        {
+          "front": "Break-even point (units)",
+          "back": "fixed costs / contribution per unit"
+        },
+        {
+          "front": "C/S ratio",
+          "back": "contribution / selling price"
+        },
+        {
+          "front": "Margin of safety",
+          "back": "budgeted sales − break-even sales"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Selling price 800 FCFA, variable cost 500 FCFA. Contribution per unit, in FCFA?",
+          "answer": "300",
+          "hint": "price − variable cost.",
+          "steps": [
+            "800 − 500 = 300 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Fixed costs 300 000 FCFA; contribution 300 FCFA per unit. Break-even, in units?",
+          "answer": "1000",
+          "hint": "fixed / contribution.",
+          "steps": [
+            "300 000 / 300 = 1 000 units."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Selling price 800 FCFA, contribution 300 FCFA. C/S ratio?",
+          "answer": "0.375",
+          "hint": "contribution / price.",
+          "steps": [
+            "300 / 800 = 0.375."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The margin of safety is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Fixed cost minus contribution",
+              "whyWrong": "That is not the margin of safety."
+            },
+            {
+              "id": "b",
+              "label": "Budgeted sales − break-even sales"
+            },
+            {
+              "id": "c",
+              "label": "Variable cost per unit",
+              "whyWrong": "Unrelated to variable cost."
+            }
+          ],
+          "hint": "How far sales can fall.",
+          "steps": [
+            "It is budgeted sales minus break-even sales."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Fixed costs 240 000 FCFA; C/S ratio 0.4. Break-even sales value, in FCFA?",
+          "answer": "600000",
+          "hint": "fixed / C-S ratio.",
+          "steps": [
+            "240 000 / 0.4 = 600 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Budgeted sales 1 200 units; break-even 900 units. Margin of safety, in units?",
+          "answer": "300",
+          "hint": "budget − break-even.",
+          "steps": [
+            "1 200 − 900 = 300 units."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "slug": "gce-tvee-fa-year-end-adjustments",
+  "locale": "en",
+  "topicCode": "TV.FA.ADJUSTMENTS",
+  "title": "Year-end adjustments: accruals, prepayments and provisions",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Financial accounting: adjustments",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Adjust expenses for accruals and prepayments",
+    "Create a provision for doubtful debts",
+    "Explain the matching (accruals) concept"
+  ],
+  "competences": [
+    "Compute the expense to charge after a year-end adjustment",
+    "Compute a provision for doubtful debts"
+  ],
+  "prerequisites": [
+    "TV.COMPTA.JOURNAL"
+  ],
+  "syllabusRefs": [
+    "TVEE.FA.ADJUSTMENTS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "At the year end, the books must show the **expenses and income of that year only** — no more, no less. This is the **matching (accruals) concept**. We adjust for amounts owing (**accruals**), amounts paid in advance (**prepayments**), and debts that may not be collected (**provisions**)."
+    },
+    {
+      "type": "explain",
+      "title": "Accruals and prepayments",
+      "md": "- An **accrued expense** is an expense **incurred but not yet paid** at the year end (e.g. unpaid wages). It is **added** to the expense and shown as a **current liability**.\n- A **prepayment** is an expense **paid in advance** for next year (e.g. rent paid ahead). It is **subtracted** from this year's expense and shown as a **current asset**.\n\nThe aim is to charge each year with its own expenses, whatever the date of payment.",
+      "simpler": "Owe it but not paid → add it (accrual). Paid ahead for next year → take it out (prepayment)."
+    },
+    {
+      "type": "explain",
+      "title": "Provision for doubtful debts",
+      "md": "Some customers (debtors) may never pay. A **provision for doubtful debts** sets aside an estimate of the debts that may go bad, so profit is not overstated.\n\nprovision = percentage × debtors.\n\nThe provision is an expense in the profit and loss account and is **deducted from debtors** in the balance sheet.",
+      "more": "A specific provision targets named doubtful customers; a general provision is a percentage of the remaining debtors."
+    },
+    {
+      "type": "formula",
+      "label": "Adjustments",
+      "expr": "expense charged = paid + accrued - prepaid ;  provision = rate × debtors"
+    },
+    {
+      "type": "example",
+      "title": "Prepayment",
+      "statement": "Rent of 120 000 FCFA was paid for 12 months, but 3 months relate to next year. Find the rent expense for this year and the prepayment.",
+      "steps": [
+        "prepaid = 120 000 × 3/12 = 30 000 FCFA (a current asset).",
+        "expense this year = 120 000 − 30 000 = 90 000 FCFA."
+      ],
+      "result": "Expense 90 000 FCFA; prepayment 30 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Provision for doubtful debts",
+      "statement": "Debtors at year end are 500 000 FCFA. A 5% provision for doubtful debts is required. Find the provision and the debtors shown in the balance sheet.",
+      "steps": [
+        "provision = 5% × 500 000 = 25 000 FCFA (an expense).",
+        "debtors in balance sheet = 500 000 − 25 000 = 475 000 FCFA."
+      ],
+      "result": "Provision 25 000 FCFA; net debtors 475 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "An accrued expense at the year end is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Paid in advance",
+            "whyWrong": "That is a prepayment."
+          },
+          {
+            "id": "b",
+            "label": "Incurred but not yet paid"
+          },
+          {
+            "id": "c",
+            "label": "Never recorded",
+            "whyWrong": "It must be recorded to match the year."
+          }
+        ],
+        "hint": "Owe it but not paid.",
+        "steps": [
+          "It is incurred but not yet paid — a liability."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a prepayment is shown as a current asset.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Asset or liability?",
+        "steps": [
+          "Paying in advance creates an asset (a future benefit)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Insurance of 240 000 FCFA was paid for the year, but 2 months are prepaid. Find the prepayment, in FCFA.",
+        "answer": "40000",
+        "hint": "Total × months/12.",
+        "steps": [
+          "prepaid = 240 000 × 2/12 = 40 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Debtors are 600 000 FCFA; a 4% provision for doubtful debts is required. Find the provision, in FCFA.",
+        "answer": "24000",
+        "hint": "rate × debtors.",
+        "steps": [
+          "4% × 600 000 = 24 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Rent is 60 000 FCFA per month. At the year end 2 months are unpaid. Find the accrued rent, in FCFA.",
+        "answer": "120000",
+        "hint": "Unpaid months × monthly amount.",
+        "steps": [
+          "accrued = 2 × 60 000 = 120 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Insurance of 300 000 FCFA was paid, with 90 000 FCFA prepaid. Find the insurance expense charged this year, in FCFA.",
+        "answer": "210000",
+        "hint": "Paid − prepaid.",
+        "steps": [
+          "expense = 300 000 − 90 000 = 210 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Charging the full amount paid as the expense, ignoring prepayments.",
+      "why": "A prepayment belongs to next year, so it must be removed from this year's expense (matching concept).",
+      "right": "expense = amount paid − prepaid + accrued."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "The matching concept charges each year with its own expenses and income.",
+        "Accrued expense: incurred not paid → add to expense, current liability.",
+        "Prepayment: paid in advance → subtract from expense, current asset.",
+        "Provision for doubtful debts = rate × debtors, an expense.",
+        "Net debtors in the balance sheet = debtors − provision."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Accrued expense",
+          "back": "Incurred but not paid; add to expense, current liability"
+        },
+        {
+          "front": "Prepayment",
+          "back": "Paid in advance; subtract from expense, current asset"
+        },
+        {
+          "front": "Matching (accruals) concept",
+          "back": "Charge each year with its own income and expenses"
+        },
+        {
+          "front": "Provision for doubtful debts",
+          "back": "rate × debtors, an expense"
+        },
+        {
+          "front": "Net debtors (balance sheet)",
+          "back": "debtors − provision for doubtful debts"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Rent of 360 000 FCFA was paid for 12 months; 1 month is prepaid. Find the prepayment, in FCFA.",
+          "answer": "30000",
+          "hint": "Total × 1/12.",
+          "steps": [
+            "360 000 × 1/12 = 30 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For q1, find the rent expense charged this year, in FCFA.",
+          "answer": "330000",
+          "hint": "Paid − prepaid.",
+          "steps": [
+            "360 000 − 30 000 = 330 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Debtors 800 000 FCFA; 5% provision for doubtful debts. Find the provision, in FCFA.",
+          "answer": "40000",
+          "hint": "rate × debtors.",
+          "steps": [
+            "5% × 800 000 = 40 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A prepayment is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "An amount owed",
+              "whyWrong": "That is an accrual (liability)."
+            },
+            {
+              "id": "b",
+              "label": "An amount paid in advance"
+            },
+            {
+              "id": "c",
+              "label": "A bad debt",
+              "whyWrong": "A bad debt is a debtor who will not pay."
+            }
+          ],
+          "hint": "Paid ahead.",
+          "steps": [
+            "An expense paid in advance — a current asset."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Wages are 150 000 FCFA per month; 1 month is unpaid at year end. Find the accrued wages, in FCFA.",
+          "answer": "150000",
+          "hint": "Unpaid month × monthly amount.",
+          "steps": [
+            "accrued = 1 × 150 000 = 150 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: a provision for doubtful debts reduces the debtors shown in the balance sheet.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Deducted from debtors?",
+          "steps": [
+            "Net debtors = debtors − provision."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "slug": "gce-tvee-cma-job-costing",
+  "locale": "en",
+  "topicCode": "TV.CMA.JOB",
+  "title": "Job costing and quotations",
+  "subject": "COMPTA",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "Lower/Upper Sixth / GCE A Level",
+  "series": [],
+  "chapter": "Cost accounting: job costing",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Build up the cost of a job from its elements",
+    "Add overhead absorbed to a job",
+    "Set a selling price from a cost-plus mark-up"
+  ],
+  "competences": [
+    "Compute the total cost of a job",
+    "Quote a price using a mark-up on cost"
+  ],
+  "prerequisites": [
+    "TV.CMA.OVERHEADS"
+  ],
+  "syllabusRefs": [
+    "TVEE.CMA.JOB"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique",
+    "ohada-syscohada"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A printing firm quotes a price for each order: a wedding invitation, a school magazine, a banner. Each is a **job** with its own cost. **Job costing** builds the cost from its elements, then adds a profit to set the price."
+    },
+    {
+      "type": "explain",
+      "title": "The cost of a job",
+      "md": "A job's cost is built from:\n- **direct materials** — materials used on the job;\n- **direct labour** — wages of workers on the job;\n- **overhead absorbed** — a share of indirect costs (via the OAR).\n\ntotal job cost = direct materials + direct labour + overhead absorbed.",
+      "simpler": "Add up the materials, the labour and a share of overhead to get the job's cost."
+    },
+    {
+      "type": "explain",
+      "title": "Pricing with a mark-up",
+      "md": "To set a price, add a **profit mark-up** to the cost:\n\nselling price = cost + (mark-up % × cost) = cost × (1 + mark-up %).\n\nA mark-up is a percentage **of cost**. (A margin, by contrast, is a percentage of the selling price.)",
+      "more": "Mark-up on cost and margin on price give different prices — be clear which one a question asks for."
+    },
+    {
+      "type": "formula",
+      "label": "Job cost and price",
+      "expr": "total cost = direct materials + direct labour + overhead absorbed ;  price = cost × (1 + mark-up)"
+    },
+    {
+      "type": "example",
+      "title": "Cost of a job",
+      "statement": "A job uses direct materials 50 000 FCFA, direct labour 30 000 FCFA, and overhead absorbed 20 000 FCFA. Find the total cost.",
+      "steps": [
+        "total cost = 50 000 + 30 000 + 20 000 = 100 000 FCFA."
+      ],
+      "result": "Total cost = 100 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Pricing with a mark-up",
+      "statement": "For the 100 000 FCFA job above, add a 25% mark-up on cost. Find the selling price.",
+      "steps": [
+        "price = cost × (1 + 0.25) = 100 000 × 1.25.",
+        "= 125 000 FCFA."
+      ],
+      "result": "Selling price = 125 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The total cost of a job is made up of:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Direct materials only",
+            "whyWrong": "Labour and overhead are also part of the cost."
+          },
+          {
+            "id": "b",
+            "label": "Direct materials + direct labour + overhead absorbed"
+          },
+          {
+            "id": "c",
+            "label": "Selling price − profit",
+            "whyWrong": "That works backwards from price, not the cost build-up."
+          }
+        ],
+        "hint": "Three elements.",
+        "steps": [
+          "Direct materials, direct labour and overhead absorbed."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a mark-up is a percentage added to the cost.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Percentage of cost.",
+        "steps": [
+          "Mark-up is a percentage of cost."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A job uses materials 40 000, labour 25 000 and overhead 15 000 FCFA. Find the total cost, in FCFA.",
+        "answer": "80000",
+        "hint": "Add the three elements.",
+        "steps": [
+          "40 000 + 25 000 + 15 000 = 80 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For the 80 000 FCFA job, add a 20% mark-up on cost. Find the price, in FCFA.",
+        "answer": "96000",
+        "hint": "cost × 1.20.",
+        "steps": [
+          "price = 80 000 × 1.20 = 96 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A job: materials 60 000, labour 40 000, overhead 30 000 FCFA. Find the total cost, in FCFA.",
+        "answer": "130000",
+        "hint": "Add the three elements.",
+        "steps": [
+          "60 000 + 40 000 + 30 000 = 130 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For the 130 000 FCFA job, add a 10% mark-up. Find the price, in FCFA.",
+        "answer": "143000",
+        "hint": "cost × 1.10.",
+        "steps": [
+          "price = 130 000 × 1.10 = 143 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Forgetting to add overhead absorbed, so the job cost is only materials plus labour.",
+      "why": "A job must carry a fair share of indirect costs (rent, power, supervision) through the overhead absorbed, or it is priced too low.",
+      "right": "total cost = direct materials + direct labour + overhead absorbed."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Job costing builds the cost of each separate order.",
+        "total cost = direct materials + direct labour + overhead absorbed.",
+        "Overhead is added through the absorption rate (OAR).",
+        "selling price = cost × (1 + mark-up).",
+        "A mark-up is a percentage of cost; a margin is a percentage of price."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Job cost elements",
+          "back": "Direct materials + direct labour + overhead absorbed"
+        },
+        {
+          "front": "Overhead on a job",
+          "back": "Added via the absorption rate (OAR)"
+        },
+        {
+          "front": "Selling price (mark-up)",
+          "back": "cost × (1 + mark-up)"
+        },
+        {
+          "front": "Mark-up vs margin",
+          "back": "Mark-up % of cost; margin % of price"
+        },
+        {
+          "front": "25% mark-up factor",
+          "back": "× 1.25"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Job: materials 30 000, labour 20 000, overhead 10 000 FCFA. Total cost, in FCFA?",
+          "answer": "60000",
+          "hint": "Add the three.",
+          "steps": [
+            "30 000 + 20 000 + 10 000 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For a 60 000 FCFA job, add a 25% mark-up. Price, in FCFA?",
+          "answer": "75000",
+          "hint": "× 1.25.",
+          "steps": [
+            "60 000 × 1.25 = 75 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "A mark-up of 20% on cost means the price is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Cost × 0.20",
+              "whyWrong": "That is only the profit, not the price."
+            },
+            {
+              "id": "b",
+              "label": "Cost × 1.20"
+            },
+            {
+              "id": "c",
+              "label": "Cost × 0.80",
+              "whyWrong": "That would be a discount."
+            }
+          ],
+          "hint": "Add the profit to the cost.",
+          "steps": [
+            "Price = cost × 1.20."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Job: materials 100 000, labour 50 000, overhead 50 000 FCFA. Total cost, in FCFA?",
+          "answer": "200000",
+          "hint": "Add the three.",
+          "steps": [
+            "100 000 + 50 000 + 50 000 = 200 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "For a 200 000 FCFA job, add a 15% mark-up. Price, in FCFA?",
+          "answer": "230000",
+          "hint": "× 1.15.",
+          "steps": [
+            "200 000 × 1.15 = 230 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: overhead absorbed is part of a job's total cost.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Three cost elements.",
+          "steps": [
+            "A job carries a share of overhead."
+          ]
+        }
+      ]
+    }
+  ]
+}
