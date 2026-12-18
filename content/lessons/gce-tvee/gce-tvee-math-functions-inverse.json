@@ -1,0 +1,336 @@
+{
+  "slug": "gce-tvee-math-functions-inverse",
+  "locale": "en",
+  "topicCode": "TV.MATH.FUNCTIONS",
+  "title": "Functions: composition and inverse",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5",
+    "GCE_O"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Maths: functions",
+  "order": 5,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Evaluate a function",
+    "Form a composite function",
+    "Find and use an inverse function"
+  ],
+  "competences": [
+    "Compute f(g(x))",
+    "Find the inverse of a linear function"
+  ],
+  "prerequisites": [
+    "TV.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "TVEE.MATH.FUNCTIONS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A **function** is a rule that turns an input into exactly one output, like a machine. We will evaluate functions, chain them together (**composition**), and run them backwards (**inverse**)."
+    },
+    {
+      "type": "explain",
+      "title": "Evaluating and composing",
+      "md": "To **evaluate** f(x), substitute the input. If f(x) = 2x + 1, then f(3) = 2(3) + 1 = 7.\n\nA **composite** function applies one function then another. fg(x) means 'do g first, then f': fg(x) = f(g(x)).\n\nIf f(x) = 2x and g(x) = x + 3, then fg(x) = f(x + 3) = 2(x + 3) = 2x + 6.",
+      "simpler": "Composition: feed the output of g into f. fg(x) = f(g(x))."
+    },
+    {
+      "type": "explain",
+      "title": "Inverse functions",
+      "md": "The **inverse** f⁻¹ undoes f: if f sends a to b, then f⁻¹ sends b back to a.\n\nTo find the inverse of a linear function, write y = f(x), swap x and y, and solve for y.\n\nFor f(x) = 2x + 1: y = 2x + 1 → x = 2y + 1 → y = (x − 1)/2, so f⁻¹(x) = (x − 1)/2.",
+      "more": "Check: f⁻¹(f(x)) = x. For f(x) = 2x + 1, f⁻¹(7) = (7 − 1)/2 = 3, which is the x that gave 7."
+    },
+    {
+      "type": "formula",
+      "label": "Functions",
+      "expr": "composite: fg(x) = f(g(x)) ;  inverse of f(x) = 2x + 1 is f⁻¹(x) = (x − 1)/2"
+    },
+    {
+      "type": "example",
+      "title": "A composite function",
+      "statement": "f(x) = 2x and g(x) = x + 3. Find fg(2).",
+      "steps": [
+        "fg(2) = f(g(2)).",
+        "g(2) = 2 + 3 = 5.",
+        "f(5) = 2 × 5 = 10."
+      ],
+      "result": "fg(2) = 10."
+    },
+    {
+      "type": "example",
+      "title": "An inverse value",
+      "statement": "f(x) = 2x + 1. Find f⁻¹(7).",
+      "steps": [
+        "f⁻¹(x) = (x − 1)/2.",
+        "f⁻¹(7) = (7 − 1)/2 = 6/2 = 3."
+      ],
+      "result": "f⁻¹(7) = 3.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The composite fg(x) means:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "g(f(x))",
+            "whyWrong": "That is gf(x), the other order."
+          },
+          {
+            "id": "b",
+            "label": "f(g(x))"
+          },
+          {
+            "id": "c",
+            "label": "f(x) × g(x)",
+            "whyWrong": "Composition is not multiplication."
+          }
+        ],
+        "hint": "Rightmost function first.",
+        "steps": [
+          "Do g first, then f: f(g(x))."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: the inverse function undoes what the function does.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Run it backwards.",
+        "steps": [
+          "f⁻¹ reverses f."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "For f(x) = 3x − 2, find f(4).",
+        "answer": "10",
+        "hint": "Substitute x = 4.",
+        "steps": [
+          "f(4) = 12 − 2 = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "f(x) = 2x and g(x) = x + 5. Find fg(1).",
+        "answer": "12",
+        "hint": "Do g first.",
+        "steps": [
+          "g(1) = 6; f(6) = 12."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "For f(x) = x + 4, find f⁻¹(10).",
+        "answer": "6",
+        "hint": "The inverse subtracts 4.",
+        "steps": [
+          "f⁻¹(x) = x − 4; f⁻¹(10) = 6."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For f(x) = 2x + 1, find f⁻¹(5).",
+        "answer": "2",
+        "hint": "(x − 1)/2.",
+        "steps": [
+          "f⁻¹(5) = (5 − 1)/2 = 2."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Reading fg(x) as 'do f first, then g'.",
+      "why": "In fg(x) = f(g(x)), the function nearest the x (here g) acts FIRST, then f acts on the result.",
+      "right": "fg(x) = f(g(x)): g first, then f."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A function gives exactly one output per input.",
+        "Evaluate by substituting the input.",
+        "Composite fg(x) = f(g(x)): do g first, then f.",
+        "The inverse f⁻¹ undoes f.",
+        "Find a linear inverse: write y = f(x), swap x and y, solve for y."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Evaluate f(x)",
+          "back": "Substitute the input for x"
+        },
+        {
+          "front": "Composite fg(x)",
+          "back": "f(g(x)) — do g first"
+        },
+        {
+          "front": "Inverse f⁻¹",
+          "back": "Undoes f (reverses input and output)"
+        },
+        {
+          "front": "Inverse of f(x) = 2x + 1",
+          "back": "(x − 1)/2"
+        },
+        {
+          "front": "Check of an inverse",
+          "back": "f⁻¹(f(x)) = x"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "For f(x) = 4x + 1, find f(2).",
+          "answer": "9",
+          "hint": "Substitute x = 2.",
+          "steps": [
+            "f(2) = 8 + 1 = 9."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "f(x) = 3x and g(x) = x − 1. Find fg(4).",
+          "answer": "9",
+          "hint": "Do g first.",
+          "steps": [
+            "g(4) = 3; f(3) = 9."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "For f(x) = x − 3, find f⁻¹(10).",
+          "answer": "13",
+          "hint": "The inverse adds 3.",
+          "steps": [
+            "f⁻¹(x) = x + 3; f⁻¹(10) = 13."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "If f sends 2 to 9, then f⁻¹ sends:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "2 to 9",
+              "whyWrong": "That is f, not the inverse."
+            },
+            {
+              "id": "b",
+              "label": "9 to 2"
+            },
+            {
+              "id": "c",
+              "label": "9 to 9",
+              "whyWrong": "The inverse returns the original input, 2."
+            }
+          ],
+          "hint": "Reverse the arrow.",
+          "steps": [
+            "The inverse reverses it: 9 back to 2."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "For f(x) = 3x + 2, find f⁻¹(11).",
+          "answer": "3",
+          "hint": "(x − 2)/3.",
+          "steps": [
+            "f⁻¹(x) = (x − 2)/3; f⁻¹(11) = 9/3 = 3."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: fg(x) and gf(x) are usually different.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Does order matter?",
+          "steps": [
+            "Order matters in composition."
+          ]
+        }
+      ]
+    }
+  ]
+}

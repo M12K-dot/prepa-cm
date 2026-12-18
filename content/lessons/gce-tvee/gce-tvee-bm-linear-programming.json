@@ -1,0 +1,350 @@
+{
+  "slug": "gce-tvee-bm-linear-programming",
+  "locale": "en",
+  "topicCode": "TV.BM.LP",
+  "title": "Linear programming",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "GCE Technical A Level (Business Maths)",
+  "series": [],
+  "chapter": "Business maths: linear programming",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Write constraints and an objective as linear expressions",
+    "Identify the feasible region",
+    "Find the optimum at a corner point"
+  ],
+  "competences": [
+    "Evaluate an objective at corner points",
+    "Choose the corner that optimises the objective"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.BM.LP"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A workshop makes tables and chairs with limited wood and labour, and wants the **most profit**. **Linear programming** turns such a problem into inequalities (**constraints**) and a formula to maximise (the **objective**), then finds the best point."
+    },
+    {
+      "type": "explain",
+      "title": "Constraints, feasible region and objective",
+      "md": "Let x and y be the quantities to decide.\n- **Constraints** are inequalities from limited resources, e.g. 2x + y ≤ 8 (wood), x + y ≤ 6 (labour), x ≥ 0, y ≥ 0.\n- The **feasible region** is the set of all points (x, y) that satisfy every constraint.\n- The **objective** is the quantity to maximise or minimise, e.g. profit P = 3x + 2y.",
+      "simpler": "Write what limits you as ≤ inequalities, shade where all of them hold, and pick the best point there."
+    },
+    {
+      "type": "explain",
+      "title": "The corner-point method",
+      "md": "For a linear objective over a feasible region, the **optimum lies at a corner (vertex)** of the region.\n\nMethod:\n1. find the corner points of the feasible region;\n2. work out the objective at each corner;\n3. pick the corner giving the largest value (for a maximum).\n\nThis works because a straight objective line pushed across the region last touches it at a corner.",
+      "more": "If two corners give the same optimal value, every point on the edge between them is also optimal."
+    },
+    {
+      "type": "formula",
+      "label": "Corner-point rule",
+      "expr": "optimum of a linear objective = best value among the corner points of the feasible region"
+    },
+    {
+      "type": "example",
+      "title": "Objective at a corner",
+      "statement": "For the objective P = 3x + 2y, find P at the corner point (4, 2).",
+      "steps": [
+        "P = 3x + 2y = 3(4) + 2(2).",
+        "= 12 + 4 = 16."
+      ],
+      "result": "P = 16 at (4, 2)."
+    },
+    {
+      "type": "example",
+      "title": "Choosing the best corner",
+      "statement": "The feasible region has corners (0, 5), (4, 2) and (6, 0). Maximise P = 3x + 2y.",
+      "steps": [
+        "(0, 5): P = 0 + 10 = 10.",
+        "(4, 2): P = 12 + 4 = 16.",
+        "(6, 0): P = 18 + 0 = 18.",
+        "Largest is 18 at (6, 0)."
+      ],
+      "result": "Maximum P = 18 at (6, 0).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The feasible region of a linear programme is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Any point on the graph",
+            "whyWrong": "Only points meeting all constraints are feasible."
+          },
+          {
+            "id": "b",
+            "label": "All points satisfying every constraint"
+          },
+          {
+            "id": "c",
+            "label": "Only the origin",
+            "whyWrong": "The region is usually larger than one point."
+          }
+        ],
+        "hint": "Where all constraints hold.",
+        "steps": [
+          "All points satisfying every constraint."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: the optimum of a linear objective is found at a corner of the feasible region.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Vertices.",
+        "steps": [
+          "The optimum lies at a vertex of the region."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Find P = 2x + 3y at the point (3, 4).",
+        "answer": "18",
+        "hint": "Substitute x and y.",
+        "steps": [
+          "P = 2(3) + 3(4) = 6 + 12 = 18."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find P = 5x + 4y at the corner (2, 3).",
+        "answer": "22",
+        "hint": "Substitute and add.",
+        "steps": [
+          "P = 5(2) + 4(3) = 10 + 12 = 22."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find P = x + y at the corner (5, 3).",
+        "answer": "8",
+        "hint": "Add the coordinates.",
+        "steps": [
+          "P = 5 + 3 = 8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Corners give P values 10, 16 and 18. For a maximum, the chosen corner is the one with P equal to:",
+        "answer": "c",
+        "choices": [
+          {
+            "id": "a",
+            "label": "10",
+            "whyWrong": "That is the smallest value."
+          },
+          {
+            "id": "b",
+            "label": "16",
+            "whyWrong": "18 is larger."
+          },
+          {
+            "id": "c",
+            "label": "18"
+          }
+        ],
+        "hint": "Largest for a maximum.",
+        "steps": [
+          "The maximum takes the largest value, 18."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Testing random points inside the region to find the maximum.",
+      "why": "The optimum of a linear objective is always at a CORNER, so only the corner points need to be checked.",
+      "right": "Evaluate the objective at each corner and pick the best."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Decision variables x, y describe what to produce.",
+        "Constraints are linear inequalities from limited resources.",
+        "The feasible region is where all constraints hold.",
+        "The optimum of a linear objective is at a corner (vertex).",
+        "Evaluate the objective at each corner and pick the best value."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Constraint",
+          "back": "A linear inequality from a limited resource"
+        },
+        {
+          "front": "Feasible region",
+          "back": "All points satisfying every constraint"
+        },
+        {
+          "front": "Objective function",
+          "back": "The quantity to maximise or minimise"
+        },
+        {
+          "front": "Where is the optimum?",
+          "back": "At a corner (vertex) of the feasible region"
+        },
+        {
+          "front": "Corner-point method",
+          "back": "Evaluate the objective at each corner, pick the best"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Find P = 3x + 2y at (2, 1).",
+          "answer": "8",
+          "hint": "Substitute.",
+          "steps": [
+            "3(2) + 2(1) = 6 + 2 = 8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find P = 4x + 5y at (3, 2).",
+          "answer": "22",
+          "hint": "Substitute and add.",
+          "steps": [
+            "4(3) + 5(2) = 12 + 10 = 22."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Corners (0, 4), (3, 2), (5, 0). Maximise P = 2x + 3y. Find the largest P.",
+          "answer": "12",
+          "hint": "Evaluate each corner.",
+          "steps": [
+            "(0,4): 12; (3,2): 12; (5,0): 10. Largest = 12."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A constraint like 2x + y ≤ 8 represents:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "The objective to maximise",
+              "whyWrong": "The objective is a separate expression."
+            },
+            {
+              "id": "b",
+              "label": "A limit on a resource"
+            },
+            {
+              "id": "c",
+              "label": "A corner point",
+              "whyWrong": "A corner is a single point, not an inequality."
+            }
+          ],
+          "hint": "A ≤ limit.",
+          "steps": [
+            "A limit on a resource."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find P = x + 4y at (6, 1).",
+          "answer": "10",
+          "hint": "Substitute.",
+          "steps": [
+            "6 + 4(1) = 6 + 4 = 10."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: x ≥ 0 and y ≥ 0 are non-negativity constraints.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "No negative quantities.",
+          "steps": [
+            "They keep the decision variables non-negative."
+          ]
+        }
+      ]
+    }
+  ]
+}

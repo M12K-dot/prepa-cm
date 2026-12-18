@@ -1,0 +1,325 @@
+{
+  "slug": "gce-tvee-math-polynomials-quadratics",
+  "locale": "en",
+  "topicCode": "TV.MATH.POLY",
+  "title": "Polynomials, the remainder theorem and quadratics",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Maths: polynomials",
+  "order": 4,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Evaluate a polynomial",
+    "Use the remainder theorem",
+    "Solve a quadratic by factorising"
+  ],
+  "competences": [
+    "Find the remainder when dividing by (x − a)",
+    "Find the roots of a quadratic"
+  ],
+  "prerequisites": [
+    "TV.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "TVEE.MATH.POLY"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "**Polynomials** such as x² + 2x + 3 appear throughout maths and physics. Two key skills: finding the **remainder** when one is divided by (x − a), and **solving quadratics** to find where a curve meets the x-axis."
+    },
+    {
+      "type": "explain",
+      "title": "Evaluating and the remainder theorem",
+      "md": "To **evaluate** a polynomial f(x) at x = a, substitute a for x.\n\nThe **remainder theorem**: when a polynomial f(x) is divided by (x − a), the remainder is **f(a)**. If f(a) = 0, then (x − a) is a **factor**.",
+      "simpler": "Plug the number in. To find the remainder after dividing by (x − a), just work out f(a)."
+    },
+    {
+      "type": "explain",
+      "title": "Solving quadratics by factorising",
+      "md": "A **quadratic** ax² + bx + c = 0 can often be solved by **factorising** into two brackets:\n\nx² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3.\n\nLook for two numbers that **multiply to c** and **add to b**. For x² − 5x + 6: the numbers −2 and −3 multiply to +6 and add to −5.",
+      "more": "For x² + bx + c with roots p and q: sum of roots = −b and product of roots = c."
+    },
+    {
+      "type": "formula",
+      "label": "Polynomials",
+      "expr": "remainder theorem: remainder of f(x) ÷ (x − a) = f(a) ;  roots of x² + bx + c: sum = −b, product = c"
+    },
+    {
+      "type": "example",
+      "title": "Remainder theorem",
+      "statement": "Find the remainder when f(x) = x² + 2x + 3 is divided by (x − 1).",
+      "steps": [
+        "remainder = f(1).",
+        "f(1) = 1² + 2(1) + 3 = 1 + 2 + 3 = 6."
+      ],
+      "result": "Remainder = 6."
+    },
+    {
+      "type": "example",
+      "title": "Solving a quadratic",
+      "statement": "Solve x² − 5x + 6 = 0.",
+      "steps": [
+        "Find two numbers multiplying to 6 and adding to −5: −2 and −3.",
+        "x² − 5x + 6 = (x − 2)(x − 3) = 0.",
+        "x = 2 or x = 3."
+      ],
+      "result": "x = 2 or x = 3.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The remainder when f(x) is divided by (x − a) is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "f(0)",
+            "whyWrong": "That is the value at x = 0, not at x = a."
+          },
+          {
+            "id": "b",
+            "label": "f(a)"
+          },
+          {
+            "id": "c",
+            "label": "a",
+            "whyWrong": "The remainder is f(a), not a itself."
+          }
+        ],
+        "hint": "Substitute x = a.",
+        "steps": [
+          "By the remainder theorem it is f(a)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: if f(a) = 0, then (x − a) is a factor of f(x).",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Zero remainder.",
+        "steps": [
+          "A zero remainder means (x − a) divides f(x) exactly."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "For f(x) = x² + x + 1, find f(2).",
+        "answer": "7",
+        "hint": "Substitute x = 2.",
+        "steps": [
+          "f(2) = 4 + 2 + 1 = 7."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Solve x² − 7x + 12 = 0 and give the smaller root.",
+        "answer": "3",
+        "hint": "Two numbers multiplying to 12, adding to −7.",
+        "steps": [
+          "(x − 3)(x − 4) = 0, so x = 3 or 4; smaller is 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the remainder when f(x) = x² − 4 is divided by (x − 3).",
+        "answer": "5",
+        "hint": "Work out f(3).",
+        "steps": [
+          "f(3) = 9 − 4 = 5."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For x² − 5x + 6 = 0, state the sum of the roots.",
+        "answer": "5",
+        "hint": "Sum of roots = −b.",
+        "steps": [
+          "Sum of roots = −b = −(−5) = 5 (roots 2 and 3 add to 5)."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Looking for numbers that add to c and multiply to b when factorising x² + bx + c.",
+      "why": "It is the reverse: the two numbers MULTIPLY to c and ADD to b.",
+      "right": "x² − 5x + 6: numbers −2, −3 multiply to 6, add to −5."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Evaluate f(x) at x = a by substitution.",
+        "Remainder theorem: remainder of f(x) ÷ (x − a) is f(a).",
+        "If f(a) = 0, (x − a) is a factor.",
+        "Solve a quadratic by factorising into two brackets.",
+        "For x² + bx + c: sum of roots = −b, product = c."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Remainder theorem",
+          "back": "remainder of f(x) ÷ (x − a) = f(a)"
+        },
+        {
+          "front": "Factor test",
+          "back": "f(a) = 0 ⇒ (x − a) is a factor"
+        },
+        {
+          "front": "Factorise x² − 5x + 6",
+          "back": "(x − 2)(x − 3)"
+        },
+        {
+          "front": "Sum of roots of x² + bx + c",
+          "back": "−b"
+        },
+        {
+          "front": "Product of roots of x² + bx + c",
+          "back": "c"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "For f(x) = x² + 3x, find f(2).",
+          "answer": "10",
+          "hint": "Substitute x = 2.",
+          "steps": [
+            "f(2) = 4 + 6 = 10."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the remainder when f(x) = x² + x − 1 is divided by (x − 2).",
+          "answer": "5",
+          "hint": "Work out f(2).",
+          "steps": [
+            "f(2) = 4 + 2 − 1 = 5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Solve x² − 6x + 8 = 0 and give the larger root.",
+          "answer": "4",
+          "hint": "Multiply to 8, add to −6.",
+          "steps": [
+            "(x − 2)(x − 4) = 0, roots 2 and 4; larger is 4."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "If f(a) = 0, then (x − a) is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "The remainder",
+              "whyWrong": "The remainder is f(a) = 0, not (x − a)."
+            },
+            {
+              "id": "b",
+              "label": "A factor of f(x)"
+            },
+            {
+              "id": "c",
+              "label": "The leading term",
+              "whyWrong": "It is a factor, not the leading term."
+            }
+          ],
+          "hint": "Zero remainder.",
+          "steps": [
+            "A factor of f(x)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "For x² − 7x + 12 = 0, state the product of the roots.",
+          "answer": "12",
+          "hint": "Product of roots = c.",
+          "steps": [
+            "Product of roots = c = 12 (roots 3 and 4)."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Solve x² − 9 = 0 and give the positive root.",
+          "answer": "3",
+          "hint": "Difference of squares.",
+          "steps": [
+            "x² = 9, so x = 3 or −3; positive is 3."
+          ]
+        }
+      ]
+    }
+  ]
+}

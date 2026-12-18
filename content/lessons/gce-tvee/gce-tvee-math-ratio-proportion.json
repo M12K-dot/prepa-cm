@@ -1,0 +1,350 @@
+{
+  "slug": "gce-tvee-math-ratio-proportion",
+  "locale": "en",
+  "topicCode": "TV.MATH.RATIO",
+  "title": "Ratio, proportional sharing and scales",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5",
+    "GCE_O"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Maths: ratio",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Simplify a ratio",
+    "Share an amount in a given ratio",
+    "Use map/plan scales"
+  ],
+  "competences": [
+    "Divide a quantity in a ratio",
+    "Convert map distance to real distance using a scale"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.MATH.RATIO"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Two partners share profit 2 : 3, a recipe mixes cement and sand 1 : 4, and a map says 1 : 1000. All use **ratio** — a way to compare quantities and share things fairly."
+    },
+    {
+      "type": "explain",
+      "title": "Simplifying and sharing",
+      "md": "A **ratio** compares quantities. Simplify by dividing both parts by a common factor: 12 : 18 = 2 : 3.\n\nTo **share an amount in a ratio** a : b:\n1. add the parts: total parts = a + b;\n2. value of one part = amount / total parts;\n3. each share = its number of parts × value of one part.",
+      "simpler": "Count the parts, split the money into that many equal parts, give each their number of parts."
+    },
+    {
+      "type": "explain",
+      "title": "Scales",
+      "md": "A **scale** 1 : n means 1 unit on the map represents n units in reality.\n\nreal distance = map distance × n.\n\nFor example, with scale 1 : 1000, 5 cm on the map is 5 × 1000 = 5000 cm = 50 m in reality.",
+      "more": "Keep the units consistent, then convert at the end (100 cm = 1 m)."
+    },
+    {
+      "type": "formula",
+      "label": "Ratio and scale",
+      "expr": "one part = amount / (sum of parts) ;  share = parts × one part ;  real = map × scale factor"
+    },
+    {
+      "type": "example",
+      "title": "Sharing in a ratio",
+      "statement": "Share 60 000 FCFA between A and B in the ratio 2 : 3.",
+      "steps": [
+        "total parts = 2 + 3 = 5.",
+        "one part = 60 000 / 5 = 12 000 FCFA.",
+        "A = 2 × 12 000 = 24 000 FCFA; B = 3 × 12 000 = 36 000 FCFA."
+      ],
+      "result": "A 24 000 FCFA; B 36 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Using a scale",
+      "statement": "A map has scale 1 : 1000. A road is 5 cm on the map. Find the real length in metres.",
+      "steps": [
+        "real = 5 × 1000 = 5000 cm.",
+        "5000 cm ÷ 100 = 50 m."
+      ],
+      "result": "50 m.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The ratio 12 : 18 simplifies to:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "6 : 9",
+            "whyWrong": "Can still be divided by 3."
+          },
+          {
+            "id": "b",
+            "label": "2 : 3"
+          },
+          {
+            "id": "c",
+            "label": "3 : 2",
+            "whyWrong": "The order is reversed."
+          }
+        ],
+        "hint": "Divide both by the highest common factor.",
+        "steps": [
+          "Divide both by 6: 2 : 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a scale of 1 : 1000 means 1 cm on the map is 1000 cm in reality.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Map unit to real unit.",
+        "steps": [
+          "1 : n means one map unit equals n real units."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Share 100 000 FCFA between A and B in the ratio 1 : 4. Find A's (smaller) share, in FCFA.",
+        "answer": "20000",
+        "hint": "Total parts 5.",
+        "steps": [
+          "5 parts; one part = 20 000; A = 1 × 20 000 = 20 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A total of 50 is shared in the ratio 3 : 2. Find the larger share.",
+        "answer": "30",
+        "hint": "Total parts 5.",
+        "steps": [
+          "5 parts; one part = 10; larger = 3 × 10 = 30."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A map has scale 1 : 1000. A path is 5 cm on the map. Find the real length in metres.",
+        "answer": "50",
+        "hint": "Multiply, then convert cm to m.",
+        "steps": [
+          "5 × 1000 = 5000 cm = 50 m."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The ratio 20 : 30 : 50 simplifies to:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "4 : 6 : 10",
+            "whyWrong": "Can still be divided by 2."
+          },
+          {
+            "id": "b",
+            "label": "2 : 3 : 5"
+          },
+          {
+            "id": "c",
+            "label": "1 : 2 : 3",
+            "whyWrong": "These are not in the same proportion."
+          }
+        ],
+        "hint": "Divide each by 10.",
+        "steps": [
+          "Divide each by 10: 2 : 3 : 5."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dividing the amount by one side of the ratio instead of the total parts.",
+      "why": "The amount is split into (a + b) equal parts, not a or b parts; divide by the SUM of the parts.",
+      "right": "one part = amount / (a + b)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Simplify a ratio by dividing all parts by a common factor.",
+        "To share in a : b, split into (a + b) equal parts.",
+        "one part = amount / total parts; each share = parts × one part.",
+        "Scale 1 : n: real distance = map distance × n.",
+        "Keep units consistent, convert at the end."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Simplify 12 : 18",
+          "back": "2 : 3"
+        },
+        {
+          "front": "One part when sharing a : b",
+          "back": "amount / (a + b)"
+        },
+        {
+          "front": "Each share",
+          "back": "its parts × value of one part"
+        },
+        {
+          "front": "Scale 1 : n",
+          "back": "real = map × n"
+        },
+        {
+          "front": "cm to m",
+          "back": "divide by 100"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Share 80 000 FCFA in the ratio 3 : 1. Find the larger share, in FCFA.",
+          "answer": "60000",
+          "hint": "Total parts 4.",
+          "steps": [
+            "4 parts; one part = 20 000; larger = 3 × 20 000 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The ratio 15 : 25 simplifies to:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "5 : 3",
+              "whyWrong": "Order reversed."
+            },
+            {
+              "id": "b",
+              "label": "3 : 5"
+            },
+            {
+              "id": "c",
+              "label": "15 : 25",
+              "whyWrong": "Not simplified."
+            }
+          ],
+          "hint": "Divide both by 5.",
+          "steps": [
+            "Divide both by 5: 3 : 5."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "A total of 90 is shared in the ratio 4 : 5. Find the smaller share.",
+          "answer": "40",
+          "hint": "Total parts 9.",
+          "steps": [
+            "9 parts; one part = 10; smaller = 4 × 10 = 40."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Scale 1 : 2000. A fence is 3 cm on the plan. Real length in metres?",
+          "answer": "60",
+          "hint": "Multiply, then cm → m.",
+          "steps": [
+            "3 × 2000 = 6000 cm = 60 m."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Share 120 000 FCFA in the ratio 2 : 3 : 5. Find the largest share, in FCFA.",
+          "answer": "60000",
+          "hint": "Total parts 10.",
+          "steps": [
+            "10 parts; one part = 12 000; largest = 5 × 12 000 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: to share an amount in a ratio, divide by the sum of the parts.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Sum of the parts.",
+          "steps": [
+            "one part = amount / total parts."
+          ]
+        }
+      ]
+    }
+  ]
+}

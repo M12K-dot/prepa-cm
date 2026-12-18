@@ -1,0 +1,330 @@
+{
+  "slug": "gce-tvee-math-trigonometry-pythagoras",
+  "locale": "en",
+  "topicCode": "TV.MATH.TRIG",
+  "title": "Trigonometry and Pythagoras",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Maths: trigonometry",
+  "order": 6,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Use Pythagoras' theorem in a right-angled triangle",
+    "Define sine, cosine and tangent",
+    "Find a ratio or side in a right-angled triangle"
+  ],
+  "competences": [
+    "Find the hypotenuse with Pythagoras",
+    "Compute sin, cos or tan of an angle"
+  ],
+  "prerequisites": [
+    "TV.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "TVEE.MATH.TRIG"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A ladder against a wall, the slope of a roof, the height of a mast — all are found with **Pythagoras' theorem** and **trigonometry** in right-angled triangles."
+    },
+    {
+      "type": "explain",
+      "title": "Pythagoras' theorem",
+      "md": "In a **right-angled triangle**, the side opposite the right angle is the **hypotenuse** (the longest side). Pythagoras' theorem:\n\nhypotenuse² = (side₁)² + (side₂)²\n\nSo c² = a² + b². The classic example is the 3–4–5 triangle: 3² + 4² = 9 + 16 = 25 = 5².",
+      "simpler": "Square the two short sides, add them, take the square root: that is the long side."
+    },
+    {
+      "type": "explain",
+      "title": "Sine, cosine, tangent",
+      "md": "For an angle in a right-angled triangle, label the sides **opposite**, **adjacent** and **hypotenuse**. Then (remember **SOH-CAH-TOA**):\n\n- sin θ = opposite / hypotenuse;\n- cos θ = adjacent / hypotenuse;\n- tan θ = opposite / adjacent.",
+      "more": "These ratios let you find an unknown side or angle when you know one side and one angle (or two sides)."
+    },
+    {
+      "type": "formula",
+      "label": "Right-angled triangle",
+      "expr": "c² = a² + b² ;  sin = opp/hyp ;  cos = adj/hyp ;  tan = opp/adj"
+    },
+    {
+      "type": "example",
+      "title": "Pythagoras",
+      "statement": "A right-angled triangle has short sides 3 and 4. Find the hypotenuse.",
+      "steps": [
+        "c² = 3² + 4² = 9 + 16 = 25.",
+        "c = √25 = 5."
+      ],
+      "result": "Hypotenuse = 5."
+    },
+    {
+      "type": "example",
+      "title": "A trig ratio",
+      "statement": "In a right-angled triangle, the side opposite an angle is 3 and the hypotenuse is 5. Find sin θ.",
+      "steps": [
+        "sin θ = opposite / hypotenuse.",
+        "= 3 / 5 = 0.6."
+      ],
+      "result": "sin θ = 0.6.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The hypotenuse of a right-angled triangle is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The shortest side",
+            "whyWrong": "The hypotenuse is the longest side."
+          },
+          {
+            "id": "b",
+            "label": "The side opposite the right angle"
+          },
+          {
+            "id": "c",
+            "label": "Any of the three sides",
+            "whyWrong": "It is specifically opposite the right angle."
+          }
+        ],
+        "hint": "Opposite the right angle.",
+        "steps": [
+          "It is the side opposite the right angle, the longest side."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "sin θ is defined as:",
+        "answer": "a",
+        "choices": [
+          {
+            "id": "a",
+            "label": "opposite / hypotenuse"
+          },
+          {
+            "id": "b",
+            "label": "adjacent / hypotenuse",
+            "whyWrong": "That is cos θ."
+          },
+          {
+            "id": "c",
+            "label": "opposite / adjacent",
+            "whyWrong": "That is tan θ."
+          }
+        ],
+        "hint": "SOH.",
+        "steps": [
+          "sin = opposite / hypotenuse (SOH)."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A right-angled triangle has short sides 6 and 8. Find the hypotenuse.",
+        "answer": "10",
+        "hint": "Square, add, square root.",
+        "steps": [
+          "c² = 36 + 64 = 100; c = 10."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Adjacent side 4, hypotenuse 5. Find cos θ.",
+        "answer": "0.8",
+        "hint": "cos = adjacent / hypotenuse.",
+        "steps": [
+          "cos θ = 4 / 5 = 0.8."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Opposite 6, adjacent 8. Find tan θ.",
+        "answer": "0.75",
+        "hint": "tan = opposite / adjacent.",
+        "steps": [
+          "tan θ = 6 / 8 = 0.75."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A right-angled triangle has short sides 5 and 12. Find the hypotenuse.",
+        "answer": "13",
+        "hint": "Square, add, square root.",
+        "steps": [
+          "c² = 25 + 144 = 169; c = 13."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Applying c² = a² + b² where c is a short side, not the hypotenuse.",
+      "why": "Pythagoras' theorem puts the HYPOTENUSE (the longest side, opposite the right angle) on its own; the two short sides are squared and added.",
+      "right": "hypotenuse² = (short side)² + (short side)²."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Right-angled triangle: hypotenuse is opposite the right angle (longest side).",
+        "Pythagoras: c² = a² + b².",
+        "sin θ = opp/hyp; cos θ = adj/hyp; tan θ = opp/adj (SOH-CAH-TOA).",
+        "3–4–5 and 5–12–13 are common right-triangle triples.",
+        "Use the ratios to find an unknown side or angle."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Hypotenuse",
+          "back": "Longest side, opposite the right angle"
+        },
+        {
+          "front": "Pythagoras",
+          "back": "c² = a² + b²"
+        },
+        {
+          "front": "sin θ",
+          "back": "opposite / hypotenuse"
+        },
+        {
+          "front": "cos θ",
+          "back": "adjacent / hypotenuse"
+        },
+        {
+          "front": "tan θ",
+          "back": "opposite / adjacent"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Short sides 9 and 12. Find the hypotenuse.",
+          "answer": "15",
+          "hint": "Square, add, square root.",
+          "steps": [
+            "c² = 81 + 144 = 225; c = 15."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Opposite 4, hypotenuse 5. Find sin θ.",
+          "answer": "0.8",
+          "hint": "sin = opp/hyp.",
+          "steps": [
+            "4 / 5 = 0.8."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Adjacent 3, hypotenuse 5. Find cos θ.",
+          "answer": "0.6",
+          "hint": "cos = adj/hyp.",
+          "steps": [
+            "3 / 5 = 0.6."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "tan θ equals:",
+          "answer": "c",
+          "choices": [
+            {
+              "id": "a",
+              "label": "opposite / hypotenuse",
+              "whyWrong": "That is sin θ."
+            },
+            {
+              "id": "b",
+              "label": "adjacent / hypotenuse",
+              "whyWrong": "That is cos θ."
+            },
+            {
+              "id": "c",
+              "label": "opposite / adjacent"
+            }
+          ],
+          "hint": "TOA.",
+          "steps": [
+            "tan = opposite / adjacent (TOA)."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "Short sides 8 and 15. Find the hypotenuse.",
+          "answer": "17",
+          "hint": "Square, add, square root.",
+          "steps": [
+            "c² = 64 + 225 = 289; c = 17."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Opposite 3, adjacent 4. Find tan θ.",
+          "answer": "0.75",
+          "hint": "tan = opp/adj.",
+          "steps": [
+            "3 / 4 = 0.75."
+          ]
+        }
+      ]
+    }
+  ]
+}

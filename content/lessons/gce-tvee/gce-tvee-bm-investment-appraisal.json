@@ -1,0 +1,336 @@
+{
+  "slug": "gce-tvee-bm-investment-appraisal",
+  "locale": "en",
+  "topicCode": "TV.BM.INVESTMENT",
+  "title": "Investment appraisal: payback and NPV",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "GCE Technical A Level (Business Maths)",
+  "series": [],
+  "chapter": "Business maths: investment",
+  "order": 3,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Compute the payback period of a project",
+    "Compute the net present value (NPV)",
+    "Decide whether to accept a project"
+  ],
+  "competences": [
+    "Find how long a project takes to pay back",
+    "Accept or reject a project using its NPV"
+  ],
+  "prerequisites": [
+    "TV.BM.INTEREST"
+  ],
+  "syllabusRefs": [
+    "TVEE.BM.INVESTMENT"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Before buying a machine, a business asks: how long before it pays for itself, and is it worth more than it costs once future cash is discounted? **Payback** and **net present value (NPV)** are two ways to appraise an investment."
+    },
+    {
+      "type": "explain",
+      "title": "Payback period",
+      "md": "The **payback period** is the time for the project's cash inflows to recover the **initial outlay**.\n\nWith equal annual inflows:\n\npayback = initial outlay / annual inflow.\n\nA shorter payback is usually preferred, but payback ignores cash that arrives after the payback point and ignores the time value of money.",
+      "simpler": "Payback = how long until the money you put in comes back."
+    },
+    {
+      "type": "explain",
+      "title": "Net present value (NPV)",
+      "md": "**NPV** discounts each future inflow to its **present value** (using PV = inflow / (1 + r)^n), adds them up, and subtracts the initial outlay:\n\nNPV = (sum of present values of inflows) − initial outlay.\n\n- NPV **positive** → accept (the project adds value);\n- NPV **negative** → reject.",
+      "more": "Unlike payback, NPV uses the time value of money and counts all the project's cash flows."
+    },
+    {
+      "type": "formula",
+      "label": "Appraisal",
+      "expr": "payback = outlay / annual inflow ;  NPV = sum of (inflow / (1+r)^n) - outlay ;  accept if NPV > 0"
+    },
+    {
+      "type": "example",
+      "title": "Payback period",
+      "statement": "A machine costs 100 000 FCFA and brings in 40 000 FCFA per year. Find the payback period.",
+      "steps": [
+        "payback = outlay / annual inflow = 100 000 / 40 000.",
+        "= 2.5 years."
+      ],
+      "result": "Payback = 2.5 years."
+    },
+    {
+      "type": "example",
+      "title": "NPV",
+      "statement": "A project costs 100 000 FCFA. It returns 66 000 FCFA in year 1 and 72 600 FCFA in year 2. At 10% per year, find the NPV.",
+      "steps": [
+        "PV year 1 = 66 000 / 1.10 = 60 000 FCFA.",
+        "PV year 2 = 72 600 / (1.10)^2 = 72 600 / 1.21 = 60 000 FCFA.",
+        "sum of PVs = 120 000 FCFA.",
+        "NPV = 120 000 − 100 000 = 20 000 FCFA (positive → accept)."
+      ],
+      "result": "NPV = +20 000 FCFA; accept.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "The payback period measures:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Total lifetime profit",
+            "whyWrong": "Payback is about recovering the outlay, not total profit."
+          },
+          {
+            "id": "b",
+            "label": "Time to recover the initial outlay"
+          },
+          {
+            "id": "c",
+            "label": "The discount rate",
+            "whyWrong": "The rate is an input, not what payback measures."
+          }
+        ],
+        "hint": "How long to get the money back.",
+        "steps": [
+          "Time to recover the initial outlay."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: a positive NPV means the project should be accepted.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Positive = good.",
+        "steps": [
+          "Positive NPV adds value, so accept."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A project costs 150 000 FCFA with inflows of 50 000 FCFA per year. Find the payback, in years.",
+        "answer": "3",
+        "hint": "outlay / annual inflow.",
+        "steps": [
+          "150 000 / 50 000 = 3 years."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "An inflow of 55 000 FCFA arrives in 1 year. At 10%, find its present value, in FCFA.",
+        "answer": "50000",
+        "hint": "Divide by 1.10.",
+        "steps": [
+          "55 000 / 1.10 = 50 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A project costs 120 000 FCFA with inflows of 30 000 FCFA per year. Find the payback, in years.",
+        "answer": "4",
+        "hint": "outlay / annual inflow.",
+        "steps": [
+          "120 000 / 30 000 = 4 years."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Present values of inflows total 120 000 FCFA; the outlay is 100 000 FCFA. Find the NPV, in FCFA.",
+        "answer": "20000",
+        "hint": "PV of inflows − outlay.",
+        "steps": [
+          "NPV = 120 000 − 100 000 = 20 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Adding future inflows without discounting when finding NPV.",
+      "why": "NPV uses the time value of money: each future inflow must be discounted to its present value before adding.",
+      "right": "Discount each inflow (÷ (1 + r)^n), then subtract the outlay."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Payback = initial outlay / annual inflow (with equal inflows).",
+        "Payback ignores later cash and the time value of money.",
+        "NPV = sum of present values of inflows − initial outlay.",
+        "Discount each inflow with PV = inflow / (1 + r)^n.",
+        "Accept if NPV > 0; reject if NPV < 0."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Payback period",
+          "back": "initial outlay / annual inflow"
+        },
+        {
+          "front": "Payback weakness",
+          "back": "Ignores later cash and the time value of money"
+        },
+        {
+          "front": "NPV",
+          "back": "sum of PV of inflows − initial outlay"
+        },
+        {
+          "front": "NPV decision rule",
+          "back": "Accept if NPV > 0"
+        },
+        {
+          "front": "PV of a future inflow",
+          "back": "inflow / (1 + r)^n"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A project costs 200 000 FCFA; inflows 50 000 FCFA per year. Payback, in years?",
+          "answer": "4",
+          "hint": "outlay / inflow.",
+          "steps": [
+            "200 000 / 50 000 = 4 years."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "An inflow of 72 600 FCFA in 2 years at 10%. Present value, in FCFA?",
+          "answer": "60000",
+          "hint": "Divide by 1.21.",
+          "steps": [
+            "72 600 / 1.21 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "PV of inflows 150 000 FCFA; outlay 120 000 FCFA. NPV, in FCFA?",
+          "answer": "30000",
+          "hint": "PV − outlay.",
+          "steps": [
+            "150 000 − 120 000 = 30 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "An NPV of −10 000 FCFA means the project should be:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Accepted",
+              "whyWrong": "Negative NPV destroys value."
+            },
+            {
+              "id": "b",
+              "label": "Rejected"
+            },
+            {
+              "id": "c",
+              "label": "Repeated",
+              "whyWrong": "A loss-making project should not be taken."
+            }
+          ],
+          "hint": "Negative = bad.",
+          "steps": [
+            "Negative NPV → reject."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A machine costs 90 000 FCFA; inflows 30 000 FCFA per year. Payback, in years?",
+          "answer": "3",
+          "hint": "outlay / inflow.",
+          "steps": [
+            "90 000 / 30 000 = 3 years."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: NPV counts the time value of money, but payback does not.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Which one discounts?",
+          "steps": [
+            "NPV discounts cash flows; simple payback does not."
+          ]
+        }
+      ]
+    }
+  ]
+}

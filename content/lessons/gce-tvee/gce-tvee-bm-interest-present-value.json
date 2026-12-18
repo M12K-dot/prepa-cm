@@ -1,0 +1,322 @@
+{
+  "slug": "gce-tvee-bm-interest-present-value",
+  "locale": "en",
+  "topicCode": "TV.BM.INTEREST",
+  "title": "Simple and compound interest; present value",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "GCE Technical A Level (Business Maths)",
+  "series": [],
+  "chapter": "Business maths: interest",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Compute simple interest",
+    "Compute compound interest and the final amount",
+    "Find the present value of a future sum"
+  ],
+  "competences": [
+    "Choose between simple and compound interest",
+    "Discount a future amount to its present value"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.BM.INTEREST"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "A saver in Douala wants to know how much 100 000 FCFA will grow to, and a borrower wants to know the true cost of a loan. **Interest** answers both. It may be **simple** (on the original sum only) or **compound** (on the sum plus past interest), and **present value** works the other way — what a future amount is worth today."
+    },
+    {
+      "type": "explain",
+      "title": "Simple interest",
+      "md": "**Simple interest** is paid only on the original sum (the **principal** P), at a rate r per year, for t years:\n\nI = P × r × t\n\nThe final **amount** = P + I. The rate r is written as a decimal (10% = 0.10).",
+      "simpler": "Simple interest: same interest each year, only on the money you first put in."
+    },
+    {
+      "type": "explain",
+      "title": "Compound interest and present value",
+      "md": "**Compound interest** is added to the principal each period, so later interest is earned on earlier interest. After n periods at rate r:\n\namount = P × (1 + r)^n, and compound interest = amount − P.\n\n**Present value (PV)** reverses this — the value today of a sum due in the future:\n\nPV = future amount / (1 + r)^n.",
+      "more": "Discounting (present value) lets you compare sums of money that fall due at different times."
+    },
+    {
+      "type": "formula",
+      "label": "Interest and present value",
+      "expr": "simple: I = P × r × t ;  compound: amount = P × (1 + r)^n ;  present value = amount / (1 + r)^n"
+    },
+    {
+      "type": "example",
+      "title": "Simple interest",
+      "statement": "Principal 100 000 FCFA at 10% per year for 3 years (simple interest). Find the interest and the final amount.",
+      "steps": [
+        "I = P × r × t = 100 000 × 0.10 × 3 = 30 000 FCFA.",
+        "amount = 100 000 + 30 000 = 130 000 FCFA."
+      ],
+      "result": "Interest 30 000 FCFA; amount 130 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Compound interest",
+      "statement": "Principal 100 000 FCFA at 10% per year, compounded for 2 years. Find the amount and the compound interest.",
+      "steps": [
+        "amount = 100 000 × (1.10)^2 = 100 000 × 1.21 = 121 000 FCFA.",
+        "compound interest = 121 000 − 100 000 = 21 000 FCFA."
+      ],
+      "result": "Amount 121 000 FCFA; interest 21 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Simple interest is charged on:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The principal plus past interest",
+            "whyWrong": "That is compound interest."
+          },
+          {
+            "id": "b",
+            "label": "The original principal only"
+          },
+          {
+            "id": "c",
+            "label": "The present value",
+            "whyWrong": "Present value is a discounted future sum."
+          }
+        ],
+        "hint": "Original sum only.",
+        "steps": [
+          "Simple interest is on the original principal only."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: compound interest earns interest on previously earned interest.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Interest on interest.",
+        "steps": [
+          "Interest is added to the principal and then earns more interest."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "Simple interest on 200 000 FCFA at 5% per year for 4 years. Find the interest, in FCFA.",
+        "answer": "40000",
+        "hint": "P × r × t.",
+        "steps": [
+          "I = 200 000 × 0.05 × 4 = 40 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Compound amount of 100 000 FCFA at 20% per year for 2 years. Find the amount, in FCFA.",
+        "answer": "144000",
+        "hint": "P × (1.20)^2.",
+        "steps": [
+          "100 000 × (1.20)^2 = 100 000 × 1.44 = 144 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Compound amount of 50 000 FCFA at 10% per year for 2 years. Find the amount, in FCFA.",
+        "answer": "60500",
+        "hint": "× 1.21.",
+        "steps": [
+          "50 000 × 1.21 = 60 500 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "A sum of 121 000 FCFA is due in 2 years. At 10% per year, find its present value, in FCFA.",
+        "answer": "100000",
+        "hint": "Divide by 1.21.",
+        "steps": [
+          "PV = 121 000 / (1.10)^2 = 121 000 / 1.21 = 100 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using simple interest where the question says 'compounded'.",
+      "why": "Compound interest grows the amount by (1 + r) each period, giving more than simple interest over several years.",
+      "right": "Compounded: amount = P × (1 + r)^n, not P + P×r×t."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Write the rate as a decimal (10% = 0.10).",
+        "Simple interest: I = P × r × t; amount = P + I.",
+        "Compound: amount = P × (1 + r)^n; interest = amount − P.",
+        "Present value = future amount / (1 + r)^n.",
+        "Compound interest exceeds simple interest over more than one period."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Simple interest",
+          "back": "I = P × r × t"
+        },
+        {
+          "front": "Compound amount",
+          "back": "P × (1 + r)^n"
+        },
+        {
+          "front": "Compound interest",
+          "back": "amount − principal"
+        },
+        {
+          "front": "Present value",
+          "back": "future amount / (1 + r)^n"
+        },
+        {
+          "front": "10% as a decimal",
+          "back": "0.10"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "Simple interest on 300 000 FCFA at 10% for 2 years. Interest, in FCFA?",
+          "answer": "60000",
+          "hint": "P × r × t.",
+          "steps": [
+            "300 000 × 0.10 × 2 = 60 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Compound amount of 100 000 FCFA at 10% for 3 years. Amount, in FCFA?",
+          "answer": "133100",
+          "hint": "× 1.331.",
+          "steps": [
+            "100 000 × (1.10)^3 = 100 000 × 1.331 = 133 100 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Compound interest on 100 000 FCFA at 10% for 2 years. Interest, in FCFA?",
+          "answer": "21000",
+          "hint": "amount − principal.",
+          "steps": [
+            "amount 121 000 − 100 000 = 21 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A sum of 144 000 FCFA is due in 2 years at 20% per year. Present value, in FCFA?",
+          "answer": "100000",
+          "hint": "Divide by 1.44.",
+          "steps": [
+            "144 000 / 1.44 = 100 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Finding the value today of a future sum is called:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Compounding",
+              "whyWrong": "Compounding grows a sum forward in time."
+            },
+            {
+              "id": "b",
+              "label": "Discounting (present value)"
+            },
+            {
+              "id": "c",
+              "label": "Simple interest",
+              "whyWrong": "That is interest on the principal only."
+            }
+          ],
+          "hint": "Value today.",
+          "steps": [
+            "Discounting to present value."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Simple interest on 500 000 FCFA at 8% for 1 year. Interest, in FCFA?",
+          "answer": "40000",
+          "hint": "P × r × t.",
+          "steps": [
+            "500 000 × 0.08 × 1 = 40 000 FCFA."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "slug": "gce-tvee-math-sequences-statistics",
+  "locale": "en",
+  "topicCode": "TV.MATH.SEQ_STATS",
+  "title": "Geometric sequences and statistics",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5",
+    "GCE_O"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Maths: sequences and statistics",
+  "order": 7,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Find a term of a geometric sequence",
+    "Compute the mean of a data set",
+    "Find the median and mode"
+  ],
+  "competences": [
+    "Use the nth-term rule of a geometric sequence",
+    "Compute mean, median and mode"
+  ],
+  "prerequisites": [
+    "TV.MATH.NUMBERS"
+  ],
+  "syllabusRefs": [
+    "TVEE.MATH.SEQ_STATS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Money that grows by the same factor each year forms a **geometric sequence**; and a set of exam marks is summed up by its **mean, median and mode**. Both appear in technical and business maths."
+    },
+    {
+      "type": "explain",
+      "title": "Geometric sequences",
+      "md": "A **geometric sequence** multiplies by a fixed **common ratio** r each step. With first term a:\n\nterms: a, ar, ar², ar³, …\n\nThe nth term = a × r^(n−1).\n\nExample: a = 2, r = 3 gives 2, 6, 18, 54, … The 4th term is 2 × 3³ = 54.",
+      "simpler": "Each term is the one before times r. The nth term is a × r to the power (n − 1)."
+    },
+    {
+      "type": "explain",
+      "title": "Mean, median and mode",
+      "md": "For a set of values:\n- **mean** = sum of values / number of values;\n- **median** = the middle value when they are put in order;\n- **mode** = the value that appears most often.\n\nThese three **averages** summarise where the data centres.",
+      "more": "If there is an even number of values, the median is the mean of the two middle ones."
+    },
+    {
+      "type": "formula",
+      "label": "Sequences and averages",
+      "expr": "nth term = a × r^(n−1) ;  mean = sum / count ;  median = middle value (ordered)"
+    },
+    {
+      "type": "example",
+      "title": "nth term of a GP",
+      "statement": "A geometric sequence has first term 2 and common ratio 3. Find the 4th term.",
+      "steps": [
+        "nth term = a × r^(n−1).",
+        "4th term = 2 × 3^(4−1) = 2 × 3³ = 2 × 27 = 54."
+      ],
+      "result": "4th term = 54."
+    },
+    {
+      "type": "example",
+      "title": "Mean of a data set",
+      "statement": "Find the mean of 4, 6, 8, 10 and 12.",
+      "steps": [
+        "sum = 4 + 6 + 8 + 10 + 12 = 40.",
+        "count = 5.",
+        "mean = 40 / 5 = 8."
+      ],
+      "result": "Mean = 8.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "In a geometric sequence, each term is the previous one:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Plus a fixed number",
+            "whyWrong": "That is an arithmetic sequence."
+          },
+          {
+            "id": "b",
+            "label": "Times a fixed ratio"
+          },
+          {
+            "id": "c",
+            "label": "Squared",
+            "whyWrong": "Terms are multiplied by r, not squared."
+          }
+        ],
+        "hint": "Multiply by r.",
+        "steps": [
+          "Multiplied by the common ratio."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "MCQ",
+        "difficulty": 2,
+        "prompt": "The mode of a data set is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "The middle value",
+            "whyWrong": "That is the median."
+          },
+          {
+            "id": "b",
+            "label": "The most frequent value"
+          },
+          {
+            "id": "c",
+            "label": "The average",
+            "whyWrong": "That is the mean."
+          }
+        ],
+        "hint": "Most frequent.",
+        "steps": [
+          "The value that occurs most often."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A geometric sequence has a = 5 and r = 2. Find the 3rd term.",
+        "answer": "20",
+        "hint": "a × r^(n−1).",
+        "steps": [
+          "5 × 2^(3−1) = 5 × 4 = 20."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Find the mean of 2, 4 and 6.",
+        "answer": "4",
+        "hint": "sum / count.",
+        "steps": [
+          "sum = 12; count = 3; mean = 4."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "A geometric sequence has a = 3 and r = 2. Find the 4th term.",
+        "answer": "24",
+        "hint": "a × r^(n−1).",
+        "steps": [
+          "3 × 2^(4−1) = 3 × 8 = 24."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "Find the median of 3, 5, 7, 9, 11.",
+        "answer": "7",
+        "hint": "The middle value.",
+        "steps": [
+          "Ordered, the middle (3rd) value is 7."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Using r^n instead of r^(n−1) for the nth term of a geometric sequence.",
+      "why": "The first term uses r⁰ = 1, so the nth term uses the power (n − 1), not n.",
+      "right": "nth term = a × r^(n−1)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "A geometric sequence multiplies by a common ratio r each step.",
+        "nth term = a × r^(n−1).",
+        "mean = sum of values / number of values.",
+        "median = middle value when ordered; mode = most frequent value.",
+        "For an even count, the median is the mean of the two middle values."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Geometric sequence",
+          "back": "Each term × common ratio r"
+        },
+        {
+          "front": "nth term of a GP",
+          "back": "a × r^(n−1)"
+        },
+        {
+          "front": "Mean",
+          "back": "sum of values / number of values"
+        },
+        {
+          "front": "Median",
+          "back": "Middle value when ordered"
+        },
+        {
+          "front": "Mode",
+          "back": "Most frequent value"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A geometric sequence has a = 2 and r = 2. Find the 3rd term.",
+          "answer": "8",
+          "hint": "a × r^(n−1).",
+          "steps": [
+            "2 × 2^(3−1) = 2 × 4 = 8."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the mean of 5, 10 and 15.",
+          "answer": "10",
+          "hint": "sum / count.",
+          "steps": [
+            "sum = 30; count = 3; mean = 10."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the mode of 2, 3, 3, 5, 7.",
+          "answer": "3",
+          "hint": "Most frequent.",
+          "steps": [
+            "3 appears most often."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Find the median of 4, 8, 6 (order them first).",
+          "answer": "6",
+          "hint": "Order, then middle.",
+          "steps": [
+            "Ordered: 4, 6, 8; middle value 6."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "A geometric sequence has a = 1 and r = 3. Find the 5th term.",
+          "answer": "81",
+          "hint": "a × r^(n−1).",
+          "steps": [
+            "1 × 3^(5−1) = 3⁴ = 81."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "The mean is:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "The most frequent value",
+              "whyWrong": "That is the mode."
+            },
+            {
+              "id": "b",
+              "label": "Sum of values / number of values"
+            },
+            {
+              "id": "c",
+              "label": "The middle value",
+              "whyWrong": "That is the median."
+            }
+          ],
+          "hint": "Add and divide.",
+          "steps": [
+            "Sum of values divided by their count."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "slug": "gce-tvee-math-sets-venn",
+  "locale": "en",
+  "topicCode": "TV.MATH.SETS",
+  "title": "Sets and Venn diagrams",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "FORM_5"
+  ],
+  "level": "Form 5 / GCE O Level",
+  "series": [],
+  "chapter": "Maths: sets",
+  "order": 1,
+  "status": "TO_CHECK",
+  "durationMin": 50,
+  "objectives": [
+    "Use union, intersection and complement",
+    "Read and draw a two-set Venn diagram",
+    "Apply n(A∪B) = n(A) + n(B) − n(A∩B)"
+  ],
+  "competences": [
+    "Count elements in a union of two sets",
+    "Find how many are in only one set"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": [
+    "TVEE.MATH.SETS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "In a class, some students take Accounting, some take Commerce, and some take both. **Sets** and **Venn diagrams** organise such groups and let us count them without double-counting the overlap."
+    },
+    {
+      "type": "explain",
+      "title": "Union, intersection, complement",
+      "md": "- **Union** A ∪ B: elements in A **or** B (or both).\n- **Intersection** A ∩ B: elements in **both** A and B.\n- **Complement** A′: elements **not** in A (within the universal set).\n\nA **Venn diagram** draws each set as a circle; the overlap is the intersection.",
+      "simpler": "Union = everything in either circle. Intersection = the overlap. Complement = everything outside the circle."
+    },
+    {
+      "type": "explain",
+      "title": "Counting a union",
+      "md": "To count the union of two sets without double-counting the overlap:\n\nn(A ∪ B) = n(A) + n(B) − n(A ∩ B).\n\nThe overlap n(A ∩ B) is subtracted once because it was counted in both n(A) and n(B).\n\nElements in **only** A = n(A) − n(A ∩ B).",
+      "more": "If A and B are disjoint (no overlap), n(A ∩ B) = 0 and n(A ∪ B) = n(A) + n(B)."
+    },
+    {
+      "type": "formula",
+      "label": "Counting",
+      "expr": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B) ;  only A = n(A) - n(A ∩ B)"
+    },
+    {
+      "type": "example",
+      "title": "Counting a union",
+      "statement": "n(A) = 20, n(B) = 15, n(A ∩ B) = 5. Find n(A ∪ B).",
+      "steps": [
+        "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        "= 20 + 15 − 5 = 30."
+      ],
+      "result": "n(A ∪ B) = 30."
+    },
+    {
+      "type": "example",
+      "title": "Only in one set",
+      "statement": "With n(A) = 20 and n(A ∩ B) = 5, find how many are in only A.",
+      "steps": [
+        "only A = n(A) − n(A ∩ B).",
+        "= 20 − 5 = 15."
+      ],
+      "result": "15 are in only A.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "A ∩ B is the set of elements:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "In A or B",
+            "whyWrong": "That is the union."
+          },
+          {
+            "id": "b",
+            "label": "In both A and B"
+          },
+          {
+            "id": "c",
+            "label": "In neither",
+            "whyWrong": "That is outside both sets."
+          }
+        ],
+        "hint": "The overlap.",
+        "steps": [
+          "Intersection = elements in both sets."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: if A and B have no overlap, n(A ∪ B) = n(A) + n(B).",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "Overlap is zero.",
+        "steps": [
+          "With no intersection to subtract, the union is just the sum."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "n(A) = 12, n(B) = 8, n(A ∩ B) = 3. Find n(A ∪ B).",
+        "answer": "17",
+        "hint": "Add, then subtract the overlap.",
+        "steps": [
+          "12 + 8 − 3 = 17."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "n(A) = 12, n(A ∩ B) = 3. Find how many are in only A.",
+        "answer": "9",
+        "hint": "n(A) − overlap.",
+        "steps": [
+          "12 − 3 = 9."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "n(A) = 10, n(B) = 7, n(A ∪ B) = 14. Find n(A ∩ B).",
+        "answer": "3",
+        "hint": "Rearrange the union formula.",
+        "steps": [
+          "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 10 + 7 − 14 = 3."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "The complement A′ contains elements that are:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "In A",
+            "whyWrong": "The complement is outside A."
+          },
+          {
+            "id": "b",
+            "label": "Not in A (within the universal set)"
+          },
+          {
+            "id": "c",
+            "label": "In A ∩ B",
+            "whyWrong": "That overlap is inside A."
+          }
+        ],
+        "hint": "Outside A.",
+        "steps": [
+          "A′ is everything not in A."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Computing n(A ∪ B) as n(A) + n(B), forgetting the overlap.",
+      "why": "Elements in both sets are counted twice in n(A) + n(B); subtract n(A ∩ B) once to correct this.",
+      "right": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Union A ∪ B: in A or B; intersection A ∩ B: in both; complement A′: not in A.",
+        "A Venn diagram draws sets as overlapping circles.",
+        "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        "Only in A = n(A) − n(A ∩ B).",
+        "Disjoint sets: n(A ∩ B) = 0."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Union A ∪ B",
+          "back": "Elements in A or B (or both)"
+        },
+        {
+          "front": "Intersection A ∩ B",
+          "back": "Elements in both A and B"
+        },
+        {
+          "front": "Complement A′",
+          "back": "Elements not in A"
+        },
+        {
+          "front": "n(A ∪ B)",
+          "back": "n(A) + n(B) − n(A ∩ B)"
+        },
+        {
+          "front": "Only in A",
+          "back": "n(A) − n(A ∩ B)"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "n(A) = 25, n(B) = 20, n(A ∩ B) = 10. Find n(A ∪ B).",
+          "answer": "35",
+          "hint": "Subtract the overlap.",
+          "steps": [
+            "25 + 20 − 10 = 35."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "n(A) = 25, n(A ∩ B) = 10. How many are in only A?",
+          "answer": "15",
+          "hint": "n(A) − overlap.",
+          "steps": [
+            "25 − 10 = 15."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A ∪ B is the set of elements:",
+          "answer": "a",
+          "choices": [
+            {
+              "id": "a",
+              "label": "In A or B (or both)"
+            },
+            {
+              "id": "b",
+              "label": "In both only",
+              "whyWrong": "That is the intersection."
+            },
+            {
+              "id": "c",
+              "label": "In neither",
+              "whyWrong": "That is outside both."
+            }
+          ],
+          "hint": "Either circle.",
+          "steps": [
+            "Union = in A or B or both."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "n(A) = 30, n(B) = 25, n(A ∪ B) = 40. Find n(A ∩ B).",
+          "answer": "15",
+          "hint": "Rearrange the formula.",
+          "steps": [
+            "30 + 25 − 40 = 15."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "True or false: the intersection is the overlap of the two circles in a Venn diagram.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Overlap.",
+          "steps": [
+            "The overlap region is A ∩ B."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "n(A) = 18, n(B) = 12, n(A ∩ B) = 0. Find n(A ∪ B).",
+          "answer": "30",
+          "hint": "No overlap.",
+          "steps": [
+            "Disjoint: 18 + 12 = 30."
+          ]
+        }
+      ]
+    }
+  ]
+}

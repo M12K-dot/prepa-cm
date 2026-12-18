@@ -1,0 +1,336 @@
+{
+  "slug": "gce-tvee-bm-loans-annuities",
+  "locale": "en",
+  "topicCode": "TV.BM.LOANS",
+  "title": "Loans, annuities and amortisation",
+  "subject": "MATH",
+  "exams": [
+    "GCE_TVEE",
+    "LOWER_6"
+  ],
+  "level": "GCE Technical A Level (Business Maths)",
+  "series": [],
+  "chapter": "Business maths: loans",
+  "order": 2,
+  "status": "TO_CHECK",
+  "durationMin": 55,
+  "objectives": [
+    "Explain an annuity and loan amortisation",
+    "Split an instalment into interest and principal",
+    "Track the outstanding balance of a loan"
+  ],
+  "competences": [
+    "Build a simple loan amortisation schedule",
+    "Find the interest and principal in an instalment"
+  ],
+  "prerequisites": [
+    "TV.BM.INTEREST"
+  ],
+  "syllabusRefs": [
+    "TVEE.BM.LOANS"
+  ],
+  "sources": [
+    "camgceb-tvee",
+    "minesec-technique"
+  ],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "When a trader borrows to buy a van, the loan is usually repaid by **equal instalments**. Each instalment pays the **interest** on what is still owed, plus a slice of the **principal**. This is **amortisation**."
+    },
+    {
+      "type": "explain",
+      "title": "Annuities and amortisation",
+      "md": "An **annuity** is a series of equal payments at regular intervals. A loan repaid by equal instalments is an annuity from the lender's point of view.\n\nIn **amortisation**, each instalment is split:\n- **interest** = rate × outstanding balance at the start of the period;\n- **principal repaid** = instalment − interest;\n- new balance = old balance − principal repaid.\n\nEarly instalments are mostly interest; later ones are mostly principal.",
+      "simpler": "Each payment first covers the interest owed, and what is left pays down the loan."
+    },
+    {
+      "type": "explain",
+      "title": "Bonds",
+      "md": "A **bond** is a loan to a company or government that pays regular **interest (coupon)** and repays the **face value** at the **redemption date**.\n\nThe borrower makes interest payments during the life of the bond and repays the principal at the end — unlike an amortised loan, where the principal is paid off gradually.",
+      "more": "Annuity, amortised loan and bond are different ways to structure the same idea: borrow now, pay over time."
+    },
+    {
+      "type": "formula",
+      "label": "Amortisation",
+      "expr": "interest = rate × balance ;  principal repaid = instalment - interest ;  new balance = balance - principal repaid"
+    },
+    {
+      "type": "example",
+      "title": "First instalment",
+      "statement": "A loan of 100 000 FCFA is at 10% per year. The first annual instalment is 30 000 FCFA. Find the interest, the principal repaid and the new balance.",
+      "steps": [
+        "interest = 10% × 100 000 = 10 000 FCFA.",
+        "principal repaid = 30 000 − 10 000 = 20 000 FCFA.",
+        "new balance = 100 000 − 20 000 = 80 000 FCFA."
+      ],
+      "result": "Interest 10 000; principal 20 000; balance 80 000 FCFA."
+    },
+    {
+      "type": "example",
+      "title": "Second instalment",
+      "statement": "Continuing (balance 80 000 FCFA, rate 10%, instalment 30 000 FCFA), find the interest, principal repaid and new balance for year 2.",
+      "steps": [
+        "interest = 10% × 80 000 = 8 000 FCFA.",
+        "principal repaid = 30 000 − 8 000 = 22 000 FCFA.",
+        "new balance = 80 000 − 22 000 = 58 000 FCFA."
+      ],
+      "result": "Interest 8 000; principal 22 000; balance 58 000 FCFA.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "An annuity is:",
+        "answer": "b",
+        "choices": [
+          {
+            "id": "a",
+            "label": "A single lump sum",
+            "whyWrong": "An annuity is a series, not a single payment."
+          },
+          {
+            "id": "b",
+            "label": "A series of equal regular payments"
+          },
+          {
+            "id": "c",
+            "label": "Interest with no repayment",
+            "whyWrong": "An annuity includes the payments themselves."
+          }
+        ],
+        "hint": "Equal regular payments.",
+        "steps": [
+          "A series of equal payments at regular intervals."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 2,
+        "prompt": "True or false: in an amortised loan, early instalments are mostly interest.",
+        "answer": "t",
+        "choices": [
+          {
+            "id": "t",
+            "label": "True"
+          },
+          {
+            "id": "f",
+            "label": "False"
+          }
+        ],
+        "hint": "When is the balance highest?",
+        "steps": [
+          "The balance is highest early, so interest is largest then."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "NUMERIC",
+        "difficulty": 1,
+        "prompt": "A loan of 200 000 FCFA is at 10% per year. Find the interest in the first year, in FCFA.",
+        "answer": "20000",
+        "hint": "rate × balance.",
+        "steps": [
+          "10% × 200 000 = 20 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "The first instalment is 50 000 FCFA (interest 20 000). Find the principal repaid, in FCFA.",
+        "answer": "30000",
+        "hint": "instalment − interest.",
+        "steps": [
+          "principal = 50 000 − 20 000 = 30 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "NUMERIC",
+        "difficulty": 2,
+        "prompt": "Starting balance 200 000 FCFA, principal repaid 30 000 FCFA. Find the new balance, in FCFA.",
+        "answer": "170000",
+        "hint": "balance − principal repaid.",
+        "steps": [
+          "200 000 − 30 000 = 170 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "NUMERIC",
+        "difficulty": 3,
+        "prompt": "For the new balance of 170 000 FCFA at 10%, find the interest in the next year, in FCFA.",
+        "answer": "17000",
+        "hint": "rate × new balance.",
+        "steps": [
+          "10% × 170 000 = 17 000 FCFA."
+        ]
+      }
+    },
+    {
+      "type": "mistake",
+      "wrong": "Charging interest on the original loan every year, not on the reducing balance.",
+      "why": "As the loan is repaid, the balance falls, so the interest each year is charged on the smaller OUTSTANDING balance.",
+      "right": "interest = rate × outstanding balance that year."
+    },
+    {
+      "type": "summary",
+      "points": [
+        "An annuity is a series of equal regular payments.",
+        "Amortisation splits each instalment into interest and principal.",
+        "interest = rate × outstanding balance.",
+        "principal repaid = instalment − interest; new balance = old − principal repaid.",
+        "A bond pays coupons during its life and repays the face value at redemption."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Annuity",
+          "back": "A series of equal regular payments"
+        },
+        {
+          "front": "Interest in an instalment",
+          "back": "rate × outstanding balance"
+        },
+        {
+          "front": "Principal repaid",
+          "back": "instalment − interest"
+        },
+        {
+          "front": "New balance",
+          "back": "old balance − principal repaid"
+        },
+        {
+          "front": "Bond",
+          "back": "Pays coupons, repays face value at redemption"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "NUMERIC",
+          "difficulty": 1,
+          "prompt": "A loan of 500 000 FCFA at 10% per year. Interest in year 1, in FCFA?",
+          "answer": "50000",
+          "hint": "rate × balance.",
+          "steps": [
+            "10% × 500 000 = 50 000 FCFA."
+          ]
+        },
+        {
+          "id": "q2",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Instalment 80 000 FCFA, interest 50 000 FCFA. Principal repaid, in FCFA?",
+          "answer": "30000",
+          "hint": "instalment − interest.",
+          "steps": [
+            "80 000 − 50 000 = 30 000 FCFA."
+          ]
+        },
+        {
+          "id": "q3",
+          "kind": "NUMERIC",
+          "difficulty": 2,
+          "prompt": "Balance 500 000 FCFA, principal repaid 30 000 FCFA. New balance, in FCFA?",
+          "answer": "470000",
+          "hint": "balance − principal.",
+          "steps": [
+            "500 000 − 30 000 = 470 000 FCFA."
+          ]
+        },
+        {
+          "id": "q4",
+          "kind": "NUMERIC",
+          "difficulty": 3,
+          "prompt": "New balance 470 000 FCFA at 10%. Interest next year, in FCFA?",
+          "answer": "47000",
+          "hint": "rate × new balance.",
+          "steps": [
+            "10% × 470 000 = 47 000 FCFA."
+          ]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "A bond repays its face value:",
+          "answer": "b",
+          "choices": [
+            {
+              "id": "a",
+              "label": "Gradually each year",
+              "whyWrong": "That is an amortised loan."
+            },
+            {
+              "id": "b",
+              "label": "At the redemption date"
+            },
+            {
+              "id": "c",
+              "label": "Never",
+              "whyWrong": "The principal is repaid at redemption."
+            }
+          ],
+          "hint": "End of the bond's life.",
+          "steps": [
+            "At the redemption date (the end)."
+          ]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "True or false: later instalments of an amortised loan repay more principal than earlier ones.",
+          "answer": "t",
+          "choices": [
+            {
+              "id": "t",
+              "label": "True"
+            },
+            {
+              "id": "f",
+              "label": "False"
+            }
+          ],
+          "hint": "Interest shrinks over time.",
+          "steps": [
+            "As interest falls with the balance, more of each instalment is principal."
+          ]
+        }
+      ]
+    }
+  ]
+}
