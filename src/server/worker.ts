@@ -34,17 +34,33 @@ export function kickJobs(): void {
 }
 
 const DAY = 86_400_000;
+// Durées de rétention (RGPD / minimisation, public mineur) : au-delà, la donnée personnelle non nécessaire est supprimée.
+const RETAIN_NOTIFICATIONS = 90 * DAY;
+const RETAIN_EVENTS = 180 * DAY; // events de sécurité + relevés d'appareil (IP, agent, empreinte)
+const RETAIN_AUDIT = 365 * DAY;
 
-// Ménage quotidien : limites de débit expirées, tâches terminées, codes OTP périmés.
+// Ménage quotidien : limites de débit expirées, tâches terminées, codes OTP périmés, sessions et jetons expirés,
+// puis purge de rétention (notifications, events de sécurité, relevés d'appareil, journal d'audit).
 export async function cleanup(now = new Date()) {
-  const [rateLimits, done, dead, otps] = await db.$transaction([
-    db.rateLimit.deleteMany({ where: { resetAt: { lt: new Date(now.getTime() - DAY) } } }),
-    db.job.deleteMany({ where: { status: "DONE", finishedAt: { lt: new Date(now.getTime() - 30 * DAY) } } }),
-    db.job.deleteMany({ where: { status: "DEAD", finishedAt: { lt: new Date(now.getTime() - 90 * DAY) } } }),
+  const at = (ms: number) => new Date(now.getTime() - ms);
+  const [rateLimits, done, dead, otps, sessions, tokens, notifications, events, devices, audit] = await db.$transaction([
+    db.rateLimit.deleteMany({ where: { resetAt: { lt: at(DAY) } } }),
+    db.job.deleteMany({ where: { status: "DONE", finishedAt: { lt: at(30 * DAY) } } }),
+    db.job.deleteMany({ where: { status: "DEAD", finishedAt: { lt: at(90 * DAY) } } }),
     db.user.updateMany({
       where: { phoneOtpExpiresAt: { lt: now } },
       data: { phoneOtpHash: null, phoneOtpExpiresAt: null, phoneOtpTries: 0, phonePendingEnc: null },
     }),
+    db.session.deleteMany({ where: { expires: { lt: now } } }),
+    db.verificationToken.deleteMany({ where: { expires: { lt: now } } }),
+    db.notification.deleteMany({ where: { createdAt: { lt: at(RETAIN_NOTIFICATIONS) } } }),
+    db.securityEvent.deleteMany({ where: { createdAt: { lt: at(RETAIN_EVENTS) } } }),
+    db.deviceSnapshot.deleteMany({ where: { createdAt: { lt: at(RETAIN_EVENTS) } } }),
+    db.auditLog.deleteMany({ where: { createdAt: { lt: at(RETAIN_AUDIT) } } }),
   ]);
-  return { rateLimits: rateLimits.count, jobsDone: done.count, jobsDead: dead.count, otps: otps.count };
+  return {
+    rateLimits: rateLimits.count, jobsDone: done.count, jobsDead: dead.count, otps: otps.count,
+    sessions: sessions.count, tokens: tokens.count, notifications: notifications.count,
+    securityEvents: events.count, devices: devices.count, audit: audit.count,
+  };
 }

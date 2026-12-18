@@ -22,7 +22,7 @@
     "pdf:telecharger": "node scripts/telecharger-pdf.mjs",
     "pdf:classer": "node scripts/classer-pdf.mjs",
     "pdf:recentes": "node scripts/epreuves-recentes.mjs",
-    "vercel-build": "prisma migrate deploy && node prisma/seed/index.mts --content-only && next build"
+    "vercel-build": "prisma migrate deploy && next build && node prisma/seed/index.mts --content-only"
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.3",

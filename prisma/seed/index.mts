@@ -19,6 +19,10 @@ const FAKE_CANDIDATES = 40;
 
 const exerciseId = (topicCode: string, i: number) => `${topicCode}#${i}`;
 
+// Épreuves réellement produites par ce seed. Sert à retirer de la base les épreuves périmées
+// (retirées du contenu) qui n'ont aucune tentative ; celles avec tentative restent pour l'historique.
+const keptMockIds = new Set<string>();
+
 // Upserts groupés (INSERT … ON CONFLICT) : en production la base est derrière un pooler à une connexion, et des
 // milliers d'upserts un par un dépassaient les 45 min de build de Vercel. Identifiants de colonnes écrits ici, valeurs paramétrées.
 const BULK_CHUNK = 200;
@@ -70,14 +74,17 @@ async function seedMock() {
   const exerciseIds = TOPICS.filter((t) => t.examCodes.includes("ENSP") && t.exercises[2]?.kind !== "ESSAY").map((t) => exerciseId(t.code, 2));
   const data = { examCode: "ENSP", titleFr: "Épreuve blanche ENSP n°1", titleEn: "ENSP mock exam #1", durationMin: 60, exerciseIds };
   await db.mockExam.upsert({ where: { id: ENSP_MOCK_ID }, update: data, create: { id: ENSP_MOCK_ID, ...data } });
+  keptMockIds.add(ENSP_MOCK_ID);
   // Épreuve de démonstration multi-types (copie interactive), proposée en ENSP et en BAC C.
   const demoIds = DEMO_MOCK_EXERCISES.map(([topic, i]) => exerciseId(topic, i));
   for (const [id, examCode, label] of [["mock-demo-ensp", "ENSP", "ENSP"], ["mock-demo-bacc", "BAC_C", "BAC C"]] as const) {
     const demo = { examCode, titleFr: `Épreuve de démonstration ${label} (tous types de questions)`, titleEn: `${label} demo exam (all question types)`, durationMin: 45, exerciseIds: demoIds };
     await db.mockExam.upsert({ where: { id }, update: demo, create: { id, ...demo } });
+    keptMockIds.add(id);
   }
   await seedSubjectMocks();
   await seedPapers();
+  await pruneStaleMocks();
 }
 
 // Épreuves blanches par examen et par matière, au format officiel : partie A (exercices auto-corrigés, pris tour à
@@ -114,6 +121,7 @@ async function seedSubjectMocks() {
         const titleFr = `Épreuve blanche – ${s.nameFr} – ${e.nameFr}${n ? ` (n° ${n + 1})` : ""}`;
         const titleEn = `${s.nameEn} mock exam – ${e.nameEn}${n ? ` (no. ${n + 1})` : ""}`;
         rows.push([id, e.code, titleFr, titleEn, mockMinutes(e.code, s.code, a.length, b.length), s.code].map((v) => Prisma.sql`${v}`).concat(Prisma.sql`${exerciseIds}::text[]`));
+        keptMockIds.add(id);
       }
     }
   }
@@ -121,6 +129,14 @@ async function seedSubjectMocks() {
   await bulkUpsert("MockExam", cols, rows, "id", cols.slice(1));
   // Épreuves devenues trop courtes : retirées si personne ne les a passées.
   await db.mockExam.deleteMany({ where: { id: { in: unused }, attempts: { none: {} } } });
+}
+
+// Retire les épreuves périmées : présentes en base mais plus produites par le seed, et jamais passées.
+// Garde celles ayant au moins une tentative (historique). Ne fait rien si l'ensemble produit est vide (sécurité).
+async function pruneStaleMocks() {
+  if (keptMockIds.size === 0) return;
+  const removed = await db.mockExam.deleteMany({ where: { id: { notIn: [...keptMockIds] }, attempts: { none: {} } } });
+  if (removed.count) process.stdout.write(`Épreuves périmées retirées : ${removed.count}.\n`);
 }
 
 // Sujets type examen et séquences : questions écrites pour l'épreuve (source PAPER, hors plan d'entraînement),
@@ -131,6 +147,7 @@ async function seedPapers() {
   const questions: Prisma.Sql[][] = [];
   const mocks: Prisma.Sql[][] = [];
   for (const p of PAPERS) {
+    keptMockIds.add(p.id);
     const ids: string[] = [];
     const sections = p.parts.map((part, pi) => ({
       titleFr: part.titleFr, titleEn: part.titleEn,
