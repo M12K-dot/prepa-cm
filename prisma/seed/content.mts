@@ -132,6 +132,9 @@ export const SUBJECTS = [
   { code: "EXPR", nameFr: "Expression et communication", nameEn: "Expression and communication" },
   { code: "LOG", nameFr: "Logistique et transport", nameEn: "Logistics and transport" },
   { code: "MERCA", nameFr: "Mercatique et commerce", nameEn: "Marketing and sales" },
+  { code: "ST", nameFr: "Sciences et technologie", nameEn: "Science and technology" },
+  { code: "EPS", nameFr: "Éducation physique et sportive", nameEn: "Physical education and sport" },
+  { code: "EA", nameFr: "Éducation artistique", nameEn: "Arts education" },
 ];
 
 // Catalogue complet. Dates de démonstration : à remplacer par le calendrier officiel de l'année.
