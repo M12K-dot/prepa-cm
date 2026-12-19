@@ -88,6 +88,13 @@
       "more": "Un même mot peut parfois changer de classe selon la phrase, mais au CEP on reconnaît surtout le cas simple."
     },
     {
+      "type": "explain",
+      "title": "Les mots de liaison et les mots qui changent de nature",
+      "md": "Il existe aussi des **conjonctions**, de petits mots qui **relient** : *et, ou, mais, donc, car*. Exemple : « Awa **et** Besong jouent. »\n\nUn même mot peut **changer de nature** selon la phrase :\n- *ferme* : « la **ferme** » (nom) / « il **ferme** la porte » (verbe) ;\n- *le* : « **le** chat » (déterminant) / « je **le** vois » (pronom).\n\nPour trouver la nature d'un mot, il faut donc regarder son **rôle dans la phrase**, pas seulement le mot tout seul.",
+      "simpler": "et, ou, mais relient des mots (conjonctions). Un même mot peut être nom ou verbe selon la phrase : « la ferme » (nom), « il ferme » (verbe).",
+      "more": "C'est pourquoi on dit toujours la nature d'un mot « dans la phrase »."
+    },
+    {
       "type": "definition",
       "term": "Nature (ou classe) d'un mot",
       "md": "La **nature** d'un mot, c'est la catégorie à laquelle il appartient : nom, déterminant, adjectif, verbe, pronom, adverbe ou préposition. Chaque mot a toujours une nature, même quand il change de fonction dans la phrase."
@@ -199,6 +206,12 @@
       "right": "« grande » est un adjectif ; « maison » est le nom."
     },
     {
+      "type": "mistake",
+      "wrong": "Le mot « ferme » est toujours un verbe.",
+      "why": "La nature dépend de la phrase : dans « la ferme de mon oncle », « ferme » est un nom ; dans « il ferme la porte », c'est un verbe.",
+      "right": "« ferme » peut être un nom ou un verbe selon la phrase."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -215,6 +228,49 @@
         "answer": "a",
         "hint": "Un adjectif dit comment est le nom.",
         "steps": ["« vieux » dit comment est le pêcheur : c'est le seul adjectif."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Dans « Le menuisier ferme son atelier », quelle est la nature de « ferme » ?",
+        "choices": [
+          { "id": "a", "label": "Un verbe" },
+          { "id": "b", "label": "Un nom", "whyWrong": "Ici « ferme » exprime une action (il ferme), ce n'est pas une chose." },
+          { "id": "c", "label": "Un adjectif", "whyWrong": "« ferme » ne dit pas comment est un nom ici." }
+        ],
+        "answer": "a",
+        "hint": "Que fait le menuisier ?",
+        "steps": ["Ici « ferme » exprime une action : c'est un verbe."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 4,
+        "prompt": "Donne la nature du mot souligné dans chaque phrase.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "« Awa ET Besong jouent » : et" },
+            { "id": "2", "label": "« Je LE vois » : le" },
+            { "id": "3", "label": "« LE chat dort » : le" }
+          ],
+          "right": [
+            { "id": "a", "label": "conjonction (mot de liaison)" },
+            { "id": "b", "label": "pronom" },
+            { "id": "c", "label": "déterminant" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+        "hint": "Relie, remplace un nom, ou accompagne un nom ?",
+        "steps": ["« et » relie (conjonction) ; « le » devant un verbe = pronom ; « le » devant un nom = déterminant."]
       }
     },
     {
@@ -313,6 +369,20 @@
           "answer": "a",
           "hint": "Un nom désigne des personnes ou des choses.",
           "steps": ["Seul « élèves » désigne des personnes : c'est le nom."]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Dans « Il veut jouer MAIS il doit travailler », quelle est la nature de « mais » ?",
+          "choices": [
+            { "id": "a", "label": "Une conjonction (mot de liaison)" },
+            { "id": "b", "label": "Un adverbe", "whyWrong": "« mais » ne précise pas un verbe ou un adjectif ; il relie deux idées." },
+            { "id": "c", "label": "Un verbe", "whyWrong": "« mais » n'exprime aucune action." }
+          ],
+          "answer": "a",
+          "hint": "Il relie deux parties de la phrase.",
+          "steps": ["« mais » relie deux idées : c'est une conjonction."]
         }
       ]
     }

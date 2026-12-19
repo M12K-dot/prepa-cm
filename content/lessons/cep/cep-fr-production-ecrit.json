@@ -88,6 +88,13 @@
       "more": "Sans mots de liaison, les phrases semblent jetées en vrac ; avec eux, le texte avance comme une histoire."
     },
     {
+      "type": "explain",
+      "title": "Choisir le bon temps et se relire",
+      "md": "On **adapte le temps** des verbes au type de texte :\n- un **récit** (ce qui s'est passé) s'écrit au **passé** : imparfait et passé composé ;\n- une **description** (comment c'est) s'écrit souvent au **présent**.\n\nDans un récit, on **garde le même temps** du début à la fin : on ne mélange pas passé et présent.\n\nAvant de rendre son texte, on le **relit** pour corriger : les **majuscules** et les **points**, les **accords** (sujet-verbe, nom-adjectif) et les mots oubliés.",
+      "simpler": "Récit = passé ; description = présent, sans mélanger. On se relit toujours pour corriger les majuscules, les points et les accords.",
+      "more": "Relire une seule fois en cherchant seulement les accords aide déjà à gagner des points."
+    },
+    {
       "type": "method",
       "title": "Écrire une lettre à un ami",
       "steps": [
@@ -210,6 +217,12 @@
       "right": "On écrit des phrases courtes, chacune avec une majuscule au début et un point à la fin."
     },
     {
+      "type": "mistake",
+      "wrong": "Dans un récit : « Hier, je mangeais, puis je vais jouer. »",
+      "why": "On mélange le passé (« je mangeais ») et le présent (« je vais »). Dans un récit, on garde le même temps.",
+      "right": "On garde le passé : « Hier, je mangeais, puis j'allais jouer. »"
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -232,6 +245,49 @@
         "answer": "{\"1\":\"c\",\"2\":\"a\",\"3\":\"b\"}",
         "hint": "L'appel salue ; la politesse termine.",
         "steps": ["Appel : « Chère Awa, ». Lieu et date : « Bafoussam, le 12 juin 2026 ». Politesse : « À bientôt, »."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Pour raconter ce que tu as fait pendant les vacances, à quel temps écris-tu surtout ?",
+        "choices": [
+          { "id": "a", "label": "au passé" },
+          { "id": "b", "label": "au futur", "whyWrong": "Le futur sert à ce qui n'est pas encore arrivé, pas à un récit déjà passé." },
+          { "id": "c", "label": "sans aucun verbe", "whyWrong": "Un récit a besoin de verbes pour raconter les actions." }
+        ],
+        "answer": "a",
+        "hint": "Les vacances sont déjà passées.",
+        "steps": ["Un récit de ce qui s'est passé s'écrit au passé."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 4,
+        "prompt": "Associe chaque type d'écrit au temps que l'on choisit le plus souvent.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "raconter une journée passée" },
+            { "id": "2", "label": "décrire son village" },
+            { "id": "3", "label": "annoncer ce qu'on fera demain" }
+          ],
+          "right": [
+            { "id": "a", "label": "le passé" },
+            { "id": "b", "label": "le présent" },
+            { "id": "c", "label": "le futur" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+        "hint": "Déjà fait, en ce moment, ou pas encore ?",
+        "steps": ["récit passé = passé ; description = présent ; projet = futur."]
       }
     },
     {
@@ -320,6 +376,16 @@
           "data": { "blanks": [{ "accept": ["le"] }] },
           "hint": "On écrit « le » devant la date.",
           "steps": ["On écrit « Yaoundé, le 5 mars 2026 »."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète : avant de rendre son texte, on le [1] pour corriger les fautes.",
+          "answer": "[\"relit\"]",
+          "data": { "blanks": [{ "accept": ["relit", "relis"] }] },
+          "hint": "On le lit une deuxième fois.",
+          "steps": ["On relit son texte pour corriger."]
         }
       ]
     }

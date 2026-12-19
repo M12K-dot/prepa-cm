@@ -64,6 +64,13 @@
       "more": "Le cacao et le café sont des cultures d'exportation : ils sont vendus à l'étranger."
     },
     {
+      "type": "explain",
+      "title": "Fleuves et grandes villes",
+      "md": "Le Cameroun est traversé par plusieurs **fleuves**. Le plus long est la **Sanaga**, qui coule vers l'océan Atlantique. **Douala** est bâtie sur l'estuaire du **Wouri**, ce qui a aidé à y installer le grand **port**.\n\nAu nord, le pays touche le **lac Tchad**, important pour la pêche et l'eau dans une région sèche. Les fleuves servent à la pêche, au transport et, grâce aux barrages, à produire de l'**électricité**.",
+      "simpler": "Le plus long fleuve est la Sanaga. Douala est sur le Wouri. Au nord, il y a le lac Tchad.",
+      "more": "Des barrages sur la Sanaga produisent de l'électricité (énergie hydroélectrique)."
+    },
+    {
       "type": "example",
       "title": "Climat et culture",
       "statement": "Pourquoi cultive-t-on surtout le coton dans le nord et le cacao dans le sud ?",
@@ -163,6 +170,30 @@
       "right": "Le nord est sec, le sud est humide : le climat change selon les régions."
     },
     {
+      "type": "mistake",
+      "wrong": "Le mont Cameroun se trouve tout au nord du pays.",
+      "why": "Le mont Cameroun est au sud-ouest, près de la côte ; le nord est plutôt fait de plaines sèches.",
+      "right": "Le mont Cameroun est au sud-ouest, près de la côte."
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quel est le plus long fleuve du Cameroun ?",
+        "choices": [
+          { "id": "a", "label": "la Sanaga" },
+          { "id": "b", "label": "le lac Tchad", "whyWrong": "Le lac Tchad est un lac, pas un fleuve." },
+          { "id": "c", "label": "le mont Cameroun", "whyWrong": "Le mont Cameroun est une montagne, pas un fleuve." }
+        ],
+        "answer": "a",
+        "hint": "Il coule vers l'Atlantique.",
+        "steps": ["Le plus long fleuve est la Sanaga."]
+      }
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -179,6 +210,31 @@
         "answer": "a,b,c",
         "hint": "Pense à ce que font vraiment les habitants.",
         "steps": ["Agriculture, élevage et pêche sont des activités réelles.", "L'exploitation de la neige n'existe pas ici."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 4,
+        "prompt": "Associe chaque milieu à son paysage et son activité.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "l'extrême-nord" },
+            { "id": "2", "label": "le sud" },
+            { "id": "3", "label": "la côte (Littoral)" }
+          ],
+          "right": [
+            { "id": "a", "label": "savane sèche, élevage du bétail" },
+            { "id": "b", "label": "forêt humide, culture du cacao" },
+            { "id": "c", "label": "bord de mer, port et pêche" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+        "hint": "Sec au nord, humide au sud, port sur la côte.",
+        "steps": ["extrême-nord = savane/élevage ; sud = forêt/cacao ; côte = port/pêche."]
       }
     },
     {
@@ -270,6 +326,16 @@
           "answer": "{\"1\":\"b\",\"2\":\"a\"}",
           "hint": "Le cacao a besoin de pluie et d'ombre.",
           "steps": ["Le coton pousse au nord (sec) ; le cacao au sud (humide)."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 4,
+          "prompt": "Complète : la ville de Douala est bâtie sur l'estuaire du fleuve [1].",
+          "answer": "[\"Wouri\"]",
+          "data": { "blanks": [{ "accept": ["Wouri"] }] },
+          "hint": "Il donne son nom à un pont célèbre de Douala.",
+          "steps": ["Douala est sur l'estuaire du Wouri."]
         }
       ]
     }

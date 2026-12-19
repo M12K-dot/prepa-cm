@@ -82,6 +82,13 @@
       "md": "Le milieu, c'est l'endroit où l'on vit. Pour le garder sain :\n- Balayer et nettoyer la maison, la cour et la classe.\n- Jeter les ordures dans une poubelle ou une fosse, jamais n'importe où.\n- Vider les récipients d'eau stagnante où les moustiques pondent.\n- Garder les toilettes et les latrines propres."
     },
     {
+      "type": "explain",
+      "title": "Les microbes et la transmission des maladies",
+      "md": "Les **microbes** sont des êtres vivants si petits qu'on ne les voit pas à l'œil nu. Certains sont utiles, mais d'autres causent des **maladies** quand ils entrent dans le corps.\n\nIls se transmettent surtout par :\n- les **mains sales** et les objets touchés par tout le monde ;\n- l'**eau** et la **nourriture** sales ;\n- les **mouches** et les **moustiques**.\n\nL'hygiène coupe ces chemins de transmission. La **vaccination** aide aussi le corps à se défendre contre certaines maladies.",
+      "simpler": "Les microbes sont des êtres vivants invisibles. Certains rendent malade. Ils passent par les mains sales, l'eau, la nourriture et les insectes.",
+      "more": "Couper un seul chemin de transmission (se laver les mains) suffit souvent à éviter beaucoup de maladies."
+    },
+    {
       "type": "example",
       "title": "Avant de manger",
       "statement": "Pourquoi faut-il se laver les mains au savon avant de manger ?",
@@ -176,6 +183,12 @@
       "right": "On vide l'eau stagnante pour empêcher les moustiques de se reproduire."
     },
     {
+      "type": "mistake",
+      "wrong": "Une eau bien claire est forcément propre à boire.",
+      "why": "Une eau peut paraître claire et contenir des microbes invisibles qui rendent malade.",
+      "right": "Même claire, une eau douteuse doit être bouillie ou traitée avant d'être bue."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -198,6 +211,43 @@
         "answer": "{\"1\":\"b\",\"2\":\"a\",\"3\":\"c\"}",
         "hint": "Corps, nourriture, milieu.",
         "steps": ["Brosser les dents : corps. Cuire : nourriture. Balayer : milieu."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Qu'est-ce qu'un microbe ?",
+        "choices": [
+          { "id": "a", "label": "un être vivant invisible à l'œil nu" },
+          { "id": "b", "label": "un gros animal", "whyWrong": "Un microbe est minuscule, invisible à l'œil nu." },
+          { "id": "c", "label": "une sorte de savon", "whyWrong": "Le savon sert à chasser les microbes, ce n'en est pas un." }
+        ],
+        "answer": "a",
+        "hint": "On ne peut pas le voir sans microscope.",
+        "steps": ["Un microbe est un être vivant invisible à l'œil nu."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 4,
+        "prompt": "Coche les chemins par lesquels les microbes peuvent passer.",
+        "choices": [
+          { "id": "a", "label": "les mains sales" },
+          { "id": "b", "label": "l'eau et la nourriture sales" },
+          { "id": "c", "label": "les mouches posées sur les plats" },
+          { "id": "d", "label": "le fait de bien se laver les mains", "whyWrong": "Se laver les mains coupe le chemin des microbes, il ne les transmet pas." }
+        ],
+        "answer": "a,b,c",
+        "hint": "Qu'est-ce qui apporte les microbes au corps ?",
+        "steps": ["Mains sales, eau/nourriture sales et mouches transmettent les microbes."]
       }
     },
     {
@@ -285,6 +335,16 @@
           "answer": "a,b,d",
           "hint": "Les bons gestes éloignent les microbes.",
           "steps": ["Eau propre, plats couverts et mains lavées protègent.", "Jeter les ordures partout est dangereux."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète : les êtres vivants invisibles qui peuvent causer des maladies s'appellent des [1].",
+          "answer": "[\"microbes\"]",
+          "data": { "blanks": [{ "accept": ["microbes", "microbe"] }] },
+          "hint": "On les chasse avec le savon.",
+          "steps": ["Ce sont les microbes."]
         }
       ]
     }

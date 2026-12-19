@@ -62,6 +62,13 @@
       "md": "Un **organe** est une partie du corps qui fait un travail précis. Le cœur, les poumons, l'estomac et l'intestin sont des organes. Plusieurs organes qui travaillent ensemble réalisent une **fonction** (digérer, respirer, faire circuler le sang)."
     },
     {
+      "type": "explain",
+      "title": "Le squelette et les muscles : bouger",
+      "md": "Le corps tient debout et bouge grâce au **squelette** et aux **muscles**.\n\n- Le **squelette** est l'ensemble des **os**. Il **soutient** le corps et **protège** les organes fragiles : le **crâne** protège le cerveau, la **cage thoracique** protège le cœur et les poumons.\n- Les **muscles** se fixent sur les os ; en se **contractant**, ils tirent sur les os et font **bouger** le corps.\n- Les **articulations** sont les endroits où deux os se rejoignent (genou, coude) : elles permettent de plier les membres.",
+      "simpler": "Les os (le squelette) soutiennent le corps et protègent les organes. Les muscles tirent sur les os pour bouger.",
+      "more": "Le cœur est lui aussi un muscle, mais un muscle spécial qui travaille sans qu'on y pense."
+    },
+    {
       "type": "example",
       "title": "Le trajet d'un morceau de pain",
       "statement": "Jean mange un morceau de pain au petit-déjeuner. Par où passe-t-il dans son corps ?",
@@ -170,6 +177,12 @@
       "right": "L'air entre par le nez et va dans les poumons ; les aliments descendent dans l'estomac."
     },
     {
+      "type": "mistake",
+      "wrong": "Ce sont les os qui font bouger le corps tout seuls.",
+      "why": "Les os ne se déplacent pas seuls : ce sont les muscles qui, en se contractant, tirent sur les os pour produire le mouvement.",
+      "right": "Les muscles tirent sur les os ; c'est ce qui fait bouger le corps."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -181,6 +194,51 @@
         "data": { "blanks": [{ "accept": ["sang", "le sang"] }] },
         "hint": "C'est le liquide rouge qui circule dans les vaisseaux.",
         "steps": ["Le cœur pompe le sang."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quel os protège le cerveau ?",
+        "choices": [
+          { "id": "a", "label": "le crâne" },
+          { "id": "b", "label": "la cage thoracique", "whyWrong": "La cage thoracique protège le cœur et les poumons, pas le cerveau." },
+          { "id": "c", "label": "le genou", "whyWrong": "Le genou est une articulation, il ne protège pas le cerveau." }
+        ],
+        "answer": "a",
+        "hint": "L'os de la tête.",
+        "steps": ["Le crâne protège le cerveau."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 4,
+        "prompt": "Associe chaque fonction à ses organes.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "digestion" },
+            { "id": "2", "label": "respiration" },
+            { "id": "3", "label": "circulation" },
+            { "id": "4", "label": "mouvement" }
+          ],
+          "right": [
+            { "id": "a", "label": "estomac et intestin" },
+            { "id": "b", "label": "poumons" },
+            { "id": "c", "label": "cœur et vaisseaux" },
+            { "id": "d", "label": "os et muscles" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\",\"4\":\"d\"}",
+        "hint": "Chaque fonction a ses organes.",
+        "steps": ["digestion = estomac/intestin ; respiration = poumons ; circulation = cœur/vaisseaux ; mouvement = os/muscles."]
       }
     },
     {
@@ -274,6 +332,16 @@
           "answer": "a,c,d",
           "hint": "Quels organes transforment ou font passer les aliments ?",
           "steps": ["Bouche, estomac et intestin digèrent les aliments.", "Les poumons, eux, servent à respirer."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète : l'ensemble des os du corps forme le [1].",
+          "answer": "[\"squelette\"]",
+          "data": { "blanks": [{ "accept": ["squelette"] }] },
+          "hint": "Il soutient et protège le corps.",
+          "steps": ["L'ensemble des os forme le squelette."]
         }
       ]
     }

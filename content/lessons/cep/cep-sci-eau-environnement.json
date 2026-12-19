@@ -37,6 +37,13 @@
       "more": "La vapeur d'eau est invisible. Ce qu'on voit au-dessus d'une marmite, c'est déjà de fines gouttes formées quand la vapeur refroidit."
     },
     {
+      "type": "explain",
+      "title": "Geler et fondre",
+      "md": "L'eau change aussi d'état avec le **froid** et la **chaleur** :\n- Quand l'eau liquide **refroidit** beaucoup, elle gèle et devient **glace** : c'est la **solidification**.\n- Quand la glace **se réchauffe**, elle fond et redevient liquide : c'est la **fusion**.\n\nLa glace, l'eau liquide et la vapeur sont **la même eau** : seul l'état change selon la température.",
+      "simpler": "Le froid fait geler l'eau (solidification) ; la chaleur fait fondre la glace (fusion). C'est toujours de l'eau.",
+      "more": "L'eau gèle vers 0 degré et bout vers 100 degrés : ce sont les températures où elle change d'état."
+    },
+    {
       "type": "hotspots",
       "title": "Le cycle de l'eau",
       "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#f8fafc'/><path d='M0 230Q60 215 120 230T240 235L240 300H0z' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='2' stroke-linecap='round'/><path d='M240 235L320 100L400 190V300H240z' fill='#bbf7d0' stroke='#15803d' stroke-width='2' stroke-linecap='round'/><circle cx='50' cy='50' r='25' fill='#fef08a' stroke='#a16207' stroke-width='2'/><path d='M170 70q0 -28 30 -25q15 -25 45 -8q35 -5 32 25q5 22 -28 20H195q-28 3 -25 -12z' fill='#e2e8f0' stroke='#334155' stroke-width='2' stroke-linecap='round'/><path d='M285 85l-6 14' fill='none' stroke='#1d4ed8' stroke-width='3' stroke-linecap='round'/><path d='M299 85l-6 14' fill='none' stroke='#1d4ed8' stroke-width='3' stroke-linecap='round'/><path d='M313 85l-6 14' fill='none' stroke='#1d4ed8' stroke-width='3' stroke-linecap='round'/><path d='M327 85l-6 14' fill='none' stroke='#1d4ed8' stroke-width='3' stroke-linecap='round'/><path d='M95 215L140 105M133.8 110.0L140 105L140.9 113.0' fill='none' stroke='#1d4ed8' stroke-width='3' stroke-linecap='round'/><path d='M318 130q-30 40 -20 70t-55 38' fill='none' stroke='#1d4ed8' stroke-width='4' stroke-linecap='round'/><path d='M262 232L238 242M246.0 242.8L238 242L243.0 235.8' fill='none' stroke='#1d4ed8' stroke-width='3' stroke-linecap='round'/></svg>",
@@ -195,6 +202,12 @@
       "right": "On jette les déchets à la poubelle et on garde les caniveaux propres."
     },
     {
+      "type": "mistake",
+      "wrong": "La glace et la vapeur ne sont pas vraiment de l'eau.",
+      "why": "La glace, l'eau liquide et la vapeur sont la même eau ; seul l'état change avec la température.",
+      "right": "La glace (solide) et la vapeur (gaz) sont de l'eau, dans un autre état."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -211,6 +224,51 @@
         "answer": "a,c",
         "hint": "Un bon geste garde l'eau propre et ne gaspille pas.",
         "steps": ["Fermer le robinet et ramasser les plastiques protègent l'environnement.", "Les deux autres le détruisent."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quand la glace se réchauffe et redevient de l'eau liquide, comment appelle-t-on ce changement ?",
+        "choices": [
+          { "id": "a", "label": "la fusion" },
+          { "id": "b", "label": "l'évaporation", "whyWrong": "L'évaporation fait passer le liquide en vapeur, pas la glace en liquide." },
+          { "id": "c", "label": "la solidification", "whyWrong": "La solidification, c'est le passage de l'eau liquide à la glace." }
+        ],
+        "answer": "a",
+        "hint": "La glace fond.",
+        "steps": ["La glace qui fond en eau liquide : c'est la fusion."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MATCH",
+        "difficulty": 4,
+        "prompt": "Associe chaque changement d'état à sa définition.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "évaporation" },
+            { "id": "2", "label": "condensation" },
+            { "id": "3", "label": "solidification" },
+            { "id": "4", "label": "fusion" }
+          ],
+          "right": [
+            { "id": "a", "label": "liquide qui devient vapeur (chaleur)" },
+            { "id": "b", "label": "vapeur qui redevient liquide (froid)" },
+            { "id": "c", "label": "liquide qui devient glace (froid)" },
+            { "id": "d", "label": "glace qui redevient liquide (chaleur)" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\",\"4\":\"d\"}",
+        "hint": "Chaleur fait monter ou fondre ; froid fait geler ou condenser.",
+        "steps": ["évaporation = liquide→vapeur ; condensation = vapeur→liquide ; solidification = liquide→glace ; fusion = glace→liquide."]
       }
     },
     {
@@ -298,6 +356,16 @@
           "answer": "a,b,d",
           "hint": "L'eau ne se perd ni ne se crée.",
           "steps": ["L'évaporation, la pluie venant des nuages et le cycle sans fin sont vrais.", "L'eau ne se crée pas dans les nuages : elle vient de l'évaporation."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 4,
+          "prompt": "Complète : le passage de la glace à l'eau liquide s'appelle la [1].",
+          "answer": "[\"fusion\"]",
+          "data": { "blanks": [{ "accept": ["fusion", "la fusion"] }] },
+          "hint": "La glace fond à la chaleur.",
+          "steps": ["C'est la fusion."]
         }
       ]
     }
