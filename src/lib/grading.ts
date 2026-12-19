@@ -100,7 +100,10 @@ function lcs(a: string[], b: string[]): number {
 function blankOk(blank: Blank, given: string): boolean {
   if (blank.numeric) {
     const n = parseNumber(given);
-    return n !== null && blank.accept.some((a) => closeEnough(n, Number(a), blank.tolerance ?? 0.001));
+    return n !== null && blank.accept.some((a) => {
+      const e = parseNumber(a);
+      return e !== null && closeEnough(n, e, blank.tolerance ?? 0.001);
+    });
   }
   const g = normalizeText(given);
   return g !== "" && blank.accept.some((a) => normalizeText(a) === g);
@@ -113,7 +116,8 @@ export function gradeFraction(ex: Gradable, answer: string): number {
       return answer === ex.answer ? 1 : 0;
     case "NUMERIC": {
       const given = parseNumber(answer);
-      return given !== null && closeEnough(given, Number(ex.answer), ex.tolerance ?? 0.001) ? 1 : 0;
+      const expected = parseNumber(ex.answer);
+      return given !== null && expected !== null && closeEnough(given, expected, ex.tolerance ?? 0.001) ? 1 : 0;
     }
     case "MULTI": {
       // Bonne case cochée : +1/k ; mauvaise case cochée : −1/k ; jamais en dessous de 0.

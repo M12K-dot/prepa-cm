@@ -51,6 +51,12 @@ describe("correction multi-types", () => {
     expect(gradeFraction({ ...base, kind: "NUMERIC", answer: "0.375" }, "3/8")).toBe(1);
   });
 
+  it("numérique : réponse attendue en fraction acceptée (5/6 = 0,8333)", () => {
+    expect(gradeFraction({ ...base, kind: "NUMERIC", answer: "5/6" }, "5/6")).toBe(1);
+    expect(gradeFraction({ ...base, kind: "NUMERIC", answer: "5/6", tolerance: 0.01 }, "0.8333")).toBe(1);
+    expect(gradeFraction({ ...base, kind: "NUMERIC", answer: "5/6" }, "0.5")).toBe(0);
+  });
+
   it("note sur 20 et normalisation", () => {
     expect(scoreOn20(7.5, 10)).toBe(15);
     expect(scoreOn20(1, 0)).toBe(0);
