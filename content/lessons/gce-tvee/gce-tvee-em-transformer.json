@@ -192,14 +192,13 @@
         "id": "p2",
         "kind": "NUMERIC",
         "difficulty": 3,
-        "prompt": "A transformer draws 1000 W and has iron losses 30 W and copper losses 50 W. Find its efficiency, in % (1 d.p.).",
-        "answer": "92.6",
+        "prompt": "A transformer draws 1000 W from the mains and has iron losses 30 W and copper losses 50 W. Find its efficiency, in % (1 d.p.).",
+        "answer": "92.0",
         "tolerance": 0.01,
-        "hint": "η = P_out /(P_out + losses).",
+        "hint": "η = P_out / P_in, with P_out = P_in − losses.",
         "steps": [
-          "P_out = P_in − losses, but here P_in = 1000 W includes output + losses; P_out = 1000 − 30 − 50 = 920 W.",
-          "η = 920/1000 = 0.92 = 92.0%... but the intended form: output useful 1000 given, η = 1000/(1000+30+50).",
-          "η = 1000/1080 = 0.9259 = 92.6%."
+          "Total losses = 30 + 50 = 80 W; P_out = P_in − losses = 1000 − 80 = 920 W.",
+          "η = P_out / P_in = 920/1000 = 0.920 = 92.0%."
         ]
       }
     },
