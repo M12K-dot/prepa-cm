@@ -196,6 +196,12 @@
       "right": "Carré = 4 côtés égaux ET 4 angles droits ; losange = 4 côtés égaux sans angles droits."
     },
     {
+      "type": "mistake",
+      "wrong": "Le rayon vaut deux fois le diamètre.",
+      "why": "C'est l'inverse : le diamètre traverse tout le cercle, il est donc plus grand. Le diamètre vaut deux rayons, et le rayon vaut la moitié du diamètre.",
+      "right": "Diamètre = 2 × rayon ; rayon = diamètre ÷ 2."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -316,6 +322,20 @@
           "answer": "{\"1\":\"b\",\"2\":\"c\",\"3\":\"a\"}",
           "hint": "Pense à la forme de chaque objet.",
           "steps": ["Assiette : cercle. Fenêtre : rectangle. Toit : triangle."]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Pourquoi peut-on dire qu'un carré est aussi un rectangle particulier ?",
+          "choices": [
+            { "id": "a", "label": "Parce qu'il a 4 angles droits" },
+            { "id": "b", "label": "Parce qu'il est rond", "whyWrong": "Le carré n'est pas rond ; c'est le cercle qui est rond." },
+            { "id": "c", "label": "Parce qu'il a 3 côtés", "whyWrong": "Le carré a 4 côtés, pas 3." }
+          ],
+          "answer": "a",
+          "hint": "Qu'ont en commun le carré et le rectangle ?",
+          "steps": ["Comme le rectangle, le carré a 4 angles droits : c'est donc un rectangle particulier (dont tous les côtés sont égaux)."]
         }
       ]
     }

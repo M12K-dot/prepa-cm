@@ -188,6 +188,12 @@
       "right": "2 h − 1 h 30 min = 30 min (on compte : de 1 h 30 à 2 h, il y a 30 minutes)."
     },
     {
+      "type": "mistake",
+      "wrong": "De 15 h 20 à 16 h 05 : 16 − 15 = 1 h et 05 − 20 = « −15 min », donc 45 min... en se trompant.",
+      "why": "Quand les minutes d'arrivée (05) sont plus petites que celles de départ (20), on ne soustrait pas directement. On passe par l'heure pleine.",
+      "right": "De 15 h 20 à 16 h : 40 min ; de 16 h à 16 h 05 : 5 min ; total 45 min."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -280,6 +286,15 @@
           "answer": "105",
           "hint": "1 h = 60 min, puis ajoute 45.",
           "steps": ["60 + 45 = 105 minutes."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Un film commence à 9 h 50 et finit à 11 h 10. Combien de minutes dure-t-il ?",
+          "answer": "80",
+          "hint": "De 9 h 50 à 10 h : 10 min ; puis jusqu'à 11 h 10.",
+          "steps": ["De 9 h 50 à 10 h : 10 min.", "De 10 h à 11 h 10 : 70 min.", "Total : 10 + 70 = 80 minutes."]
         }
       ]
     }

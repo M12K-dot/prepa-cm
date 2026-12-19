@@ -198,6 +198,12 @@
       "right": "2,5 > 2,45 (car 2,50 > 2,45)."
     },
     {
+      "type": "mistake",
+      "wrong": "2,96 arrondi à l'unité vaut 2, car on garde la partie entière.",
+      "why": "Le chiffre après la virgule est 9 (5 ou plus) : on doit ajouter 1 à la partie entière. 2 + 1 = 3.",
+      "right": "2,96 arrondi à l'unité vaut 3."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -309,6 +315,15 @@
           "answer": "a2,a3,a1",
           "hint": "5,7 = 5,70 ; compare les dixièmes d'abord.",
           "steps": ["5,70 > 5,17 > 5,07, donc 5,7 ; 5,17 ; 5,07."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "Arrondis 29,6 à l'unité.",
+          "answer": "30",
+          "hint": "6 est 5 ou plus : on ajoute 1 à 29.",
+          "steps": ["Le chiffre après la virgule est 6 : 29 + 1 = 30."]
         }
       ]
     }

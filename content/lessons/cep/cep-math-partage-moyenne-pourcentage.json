@@ -214,6 +214,12 @@
       "right": "(10 + 14 + 12) ÷ 3 = 36 ÷ 3 = 12."
     },
     {
+      "type": "mistake",
+      "wrong": "Avec une remise de 25 % sur 8 000 FCFA, on paie 2 000 FCFA.",
+      "why": "2 000 FCFA, c'est le montant de la remise, pas le prix payé. Il faut enlever la remise du prix, pas la payer à la place du prix.",
+      "right": "Prix payé = 8 000 − 2 000 = 6 000 FCFA."
+    },
+    {
       "type": "activity",
       "role": "practice",
       "activity": {
@@ -306,6 +312,15 @@
           "answer": "9000",
           "hint": "Remise = le quart ; prix payé = prix − remise.",
           "steps": ["Remise : 12 000 ÷ 4 = 3 000 FCFA.", "Prix payé : 12 000 − 3 000 = 9 000 FCFA."]
+        },
+        {
+          "id": "q6",
+          "kind": "NUMERIC",
+          "difficulty": 4,
+          "prompt": "La moyenne de 3 notes est 12. Deux des notes sont 10 et 11. Quelle est la troisième note ?",
+          "answer": "15",
+          "hint": "Si la moyenne est 12 pour 3 notes, la somme des 3 notes est 12 × 3.",
+          "steps": ["Somme des 3 notes = 12 × 3 = 36.", "Troisième note = 36 − 10 − 11 = 15."]
         }
       ]
     }
