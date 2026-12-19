@@ -60,6 +60,8 @@ model User {
   devices       DeviceSnapshot[]
   lessonProgress LessonProgress[]
   cardReviews   CardReview[]
+  duelsSent     Duel[]              @relation("duelChallenger")
+  duelsReceived Duel[]              @relation("duelOpponent")
 }
 
 model Account {
@@ -467,6 +469,56 @@ model MockAudio {
 
   @@unique([attemptId, seq])
   @@index([createdAt])
+}
+
+// ───────────── Duel entre élèves ─────────────
+// Deux élèves répondent aux MÊMES questions d'une matière ; les scores sont comparés.
+// Mode ASYNC : le défieur joue, puis l'invité quand il veut. Mode LIVE : les deux en même temps,
+// la progression de l'adversaire est lue par sondage (GET /api/duel/[id]/poll ~2 s), sans WebSocket.
+// Aucun message libre entre élèves (public mineur) : on n'affiche que le pseudonyme, jamais l'e-mail.
+
+enum DuelMode {
+  ASYNC
+  LIVE
+}
+
+enum DuelStatus {
+  PENDING // créé, en attente que l'invité rejoigne (et, en ASYNC, qu'il joue)
+  ACTIVE // les deux joueurs engagés (LIVE : partie en cours)
+  COMPLETED // les deux ont fini : scores comparés
+  DECLINED // invité a refusé
+  EXPIRED // délai dépassé sans être terminé
+}
+
+model Duel {
+  id          String     @id @default(cuid())
+  mode        DuelMode
+  examCode    String
+  subjectCode String
+  inviteCode  String     @unique // code court pour inviter par lien, sans système d'amis
+  status      DuelStatus @default(PENDING)
+  exerciseIds String[] // mêmes questions, même ordre pour les deux joueurs
+
+  challengerId         String
+  challengerAnswers    Json? // { exerciseId: réponse }
+  challengerScore      Float? // nombre de bonnes réponses (0..N)
+  challengerProgress   Int       @default(0) // questions répondues (progression live)
+  challengerFinishedAt DateTime?
+
+  opponentId         String? // null tant que l'invité n'a pas rejoint
+  opponentAnswers    Json?
+  opponentScore      Float?
+  opponentProgress   Int       @default(0)
+  opponentFinishedAt DateTime?
+
+  createdAt  DateTime @default(now())
+  expiresAt  DateTime
+  challenger User     @relation("duelChallenger", fields: [challengerId], references: [id], onDelete: Cascade)
+  opponent   User?    @relation("duelOpponent", fields: [opponentId], references: [id], onDelete: Cascade)
+
+  @@index([challengerId, createdAt])
+  @@index([opponentId, createdAt])
+  @@index([status, expiresAt])
 }
 
 // ───────────── Monétisation ─────────────

@@ -17,6 +17,7 @@ export const TEMPLATES = {
   daily_reminder: ["name", "count"],
   payment_success: ["plan", "date"],
   phone_otp: ["code"],
+  duel_result: ["opponent", "score"],
 } as const;
 export type Template = keyof typeof TEMPLATES;
 type Params = Record<string, string>;

@@ -97,7 +97,8 @@
     "parent": "Mes enfants",
     "admin": "Administration",
     "learn": "Cours",
-    "revision": "Révisions"
+    "revision": "Révisions",
+    "duel": "Duels"
   },
   "levels": {
     "GAP": "Lacune",
@@ -398,7 +399,8 @@
   "notify": {
     "daily_reminder": "Prépa CM : bonsoir {name}, tes {count} exercices du jour t'attendent. 15 minutes suffisent !",
     "payment_success": "Prépa CM : paiement reçu. Ta formule {plan} est active jusqu'au {date}. Bon courage !",
-    "phone_otp": "Prépa CM : ton code de vérification est {code}. Il expire dans 10 minutes. Ne le donne à personne."
+    "phone_otp": "Prépa CM : ton code de vérification est {code}. Il expire dans 10 minutes. Ne le donne à personne.",
+    "duel_result": "Prépa CM : ton duel contre {opponent} est terminé. Score : {score}. Reviens en lancer un autre !"
   },
   "account": {
     "title": "Mon compte",
@@ -1017,5 +1019,70 @@
     "forExams": "Au programme de",
     "breadcrumbHome": "Accueil",
     "unverifiedBanner": "⚠️ Contenu en cours de vérification. Ce cours n'a pas encore été relu par un enseignant : vérifie les informations importantes (dates, chiffres, formules) avant un examen."
+  },
+  "duel": {
+    "title": "Duels",
+    "intro": "Défie un autre élève sur une matière : mêmes questions, scores comparés.",
+    "newTitle": "Lancer un défi",
+    "subject": "Matière",
+    "mode": "Mode",
+    "modeAsync": "En différé",
+    "modeAsyncHelp": "Tu joues maintenant, ton adversaire quand il veut.",
+    "modeLive": "En direct",
+    "modeLiveHelp": "Vous jouez en même temps.",
+    "create": "Créer le défi",
+    "noSubjects": "Aucune matière n'a encore assez de questions pour ton examen.",
+    "join": "Rejoindre un défi",
+    "joinHelp": "Saisis le code reçu, ou ouvre le lien partagé.",
+    "code": "Code du défi",
+    "joinBtn": "Rejoindre",
+    "myDuels": "Mes défis",
+    "noDuels": "Aucun défi pour l'instant.",
+    "vs": "contre {name}",
+    "vsPending": "En attente d'un adversaire",
+    "you": "Toi",
+    "question": "Question {n} sur {total}",
+    "submit": "Valider mes réponses",
+    "lobbyTitle": "Salon du défi",
+    "lobbyWait": "En attente que ton adversaire rejoigne…",
+    "share": "Partage ce code ou ce lien :",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "waitTitle": "Réponses envoyées",
+    "waitScore": "Ton score : {score} / {total}",
+    "waitOpponent": "En attente que {name} termine…",
+    "resultTitle": "Résultat du duel",
+    "won": "Tu as gagné !",
+    "lost": "Tu as perdu.",
+    "draw": "Égalité !",
+    "scoreLine": "{me} : {meScore} — {opponent} : {opponentScore}",
+    "live": "Direct",
+    "liveProgress": "{name} : {done} / {total}",
+    "opponentDone": "{name} a terminé",
+    "backToList": "Retour aux défis",
+    "seeResult": "Voir le résultat",
+    "decline": "Refuser",
+    "declined": "Défi refusé.",
+    "closed": "Ce défi est clos.",
+    "expiredNote": "Ce défi a expiré.",
+    "anon": "Adversaire",
+    "status": {
+      "PENDING": "En attente",
+      "ACTIVE": "En cours",
+      "COMPLETED": "Terminé",
+      "DECLINED": "Refusé",
+      "EXPIRED": "Expiré"
+    },
+    "errors": {
+      "generic": "Action impossible.",
+      "notFound": "Défi introuvable.",
+      "ownDuel": "Tu ne peux pas rejoindre ton propre défi.",
+      "taken": "Ce défi a déjà un adversaire.",
+      "unavailable": "Ce défi n'est plus disponible.",
+      "expired": "Ce défi a expiré.",
+      "rateLimited": "Trop de défis créés. Réessaie plus tard.",
+      "noContent": "Pas assez de questions pour cette matière.",
+      "noProfile": "Choisis d'abord ton examen."
+    }
   }
 }
