@@ -1,0 +1,280 @@
+{
+  "slug": "cep-ea-instruments",
+  "locale": "fr",
+  "topicCode": "CEP.EA_INSTRUMENTS",
+  "title": "Les instruments de musique et leurs familles",
+  "subject": "EA",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Éducation artistique : éducation musicale",
+  "order": 4,
+  "status": "PUBLISHED",
+  "durationMin": 35,
+  "objectives": [
+    "Nommer les trois grandes familles d'instruments",
+    "Classer un instrument selon la façon d'en jouer",
+    "Reconnaître des instruments traditionnels du Cameroun"
+  ],
+  "competences": [
+    "Associer un instrument à sa famille",
+    "Expliquer comment un instrument produit le son"
+  ],
+  "prerequisites": ["CEP.EA_MUSIQUE"],
+  "syllabusRefs": ["CEP.EA.INST.1"],
+  "sources": ["cep-alemnge-ijtsrd-2019", "cep-minedub-curriculum-primaire-2018"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "Au Cameroun, on entend le **balafon**, le **tam-tam**, la **flûte** et bien d'autres instruments. Chaque instrument produit le son d'une façon : on le **frappe**, on **souffle** dedans ou on fait vibrer ses **cordes**. Cette leçon classe les instruments en trois grandes familles."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois familles d'instruments",
+      "md": "On range les instruments selon la manière d'en jouer :\n\n- les **percussions** : on les **frappe** ou on les **secoue** (tam-tam, balafon, tambour, maracas) ;\n- les instruments à **vent** : on **souffle** dedans (flûte, trompette) ;\n- les instruments à **cordes** : on fait vibrer des **cordes** en les pinçant ou en les frottant (guitare, harpe).",
+      "simpler": "Percussions = on frappe ; vent = on souffle ; cordes = on fait vibrer des cordes.",
+      "more": "Le balafon est une percussion faite de lames de bois que l'on frappe avec des baguettes."
+    },
+    {
+      "type": "explain",
+      "title": "Comment naît le son",
+      "md": "Le son naît toujours d'une **vibration** :\n\n- dans une **percussion**, c'est la peau du tambour ou la lame qui vibre quand on la frappe ;\n- dans un instrument à **vent**, c'est l'**air** qui vibre quand on souffle ;\n- dans un instrument à **cordes**, c'est la **corde** qui vibre.\n\nPlus la vibration est rapide, plus le son est **aigu**.",
+      "simpler": "Le son vient d'une vibration : d'une peau, de l'air ou d'une corde.",
+      "more": "Une corde courte et tendue vibre vite et donne un son aigu ; une corde longue donne un son grave."
+    },
+    {
+      "type": "example",
+      "title": "Classer un instrument",
+      "statement": "Dans quelle famille ranger la flûte ?",
+      "steps": [
+        "Pour jouer de la flûte, on souffle dedans.",
+        "C'est un instrument à **vent**."
+      ],
+      "result": "La flûte est un instrument à vent."
+    },
+    {
+      "type": "example",
+      "title": "Le balafon",
+      "statement": "On joue du balafon en frappant ses lames de bois avec des baguettes. À quelle famille appartient-il ?",
+      "steps": [
+        "On le frappe pour produire le son.",
+        "C'est une **percussion**."
+      ],
+      "result": "Le balafon est une percussion."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Classer la guitare parmi les percussions.",
+      "why": "On fait vibrer les cordes de la guitare ; on ne la frappe pas pour jouer.",
+      "right": "La guitare est un instrument à cordes."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que la flûte a des cordes.",
+      "why": "La flûte n'a pas de cordes : on souffle dedans, c'est l'air qui vibre.",
+      "right": "La flûte est un instrument à vent."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Comment joue-t-on du tam-tam ?",
+        "choices": [
+          { "id": "a", "label": "en le frappant" },
+          { "id": "b", "label": "en soufflant dedans", "whyWrong": "On souffle dans un instrument à vent, pas dans un tam-tam." },
+          { "id": "c", "label": "en pinçant des cordes", "whyWrong": "Le tam-tam n'a pas de cordes." }
+        ],
+        "answer": "a",
+        "hint": "C'est une percussion.",
+        "steps": ["On frappe le tam-tam : c'est une percussion."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : la flûte est un instrument à vent.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "On souffle dedans.",
+        "steps": ["On souffle dans la flûte : instrument à vent."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque instrument à sa famille.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "tam-tam" },
+            { "id": "2", "label": "flûte" },
+            { "id": "3", "label": "guitare" }
+          ],
+          "right": [
+            { "id": "a", "label": "percussion" },
+            { "id": "b", "label": "vent" },
+            { "id": "c", "label": "cordes" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+        "hint": "Frappe, souffle ou cordes ?",
+        "steps": ["tam-tam = percussion, flûte = vent, guitare = cordes."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complète : on produit le son de la flûte en ___ dedans.",
+        "answer": "[\"soufflant\"]",
+        "data": { "blanks": [{ "accept": ["soufflant"] }] },
+        "hint": "Avec l'air.",
+        "steps": ["On souffle dans la flûte."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "À quelle famille appartient le balafon ?",
+        "choices": [
+          { "id": "a", "label": "les percussions" },
+          { "id": "b", "label": "les instruments à vent", "whyWrong": "On ne souffle pas dans un balafon." },
+          { "id": "c", "label": "les cordes", "whyWrong": "Le balafon n'a pas de cordes : il a des lames de bois." }
+        ],
+        "answer": "a",
+        "hint": "On frappe ses lames.",
+        "steps": ["On frappe les lames du balafon : c'est une percussion."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Coche les instruments à cordes.",
+        "choices": [
+          { "id": "a", "label": "la guitare" },
+          { "id": "b", "label": "la harpe" },
+          { "id": "c", "label": "le tambour", "whyWrong": "Le tambour est une percussion." },
+          { "id": "d", "label": "la trompette", "whyWrong": "La trompette est un instrument à vent." }
+        ],
+        "answer": "a,b",
+        "hint": "Qu'est-ce qui a des cordes ?",
+        "steps": ["La guitare et la harpe ont des cordes."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Trois familles d'instruments : percussions, vent et cordes.",
+        "Percussions : on frappe ou on secoue (tam-tam, balafon, tambour).",
+        "Vent : on souffle dedans (flûte, trompette).",
+        "Cordes : on fait vibrer des cordes (guitare, harpe).",
+        "Le son naît d'une vibration ; plus elle est rapide, plus le son est aigu."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Percussions", "back": "On les frappe ou on les secoue (tam-tam, balafon)." },
+        { "front": "Instruments à vent", "back": "On souffle dedans (flûte, trompette)." },
+        { "front": "Instruments à cordes", "back": "On fait vibrer des cordes (guitare, harpe)." },
+        { "front": "Balafon", "back": "Une percussion à lames de bois (Cameroun)." },
+        { "front": "Origine du son", "back": "Une vibration : peau, air ou corde." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Dans quel instrument souffle-t-on pour jouer ?",
+          "choices": [
+            { "id": "a", "label": "la trompette" },
+            { "id": "b", "label": "le tam-tam", "whyWrong": "On frappe le tam-tam." },
+            { "id": "c", "label": "la guitare", "whyWrong": "On fait vibrer les cordes de la guitare." }
+          ],
+          "answer": "a",
+          "hint": "Instrument à vent.",
+          "steps": ["On souffle dans la trompette."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : le son d'un instrument naît toujours d'une vibration.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Peau, air ou corde.",
+          "steps": ["Le son vient d'une vibration."]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Complète : un instrument que l'on frappe ou que l'on secoue est une ___.",
+          "answer": "[\"percussion\"]",
+          "data": { "blanks": [{ "accept": ["percussion"] }] },
+          "hint": "Tam-tam, tambour.",
+          "steps": ["C'est une percussion."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Pourquoi une corde courte et tendue donne-t-elle un son aigu ?",
+          "choices": [
+            { "id": "a", "label": "Parce qu'elle vibre plus vite." },
+            { "id": "b", "label": "Parce qu'elle vibre plus lentement.", "whyWrong": "Une vibration lente donne un son grave, pas aigu." },
+            { "id": "c", "label": "Parce qu'elle ne vibre pas.", "whyWrong": "Sans vibration, il n'y aurait pas de son." }
+          ],
+          "answer": "a",
+          "hint": "Vibration rapide = son aigu.",
+          "steps": ["Une corde courte et tendue vibre vite : son aigu."]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 4,
+          "prompt": "Associe chaque instrument à sa famille.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "balafon" },
+              { "id": "2", "label": "flûte" },
+              { "id": "3", "label": "harpe" }
+            ],
+            "right": [
+              { "id": "a", "label": "percussion" },
+              { "id": "b", "label": "vent" },
+              { "id": "c", "label": "cordes" }
+            ]
+          },
+          "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+          "hint": "Frappe, souffle ou cordes ?",
+          "steps": ["balafon = percussion, flûte = vent, harpe = cordes."]
+        }
+      ]
+    }
+  ]
+}
