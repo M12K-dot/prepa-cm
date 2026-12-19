@@ -6,6 +6,7 @@ import {
   chooseExercises,
   duelWinner,
   DUEL_EXPIRY_DAYS,
+  DUEL_MATCH_TTL_SEC,
   DUEL_SIZE,
   makeInviteCode,
   normalizeInviteCode,
@@ -61,6 +62,36 @@ export async function createDuel(userId: string, input: { mode: DuelMode; subjec
   const inviteCode = await uniqueInviteCode();
   const expiresAt = new Date(now.getTime() + DUEL_EXPIRY_DAYS * 86_400_000);
   return db.duel.create({ data: { mode: input.mode, examCode, subjectCode: input.subjectCode, challengerId: userId, inviteCode, exerciseIds, expiresAt } });
+}
+
+// Matching « comme un jeu vidéo » : on attribue à l'élève un défi ouvert en attente qui correspond
+// (même examen, matière, mode ; adversaire en ligne), sinon on crée le sien et il attend un adversaire.
+// En ligne (LIVE) = défi ouvert dont le TTL court est prolongé à chaque sondage : un joueur hors ligne
+// n'est plus appariable. Aucune donnée perso : on ne connaît que le pseudonyme (public mineur).
+export async function findMatch(userId: string, input: { mode: DuelMode; subjectCode: string }, now = new Date()): Promise<Duel> {
+  if (!(await rateLimit(`duel:create:${userId}`, 20, 3600)).ok) throw new DuelError("rate_limited");
+  const profile = await db.studentProfile.findUnique({ where: { userId }, select: { targetExam: true } });
+  const examCode = profile?.targetExam;
+  if (!examCode) throw new DuelError("no_profile");
+  const pool = await db.exercise.findMany({ where: poolWhere(examCode, input.subjectCode), select: { id: true, topicId: true } });
+  if (pool.length === 0) throw new DuelError("no_content");
+
+  // 1) Un adversaire attend déjà pour ces conditions : on le rejoint (le plus ancien d'abord).
+  const waiting = await db.duel.findFirst({
+    where: { open: true, status: "PENDING", opponentId: null, mode: input.mode, examCode, subjectCode: input.subjectCode, challengerId: { not: userId }, expiresAt: { gt: now } },
+    orderBy: { createdAt: "asc" },
+  });
+  if (waiting) {
+    const { count } = await db.duel.updateMany({ where: { id: waiting.id, opponentId: null, status: "PENDING" }, data: { opponentId: userId, status: "ACTIVE" } });
+    if (count === 1) return { ...waiting, opponentId: userId, status: "ACTIVE" };
+    // course perdue (un autre l'a pris à l'instant) : on crée le nôtre ci-dessous.
+  }
+
+  // 2) Personne en attente : on crée un défi ouvert et on patiente (le salon sonde jusqu'à l'arrivée d'un adversaire).
+  const ttlMs = input.mode === "LIVE" ? DUEL_MATCH_TTL_SEC * 1000 : DUEL_EXPIRY_DAYS * 86_400_000;
+  const exerciseIds = chooseExercises(pool, DUEL_SIZE, Math.random);
+  const inviteCode = await uniqueInviteCode();
+  return db.duel.create({ data: { mode: input.mode, examCode, subjectCode: input.subjectCode, challengerId: userId, inviteCode, exerciseIds, expiresAt: new Date(now.getTime() + ttlMs), open: true } });
 }
 
 // L'invité rejoint par code (ou lien) : aucun système d'amis. Il devient l'adversaire et le duel passe ACTIVE.
@@ -286,6 +317,10 @@ export async function pollDuel(userId: string, duelId: string, progress: number,
   const myProgress = role === "challenger" ? duel.challengerProgress : duel.opponentProgress;
   if (!meFinished && clamped > myProgress) {
     await db.duel.update({ where: { id: duel.id }, data: role === "challenger" ? { challengerProgress: clamped } : { opponentProgress: clamped } });
+  }
+  // Keepalive matching : tant que le joueur sonde son défi ouvert en attente, on prolonge son TTL (il reste « en ligne »).
+  if (duel.open && duel.status === "PENDING") {
+    await db.duel.update({ where: { id: duel.id }, data: { expiresAt: new Date(now.getTime() + DUEL_MATCH_TTL_SEC * 1000) } });
   }
   return {
     status: duel.status,

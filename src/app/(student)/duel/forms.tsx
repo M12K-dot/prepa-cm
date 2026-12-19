@@ -4,16 +4,14 @@ import { useActionState } from "react";
 import { useTranslations } from "next-intl";
 import { btn } from "@/lib/ui";
 import type { DuelSubject } from "@/server/duel";
-import { createDuelAction, joinDuelAction } from "./actions";
+import { createDuelAction, findMatchAction, joinDuelAction } from "./actions";
 
 const INPUT = "mt-1 w-full rounded-lg border border-line bg-surface p-3 text-ink";
 
-export function CreateDuelForm({ subjects }: { subjects: DuelSubject[] }) {
+function SubjectModeFields({ subjects }: { subjects: DuelSubject[] }) {
   const t = useTranslations("duel");
-  const [state, action, pending] = useActionState(createDuelAction, undefined);
-  if (subjects.length === 0) return <p className="mt-2 text-muted">{t("noSubjects")}</p>;
   return (
-    <form action={action} className="mt-4 grid gap-4">
+    <>
       <label>{t("subject")}
         <select name="subjectCode" required className={INPUT} defaultValue={subjects[0].code}>
           {subjects.map((s) => <option key={s.code} value={s.code}>{s.name}</option>)}
@@ -30,6 +28,31 @@ export function CreateDuelForm({ subjects }: { subjects: DuelSubject[] }) {
           <span><span className="font-medium">{t("modeLive")}</span><span className="block text-sm text-muted">{t("modeLiveHelp")}</span></span>
         </label>
       </fieldset>
+    </>
+  );
+}
+
+// Matching : trouve un adversaire en ligne qui remplit les conditions, sinon met l'élève en attente.
+export function MatchForm({ subjects }: { subjects: DuelSubject[] }) {
+  const t = useTranslations("duel");
+  const [state, action, pending] = useActionState(findMatchAction, undefined);
+  if (subjects.length === 0) return <p className="mt-2 text-muted">{t("noSubjects")}</p>;
+  return (
+    <form action={action} className="mt-4 grid gap-4">
+      <SubjectModeFields subjects={subjects} />
+      {state?.error && <p role="alert" className="text-red-600">{t(`errors.${state.error}`)}</p>}
+      <button disabled={pending} className={btn("primary")}>{t("matchFind")}</button>
+    </form>
+  );
+}
+
+export function CreateDuelForm({ subjects }: { subjects: DuelSubject[] }) {
+  const t = useTranslations("duel");
+  const [state, action, pending] = useActionState(createDuelAction, undefined);
+  if (subjects.length === 0) return <p className="mt-2 text-muted">{t("noSubjects")}</p>;
+  return (
+    <form action={action} className="mt-4 grid gap-4">
+      <SubjectModeFields subjects={subjects} />
       {state?.error && <p role="alert" className="text-red-600">{t(`errors.${state.error}`)}</p>}
       <button disabled={pending} className={btn("primary")}>{t("create")}</button>
     </form>

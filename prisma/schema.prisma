@@ -496,6 +496,7 @@ model Duel {
   examCode    String
   subjectCode String
   inviteCode  String     @unique // code court pour inviter par lien, sans système d'amis
+  open        Boolean    @default(false) // matching : défi ouvert, n'importe quel élève admissible peut rejoindre (sans code)
   status      DuelStatus @default(PENDING)
   exerciseIds String[] // mêmes questions, même ordre pour les deux joueurs
 
@@ -519,6 +520,7 @@ model Duel {
   @@index([challengerId, createdAt])
   @@index([opponentId, createdAt])
   @@index([status, expiresAt])
+  @@index([open, status, subjectCode, mode]) // file de matching : défis ouverts en attente par matière/mode
 }
 
 // ───────────── Monétisation ─────────────

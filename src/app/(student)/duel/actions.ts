@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
-import { createDuel, declineDuel, DuelError, joinDuel, submitDuel, type DuelOutcome } from "@/server/duel";
+import { createDuel, declineDuel, DuelError, findMatch, joinDuel, submitDuel, type DuelOutcome } from "@/server/duel";
 import { requireUser } from "@/server/session";
 
 const idSchema = z.string().min(1).max(64);
@@ -42,6 +42,20 @@ export async function createDuelAction(_prev: CreateDuelState, form: FormData): 
   let duelId: string;
   try {
     duelId = (await createDuel(userId, input.data)).id;
+  } catch (e) {
+    return { error: errorKey(e) };
+  }
+  redirect(`/duel/${duelId}`);
+}
+
+// Matching : attribue un adversaire en ligne qui correspond, ou crée un défi ouvert en attente.
+export async function findMatchAction(_prev: CreateDuelState, form: FormData): Promise<CreateDuelState> {
+  const { userId } = await requireUser();
+  const input = z.object({ mode: z.enum(["ASYNC", "LIVE"]), subjectCode: idSchema }).safeParse({ mode: form.get("mode"), subjectCode: form.get("subjectCode") });
+  if (!input.success) return { error: "generic" };
+  let duelId: string;
+  try {
+    duelId = (await findMatch(userId, input.data)).id;
   } catch (e) {
     return { error: errorKey(e) };
   }

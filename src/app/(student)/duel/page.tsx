@@ -4,7 +4,7 @@ import { getTranslations } from "next-intl/server";
 import { db } from "@/lib/db";
 import { duelSubjects, listDuels, type DuelSummary } from "@/server/duel";
 import { requireUser } from "@/server/session";
-import { CreateDuelForm, JoinDuelForm } from "./forms";
+import { CreateDuelForm, JoinDuelForm, MatchForm } from "./forms";
 
 const STATUS_STYLE = {
   PENDING: "bg-amber-100 text-amber-800 dark:bg-amber-500/15 dark:text-amber-200",
@@ -33,7 +33,14 @@ export default async function DuelPage({ searchParams }: { searchParams: Promise
       <p className="mt-2 text-muted">{t("intro")}</p>
 
       <section className="mt-8 rounded-xl bg-surface p-4 shadow-sm ring-1 ring-line">
+        <h2 className="text-lg font-bold">{t("match")}</h2>
+        <p className="mt-1 text-sm text-muted">{t("matchHelp")}</p>
+        <MatchForm subjects={subjects} />
+      </section>
+
+      <section className="mt-6 rounded-xl bg-surface p-4 shadow-sm ring-1 ring-line">
         <h2 className="text-lg font-bold">{t("newTitle")}</h2>
+        <p className="mt-1 text-sm text-muted">{t("newHelp")}</p>
         <CreateDuelForm subjects={subjects} />
       </section>
 

@@ -4,6 +4,7 @@ import { gradeFraction, type Gradable } from "./grading";
 
 export const DUEL_SIZE = 5; // nombre de questions par duel
 export const DUEL_EXPIRY_DAYS = 7; // un défi non terminé expire au bout de 7 jours
+export const DUEL_MATCH_TTL_SEC = 120; // matching LIVE : un défi ouvert en attente expire en 2 min, prolongé à chaque sondage (seul un joueur en ligne reste appariable)
 
 export type DuelWinner = "challenger" | "opponent" | "draw";
 
