@@ -1,0 +1,282 @@
+{
+  "slug": "cep-eps-athletisme",
+  "locale": "fr",
+  "topicCode": "CEP.EPS_ATHLETISME",
+  "title": "L'athlétisme : courses, sauts et lancers",
+  "subject": "EPS",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "EPS : les activités athlétiques",
+  "order": 3,
+  "status": "PUBLISHED",
+  "durationMin": 35,
+  "objectives": [
+    "Nommer les trois grandes familles de l'athlétisme",
+    "Classer une épreuve dans sa famille",
+    "Distinguer vitesse et endurance dans les courses"
+  ],
+  "competences": [
+    "Associer une épreuve d'athlétisme à sa famille",
+    "Choisir l'effort adapté selon la distance de course"
+  ],
+  "prerequisites": ["CEP.EPS_BIENFAITS"],
+  "syllabusRefs": ["CEP.EPS.ATH.1"],
+  "sources": ["cep-alemnge-ijtsrd-2019", "cep-minedub-curriculum-primaire-2018"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À la fête du sport de l'école, on **court**, on **saute** et on **lance**. Ce sont les trois grandes familles de l'**athlétisme**. Cette leçon présente ces épreuves et apprend à distinguer la course de vitesse de la course d'endurance."
+    },
+    {
+      "type": "explain",
+      "title": "Les trois familles de l'athlétisme",
+      "md": "L'athlétisme regroupe trois grandes familles d'épreuves :\n\n- les **courses** : courir le plus vite ou le plus longtemps (100 m, relais, endurance) ;\n- les **sauts** : sauter le plus loin ou le plus haut (saut en longueur, saut en hauteur) ;\n- les **lancers** : lancer un objet le plus loin possible (lancer de balle, lancer de poids).",
+      "simpler": "Athlétisme = courir, sauter, lancer.",
+      "more": "Dans une compétition, les courses se mesurent en secondes, les sauts et les lancers en mètres."
+    },
+    {
+      "type": "explain",
+      "title": "Vitesse ou endurance ?",
+      "md": "Dans les courses, on adapte l'effort à la **distance** :\n\n- **course de vitesse** (sprint, comme le 100 m) : on court **très vite** sur une **courte** distance.\n- **course d'endurance** (demi-fond, longue distance) : on court **moins vite** mais **longtemps**, en gérant sa respiration.\n\nPartir trop vite sur une longue distance épuise avant la fin.",
+      "simpler": "Courte distance = vitesse (sprint). Longue distance = endurance (courir longtemps).",
+      "more": "Dans un relais, chaque coureur court une partie puis passe le témoin au suivant."
+    },
+    {
+      "type": "example",
+      "title": "Classer une épreuve",
+      "statement": "Dans quelle famille classer le saut en longueur ?",
+      "steps": [
+        "On s'élance et on saute le plus loin possible.",
+        "C'est une épreuve de la famille des **sauts**."
+      ],
+      "result": "Le saut en longueur est un saut."
+    },
+    {
+      "type": "example",
+      "title": "Vitesse ou endurance ?",
+      "statement": "Pour courir 1 000 mètres, quel type d'effort faut-il ?",
+      "steps": [
+        "1 000 mètres est une longue distance.",
+        "Il faut de l'**endurance** : courir à un rythme régulier, sans partir trop vite."
+      ],
+      "result": "Il faut de l'endurance."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Partir à toute vitesse dès le départ d'une course de 1 000 mètres.",
+      "why": "Sur une longue distance, partir trop vite épuise le coureur avant la fin.",
+      "right": "Sur une longue distance, on garde un rythme régulier (endurance)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Classer le lancer de poids parmi les courses.",
+      "why": "Lancer un objet le plus loin possible appartient à la famille des lancers.",
+      "right": "Le lancer de poids est un lancer."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Le 100 mètres est une course de…",
+        "choices": [
+          { "id": "a", "label": "vitesse" },
+          { "id": "b", "label": "endurance", "whyWrong": "L'endurance concerne les longues distances." },
+          { "id": "c", "label": "lancer", "whyWrong": "Le lancer n'est pas une course." }
+        ],
+        "answer": "a",
+        "hint": "Courte distance, très rapide.",
+        "steps": ["Le 100 m est une course de vitesse (sprint)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : le saut en longueur est une épreuve d'athlétisme.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "Courir, sauter, lancer.",
+        "steps": ["Le saut en longueur fait partie de la famille des sauts."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque épreuve à sa famille.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "100 mètres" },
+            { "id": "2", "label": "saut en hauteur" },
+            { "id": "3", "label": "lancer de balle" },
+            { "id": "4", "label": "relais" }
+          ],
+          "right": [
+            { "id": "a", "label": "course" },
+            { "id": "b", "label": "saut" },
+            { "id": "c", "label": "lancer" },
+            { "id": "d", "label": "course (par équipe)" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\",\"4\":\"d\"}",
+        "hint": "Course, saut ou lancer ?",
+        "steps": ["100 m et relais = courses, saut en hauteur = saut, lancer de balle = lancer."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complète : les trois grandes familles de l'athlétisme sont les courses, les sauts et les ___.",
+        "answer": "[\"lancers\"]",
+        "data": { "blanks": [{ "accept": ["lancers", "lancer"] }] },
+        "hint": "Envoyer un objet le plus loin possible.",
+        "steps": ["La troisième famille est celle des lancers."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Pour courir une longue distance, de quelle qualité a-t-on surtout besoin ?",
+        "choices": [
+          { "id": "a", "label": "d'endurance" },
+          { "id": "b", "label": "de vitesse pure seulement", "whyWrong": "La vitesse pure sert aux courtes distances, pas aux longues." },
+          { "id": "c", "label": "de force pour lancer", "whyWrong": "La force de lancer n'a pas de rapport avec une course longue." }
+        ],
+        "answer": "a",
+        "hint": "Courir longtemps à un rythme régulier.",
+        "steps": ["Une longue distance demande de l'endurance."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Coche les épreuves qui sont des courses.",
+        "choices": [
+          { "id": "a", "label": "le 100 mètres" },
+          { "id": "b", "label": "le relais" },
+          { "id": "c", "label": "le saut en longueur", "whyWrong": "C'est un saut, pas une course." },
+          { "id": "d", "label": "le lancer de poids", "whyWrong": "C'est un lancer, pas une course." }
+        ],
+        "answer": "a,b",
+        "hint": "Dans quelle famille court-on ?",
+        "steps": ["Le 100 m et le relais sont des courses."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "L'athlétisme comprend trois familles : les courses, les sauts et les lancers.",
+        "Courses de vitesse (sprint, 100 m) : très vite sur une courte distance.",
+        "Courses d'endurance (longue distance) : moins vite mais longtemps, à rythme régulier.",
+        "Sauts : saut en longueur, saut en hauteur. Lancers : lancer de balle, lancer de poids.",
+        "Les courses se mesurent en secondes ; les sauts et les lancers en mètres."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Les trois familles", "back": "Courses, sauts, lancers." },
+        { "front": "Course de vitesse", "back": "Très vite sur une courte distance (100 m)." },
+        { "front": "Course d'endurance", "back": "Moins vite mais longtemps (longue distance)." },
+        { "front": "Saut en longueur", "back": "Famille des sauts." },
+        { "front": "Lancer de poids", "back": "Famille des lancers." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "À quelle famille appartient le lancer de balle ?",
+          "choices": [
+            { "id": "a", "label": "les lancers" },
+            { "id": "b", "label": "les courses", "whyWrong": "On ne court pas, on lance un objet." },
+            { "id": "c", "label": "les sauts", "whyWrong": "On ne saute pas, on lance un objet." }
+          ],
+          "answer": "a",
+          "hint": "On envoie un objet loin.",
+          "steps": ["Le lancer de balle est un lancer."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : sur une longue distance, il vaut mieux garder un rythme régulier que partir à toute vitesse.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Endurance.",
+          "steps": ["Un rythme régulier évite l'épuisement avant la fin."]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Complète : une course très rapide sur une courte distance est une course de ___.",
+          "answer": "[\"vitesse\"]",
+          "data": { "blanks": [{ "accept": ["vitesse"] }] },
+          "hint": "Le sprint.",
+          "steps": ["C'est une course de vitesse."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Dans un relais, que passe un coureur au coureur suivant ?",
+          "choices": [
+            { "id": "a", "label": "le témoin" },
+            { "id": "b", "label": "le poids", "whyWrong": "Le poids se lance, il ne se passe pas dans un relais." },
+            { "id": "c", "label": "la haie", "whyWrong": "La haie est un obstacle à franchir, pas un objet à passer." }
+          ],
+          "answer": "a",
+          "hint": "Un petit bâton.",
+          "steps": ["Dans un relais, on passe le témoin au coureur suivant."]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 4,
+          "prompt": "Associe chaque épreuve à sa famille.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "course d'endurance" },
+              { "id": "2", "label": "saut en hauteur" },
+              { "id": "3", "label": "lancer de poids" }
+            ],
+            "right": [
+              { "id": "a", "label": "course" },
+              { "id": "b", "label": "saut" },
+              { "id": "c", "label": "lancer" }
+            ]
+          },
+          "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+          "hint": "Courir, sauter ou lancer ?",
+          "steps": ["endurance = course, saut en hauteur = saut, poids = lancer."]
+        }
+      ]
+    }
+  ]
+}
