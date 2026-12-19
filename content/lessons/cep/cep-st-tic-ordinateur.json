@@ -1,0 +1,282 @@
+{
+  "slug": "cep-st-tic-ordinateur",
+  "locale": "fr",
+  "topicCode": "CEP.ST_TIC",
+  "title": "L'ordinateur et les TIC",
+  "subject": "ST",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Sciences et technologie : les TIC",
+  "order": 6,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Nommer les principales parties d'un ordinateur",
+    "Distinguer périphériques d'entrée et périphériques de sortie",
+    "Adopter un bon usage d'Internet et protéger ses informations"
+  ],
+  "competences": [
+    "Associer chaque élément de l'ordinateur à sa fonction",
+    "Reconnaître un comportement sûr sur Internet"
+  ],
+  "prerequisites": [],
+  "syllabusRefs": ["CEP.ST.TIC.1"],
+  "sources": ["cep-alemnge-ijtsrd-2019", "cep-minedub-curriculum-primaire-2018"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À l'école ou au cybercafé, l'**ordinateur** sert à écrire, calculer, chercher des informations et communiquer. **TIC** veut dire **Technologies de l'Information et de la Communication**. Cette leçon présente les parties d'un ordinateur, leurs rôles, et les règles d'un bon usage d'Internet."
+    },
+    {
+      "type": "explain",
+      "title": "Les parties d'un ordinateur",
+      "md": "Un ordinateur comprend :\n\n- l'**unité centrale** : c'est le « cerveau » qui traite les informations.\n- l'**écran** (moniteur) : il **affiche** les informations.\n- le **clavier** : il sert à **taper** du texte et des chiffres.\n- la **souris** : elle sert à **pointer** et cliquer.\n\nLe **matériel** (les parties qu'on touche) est différent du **logiciel** (les programmes, qu'on ne touche pas).",
+      "simpler": "Unité centrale = cerveau, écran = affiche, clavier = on tape, souris = on clique.",
+      "more": "En anglais, le matériel se dit *hardware* et le logiciel *software*."
+    },
+    {
+      "type": "explain",
+      "title": "Entrée et sortie",
+      "md": "On classe les **périphériques** selon le sens de l'information :\n\n- **Périphérique d'entrée** : il envoie des informations **vers** l'ordinateur (le **clavier**, la **souris**, le **micro**, le **scanner**).\n- **Périphérique de sortie** : il donne des informations **de** l'ordinateur vers l'utilisateur (l'**écran**, l'**imprimante**, le **haut-parleur**).",
+      "simpler": "Entrée = vers l'ordinateur (clavier, souris). Sortie = depuis l'ordinateur (écran, imprimante).",
+      "more": "Certains appareils font les deux, comme l'écran tactile (il affiche et reçoit le toucher)."
+    },
+    {
+      "type": "example",
+      "title": "Entrée ou sortie ?",
+      "statement": "L'imprimante est-elle un périphérique d'entrée ou de sortie ?",
+      "steps": [
+        "L'imprimante reçoit l'information de l'ordinateur et la met sur papier.",
+        "L'information va de l'ordinateur vers l'utilisateur : c'est une **sortie**."
+      ],
+      "result": "L'imprimante est un périphérique de sortie."
+    },
+    {
+      "type": "example",
+      "title": "À quoi sert chaque partie ?",
+      "statement": "Tu veux écrire ton nom dans l'ordinateur. Quelle partie utilises-tu ?",
+      "steps": [
+        "Pour taper des lettres, on utilise le **clavier**.",
+        "Le texte tapé s'affiche sur l'**écran**."
+      ],
+      "result": "On tape au clavier ; le résultat s'affiche à l'écran."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dire que l'écran est un périphérique d'entrée.",
+      "why": "L'écran affiche les informations de l'ordinateur : il va de l'ordinateur vers l'utilisateur.",
+      "right": "L'écran est un périphérique de sortie."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Donner son nom, son adresse ou un mot de passe à un inconnu sur Internet.",
+      "why": "Des personnes mal intentionnées peuvent s'en servir : ces informations doivent rester privées.",
+      "right": "On ne partage jamais ses informations personnelles en ligne et on demande à un adulte en cas de doute."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "À quoi sert le clavier ?",
+        "choices": [
+          { "id": "a", "label": "à taper du texte et des chiffres" },
+          { "id": "b", "label": "à afficher les images", "whyWrong": "C'est l'écran qui affiche les images." },
+          { "id": "c", "label": "à imprimer sur papier", "whyWrong": "C'est l'imprimante qui imprime." }
+        ],
+        "answer": "a",
+        "hint": "On appuie sur des touches.",
+        "steps": ["Le clavier sert à taper du texte et des chiffres."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : l'écran est un périphérique de sortie.",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "L'information va de l'ordinateur vers toi.",
+        "steps": ["L'écran affiche : c'est une sortie."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque élément à sa fonction.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "clavier" },
+            { "id": "2", "label": "souris" },
+            { "id": "3", "label": "écran" },
+            { "id": "4", "label": "imprimante" }
+          ],
+          "right": [
+            { "id": "a", "label": "taper du texte" },
+            { "id": "b", "label": "pointer et cliquer" },
+            { "id": "c", "label": "afficher les informations" },
+            { "id": "d", "label": "imprimer sur papier" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\",\"4\":\"d\"}",
+        "hint": "Quel appareil fait quoi ?",
+        "steps": ["clavier = taper, souris = pointer, écran = afficher, imprimante = imprimer."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Complète : un périphérique qui envoie des informations vers l'ordinateur est un périphérique d'___.",
+        "answer": "[\"entrée\"]",
+        "data": { "blanks": [{ "accept": ["entrée", "entree"] }] },
+        "hint": "Clavier, souris.",
+        "steps": ["Il envoie vers l'ordinateur : c'est une entrée."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Lequel de ces appareils est un périphérique de sortie ?",
+        "choices": [
+          { "id": "a", "label": "l'imprimante" },
+          { "id": "b", "label": "le clavier", "whyWrong": "Le clavier est un périphérique d'entrée." },
+          { "id": "c", "label": "la souris", "whyWrong": "La souris est un périphérique d'entrée." }
+        ],
+        "answer": "a",
+        "hint": "L'information sort de l'ordinateur.",
+        "steps": ["L'imprimante reçoit de l'ordinateur et met sur papier : c'est une sortie."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MULTI",
+        "difficulty": 3,
+        "prompt": "Coche les périphériques d'entrée.",
+        "choices": [
+          { "id": "a", "label": "le clavier" },
+          { "id": "b", "label": "la souris" },
+          { "id": "c", "label": "l'écran", "whyWrong": "L'écran est un périphérique de sortie." },
+          { "id": "d", "label": "le haut-parleur", "whyWrong": "Le haut-parleur est un périphérique de sortie." }
+        ],
+        "answer": "a,b",
+        "hint": "Qu'est-ce qui envoie vers l'ordinateur ?",
+        "steps": ["Clavier et souris = entrée ; écran et haut-parleur = sortie."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "TIC = Technologies de l'Information et de la Communication.",
+        "Parties : unité centrale (traite), écran (affiche), clavier (tape), souris (pointe).",
+        "Matériel = les parties qu'on touche ; logiciel = les programmes.",
+        "Entrée (vers l'ordinateur) : clavier, souris, micro, scanner. Sortie (depuis l'ordinateur) : écran, imprimante, haut-parleur.",
+        "Bon usage : ne jamais partager ses informations personnelles en ligne et demander à un adulte en cas de doute."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "TIC", "back": "Technologies de l'Information et de la Communication." },
+        { "front": "Unité centrale", "back": "Le « cerveau » qui traite les informations." },
+        { "front": "Périphérique d'entrée", "back": "Envoie vers l'ordinateur (clavier, souris)." },
+        { "front": "Périphérique de sortie", "back": "Donne depuis l'ordinateur (écran, imprimante)." },
+        { "front": "Sécurité en ligne", "back": "Ne jamais partager ses infos personnelles ; demander à un adulte." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quelle partie de l'ordinateur affiche les informations ?",
+          "choices": [
+            { "id": "a", "label": "l'écran" },
+            { "id": "b", "label": "le clavier", "whyWrong": "Le clavier sert à taper, pas à afficher." },
+            { "id": "c", "label": "la souris", "whyWrong": "La souris sert à pointer, pas à afficher." }
+          ],
+          "answer": "a",
+          "hint": "On regarde dedans.",
+          "steps": ["L'écran affiche les informations."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : la souris est un périphérique d'entrée.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Elle envoie des clics vers l'ordinateur.",
+          "steps": ["La souris envoie vers l'ordinateur : c'est une entrée."]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Complète : le sigle TIC signifie Technologies de l'Information et de la ___.",
+          "answer": "[\"Communication\"]",
+          "data": { "blanks": [{ "accept": ["Communication"] }] },
+          "hint": "Le « C » de TIC.",
+          "steps": ["TIC = Technologies de l'Information et de la Communication."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Un inconnu te demande ton mot de passe sur Internet. Que fais-tu ?",
+          "choices": [
+            { "id": "a", "label": "Je ne le donne pas et je préviens un adulte." },
+            { "id": "b", "label": "Je le donne pour être poli.", "whyWrong": "On ne donne jamais son mot de passe, même par politesse." },
+            { "id": "c", "label": "Je le mets sur un réseau social.", "whyWrong": "Partager un mot de passe en public est très dangereux." }
+          ],
+          "answer": "a",
+          "hint": "Les mots de passe restent secrets.",
+          "steps": ["On ne partage pas ses informations personnelles ; on prévient un adulte."]
+        },
+        {
+          "id": "q5",
+          "kind": "MATCH",
+          "difficulty": 4,
+          "prompt": "Classe chaque périphérique.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "clavier" },
+              { "id": "2", "label": "imprimante" },
+              { "id": "3", "label": "micro" }
+            ],
+            "right": [
+              { "id": "a", "label": "entrée" },
+              { "id": "b", "label": "sortie" },
+              { "id": "c", "label": "entrée (son)" }
+            ]
+          },
+          "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+          "hint": "Vers l'ordinateur ou depuis l'ordinateur ?",
+          "steps": ["clavier et micro = entrée ; imprimante = sortie."]
+        }
+      ]
+    }
+  ]
+}
