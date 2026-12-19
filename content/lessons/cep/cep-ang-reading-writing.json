@@ -1,0 +1,274 @@
+{
+  "slug": "cep-ang-reading-writing",
+  "locale": "fr",
+  "topicCode": "CEP.ANG_READING_WRITING",
+  "title": "Reading and writing : lire et écrire de courts textes en anglais",
+  "subject": "ANG",
+  "exams": ["CEP"],
+  "level": "CM2",
+  "series": [],
+  "chapter": "Anglais : communiquer",
+  "order": 6,
+  "status": "PUBLISHED",
+  "durationMin": 40,
+  "objectives": [
+    "Lire un court texte en anglais et répondre à des questions simples",
+    "Écrire une phrase correcte : majuscule, ponctuation, ordre des mots",
+    "Rédiger un court message personnel en anglais"
+  ],
+  "competences": [
+    "Comprendre l'essentiel d'un court texte en anglais",
+    "Écrire des phrases anglaises correctement ponctuées"
+  ],
+  "prerequisites": ["CEP.ANG_PRESENT"],
+  "syllabusRefs": ["CEP.ANG.RW.1"],
+  "sources": ["cep-minedub-curriculum-primaire-2018", "cep-alemnge-ijtsrd-2019"],
+  "blocks": [
+    {
+      "type": "intro",
+      "md": "À l'examen, on demande souvent de **lire** un court texte puis de **répondre** à des questions, et d'**écrire** quelques phrases sur soi. Exemple : « My name is Ada. I live in Buea. » Cette leçon apprend à lire pour comprendre et à écrire des phrases correctes."
+    },
+    {
+      "type": "explain",
+      "title": "Reading a short text (lire un court texte)",
+      "md": "Pour comprendre un texte en anglais :\n\n1. Lis le **titre** s'il y en a un.\n2. Lis tout le texte une fois, sans t'arrêter sur chaque mot.\n3. Repère les **mots-clés** (noms, lieux, nombres).\n4. Relis la **question**, puis cherche la réponse dans le texte.\n\nLes questions commencent souvent par : **What** (quoi), **Who** (qui), **Where** (où), **How old** (quel âge), **When** (quand).",
+      "simpler": "Lis le texte, repère les mots-clés, puis réponds à la question.",
+      "more": "La réponse est presque toujours écrite dans le texte : il suffit de la retrouver, pas de l'inventer."
+    },
+    {
+      "type": "explain",
+      "title": "Writing correct sentences (écrire des phrases correctes)",
+      "md": "Une phrase anglaise correcte respecte trois règles :\n\n- **Majuscule** au premier mot et aux **noms propres** (personnes, villes, jours) : *I live in Buea.*\n- **Ponctuation finale** : un point (**.**) pour une affirmation, un point d'interrogation (**?**) pour une question.\n- **Ordre des mots** : **Sujet + Verbe + Complément** : *I (sujet) eat (verbe) rice (complément).*",
+      "simpler": "Majuscule au début, point ou point d'interrogation à la fin, ordre sujet-verbe-complément.",
+      "more": "Le pronom **I** (je) s'écrit toujours avec une majuscule, même au milieu de la phrase."
+    },
+    {
+      "type": "example",
+      "title": "Reading comprehension (compréhension)",
+      "statement": "Lis : « My name is Ada. I am ten years old. I live in Buea. I like football. » Réponds : What is her name? How old is she? Where does she live?",
+      "steps": [
+        "What is her name? → **Her name is Ada.**",
+        "How old is she? → **She is ten years old.**",
+        "Where does she live? → **She lives in Buea.**"
+      ],
+      "result": "Chaque réponse se trouve directement dans le texte."
+    },
+    {
+      "type": "example",
+      "title": "Correcting a sentence (corriger une phrase)",
+      "statement": "Corrige : « i live in buea »",
+      "steps": [
+        "Majuscule au début et au pronom I → **I live…**",
+        "Buea est un nom de ville → majuscule : **Buea**.",
+        "Ajoute un point final."
+      ],
+      "result": "I live in Buea."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire « i like football » (sans majuscule, sans point).",
+      "why": "Le premier mot et le pronom I prennent une majuscule, et la phrase se termine par un point.",
+      "right": "I like football."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Écrire « Rice I eat. »",
+      "why": "L'ordre des mots anglais est sujet + verbe + complément.",
+      "right": "I eat rice."
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c1",
+        "kind": "MCQ",
+        "difficulty": 1,
+        "prompt": "Comment se termine une phrase affirmative en anglais ?",
+        "choices": [
+          { "id": "a", "label": "par un point (.)" },
+          { "id": "b", "label": "par une virgule (,)", "whyWrong": "La virgule sépare à l'intérieur de la phrase, elle ne la termine pas." },
+          { "id": "c", "label": "par rien du tout", "whyWrong": "Une phrase a toujours une ponctuation finale." }
+        ],
+        "answer": "a",
+        "hint": "Même ponctuation qu'en français pour une affirmation.",
+        "steps": ["Une affirmation se termine par un point."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "check",
+      "activity": {
+        "id": "c2",
+        "kind": "TRUE_FALSE",
+        "difficulty": 1,
+        "prompt": "Vrai ou faux : une question se termine par un point d'interrogation (?).",
+        "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+        "answer": "v",
+        "hint": "What is your name ?",
+        "steps": ["Une question se termine par « ? »."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a1",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Lis : « Ada is ten years old. She lives in Buea. » How old is Ada? She is ___ years old. (en toutes lettres anglaises)",
+        "answer": "[\"ten\"]",
+        "data": { "blanks": [{ "accept": ["ten"] }] },
+        "hint": "La réponse est dans le texte.",
+        "steps": ["Le texte dit « ten years old »."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a2",
+        "kind": "MATCH",
+        "difficulty": 2,
+        "prompt": "Associe chaque élément à son rôle.",
+        "data": {
+          "left": [
+            { "id": "1", "label": "majuscule" },
+            { "id": "2", "label": "point (.)" },
+            { "id": "3", "label": "point d'interrogation (?)" }
+          ],
+          "right": [
+            { "id": "a", "label": "début de phrase et noms propres" },
+            { "id": "b", "label": "fin d'une affirmation" },
+            { "id": "c", "label": "fin d'une question" }
+          ]
+        },
+        "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+        "hint": "Où met-on chaque signe ?",
+        "steps": ["Majuscule → début et noms propres ; point → affirmation ; ? → question."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p1",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quelle phrase respecte le bon ordre des mots ?",
+        "choices": [
+          { "id": "a", "label": "I eat rice." },
+          { "id": "b", "label": "Eat I rice.", "whyWrong": "Le verbe ne se met pas avant le sujet dans une affirmation." },
+          { "id": "c", "label": "Rice I eat.", "whyWrong": "Le complément ne se met pas en premier." }
+        ],
+        "answer": "a",
+        "hint": "Sujet + verbe + complément.",
+        "steps": ["I (sujet) eat (verbe) rice (complément)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p2",
+        "kind": "MCQ",
+        "difficulty": 3,
+        "prompt": "Quelle phrase est écrite correctement ?",
+        "choices": [
+          { "id": "a", "label": "I live in Buea." },
+          { "id": "b", "label": "i live in buea.", "whyWrong": "Il manque les majuscules (début et nom de ville)." },
+          { "id": "c", "label": "I live in buea", "whyWrong": "Buea prend une majuscule et il manque le point final." }
+        ],
+        "answer": "a",
+        "hint": "Majuscules + point final.",
+        "steps": ["Majuscule à I et à Buea, point à la fin."]
+      }
+    },
+    {
+      "type": "summary",
+      "points": [
+        "Lire : repérer le titre, les mots-clés, puis chercher la réponse dans le texte.",
+        "Questions courantes : What, Who, Where, How old, When.",
+        "Écrire : majuscule au début et aux noms propres (et toujours au pronom I).",
+        "Ponctuation : point pour une affirmation, point d'interrogation pour une question.",
+        "Ordre des mots : sujet + verbe + complément (I eat rice)."
+      ]
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Where…?", "back": "Question sur le lieu (où ?)." },
+        { "front": "How old…?", "back": "Question sur l'âge (quel âge ?)." },
+        { "front": "Le pronom I", "back": "S'écrit toujours avec une majuscule." },
+        { "front": "Ordre des mots", "back": "Sujet + Verbe + Complément (I eat rice)." },
+        { "front": "Fin de phrase", "back": "Point (.) pour affirmer, point d'interrogation (?) pour demander." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "activities": [
+        {
+          "id": "q1",
+          "kind": "MCQ",
+          "difficulty": 1,
+          "prompt": "Quel signe termine une question ?",
+          "choices": [
+            { "id": "a", "label": "?" },
+            { "id": "b", "label": ".", "whyWrong": "Le point termine une affirmation." },
+            { "id": "c", "label": ",", "whyWrong": "La virgule ne termine pas une phrase." }
+          ],
+          "answer": "a",
+          "hint": "Point d'interrogation.",
+          "steps": ["Une question se termine par « ? »."]
+        },
+        {
+          "id": "q2",
+          "kind": "TRUE_FALSE",
+          "difficulty": 2,
+          "prompt": "Vrai ou faux : les noms de personnes commencent par une majuscule en anglais.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Ada, Tom, Besong…",
+          "steps": ["Les noms propres prennent une majuscule."]
+        },
+        {
+          "id": "q3",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Lis : « Tom lives in Limbe. » Where does Tom live? He lives in ___.",
+          "answer": "[\"Limbe\"]",
+          "data": { "blanks": [{ "accept": ["Limbe"] }] },
+          "hint": "La réponse est dans le texte.",
+          "steps": ["Le texte dit « in Limbe »."]
+        },
+        {
+          "id": "q4",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Quelle phrase respecte le bon ordre des mots ?",
+          "choices": [
+            { "id": "a", "label": "She likes music." },
+            { "id": "b", "label": "Likes she music.", "whyWrong": "Le verbe ne passe pas avant le sujet." },
+            { "id": "c", "label": "Music she likes.", "whyWrong": "Le complément ne se met pas en premier." }
+          ],
+          "answer": "a",
+          "hint": "Sujet + verbe + complément.",
+          "steps": ["She (sujet) likes (verbe) music (complément)."]
+        },
+        {
+          "id": "q5",
+          "kind": "MCQ",
+          "difficulty": 4,
+          "prompt": "Quelle phrase est entièrement correcte (majuscule, ordre, ponctuation) ?",
+          "choices": [
+            { "id": "a", "label": "Where do you live?" },
+            { "id": "b", "label": "where do you live.", "whyWrong": "Il manque la majuscule et c'est une question : il faut « ? »." },
+            { "id": "c", "label": "Where do you live", "whyWrong": "Il manque le point d'interrogation." }
+          ],
+          "answer": "a",
+          "hint": "Majuscule au début + point d'interrogation pour une question.",
+          "steps": ["« Where do you live? » : majuscule et « ? »."]
+        }
+      ]
+    }
+  ]
+}
