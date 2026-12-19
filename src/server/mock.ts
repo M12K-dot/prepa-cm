@@ -59,6 +59,37 @@ export async function listMocks(examCode: string, classCodes: string[] = []) {
   return db.mockExam.findMany({ where: { examCode: { in: [examCode, ...classCodes] } }, orderBy: [{ subjectCode: "asc" }, { sequence: "asc" }, { id: "asc" }] });
 }
 
+// « Refaire » un sujet figé (hors SUBJECT, qui tire déjà des questions neuves à chaque tentative) renvoie vers
+// un autre sujet du même examen + matière + type : jamais fait d'abord, sinon le moins récemment fait, puis par id ;
+// seul de son groupe, on refait le même. Fonction pure (données passées par la page) pour qu'elle soit testable.
+export interface RedoCandidate {
+  id: string;
+  examCode: string;
+  subjectCode: string | null;
+  kind: string;
+  lastDoneAt: number | null; // ms du dernier passage rendu, null si jamais fait
+}
+
+export function redoTargets(mocks: RedoCandidate[]): Map<string, string> {
+  const groups = new Map<string, RedoCandidate[]>();
+  for (const m of mocks) {
+    if (m.kind === "SUBJECT") continue; // tirage déjà varié à chaque tentative
+    const key = `${m.examCode}\u0000${m.subjectCode ?? ""}\u0000${m.kind}`;
+    const group = groups.get(key) ?? [];
+    group.push(m);
+    groups.set(key, group);
+  }
+  // Jamais fait avant tout le reste, puis le plus ancien passage, puis id stable.
+  const rank = (a: RedoCandidate, b: RedoCandidate) =>
+    (a.lastDoneAt === null ? 0 : 1) - (b.lastDoneAt === null ? 0 : 1) || (a.lastDoneAt ?? 0) - (b.lastDoneAt ?? 0) || a.id.localeCompare(b.id);
+  const out = new Map<string, string>();
+  for (const group of groups.values()) {
+    const sorted = [...group].sort(rank);
+    for (const m of group) out.set(m.id, sorted.find((c) => c.id !== m.id)?.id ?? m.id);
+  }
+  return out;
+}
+
 async function orderedExercises(ids: string[]): Promise<Exercise[]> {
   const exercises = await db.exercise.findMany({ where: { id: { in: ids } } });
   const order = new Map(ids.map((id, i) => [id, i]));

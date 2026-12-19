@@ -8,6 +8,7 @@ import { PROG_FR_TOPICS } from "./content-prog-fr.mts";
 import { PROG_GCE_TOPICS } from "./content-prog-gce.mts";
 import { COMPLEMENTS_2_TOPICS } from "./content-complements-2.mts";
 import { CEP_TOPICS } from "./content-cep.mts";
+import { CONCADM_TOPICS } from "./content-concours-admin.mts";
 import { BTS_TOPICS } from "./content-bts.mts";
 import { FR_COMPLEMENTS_TOPICS } from "./content-fr-complements.mts";
 import { GCE_O_ARTS_2_TOPICS } from "./content-gce-o-arts-2.mts";
@@ -878,6 +879,7 @@ export const TOPICS: TopicSeed[] = [
   ...PROG_GCE_TOPICS,
   ...PROG_FR_TOPICS,
   ...CEP_TOPICS,
+  ...CONCADM_TOPICS,
   ...BTS_TOPICS,
 ];
 

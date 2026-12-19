@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { db } from "@/lib/db";
 import { btn } from "@/lib/ui";
-import { listMocks, sequenceClasses } from "@/server/mock";
+import { listMocks, redoTargets, sequenceClasses } from "@/server/mock";
 import { requireUser } from "@/server/session";
 
 type Mock = Awaited<ReturnType<typeof listMocks>>[number];
@@ -17,8 +17,11 @@ export default async function MockListPage() {
   if (!profile?.targetExam) redirect("/onboarding");
   const [t, r, mocks] = await Promise.all([getTranslations("mock"), getTranslations("nav"), listMocks(profile.targetExam, sequenceClasses(profile.targetExam, profile.className, profile.track))]);
   // Meilleure note de l'élève par épreuve rendue : les épreuves pas encore faites passent devant.
-  const done = await db.mockAttempt.groupBy({ by: ["mockExamId"], where: { userId, submittedAt: { not: null }, mockExamId: { in: mocks.map((m) => m.id) } }, _max: { score: true } });
+  const done = await db.mockAttempt.groupBy({ by: ["mockExamId"], where: { userId, submittedAt: { not: null }, mockExamId: { in: mocks.map((m) => m.id) } }, _max: { score: true, submittedAt: true } });
   const best = new Map(done.map((d) => [d.mockExamId, d._max.score ?? 0]));
+  // « Refaire » un ancien sujet figé renvoie vers un autre sujet du même examen + matière + type non encore fait.
+  const lastDone = new Map(done.map((d) => [d.mockExamId, d._max.submittedAt?.getTime() ?? null]));
+  const redo = redoTargets(mocks.map((m) => ({ id: m.id, examCode: m.examCode, subjectCode: m.subjectCode, kind: m.kind, lastDoneAt: lastDone.get(m.id) ?? null })));
   const codes = [...new Set(mocks.flatMap((m) => (m.subjectCode ? [m.subjectCode] : [])))];
   const subjects = await db.subject.findMany({ where: { code: { in: codes } } });
   const nameOf = new Map(subjects.map((s) => [s.code, locale === "en" ? s.nameEn : s.nameFr]));
@@ -50,7 +53,7 @@ export default async function MockListPage() {
                         <span className="ml-2 text-sm text-muted">{duration(m.durationMin)}</span>
                         {best.has(m.id) && <span className="ml-2 rounded-full bg-brand/10 px-2 py-0.5 text-xs font-semibold text-brand">{t("doneBest", { score: best.get(m.id)! })}</span>}
                       </span>
-                      <Link href={`/mock/${m.id}`} className={btn(best.has(m.id) ? "outline" : "primary", "sm")}>{best.has(m.id) ? t("redo") : t("start")}</Link>
+                      <Link href={`/mock/${best.has(m.id) ? (redo.get(m.id) ?? m.id) : m.id}`} className={btn(best.has(m.id) ? "outline" : "primary", "sm")}>{best.has(m.id) ? t("redo") : t("start")}</Link>
                     </li>
                   ))}
                 </ul>

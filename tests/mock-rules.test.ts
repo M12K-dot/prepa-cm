@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { CLASS_NAMES } from "@/lib/classes";
 import { hideIfUnanswered } from "@/server/exercise-view";
-import { classFromText, sequenceClasses } from "@/server/mock";
+import { classFromText, redoTargets, sequenceClasses, type RedoCandidate } from "@/server/mock";
 
 describe("épreuves de séquence", () => {
   it("ne propose que la classe déclarée", () => {
@@ -18,6 +18,41 @@ describe("épreuves de séquence", () => {
       expect(CLASS_NAMES).toContain(c);
       expect(classFromText(c)).toHaveLength(1);
     }
+  });
+});
+
+describe("rotation « Refaire » d'un sujet figé", () => {
+  const m = (id: string, lastDoneAt: number | null, over: Partial<RedoCandidate> = {}): RedoCandidate =>
+    ({ id, examCode: "BAC_C", subjectCode: "MATH", kind: "PAPER", lastDoneAt, ...over });
+
+  it("préfère un sujet jamais fait au sujet déjà rendu", () => {
+    const r = redoTargets([m("p1", 100), m("p2", null)]);
+    expect(r.get("p1")).toBe("p2"); // jamais fait passe devant
+    expect(r.get("p2")).toBe("p1");
+  });
+
+  it("entre sujets tous faits, renvoie le moins récemment fait", () => {
+    const r = redoTargets([m("p1", 300), m("p2", 100), m("p3", 200)]);
+    expect(r.get("p1")).toBe("p2"); // le plus ancien des autres
+    expect(r.get("p3")).toBe("p2");
+    expect(r.get("p2")).toBe("p3"); // p2 exclu de ses propres candidats
+  });
+
+  it("seul de son groupe : refait le même", () => {
+    const r = redoTargets([m("solo", 100)]);
+    expect(r.get("solo")).toBe("solo");
+  });
+
+  it("ne mélange pas matières, examens ni types différents", () => {
+    const r = redoTargets([m("math", 100), m("phys", null, { subjectCode: "PHY" })]);
+    expect(r.get("math")).toBe("math"); // seul PAPER MATH BAC_C
+    expect(r.get("phys")).toBe("phys");
+  });
+
+  it("ignore les épreuves par matière (SUBJECT), qui tirent déjà des questions neuves", () => {
+    const r = redoTargets([m("s1", 100, { kind: "SUBJECT" }), m("s2", null, { kind: "SUBJECT" })]);
+    expect(r.has("s1")).toBe(false);
+    expect(r.has("s2")).toBe(false);
   });
 });
 
