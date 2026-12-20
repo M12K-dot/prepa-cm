@@ -673,7 +673,7 @@ export const PROG_FR_TOPICS: TopicSeed[] = [
     }),
   ]),
 
-  topic("PF.MATH.LIMITES_1", "MATH", "Limites et continuité (1ère)", "Limits and continuity (Year 12)", 3, P_CE, [
+  topic("PF.MATH.LIMITES_1", "MATH", "Limites et continuité (1ère)", "Limits and continuity (Year 12)", 3, [...P_CE, "PROBATOIRE_D"], [
     mcq({
       d: 1, diag: true,
       fr: "Quelle est la limite en +∞ de f(x) = (3x² − 5x + 1) / (x² + 2) ?", en: "What is the limit at +∞ of f(x) = (3x² − 5x + 1) / (x² + 2)?",

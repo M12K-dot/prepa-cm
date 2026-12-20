@@ -177,7 +177,7 @@ export const LYCEE_TOPICS: TopicSeed[] = [
     }),
   ]),
 
-  topic("MATH.VECT_BARY", "MATH", "Vecteurs et barycentre", "Vectors and barycentres", 2, [S2, S1, ...P_CE], [
+  topic("MATH.VECT_BARY", "MATH", "Vecteurs et barycentre", "Vectors and barycentres", 2, [S2, S1, ...P_CE, "PROBATOIRE_D"], [
     num({
       d: 1, diag: true,
       fr: "A(1 ; 2) et B(5 ; −4). Quelle est l'abscisse du milieu I de [AB] ?", en: "A(1, 2) and B(5, −4). What is the x-coordinate of the midpoint I of [AB]?",
@@ -518,7 +518,7 @@ export const LYCEE_TOPICS: TopicSeed[] = [
     }),
   ]),
 
-  topic("MATH.PROD_SCAL", "MATH", "Produit scalaire", "Dot product", 2, [S1, ...P_CE], [
+  topic("MATH.PROD_SCAL", "MATH", "Produit scalaire", "Dot product", 2, [S1, ...P_CE, "PROBATOIRE_D"], [
     num({
       d: 1, diag: true,
       fr: "Calcule le produit scalaire de u(2 ; 3) et v(4 ; −1).", en: "Compute the dot product of u(2, 3) and v(4, −1).",
