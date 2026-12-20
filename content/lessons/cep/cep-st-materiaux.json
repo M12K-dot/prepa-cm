@@ -63,6 +63,34 @@
       "result": "Le coton est un matériau naturel."
     },
     {
+      "type": "definition",
+      "term": "Matériau",
+      "md": "Un **matériau** est la matière avec laquelle on fabrique un objet : le bois, le métal, le verre, le plastique, l'argile… On choisit chaque matériau selon ses **propriétés** et l'usage voulu."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Choisir un matériau selon son usage",
+      "md": "Pour bien choisir un matériau, on regarde la **propriété** utile à l'objet :\n\n- une fenêtre → un matériau **transparent** (le verre) ;\n- une casserole → un matériau qui **conduit la chaleur** (le métal) ;\n- un seau → un matériau qui **résiste à l'eau** (le plastique) ;\n- un vêtement → un matériau **souple** (le tissu)."
+    },
+    {
+      "type": "example",
+      "title": "Le bon récipient",
+      "statement": "Mère Ngono veut un récipient léger, incassable et qui résiste à l'eau pour aller puiser au forage. Quel matériau choisir ?",
+      "steps": [
+        "Il faut un matériau **léger** et **incassable** : pas le verre, qui est fragile.",
+        "Il doit **résister à l'eau** : le **plastique** convient bien."
+      ],
+      "result": "Un seau en plastique : léger, incassable et étanche.",
+      "extra": true
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 110'><rect x='10' y='20' width='130' height='80' rx='6' fill='#dcfce7' stroke='#166534' stroke-width='2'/><text x='75' y='40' font-size='11' text-anchor='middle' fill='#0f172a'>Naturels</text><text x='75' y='60' font-size='9' text-anchor='middle' fill='#0f172a'>bois, coton</text><text x='75' y='75' font-size='9' text-anchor='middle' fill='#0f172a'>pierre, argile</text><rect x='160' y='20' width='130' height='80' rx='6' fill='#fee2e2' stroke='#991b1b' stroke-width='2'/><text x='225' y='40' font-size='11' text-anchor='middle' fill='#0f172a'>Fabriques</text><text x='225' y='60' font-size='9' text-anchor='middle' fill='#0f172a'>plastique</text><text x='225' y='75' font-size='9' text-anchor='middle' fill='#0f172a'>verre</text></svg>",
+      "alt": "Deux groupes : matériaux naturels (bois, coton, pierre, argile) et matériaux fabriqués (plastique, verre).",
+      "caption": "Matériaux naturels et matériaux fabriqués."
+    },
+    {
       "type": "mistake",
       "wrong": "Croire que le verre est incassable.",
       "why": "Le verre est transparent mais fragile : il se casse facilement.",
@@ -185,6 +213,24 @@
       }
     },
     {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "On veut une bouteille incassable pour transporter de l'eau à l'école. Quel matériau convient le mieux ?",
+        "choices": [
+          { "id": "a", "label": "le plastique" },
+          { "id": "b", "label": "le verre", "whyWrong": "Le verre est fragile : il se casse facilement." },
+          { "id": "c", "label": "l'argile", "whyWrong": "Une bouteille en argile serait lourde et cassante." }
+        ],
+        "answer": "a",
+        "hint": "Léger et incassable.",
+        "steps": ["Le plastique est léger, incassable et résiste à l'eau."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Chaque matériau a des propriétés : verre transparent et fragile, métal dur et conducteur, plastique léger et résistant à l'eau.",
@@ -275,6 +321,23 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Vient de la nature ou fait par l'homme ?",
           "steps": ["argile et coton = naturels ; plastique = fabriqué."]
+        },
+        {
+          "id": "q6",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les étapes pour fabriquer une jarre en argile.",
+          "data": {
+            "items": [
+              { "id": "m", "label": "Modeler l'argile humide" },
+              { "id": "s", "label": "Laisser sécher à l'ombre" },
+              { "id": "c", "label": "Cuire au feu" },
+              { "id": "u", "label": "Utiliser la jarre" }
+            ]
+          },
+          "answer": "m,s,c,u",
+          "hint": "On façonne d'abord l'argile molle.",
+          "steps": ["Modeler l'argile, la laisser sécher, la cuire, puis l'utiliser."]
         }
       ]
     }

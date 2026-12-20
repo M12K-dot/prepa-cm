@@ -183,6 +183,44 @@
       }
     },
     {
+      "type": "definition",
+      "term": "Tempo",
+      "md": "Le **tempo** est la **vitesse** d'un morceau de musique. Il peut être **rapide** ou **lent**, et il donne son allure à la chanson : une marche est rapide, une berceuse est lente."
+    },
+    {
+      "type": "explain",
+      "title": "La hauteur : aigu et grave",
+      "md": "Les sons ne sont pas tous à la même **hauteur** :\n\n- un son **aigu** est **haut** et fin, comme un sifflet ou une petite flûte ;\n- un son **grave** est **bas** et profond, comme un gros tambour.\n\nDans une chorale, les voix des enfants sont souvent plus aiguës, et celles des grandes personnes plus graves. En chantant ensemble les mêmes notes, on chante **juste**.",
+      "simpler": "Aigu = son haut et fin. Grave = son bas et profond.",
+      "more": "Ne confonds pas « aigu/grave » (la hauteur) avec « fort/doux » (la nuance) : un son grave peut être fort ou doux."
+    },
+    {
+      "type": "example",
+      "title": "Reconnaître une nuance",
+      "statement": "À l'église, toute l'assemblée reprend le chant très fort. S'agit-il d'un tempo ou d'une nuance, et laquelle ?",
+      "steps": [
+        "« Très fort » décrit la **force** du son, pas la vitesse.",
+        "La force du son est une **nuance**.",
+        "Ici, la nuance est **forte** (fort)."
+      ],
+      "result": "C'est une nuance : le chant est chanté fort.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Complète : un son haut et fin est [1] ; un son bas et profond est [2].",
+        "answer": "[\"aigu\",\"grave\"]",
+        "data": { "blanks": [{ "accept": ["aigu"] }, { "accept": ["grave"] }] },
+        "hint": "Sifflet ou gros tambour ?",
+        "steps": ["Un son haut et fin est aigu.", "Un son bas et profond est grave."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Une chanson contient un rythme (la pulsation), une mélodie (la suite des notes) et des paroles (les mots).",
@@ -273,6 +311,30 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Vitesse, force ou hauteur ?",
           "steps": ["rapide/lent = tempo ; fort/doux = nuance ; aigu/grave = hauteur."]
+        },
+        {
+          "id": "q6",
+          "kind": "MCQ",
+          "difficulty": 2,
+          "prompt": "Combien y a-t-il de notes de musique ?",
+          "choices": [
+            { "id": "a", "label": "Sept" },
+            { "id": "b", "label": "Cinq", "whyWrong": "Il y a sept notes : do, ré, mi, fa, sol, la, si." },
+            { "id": "c", "label": "Dix", "whyWrong": "Il n'y a pas dix notes, mais sept." }
+          ],
+          "answer": "a",
+          "hint": "do, ré, mi, fa, sol, la, si.",
+          "steps": ["Il y a sept notes de musique."]
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : un son aigu est plus haut qu'un son grave.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Sifflet (aigu) contre gros tambour (grave).",
+          "steps": ["Un son aigu est haut, un son grave est bas : c'est vrai."]
         }
       ]
     }

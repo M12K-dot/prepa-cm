@@ -63,6 +63,36 @@
       "result": "On tape au clavier ; le résultat s'affiche à l'écran."
     },
     {
+      "type": "definition",
+      "term": "Logiciel",
+      "md": "Un **logiciel** (en anglais *software*) est un programme qui fait fonctionner l'ordinateur ou rend un service : un traitement de texte pour écrire, un navigateur pour aller sur Internet. On ne peut pas le toucher, contrairement au **matériel** (*hardware*)."
+    },
+    {
+      "type": "explain",
+      "title": "Aller sur Internet sans danger",
+      "md": "Pour chercher une information sur Internet, on ouvre un **navigateur** (le logiciel qui affiche les pages), puis on tape des mots dans un **moteur de recherche**.\n\nQuelques règles importantes :\n\n- garder son **mot de passe** secret ;\n- ne jamais donner son nom, son adresse ou une photo à un inconnu ;\n- demander à un adulte en cas de doute.",
+      "simpler": "Navigateur pour afficher les pages, moteur de recherche pour trouver ; mot de passe secret.",
+      "more": "Un bon mot de passe mélange des lettres et des chiffres et ne se devine pas (pas « 1234 » ni son prénom)."
+    },
+    {
+      "type": "example",
+      "title": "Au cybercafé de Yaoundé",
+      "statement": "Au cybercafé, Nadège a fini de lire ses courriels sur un ordinateur public. Que doit-elle faire avant de partir ?",
+      "steps": [
+        "Elle doit se **déconnecter** de sa boîte de courriels.",
+        "Elle ne doit pas enregistrer son mot de passe sur cet ordinateur partagé.",
+        "Ainsi, la personne suivante ne pourra pas lire ses messages."
+      ],
+      "result": "Sur un ordinateur partagé, toujours se déconnecter et ne jamais y laisser son mot de passe.",
+      "extra": true
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 110'><rect x='8' y='40' width='80' height='34' rx='4' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='48' y='34' font-size='10' text-anchor='middle' fill='#0f172a'>Entree</text><text x='48' y='61' font-size='9' text-anchor='middle' fill='#0f172a'>clavier, souris</text><rect x='120' y='40' width='80' height='34' rx='4' fill='#fef9c3' stroke='#1e3a8a' stroke-width='2'/><text x='160' y='34' font-size='10' text-anchor='middle' fill='#0f172a'>Unite centrale</text><text x='160' y='61' font-size='9' text-anchor='middle' fill='#0f172a'>traite</text><rect x='232' y='40' width='80' height='34' rx='4' fill='#dcfce7' stroke='#1e3a8a' stroke-width='2'/><text x='272' y='34' font-size='10' text-anchor='middle' fill='#0f172a'>Sortie</text><text x='272' y='61' font-size='9' text-anchor='middle' fill='#0f172a'>ecran, imprimante</text><text x='104' y='60' font-size='14' text-anchor='middle' fill='#0f172a'>&#8594;</text><text x='216' y='60' font-size='14' text-anchor='middle' fill='#0f172a'>&#8594;</text></svg>",
+      "alt": "L'information va des périphériques d'entrée vers l'unité centrale, puis vers les périphériques de sortie.",
+      "caption": "Le sens de l'information : entrée, traitement, sortie."
+    },
+    {
       "type": "mistake",
       "wrong": "Dire que l'écran est un périphérique d'entrée.",
       "why": "L'écran affiche les informations de l'ordinateur : il va de l'ordinateur vers l'utilisateur.",
@@ -185,6 +215,24 @@
       }
     },
     {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Un jeu installé sur l'ordinateur, est-ce du matériel ou un logiciel ?",
+        "choices": [
+          { "id": "a", "label": "un logiciel" },
+          { "id": "b", "label": "du matériel", "whyWrong": "Le matériel, ce sont les parties qu'on touche ; un jeu est un programme." },
+          { "id": "c", "label": "un périphérique", "whyWrong": "Un périphérique est un appareil relié à l'ordinateur, pas un programme." }
+        ],
+        "answer": "a",
+        "hint": "Peut-on le toucher ?",
+        "steps": ["Un jeu est un programme : c'est un logiciel (software)."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "TIC = Technologies de l'Information et de la Communication.",
@@ -275,6 +323,23 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Vers l'ordinateur ou depuis l'ordinateur ?",
           "steps": ["clavier et micro = entrée ; imprimante = sortie."]
+        },
+        {
+          "id": "q6",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre les étapes pour écrire un texte sur l'ordinateur.",
+          "data": {
+            "items": [
+              { "id": "a", "label": "Allumer l'ordinateur" },
+              { "id": "o", "label": "Ouvrir le logiciel de traitement de texte" },
+              { "id": "t", "label": "Taper le texte au clavier" },
+              { "id": "e", "label": "Enregistrer puis éteindre" }
+            ]
+          },
+          "answer": "a,o,t,e",
+          "hint": "On commence par allumer.",
+          "steps": ["Allumer, ouvrir le logiciel, taper le texte, puis enregistrer et éteindre."]
         }
       ]
     }

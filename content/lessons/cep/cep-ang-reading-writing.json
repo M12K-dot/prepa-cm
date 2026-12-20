@@ -184,6 +184,61 @@
       }
     },
     {
+      "type": "explain",
+      "title": "Question words (les mots interrogatifs)",
+      "md": "Les questions commencent souvent par un **mot interrogatif** :\n\n- **What** (quoi / que) : *What is your name?*\n- **Who** (qui) : *Who is your teacher?*\n- **Where** (où) : *Where do you live?*\n- **When** (quand) : *When do you go to school?*\n- **How old** (quel âge) : *How old are you?*",
+      "simpler": "What = quoi, Who = qui, Where = où, When = quand, How old = quel âge.",
+      "more": "On répond toujours à la question posée : « Where…? » → un **lieu** ; « How old…? » → un **âge**."
+    },
+    {
+      "type": "definition",
+      "term": "Phrase (sentence)",
+      "md": "Une **sentence** est un groupe de mots qui a un **sens complet**. Elle commence par une **majuscule** et se termine par un point, un point d'interrogation ou un point d'exclamation."
+    },
+    {
+      "type": "example",
+      "title": "Writing about yourself (parler de toi)",
+      "statement": "Écris deux phrases correctes sur toi : ton nom et ta ville.",
+      "steps": [
+        "My name is Ada.",
+        "I live in Buea."
+      ],
+      "result": "Majuscule au début, au pronom I et aux noms de villes ; point à la fin.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Lis : « Tom is twelve years old. » How old is Tom? He is ___ years old. (en lettres anglaises)",
+        "answer": "[\"twelve\"]",
+        "data": { "blanks": [{ "accept": ["twelve"] }] },
+        "hint": "La réponse est écrite dans le texte.",
+        "steps": ["Le texte dit « twelve years old »."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Quel mot interrogatif sert à demander un lieu (où ?) ?",
+        "choices": [
+          { "id": "a", "label": "Where" },
+          { "id": "b", "label": "When", "whyWrong": "« When » demande le moment (quand ?), pas le lieu." },
+          { "id": "c", "label": "Who", "whyWrong": "« Who » demande la personne (qui ?), pas le lieu." }
+        ],
+        "answer": "a",
+        "hint": "où = where.",
+        "steps": ["« Where…? » demande le lieu."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Lire : repérer le titre, les mots-clés, puis chercher la réponse dans le texte.",
@@ -267,6 +322,37 @@
           "answer": "a",
           "hint": "Majuscule au début + point d'interrogation pour une question.",
           "steps": ["« Where do you live? » : majuscule et « ? »."]
+        },
+        {
+          "id": "q6",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque mot interrogatif à son sens.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "What" },
+              { "id": "2", "label": "Where" },
+              { "id": "3", "label": "How old" }
+            ],
+            "right": [
+              { "id": "a", "label": "quoi / que" },
+              { "id": "b", "label": "où" },
+              { "id": "c", "label": "quel âge" }
+            ]
+          },
+          "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+          "hint": "Where = où ; How old = quel âge.",
+          "steps": ["What → quoi ; Where → où ; How old → quel âge."]
+        },
+        {
+          "id": "q7",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Complète la question qui demande l'âge : « [1] old are you? »",
+          "answer": "[\"How\"]",
+          "data": { "blanks": [{ "accept": ["how"] }] },
+          "hint": "quel âge = How old.",
+          "steps": ["« How old are you? » demande l'âge."]
         }
       ]
     }

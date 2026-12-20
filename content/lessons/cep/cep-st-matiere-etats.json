@@ -70,6 +70,30 @@
       "result": "C'est la fusion."
     },
     {
+      "type": "definition",
+      "term": "Changement d'état",
+      "md": "Un **changement d'état** est le passage de la matière d'un état à un autre (solide, liquide ou gaz) sous l'effet de la **chaleur** ou du **froid**. La matière reste la même : seule sa forme change."
+    },
+    {
+      "type": "explain",
+      "title": "Le rôle de la chaleur et du froid",
+      "md": "On passe d'un état à un autre en **chauffant** ou en **refroidissant** :\n\n- en **chauffant** : la glace fond, puis l'eau bout et devient vapeur ;\n- en **refroidissant** : la vapeur redevient eau (buée), puis l'eau gèle en glace.\n\nLa quantité de matière ne change pas : l'eau gelée pèse autant que l'eau liquide de départ.",
+      "simpler": "La chaleur fait fondre puis bouillir ; le froid fait condenser puis geler.",
+      "more": "L'eau est le corps qu'on voit le plus facilement dans les trois états dans la vie courante."
+    },
+    {
+      "type": "example",
+      "title": "La bouteille sortie du frigo",
+      "statement": "Une bouteille froide sortie du réfrigérateur se couvre de gouttelettes à l'extérieur. D'où viennent ces gouttes ?",
+      "steps": [
+        "L'air contient de la **vapeur d'eau**, un gaz invisible.",
+        "Au contact de la bouteille froide, cette vapeur se transforme en petites gouttes d'eau.",
+        "Gaz → liquide : c'est la **condensation**."
+      ],
+      "result": "Les gouttes viennent de la condensation de la vapeur d'eau de l'air sur la paroi froide.",
+      "extra": true
+    },
+    {
       "type": "mistake",
       "wrong": "Penser que l'eau qui bout « disparaît ».",
       "why": "L'eau ne disparaît pas : elle se transforme en vapeur d'eau, un gaz invisible.",
@@ -190,6 +214,26 @@
       }
     },
     {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "ORDER",
+        "difficulty": 4,
+        "prompt": "On chauffe de la glace sans s'arrêter. Range dans l'ordre ce qu'on obtient.",
+        "data": {
+          "items": [
+            { "id": "g", "label": "Glace (solide)" },
+            { "id": "e", "label": "Eau (liquide)" },
+            { "id": "v", "label": "Vapeur (gaz)" }
+          ]
+        },
+        "answer": "g,e,v",
+        "hint": "On commence par le plus froid.",
+        "steps": ["En chauffant : glace → eau (fusion), puis eau → vapeur (vaporisation)."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Trois états : solide (forme propre), liquide (prend la forme du récipient), gaz (occupe tout l'espace).",
@@ -280,6 +324,21 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Pense au sens de la transformation.",
           "steps": ["fusion = solide → liquide ; vaporisation = liquide → gaz ; condensation = gaz → liquide."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les corps qui sont à l'état solide.",
+          "choices": [
+            { "id": "a", "label": "un glaçon" },
+            { "id": "b", "label": "une pierre" },
+            { "id": "c", "label": "l'eau du seau", "whyWrong": "L'eau est un liquide." },
+            { "id": "d", "label": "la vapeur de la marmite", "whyWrong": "La vapeur d'eau est un gaz." }
+          ],
+          "answer": "a,b",
+          "hint": "Un solide a une forme propre.",
+          "steps": ["Le glaçon et la pierre ont une forme propre : ce sont des solides."]
         }
       ]
     }

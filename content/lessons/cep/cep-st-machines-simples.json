@@ -76,6 +76,22 @@
       "result": "Le plan incliné rend la montée plus facile."
     },
     {
+      "type": "definition",
+      "term": "Point d'appui",
+      "md": "Le **point d'appui** (ou **pivot**) est le point fixe autour duquel tourne la barre d'un **levier**. En appuyant d'un côté du point d'appui, on soulève la charge placée de l'autre côté."
+    },
+    {
+      "type": "example",
+      "title": "Le décapsuleur",
+      "statement": "Avec un décapsuleur, Paul ouvre facilement une bouteille de limonade. Quelle machine simple utilise-t-il ?",
+      "steps": [
+        "Le décapsuleur est une barre qui prend appui sur le bord de la capsule : c'est un **point d'appui**.",
+        "On appuie d'un côté pour soulever la capsule de l'autre : c'est un **levier**."
+      ],
+      "result": "Le décapsuleur est un levier.",
+      "extra": true
+    },
+    {
       "type": "mistake",
       "wrong": "Croire qu'une machine simple crée de l'énergie.",
       "why": "Une machine simple ne crée pas d'énergie : elle rend seulement l'effort plus facile.",
@@ -198,6 +214,24 @@
       }
     },
     {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Dans un levier, plus le point d'appui est proche de la charge, le soulèvement devient…",
+        "choices": [
+          { "id": "a", "label": "plus facile (il faut moins d'effort)" },
+          { "id": "b", "label": "plus difficile", "whyWrong": "Rapprocher le point d'appui de la charge facilite le soulèvement." },
+          { "id": "c", "label": "impossible", "whyWrong": "Le levier fonctionne toujours ; il demande seulement plus ou moins d'effort." }
+        ],
+        "answer": "a",
+        "hint": "Rappelle-toi la remarque sur le levier.",
+        "steps": ["Plus le point d'appui est proche de la charge, moins il faut d'effort pour la soulever."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Une machine simple facilite le travail (moins d'effort) ; elle ne crée pas d'énergie.",
@@ -288,6 +322,21 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Pense à ce que fait chaque machine.",
           "steps": ["levier = soulever (point d'appui) ; poulie = changer la direction ; plan incliné = monter sur une pente."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les objets qui fonctionnent comme un levier.",
+          "choices": [
+            { "id": "a", "label": "le pied-de-biche" },
+            { "id": "b", "label": "la brouette" },
+            { "id": "c", "label": "le panneau solaire", "whyWrong": "Un panneau solaire capte le soleil ; ce n'est pas un levier." },
+            { "id": "d", "label": "la balance à fléau" }
+          ],
+          "answer": "a,b,d",
+          "hint": "Une barre et un point d'appui.",
+          "steps": ["Le pied-de-biche, la brouette et la balance à fléau sont des leviers."]
         }
       ]
     }

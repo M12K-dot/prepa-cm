@@ -186,6 +186,62 @@
       }
     },
     {
+      "type": "explain",
+      "title": "Talking about your family (parler de sa famille)",
+      "md": "Pour dire combien de personnes il y a : **How many brothers do you have?** → *I have two brothers.*\n\nPour dire où vit la famille : *My family lives in Bafoussam.*\n\nUne famille compte souvent **father, mother** et les **children** (les enfants) : un garçon est un **son**, une fille est une **daughter**.",
+      "simpler": "On dit « I have » + un nombre + un membre de la famille : I have two sisters.",
+      "more": "Attention au pluriel : one brother → two brother**s**, one child → two **children**."
+    },
+    {
+      "type": "definition",
+      "term": "Adjectif possessif (possessive adjective)",
+      "md": "Petit mot placé devant un nom pour dire **à qui** il appartient : **my, your, his, her**. En anglais, il s'accorde avec le **possesseur**, pas avec l'objet."
+    },
+    {
+      "type": "example",
+      "title": "My family (présenter ta famille)",
+      "statement": "Présente ta famille en deux phrases : tu as un frère et une sœur, et ta famille vit à Douala.",
+      "steps": [
+        "I have one brother and one sister.",
+        "My family lives in Douala."
+      ],
+      "result": "On emploie « I have… » pour les membres et « My family lives in… » pour le lieu.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Awa parle de son livre. Complète : « This is [1] book. » (le possessif pour une fille)",
+        "answer": "[\"her\"]",
+        "data": { "blanks": [{ "accept": ["her"] }] },
+        "hint": "Possesseuse fille → her.",
+        "steps": ["Awa est une fille : « This is her book. »"]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MULTI",
+        "difficulty": 4,
+        "prompt": "Coche les phrases correctes.",
+        "choices": [
+          { "id": "a", "label": "This is my mother." },
+          { "id": "b", "label": "Awa loves her brother." },
+          { "id": "c", "label": "Paul reads her book.", "whyWrong": "Paul est un garçon : le possessif est « his », pas « her »." },
+          { "id": "d", "label": "This is his kitchen." }
+        ],
+        "answer": "a,b,d",
+        "hint": "Vérifie his (garçon) et her (fille) selon le possesseur.",
+        "steps": ["my, her (pour Awa) et his sont bien employés ; « Paul reads her book » est faux (Paul → his)."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Famille : father (père), mother (mère), brother (frère), sister (sœur), grandfather, grandmother, uncle, aunt.",
@@ -276,6 +332,31 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "garçon → his, fille → her, moi → my.",
           "steps": ["Paul → his.", "Awa → her.", "moi → my."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Paul est un garçon. Complète : « Paul plays with [1] ball. »",
+          "answer": "[\"his\"]",
+          "data": { "blanks": [{ "accept": ["his"] }] },
+          "hint": "Possesseur garçon → his.",
+          "steps": ["Paul (garçon) → his : « Paul plays with his ball. »"]
+        },
+        {
+          "id": "q7",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les mots qui désignent un membre de la famille.",
+          "choices": [
+            { "id": "a", "label": "father" },
+            { "id": "b", "label": "sister" },
+            { "id": "c", "label": "kitchen", "whyWrong": "« kitchen » (cuisine) est une pièce, pas une personne." },
+            { "id": "d", "label": "uncle" }
+          ],
+          "answer": "a,b,d",
+          "hint": "Une personne, pas une pièce.",
+          "steps": ["father, sister et uncle sont des membres de la famille ; kitchen est une pièce."]
         }
       ]
     }

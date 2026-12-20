@@ -172,6 +172,62 @@
       }
     },
     {
+      "type": "explain",
+      "title": "3e personne : -s ou -es ? (orthographe)",
+      "md": "À la 3e personne du singulier, le verbe prend **-s** : play → play**s**.\n\nMais après **-ch, -sh, -x, -s, -o**, on ajoute **-es** :\n\n- watch → watch**es**, go → go**es**, do → do**es**, wash → wash**es**.\n\nLa forme **-ing** s'obtient en ajoutant -ing : play → playing ; run → run**ning** (on double la consonne finale).",
+      "simpler": "Après ch, sh, x, s, o : on ajoute -es (watches, goes).",
+      "more": "do → does et go → goes sont très fréquents : à bien retenir."
+    },
+    {
+      "type": "rule",
+      "kind": "regle",
+      "title": "Le -s de la 3e personne du singulier",
+      "md": "Au **présent simple**, avec **he, she, it**, le verbe prend toujours un **-s** (ou **-es**). Avec **I, you, we, they** : pas de -s."
+    },
+    {
+      "type": "example",
+      "title": "The negative form (la forme négative)",
+      "statement": "Mets à la forme négative : « He plays. » et « They play. »",
+      "steps": [
+        "3e personne du singulier → **doesn't** + verbe sans -s : He **doesn't** play.",
+        "Autres personnes → **don't** : They **don't** play."
+      ],
+      "result": "He doesn't play ; They don't play.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "CLOZE",
+        "difficulty": 3,
+        "prompt": "Complète au présent simple (3e personne) : « She ___ (go) to school. »",
+        "answer": "[\"goes\"]",
+        "data": { "blanks": [{ "accept": ["goes"] }] },
+        "hint": "go → +es à la 3e personne.",
+        "steps": ["She goes to school (go → goes)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Quelle est la forme négative correcte de « She likes rice. » ?",
+        "choices": [
+          { "id": "a", "label": "She doesn't like rice." },
+          { "id": "b", "label": "She don't like rice.", "whyWrong": "À la 3e personne (she), on emploie « doesn't », pas « don't »." },
+          { "id": "c", "label": "She doesn't likes rice.", "whyWrong": "Après « doesn't », le verbe perd son -s : « like », pas « likes »." }
+        ],
+        "answer": "a",
+        "hint": "doesn't + verbe sans -s.",
+        "steps": ["She doesn't like rice (doesn't + verbe sans -s)."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Présent simple : habitudes et vérités générales (I play every day).",
@@ -251,6 +307,26 @@
           "data": { "blanks": [{ "accept": ["doesn't play", "does not play"] }] },
           "hint": "3e personne → doesn't + verbe sans -s.",
           "steps": ["He doesn't play football (le verbe perd le -s après doesn't)."]
+        },
+        {
+          "id": "q6",
+          "kind": "TRUE_FALSE",
+          "difficulty": 1,
+          "prompt": "Vrai ou faux : on dit « they plays » au présent simple.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "f",
+          "hint": "Le -s, c'est pour he, she, it seulement.",
+          "steps": ["Avec « they », pas de -s : on dit « they play »."]
+        },
+        {
+          "id": "q7",
+          "kind": "CLOZE",
+          "difficulty": 3,
+          "prompt": "Complète au présent continu : « Listen! She ___ (sing). » (is + verbe-ing)",
+          "answer": "[\"is singing\"]",
+          "data": { "blanks": [{ "accept": ["is singing"] }] },
+          "hint": "Listen! = maintenant ; she → is + verbe-ing.",
+          "steps": ["She is singing (action en cours maintenant)."]
         }
       ]
     }

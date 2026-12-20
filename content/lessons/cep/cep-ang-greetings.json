@@ -192,6 +192,65 @@
       }
     },
     {
+      "type": "explain",
+      "title": "Polite words (les mots de politesse)",
+      "md": "Quelques mots rendent l'échange poli :\n\n- **Please** : s'il te plaît / s'il vous plaît.\n- **Thank you** / **Thanks** : merci. On répond : **You're welcome.** (de rien).\n- **Sorry** : pardon / désolé (quand on a fait une erreur).\n- **Excuse me** : excusez-moi (pour déranger ou demander quelque chose).",
+      "simpler": "**Please** = s'il te plaît, **Thank you** = merci, **Sorry** = désolé.",
+      "more": "On dit **Excuse me** avant de parler à quelqu'un (pour attirer l'attention) et **Sorry** après une erreur."
+    },
+    {
+      "type": "definition",
+      "term": "Greeting (salutation)",
+      "md": "Un **greeting** est une parole polie que l'on dit en rencontrant quelqu'un, comme *Hello* ou *Good morning*. Il ouvre la conversation."
+    },
+    {
+      "type": "example",
+      "title": "An afternoon meeting (une rencontre l'après-midi)",
+      "statement": "Il est 15 heures. Besong rencontre son enseignante dans la cour. Écris un échange poli.",
+      "steps": [
+        "Besong : « Good afternoon, madam. »",
+        "Enseignante : « Good afternoon. How are you? »",
+        "Besong : « I'm fine, thank you. And you? »"
+      ],
+      "result": "L'après-midi, on salue avec « Good afternoon », pas « Good morning ».",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "ORDER",
+        "difficulty": 2,
+        "prompt": "Remets ce petit dialogue de rencontre dans le bon ordre.",
+        "data": {
+          "items": [
+            { "id": "m", "label": "My name is Awa." },
+            { "id": "h", "label": "Hello! What's your name?" },
+            { "id": "b", "label": "Goodbye!" },
+            { "id": "n", "label": "Nice to meet you." }
+          ]
+        },
+        "answer": "h,m,n,b",
+        "hint": "On salue, on donne son nom, puis on se quitte.",
+        "steps": ["Hello! What's your name?", "My name is Awa.", "Nice to meet you.", "Goodbye!"]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Il est 15 heures. Complète la salutation : « Good [1], madam. »",
+        "answer": "[\"afternoon\"]",
+        "data": { "blanks": [{ "accept": ["afternoon"] }] },
+        "hint": "15 h, c'est l'après-midi.",
+        "steps": ["L'après-midi : « Good afternoon, madam. »"]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Saluer : Hello / Hi à tout moment ; Good morning (matin), Good afternoon (après-midi), Good evening (soir).",
@@ -276,6 +335,42 @@
           "answer": "a",
           "hint": "« quiet » = silencieux.",
           "steps": ["« Be quiet. » = Tais-toi, reste silencieux."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les mots de politesse en anglais.",
+          "choices": [
+            { "id": "a", "label": "Please" },
+            { "id": "b", "label": "Thank you" },
+            { "id": "c", "label": "Sorry" },
+            { "id": "d", "label": "Goodbye", "whyWrong": "« Goodbye » est une salutation de départ, pas un mot de politesse comme merci ou pardon." }
+          ],
+          "answer": "a,b,c",
+          "hint": "s'il te plaît, merci, désolé.",
+          "steps": ["Please, Thank you et Sorry sont des mots de politesse."]
+        },
+        {
+          "id": "q7",
+          "kind": "MATCH",
+          "difficulty": 3,
+          "prompt": "Associe chaque mot poli à son sens.",
+          "data": {
+            "left": [
+              { "id": "1", "label": "Please" },
+              { "id": "2", "label": "Thank you" },
+              { "id": "3", "label": "Sorry" }
+            ],
+            "right": [
+              { "id": "a", "label": "s'il te plaît" },
+              { "id": "b", "label": "merci" },
+              { "id": "c", "label": "désolé / pardon" }
+            ]
+          },
+          "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
+          "hint": "merci = thank you.",
+          "steps": ["Please → s'il te plaît ; Thank you → merci ; Sorry → désolé."]
         }
       ]
     }

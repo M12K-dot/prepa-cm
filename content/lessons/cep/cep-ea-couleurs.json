@@ -189,6 +189,44 @@
       }
     },
     {
+      "type": "definition",
+      "term": "Couleur primaire",
+      "md": "Une **couleur primaire** est une couleur qu'aucun mélange ne permet d'obtenir. Il y en a trois en peinture : le **rouge**, le **jaune** et le **bleu**. Toutes les autres couleurs se fabriquent à partir d'elles."
+    },
+    {
+      "type": "explain",
+      "title": "Éclaircir, foncer et nuancer",
+      "md": "À partir d'une couleur, on peut créer des **nuances** :\n\n- en ajoutant du **blanc**, la couleur devient plus **claire** (le rose, c'est du rouge + du blanc) ;\n- en ajoutant du **noir**, la couleur devient plus **foncée** ;\n- en mélangeant une couleur avec un peu d'une autre, on obtient une teinte intermédiaire.\n\nAinsi, avec peu de pots de peinture, un élève peut peindre un ciel du matin ou un pagne aux couleurs variées.",
+      "simpler": "Blanc = plus clair, noir = plus foncé. On obtient beaucoup de nuances à partir de peu de couleurs.",
+      "more": "Le rose n'est pas une couleur à part : c'est du rouge éclairci avec du blanc."
+    },
+    {
+      "type": "example",
+      "title": "Obtenir du marron",
+      "statement": "Awa a du rouge, du jaune et du bleu. Comment peut-elle obtenir une couleur sombre proche du marron pour peindre un tronc d'arbre ?",
+      "steps": [
+        "Le marron n'est ni une couleur primaire, ni une secondaire simple.",
+        "En mélangeant les **trois** primaires ensemble (rouge + jaune + bleu), on obtient une couleur sombre.",
+        "En ajoutant un peu plus de rouge et de jaune, cette couleur tire vers le marron."
+      ],
+      "result": "Rouge + jaune + bleu donne une couleur sombre proche du marron.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Complète : pour rendre une couleur plus claire, on lui ajoute du [1] ; pour la rendre plus foncée, on lui ajoute du [2].",
+        "answer": "[\"blanc\",\"noir\"]",
+        "data": { "blanks": [{ "accept": ["blanc"] }, { "accept": ["noir"] }] },
+        "hint": "Deux « couleurs » qui ne sont ni chaudes ni froides.",
+        "steps": ["Le blanc éclaircit la couleur.", "Le noir l'assombrit."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Couleurs primaires : rouge, jaune, bleu (aucun mélange ne les donne).",
@@ -279,6 +317,31 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Feu ou eau ?",
           "steps": ["rouge et jaune = chaudes ; bleu = froide."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les couleurs secondaires.",
+          "choices": [
+            { "id": "a", "label": "l'orange" },
+            { "id": "b", "label": "le vert" },
+            { "id": "c", "label": "le rouge", "whyWrong": "Le rouge est une couleur primaire." },
+            { "id": "d", "label": "le violet" }
+          ],
+          "answer": "a,b,d",
+          "hint": "Elles viennent du mélange de deux primaires.",
+          "steps": ["Orange, vert et violet sont des couleurs secondaires."]
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : en ajoutant du blanc à du rouge, on obtient du rose.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Le blanc éclaircit la couleur.",
+          "steps": ["Rouge + blanc = rose : c'est vrai."]
         }
       ]
     }

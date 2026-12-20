@@ -189,6 +189,56 @@
       }
     },
     {
+      "type": "explain",
+      "title": "Ordinal numbers and dates (classer et dater)",
+      "md": "Pour **classer** (1er, 2e, 3e) on emploie les **nombres ordinaux** :\n\n- **first** (1er), **second** (2e), **third** (3e), **fourth** (4e), **fifth** (5e).\n- Ensuite on ajoute souvent **-th** : sixth, seventh, tenth.\n\nPour une **date**, l'anglais dit : *May the fifth* ou *the fifth of May* (le 5 mai).",
+      "simpler": "first = 1er, second = 2e, third = 3e ; les autres finissent souvent par -th.",
+      "more": "Seuls first, second et third sont irréguliers ; la plupart des ordinaux se terminent par **-th**."
+    },
+    {
+      "type": "method",
+      "title": "Lire l'heure sur une horloge",
+      "steps": [
+        "Regarde la petite aiguille : elle donne l'heure (par exemple 3).",
+        "Grande aiguille en haut (12) = o'clock ; à droite (3) = quarter past ; en bas (6) = half past ; à gauche (9) = quarter to.",
+        "Assemble : 3 h 15 = « quarter past three » ; 3 h 30 = « half past three ».",
+        "Pour « quarter to », annonce l'heure suivante : 3 h 45 = « quarter to four »."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Writing a date (écrire une date)",
+      "statement": "Écris en anglais : le 5 mai.",
+      "steps": [
+        "5 → **fifth** (nombre ordinal).",
+        "Mois : **May** (toujours une majuscule).",
+        "Forme : « May the fifth » ou « the fifth of May »."
+      ],
+      "result": "le 5 mai = May the fifth.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "ORDER",
+        "difficulty": 4,
+        "prompt": "Range ces nombres anglais du plus petit au plus grand.",
+        "data": {
+          "items": [
+            { "id": "a", "label": "ten" },
+            { "id": "b", "label": "twenty" },
+            { "id": "c", "label": "forty" },
+            { "id": "d", "label": "ninety" }
+          ]
+        },
+        "answer": "a,b,c,d",
+        "hint": "ten = 10, twenty = 20, forty = 40, ninety = 90.",
+        "steps": ["10 < 20 < 40 < 90 : ten, twenty, forty, ninety."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "13 à 19 finissent par -teen ; les dizaines (20, 30, 40…) finissent par -ty.",
@@ -278,6 +328,30 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "half past = et demie ; quarter to = moins le quart ; o'clock = pile.",
           "steps": ["half past two = 2 h 30.", "quarter to three = 2 h 45.", "ten o'clock = 10 h 00."]
+        },
+        {
+          "id": "q6",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Écris en lettres anglaises le nombre 40 : [1].",
+          "answer": "[\"forty\"]",
+          "data": { "blanks": [{ "accept": ["forty"] }] },
+          "hint": "Dizaine en -ty, sans « u ».",
+          "steps": ["40 = forty (et non « fourty »)."]
+        },
+        {
+          "id": "q7",
+          "kind": "MCQ",
+          "difficulty": 3,
+          "prompt": "Quel est l'ordinal pour « 1er » (le premier) ?",
+          "choices": [
+            { "id": "a", "label": "first" },
+            { "id": "b", "label": "oneth", "whyWrong": "« one » ne devient pas « oneth » : le 1er se dit « first »." },
+            { "id": "c", "label": "firstth", "whyWrong": "« first » est déjà l'ordinal, on n'ajoute pas -th." }
+          ],
+          "answer": "a",
+          "hint": "1er = first.",
+          "steps": ["Le premier se dit « first »."]
         }
       ]
     }

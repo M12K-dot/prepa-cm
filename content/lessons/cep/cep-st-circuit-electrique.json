@@ -76,6 +76,23 @@
       "result": "L'ampoule brille avec le fer (conducteur), pas avec le plastique (isolant)."
     },
     {
+      "type": "definition",
+      "term": "Circuit électrique",
+      "md": "Un **circuit électrique** est une **boucle** qui relie un générateur (la pile) à un récepteur (l'ampoule) par des fils. Le courant ne circule que si la boucle est **complète** (fermée)."
+    },
+    {
+      "type": "example",
+      "title": "La lampe de poche qui ne s'allume pas",
+      "statement": "La lampe de poche d'Awa ne s'allume plus, alors que l'interrupteur est bien fermé. Que doit-elle vérifier ?",
+      "steps": [
+        "Vérifier si la **pile** n'est pas usée.",
+        "Vérifier si l'**ampoule** n'est pas grillée.",
+        "Vérifier que les **fils** et les contacts ne sont ni débranchés ni sales."
+      ],
+      "result": "Même avec un circuit fermé, l'ampoule reste éteinte si la pile est usée, l'ampoule grillée ou un contact coupé.",
+      "extra": true
+    },
+    {
       "type": "mistake",
       "wrong": "Croire que l'ampoule brille quand l'interrupteur est ouvert.",
       "why": "Un interrupteur ouvert coupe la boucle : le courant ne circule pas.",
@@ -198,6 +215,24 @@
       }
     },
     {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Pourquoi un fil électrique est-il en cuivre entouré de plastique ?",
+        "choices": [
+          { "id": "a", "label": "Le cuivre conduit le courant, le plastique isole et protège la main." },
+          { "id": "b", "label": "Le cuivre isole et le plastique conduit.", "whyWrong": "C'est l'inverse : le cuivre conduit, le plastique isole." },
+          { "id": "c", "label": "Pour que le fil soit plus joli.", "whyWrong": "Ce n'est pas une raison de sécurité." }
+        ],
+        "answer": "a",
+        "hint": "Qui conduit, qui isole ?",
+        "steps": ["Le cuivre (conducteur) transporte le courant ; le plastique (isolant) protège la main."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Un circuit simple = générateur (pile) + récepteur (ampoule) + fils + interrupteur.",
@@ -288,6 +323,23 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Métal = conducteur ; plastique = isolant.",
           "steps": ["cuivre et fer = conducteurs ; plastique = isolant."]
+        },
+        {
+          "id": "q6",
+          "kind": "ORDER",
+          "difficulty": 3,
+          "prompt": "Range dans l'ordre ce qui se passe pour qu'une ampoule brille avec une pile.",
+          "data": {
+            "items": [
+              { "id": "r", "label": "Relier la pile, les fils et l'ampoule en boucle" },
+              { "id": "f", "label": "Fermer l'interrupteur" },
+              { "id": "c", "label": "Le courant circule" },
+              { "id": "b", "label": "L'ampoule brille" }
+            ]
+          },
+          "answer": "r,f,c,b",
+          "hint": "Il faut d'abord fermer la boucle.",
+          "steps": ["Relier en boucle, fermer l'interrupteur, le courant circule, puis l'ampoule brille."]
         }
       ]
     }

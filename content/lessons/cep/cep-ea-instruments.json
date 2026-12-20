@@ -183,6 +183,44 @@
       }
     },
     {
+      "type": "definition",
+      "term": "Vibration",
+      "md": "Une **vibration** est un mouvement très rapide d'aller-retour. C'est la vibration d'une **peau**, de l'**air** ou d'une **corde** qui produit le **son** d'un instrument."
+    },
+    {
+      "type": "explain",
+      "title": "Des instruments de chez nous",
+      "md": "On retrouve les trois familles dans les instruments du Cameroun :\n\n- le **balafon**, le **tam-tam** et le **tambour** sont des **percussions** (on les frappe) ;\n- le **mvet** est un instrument à **cordes** ;\n- certaines **flûtes** traditionnelles sont des instruments à **vent** (on souffle dedans).\n\nMême un instrument fabriqué à la maison se classe de la même façon : il suffit de regarder comment on produit le son.",
+      "simpler": "Balafon, tam-tam, tambour = percussions ; mvet = cordes ; flûte = vent.",
+      "more": "Pour classer n'importe quel instrument, on se demande toujours : est-ce qu'on le frappe, qu'on souffle dedans ou qu'on fait vibrer des cordes ?"
+    },
+    {
+      "type": "example",
+      "title": "Un instrument fabriqué à la maison",
+      "statement": "Un camarade fabrique un instrument avec une boîte vide sur laquelle il tend des élastiques, qu'il pince ensuite. À quelle famille l'instrument appartient-il ?",
+      "steps": [
+        "On produit le son en pinçant des élastiques tendus.",
+        "Des élastiques tendus jouent le rôle de **cordes** qui vibrent.",
+        "C'est donc un instrument à **cordes**."
+      ],
+      "result": "C'est un instrument à cordes (les élastiques vibrent).",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Complète : une corde [1] donne un son aigu ; une corde [2] donne un son grave.",
+        "answer": "[\"courte\",\"longue\"]",
+        "data": { "blanks": [{ "accept": ["courte", "petite"] }, { "accept": ["longue", "grande"] }] },
+        "hint": "Pense à la vitesse de la vibration.",
+        "steps": ["Une corde courte vibre vite : son aigu.", "Une corde longue vibre lentement : son grave."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Trois familles d'instruments : percussions, vent et cordes.",
@@ -273,6 +311,31 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Frappe, souffle ou cordes ?",
           "steps": ["balafon = percussion, flûte = vent, harpe = cordes."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les percussions.",
+          "choices": [
+            { "id": "a", "label": "le tam-tam" },
+            { "id": "b", "label": "le balafon" },
+            { "id": "c", "label": "le tambour" },
+            { "id": "d", "label": "la flûte", "whyWrong": "La flûte est un instrument à vent." }
+          ],
+          "answer": "a,b,c",
+          "hint": "On les frappe ou on les secoue.",
+          "steps": ["Tam-tam, balafon et tambour sont des percussions."]
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : la guitare est un instrument à cordes.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "On fait vibrer ses cordes.",
+          "steps": ["On pince les cordes de la guitare : instrument à cordes. C'est vrai."]
         }
       ]
     }

@@ -184,6 +184,43 @@
       }
     },
     {
+      "type": "definition",
+      "term": "Perspective",
+      "md": "La **perspective** est la façon de donner une impression de **profondeur** sur une feuille plate. Pour cela, on dessine les objets éloignés plus **petits** et plus **haut** que les objets proches."
+    },
+    {
+      "type": "figure",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140'><rect width='200' height='140' fill='#f8fafc'/><line x1='0' y1='120' x2='200' y2='120' stroke='#94a3b8' stroke-width='2'/><rect x='150' y='80' width='10' height='40' fill='#92400e'/><circle cx='155' cy='72' r='26' fill='#16a34a'/><rect x='45' y='62' width='4' height='14' fill='#92400e'/><circle cx='47' cy='56' r='9' fill='#16a34a'/><text x='118' y='136' font-size='9' text-anchor='middle' fill='#0f172a'>arbre proche (grand)</text><text x='47' y='42' font-size='8' text-anchor='middle' fill='#0f172a'>arbre loin (petit)</text></svg>",
+      "alt": "Deux arbres : un grand arbre en bas (proche) et un petit arbre plus haut (loin), montrant la profondeur.",
+      "caption": "L'arbre proche est grand et en bas ; l'arbre lointain est petit et plus haut."
+    },
+    {
+      "type": "example",
+      "title": "Une piste qui s'éloigne",
+      "statement": "Comment dessiner une piste qui part de nos pieds et s'enfonce vers l'horizon ?",
+      "steps": [
+        "Les deux bords de la piste sont **larges en bas** (tout près de nous).",
+        "En montant vers l'horizon (plus loin), les deux bords se **rapprochent**.",
+        "Ils semblent presque se rejoindre au loin : c'est le point de fuite."
+      ],
+      "result": "Les bords de la piste se rapprochent en s'éloignant : cela donne la profondeur.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "CLOZE",
+        "difficulty": 4,
+        "prompt": "Complète : plus un objet est loin, plus on le dessine [1], et plus on le place [2] sur la feuille.",
+        "answer": "[\"petit\",\"haut\"]",
+        "data": { "blanks": [{ "accept": ["petit"] }, { "accept": ["haut"] }] },
+        "hint": "Taille et place sur la feuille.",
+        "steps": ["Loin = plus petit.", "Loin = plus haut sur la feuille."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Un dessin part de traits et de formes simples : carré, rectangle, cercle, triangle.",
@@ -274,6 +311,31 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "Près, loin, et rapports de taille.",
           "steps": ["proche = grand en bas ; lointain = petit plus haut ; tailles = proportions."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 2,
+          "prompt": "Coche les formes de base du dessin.",
+          "choices": [
+            { "id": "a", "label": "le carré" },
+            { "id": "b", "label": "le cercle" },
+            { "id": "c", "label": "le triangle" },
+            { "id": "d", "label": "la couleur rouge", "whyWrong": "Le rouge est une couleur, pas une forme." }
+          ],
+          "answer": "a,b,c",
+          "hint": "On trace des traits pour les obtenir.",
+          "steps": ["Carré, cercle et triangle sont des formes de base (avec le rectangle)."]
+        },
+        {
+          "id": "q7",
+          "kind": "TRUE_FALSE",
+          "difficulty": 3,
+          "prompt": "Vrai ou faux : pour montrer qu'un objet est loin, on le dessine plus petit.",
+          "choices": [{ "id": "v", "label": "Vrai" }, { "id": "f", "label": "Faux" }],
+          "answer": "v",
+          "hint": "Pense à un objet au loin.",
+          "steps": ["Un objet lointain se dessine plus petit : c'est vrai."]
         }
       ]
     }

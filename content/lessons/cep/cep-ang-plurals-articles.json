@@ -193,6 +193,56 @@
       }
     },
     {
+      "type": "rule",
+      "kind": "regle",
+      "title": "a ou an : écoute le son",
+      "md": "- **a** devant un **son de consonne** : *a book, a girl, a university* (son « you »).\n- **an** devant un **son de voyelle** : *an apple, an egg, an hour* (le h est muet).\n\nC'est le **son** entendu, et non la lettre écrite, qui décide."
+    },
+    {
+      "type": "example",
+      "title": "Plural or singular? (pluriel ou singulier ?)",
+      "statement": "Donne le pluriel de : man, city, dish.",
+      "steps": [
+        "man → **men** (pluriel irrégulier).",
+        "city → **cities** (consonne + y → -ies).",
+        "dish → **dishes** (se termine par sh → +es)."
+      ],
+      "result": "men, cities, dishes.",
+      "extra": true
+    },
+    {
+      "type": "activity",
+      "role": "apply",
+      "activity": {
+        "id": "a3",
+        "kind": "CLOZE",
+        "difficulty": 2,
+        "prompt": "Écris le pluriel de « box » : [1].",
+        "answer": "[\"boxes\"]",
+        "data": { "blanks": [{ "accept": ["boxes"] }] },
+        "hint": "Se termine par x → +es.",
+        "steps": ["box → boxes (+es après x)."]
+      }
+    },
+    {
+      "type": "activity",
+      "role": "practice",
+      "activity": {
+        "id": "p3",
+        "kind": "MCQ",
+        "difficulty": 4,
+        "prompt": "Quelle phrase emploie correctement l'article ?",
+        "choices": [
+          { "id": "a", "label": "I see an elephant." },
+          { "id": "b", "label": "I see a elephant.", "whyWrong": "« elephant » commence par un son de voyelle : il faut « an »." },
+          { "id": "c", "label": "I see a apple.", "whyWrong": "« apple » commence par un son de voyelle : il faut « an »." }
+        ],
+        "answer": "a",
+        "hint": "Son de voyelle → an.",
+        "steps": ["« elephant » commence par un son de voyelle : « an elephant »."]
+      }
+    },
+    {
       "type": "summary",
       "points": [
         "Pluriel régulier : + s (book → books).",
@@ -283,6 +333,31 @@
           "answer": "{\"1\":\"a\",\"2\":\"b\",\"3\":\"c\"}",
           "hint": "bus → +es ; day (voyelle + y) → +s ; tooth → irrégulier.",
           "steps": ["bus → buses, day → days, tooth → teeth."]
+        },
+        {
+          "id": "q6",
+          "kind": "MULTI",
+          "difficulty": 3,
+          "prompt": "Coche les groupes corrects avec « an ».",
+          "choices": [
+            { "id": "a", "label": "an apple" },
+            { "id": "b", "label": "an hour" },
+            { "id": "c", "label": "an book", "whyWrong": "« book » commence par un son de consonne : on dit « a book »." },
+            { "id": "d", "label": "an dog", "whyWrong": "« dog » commence par un son de consonne : on dit « a dog »." }
+          ],
+          "answer": "a,b",
+          "hint": "an devant un son de voyelle (apple, hour avec h muet).",
+          "steps": ["an apple et an hour (h muet) sont corrects ; book et dog prennent « a »."]
+        },
+        {
+          "id": "q7",
+          "kind": "CLOZE",
+          "difficulty": 2,
+          "prompt": "Écris le pluriel de « child » : [1].",
+          "answer": "[\"children\"]",
+          "data": { "blanks": [{ "accept": ["children"] }] },
+          "hint": "Pluriel irrégulier.",
+          "steps": ["child → children."]
         }
       ]
     }
