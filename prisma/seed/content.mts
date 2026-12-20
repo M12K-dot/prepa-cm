@@ -10,6 +10,7 @@ import { COMPLEMENTS_2_TOPICS } from "./content-complements-2.mts";
 import { CEP_TOPICS } from "./content-cep.mts";
 import { CONCADM_TOPICS } from "./content-concours-admin.mts";
 import { BTS_TOPICS } from "./content-bts.mts";
+import { LV2_TOPICS } from "./content-lv2.mts";
 import { FR_COMPLEMENTS_TOPICS } from "./content-fr-complements.mts";
 import { GCE_O_ARTS_2_TOPICS } from "./content-gce-o-arts-2.mts";
 import { GCE_O_ARTS_TOPICS } from "./content-gce-o-arts.mts";
@@ -135,6 +136,8 @@ export const SUBJECTS = [
   { code: "ST", nameFr: "Sciences et technologie", nameEn: "Science and technology" },
   { code: "EPS", nameFr: "Éducation physique et sportive", nameEn: "Physical education and sport" },
   { code: "EA", nameFr: "Éducation artistique", nameEn: "Arts education" },
+  { code: "ALL", nameFr: "Allemand (LV2)", nameEn: "German (second language)" },
+  { code: "ESP", nameFr: "Espagnol (LV2)", nameEn: "Spanish (second language)" },
 ];
 
 // Catalogue complet. Dates de démonstration : à remplacer par le calendrier officiel de l'année.
@@ -884,6 +887,7 @@ export const TOPICS: TopicSeed[] = [
   ...CEP_TOPICS,
   ...CONCADM_TOPICS,
   ...BTS_TOPICS,
+  ...LV2_TOPICS,
 ];
 
 // Épreuve de démonstration multi-types : un exercice de chaque type, plus deux classiques.
