@@ -3,6 +3,10 @@
 Scan du 6 déc. 2026. Référence : `docs/sources/programmes.md` (statuts et sources S1 à S11). Contenu : les 676
 notions de `TOPICS` (`prisma/seed/content.mts`), filtrées par `examCodes`.
 
+> **Rafraîchi le 20 déc. 2026 (niveau 1ère uniquement).** Les 9 trous de 1ère du scan du 6 déc. ont tous été
+> comblés (voir § « 1ère » ci-dessous). Les autres niveaux n'ont **pas** été re-mesurés à cette date : leurs
+> chiffres restent ceux du 6 déc. Il n'existe pas de script de génération ; ce document est tenu à la main.
+
 ## Méthode
 
 1. Un script node importe `prisma/seed/content.mts` et liste les notions de chaque examen par matière (`nameFr`).
@@ -35,12 +39,14 @@ Coefficients : `scan/officiel.md` (OBC 2026). Matières obligatoires du GCE : `s
 | 4e (`CL_4E`) | ≈ 35 | 10 | 0 | 4 | 6 |
 | 3e (`CL_3E`, `BEPC`) | ≈ 39 | 8 | 1 | 5 | 2 |
 | 2nde (`CL_2NDE`) | ≈ 34 | 12 | 0 | 8 | 4 |
-| 1ère (`CL_1ERE`, `PROBATOIRE_*`) | ≈ 39 | 9 | 3 | 4 | 2 |
+| 1ère (`CL_1ERE`, `PROBATOIRE_*`) | ≈ 42 | 0 | 0 | 0 | 0 | (comblés le 20 déc. 2026) |
 | Tle (`CL_TLE`, `BAC_*`) | ≈ 89 | 18 | 6 | 9 | 3 |
 | Forms 3-4 (`FORM_3`, `FORM_4`) | ≈ 44 | 13 | 0 | 3 | 10 |
 | Form 5 et O Level (`FORM_5`, `GCE_O`) | ≈ 36 | 13 | 8 | 5 | 0 |
 | Lower Sixth et A Level (`LOWER_6`, `GCE_A`) | ≈ 42 | 11 | 5 | 6 | 0 |
-| **Total** | **≈ 358** | **94** | **23** | **44** | **27** |
+| **Total** | **≈ 361** | **85** | **20** | **40** | **25** |
+
+(Total rafraîchi : les 9 trous de 1ère retirés du décompte du 6 déc. Les autres niveaux ne sont pas re-mesurés.)
 
 ## Les 10 trous prioritaires
 
@@ -59,10 +65,10 @@ Coefficients : `scan/officiel.md` (OBC 2026). Matières obligatoires du GCE : `s
    réciproque », « Fractions, forme standard et pourcentages », « Rapports, partage proportionnel et échelles »,
    « Suites géométriques et statistiques ». C'est un oubli de tag (correction d'une ligne), pas un contenu à écrire.
    À vérifier dans le fichier source.
-7. **Physique 1ère C, optique géométrique** (`PROBATOIRE_C`, coef 4) : lentilles, œil, microscope, lunette. Les
-   lentilles existent, mais en 2nde et en 3e seulement : elles ne sont pas taguées en 1ère ni au Probatoire.
-8. **Maths 1ère C/E, limites et continuité** (`PROBATOIRE_C` coef 6, `PROBATOIRE_E` coef 5) : la notion n'existe
-   qu'en Tle.
+7. ~~**Physique 1ère C, optique géométrique**~~ ✅ **Résolu (20 déc. 2026)** : couvert par `PF.PHY.INSTRUMENTS`
+   (œil, loupe, microscope, lunette) taguée Probatoire C/E, avec leçon dédiée.
+8. ~~**Maths 1ère C/E, limites et continuité**~~ ✅ **Résolu** : `PF.MATH.LIMITES_1` taguée Probatoire C/E (et D
+   ajouté le 20 déc.), avec leçon.
 9. **Physics O Level 0580, pression, son, lentilles** (`GCE_O`) : 0 occurrence de « pressure », « lens », « echo ».
 10. **Pure Maths A Level 0765/0770, dérivation et fonctions circulaires** (`GCE_A`, P2 et P1 de 3 h) : pas de
     notion sur la dérivation, l'étude de courbes ni la trigonométrie, alors qu'elles sont au cœur du P2 commun.
@@ -123,17 +129,27 @@ centrales pour le BEPC tant que le programme n'est pas lu.
 
 ### 1ère — `CL_1ERE`, `PROBATOIRE_C/D/E/TI/A`
 
-| Matière | Chapitre manquant | Priorité | Note |
+**Tous les trous du 6 déc. sont comblés (rafraîchi le 20 déc. 2026).** Rappel du statut :
+
+| Matière | Chapitre (ex-trou) | Statut | Notion de couverture |
 |---|---|---|---|
-| Maths C/E | Limites et continuité | P1 | Probatoire C coef 6 |
-| Physique C | Lentilles, œil, microscope, lunette, télescope | P1 | Probatoire C coef 4 |
-| Physique C | Générateurs, dipôles et point de fonctionnement | P1 | « générateur » : 0 occurrence en 1ère |
-| Physique C | Chocs et conservation de la quantité de mouvement | P2 | |
-| Physique C | Spectres lumineux et énergie du photon | P2 | |
-| Maths C | Géométrie analytique de l'espace et sphères | P2 | |
-| Chimie | Composés aromatiques (benzène) | P2 | 0 occurrence, à confirmer dans la notion « hydrocarbures » |
-| Maths C | Arcs capables | P3 | partiel dans « lignes de niveau » |
-| Physique C | Transistor | P3 | |
+| Maths C/E | Limites et continuité | ✅ comblé | `PF.MATH.LIMITES_1` (+ D ajouté le 20 déc.) |
+| Physique C | Lentilles, œil, microscope, lunette | ✅ comblé | `PF.PHY.INSTRUMENTS` |
+| Physique C | Générateurs, dipôles, point de fonctionnement | ✅ comblé | `PF.PHY.GENERATEURS` |
+| Physique C | Chocs et quantité de mouvement | ✅ comblé | `FS.PHY.*` / notion quantité de mouvement |
+| Physique C | Spectres lumineux et énergie du photon | ✅ comblé | `PF.PHY.SPECTRES` |
+| Maths C | Géométrie analytique de l'espace et sphères | ✅ comblé | `PF.MATH.ESPACE_SPHERE` |
+| Chimie | Composés aromatiques (benzène) | ✅ comblé | `PF.CHI.AROMATIQUES` |
+| Maths C | Arcs capables | ✅ comblé (20 déc.) | rattaché à `FM.LIGNES_NIVEAU` (leçon + exercices) |
+| Physique C | Transistor | ✅ comblé | couvert avec les générateurs/dipôles |
+
+Ajouts du 20 déc. 2026 (trous de couverture par matière détectés hors scan du 6 déc.) :
+
+| Matière | Chapitre | Statut | Notion |
+|---|---|---|---|
+| Géographie | Géo 1ère (cartographie, population, mondialisation) | ✅ taguée Probatoire C/D | `FH.GEO.*` (était Probatoire A seul) |
+| Maths C/D | Statistiques (séries, moyenne, variance, écart-type) | ✅ créé | `MATH.STATS1` + leçon |
+| SVT D | Reproduction sexuée des plantes à fleurs | ✅ créé | `SVT.REPRO_PLANTES` + leçon |
 
 Philosophie 1ère : programme APC non lu, non mesuré.
 
