@@ -2877,6 +2877,22 @@ export const FR_MATHS_TOPICS: TopicSeed[] = [
       sFr: ["Le théorème de la médiane donne c = AB²/2.", "c = 6²/2 = 36/2 = 18."],
       sEn: ["The median theorem gives c = AB²/2.", "c = 6²/2 = 36/2 = 18."],
     }),
+    mcq({
+      d: 2, diag: true,
+      fr: "L'ensemble des points M du plan tels que l'angle AMB soit droit (90°) est :", en: "The set of points M such that angle AMB is a right angle (90°) is:",
+      c: [{ fr: "le cercle de diamètre [AB] (privé de A et B)", en: "the circle with diameter [AB] (without A and B)" }, { fr: "la médiatrice de [AB]", en: "the perpendicular bisector of [AB]", whyFr: "La médiatrice est le lieu des points équidistants de A et B.", whyEn: "The perpendicular bisector is the locus of points equidistant from A and B." }, { fr: "la droite (AB)", en: "the line (AB)", whyFr: "Sur (AB) l'angle AMB vaut 0° ou 180°, pas 90°.", whyEn: "On (AB) the angle AMB is 0° or 180°, not 90°." }],
+      ok: 0,
+      sFr: ["Angle droit en M ⇔ MA·MB = 0.", "C'est l'arc capable d'angle 90° : le cercle de diamètre [AB]."],
+      sEn: ["Right angle at M ⇔ MA·MB = 0.", "This is the 90° arc: the circle with diameter [AB]."],
+    }),
+    mcq({
+      d: 2,
+      fr: "Les points d'où l'on voit un segment [AB] sous un angle constant θ (0 < θ < 180°) forment :", en: "The points from which a segment [AB] is seen under a constant angle θ (0 < θ < 180°) form:",
+      c: [{ fr: "un arc de cercle (arc capable)", en: "a circular arc (the capable arc)" }, { fr: "une droite", en: "a line", whyFr: "Un angle constant non nul ne donne pas une droite.", whyEn: "A constant non-zero angle does not give a line." }, { fr: "une parabole", en: "a parabola", whyFr: "Le lieu est un arc de cercle, pas une parabole.", whyEn: "The locus is a circular arc, not a parabola." }],
+      ok: 0,
+      sFr: ["Le théorème de l'angle inscrit : à angle inscrit constant correspond un arc de cercle fixe.", "Ce lieu s'appelle l'arc capable d'angle θ sur [AB]."],
+      sEn: ["Inscribed-angle theorem: a constant inscribed angle corresponds to a fixed circular arc.", "This locus is the capable arc of angle θ over [AB]."],
+    }),
   ]),
 
   // ───────────── Terminale (BAC) et concours post-bac ─────────────
