@@ -138,6 +138,7 @@ export const SUBJECTS = [
   { code: "EA", nameFr: "Éducation artistique", nameEn: "Arts education" },
   { code: "ALL", nameFr: "Allemand (LV2)", nameEn: "German (second language)" },
   { code: "ESP", nameFr: "Espagnol (LV2)", nameEn: "Spanish (second language)" },
+  { code: "ITA", nameFr: "Italien (LV2)", nameEn: "Italian (second language)" },
 ];
 
 // Catalogue complet. Dates de démonstration : à remplacer par le calendrier officiel de l'année.
