@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { btn } from "@/lib/ui";
 import type { DuelSubject } from "@/server/duel";
@@ -32,14 +32,44 @@ function SubjectModeFields({ subjects }: { subjects: DuelSubject[] }) {
   );
 }
 
+// File d'attente visible : sonde le nombre de joueurs en ligne pour les conditions choisies (~1x/4s).
+function useQueueCount(subjectCode: string, mode: string, enabled: boolean): number | null {
+  const [count, setCount] = useState<number | null>(null);
+  useEffect(() => {
+    if (!enabled || !subjectCode) return;
+    let alive = true;
+    setCount(null);
+    const tick = async () => {
+      try {
+        const res = await fetch(`/api/duel/queue?mode=${mode}&subject=${encodeURIComponent(subjectCode)}`, { cache: "no-store" });
+        if (res.ok && alive) setCount(((await res.json()) as { count: number }).count);
+      } catch {
+        /* réseau capricieux : on réessaie au tick suivant */
+      }
+    };
+    tick();
+    const timer = setInterval(tick, 4000);
+    return () => { alive = false; clearInterval(timer); };
+  }, [subjectCode, mode, enabled]);
+  return count;
+}
+
 // Matching : trouve un adversaire en ligne qui remplit les conditions, sinon met l'élève en attente.
 export function MatchForm({ subjects }: { subjects: DuelSubject[] }) {
   const t = useTranslations("duel");
   const [state, action, pending] = useActionState(findMatchAction, undefined);
+  const [query, setQuery] = useState({ subjectCode: subjects[0]?.code ?? "", mode: "ASYNC" });
+  const count = useQueueCount(query.subjectCode, query.mode, subjects.length > 0);
   if (subjects.length === 0) return <p className="mt-2 text-muted">{t("noSubjects")}</p>;
+  // Les champs restent non contrôlés : on relit le formulaire à chaque changement pour sonder la bonne file.
+  const onChange = (e: FormEvent<HTMLFormElement>) => {
+    const f = new FormData(e.currentTarget);
+    setQuery({ subjectCode: String(f.get("subjectCode") ?? ""), mode: String(f.get("mode") ?? "ASYNC") });
+  };
   return (
-    <form action={action} className="mt-4 grid gap-4">
+    <form action={action} onChange={onChange} className="mt-4 grid gap-4">
       <SubjectModeFields subjects={subjects} />
+      <p className="text-sm text-muted" aria-live="polite">{count === null ? t("queueLoading") : t("queue", { count })}</p>
       {state?.error && <p role="alert" className="text-red-600">{t(`errors.${state.error}`)}</p>}
       <button disabled={pending} className={btn("primary")}>{t("matchFind")}</button>
     </form>

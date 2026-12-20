@@ -94,6 +94,17 @@ export async function findMatch(userId: string, input: { mode: DuelMode; subject
   return db.duel.create({ data: { mode: input.mode, examCode, subjectCode: input.subjectCode, challengerId: userId, inviteCode, exerciseIds, expiresAt: new Date(now.getTime() + ttlMs), open: true } });
 }
 
+// File d'attente visible : nombre d'adversaires en ligne qui attendent pour ces conditions (soi exclu).
+// En ligne = défi ouvert PENDING dont le TTL court n'est pas dépassé (prolongé à chaque sondage du salon).
+export async function waitingCount(userId: string, input: { mode: DuelMode; subjectCode: string }, now = new Date()): Promise<number> {
+  const profile = await db.studentProfile.findUnique({ where: { userId }, select: { targetExam: true } });
+  const examCode = profile?.targetExam;
+  if (!examCode) return 0;
+  return db.duel.count({
+    where: { open: true, status: "PENDING", opponentId: null, mode: input.mode, examCode, subjectCode: input.subjectCode, challengerId: { not: userId }, expiresAt: { gt: now } },
+  });
+}
+
 // L'invité rejoint par code (ou lien) : aucun système d'amis. Il devient l'adversaire et le duel passe ACTIVE.
 export async function joinDuel(userId: string, rawCode: string, now = new Date()): Promise<Duel> {
   const inviteCode = normalizeInviteCode(rawCode);
