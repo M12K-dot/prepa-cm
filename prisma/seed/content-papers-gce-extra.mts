@@ -1835,9 +1835,310 @@ const A_LIT: PaperSeed[] = [
   }),
 ];
 
+// ─── French (A Level, 3 sujets) ──────────────────────────────────────────────────────────────────────────────────
+const A_FR: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-fr-1", exam: "GCE_A", subject: "FR", kind: "PAPER", durationMin: dur("GCE_A", "FR", 9, 0),
+    titleEn: "GCE A Level – French Paper 1, model paper 1", titleFr: "GCE A Level – Français Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.FR.GRAMMAIRE", "Advanced grammar (3 marks)", "Grammaire avancée (3 points)", "Choose the correct French form.", "Choisis la forme française correcte.", [
+        m(2, "Il faut que tu ___ (finir) tes devoirs.", "Il faut que tu ___ (finir) tes devoirs.", ["finisses", "finis", "finiras", "finissais"], 0,
+          "'Il faut que' triggers the subjunctive: 'finisses'.", "« Il faut que » exige le subjonctif : « finisses »."),
+        m(1, "Je doute qu'il ___ (venir) demain.", "Je doute qu'il ___ (venir) demain.", ["vienne", "vient", "viendra", "venait"], 0,
+          "'douter que' takes the subjunctive: 'vienne'.", "« douter que » prend le subjonctif : « vienne »."),
+        m(2, "Si j'avais su, je ___ (venir).", "Si j'avais su, je ___ (venir).", ["serais venu", "viendrais", "venais", "suis venu"], 0,
+          "Third conditional: plus-que-parfait + conditionnel passé: 'serais venu'.", "Conditionnel passé : plus-que-parfait + conditionnel passé : « serais venu »."),
+      ]),
+      B("GA.FR.VERSIFICATION", "Versification (3 marks)", "Versification (3 points)", "", "", [
+        m(2, "Un vers de douze syllabes s'appelle un :", "Un vers de douze syllabes s'appelle un :", ["alexandrin", "octosyllabe", "décasyllabe", "sonnet"], 0,
+          "A twelve-syllable line is an alexandrine.", "Un vers de douze syllabes est un alexandrin."),
+        m(1, "La répétition de sons voyelles dans un vers est une :", "La répétition de sons voyelles dans un vers est une :", ["assonance", "allitération", "césure", "rime"], 0,
+          "Repeated vowel sounds form assonance.", "La répétition de voyelles forme l'assonance."),
+        m(1, "La pause à l'intérieur d'un vers s'appelle la :", "La pause à l'intérieur d'un vers s'appelle la :", ["césure", "strophe", "rime", "syllabe"], 0,
+          "The internal pause is the caesura.", "La pause interne est la césure."),
+      ]),
+      B("GA.FR.STYLISTIQUE", "Stylistics (3 marks)", "Stylistique (3 points)", "", "", [
+        m(2, "« La ville dormait » attribue une action humaine à une chose : c'est une :", "« La ville dormait » attribue une action humaine à une chose : c'est une :", ["personnification", "comparaison", "litote", "hyperbole"], 0,
+          "Giving human action to a thing is personification.", "Attribuer une action humaine à une chose est une personnification."),
+        m(1, "« Il n'est pas méchant » pour dire « il est gentil » est une :", "« Il n'est pas méchant » pour dire « il est gentil » est une :", ["litote", "hyperbole", "métaphore", "allitération"], 0,
+          "Understatement that affirms by denying the opposite is litotes.", "Affirmer en niant le contraire est une litote."),
+        m(1, "Une exagération comme « mourir de rire » est une :", "Une exagération comme « mourir de rire » est une :", ["hyperbole", "litote", "césure", "assonance"], 0,
+          "Deliberate exaggeration is hyperbole.", "Une exagération volontaire est une hyperbole."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-fr-2", exam: "GCE_A", subject: "FR", kind: "PAPER", durationMin: dur("GCE_A", "FR", 9, 0),
+    titleEn: "GCE A Level – French Paper 1, model paper 2", titleFr: "GCE A Level – Français Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.FR.OEUVRES", "Literary works (3 marks)", "Œuvres littéraires (3 points)", "", "", [
+        m(2, "Un récit en prose, long et imaginaire, aux nombreux personnages, est un :", "Un récit en prose, long et imaginaire, aux nombreux personnages, est un :", ["roman", "poème", "sonnet", "essai"], 0,
+          "A long prose narrative is a novel.", "Un long récit en prose est un roman."),
+        m(1, "Une pièce de théâtre qui finit mal pour le héros est une :", "Une pièce de théâtre qui finit mal pour le héros est une :", ["tragédie", "comédie", "fable", "ode"], 0,
+          "A play ending in the hero's ruin is a tragedy.", "Une pièce finissant par la ruine du héros est une tragédie."),
+        m(1, "L'auteur qui raconte sa propre vie écrit une :", "L'auteur qui raconte sa propre vie écrit une :", ["autobiographie", "biographie", "nouvelle", "fable"], 0,
+          "Telling one's own life is autobiography.", "Raconter sa propre vie est une autobiographie."),
+      ]),
+      B("GA.FR.GRAMMAIRE", "Syntax (3 marks)", "Syntaxe (3 points)", "", "", [
+        m(2, "Dans « Le livre que j'ai lu est intéressant », « que j'ai lu » est une :", "Dans « Le livre que j'ai lu est intéressant », « que j'ai lu » est une :", ["proposition subordonnée relative", "proposition principale", "phrase simple", "apostrophe"], 0,
+          "'que j'ai lu' is a relative subordinate clause.", "« que j'ai lu » est une subordonnée relative."),
+        m(1, "« Bien qu'il pleuve, nous sortons. » « Bien que » introduit une idée de :", "« Bien qu'il pleuve, nous sortons. » « Bien que » introduit une idée de :", ["concession", "cause", "but", "temps"], 0,
+          "'bien que' expresses concession.", "« bien que » exprime la concession."),
+        m(1, "Transforme à la voix passive : « Le chat mange la souris. »", "Transforme à la voix passive : « Le chat mange la souris. »", ["La souris est mangée par le chat.", "Le chat est mangé par la souris.", "La souris mange le chat.", "Le chat mangeait la souris."], 0,
+          "Passive: object becomes subject with 'être' + participle.", "Passif : l'objet devient sujet avec « être » + participe."),
+      ]),
+      B("GA.FR.STYLISTIQUE", "Figures of speech (3 marks)", "Figures de style (3 points)", "", "", [
+        m(2, "« Cet homme est un lion au combat » est une :", "« Cet homme est un lion au combat » est une :", ["métaphore", "comparaison", "litote", "césure"], 0,
+          "An implicit comparison without 'comme' is a metaphor.", "Une comparaison implicite sans « comme » est une métaphore."),
+        m(1, "« Il est fort comme un bœuf » est une :", "« Il est fort comme un bœuf » est une :", ["comparaison", "métaphore", "hyperbole", "litote"], 0,
+          "A comparison with 'comme' is a simile (comparaison).", "Une comparaison avec « comme » est une comparaison."),
+        m(1, "Répéter un mot en début de phrases successives est une :", "Répéter un mot en début de phrases successives est une :", ["anaphore", "assonance", "césure", "rime"], 0,
+          "Repetition at the start of clauses is anaphora.", "La répétition en tête de phrases est l'anaphore."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-fr-3", exam: "GCE_A", subject: "FR", kind: "PAPER", durationMin: dur("GCE_A", "FR", 0, 2),
+    titleEn: "GCE A Level – French Paper 2, model paper 3", titleFr: "GCE A Level – Français Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.FR.DISSERT_TRAD", "Dissertation (25 marks)", "Dissertation (25 points)", "", "", [
+        es(3, "Traite le sujet suivant en français (environ 350 mots) : « La lecture des œuvres littéraires est-elle encore utile aux jeunes d'aujourd'hui ? » Développe une thèse, une antithèse et une synthèse.", "Traite le sujet suivant en français (environ 350 mots) : « La lecture des œuvres littéraires est-elle encore utile aux jeunes d'aujourd'hui ? » Développe une thèse, une antithèse et une synthèse.", ess(12, 8, 5),
+          ["Write in correct, formal French, about 350 words.", "Structure: introduction, thesis, antithesis, synthesis, conclusion.", "Use literary examples and check grammar and spelling."],
+          ["Écris en français correct et soutenu, environ 350 mots.", "Plan : introduction, thèse, antithèse, synthèse, conclusion.", "Appuie-toi sur des exemples littéraires ; vérifie grammaire et orthographe."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Economics (A Level, 3 sujets) ───────────────────────────────────────────────────────────────────────────────
+const A_ECO: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-eco-1", exam: "GCE_A", subject: "ECO", kind: "PAPER", durationMin: dur("GCE_A", "ECO", 9, 0),
+    titleEn: "GCE A Level – Economics Paper 1, model paper 1", titleFr: "GCE A Level – Économie Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.ECO.SCARCITY", "Scarcity and choice (3 marks)", "Rareté et choix (3 points)", "", "", [
+        m(1, "The fundamental economic problem is one of:", "Le problème économique fondamental est celui de la :", ["scarcity", "abundance", "inflation", "unemployment"], 0,
+          "Limited resources against unlimited wants: scarcity.", "Ressources limitées face à des besoins illimités : la rareté."),
+        m(2, "A curve showing the maximum combinations of two goods an economy can produce is the:", "La courbe montrant les combinaisons maximales de deux biens qu'une économie peut produire est la :", ["production possibility frontier", "demand curve", "Lorenz curve", "Phillips curve"], 0,
+          "That curve is the production possibility frontier (PPF).", "Cette courbe est la frontière des possibilités de production (FPP)."),
+        m(1, "The value of the best alternative forgone is the:", "La valeur de la meilleure solution sacrifiée est le :", ["opportunity cost", "sunk cost", "fixed cost", "average cost"], 0,
+          "It is the opportunity cost.", "C'est le coût d'opportunité."),
+      ]),
+      B("GA.ECO.ELASTICITY", "Elasticity (3 marks)", "Élasticité (3 points)", "", "", [
+        m(2, "If a 10 % price rise cuts quantity demanded by 20 %, demand is:", "Si une hausse de prix de 10 % réduit la quantité demandée de 20 %, la demande est :", ["elastic", "inelastic", "unitary", "perfectly inelastic"], 0,
+          "PED = 20/10 = 2 > 1, so demand is elastic.", "PED = 20/10 = 2 > 1, donc la demande est élastique."),
+        m(1, "Demand for a good with many close substitutes tends to be:", "La demande d'un bien ayant de nombreux substituts proches tend à être :", ["elastic", "inelastic", "fixed", "zero"], 0,
+          "Many substitutes make demand elastic.", "De nombreux substituts rendent la demande élastique."),
+        m(1, "Demand for basic food staples tends to be:", "La demande de denrées de base tend à être :", ["inelastic", "elastic", "unitary", "negative"], 0,
+          "Necessities have inelastic demand.", "Les biens de première nécessité ont une demande inélastique."),
+      ]),
+      B("GA.ECO.MARKETS", "Market structures (3 marks)", "Structures de marché (3 points)", "", "", [
+        m(2, "A market with a single seller is a:", "Un marché avec un seul vendeur est un :", ["monopoly", "perfect competition", "oligopoly", "duopoly"], 0,
+          "One seller means a monopoly.", "Un seul vendeur signifie un monopole."),
+        m(1, "A market dominated by a few large firms is an:", "Un marché dominé par quelques grandes entreprises est un :", ["oligopoly", "monopoly", "perfect competition", "monopsony"], 0,
+          "A few dominant firms form an oligopoly.", "Quelques firmes dominantes forment un oligopole."),
+        m(1, "In perfect competition, firms are:", "En concurrence parfaite, les entreprises sont :", ["price takers", "price makers", "monopolists", "subsidised"], 0,
+          "Perfectly competitive firms are price takers.", "Les entreprises en concurrence parfaite sont preneuses de prix."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-eco-2", exam: "GCE_A", subject: "ECO", kind: "PAPER", durationMin: dur("GCE_A", "ECO", 9, 0),
+    titleEn: "GCE A Level – Economics Paper 1, model paper 2", titleFr: "GCE A Level – Économie Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.ECO.NATIONAL_INCOME", "National income (3 marks)", "Revenu national (3 points)", "", "", [
+        m(2, "The total value of goods and services produced within a country in a year is the:", "La valeur totale des biens et services produits dans un pays en un an est le :", ["GDP", "CPI", "exchange rate", "trade deficit"], 0,
+          "That total is gross domestic product (GDP).", "Ce total est le produit intérieur brut (PIB)."),
+        m(1, "A sustained fall in real output and rising unemployment describe a:", "Une baisse durable de la production réelle et une hausse du chômage décrivent une :", ["recession", "boom", "surplus", "subsidy"], 0,
+          "Falling output and rising unemployment mark a recession.", "Baisse de production et hausse du chômage : récession."),
+        m(1, "Real GDP differs from nominal GDP because it is adjusted for:", "Le PIB réel diffère du PIB nominal car il est corrigé de :", ["inflation", "exports", "taxes", "population only"], 0,
+          "Real GDP removes the effect of inflation.", "Le PIB réel retire l'effet de l'inflation."),
+      ]),
+      B("GA.ECO.MONEY_POLICY", "Money and policy (3 marks)", "Monnaie et politique (3 points)", "", "", [
+        m(2, "To reduce inflation, a central bank usually:", "Pour réduire l'inflation, une banque centrale :", ["raises interest rates", "prints more money", "cuts taxes", "lowers interest rates"], 0,
+          "Higher rates curb spending and inflation.", "Des taux plus élevés freinent la dépense et l'inflation."),
+        m(1, "The use of government spending and taxation to manage the economy is:", "L'usage des dépenses publiques et des impôts pour piloter l'économie est la politique :", ["fiscal policy", "monetary policy", "trade policy", "supply policy"], 0,
+          "Spending and taxation are fiscal policy.", "Dépenses et impôts relèvent de la politique budgétaire."),
+        m(1, "The central bank for Cameroon and the CEMAC zone is the:", "La banque centrale du Cameroun et de la zone CEMAC est la :", ["BEAC", "IMF", "World Bank", "ECB"], 0,
+          "The BEAC is the regional central bank.", "La BEAC est la banque centrale régionale."),
+      ]),
+      B("GA.ECO.COSTS", "Costs of production (3 marks)", "Coûts de production (3 points)", "", "", [
+        m(2, "Costs that do not change with output in the short run are:", "Les coûts qui ne varient pas avec la production à court terme sont les coûts :", ["fixed costs", "variable costs", "marginal costs", "total costs"], 0,
+          "Rent and salaries are fixed costs.", "Loyer et salaires sont des coûts fixes."),
+        m(1, "The extra cost of producing one more unit is the:", "Le coût supplémentaire de la production d'une unité de plus est le coût :", ["marginal cost", "fixed cost", "average cost", "total cost"], 0,
+          "The cost of one more unit is marginal cost.", "Le coût d'une unité de plus est le coût marginal."),
+        m(1, "The fall in average cost as a firm grows larger is called:", "La baisse du coût moyen quand une entreprise grandit s'appelle les :", ["economies of scale", "diseconomies", "inflation", "elasticity"], 0,
+          "Lower average cost with size is economies of scale.", "Un coût moyen plus bas avec la taille : économies d'échelle."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-eco-3", exam: "GCE_A", subject: "ECO", kind: "PAPER", durationMin: dur("GCE_A", "ECO", 0, 2),
+    titleEn: "GCE A Level – Economics Paper 2, model paper 3", titleFr: "GCE A Level – Économie Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.ECO.MARKETS", "Essay – monopoly (25 marks)", "Dissertation – le monopole (25 points)", "", "", [
+        es(3, "Discuss the advantages and disadvantages of a monopoly for consumers and for an economy such as Cameroon's, and reach a reasoned conclusion.", "Discute les avantages et inconvénients d'un monopole pour les consommateurs et pour une économie comme celle du Cameroun, et conclus de façon motivée.", eco(14, 6, 5),
+          ["Explain what a monopoly is.", "Give disadvantages (higher prices, less choice) and possible advantages (economies of scale, investment).", "Use examples and conclude with a judgement."],
+          ["Explique ce qu'est un monopole.", "Donne les inconvénients (prix élevés, moindre choix) et avantages possibles (économies d'échelle, investissement).", "Utilise des exemples et conclus par un jugement."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Geography (A Level, 3 sujets) ───────────────────────────────────────────────────────────────────────────────
+const A_GEO: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-geo-1", exam: "GCE_A", subject: "GEO", kind: "PAPER", durationMin: dur("GCE_A", "GEO", 9, 0),
+    titleEn: "GCE A Level – Geography Paper 1, model paper 1", titleFr: "GCE A Level – Géographie Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.GEO.CLIMATE", "Climatology (3 marks)", "Climatologie (3 points)", "", "", [
+        m(2, "The gradual rise in average global temperatures is called:", "La hausse progressive des températures moyennes mondiales s'appelle le :", ["global warming", "erosion", "weathering", "deposition"], 0,
+          "Rising global temperatures are global warming.", "La hausse des températures mondiales est le réchauffement climatique."),
+        m(1, "The main cause of rainfall over the equatorial forest of Cameroon is:", "La principale cause des pluies sur la forêt équatoriale du Cameroun est la :", ["convectional uplift", "ocean currents only", "volcanic ash", "wind erosion"], 0,
+          "Strong heating causes convectional rainfall.", "Un fort réchauffement provoque des pluies de convection."),
+        m(1, "The gases that trap heat in the atmosphere are called:", "Les gaz qui retiennent la chaleur dans l'atmosphère sont appelés gaz à :", ["greenhouse gases", "noble gases", "inert gases", "rare gases"], 0,
+          "They are greenhouse gases.", "Ce sont les gaz à effet de serre."),
+      ]),
+      B("GA.GEO.POPULATION", "Population (3 marks)", "Population (3 points)", "", "", [
+        m(2, "The number of people per square kilometre is the population:", "Le nombre d'habitants par kilomètre carré est la ___ de population :", ["density", "growth rate", "pyramid", "migration"], 0,
+          "People per km² is population density.", "Habitants par km² : la densité de population."),
+        m(1, "A graph showing the age and sex structure of a population is a population:", "Un graphique montrant la structure par âge et sexe d'une population est une pyramide :", ["pyramid", "circle", "line", "flow"], 0,
+          "That graph is a population pyramid.", "Ce graphique est une pyramide des âges."),
+        m(1, "The movement of people from the countryside to towns is:", "Le déplacement des populations des campagnes vers les villes est l' :", ["rural–urban migration", "immigration", "emigration", "commuting"], 0,
+          "It is rural–urban migration.", "C'est l'exode rural."),
+      ]),
+      B("GA.GEO.AGRICULTURE", "Agriculture (3 marks)", "Agriculture (3 points)", "", "", [
+        m(2, "Farming mainly to feed the farmer's own family is called:", "L'agriculture destinée surtout à nourrir la famille du paysan s'appelle agriculture :", ["subsistence farming", "commercial farming", "plantation farming", "mixed farming"], 0,
+          "Growing to feed one's family is subsistence farming.", "Cultiver pour nourrir sa famille est l'agriculture vivrière."),
+        m(1, "Large estates growing one crop for export, such as rubber, are:", "De grands domaines cultivant une seule culture pour l'exportation, comme l'hévéa, sont des :", ["plantations", "allotments", "gardens", "ranches"], 0,
+          "Single-crop export estates are plantations.", "Des domaines d'exportation en monoculture sont des plantations."),
+        m(1, "Clearing land, farming, then leaving it to recover is:", "Défricher, cultiver, puis laisser la terre se reposer est la culture :", ["shifting cultivation", "irrigation", "terracing", "ranching"], 0,
+          "That rotation of plots is shifting cultivation.", "Cette rotation des parcelles est la culture itinérante."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-geo-2", exam: "GCE_A", subject: "GEO", kind: "PAPER", durationMin: dur("GCE_A", "GEO", 9, 0),
+    titleEn: "GCE A Level – Geography Paper 1, model paper 2", titleFr: "GCE A Level – Géographie Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.GEO.SOILS", "Soils (3 marks)", "Les sols (3 points)", "", "", [
+        m(2, "The dark, fertile top layer of soil rich in decayed matter is the:", "La couche supérieure sombre et fertile du sol, riche en matière décomposée, est l' :", ["topsoil (humus-rich)", "bedrock", "subsoil", "parent rock"], 0,
+          "The humus-rich upper layer is topsoil.", "La couche supérieure riche en humus est la terre arable."),
+        m(1, "The red tropical soils common in Cameroon are generally:", "Les sols tropicaux rouges fréquents au Cameroun sont généralement :", ["leached and iron-rich", "very fertile everywhere", "white and sandy", "frozen"], 0,
+          "Tropical red soils are leached and rich in iron oxides.", "Les sols rouges tropicaux sont lessivés et riches en oxydes de fer."),
+        m(1, "Planting trees along fields to stop soil being blown or washed away is:", "Planter des arbres le long des champs pour éviter que le sol soit emporté est une pratique de :", ["soil conservation", "deforestation", "mining", "urbanisation"], 0,
+          "Protecting soil this way is soil conservation.", "Protéger ainsi le sol est de la conservation des sols."),
+      ]),
+      B("GA.GEO.SETTLEMENT", "Settlement (3 marks)", "Peuplement (3 points)", "", "", [
+        m(2, "A settlement where houses are grouped closely together is:", "Un habitat où les maisons sont regroupées les unes près des autres est :", ["nucleated", "dispersed", "linear only", "temporary"], 0,
+          "Grouped houses form a nucleated settlement.", "Des maisons regroupées forment un habitat groupé."),
+        m(1, "Douala and Yaoundé are examples of:", "Douala et Yaoundé sont des exemples de :", ["large urban settlements", "small villages", "nomadic camps", "farms"], 0,
+          "They are major urban settlements.", "Ce sont de grandes agglomérations urbaines."),
+        m(1, "The services and functions a town provides to its region make up its:", "Les services et fonctions qu'une ville offre à sa région constituent ses :", ["urban functions", "contours", "isobars", "fossils"], 0,
+          "Those roles are the town's urban functions.", "Ces rôles sont les fonctions urbaines de la ville."),
+      ]),
+      B("GA.GEO.MAPWORK", "Map work (3 marks)", "Travail sur carte (3 points)", "", "", [
+        m(2, "On a map of scale 1 : 25 000, 4 cm represents a ground distance of:", "Sur une carte à l'échelle 1 : 25 000, 4 cm représentent une distance réelle de :", ["1 km", "2 km", "100 m", "4 km"], 0,
+          "4 cm × 25 000 = 100 000 cm = 1 km.", "4 cm × 25 000 = 100 000 cm = 1 km."),
+        m(1, "Lines joining points of equal height on a map are:", "Les lignes reliant des points de même altitude sur une carte sont les :", ["contour lines", "isobars", "isotherms", "grid lines"], 0,
+          "Equal-height lines are contours.", "Les lignes d'égale altitude sont les courbes de niveau."),
+        m(1, "A six-figure grid reference locates a point to the nearest:", "Une référence de carroyage à six chiffres localise un point à :", ["100 m", "1 km", "10 km", "1 m"], 0,
+          "Six figures give 100 m precision.", "Six chiffres donnent une précision de 100 m."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-geo-3", exam: "GCE_A", subject: "GEO", kind: "PAPER", durationMin: dur("GCE_A", "GEO", 0, 2),
+    titleEn: "GCE A Level – Geography Paper 2, model paper 3", titleFr: "GCE A Level – Géographie Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.GEO.POPULATION", "Essay – urbanisation (25 marks)", "Dissertation – l'urbanisation (25 points)", "", "", [
+        es(3, "Discuss the causes and consequences of rapid urbanisation in Cameroon, and suggest measures to manage its problems.", "Discute les causes et les conséquences de l'urbanisation rapide au Cameroun, et propose des mesures pour en gérer les problèmes.", ess(14, 6, 5),
+          ["Causes: rural–urban migration, natural growth, jobs and services in towns.", "Consequences: pressure on housing, services, slums, traffic.", "Measures: planning, rural development, services; conclude."],
+          ["Causes : exode rural, croissance naturelle, emplois et services en ville.", "Conséquences : pression sur le logement, les services, bidonvilles, embouteillages.", "Mesures : planification, développement rural, services ; conclus."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Religious Studies (A Level, 3 sujets) ───────────────────────────────────────────────────────────────────────
+const A_RELIG: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-relig-1", exam: "GCE_A", subject: "RELIG", kind: "PAPER", durationMin: dur("GCE_A", "RELIG", 9, 0),
+    titleEn: "GCE A Level – Religious Studies Paper 1, model paper 1", titleFr: "GCE A Level – Études religieuses Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.RELIG.OT", "Old Testament themes (3 marks)", "Thèmes de l'Ancien Testament (3 points)", "", "", [
+        m(2, "A solemn agreement between God and his people in the Old Testament is called a:", "Un accord solennel entre Dieu et son peuple dans l'Ancien Testament s'appelle une :", ["covenant", "parable", "psalm", "prophecy"], 0,
+          "That agreement is a covenant.", "Cet accord est une alliance."),
+        m(1, "The prophets of the Old Testament mainly called the people to:", "Les prophètes de l'Ancien Testament appelaient surtout le peuple à :", ["justice and repentance", "war", "trade", "silence"], 0,
+          "Prophets called for justice and repentance.", "Les prophètes appelaient à la justice et à la repentance."),
+        m(1, "The first five books of the Old Testament are known as the:", "Les cinq premiers livres de l'Ancien Testament sont appelés le :", ["Pentateuch", "Gospel", "Qur'an", "Psalter"], 0,
+          "They are the Pentateuch (Torah).", "Ce sont le Pentateuque (la Torah)."),
+      ]),
+      B("GA.RELIG.NT", "New Testament themes (3 marks)", "Thèmes du Nouveau Testament (3 points)", "", "", [
+        m(2, "The central message Jesus preached is often summed up as the coming of the:", "Le message central prêché par Jésus se résume souvent par la venue du :", ["Kingdom of God", "Roman Empire", "Temple tax", "harvest"], 0,
+          "Jesus preached the Kingdom of God.", "Jésus prêchait le Royaume de Dieu."),
+        m(1, "The letters written by apostles to early churches are the:", "Les lettres écrites par les apôtres aux premières Églises sont les :", ["Epistles", "Gospels", "Psalms", "Proverbs"], 0,
+          "Apostolic letters are the Epistles.", "Les lettres apostoliques sont les Épîtres."),
+        m(1, "The spread of the early Christian church is told in the Book of:", "La diffusion de la première Église chrétienne est racontée dans le livre des :", ["Acts", "Genesis", "Revelation only", "Exodus"], 0,
+          "The Acts of the Apostles tells of the church's spread.", "Les Actes des Apôtres racontent la diffusion de l'Église."),
+      ]),
+      B("GA.RELIG.ATR", "African traditional religion (3 marks)", "Religions traditionnelles africaines (3 points)", "", "", [
+        m(2, "In African traditional religion, the departed elders who are still honoured are the:", "Dans la religion traditionnelle africaine, les aînés défunts encore honorés sont les :", ["ancestors", "strangers", "kings only", "children"], 0,
+          "The honoured departed are the ancestors.", "Les défunts honorés sont les ancêtres."),
+        m(1, "Most African traditional religions believe in one:", "La plupart des religions traditionnelles africaines croient en un :", ["Supreme Being", "idol only", "king", "book"], 0,
+          "They believe in a Supreme Being (God).", "Elles croient en un Être suprême (Dieu)."),
+        m(1, "Rituals, libations and festivals in ATR mainly serve to:", "Les rituels, libations et fêtes dans les RTA servent surtout à :", ["maintain harmony with the spiritual world", "collect taxes", "build roads", "write laws"], 0,
+          "They maintain harmony with the spiritual world.", "Ils maintiennent l'harmonie avec le monde spirituel."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-relig-2", exam: "GCE_A", subject: "RELIG", kind: "PAPER", durationMin: dur("GCE_A", "RELIG", 9, 0),
+    titleEn: "GCE A Level – Religious Studies Paper 1, model paper 2", titleFr: "GCE A Level – Études religieuses Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.RELIG.ISLAM", "Islam (3 marks)", "L'islam (3 points)", "", "", [
+        m(2, "The five duties central to Muslim life are called the:", "Les cinq devoirs centraux de la vie musulmane sont appelés les :", ["Five Pillars", "Ten Commandments", "Beatitudes", "Psalms"], 0,
+          "They are the Five Pillars of Islam.", "Ce sont les cinq piliers de l'islam."),
+        m(1, "The pilgrimage to Mecca required once in a Muslim's life, if able, is the:", "Le pèlerinage à La Mecque requis une fois dans la vie, si possible, est le :", ["Hajj", "Zakat", "Sawm", "Shahada"], 0,
+          "The pilgrimage is the Hajj.", "Le pèlerinage est le Hajj."),
+        m(1, "Giving a fixed share of wealth to the poor in Islam is called:", "Donner une part fixe de ses biens aux pauvres en islam s'appelle la :", ["Zakat", "Salat", "Hajj", "Shahada"], 0,
+          "Obligatory alms is Zakat.", "L'aumône obligatoire est la Zakat."),
+      ]),
+      B("GA.RELIG.NT", "Teachings of Jesus (3 marks)", "Enseignements de Jésus (3 points)", "", "", [
+        m(2, "The famous teaching of Jesus beginning 'Blessed are…' is the:", "Le célèbre enseignement de Jésus commençant par « Heureux… » est :", ["Beatitudes", "Ten Commandments", "Lord's Prayer only", "Creed"], 0,
+          "They are the Beatitudes.", "Ce sont les Béatitudes."),
+        m(1, "Jesus summarised the law as love of God and love of:", "Jésus résuma la loi par l'amour de Dieu et l'amour du :", ["neighbour", "money", "power", "self only"], 0,
+          "Love God and love your neighbour.", "Aimer Dieu et aimer son prochain."),
+        m(1, "Forgiving those who wrong us is a central Christian:", "Pardonner à ceux qui nous font du tort est une ___ chrétienne centrale :", ["teaching", "tax", "festival only", "pilgrimage"], 0,
+          "Forgiveness is a central Christian teaching.", "Le pardon est un enseignement chrétien central."),
+      ]),
+      B("GA.RELIG.ATR", "Religion and society (3 marks)", "Religion et société (3 points)", "", "", [
+        m(2, "In Cameroon, Christianity, Islam and traditional religion mostly coexist through:", "Au Cameroun, christianisme, islam et religion traditionnelle coexistent surtout par :", ["mutual tolerance", "constant war", "one state religion", "a ban on worship"], 0,
+          "They largely coexist through tolerance.", "Ils coexistent largement par la tolérance."),
+        m(1, "A value shared by most religions that helps society is:", "Une valeur partagée par la plupart des religions et utile à la société est la :", ["honesty", "greed", "revenge", "theft"], 0,
+          "Honesty is a widely shared religious value.", "L'honnêteté est une valeur religieuse largement partagée."),
+        m(1, "Religious teaching can help development by encouraging:", "L'enseignement religieux peut aider au développement en encourageant :", ["hard work and solidarity", "idleness", "corruption", "conflict"], 0,
+          "It can encourage hard work and solidarity.", "Il peut encourager le travail et la solidarité."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-relig-3", exam: "GCE_A", subject: "RELIG", kind: "PAPER", durationMin: dur("GCE_A", "RELIG", 0, 2),
+    titleEn: "GCE A Level – Religious Studies Paper 2, model paper 3", titleFr: "GCE A Level – Études religieuses Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.RELIG.ATR", "Essay – religion and harmony (25 marks)", "Dissertation – religion et harmonie (25 points)", "", "", [
+        es(3, "'Religion promotes peace and unity in a diverse country like Cameroon.' Discuss, considering Christianity, Islam and African traditional religion, and reach a reasoned conclusion.", "« La religion favorise la paix et l'unité dans un pays divers comme le Cameroun. » Discute en tenant compte du christianisme, de l'islam et de la religion traditionnelle africaine, et conclus de façon motivée.", ess(14, 6, 5),
+          ["Explain how each tradition teaches peace and respect.", "Acknowledge where religion can be misused to divide.", "Use Cameroonian examples and conclude with a judgement."],
+          ["Explique comment chaque tradition enseigne la paix et le respect.", "Reconnais que la religion peut aussi être détournée pour diviser.", "Utilise des exemples camerounais et conclus par un jugement."]),
+      ]),
+    ])],
+  }),
+];
+
 export const PAPERS_GCE_EXTRA: PaperSeed[] = [
   ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO, ...O_GEO, ...O_HIST,
   ...O_LIT, ...O_FR, ...O_COMM, ...O_COMPTA, ...O_ECM, ...O_RELIG, ...O_LOGIC, ...O_INFO,
   ...O_GEOL, ...O_NUTR,
   ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO, ...A_ANG, ...A_LIT,
+  ...A_FR, ...A_ECO, ...A_GEO, ...A_RELIG,
 ];
