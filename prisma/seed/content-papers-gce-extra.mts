@@ -899,7 +899,316 @@ const A_PHILO: PaperSeed[] = [
   }),
 ];
 
+// ─── Literature in English 0535 (3 sujets) ──────────────────────────────────────────────────────────────────────
+const O_LIT: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-lit-1", exam: "GCE_O", subject: "LIT", kind: "PAPER", durationMin: dur("GCE_O", "LIT", 9, 0),
+    titleEn: "GCE O Level – Literature in English (0535) Paper 1, model paper 1", titleFr: "GCE O Level – Littérature anglaise (0535) Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.LIT.DEVICES", "Literary devices (3 marks)", "Procédés littéraires (3 points)", "", "", [
+        m(1, "'The wind whispered through the trees' is an example of:", "« The wind whispered through the trees » est un exemple de :", ["personification", "simile", "hyperbole", "onomatopoeia"], 0,
+          "Giving human action (whispering) to wind is personification.", "Attribuer une action humaine (chuchoter) au vent : personnification."),
+        m(1, "'As brave as a lion' is a:", "« As brave as a lion » est une :", ["simile", "metaphor", "pun", "symbol"], 0,
+          "A comparison using 'as' is a simile.", "Une comparaison avec « as » est une comparaison (simile)."),
+        m(2, "The repetition of initial consonant sounds, as in 'silent sea', is called:", "La répétition des consonnes initiales, comme dans « silent sea », s'appelle :", ["alliteration", "assonance", "rhyme", "metaphor"], 0,
+          "Repeated initial consonants = alliteration.", "Consonnes initiales répétées = allitération."),
+      ]),
+      B("GO.LIT.POETRY", "Poetry (3 marks)", "Poésie (3 points)", "", "", [
+        m(1, "A group of lines forming a unit in a poem is called a:", "Un groupe de vers formant une unité dans un poème s'appelle une :", ["stanza", "chapter", "scene", "paragraph"], 0,
+          "Lines grouped together form a stanza.", "Des vers groupés forment une strophe (stanza)."),
+        m(2, "The regular pattern of stressed and unstressed syllables in a line is its:", "Le schéma régulier de syllabes accentuées et non accentuées d'un vers est son :", ["rhythm (metre)", "rhyme", "theme", "plot"], 0,
+          "The beat pattern is the rhythm or metre.", "Le schéma de battements est le rythme (mètre)."),
+        m(1, "Two lines that rhyme and are next to each other form a:", "Deux vers qui riment et se suivent forment un :", ["couplet", "sonnet", "stanza", "refrain"], 0,
+          "A pair of rhyming lines is a couplet.", "Une paire de vers rimés est un distique (couplet)."),
+      ]),
+      B("GO.LIT.PROSE", "Prose (3 marks)", "Prose (3 points)", "", "", [
+        m(1, "The time and place in which a story happens is its:", "Le temps et le lieu où se déroule un récit sont son :", ["setting", "plot", "theme", "narrator"], 0,
+          "Time and place make up the setting.", "Le temps et le lieu forment le cadre (setting)."),
+        m(2, "A story told using 'I' is written in the:", "Un récit raconté avec « I » est écrit à la :", ["first person", "third person", "second person", "passive voice"], 0,
+          "'I' marks a first-person narrator.", "« I » marque un narrateur à la première personne."),
+        m(1, "The central message or idea of a work is its:", "Le message ou l'idée centrale d'une œuvre est son :", ["theme", "setting", "title", "rhyme"], 0,
+          "The underlying idea is the theme.", "L'idée sous-jacente est le thème."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-lit-2", exam: "GCE_O", subject: "LIT", kind: "PAPER", durationMin: dur("GCE_O", "LIT", 9, 0),
+    titleEn: "GCE O Level – Literature in English (0535) Paper 1, model paper 2", titleFr: "GCE O Level – Littérature anglaise (0535) Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.LIT.DRAMA", "Drama (3 marks)", "Théâtre (3 points)", "", "", [
+        m(1, "A long speech by one character alone on stage, revealing their thoughts, is a:", "Un long discours d'un personnage seul en scène, révélant ses pensées, est un :", ["soliloquy", "dialogue", "prologue", "epilogue"], 0,
+          "A speech alone revealing inner thoughts is a soliloquy.", "Un discours seul révélant la pensée intérieure est un monologue (soliloquy)."),
+        m(2, "A section of a play, usually a division of an act, is a:", "Une section d'une pièce, division d'un acte, est une :", ["scene", "stanza", "chapter", "verse"], 0,
+          "An act is divided into scenes.", "Un acte se divise en scènes."),
+        m(1, "The main character who opposes the hero is the:", "Le personnage principal qui s'oppose au héros est l'/le :", ["antagonist", "protagonist", "narrator", "chorus"], 0,
+          "The hero's opponent is the antagonist.", "L'adversaire du héros est l'antagoniste."),
+      ]),
+      B("GO.LIT.MACBETH", "A set play – ambition and guilt (3 marks)", "Œuvre au programme – ambition et culpabilité (3 points)", "The questions below are about the themes a tragedy of ambition explores.", "Les questions ci-dessous portent sur les thèmes d'une tragédie de l'ambition.", [
+        m(2, "In a tragedy, the hero's fatal weakness that leads to their downfall is called the:", "Dans une tragédie, le défaut fatal du héros qui cause sa chute s'appelle :", ["tragic flaw", "climax", "resolution", "subplot"], 0,
+          "The flaw that causes downfall is the tragic flaw (hamartia).", "Le défaut qui cause la chute est le défaut tragique (hamartia)."),
+        m(1, "Unchecked ambition in such a play most often leads to:", "L'ambition sans limite dans une telle pièce mène le plus souvent à :", ["ruin and death", "lasting happiness", "wealth and peace", "a comic ending"], 0,
+          "Overreaching ambition ends in ruin in tragedy.", "L'ambition démesurée finit en ruine dans la tragédie."),
+        m(1, "The emotional release an audience feels at a tragedy's end is called:", "La libération émotionnelle ressentie par le public à la fin d'une tragédie s'appelle :", ["catharsis", "climax", "irony", "satire"], 0,
+          "That emotional release is catharsis.", "Cette libération émotionnelle est la catharsis."),
+      ]),
+      B("GO.LIT.DEVICES", "More devices (3 marks)", "Autres procédés (3 points)", "", "", [
+        m(2, "Saying the opposite of what is meant, for effect, is:", "Dire le contraire de ce que l'on pense, pour l'effet, est de l'/l' :", ["irony", "alliteration", "rhyme", "metaphor"], 0,
+          "Meaning the opposite of what is said is irony.", "Signifier le contraire de ce qu'on dit est de l'ironie."),
+        m(1, "An exaggeration for effect, such as 'I've told you a million times', is:", "Une exagération pour l'effet, comme « I've told you a million times », est une :", ["hyperbole", "simile", "symbol", "pun"], 0,
+          "Deliberate exaggeration is hyperbole.", "Une exagération volontaire est une hyperbole."),
+        m(1, "An object standing for a larger idea, such as a dove for peace, is a:", "Un objet représentant une idée plus large, comme la colombe pour la paix, est un :", ["symbol", "setting", "plot", "metre"], 0,
+          "A thing representing an idea is a symbol.", "Une chose représentant une idée est un symbole."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-lit-3", exam: "GCE_O", subject: "LIT", kind: "PAPER", durationMin: dur("GCE_O", "LIT", 0, 2),
+    titleEn: "GCE O Level – Literature in English (0535) Paper 2, model paper 3", titleFr: "GCE O Level – Littérature anglaise (0535) Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.LIT.PROSE", "Essay – a novel you have studied (25 marks)", "Dissertation – un roman étudié (25 points)", "", "", [
+        es(3, "Choose a novel or short story you have studied. Describe its main character and explain how that character changes in the course of the story. Support your answer with details from the text.", "Choisis un roman ou une nouvelle étudiés. Décris le personnage principal et explique comment il évolue au fil du récit. Appuie ta réponse sur des détails du texte.", ess(14, 6, 5),
+          ["Name the work and author.", "Describe the character at the start, the key events that change them, and what they become.", "Quote or refer to specific moments; keep the argument organised."],
+          ["Nomme l'œuvre et l'auteur.", "Décris le personnage au début, les événements clés qui le transforment, et ce qu'il devient.", "Cite ou renvoie à des moments précis ; garde un plan organisé."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── French 0555 (langue, 3 sujets) ──────────────────────────────────────────────────────────────────────────────
+const O_FR: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-fr-1", exam: "GCE_O", subject: "FR", kind: "PAPER", durationMin: dur("GCE_O", "FR", 9, 0),
+    titleEn: "GCE O Level – French (0555) Paper 1, model paper 1", titleFr: "GCE O Level – Français (0555) Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.FR.ACCORDS", "Agreement (3 marks)", "Accords (3 points)", "Choose the correct French form.", "Choisis la forme française correcte.", [
+        m(1, "Les filles sont ___ (intelligent).", "Les filles sont ___ (intelligent).", ["intelligentes", "intelligent", "intelligents", "intelligente"], 0,
+          "Feminine plural: 'intelligentes'.", "Féminin pluriel : « intelligentes »."),
+        m(2, "La voiture que j'ai ___ (acheter) est rouge.", "La voiture que j'ai ___ (acheter) est rouge.", ["achetée", "acheté", "achetés", "achetées"], 0,
+          "The past participle agrees with the preceding direct object 'que' (= la voiture, f. sing.).", "Le participe s'accorde avec le COD antéposé « que » (= la voiture, f. sing.)."),
+        m(1, "Ces livres sont ___ (nouveau).", "Ces livres sont ___ (nouveau).", ["nouveaux", "nouveau", "nouvelle", "nouvelles"], 0,
+          "Masculine plural of 'nouveau' is 'nouveaux'.", "Le masculin pluriel de « nouveau » est « nouveaux »."),
+      ]),
+      B("GO.FR.TEMPS", "Tenses (3 marks)", "Temps verbaux (3 points)", "", "", [
+        m(1, "Hier, nous ___ (manger) au restaurant.", "Hier, nous ___ (manger) au restaurant.", ["avons mangé", "mangeons", "mangerons", "mangions"], 0,
+          "A completed past action uses the passé composé: 'avons mangé'.", "Une action passée achevée : passé composé « avons mangé »."),
+        m(2, "Quand j'étais petit, je ___ (jouer) au football tous les jours.", "Quand j'étais petit, je ___ (jouer) au football tous les jours.", ["jouais", "ai joué", "jouerai", "joue"], 0,
+          "A repeated past habit uses the imparfait: 'jouais'.", "Une habitude passée répétée : imparfait « jouais »."),
+        m(1, "Demain, elle ___ (partir) à Yaoundé.", "Demain, elle ___ (partir) à Yaoundé.", ["partira", "part", "partait", "est partie"], 0,
+          "A future action uses the futur simple: 'partira'.", "Une action future : futur simple « partira »."),
+      ]),
+      B("GO.FR.PRONOMS", "Pronouns (3 marks)", "Pronoms (3 points)", "", "", [
+        m(2, "Je vois Marie. → Je ___ vois.", "Je vois Marie. → Je ___ vois.", ["la", "le", "lui", "elle"], 0,
+          "A feminine direct object becomes 'la'.", "Un COD féminin devient « la »."),
+        m(1, "Je parle à mon père. → Je ___ parle.", "Je parle à mon père. → Je ___ parle.", ["lui", "le", "la", "les"], 0,
+          "An indirect object (à + person) becomes 'lui'.", "Un COI (à + personne) devient « lui »."),
+        m(1, "Nous allons à l'école. → Nous ___ allons.", "Nous allons à l'école. → Nous ___ allons.", ["y", "en", "le", "la"], 0,
+          "'à + place' is replaced by 'y'.", "« à + lieu » se remplace par « y »."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-fr-2", exam: "GCE_O", subject: "FR", kind: "PAPER", durationMin: dur("GCE_O", "FR", 9, 0),
+    titleEn: "GCE O Level – French (0555) Paper 1, model paper 2", titleFr: "GCE O Level – Français (0555) Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.FR.VOCAB", "Vocabulary (3 marks)", "Vocabulaire (3 points)", "", "", [
+        m(1, "Le contraire de « grand » est :", "Le contraire de « grand » est :", ["petit", "gros", "long", "haut"], 0,
+          "The opposite of 'grand' is 'petit'.", "Le contraire de « grand » est « petit »."),
+        m(1, "Un médecin travaille surtout à l' :", "Un médecin travaille surtout à l' :", ["hôpital", "école", "marché", "usine"], 0,
+          "A doctor works mainly in a hospital.", "Un médecin travaille surtout à l'hôpital."),
+        m(2, "« Il fait très chaud » décrit surtout :", "« Il fait très chaud » décrit surtout :", ["le temps", "la couleur", "le prix", "l'heure"], 0,
+          "This sentence describes the weather.", "Cette phrase décrit le temps (météo)."),
+      ]),
+      B("GO.FR.TRADUCTION", "Translation (3 marks)", "Traduction (3 points)", "", "", [
+        m(2, "Translate: 'She is going to school.'", "Traduis : « She is going to school. »", ["Elle va à l'école.", "Elle allait à l'école.", "Elle ira à l'école.", "Elle est allée à l'école."], 0,
+          "Present tense: 'Elle va à l'école.'", "Présent : « Elle va à l'école. »"),
+        m(1, "Translate: 'I have two brothers.'", "Traduis : « I have two brothers. »", ["J'ai deux frères.", "J'ai deux sœurs.", "Je suis deux frères.", "J'avais deux frères."], 0,
+          "'I have' = 'J'ai'; 'brothers' = 'frères'.", "« I have » = « J'ai » ; « brothers » = « frères »."),
+        m(1, "Translate: 'We are tired.'", "Traduis : « We are tired. »", ["Nous sommes fatigués.", "Nous avons fatigués.", "Nous étions fatigués.", "Nous serons fatigués."], 0,
+          "'We are' = 'Nous sommes'.", "« We are » = « Nous sommes »."),
+      ]),
+      B("GO.FR.ACCORDS", "Agreement – further (3 marks)", "Accords – suite (3 points)", "", "", [
+        m(1, "Une maison ___ (blanc).", "Une maison ___ (blanc).", ["blanche", "blanc", "blancs", "blanches"], 0,
+          "Feminine singular of 'blanc' is 'blanche'.", "Le féminin singulier de « blanc » est « blanche »."),
+        m(2, "Elles se sont ___ (laver) les mains.", "Elles se sont ___ (laver) les mains.", ["lavé", "lavées", "lavés", "lavée"], 0,
+          "With a reflexive verb and a direct object placed after, the participle does not agree: 'lavé'.", "Verbe pronominal avec COD placé après : le participe ne s'accorde pas, « lavé »."),
+        m(1, "Les étudiants ___ (sérieux).", "Les étudiants sont ___ (sérieux).", ["sérieux", "sérieuse", "sérieuses", "sérieus"], 0,
+          "'sérieux' is unchanged in the masculine plural.", "« sérieux » est invariable au masculin pluriel."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-fr-3", exam: "GCE_O", subject: "FR", kind: "PAPER", durationMin: dur("GCE_O", "FR", 0, 2),
+    titleEn: "GCE O Level – French (0555) Paper 2, model paper 3", titleFr: "GCE O Level – Français (0555) Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.FR.REDACTION", "Guided composition (25 marks)", "Rédaction guidée (25 points)", "", "", [
+        es(3, "Rédige en français un texte d'environ 150 mots sur le sujet : « Décris une journée de marché dans ta ville. » Parle des gens, des produits vendus et de l'ambiance.", "Rédige en français un texte d'environ 150 mots sur le sujet : « Décris une journée de marché dans ta ville. » Parle des gens, des produits vendus et de l'ambiance.", ess(10, 10, 5),
+          ["Write about 150 words in correct French.", "Describe the people, the goods and the atmosphere.", "Check agreement, verb tenses and spelling."],
+          ["Écris environ 150 mots en français correct.", "Décris les gens, les produits et l'ambiance.", "Vérifie les accords, les temps et l'orthographe."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Commerce 0545 (3 sujets) ────────────────────────────────────────────────────────────────────────────────────
+const O_COMM: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-comm-1", exam: "GCE_O", subject: "COMM", kind: "PAPER", durationMin: dur("GCE_O", "COMM", 9, 0),
+    titleEn: "GCE O Level – Commerce (0545) Paper 1, model paper 1", titleFr: "GCE O Level – Commerce (0545) Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.COMM.TRADE", "Trade (3 marks)", "Le commerce (3 points)", "", "", [
+        m(1, "Buying and selling of goods within one country is called:", "L'achat et la vente de biens à l'intérieur d'un même pays s'appellent :", ["home trade", "foreign trade", "barter", "import"], 0,
+          "Trade within a country is home (internal) trade.", "Le commerce à l'intérieur d'un pays est le commerce intérieur."),
+        m(2, "A person who buys goods in large quantities and sells to retailers is a:", "Une personne qui achète en grande quantité et revend aux détaillants est un :", ["wholesaler", "retailer", "consumer", "producer"], 0,
+          "The wholesaler links producer and retailer.", "Le grossiste relie le producteur et le détaillant."),
+        m(1, "Buying goods from another country is called:", "Acheter des biens d'un autre pays s'appelle :", ["importing", "exporting", "retailing", "warehousing"], 0,
+          "Buying from abroad is importing.", "Acheter de l'étranger, c'est importer."),
+      ]),
+      B("GO.COMM.BUSINESS_UNITS", "Business units (3 marks)", "Formes d'entreprise (3 points)", "", "", [
+        m(1, "A business owned and run by one person is a:", "Une entreprise détenue et dirigée par une seule personne est une :", ["sole proprietorship", "partnership", "company", "cooperative"], 0,
+          "One owner = sole proprietorship.", "Un seul propriétaire = entreprise individuelle."),
+        m(2, "A key advantage of a limited company over a sole trader is:", "Un grand avantage d'une société à responsabilité limitée sur l'entreprise individuelle est :", ["limited liability", "no need for capital", "no taxes", "no records"], 0,
+          "Shareholders enjoy limited liability.", "Les actionnaires ont une responsabilité limitée."),
+        m(1, "An organisation owned by its members to serve them, common among farmers, is a:", "Une organisation détenue par ses membres pour les servir, fréquente chez les agriculteurs, est une :", ["cooperative", "public corporation", "sole trader", "franchise"], 0,
+          "Member-owned bodies are cooperatives.", "Les organisations détenues par leurs membres sont des coopératives."),
+      ]),
+      B("GO.COMM.BANKING", "Banking (3 marks)", "Banque (3 points)", "", "", [
+        m(1, "A bank account used mainly to earn interest on savings is a:", "Un compte bancaire servant surtout à gagner des intérêts sur l'épargne est un :", ["savings account", "current account", "overdraft", "loan account"], 0,
+          "A savings account earns interest.", "Un compte d'épargne rapporte des intérêts."),
+        m(2, "A written order to a bank to pay a stated sum is a:", "Un ordre écrit donné à une banque de payer une somme déterminée est un :", ["cheque", "receipt", "invoice", "catalogue"], 0,
+          "A cheque instructs the bank to pay.", "Un chèque ordonne à la banque de payer."),
+        m(1, "Mobile money in Cameroon mainly helps people to:", "Le mobile money au Cameroun aide surtout les gens à :", ["send and receive money easily", "grow crops", "build roads", "avoid all fees"], 0,
+          "Mobile money eases sending and receiving funds.", "Le mobile money facilite l'envoi et la réception d'argent."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-comm-2", exam: "GCE_O", subject: "COMM", kind: "PAPER", durationMin: dur("GCE_O", "COMM", 9, 0),
+    titleEn: "GCE O Level – Commerce (0545) Paper 1, model paper 2", titleFr: "GCE O Level – Commerce (0545) Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.COMM.DOCUMENTS", "Business documents (3 marks)", "Documents commerciaux (3 points)", "", "", [
+        m(2, "A document sent by a seller to request payment for goods supplied is an:", "Un document envoyé par le vendeur pour réclamer le paiement des biens fournis est une :", ["invoice", "receipt", "order", "quotation"], 0,
+          "The invoice requests payment.", "La facture réclame le paiement."),
+        m(1, "A document that proves payment has been made is a:", "Un document prouvant qu'un paiement a été effectué est un :", ["receipt", "invoice", "catalogue", "price list"], 0,
+          "A receipt confirms payment.", "Un reçu confirme le paiement."),
+        m(1, "A list a buyer sends to a seller asking for goods is an:", "Une liste qu'un acheteur envoie au vendeur pour demander des biens est un :", ["order", "invoice", "receipt", "advert"], 0,
+          "The buyer sends an order.", "L'acheteur envoie un bon de commande."),
+      ]),
+      B("GO.COMM.DISTRIBUTION", "Distribution (3 marks)", "Distribution (3 points)", "", "", [
+        m(2, "The usual chain of distribution for many goods is:", "La chaîne de distribution habituelle de nombreux biens est :", ["producer → wholesaler → retailer → consumer", "consumer → retailer → producer", "producer → consumer only", "retailer → producer → wholesaler"], 0,
+          "Goods flow producer → wholesaler → retailer → consumer.", "Les biens vont producteur → grossiste → détaillant → consommateur."),
+        m(1, "A shop that sells a wide range of goods in separate departments is a:", "Un magasin qui vend une large gamme de biens dans des rayons séparés est un :", ["department store", "kiosk", "market stall", "warehouse"], 0,
+          "A department store has many departments.", "Un grand magasin a plusieurs rayons."),
+        m(1, "Storing goods until they are needed is the function of a:", "Stocker des biens jusqu'à ce qu'on en ait besoin est la fonction d'un :", ["warehouse", "bank", "port", "school"], 0,
+          "Warehousing stores goods until needed.", "L'entrepôt stocke les biens jusqu'au besoin."),
+      ]),
+      B("GO.COMM.INSURANCE", "Insurance (3 marks)", "Assurance (3 points)", "", "", [
+        m(1, "The regular payment made to an insurer is called the:", "Le versement régulier fait à l'assureur s'appelle la :", ["premium", "dividend", "interest", "commission"], 0,
+          "The payment to the insurer is the premium.", "Le versement à l'assureur est la prime."),
+        m(2, "The insurance principle that you cannot gain from a loss, only be restored, is:", "Le principe d'assurance selon lequel on ne peut pas s'enrichir d'un sinistre, seulement être rétabli, est :", ["indemnity", "utmost good faith", "insurable interest", "contribution"], 0,
+          "Indemnity restores the insured to the former position, no profit.", "L'indemnité rétablit l'assuré dans son état antérieur, sans profit."),
+        m(1, "Insurance works by spreading the losses of a few over:", "L'assurance fonctionne en répartissant les pertes de quelques-uns sur :", ["many policyholders", "the government", "one bank", "the insured only"], 0,
+          "Many premiums cover the losses of the few: pooling of risk.", "De nombreuses primes couvrent les pertes de quelques-uns : mutualisation."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-comm-3", exam: "GCE_O", subject: "COMM", kind: "PAPER", durationMin: dur("GCE_O", "COMM", 0, 2),
+    titleEn: "GCE O Level – Commerce (0545) Paper 2, model paper 3", titleFr: "GCE O Level – Commerce (0545) Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.COMM.TRADE", "Question 1 – Wholesalers and retailers (20 marks)", "Question 1 – Grossistes et détaillants (20 points)",
+        "A young trader in Douala is deciding whether to buy stock directly from a wholesaler or from a producer.", "Un jeune commerçant de Douala hésite entre acheter son stock directement chez un grossiste ou chez un producteur.", [
+        es(2, "(a) State and explain three services a wholesaler provides to a small retailer.", "(a) Énonce et explique trois services qu'un grossiste rend à un petit détaillant.", eco(7, 3, 2),
+          ["For example breaking bulk, giving credit, storage and transport.", "Explain how each helps the retailer."],
+          ["Par exemple le fractionnement, le crédit, le stockage et le transport.", "Explique comment chacun aide le détaillant."]),
+        es(2, "(b) Explain two reasons why some retailers now buy directly from producers.", "(b) Explique deux raisons pour lesquelles certains détaillants achètent désormais directement chez les producteurs.", eco(4, 2, 2),
+          ["For example lower prices and fresher goods; develop each reason."],
+          ["Par exemple des prix plus bas et des produits plus frais ; développe chaque raison."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Accounting (Principles of Accounts) 0560 (3 sujets) ─────────────────────────────────────────────────────────
+const O_COMPTA: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-compta-1", exam: "GCE_O", subject: "COMPTA", kind: "PAPER", durationMin: dur("GCE_O", "COMPTA", 9, 0),
+    titleEn: "GCE O Level – Principles of Accounts Paper 1, model paper 1", titleFr: "GCE O Level – Comptabilité Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.COMPTA.DOUBLE_ENTRY", "Double entry (3 marks)", "La partie double (3 points)", "", "", [
+        m(2, "The accounting equation is:", "L'équation comptable est :", ["Assets = Capital + Liabilities", "Assets = Capital − Liabilities", "Capital = Assets + Liabilities", "Liabilities = Assets + Capital"], 0,
+          "Assets = Capital + Liabilities.", "Actif = Capital + Passif (dettes)."),
+        m(1, "In double entry, every debit has a matching:", "En partie double, chaque débit a un/une :", ["credit", "invoice", "receipt", "balance"], 0,
+          "Each debit has an equal credit.", "Chaque débit a un crédit égal."),
+        m(1, "A business buys furniture for cash. The furniture account is:", "Une entreprise achète des meubles au comptant. Le compte « mobilier » est :", ["debited", "credited", "closed", "ignored"], 0,
+          "The asset (furniture) increases, so it is debited.", "L'actif (mobilier) augmente, donc on le débite."),
+      ]),
+      B("GO.COMPTA.STOCK", "Inventory (3 marks)", "Stocks (3 points)", "", "", [
+        m(2, "Cost of goods sold = opening stock + purchases − :", "Coût des marchandises vendues = stock initial + achats − :", ["closing stock", "sales", "capital", "drawings"], 0,
+          "COGS = opening stock + purchases − closing stock.", "CMV = stock initial + achats − stock final."),
+        m(2, "Opening stock 20 000, purchases 80 000, closing stock 15 000 FCFA. Find cost of goods sold.", "Stock initial 20 000, achats 80 000, stock final 15 000 FCFA. Calcule le coût des marchandises vendues.", ["85 000 FCFA", "115 000 FCFA", "75 000 FCFA", "65 000 FCFA"], 0,
+          "20 000 + 80 000 − 15 000 = 85 000 FCFA.", "20 000 + 80 000 − 15 000 = 85 000 FCFA."),
+        m(1, "Stock (inventory) is recorded in the accounts as a(n):", "Le stock est enregistré dans les comptes comme un :", ["asset", "liability", "expense", "capital"], 0,
+          "Unsold stock is a current asset.", "Le stock invendu est un actif circulant."),
+      ]),
+      B("GO.COMPTA.FINAL_ACCOUNTS", "Final accounts (3 marks)", "Comptes finaux (3 points)", "", "", [
+        m(2, "Gross profit = sales − :", "Le bénéfice brut = ventes − :", ["cost of goods sold", "all expenses", "capital", "drawings"], 0,
+          "Gross profit = sales − cost of goods sold.", "Bénéfice brut = ventes − coût des marchandises vendues."),
+        m(1, "The statement showing assets, liabilities and capital at a date is the:", "L'état présentant actif, passif et capital à une date est le :", ["balance sheet", "trading account", "cash book", "journal"], 0,
+          "The balance sheet lists assets, liabilities and capital.", "Le bilan présente actif, passif et capital."),
+        m(1, "Net profit increases the owner's:", "Le bénéfice net augmente le/la ___ du propriétaire :", ["capital", "drawings", "liabilities", "purchases"], 0,
+          "Net profit increases capital.", "Le bénéfice net augmente le capital."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-compta-2", exam: "GCE_O", subject: "COMPTA", kind: "PAPER", durationMin: dur("GCE_O", "COMPTA", 9, 0),
+    titleEn: "GCE O Level – Principles of Accounts Paper 1, model paper 2", titleFr: "GCE O Level – Comptabilité Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.COMPTA.DEPRECIATION", "Depreciation (3 marks)", "Amortissement (3 points)", "", "", [
+        m(2, "A machine costs 500 000 FCFA and is depreciated at 10 % per year on cost. Find one year's depreciation.", "Une machine coûte 500 000 FCFA et est amortie à 10 % par an sur le coût. Calcule l'amortissement d'une année.", ["50 000 FCFA", "5 000 FCFA", "100 000 FCFA", "45 000 FCFA"], 0,
+          "10 % × 500 000 = 50 000 FCFA.", "10 % × 500 000 = 50 000 FCFA."),
+        m(1, "Depreciation represents the ___ of a fixed asset:", "L'amortissement représente la ___ d'une immobilisation :", ["loss in value", "sale price", "insurance", "profit"], 0,
+          "Depreciation spreads the loss in value over time.", "L'amortissement étale la perte de valeur dans le temps."),
+        m(1, "Charging depreciation reduces the:", "Comptabiliser l'amortissement réduit le/la :", ["net profit", "sales", "cash received", "capital introduced"], 0,
+          "Depreciation is an expense, so it lowers net profit.", "L'amortissement est une charge : il réduit le bénéfice net."),
+      ]),
+      B("GO.COMPTA.BANK_REC", "Bank reconciliation (3 marks)", "Rapprochement bancaire (3 points)", "", "", [
+        m(2, "A cheque written but not yet presented at the bank is called:", "Un chèque émis mais pas encore présenté à la banque est dit :", ["unpresented", "dishonoured", "post-dated", "stale"], 0,
+          "A cheque not yet cleared is unpresented.", "Un chèque non encore encaissé est non présenté."),
+        m(1, "A bank reconciliation statement explains the difference between the cash book and the:", "Un état de rapprochement bancaire explique l'écart entre le livre de caisse et le :", ["bank statement", "invoice", "trial balance", "journal"], 0,
+          "It reconciles cash book and bank statement.", "Il rapproche le livre de caisse et le relevé bancaire."),
+        m(1, "Bank charges appear first in the:", "Les frais bancaires apparaissent d'abord dans le :", ["bank statement", "cash book", "balance sheet", "order book"], 0,
+          "The bank records its charges before the trader does.", "La banque enregistre ses frais avant le commerçant."),
+      ]),
+      B("GO.COMPTA.NPO", "Non-profit organisations (3 marks)", "Organismes sans but lucratif (3 points)", "", "", [
+        m(2, "The account used instead of a profit and loss account by a club is the:", "Le compte utilisé par un club à la place du compte de résultat est le :", ["income and expenditure account", "trading account", "balance sheet", "cash book"], 0,
+          "Clubs prepare an income and expenditure account.", "Les clubs établissent un compte de recettes et dépenses."),
+        m(1, "Money a club receives from members each year is called:", "L'argent qu'un club reçoit chaque année de ses membres s'appelle :", ["subscriptions", "dividends", "sales", "wages"], 0,
+          "Members pay subscriptions.", "Les membres paient des cotisations."),
+        m(1, "An excess of income over expenditure for a club is called a:", "Un excédent des recettes sur les dépenses pour un club s'appelle un :", ["surplus", "loss", "dividend", "profit"], 0,
+          "For non-profits it is a surplus, not a profit.", "Pour un OSBL c'est un excédent, pas un bénéfice."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-compta-3", exam: "GCE_O", subject: "COMPTA", kind: "PAPER", durationMin: dur("GCE_O", "COMPTA", 0, 1),
+    titleEn: "GCE O Level – Principles of Accounts Paper 2, model paper 3", titleFr: "GCE O Level – Comptabilité Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.COMPTA.FINAL_ACCOUNTS", "Question 1 – Trading account (20 marks)", "Question 1 – Compte de négoce (20 points)",
+        "A shopkeeper in Limbe gives the following figures for the year (in FCFA): sales 1 200 000; opening stock 150 000; purchases 700 000; closing stock 180 000; expenses 140 000.", "Un commerçant de Limbé fournit les chiffres suivants pour l'année (en FCFA) : ventes 1 200 000 ; stock initial 150 000 ; achats 700 000 ; stock final 180 000 ; charges 140 000.", [
+        n(3, 2, "(a) Find the cost of goods sold, in FCFA.", "(a) Calcule le coût des marchandises vendues, en FCFA.", 670000,
+          ["COGS = 150 000 + 700 000 − 180 000.", "= 670 000 FCFA."], ["CMV = 150 000 + 700 000 − 180 000.", "= 670 000 FCFA."]),
+        n(3, 2, "(b) Find the gross profit, in FCFA.", "(b) Calcule le bénéfice brut, en FCFA.", 530000,
+          ["Gross profit = sales − COGS = 1 200 000 − 670 000.", "= 530 000 FCFA."], ["Bénéfice brut = ventes − CMV = 1 200 000 − 670 000.", "= 530 000 FCFA."]),
+        n(3, 2, "(c) Find the net profit, in FCFA.", "(c) Calcule le bénéfice net, en FCFA.", 390000,
+          ["Net profit = gross profit − expenses = 530 000 − 140 000.", "= 390 000 FCFA."], ["Bénéfice net = bénéfice brut − charges = 530 000 − 140 000.", "= 390 000 FCFA."]),
+      ]),
+    ])],
+  }),
+];
+
 export const PAPERS_GCE_EXTRA: PaperSeed[] = [
   ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO, ...O_GEO, ...O_HIST,
+  ...O_LIT, ...O_FR, ...O_COMM, ...O_COMPTA,
   ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO,
 ];
