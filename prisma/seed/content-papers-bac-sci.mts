@@ -1307,4 +1307,742 @@ export const PAPERS_BAC_SCI: PaperSeed[] = [
       },
     ],
   }),
+
+  // ═══════════════════════════════ BAC E – Physique ═══════════════════════════════
+  // ───────────────────────────── BAC E – Physique, sujet 1 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-phy-1",
+    exam: "BAC_E",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Physique, sujet type n° 1",
+    titleEn: "Baccalaureate E – Physics, model paper no. 1",
+    durationMin: mockMinutes("BAC_E", "PHY", 8, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "PHY.MECANIQUE",
+            titleFr: "Exercice 1 – Chute libre (4 points)",
+            titleEn: "Exercise 1 – Free fall (4 marks)",
+            stemFr: "Une bille est lâchée sans vitesse initiale d'une hauteur h = 20 m. On prend g = 10 m/s² et on néglige les frottements.",
+            stemEn: "A ball is released without initial velocity from a height h = 20 m. Take g = 10 m/s² and neglect friction.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez la durée de la chute, en secondes.", en: "1° Compute the duration of the fall, in seconds.", ans: 2, sFr: ["h = ½ g t² ⇒ t = √(2h/g) = √(40/10).", "t = √4 = 2 s."], sEn: ["h = ½ g t² ⇒ t = √(2h/g) = √(40/10).", "t = √4 = 2 s."] }),
+              num({ d: 1, points: 1.5, fr: "2° Calculez la vitesse à l'arrivée au sol, en m/s.", en: "2° Compute the speed on reaching the ground, in m/s.", ans: 20, sFr: ["v = g t = 10 × 2.", "v = 20 m/s."], sEn: ["v = g t = 10 × 2.", "v = 20 m/s."] }),
+              tf({ d: 2, points: 1, fr: "3° Vrai ou faux : pour une bille de masse 0,5 kg, l'énergie cinétique à l'arrivée vaut 100 J.", en: "3° True or false: for a 0.5 kg ball, the kinetic energy on arrival is 100 J.", ok: true, sFr: ["Ec = ½ m v² = ½ × 0,5 × 20².", "Ec = ½ × 0,5 × 400 = 100 J : vrai."], sEn: ["Ec = ½ m v² = ½ × 0.5 × 20².", "Ec = ½ × 0.5 × 400 = 100 J: true."] }),
+            ],
+          },
+          {
+            topic: "PHY.ELECTRICITE",
+            titleFr: "Exercice 2 – Circuit en série (4 points)",
+            titleEn: "Exercise 2 – Series circuit (4 marks)",
+            stemFr: "Deux résistors R₁ = 4 Ω et R₂ = 6 Ω sont associés en série sous une tension U = 20 V.",
+            stemEn: "Two resistors R₁ = 4 Ω and R₂ = 6 Ω are connected in series under a voltage U = 20 V.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez la résistance équivalente, en ohms.", en: "1° Compute the equivalent resistance, in ohms.", ans: 10, sFr: ["En série, R = R₁ + R₂ = 4 + 6.", "R = 10 Ω."], sEn: ["In series, R = R₁ + R₂ = 4 + 6.", "R = 10 Ω."] }),
+              num({ d: 1, points: 1.5, fr: "2° Calculez l'intensité du courant, en ampères.", en: "2° Compute the current, in amperes.", ans: 2, sFr: ["I = U / R = 20 / 10.", "I = 2 A."], sEn: ["I = U / R = 20 / 10.", "I = 2 A."] }),
+              mcq({ d: 2, points: 1, fr: "3° Quelle est la puissance totale dissipée ?", en: "3° What is the total power dissipated?", c: [{ fr: "40 W", en: "40 W" }, { fr: "10 W", en: "10 W" }, { fr: "22 W", en: "22 W" }, { fr: "200 W", en: "200 W" }], ok: 0, sFr: ["P = U I = 20 × 2.", "P = 40 W."], sEn: ["P = U I = 20 × 2.", "P = 40 W."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.OSC_MECA",
+            titleFr: "Exercice 3 – Pendule simple (5 points)",
+            titleEn: "Exercise 3 – Simple pendulum (5 marks)",
+            stemFr: "Un pendule simple a une longueur L = 1 m. On prend g = 10 m/s².",
+            stemEn: "A simple pendulum has length L = 1 m. Take g = 10 m/s².",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "1° Calculez la période des petites oscillations, en secondes (à 0,01 près).", en: "1° Compute the period of small oscillations, in seconds (to 0.01).", ans: 1.99, tol: 0.01, sFr: ["T = 2π √(L/g) = 2π √(1/10).", "T ≈ 2π × 0,3162 ≈ 1,99 s."], sEn: ["T = 2π √(L/g) = 2π √(1/10).", "T ≈ 2π × 0.3162 ≈ 1.99 s."] }),
+              mcq({ d: 2, points: 2.5, fr: "2° Si l'on quadruple la longueur L, la période est :", en: "2° If the length L is quadrupled, the period is:", c: [{ fr: "multipliée par 2", en: "multiplied by 2" }, { fr: "multipliée par 4", en: "multiplied by 4" }, { fr: "inchangée", en: "unchanged" }, { fr: "divisée par 2", en: "divided by 2" }], ok: 0, sFr: ["T est proportionnelle à √L.", "√4 = 2, donc la période est multipliée par 2."], sEn: ["T is proportional to √L.", "√4 = 2, so the period is multiplied by 2."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.PHY.GRAVITATION",
+            titleFr: "Situation – Poids d'un colis sur la Lune (7 points)",
+            titleEn: "Situation – Weight of a parcel on the Moon (7 marks)",
+            stemFr: "Un technicien pèse un colis de masse m = 60 kg. On prend l'intensité de la pesanteur g = 10 N/kg sur Terre et g = 1,6 N/kg sur la Lune.",
+            stemEn: "A technician weighs a parcel of mass m = 60 kg. Take the gravitational field g = 10 N/kg on Earth and g = 1.6 N/kg on the Moon.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : calculez le poids du colis sur la Terre, en newtons.", en: "Task 1: compute the weight of the parcel on Earth, in newtons.", ans: 600, sFr: ["P = m g = 60 × 10.", "P = 600 N."], sEn: ["P = m g = 60 × 10.", "P = 600 N."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez le poids du même colis sur la Lune, en newtons.", en: "Task 2: compute the weight of the same parcel on the Moon, in newtons.", ans: 96, sFr: ["P = m g = 60 × 1,6.", "P = 96 N."], sEn: ["P = m g = 60 × 1.6.", "P = 96 N."] }),
+              essay({ d: 2, fr: "Tâche 3 : la masse du colis a-t-elle changé entre la Terre et la Lune ? Expliquez la différence entre masse et poids.", en: "Task 3: has the mass of the parcel changed between Earth and the Moon? Explain the difference between mass and weight.", rubric: crit(1, 1, 0.5), sFr: ["La masse (60 kg) est la même partout : c'est une quantité de matière.", "Le poids dépend de g : il vaut 600 N sur Terre et 96 N sur la Lune.", "Le poids diffère car g est plus faible sur la Lune."], sEn: ["The mass (60 kg) is the same everywhere: it is a quantity of matter.", "The weight depends on g: 600 N on Earth and 96 N on the Moon.", "The weight differs because g is smaller on the Moon."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC E – Physique, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-phy-2",
+    exam: "BAC_E",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Physique, sujet type n° 2",
+    titleEn: "Baccalaureate E – Physics, model paper no. 2",
+    durationMin: mockMinutes("BAC_E", "PHY", 6, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "PHY.NUCLEAIRE",
+            titleFr: "Exercice 1 – Radioactivité (7 points)",
+            titleEn: "Exercise 1 – Radioactivity (7 marks)",
+            stemFr: "On étudie le noyau d'uranium ²³⁸U, de numéro atomique Z = 92, et sa désintégration.",
+            stemEn: "We study the uranium nucleus ²³⁸U, with atomic number Z = 92, and its decay.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Donnez le nombre de neutrons du noyau ²³⁸U.", en: "1° Give the number of neutrons in the ²³⁸U nucleus.", ans: 146, sFr: ["N = A − Z = 238 − 92.", "N = 146 neutrons."], sEn: ["N = A − Z = 238 − 92.", "N = 146 neutrons."] }),
+              num({ d: 2, points: 2.5, fr: "2° Après 3 demi-vies, quelle fraction de l'échantillon initial reste-t-il (à 0,001 près) ?", en: "2° After 3 half-lives, what fraction of the initial sample remains (to 0.001)?", ans: 0.125, tol: 0.001, sFr: ["Fraction restante = (1/2)³.", "(1/2)³ = 1/8 = 0,125."], sEn: ["Remaining fraction = (1/2)³.", "(1/2)³ = 1/8 = 0.125."] }),
+              tf({ d: 2, points: 2, fr: "3° Vrai ou faux : dans une désintégration β⁻, un neutron se transforme en proton.", en: "3° True or false: in a β⁻ decay, a neutron turns into a proton.", ok: true, sFr: ["La désintégration β⁻ émet un électron.", "Un neutron se transforme en proton : vrai."], sEn: ["β⁻ decay emits an electron.", "A neutron turns into a proton: true."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.ALTERNATIF",
+            titleFr: "Exercice 2 – Courant alternatif (6 points)",
+            titleEn: "Exercise 2 – Alternating current (6 marks)",
+            stemFr: "Le secteur délivre une tension sinusoïdale de valeur efficace U = 220 V et de fréquence f = 50 Hz.",
+            stemEn: "The mains delivers a sinusoidal voltage of rms value U = 220 V and frequency f = 50 Hz.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez la valeur maximale de la tension, en volts (à 1 près).", en: "1° Compute the peak voltage, in volts (to 1).", ans: 311, tol: 1, sFr: ["U_max = U √2 = 220 × 1,414.", "U_max ≈ 311 V."], sEn: ["U_max = U √2 = 220 × 1.414.", "U_max ≈ 311 V."] }),
+              num({ d: 1, points: 2, fr: "2° Calculez la période de la tension, en secondes.", en: "2° Compute the period of the voltage, in seconds.", ans: 0.02, sFr: ["T = 1 / f = 1 / 50.", "T = 0,02 s."], sEn: ["T = 1 / f = 1 / 50.", "T = 0.02 s."] }),
+              num({ d: 2, points: 2, fr: "3° Calculez la pulsation ω, en rad/s (à 1 près).", en: "3° Compute the angular frequency ω, in rad/s (to 1).", ans: 314, tol: 1, sFr: ["ω = 2π f = 2π × 50.", "ω ≈ 314 rad/s."], sEn: ["ω = 2π f = 2π × 50.", "ω ≈ 314 rad/s."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "PHY.ELECTRICITE",
+            titleFr: "Situation – Installation électrique à Douala (7 points)",
+            titleEn: "Situation – Electrical installation in Douala (7 marks)",
+            stemFr: "Une maison de Douala est alimentée sous U = 220 V. Un salon comporte 5 ampoules identiques de 60 W chacune.",
+            stemEn: "A house in Douala is supplied at U = 220 V. A living room has 5 identical bulbs of 60 W each.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : calculez l'intensité totale appelée par les 5 ampoules, en ampères (à 0,01 près).", en: "Task 1: compute the total current drawn by the 5 bulbs, in amperes (to 0.01).", ans: 1.36, tol: 0.01, sFr: ["Puissance totale P = 5 × 60 = 300 W.", "I = P / U = 300 / 220 ≈ 1,36 A."], sEn: ["Total power P = 5 × 60 = 300 W.", "I = P / U = 300 / 220 ≈ 1.36 A."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez l'énergie consommée en 4 heures, en kWh.", en: "Task 2: compute the energy consumed in 4 hours, in kWh.", ans: 1.2, sFr: ["E = P × t = 300 W × 4 h = 1200 Wh.", "E = 1,2 kWh."], sEn: ["E = P × t = 300 W × 4 h = 1200 Wh.", "E = 1.2 kWh."] }),
+              essay({ d: 2, fr: "Tâche 3 : proposez une manière de réduire la consommation du salon sans perdre d'éclairage, et justifiez.", en: "Task 3: propose a way to reduce the living room's consumption without losing light, and justify it.", rubric: crit(1, 1, 0.5), sFr: ["Remplacer les ampoules à incandescence par des LED de même flux lumineux.", "Une LED donne le même éclairage pour une puissance bien plus faible.", "La consommation (en kWh) et la facture baissent."], sEn: ["Replace incandescent bulbs with LEDs of the same light output.", "An LED gives the same lighting for a much lower power.", "Consumption (in kWh) and the bill fall."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC E – Physique, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-phy-3",
+    exam: "BAC_E",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Physique, sujet type n° 3",
+    titleEn: "Baccalaureate E – Physics, model paper no. 3",
+    durationMin: mockMinutes("BAC_E", "PHY", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "FS.PHY.PHOTON",
+            titleFr: "Exercice 1 – Énergie d'un photon (6 points)",
+            titleEn: "Exercise 1 – Energy of a photon (6 marks)",
+            stemFr: "Une lumière a une fréquence f = 5 × 10¹⁴ Hz. On prend la constante de Planck h = 6,63 × 10⁻³⁴ J·s.",
+            stemEn: "A light has a frequency f = 5 × 10¹⁴ Hz. Take Planck's constant h = 6.63 × 10⁻³⁴ J·s.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez l'énergie d'un photon, en 10⁻¹⁹ J (à 0,02 près).", en: "1° Compute the energy of a photon, in 10⁻¹⁹ J (to 0.02).", ans: 3.32, tol: 0.02, sFr: ["E = h f = 6,63 × 10⁻³⁴ × 5 × 10¹⁴.", "E = 3,315 × 10⁻¹⁹ J ≈ 3,32 × 10⁻¹⁹ J."], sEn: ["E = h f = 6.63 × 10⁻³⁴ × 5 × 10¹⁴.", "E = 3.315 × 10⁻¹⁹ J ≈ 3.32 × 10⁻¹⁹ J."] }),
+              mcq({ d: 2, points: 3, fr: "2° L'effet photoélectrique met en évidence :", en: "2° The photoelectric effect reveals:", c: [{ fr: "l'aspect corpusculaire de la lumière", en: "the particle aspect of light" }, { fr: "l'aspect uniquement ondulatoire", en: "a purely wave aspect" }, { fr: "la masse du photon", en: "the mass of the photon" }, { fr: "la charge du photon", en: "the charge of the photon" }], ok: 0, sFr: ["Les électrons sont arrachés par des photons d'énergie E = h f.", "Cela met en évidence l'aspect corpusculaire de la lumière."], sEn: ["Electrons are ejected by photons of energy E = h f.", "This reveals the particle aspect of light."] }),
+            ],
+          },
+          {
+            topic: "PHY.MECANIQUE",
+            titleFr: "Exercice 2 – Travail et énergie (7 points)",
+            titleEn: "Exercise 2 – Work and energy (7 marks)",
+            stemFr: "Un objet de masse m = 2 kg est soulevé verticalement de h = 3 m, puis lancé à la vitesse v = 5 m/s. On prend g = 10 m/s².",
+            stemEn: "An object of mass m = 2 kg is lifted vertically by h = 3 m, then thrown at speed v = 5 m/s. Take g = 10 m/s².",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Calculez le travail du poids lors de la montée, en joules.", en: "1° Compute the work of the weight during the rise, in joules.", ans: -60, sFr: ["Le poids s'oppose à la montée : W = − m g h = − 2 × 10 × 3.", "W = − 60 J."], sEn: ["The weight opposes the rise: W = − m g h = − 2 × 10 × 3.", "W = − 60 J."] }),
+              num({ d: 1, points: 2.5, fr: "2° Calculez l'énergie cinétique de l'objet à 5 m/s, en joules.", en: "2° Compute the kinetic energy of the object at 5 m/s, in joules.", ans: 25, sFr: ["Ec = ½ m v² = ½ × 2 × 5².", "Ec = ½ × 2 × 25 = 25 J."], sEn: ["Ec = ½ m v² = ½ × 2 × 5².", "Ec = ½ × 2 × 25 = 25 J."] }),
+              tf({ d: 2, points: 2, fr: "3° Vrai ou faux : en l'absence de frottements, l'énergie mécanique se conserve.", en: "3° True or false: in the absence of friction, the mechanical energy is conserved.", ok: true, sFr: ["Sans frottements, aucune énergie n'est dissipée.", "L'énergie mécanique se conserve : vrai."], sEn: ["Without friction, no energy is dissipated.", "Mechanical energy is conserved: true."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.PHY.OSC_MECA",
+            titleFr: "Situation – Un oscillateur masse-ressort (7 points)",
+            titleEn: "Situation – A mass-spring oscillator (7 marks)",
+            stemFr: "Un atelier teste un oscillateur formé d'un ressort de raideur k = 40 N/m et d'une masse m = 0,1 kg.",
+            stemEn: "A workshop tests an oscillator made of a spring of stiffness k = 40 N/m and a mass m = 0.1 kg.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : calculez la pulsation propre ω, en rad/s.", en: "Task 1: compute the natural angular frequency ω, in rad/s.", ans: 20, sFr: ["ω = √(k/m) = √(40 / 0,1) = √400.", "ω = 20 rad/s."], sEn: ["ω = √(k/m) = √(40 / 0.1) = √400.", "ω = 20 rad/s."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez la période des oscillations, en secondes (à 0,01 près).", en: "Task 2: compute the period of the oscillations, in seconds (to 0.01).", ans: 0.31, tol: 0.01, sFr: ["T = 2π / ω = 2π / 20.", "T ≈ 0,31 s."], sEn: ["T = 2π / ω = 2π / 20.", "T ≈ 0.31 s."] }),
+              essay({ d: 2, fr: "Tâche 3 : la période dépend-elle de l'amplitude du mouvement ? Expliquez ce qu'il faut changer pour doubler la période.", en: "Task 3: does the period depend on the amplitude of the motion? Explain what to change to double the period.", rubric: crit(1, 1, 0.5), sFr: ["Pour un oscillateur harmonique, la période ne dépend pas de l'amplitude.", "T = 2π √(m/k) dépend de m et de k.", "Pour doubler T, il faut multiplier la masse par 4 (ou diviser k par 4)."], sEn: ["For a harmonic oscillator, the period does not depend on the amplitude.", "T = 2π √(m/k) depends on m and k.", "To double T, multiply the mass by 4 (or divide k by 4)."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ═══════════════════════════════ BAC E – Chimie ═══════════════════════════════
+  // ───────────────────────────── BAC E – Chimie, sujet 1 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-chi-1",
+    exam: "BAC_E",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Chimie, sujet type n° 1",
+    titleEn: "Baccalaureate E – Chemistry, model paper no. 1",
+    durationMin: mockMinutes("BAC_E", "CHI", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "CHI.ACIDE_BASE",
+            titleFr: "Exercice 1 – pH d'une solution (7 points)",
+            titleEn: "Exercise 1 – pH of a solution (7 marks)",
+            stemFr: "On dispose de deux solutions : la solution S₁ de concentration [H₃O⁺] = 10⁻³ mol/L et la solution S₂ de concentration [H₃O⁺] = 10⁻⁵ mol/L.",
+            stemEn: "Two solutions are available: solution S₁ with [H₃O⁺] = 10⁻³ mol/L and solution S₂ with [H₃O⁺] = 10⁻⁵ mol/L.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Calculez le pH de la solution S₁.", en: "1° Compute the pH of solution S₁.", ans: 3, sFr: ["pH = − log [H₃O⁺] = − log 10⁻³.", "pH = 3."], sEn: ["pH = − log [H₃O⁺] = − log 10⁻³.", "pH = 3."] }),
+              num({ d: 1, points: 2.5, fr: "2° Calculez le pH de la solution S₂.", en: "2° Compute the pH of solution S₂.", ans: 5, sFr: ["pH = − log 10⁻⁵.", "pH = 5."], sEn: ["pH = − log 10⁻⁵.", "pH = 5."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : la solution S₂, de pH = 5, est acide.", en: "3° True or false: solution S₂, with pH = 5, is acidic.", ok: true, sFr: ["pH = 5 < 7.", "La solution est acide : vrai."], sEn: ["pH = 5 < 7.", "The solution is acidic: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.DOSAGE",
+            titleFr: "Exercice 2 – Dosage acide-base (6 points)",
+            titleEn: "Exercise 2 – Acid-base titration (6 marks)",
+            stemFr: "On dose un volume Va d'acide chlorhydrique de concentration Ca par une solution de soude de concentration Cb = 0,1 mol/L. L'équivalence est atteinte pour Vb = 20 mL versés, avec Va = 10 mL.",
+            stemEn: "A volume Va of hydrochloric acid of concentration Ca is titrated by a sodium hydroxide solution of concentration Cb = 0.1 mol/L. Equivalence is reached for Vb = 20 mL added, with Va = 10 mL.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez la concentration Ca de l'acide, en mol/L.", en: "1° Compute the concentration Ca of the acid, in mol/L.", ans: 0.2, sFr: ["À l'équivalence, Ca Va = Cb Vb.", "Ca = Cb Vb / Va = 0,1 × 20 / 10 = 0,2 mol/L."], sEn: ["At equivalence, Ca Va = Cb Vb.", "Ca = Cb Vb / Va = 0.1 × 20 / 10 = 0.2 mol/L."] }),
+              num({ d: 2, points: 3, fr: "2° Calculez la quantité de soude versée à l'équivalence, en mmol.", en: "2° Compute the amount of sodium hydroxide added at equivalence, in mmol.", ans: 2, sFr: ["n = Cb Vb = 0,1 × 0,020 = 0,002 mol.", "n = 2 mmol."], sEn: ["n = Cb Vb = 0.1 × 0.020 = 0.002 mol.", "n = 2 mmol."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "CHI.ACIDE_BASE",
+            titleFr: "Situation – Contrôle d'un jus de fruit à Yaoundé (7 points)",
+            titleEn: "Situation – Checking a fruit juice in Yaoundé (7 marks)",
+            stemFr: "Un laboratoire de Yaoundé mesure le pH d'un jus de fruit et trouve pH = 3.",
+            stemEn: "A laboratory in Yaoundé measures the pH of a fruit juice and finds pH = 3.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : déduisez-en la concentration [H₃O⁺] du jus, en mol/L (à 0,0001 près).", en: "Task 1: deduce the concentration [H₃O⁺] of the juice, in mol/L (to 0.0001).", ans: 0.001, tol: 0.0001, sFr: ["[H₃O⁺] = 10^(−pH) = 10⁻³.", "[H₃O⁺] = 0,001 mol/L."], sEn: ["[H₃O⁺] = 10^(−pH) = 10⁻³.", "[H₃O⁺] = 0.001 mol/L."] }),
+              mcq({ d: 1, points: 2, fr: "Tâche 2 : ce jus est :", en: "Task 2: this juice is:", c: [{ fr: "acide", en: "acidic" }, { fr: "basique", en: "basic" }, { fr: "neutre", en: "neutral" }, { fr: "salé", en: "salty" }], ok: 0, sFr: ["pH = 3 < 7.", "Le jus est acide."], sEn: ["pH = 3 < 7.", "The juice is acidic."] }),
+              essay({ d: 2, fr: "Tâche 3 : expliquez comment on pourrait rendre ce jus moins acide et quel contrôle refaire ensuite.", en: "Task 3: explain how to make this juice less acidic and what check to repeat afterwards.", rubric: crit(1, 1, 0.5), sFr: ["On ajoute une base faible (par exemple du bicarbonate) en petite quantité.", "Cela consomme des ions H₃O⁺ et fait monter le pH.", "On remesure le pH pour vérifier qu'il se rapproche de 7 sans dépasser."], sEn: ["Add a small amount of a weak base (for example bicarbonate).", "This consumes H₃O⁺ ions and raises the pH.", "Measure the pH again to check it moves towards 7 without overshooting."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC E – Chimie, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-chi-2",
+    exam: "BAC_E",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Chimie, sujet type n° 2",
+    titleEn: "Baccalaureate E – Chemistry, model paper no. 2",
+    durationMin: mockMinutes("BAC_E", "CHI", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "CHI.ORGANIQUE",
+            titleFr: "Exercice 1 – Les alcanes (7 points)",
+            titleEn: "Exercise 1 – Alkanes (7 marks)",
+            stemFr: "Les alcanes ont pour formule générale CₙH₂ₙ₊₂. On prend les masses molaires atomiques C = 12 g/mol et H = 1 g/mol.",
+            stemEn: "Alkanes have the general formula CₙH₂ₙ₊₂. Take the atomic molar masses C = 12 g/mol and H = 1 g/mol.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Donnez le nombre d'atomes d'hydrogène dans l'alcane à 4 atomes de carbone.", en: "1° Give the number of hydrogen atoms in the alkane with 4 carbon atoms.", ans: 10, sFr: ["Pour n = 4 : 2n + 2 = 2 × 4 + 2.", "Il y a 10 atomes d'hydrogène."], sEn: ["For n = 4: 2n + 2 = 2 × 4 + 2.", "There are 10 hydrogen atoms."] }),
+              mcq({ d: 2, points: 2.5, fr: "2° Quelle est la formule brute du butane ?", en: "2° What is the molecular formula of butane?", c: [{ fr: "C₄H₁₀", en: "C₄H₁₀" }, { fr: "C₄H₈", en: "C₄H₈" }, { fr: "C₄H₆", en: "C₄H₆" }, { fr: "C₅H₁₂", en: "C₅H₁₂" }], ok: 0, sFr: ["n = 4, 2n + 2 = 10.", "La formule est C₄H₁₀."], sEn: ["n = 4, 2n + 2 = 10.", "The formula is C₄H₁₀."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : les alcanes sont des hydrocarbures saturés.", en: "3° True or false: alkanes are saturated hydrocarbons.", ok: true, sFr: ["Les alcanes ne comportent que des liaisons simples.", "Ils sont saturés : vrai."], sEn: ["Alkanes contain only single bonds.", "They are saturated: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.ESTERS",
+            titleFr: "Exercice 2 – Estérification (6 points)",
+            titleEn: "Exercise 2 – Esterification (6 marks)",
+            stemFr: "On réalise la réaction entre un acide carboxylique et un alcool. On prend C = 12, H = 1, O = 16 g/mol.",
+            stemEn: "A reaction is carried out between a carboxylic acid and an alcohol. Take C = 12, H = 1, O = 16 g/mol.",
+            questions: [
+              mcq({ d: 1, points: 3, fr: "1° La réaction d'estérification produit un ester et :", en: "1° The esterification reaction produces an ester and:", c: [{ fr: "de l'eau", en: "water" }, { fr: "du dioxygène", en: "dioxygen" }, { fr: "du dihydrogène", en: "dihydrogen" }, { fr: "un sel", en: "a salt" }], ok: 0, sFr: ["Acide + alcool → ester + eau.", "La réaction produit de l'eau."], sEn: ["Acid + alcohol → ester + water.", "The reaction produces water."] }),
+              num({ d: 2, points: 3, fr: "2° Calculez la masse molaire de l'éthanoate d'éthyle CH₃COOC₂H₅ (C₄H₈O₂), en g/mol.", en: "2° Compute the molar mass of ethyl ethanoate CH₃COOC₂H₅ (C₄H₈O₂), in g/mol.", ans: 88, sFr: ["M = 4×12 + 8×1 + 2×16 = 48 + 8 + 32.", "M = 88 g/mol."], sEn: ["M = 4×12 + 8×1 + 2×16 = 48 + 8 + 32.", "M = 88 g/mol."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.ALCOOLS",
+            titleFr: "Situation – Production d'éthanol par fermentation (7 points)",
+            titleEn: "Situation – Ethanol production by fermentation (7 marks)",
+            stemFr: "Une petite unité de Bafia produit de l'éthanol C₂H₆O par fermentation. On prend C = 12, H = 1, O = 16 g/mol.",
+            stemEn: "A small plant in Bafia produces ethanol C₂H₆O by fermentation. Take C = 12, H = 1, O = 16 g/mol.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : calculez la masse molaire de l'éthanol, en g/mol.", en: "Task 1: compute the molar mass of ethanol, in g/mol.", ans: 46, sFr: ["M = 2×12 + 6×1 + 16 = 24 + 6 + 16.", "M = 46 g/mol."], sEn: ["M = 2×12 + 6×1 + 16 = 24 + 6 + 16.", "M = 46 g/mol."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : quelle quantité de matière contient un échantillon de 92 g d'éthanol, en mol ?", en: "Task 2: how many moles are there in a 92 g sample of ethanol?", ans: 2, sFr: ["n = m / M = 92 / 46.", "n = 2 mol."], sEn: ["n = m / M = 92 / 46.", "n = 2 mol."] }),
+              essay({ d: 2, fr: "Tâche 3 : citez un usage de cet éthanol et une précaution de sécurité lors de son stockage. Justifiez.", en: "Task 3: give one use of this ethanol and one safety precaution for its storage. Justify.", rubric: crit(1, 1, 0.5), sFr: ["Usage : combustible, désinfectant ou solvant.", "L'éthanol est très inflammable.", "Précaution : le stocker loin de toute flamme ou source de chaleur, dans un récipient fermé."], sEn: ["Use: fuel, disinfectant or solvent.", "Ethanol is highly flammable.", "Precaution: store it away from any flame or heat source, in a closed container."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC E – Chimie, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-chi-3",
+    exam: "BAC_E",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Chimie, sujet type n° 3",
+    titleEn: "Baccalaureate E – Chemistry, model paper no. 3",
+    durationMin: mockMinutes("BAC_E", "CHI", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.CINETIQUE",
+            titleFr: "Exercice 1 – Vitesse de réaction (7 points)",
+            titleEn: "Exercise 1 – Reaction rate (7 marks)",
+            stemFr: "Au cours d'une réaction, la concentration d'un réactif passe de 0,10 mol/L à 0,06 mol/L en 20 s.",
+            stemEn: "During a reaction, the concentration of a reactant falls from 0.10 mol/L to 0.06 mol/L in 20 s.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez la vitesse moyenne de disparition du réactif, en mol/L/s (à 0,0001 près).", en: "1° Compute the average rate of disappearance of the reactant, in mol/L/s (to 0.0001).", ans: 0.002, tol: 0.0001, sFr: ["v = |Δ[R]| / Δt = (0,10 − 0,06) / 20.", "v = 0,04 / 20 = 0,002 mol/L/s."], sEn: ["v = |Δ[R]| / Δt = (0.10 − 0.06) / 20.", "v = 0.04 / 20 = 0.002 mol/L/s."] }),
+              tf({ d: 1, points: 2, fr: "2° Vrai ou faux : élever la température accélère en général une réaction.", en: "2° True or false: raising the temperature generally speeds up a reaction.", ok: true, sFr: ["La température est un facteur cinétique.", "Elle augmente la vitesse : vrai."], sEn: ["Temperature is a kinetic factor.", "It increases the rate: true."] }),
+              mcq({ d: 2, points: 2, fr: "3° Un catalyseur :", en: "3° A catalyst:", c: [{ fr: "accélère la réaction sans être consommé", en: "speeds up the reaction without being consumed" }, { fr: "est consommé totalement", en: "is fully consumed" }, { fr: "ralentit la réaction", en: "slows the reaction" }, { fr: "change les produits formés", en: "changes the products formed" }], ok: 0, sFr: ["Le catalyseur abaisse l'énergie d'activation.", "Il accélère la réaction et se retrouve intact à la fin."], sEn: ["The catalyst lowers the activation energy.", "It speeds up the reaction and is recovered intact."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.PILES",
+            titleFr: "Exercice 2 – Pile Daniell (6 points)",
+            titleEn: "Exercise 2 – Daniell cell (6 marks)",
+            stemFr: "On considère la pile Daniell cuivre-zinc. Les potentiels standard sont E°(Cu²⁺/Cu) = 0,34 V et E°(Zn²⁺/Zn) = − 0,76 V.",
+            stemEn: "Consider the copper-zinc Daniell cell. The standard potentials are E°(Cu²⁺/Cu) = 0.34 V and E°(Zn²⁺/Zn) = − 0.76 V.",
+            questions: [
+              mcq({ d: 2, points: 3, fr: "1° Dans cette pile, l'électrode de zinc est :", en: "1° In this cell, the zinc electrode is:", c: [{ fr: "l'anode (pôle −)", en: "the anode (− terminal)" }, { fr: "la cathode (pôle +)", en: "the cathode (+ terminal)" }, { fr: "neutre", en: "neutral" }, { fr: "un isolant", en: "an insulator" }], ok: 0, sFr: ["Le zinc a le potentiel le plus faible : il s'oxyde.", "C'est l'anode, pôle négatif."], sEn: ["Zinc has the lower potential: it is oxidised.", "It is the anode, the negative terminal."] }),
+              num({ d: 2, points: 3, fr: "2° Calculez la force électromotrice de la pile, en volts (à 0,01 près).", en: "2° Compute the electromotive force of the cell, in volts (to 0.01).", ans: 1.1, tol: 0.01, sFr: ["e = E°(Cu) − E°(Zn) = 0,34 − (− 0,76).", "e = 1,10 V."], sEn: ["e = E°(Cu) − E°(Zn) = 0.34 − (− 0.76).", "e = 1.10 V."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.CINETIQUE",
+            titleFr: "Situation – Conservation des aliments à Bafoussam (7 points)",
+            titleEn: "Situation – Food preservation in Bafoussam (7 marks)",
+            stemFr: "Un commerçant de Bafoussam range ses denrées au réfrigérateur. On admet qu'une baisse de 10 °C divise par 2 la vitesse d'altération.",
+            stemEn: "A trader in Bafoussam stores his goods in the fridge. Assume that a drop of 10 °C halves the rate of spoilage.",
+            questions: [
+              mcq({ d: 1, points: 2, fr: "Tâche 1 : réfrigérer ralentit l'altération parce que le froid :", en: "Task 1: refrigeration slows spoilage because cold:", c: [{ fr: "ralentit les réactions chimiques", en: "slows chemical reactions" }, { fr: "supprime les réactifs", en: "removes the reactants" }, { fr: "ajoute un catalyseur", en: "adds a catalyst" }, { fr: "augmente la pression", en: "raises the pressure" }], ok: 0, sFr: ["La température est un facteur cinétique.", "Le froid ralentit les réactions d'altération."], sEn: ["Temperature is a kinetic factor.", "Cold slows the spoilage reactions."] }),
+              num({ d: 2, points: 2.5, fr: "Tâche 2 : en passant de 40 °C à 20 °C, par combien la vitesse d'altération est-elle divisée ?", en: "Task 2: going from 40 °C to 20 °C, by what factor is the spoilage rate divided?", ans: 4, sFr: ["Une baisse de 20 °C = deux baisses de 10 °C.", "La vitesse est divisée par 2 × 2 = 4."], sEn: ["A 20 °C drop = two 10 °C drops.", "The rate is divided by 2 × 2 = 4."] }),
+              essay({ d: 2, fr: "Tâche 3 : donnez deux autres moyens de ralentir l'altération des aliments et justifiez par un facteur cinétique.", en: "Task 3: give two other ways to slow food spoilage and justify with a kinetic factor.", rubric: crit(1, 1, 0.5), sFr: ["Sécher les aliments (retirer l'eau) réduit les réactifs disponibles.", "Les conserver sous vide limite le contact avec le dioxygène de l'air.", "Dans les deux cas, on agit sur un facteur cinétique pour ralentir la réaction."], sEn: ["Drying food (removing water) reduces the available reactants.", "Vacuum storage limits contact with the oxygen of the air.", "In both cases, a kinetic factor is used to slow the reaction."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ═══════════════════════════════ BAC TI – Physique ═══════════════════════════════
+  // ───────────────────────────── BAC TI – Physique, sujet 1 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-phy-1",
+    exam: "BAC_TI",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Physique, sujet type n° 1",
+    titleEn: "Baccalaureate TI – Physics, model paper no. 1",
+    durationMin: mockMinutes("BAC_TI", "PHY", 6, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "PHY.ELECTRICITE",
+            titleFr: "Exercice 1 – Résistances en parallèle (7 points)",
+            titleEn: "Exercise 1 – Resistors in parallel (7 marks)",
+            stemFr: "Deux résistors R₁ = 3 Ω et R₂ = 6 Ω sont associés en parallèle sous une tension U = 12 V.",
+            stemEn: "Two resistors R₁ = 3 Ω and R₂ = 6 Ω are connected in parallel under a voltage U = 12 V.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "1° Calculez la résistance équivalente, en ohms.", en: "1° Compute the equivalent resistance, in ohms.", ans: 2, sFr: ["R = (R₁ R₂) / (R₁ + R₂) = (3 × 6) / (3 + 6) = 18 / 9.", "R = 2 Ω."], sEn: ["R = (R₁ R₂) / (R₁ + R₂) = (3 × 6) / (3 + 6) = 18 / 9.", "R = 2 Ω."] }),
+              num({ d: 1, points: 2.5, fr: "2° Calculez l'intensité totale du courant, en ampères.", en: "2° Compute the total current, in amperes.", ans: 6, sFr: ["I = U / R = 12 / 2.", "I = 6 A."], sEn: ["I = U / R = 12 / 2.", "I = 6 A."] }),
+              mcq({ d: 1, points: 2, fr: "3° L'unité de la résistance électrique est :", en: "3° The unit of electrical resistance is:", c: [{ fr: "l'ohm (Ω)", en: "the ohm (Ω)" }, { fr: "le volt (V)", en: "the volt (V)" }, { fr: "l'ampère (A)", en: "the ampere (A)" }, { fr: "le watt (W)", en: "the watt (W)" }], ok: 0, sFr: ["La résistance se mesure en ohms.", "Symbole Ω."], sEn: ["Resistance is measured in ohms.", "Symbol Ω."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.ALTERNATIF",
+            titleFr: "Exercice 2 – Tension du secteur (6 points)",
+            titleEn: "Exercise 2 – Mains voltage (6 marks)",
+            stemFr: "Le secteur fournit une tension sinusoïdale de valeur maximale U_max = 311 V et de fréquence f = 50 Hz.",
+            stemEn: "The mains supplies a sinusoidal voltage of peak value U_max = 311 V and frequency f = 50 Hz.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez la valeur efficace de la tension, en volts (à 1 près).", en: "1° Compute the rms value of the voltage, in volts (to 1).", ans: 220, tol: 1, sFr: ["U = U_max / √2 = 311 / 1,414.", "U ≈ 220 V."], sEn: ["U = U_max / √2 = 311 / 1.414.", "U ≈ 220 V."] }),
+              num({ d: 2, points: 2, fr: "2° Calculez la pulsation ω, en rad/s (à 1 près).", en: "2° Compute the angular frequency ω, in rad/s (to 1).", ans: 314, tol: 1, sFr: ["ω = 2π f = 2π × 50.", "ω ≈ 314 rad/s."], sEn: ["ω = 2π f = 2π × 50.", "ω ≈ 314 rad/s."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : le courant distribué par le secteur au Cameroun est alternatif.", en: "3° True or false: the current distributed by the mains in Cameroon is alternating.", ok: true, sFr: ["Le secteur fournit une tension sinusoïdale à 50 Hz.", "Le courant est alternatif : vrai."], sEn: ["The mains supplies a sinusoidal voltage at 50 Hz.", "The current is alternating: true."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "PHY.ELECTRICITE",
+            titleFr: "Situation – Alimentation d'une salle informatique (7 points)",
+            titleEn: "Situation – Powering a computer room (7 marks)",
+            stemFr: "Une salle informatique de Yaoundé comporte 10 ordinateurs identiques de 200 W chacun, alimentés sous U = 220 V.",
+            stemEn: "A computer room in Yaoundé has 10 identical computers of 200 W each, supplied at U = 220 V.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : calculez la puissance totale appelée par les 10 ordinateurs, en kW.", en: "Task 1: compute the total power drawn by the 10 computers, in kW.", ans: 2, sFr: ["P = 10 × 200 = 2000 W.", "P = 2 kW."], sEn: ["P = 10 × 200 = 2000 W.", "P = 2 kW."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez l'intensité totale du courant, en ampères (à 0,01 près).", en: "Task 2: compute the total current, in amperes (to 0.01).", ans: 9.09, tol: 0.01, sFr: ["I = P / U = 2000 / 220.", "I ≈ 9,09 A."], sEn: ["I = P / U = 2000 / 220.", "I ≈ 9.09 A."] }),
+              essay({ d: 2, fr: "Tâche 3 : proposez un calibre de disjoncteur adapté à cette salle et justifiez votre choix.", en: "Task 3: propose a suitable circuit-breaker rating for this room and justify your choice.", rubric: crit(1, 1, 0.5), sFr: ["L'intensité en service est d'environ 9 A.", "On choisit un disjoncteur de calibre supérieur, par exemple 16 A.", "Il doit dépasser l'intensité normale mais couper en cas de surcharge, pour protéger l'installation."], sEn: ["The operating current is about 9 A.", "Choose a breaker with a higher rating, for example 16 A.", "It must exceed the normal current but trip on overload, to protect the installation."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC TI – Physique, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-phy-2",
+    exam: "BAC_TI",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Physique, sujet type n° 2",
+    titleEn: "Baccalaureate TI – Physics, model paper no. 2",
+    durationMin: mockMinutes("BAC_TI", "PHY", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "PHY.MECANIQUE",
+            titleFr: "Exercice 1 – Mouvements (7 points)",
+            titleEn: "Exercise 1 – Motions (7 marks)",
+            stemFr: "Un mobile se déplace sur une route rectiligne. Dans une première phase il roule à vitesse constante v = 15 m/s.",
+            stemEn: "A vehicle moves on a straight road. In a first phase it travels at constant speed v = 15 m/s.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Calculez la distance parcourue en 8 s à vitesse constante, en mètres.", en: "1° Compute the distance covered in 8 s at constant speed, in metres.", ans: 120, sFr: ["d = v t = 15 × 8.", "d = 120 m."], sEn: ["d = v t = 15 × 8.", "d = 120 m."] }),
+              num({ d: 2, points: 2.5, fr: "2° Dans une seconde phase, la vitesse passe de 0 à 20 m/s en 4 s. Calculez l'accélération, en m/s².", en: "2° In a second phase, the speed goes from 0 to 20 m/s in 4 s. Compute the acceleration, in m/s².", ans: 5, sFr: ["a = Δv / Δt = (20 − 0) / 4.", "a = 5 m/s²."], sEn: ["a = Δv / Δt = (20 − 0) / 4.", "a = 5 m/s²."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : dans un mouvement rectiligne uniforme, la vitesse est constante.", en: "3° True or false: in a uniform rectilinear motion, the speed is constant.", ok: true, sFr: ["« Uniforme » signifie vitesse constante.", "Vrai."], sEn: ["\"Uniform\" means constant speed.", "True."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.OSC_MECA",
+            titleFr: "Exercice 2 – Oscillateur (6 points)",
+            titleEn: "Exercise 2 – Oscillator (6 marks)",
+            stemFr: "Un oscillateur effectue f = 2 oscillations par seconde.",
+            stemEn: "An oscillator performs f = 2 oscillations per second.",
+            questions: [
+              num({ d: 1, points: 3, fr: "1° Calculez la période des oscillations, en secondes.", en: "1° Compute the period of the oscillations, in seconds.", ans: 0.5, sFr: ["T = 1 / f = 1 / 2.", "T = 0,5 s."], sEn: ["T = 1 / f = 1 / 2.", "T = 0.5 s."] }),
+              mcq({ d: 2, points: 3, fr: "2° La période d'un pendule simple dépend de :", en: "2° The period of a simple pendulum depends on:", c: [{ fr: "la longueur et la pesanteur g", en: "the length and the gravity g" }, { fr: "la masse seulement", en: "the mass only" }, { fr: "l'amplitude seulement", en: "the amplitude only" }, { fr: "la couleur du fil", en: "the colour of the string" }], ok: 0, sFr: ["T = 2π √(L/g).", "Elle dépend de la longueur L et de g."], sEn: ["T = 2π √(L/g).", "It depends on the length L and on g."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.PHY.GRAVITATION",
+            titleFr: "Situation – Un satellite de télécommunication (7 points)",
+            titleEn: "Situation – A telecommunications satellite (7 marks)",
+            stemFr: "Un satellite géostationnaire sert aux télécommunications : il reste fixe au-dessus d'un même point de l'équateur et sa période de révolution est de 24 heures.",
+            stemEn: "A geostationary satellite is used for telecommunications: it stays fixed above a point of the equator and its orbital period is 24 hours.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : exprimez la période de révolution du satellite en secondes.", en: "Task 1: express the satellite's orbital period in seconds.", ans: 86400, sFr: ["T = 24 h = 24 × 3600 s.", "T = 86 400 s."], sEn: ["T = 24 h = 24 × 3600 s.", "T = 86 400 s."] }),
+              mcq({ d: 2, points: 2, fr: "Tâche 2 : l'altitude d'un satellite géostationnaire est voisine de :", en: "Task 2: the altitude of a geostationary satellite is close to:", c: [{ fr: "36 000 km", en: "36,000 km" }, { fr: "360 km", en: "360 km" }, { fr: "3 600 km", en: "3,600 km" }, { fr: "3 600 000 km", en: "3,600,000 km" }], ok: 0, sFr: ["Un satellite géostationnaire orbite à environ 36 000 km d'altitude.", "C'est la valeur qui donne une période de 24 h."], sEn: ["A geostationary satellite orbits at about 36,000 km altitude.", "This is the value giving a 24 h period."] }),
+              essay({ d: 2, fr: "Tâche 3 : expliquez pourquoi un satellite géostationnaire est adapté à la retransmission de la télévision.", en: "Task 3: explain why a geostationary satellite is suited to television broadcasting.", rubric: crit(1, 1, 0.5), sFr: ["Il reste fixe par rapport à un point de la Terre.", "Les antennes au sol peuvent donc rester pointées vers lui sans suivi.", "La liaison avec la zone couverte est permanente."], sEn: ["It stays fixed relative to a point on Earth.", "Ground antennas can therefore stay pointed at it without tracking.", "The link with the covered area is permanent."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC TI – Physique, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-phy-3",
+    exam: "BAC_TI",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Physique, sujet type n° 3",
+    titleEn: "Baccalaureate TI – Physics, model paper no. 3",
+    durationMin: mockMinutes("BAC_TI", "PHY", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "PHY.NUCLEAIRE",
+            titleFr: "Exercice 1 – Noyaux et rayonnements (7 points)",
+            titleEn: "Exercise 1 – Nuclei and radiation (7 marks)",
+            stemFr: "On étudie le noyau de cobalt ⁶⁰Co, de numéro atomique Z = 27, utilisé comme source de rayonnement.",
+            stemEn: "We study the cobalt nucleus ⁶⁰Co, with atomic number Z = 27, used as a radiation source.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Donnez le nombre de neutrons du noyau ⁶⁰Co.", en: "1° Give the number of neutrons in the ⁶⁰Co nucleus.", ans: 33, sFr: ["N = A − Z = 60 − 27.", "N = 33 neutrons."], sEn: ["N = A − Z = 60 − 27.", "N = 33 neutrons."] }),
+              tf({ d: 2, points: 2, fr: "2° Vrai ou faux : la fission nucléaire libère de l'énergie.", en: "2° True or false: nuclear fission releases energy.", ok: true, sFr: ["La fission d'un noyau lourd dégage une grande énergie.", "Vrai."], sEn: ["The fission of a heavy nucleus releases a large energy.", "True."] }),
+              mcq({ d: 2, points: 2.5, fr: "3° Parmi les rayonnements α, β et γ, le plus pénétrant est :", en: "3° Among α, β and γ radiation, the most penetrating is:", c: [{ fr: "le rayonnement γ", en: "γ radiation" }, { fr: "le rayonnement α", en: "α radiation" }, { fr: "le rayonnement β", en: "β radiation" }, { fr: "ils sont équivalents", en: "they are equivalent" }], ok: 0, sFr: ["Le rayonnement γ traverse de grandes épaisseurs de matière.", "C'est le plus pénétrant."], sEn: ["γ radiation passes through large thicknesses of matter.", "It is the most penetrating."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.PHOTON",
+            titleFr: "Exercice 2 – Photon et longueur d'onde (6 points)",
+            titleEn: "Exercise 2 – Photon and wavelength (6 marks)",
+            stemFr: "Une lumière a une fréquence f = 6 × 10¹⁴ Hz. On prend h = 6,63 × 10⁻³⁴ J·s et la célérité c = 3 × 10⁸ m/s.",
+            stemEn: "A light has a frequency f = 6 × 10¹⁴ Hz. Take h = 6.63 × 10⁻³⁴ J·s and the speed c = 3 × 10⁸ m/s.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez l'énergie d'un photon, en 10⁻¹⁹ J (à 0,02 près).", en: "1° Compute the energy of a photon, in 10⁻¹⁹ J (to 0.02).", ans: 3.98, tol: 0.02, sFr: ["E = h f = 6,63 × 10⁻³⁴ × 6 × 10¹⁴.", "E = 3,978 × 10⁻¹⁹ J ≈ 3,98 × 10⁻¹⁹ J."], sEn: ["E = h f = 6.63 × 10⁻³⁴ × 6 × 10¹⁴.", "E = 3.978 × 10⁻¹⁹ J ≈ 3.98 × 10⁻¹⁹ J."] }),
+              num({ d: 2, points: 3, fr: "2° Calculez la longueur d'onde de cette lumière, en nm.", en: "2° Compute the wavelength of this light, in nm.", ans: 500, sFr: ["λ = c / f = 3 × 10⁸ / 6 × 10¹⁴ = 5 × 10⁻⁷ m.", "λ = 500 nm."], sEn: ["λ = c / f = 3 × 10⁸ / 6 × 10¹⁴ = 5 × 10⁻⁷ m.", "λ = 500 nm."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "PHY.NUCLEAIRE",
+            titleFr: "Situation – Un traceur radioactif en médecine (7 points)",
+            titleEn: "Situation – A radioactive tracer in medicine (7 marks)",
+            stemFr: "Un hôpital de Yaoundé utilise un traceur radioactif de demi-vie 8 jours.",
+            stemEn: "A hospital in Yaoundé uses a radioactive tracer with a half-life of 8 days.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : après 2 demi-vies, quelle fraction du traceur reste-t-il (à 0,001 près) ?", en: "Task 1: after 2 half-lives, what fraction of the tracer remains (to 0.001)?", ans: 0.25, tol: 0.001, sFr: ["Fraction = (1/2)² = 1/4.", "Il reste 0,25 du traceur."], sEn: ["Fraction = (1/2)² = 1/4.", "0.25 of the tracer remains."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : au bout de 24 jours, quelle fraction du traceur reste-t-il (à 0,001 près) ?", en: "Task 2: after 24 days, what fraction of the tracer remains (to 0.001)?", ans: 0.125, tol: 0.001, sFr: ["24 jours = 3 demi-vies.", "Fraction = (1/2)³ = 1/8 = 0,125."], sEn: ["24 days = 3 half-lives.", "Fraction = (1/2)³ = 1/8 = 0.125."] }),
+              essay({ d: 2, fr: "Tâche 3 : pourquoi choisit-on un traceur de demi-vie courte pour un examen médical ? Justifiez.", en: "Task 3: why choose a tracer with a short half-life for a medical examination? Justify.", rubric: crit(1, 1, 0.5), sFr: ["Une demi-vie courte fait disparaître vite la radioactivité dans le corps.", "Le patient est donc exposé moins longtemps.", "Cela limite les risques tout en permettant l'examen."], sEn: ["A short half-life makes the radioactivity in the body disappear quickly.", "The patient is therefore exposed for a shorter time.", "This limits the risks while still allowing the examination."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ═══════════════════════════════ BAC TI – Chimie ═══════════════════════════════
+  // ───────────────────────────── BAC TI – Chimie, sujet 1 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-chi-1",
+    exam: "BAC_TI",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Chimie, sujet type n° 1",
+    titleEn: "Baccalaureate TI – Chemistry, model paper no. 1",
+    durationMin: mockMinutes("BAC_TI", "CHI", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "CHI.ACIDE_BASE",
+            titleFr: "Exercice 1 – pH et produit ionique de l'eau (7 points)",
+            titleEn: "Exercise 1 – pH and ionic product of water (7 marks)",
+            stemFr: "Une solution a une concentration [H₃O⁺] = 10⁻² mol/L. On se place à 25 °C, où le produit ionique de l'eau donne pH + pOH = 14.",
+            stemEn: "A solution has [H₃O⁺] = 10⁻² mol/L. We work at 25 °C, where the ionic product of water gives pH + pOH = 14.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Calculez le pH de la solution.", en: "1° Compute the pH of the solution.", ans: 2, sFr: ["pH = − log 10⁻².", "pH = 2."], sEn: ["pH = − log 10⁻².", "pH = 2."] }),
+              num({ d: 2, points: 2.5, fr: "2° Déduisez-en le pOH de la solution.", en: "2° Deduce the pOH of the solution.", ans: 12, sFr: ["pOH = 14 − pH = 14 − 2.", "pOH = 12."], sEn: ["pOH = 14 − pH = 14 − 2.", "pOH = 12."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : à 25 °C, pH + pOH = 14.", en: "3° True or false: at 25 °C, pH + pOH = 14.", ok: true, sFr: ["Le produit ionique de l'eau vaut 10⁻¹⁴ à 25 °C.", "Donc pH + pOH = 14 : vrai."], sEn: ["The ionic product of water is 10⁻¹⁴ at 25 °C.", "So pH + pOH = 14: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.DOSAGE",
+            titleFr: "Exercice 2 – Dosage (6 points)",
+            titleEn: "Exercise 2 – Titration (6 marks)",
+            stemFr: "On dose Va = 15 mL d'un acide de concentration Ca = 0,1 mol/L par une base de concentration Cb = 0,15 mol/L.",
+            stemEn: "A volume Va = 15 mL of an acid of concentration Ca = 0.1 mol/L is titrated by a base of concentration Cb = 0.15 mol/L.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez le volume de base versé à l'équivalence, en mL.", en: "1° Compute the volume of base added at equivalence, in mL.", ans: 10, sFr: ["À l'équivalence, Ca Va = Cb Vb ⇒ Vb = Ca Va / Cb.", "Vb = 0,1 × 15 / 0,15 = 10 mL."], sEn: ["At equivalence, Ca Va = Cb Vb ⇒ Vb = Ca Va / Cb.", "Vb = 0.1 × 15 / 0.15 = 10 mL."] }),
+              num({ d: 2, points: 3, fr: "2° Calculez la quantité de matière d'acide dosée, en mmol.", en: "2° Compute the amount of acid titrated, in mmol.", ans: 1.5, sFr: ["n = Ca Va = 0,1 × 0,015 = 0,0015 mol.", "n = 1,5 mmol."], sEn: ["n = Ca Va = 0.1 × 0.015 = 0.0015 mol.", "n = 1.5 mmol."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.DOSAGE",
+            titleFr: "Situation – Contrôle d'une eau industrielle à Edéa (7 points)",
+            titleEn: "Situation – Checking an industrial water in Edéa (7 marks)",
+            stemFr: "Un technicien d'Edéa dose l'acidité d'une eau. Il dose Va = 20 mL d'eau par une base de concentration Cb = 0,1 mol/L ; l'équivalence est atteinte pour Vb = 12 mL.",
+            stemEn: "A technician in Edéa titrates the acidity of a water. He titrates Va = 20 mL of water with a base of concentration Cb = 0.1 mol/L; equivalence is reached for Vb = 12 mL.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : calculez la concentration en acide de l'eau, en mol/L.", en: "Task 1: compute the acid concentration of the water, in mol/L.", ans: 0.06, sFr: ["Ca Va = Cb Vb ⇒ Ca = Cb Vb / Va.", "Ca = 0,1 × 12 / 20 = 0,06 mol/L."], sEn: ["Ca Va = Cb Vb ⇒ Ca = Cb Vb / Va.", "Ca = 0.1 × 12 / 20 = 0.06 mol/L."] }),
+              mcq({ d: 2, points: 2, fr: "Tâche 2 : comment repère-t-on l'équivalence lors de ce dosage ?", en: "Task 2: how is equivalence detected during this titration?", c: [{ fr: "par le virage d'un indicateur coloré", en: "by the colour change of an indicator" }, { fr: "par un dégagement de gaz", en: "by a gas release" }, { fr: "par un changement de température de 50 °C", en: "by a 50 °C temperature change" }, { fr: "par la formation d'un précipité métallique", en: "by a metallic precipitate" }], ok: 0, sFr: ["Un indicateur coloré change de teinte à l'équivalence.", "On peut aussi suivre le pH avec un pH-mètre."], sEn: ["An indicator changes colour at equivalence.", "One can also follow the pH with a pH-meter."] }),
+              essay({ d: 2, fr: "Tâche 3 : l'eau est jugée trop acide. Proposez une action et indiquez le contrôle à refaire. Justifiez.", en: "Task 3: the water is judged too acidic. Propose an action and state the check to repeat. Justify.", rubric: crit(1, 1, 0.5), sFr: ["On ajoute une base (par exemple de la chaux) en quantité contrôlée pour neutraliser l'acidité.", "On refait le dosage pour mesurer la nouvelle concentration en acide.", "On s'assure que l'eau respecte la norme avant de la rejeter ou de l'utiliser."], sEn: ["Add a base (for example lime) in a controlled amount to neutralise the acidity.", "Repeat the titration to measure the new acid concentration.", "Check that the water meets the standard before discharging or using it."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC TI – Chimie, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-chi-2",
+    exam: "BAC_TI",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Chimie, sujet type n° 2",
+    titleEn: "Baccalaureate TI – Chemistry, model paper no. 2",
+    durationMin: mockMinutes("BAC_TI", "CHI", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "CHI.ORGANIQUE",
+            titleFr: "Exercice 1 – Chimie organique (7 points)",
+            titleEn: "Exercise 1 – Organic chemistry (7 marks)",
+            stemFr: "On étudie quelques composés organiques simples. On prend C = 12, H = 1 g/mol.",
+            stemEn: "We study a few simple organic compounds. Take C = 12, H = 1 g/mol.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "1° Calculez la masse molaire du méthane CH₄, en g/mol.", en: "1° Compute the molar mass of methane CH₄, in g/mol.", ans: 16, sFr: ["M = 12 + 4×1 = 12 + 4.", "M = 16 g/mol."], sEn: ["M = 12 + 4×1 = 12 + 4.", "M = 16 g/mol."] }),
+              mcq({ d: 2, points: 2.5, fr: "2° Le groupe caractéristique —OH est celui :", en: "2° The characteristic group —OH is that of:", c: [{ fr: "des alcools", en: "alcohols" }, { fr: "des acides carboxyliques", en: "carboxylic acids" }, { fr: "des alcanes", en: "alkanes" }, { fr: "des esters", en: "esters" }], ok: 0, sFr: ["Le groupe hydroxyle —OH caractérise la famille des alcools.", "Exemple : l'éthanol C₂H₅OH."], sEn: ["The hydroxyl group —OH characterises the alcohol family.", "Example: ethanol C₂H₅OH."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : l'éthène (éthylène) est un alcène.", en: "3° True or false: ethene (ethylene) is an alkene.", ok: true, sFr: ["L'éthène C₂H₄ possède une double liaison C=C.", "C'est un alcène : vrai."], sEn: ["Ethene C₂H₄ has a C=C double bond.", "It is an alkene: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.ESTERS",
+            titleFr: "Exercice 2 – Acide et estérification (6 points)",
+            titleEn: "Exercise 2 – Acid and esterification (6 marks)",
+            stemFr: "On s'intéresse à l'acide éthanoïque CH₃COOH et à sa réaction d'estérification. On prend C = 12, H = 1, O = 16 g/mol.",
+            stemEn: "We look at ethanoic acid CH₃COOH and its esterification reaction. Take C = 12, H = 1, O = 16 g/mol.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez la masse molaire de l'acide éthanoïque (C₂H₄O₂), en g/mol.", en: "1° Compute the molar mass of ethanoic acid (C₂H₄O₂), in g/mol.", ans: 60, sFr: ["M = 2×12 + 4×1 + 2×16 = 24 + 4 + 32.", "M = 60 g/mol."], sEn: ["M = 2×12 + 4×1 + 2×16 = 24 + 4 + 32.", "M = 60 g/mol."] }),
+              mcq({ d: 2, points: 3, fr: "2° La réaction d'estérification est :", en: "2° The esterification reaction is:", c: [{ fr: "lente et limitée (équilibre)", en: "slow and limited (equilibrium)" }, { fr: "rapide et totale", en: "fast and complete" }, { fr: "explosive", en: "explosive" }, { fr: "impossible", en: "impossible" }], ok: 0, sFr: ["L'estérification n'est pas totale : elle atteint un équilibre.", "Elle est de plus lente à température ambiante."], sEn: ["Esterification is not complete: it reaches an equilibrium.", "It is also slow at room temperature."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "CHI.ORGANIQUE",
+            titleFr: "Situation – Identification d'un gaz combustible (7 points)",
+            titleEn: "Situation – Identifying a fuel gas (7 marks)",
+            stemFr: "Un technicien analyse le propane C₃H₈ utilisé en bouteille de gaz à Garoua. On prend C = 12, H = 1 g/mol.",
+            stemEn: "A technician analyses the propane C₃H₈ used in gas bottles in Garoua. Take C = 12, H = 1 g/mol.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : donnez le nombre d'atomes d'hydrogène dans une molécule de propane.", en: "Task 1: give the number of hydrogen atoms in a propane molecule.", ans: 8, sFr: ["Le propane est l'alcane à 3 carbones : CₙH₂ₙ₊₂ avec n = 3.", "2×3 + 2 = 8 atomes d'hydrogène."], sEn: ["Propane is the 3-carbon alkane: CₙH₂ₙ₊₂ with n = 3.", "2×3 + 2 = 8 hydrogen atoms."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez la masse molaire du propane, en g/mol.", en: "Task 2: compute the molar mass of propane, in g/mol.", ans: 44, sFr: ["M = 3×12 + 8×1 = 36 + 8.", "M = 44 g/mol."], sEn: ["M = 3×12 + 8×1 = 36 + 8.", "M = 44 g/mol."] }),
+              essay({ d: 2, fr: "Tâche 3 : écrivez en mots ce qui se forme lors de la combustion complète du propane et donnez une précaution d'usage.", en: "Task 3: describe in words what forms in the complete combustion of propane and give a usage precaution.", rubric: crit(1, 1, 0.5), sFr: ["La combustion complète du propane produit du dioxyde de carbone et de l'eau.", "Elle dégage de la chaleur, d'où son usage comme combustible.", "Précaution : assurer une bonne ventilation pour éviter une combustion incomplète (monoxyde de carbone toxique)."], sEn: ["The complete combustion of propane produces carbon dioxide and water.", "It releases heat, hence its use as a fuel.", "Precaution: ensure good ventilation to avoid incomplete combustion (toxic carbon monoxide)."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC TI – Chimie, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-chi-3",
+    exam: "BAC_TI",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Chimie, sujet type n° 3",
+    titleEn: "Baccalaureate TI – Chemistry, model paper no. 3",
+    durationMin: mockMinutes("BAC_TI", "CHI", 5, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.PILES",
+            titleFr: "Exercice 1 – Piles électrochimiques (7 points)",
+            titleEn: "Exercise 1 – Electrochemical cells (7 marks)",
+            stemFr: "On considère une pile Daniell cuivre-zinc. Les potentiels standard sont E°(Cu²⁺/Cu) = 0,34 V et E°(Zn²⁺/Zn) = − 0,76 V.",
+            stemEn: "Consider a copper-zinc Daniell cell. The standard potentials are E°(Cu²⁺/Cu) = 0.34 V and E°(Zn²⁺/Zn) = − 0.76 V.",
+            questions: [
+              mcq({ d: 2, points: 2.5, fr: "1° Dans une pile, l'oxydation a lieu à :", en: "1° In a cell, oxidation takes place at:", c: [{ fr: "l'anode", en: "the anode" }, { fr: "la cathode", en: "the cathode" }, { fr: "le pont salin", en: "the salt bridge" }, { fr: "aucune électrode", en: "no electrode" }], ok: 0, sFr: ["Par définition, l'oxydation se produit à l'anode.", "C'est le pôle négatif d'une pile."], sEn: ["By definition, oxidation occurs at the anode.", "It is the negative terminal of a cell."] }),
+              num({ d: 2, points: 2.5, fr: "2° Calculez la force électromotrice de la pile Daniell, en volts (à 0,01 près).", en: "2° Compute the electromotive force of the Daniell cell, in volts (to 0.01).", ans: 1.1, tol: 0.01, sFr: ["e = E°(Cu) − E°(Zn) = 0,34 − (− 0,76).", "e = 1,10 V."], sEn: ["e = E°(Cu) − E°(Zn) = 0.34 − (− 0.76).", "e = 1.10 V."] }),
+              tf({ d: 1, points: 2, fr: "3° Vrai ou faux : une pile convertit de l'énergie chimique en énergie électrique.", en: "3° True or false: a cell converts chemical energy into electrical energy.", ok: true, sFr: ["Les réactions d'oxydoréduction fournissent le courant.", "La pile convertit l'énergie chimique en énergie électrique : vrai."], sEn: ["The redox reactions provide the current.", "The cell converts chemical energy into electrical energy: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.CINETIQUE",
+            titleFr: "Exercice 2 – Vitesse de réaction (6 points)",
+            titleEn: "Exercise 2 – Reaction rate (6 marks)",
+            stemFr: "Lors d'une réaction, la concentration d'un réactif A passe de 0,20 mol/L à 0,14 mol/L en 30 s.",
+            stemEn: "During a reaction, the concentration of a reactant A falls from 0.20 mol/L to 0.14 mol/L in 30 s.",
+            questions: [
+              num({ d: 2, points: 3, fr: "1° Calculez la vitesse moyenne de disparition de A, en mol/L/s (à 0,0001 près).", en: "1° Compute the average rate of disappearance of A, in mol/L/s (to 0.0001).", ans: 0.002, tol: 0.0001, sFr: ["v = |Δ[A]| / Δt = (0,20 − 0,14) / 30.", "v = 0,06 / 30 = 0,002 mol/L/s."], sEn: ["v = |Δ[A]| / Δt = (0.20 − 0.14) / 30.", "v = 0.06 / 30 = 0.002 mol/L/s."] }),
+              mcq({ d: 1, points: 3, fr: "2° L'ajout d'un catalyseur adapté :", en: "2° Adding a suitable catalyst:", c: [{ fr: "augmente la vitesse de la réaction", en: "increases the reaction rate" }, { fr: "diminue la vitesse de la réaction", en: "decreases the reaction rate" }, { fr: "modifie les produits formés", en: "changes the products formed" }, { fr: "n'a aucun effet", en: "has no effect" }], ok: 0, sFr: ["Un catalyseur abaisse l'énergie d'activation.", "Il augmente la vitesse de la réaction."], sEn: ["A catalyst lowers the activation energy.", "It increases the reaction rate."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.PILES",
+            titleFr: "Situation – Autonomie de la batterie d'un appareil (7 points)",
+            titleEn: "Situation – Battery life of a device (7 marks)",
+            stemFr: "La batterie d'un appareil a une capacité de 2000 mAh (soit 2 Ah) et une tension de 3,7 V. L'appareil consomme un courant de 0,5 A.",
+            stemEn: "A device's battery has a capacity of 2000 mAh (i.e. 2 Ah) and a voltage of 3.7 V. The device draws a current of 0.5 A.",
+            questions: [
+              num({ d: 1, points: 2.5, fr: "Tâche 1 : calculez l'autonomie de l'appareil, en heures.", en: "Task 1: compute the device's running time, in hours.", ans: 4, sFr: ["Durée = capacité / courant = 2 Ah / 0,5 A.", "Durée = 4 h."], sEn: ["Time = capacity / current = 2 Ah / 0.5 A.", "Time = 4 h."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez l'énergie stockée dans la batterie, en Wh (à 0,01 près).", en: "Task 2: compute the energy stored in the battery, in Wh (to 0.01).", ans: 7.4, tol: 0.01, sFr: ["E = capacité × tension = 2 Ah × 3,7 V.", "E = 7,4 Wh."], sEn: ["E = capacity × voltage = 2 Ah × 3.7 V.", "E = 7.4 Wh."] }),
+              essay({ d: 2, fr: "Tâche 3 : proposez deux moyens d'augmenter l'autonomie de l'appareil et justifiez.", en: "Task 3: propose two ways to increase the device's running time and justify.", rubric: crit(1, 1, 0.5), sFr: ["Réduire le courant consommé (baisser la luminosité, couper les fonctions inutiles) fait durer la charge plus longtemps.", "Utiliser une batterie de plus grande capacité (plus de mAh) stocke plus d'énergie.", "Dans les deux cas, le rapport capacité / courant augmente, donc l'autonomie augmente."], sEn: ["Reducing the current drawn (lowering brightness, turning off unused features) makes the charge last longer.", "Using a higher-capacity battery (more mAh) stores more energy.", "In both cases, the capacity / current ratio rises, so the running time increases."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
 ];
