@@ -521,4 +521,290 @@ export const PAPERS_BAC_SCI: PaperSeed[] = [
       },
     ],
   }),
+
+  // ═══════════════════════════════ BAC E ═══════════════════════════════
+  // ───────────────────────────── BAC E – Mathématiques, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-math-2",
+    exam: "BAC_E",
+    subject: "MATH",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Mathématiques, sujet type n° 2",
+    titleEn: "Baccalaureate E – Mathematics, model paper no. 2",
+    durationMin: mockMinutes("BAC_E", "MATH", 8, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "MATH.DERIVATION",
+            titleFr: "Exercice 1 – Trinôme et dérivée (4 points)",
+            titleEn: "Exercise 1 – Quadratic and derivative (4 marks)",
+            stemFr: "Soit la fonction f définie sur ℝ par f(x) = x² − 4x + 3.",
+            stemEn: "Let f be defined on ℝ by f(x) = x² − 4x + 3.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Donnez l'abscisse du sommet de la parabole (solution de f ′(x) = 0).", en: "1° Give the x-coordinate of the parabola's vertex (solution of f ′(x) = 0).", ans: 2, sFr: ["f ′(x) = 2x − 4.", "f ′(x) = 0 ⇔ x = 2."], sEn: ["f ′(x) = 2x − 4.", "f ′(x) = 0 ⇔ x = 2."] }),
+              num({ d: 1, points: 1.5, fr: "2° Calculez le minimum de f (valeur f(2)).", en: "2° Compute the minimum of f (the value f(2)).", ans: -1, sFr: ["f(2) = 4 − 8 + 3.", "f(2) = −1."], sEn: ["f(2) = 4 − 8 + 3.", "f(2) = −1."] }),
+              tf({ d: 2, points: 1, fr: "3° Vrai ou faux : les racines de f sont 1 et 3.", en: "3° True or false: the roots of f are 1 and 3.", ok: true, sFr: ["f(x) = (x − 1)(x − 3).", "Les racines sont 1 et 3 : vrai."], sEn: ["f(x) = (x − 1)(x − 3).", "The roots are 1 and 3: true."] }),
+            ],
+          },
+          {
+            topic: "MATH.INTEGRALES",
+            titleFr: "Exercice 2 – Calcul intégral (4 points)",
+            titleEn: "Exercise 2 – Integration (4 marks)",
+            stemFr: "On calcule deux intégrales.",
+            stemEn: "Two integrals are computed.",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez I = ∫₀² (2x + 1) dx.", en: "1° Compute I = ∫₀² (2x + 1) dx.", ans: 6, sFr: ["I = [x² + x]₀² = (4 + 2) − 0.", "I = 6."], sEn: ["I = [x² + x]₀² = (4 + 2) − 0.", "I = 6."] }),
+              num({ d: 2, points: 2, fr: "2° Calculez J = ∫₁ᵉ (1/x) dx.", en: "2° Compute J = ∫₁ᵉ (1/x) dx.", ans: 1, sFr: ["J = [ln x]₁ᵉ = ln e − ln 1.", "J = 1 − 0 = 1."], sEn: ["J = [ln x]₁ᵉ = ln e − ln 1.", "J = 1 − 0 = 1."] }),
+            ],
+          },
+          {
+            topic: "FM.ESP_VECT",
+            titleFr: "Exercice 3 – Vecteurs de l'espace (5 points)",
+            titleEn: "Exercise 3 – Vectors in space (5 marks)",
+            stemFr: "Dans un repère orthonormé de l'espace, on donne les vecteurs u(1 ; 2 ; −1) et v(2 ; −1 ; 0).",
+            stemEn: "In an orthonormal frame of space, consider the vectors u(1; 2; −1) and v(2; −1; 0).",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez le produit scalaire u · v.", en: "1° Compute the scalar product u · v.", ans: 0, sFr: ["u · v = 1×2 + 2×(−1) + (−1)×0.", "u · v = 2 − 2 + 0 = 0."], sEn: ["u · v = 1×2 + 2×(−1) + (−1)×0.", "u · v = 2 − 2 + 0 = 0."] }),
+              mcq({ d: 2, points: 1.5, fr: "2° Que peut-on dire des vecteurs u et v ?", en: "2° What can be said about u and v?", c: [{ fr: "Ils sont orthogonaux", en: "They are orthogonal" }, { fr: "Ils sont colinéaires", en: "They are collinear" }, { fr: "Ils sont égaux", en: "They are equal" }, { fr: "Ils sont opposés", en: "They are opposite" }], ok: 0, sFr: ["Leur produit scalaire est nul.", "Deux vecteurs non nuls de produit scalaire nul sont orthogonaux."], sEn: ["Their scalar product is zero.", "Two non-zero vectors with zero scalar product are orthogonal."] }),
+              num({ d: 2, points: 1.5, fr: "3° Calculez la norme ‖u‖ (à 0,01 près).", en: "3° Compute the norm ‖u‖ (to 0.01).", ans: 2.449, tol: 0.01, sFr: ["‖u‖ = √(1² + 2² + (−1)²) = √6.", "‖u‖ ≈ 2,449."], sEn: ["‖u‖ = √(1² + 2² + (−1)²) = √6.", "‖u‖ ≈ 2.449."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FM.CONIQUES",
+            titleFr: "Situation – L'antenne parabolique d'un installateur à Dschang (7 points)",
+            titleEn: "Situation – The satellite dish of an installer in Dschang (7 marks)",
+            stemFr: "La section d'une antenne parabolique est la parabole d'équation y = x²/4 (x et y en mètres). Pour une parabole y = x²/(4p), le foyer est le point de coordonnées (0 ; p). Un installateur de Dschang doit y fixer le récepteur.",
+            stemEn: "The cross-section of a satellite dish is the parabola y = x²/4 (x and y in metres). For a parabola y = x²/(4p), the focus is the point (0; p). An installer in Dschang must fix the receiver there.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : déterminez la distance focale p, en mètres.", en: "Task 1: find the focal distance p, in metres.", ans: 1, sFr: ["y = x²/4 = x²/(4p) ⇒ 4p = 4.", "p = 1 m."], sEn: ["y = x²/4 = x²/(4p) ⇒ 4p = 4.", "p = 1 m."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : à la hauteur du foyer (y = 1), calculez la largeur de l'antenne, en mètres.", en: "Task 2: at the height of the focus (y = 1), compute the width of the dish, in metres.", ans: 4, sFr: ["y = 1 ⇒ x²/4 = 1 ⇒ x² = 4 ⇒ x = ±2.", "La largeur est 2 − (−2) = 4 m."], sEn: ["y = 1 ⇒ x²/4 = 1 ⇒ x² = 4 ⇒ x = ±2.", "The width is 2 − (−2) = 4 m."] }),
+              essay({ d: 2, fr: "Tâche 3 : où placer exactement le récepteur et pourquoi ? Justifiez par la propriété de la parabole.", en: "Task 3: where exactly should the receiver be placed and why? Justify using the parabola property.", rubric: crit(1, 1, 0.5), sFr: ["Le récepteur se place au foyer, en (0 ; 1), soit 1 m au-dessus du sommet.", "Tous les rayons parallèles à l'axe se réfléchissent en passant par le foyer : le signal y est concentré.", "Placer le récepteur ailleurs disperserait le signal et dégraderait la réception."], sEn: ["The receiver goes at the focus, at (0; 1), i.e. 1 m above the vertex.", "All rays parallel to the axis reflect through the focus: the signal concentrates there.", "Placing the receiver elsewhere would scatter the signal and worsen reception."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC E – Mathématiques, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_e-math-3",
+    exam: "BAC_E",
+    subject: "MATH",
+    kind: "PAPER",
+    titleFr: "Baccalauréat E – Mathématiques, sujet type n° 3",
+    titleEn: "Baccalaureate E – Mathematics, model paper no. 3",
+    durationMin: mockMinutes("BAC_E", "MATH", 7, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "MATH.COMPLEXES",
+            titleFr: "Exercice 1 – Nombres complexes (5 points)",
+            titleEn: "Exercise 1 – Complex numbers (5 marks)",
+            stemFr: "On considère le nombre complexe z = 1 + i√3.",
+            stemEn: "Consider the complex number z = 1 + i√3.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez le module |z|.", en: "1° Compute the modulus |z|.", ans: 2, sFr: ["|z| = √(1² + (√3)²) = √(1 + 3).", "|z| = √4 = 2."], sEn: ["|z| = √(1² + (√3)²) = √(1 + 3).", "|z| = √4 = 2."] }),
+              num({ d: 2, points: 1.5, fr: "2° Donnez un argument de z, en degrés.", en: "2° Give an argument of z, in degrees.", ans: 60, sFr: ["cos θ = 1/2 et sin θ = √3/2.", "θ = 60°."], sEn: ["cos θ = 1/2 and sin θ = √3/2.", "θ = 60°."] }),
+              num({ d: 3, points: 2, fr: "3° Calculez la partie réelle de z³.", en: "3° Compute the real part of z³.", ans: -8, sFr: ["z = 2 e^(iπ/3) donc z³ = 8 e^(iπ) = −8.", "La partie réelle de z³ est −8."], sEn: ["z = 2 e^(iπ/3) so z³ = 8 e^(iπ) = −8.", "The real part of z³ is −8."] }),
+            ],
+          },
+          {
+            topic: "MATH.SUITES",
+            titleFr: "Exercice 2 – Suite arithmétique (4 points)",
+            titleEn: "Exercise 2 – Arithmetic sequence (4 marks)",
+            stemFr: "Soit (uₙ) la suite arithmétique de premier terme u₀ = 3 et de raison r = 2.",
+            stemEn: "Let (uₙ) be the arithmetic sequence with first term u₀ = 3 and common difference r = 2.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez u₁₀.", en: "1° Compute u₁₀.", ans: 23, sFr: ["uₙ = u₀ + n r = 3 + 2n.", "u₁₀ = 3 + 20 = 23."], sEn: ["uₙ = u₀ + n r = 3 + 2n.", "u₁₀ = 3 + 20 = 23."] }),
+              num({ d: 2, points: 2.5, fr: "2° Calculez S = u₀ + u₁ + … + u₁₀.", en: "2° Compute S = u₀ + u₁ + … + u₁₀.", ans: 143, sFr: ["S = 11 × (u₀ + u₁₀)/2 = 11 × (3 + 23)/2.", "S = 11 × 13 = 143."], sEn: ["S = 11 × (u₀ + u₁₀)/2 = 11 × (3 + 23)/2.", "S = 11 × 13 = 143."] }),
+            ],
+          },
+          {
+            topic: "FM.STATS2",
+            titleFr: "Exercice 3 – Statistiques (4 points)",
+            titleEn: "Exercise 3 – Statistics (4 marks)",
+            stemFr: "On relève les notes d'une classe : 8, 10, 12, 14 et 16, d'effectifs respectifs 2, 3, 5, 6 et 4.",
+            stemEn: "The marks of a class are recorded: 8, 10, 12, 14 and 16, with respective frequencies 2, 3, 5, 6 and 4.",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez l'effectif total N.", en: "1° Compute the total frequency N.", ans: 20, sFr: ["N = 2 + 3 + 5 + 6 + 4.", "N = 20."], sEn: ["N = 2 + 3 + 5 + 6 + 4.", "N = 20."] }),
+              num({ d: 2, points: 2, fr: "2° Calculez la note moyenne de la classe (à 0,01 près).", en: "2° Compute the class mean mark (to 0.01).", ans: 12.7, tol: 0.01, sFr: ["Σ = 8·2 + 10·3 + 12·5 + 14·6 + 16·4 = 16 + 30 + 60 + 84 + 64 = 254.", "Moyenne = 254/20 = 12,7."], sEn: ["Σ = 8·2 + 10·3 + 12·5 + 14·6 + 16·4 = 16 + 30 + 60 + 84 + 64 = 254.", "Mean = 254/20 = 12.7."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FM.GRAPHES",
+            titleFr: "Situation – La tournée d'un livreur à Yaoundé (7 points)",
+            titleEn: "Situation – A delivery round in Yaoundé (7 marks)",
+            stemFr: "Un livreur de Yaoundé dessert cinq points A, B, C, D, E. Les routes et leurs longueurs (en km) sont : A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 3. Il part de A et doit atteindre E.",
+            stemEn: "A deliverer in Yaoundé serves five points A, B, C, D, E. The roads and their lengths (in km) are: A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 3. He starts at A and must reach E.",
+            questions: [
+              num({ d: 3, points: 3, fr: "Tâche 1 : calculez la longueur du plus court chemin de A à E, en km.", en: "Task 1: compute the length of the shortest path from A to E, in km.", ans: 11, sFr: ["A→C = 2, puis C→B = 1 (total 3), puis B→D = 5 (total 8), puis D→E = 3.", "Chemin A–C–B–D–E = 2 + 1 + 5 + 3 = 11 km, plus court que A–C–E = 12 et A–B–D–E = 12."], sEn: ["A→C = 2, then C→B = 1 (total 3), then B→D = 5 (total 8), then D→E = 3.", "Path A–C–B–D–E = 2 + 1 + 5 + 3 = 11 km, shorter than A–C–E = 12 and A–B–D–E = 12."] }),
+              essay({ d: 3, fr: "Tâche 2 : décrivez la méthode utilisée pour trouver ce chemin et donnez l'itinéraire conseillé au livreur.", en: "Task 2: describe the method used to find this path and give the route to advise the deliverer.", rubric: crit(1.5, 1.5, 1), sFr: ["On compare les longueurs cumulées de proche en proche (algorithme du plus court chemin).", "On retient à chaque sommet la plus petite distance depuis A.", "Itinéraire conseillé : A → C → B → D → E, soit 11 km."], sEn: ["Compare the cumulative lengths step by step (shortest-path algorithm).", "Keep, at each vertex, the smallest distance from A.", "Advised route: A → C → B → D → E, i.e. 11 km."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ═══════════════════════════════ BAC TI ═══════════════════════════════
+  // ───────────────────────────── BAC TI – Mathématiques, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-math-2",
+    exam: "BAC_TI",
+    subject: "MATH",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Mathématiques, sujet type n° 2",
+    titleEn: "Baccalaureate TI – Mathematics, model paper no. 2",
+    durationMin: mockMinutes("BAC_TI", "MATH", 8, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "FM.STATS2",
+            titleFr: "Exercice 1 – Série statistique double (5 points)",
+            titleEn: "Exercise 1 – Bivariate series (5 marks)",
+            stemFr: "Une start-up suit son nombre d'abonnés y (en milliers) sur 5 ans : (1 ; 10), (2 ; 12), (3 ; 15), (4 ; 17) et (5 ; 21).",
+            stemEn: "A start-up tracks its number of subscribers y (in thousands) over 5 years: (1; 10), (2; 12), (3; 15), (4; 17) and (5; 21).",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez la moyenne x̄ des années.", en: "1° Compute the mean x̄ of the years.", ans: 3, sFr: ["x̄ = (1 + 2 + 3 + 4 + 5)/5 = 15/5.", "x̄ = 3."], sEn: ["x̄ = (1 + 2 + 3 + 4 + 5)/5 = 15/5.", "x̄ = 3."] }),
+              num({ d: 1, points: 1.5, fr: "2° Calculez la moyenne ȳ des abonnés.", en: "2° Compute the mean ȳ of the subscribers.", ans: 15, sFr: ["ȳ = (10 + 12 + 15 + 17 + 21)/5 = 75/5.", "ȳ = 15."], sEn: ["ȳ = (10 + 12 + 15 + 17 + 21)/5 = 75/5.", "ȳ = 15."] }),
+              mcq({ d: 2, points: 2, fr: "3° Le point moyen G du nuage a pour coordonnées :", en: "3° The mean point G of the scatter has coordinates:", c: ["(3 ; 15)", "(15 ; 3)", "(3 ; 3)", "(5 ; 21)"], ok: 0, sFr: ["G a pour coordonnées (x̄ ; ȳ).", "G = (3 ; 15)."], sEn: ["G has coordinates (x̄; ȳ).", "G = (3; 15)."] }),
+            ],
+          },
+          {
+            topic: "MATH.PROBA",
+            titleFr: "Exercice 2 – Probabilités (4 points)",
+            titleEn: "Exercise 2 – Probability (4 marks)",
+            stemFr: "Un sac contient 5 jetons numérotés de 1 à 5. On tire simultanément 2 jetons.",
+            stemEn: "A bag holds 5 tokens numbered 1 to 5. Two tokens are drawn simultaneously.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Combien de tirages de 2 jetons sont possibles ?", en: "1° How many draws of 2 tokens are possible?", ans: 10, sFr: ["C(5 ; 2) = (5·4)/(2·1).", "= 10 tirages."], sEn: ["C(5; 2) = (5·4)/(2·1).", "= 10 draws."] }),
+              num({ d: 2, points: 2.5, fr: "2° Probabilité que la somme des deux numéros soit paire (à 10⁻³ près).", en: "2° Probability that the sum of the two numbers is even (to 10⁻³).", ans: 0.4, tol: 0.001, sFr: ["Somme paire = deux pairs {2 ; 4} (1 cas) ou deux impairs {1 ; 3 ; 5} (C(3 ; 2) = 3 cas), soit 4 cas.", "p = 4/10 = 0,4."], sEn: ["Even sum = two evens {2; 4} (1 case) or two odds {1; 3; 5} (C(3; 2) = 3 cases), so 4 cases.", "p = 4/10 = 0.4."] }),
+            ],
+          },
+          {
+            topic: "MATH.DERIVATION",
+            titleFr: "Exercice 3 – Dérivée et extrema (4 points)",
+            titleEn: "Exercise 3 – Derivative and extrema (4 marks)",
+            stemFr: "Soit f définie sur ℝ par f(x) = x³ − 3x.",
+            stemEn: "Let f be defined on ℝ by f(x) = x³ − 3x.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Résolvez f ′(x) = 0 et donnez la plus grande solution.", en: "1° Solve f ′(x) = 0 and give the larger solution.", ans: 1, sFr: ["f ′(x) = 3x² − 3 = 3(x − 1)(x + 1).", "Les solutions sont −1 et 1 ; la plus grande est 1."], sEn: ["f ′(x) = 3x² − 3 = 3(x − 1)(x + 1).", "The solutions are −1 and 1; the larger is 1."] }),
+              num({ d: 2, points: 2.5, fr: "2° Calculez le minimum local de f (valeur f(1)).", en: "2° Compute the local minimum of f (the value f(1)).", ans: -2, sFr: ["f(1) = 1 − 3.", "f(1) = −2."], sEn: ["f(1) = 1 − 3.", "f(1) = −2."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FM.EXP",
+            titleFr: "Situation – La croissance des abonnés d'un opérateur (7 points)",
+            titleEn: "Situation – Subscriber growth for an operator (7 marks)",
+            stemFr: "Un opérateur de téléphonie estime son nombre d'abonnés (en milliers) à N(t) = 50 e^(0,1t), où t est le nombre de mois écoulés. Le service marketing annonce 100 000 abonnés d'ici 6 mois.",
+            stemEn: "A phone operator estimates its number of subscribers (in thousands) as N(t) = 50 e^(0.1t), where t is the number of months elapsed. Marketing announces 100,000 subscribers within 6 months.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : quel est le nombre d'abonnés au départ (t = 0), en milliers ?", en: "Task 1: what is the initial number of subscribers (t = 0), in thousands?", ans: 50, sFr: ["N(0) = 50 e⁰ = 50 × 1.", "N(0) = 50 milliers, soit 50 000 abonnés."], sEn: ["N(0) = 50 e⁰ = 50 × 1.", "N(0) = 50 thousand, i.e. 50,000 subscribers."] }),
+              num({ d: 3, points: 2, fr: "Tâche 2 : au bout de combien de mois le nombre d'abonnés double-t-il ? (à 0,01 près)", en: "Task 2: after how many months does the number of subscribers double? (to 0.01)", ans: 6.93, tol: 0.01, sFr: ["50 e^(0,1t) = 100 ⇔ e^(0,1t) = 2 ⇔ 0,1t = ln 2.", "t = 10 ln 2 ≈ 6,93 mois."], sEn: ["50 e^(0.1t) = 100 ⇔ e^(0.1t) = 2 ⇔ 0.1t = ln 2.", "t = 10 ln 2 ≈ 6.93 months."] }),
+              essay({ d: 2, fr: "Tâche 3 : l'annonce de 100 000 abonnés en 6 mois est-elle réaliste ? Justifiez par un calcul.", en: "Task 3: is the claim of 100,000 subscribers in 6 months realistic? Justify with a calculation.", rubric: crit(1, 1, 0.5), sFr: ["N(6) = 50 e^(0,6) ≈ 50 × 1,822 ≈ 91,1 milliers, soit environ 91 100 abonnés.", "C'est inférieur à 100 000 : l'objectif n'est pas atteint en 6 mois.", "Il faut environ 6,93 mois (≈ 7 mois) pour doubler : l'annonce est un peu optimiste."], sEn: ["N(6) = 50 e^(0.6) ≈ 50 × 1.822 ≈ 91.1 thousand, i.e. about 91,100 subscribers.", "That is below 100,000: the target is not met in 6 months.", "Doubling takes about 6.93 months (≈ 7 months): the claim is slightly optimistic."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC TI – Mathématiques, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_ti-math-3",
+    exam: "BAC_TI",
+    subject: "MATH",
+    kind: "PAPER",
+    titleFr: "Baccalauréat TI – Mathématiques, sujet type n° 3",
+    titleEn: "Baccalaureate TI – Mathematics, model paper no. 3",
+    durationMin: mockMinutes("BAC_TI", "MATH", 7, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "MATH.INTEGRALES",
+            titleFr: "Exercice 1 – Calcul intégral (5 points)",
+            titleEn: "Exercise 1 – Integration (5 marks)",
+            stemFr: "On calcule trois intégrales définies.",
+            stemEn: "Three definite integrals are computed.",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez ∫₀³ (x + 2) dx.", en: "1° Compute ∫₀³ (x + 2) dx.", ans: 10.5, sFr: ["∫₀³ (x + 2) dx = [x²/2 + 2x]₀³ = 4,5 + 6.", "= 10,5."], sEn: ["∫₀³ (x + 2) dx = [x²/2 + 2x]₀³ = 4.5 + 6.", "= 10.5."] }),
+              num({ d: 2, points: 1.5, fr: "2° Calculez ∫₀¹ eˣ dx (à 0,01 près).", en: "2° Compute ∫₀¹ eˣ dx (to 0.01).", ans: 1.718, tol: 0.01, sFr: ["∫₀¹ eˣ dx = [eˣ]₀¹ = e − 1.", "≈ 1,718."], sEn: ["∫₀¹ eˣ dx = [eˣ]₀¹ = e − 1.", "≈ 1.718."] }),
+              num({ d: 2, points: 1.5, fr: "3° Calculez l'aire sous la courbe y = x² entre x = 0 et x = 3.", en: "3° Compute the area under y = x² between x = 0 and x = 3.", ans: 9, sFr: ["Aire = ∫₀³ x² dx = [x³/3]₀³ = 27/3.", "= 9."], sEn: ["Area = ∫₀³ x² dx = [x³/3]₀³ = 27/3.", "= 9."] }),
+            ],
+          },
+          {
+            topic: "FM.ESPACE_TLE",
+            titleFr: "Exercice 2 – Géométrie dans l'espace (4 points)",
+            titleEn: "Exercise 2 – Geometry in space (4 marks)",
+            stemFr: "Dans un repère orthonormé de l'espace, on donne les points A(1 ; 0 ; 2) et B(3 ; 2 ; 2).",
+            stemEn: "In an orthonormal frame of space, consider the points A(1; 0; 2) and B(3; 2; 2).",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez la distance AB (à 0,01 près).", en: "1° Compute the distance AB (to 0.01).", ans: 2.828, tol: 0.01, sFr: ["AB = √((3−1)² + (2−0)² + (2−2)²) = √(4 + 4 + 0).", "AB = √8 = 2√2 ≈ 2,828."], sEn: ["AB = √((3−1)² + (2−0)² + (2−2)²) = √(4 + 4 + 0).", "AB = √8 = 2√2 ≈ 2.828."] }),
+              num({ d: 2, points: 2, fr: "2° Donnez la cote (coordonnée z) du milieu I de [AB].", en: "2° Give the z-coordinate of the midpoint I of [AB].", ans: 2, sFr: ["z_I = (z_A + z_B)/2 = (2 + 2)/2.", "z_I = 2."], sEn: ["z_I = (z_A + z_B)/2 = (2 + 2)/2.", "z_I = 2."] }),
+            ],
+          },
+          {
+            topic: "MATH.SUITES",
+            titleFr: "Exercice 3 – Suite géométrique (4 points)",
+            titleEn: "Exercise 3 – Geometric sequence (4 marks)",
+            stemFr: "Soit (uₙ) la suite géométrique de premier terme u₀ = 2 et de raison q = 3.",
+            stemEn: "Let (uₙ) be the geometric sequence with first term u₀ = 2 and ratio q = 3.",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez u₄.", en: "1° Compute u₄.", ans: 162, sFr: ["uₙ = u₀ qⁿ = 2 × 3ⁿ.", "u₄ = 2 × 81 = 162."], sEn: ["uₙ = u₀ qⁿ = 2 × 3ⁿ.", "u₄ = 2 × 81 = 162."] }),
+              num({ d: 2, points: 2, fr: "2° Calculez S = u₀ + u₁ + u₂ + u₃ + u₄.", en: "2° Compute S = u₀ + u₁ + u₂ + u₃ + u₄.", ans: 242, sFr: ["S = u₀ (q⁵ − 1)/(q − 1) = 2 × (243 − 1)/2.", "S = 242."], sEn: ["S = u₀ (q⁵ − 1)/(q − 1) = 2 × (243 − 1)/2.", "S = 242."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FM.LN",
+            titleFr: "Situation – Le niveau sonore d'un atelier à Douala (7 points)",
+            titleEn: "Situation – The noise level of a workshop in Douala (7 marks)",
+            stemFr: "Le niveau sonore est L = 10 log(I/I₀) en décibels (dB), avec I₀ = 10⁻¹² W/m². Un atelier de menuiserie de Douala a une intensité sonore I = 10⁻⁴ W/m². Le seuil de risque pour l'oreille est fixé à 85 dB.",
+            stemEn: "The noise level is L = 10 log(I/I₀) in decibels (dB), with I₀ = 10⁻¹² W/m². A carpentry workshop in Douala has sound intensity I = 10⁻⁴ W/m². The ear-risk threshold is set at 85 dB.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : calculez le niveau sonore L de l'atelier, en dB.", en: "Task 1: compute the workshop noise level L, in dB.", ans: 80, sFr: ["L = 10 log(10⁻⁴/10⁻¹²) = 10 log(10⁸).", "L = 10 × 8 = 80 dB."], sEn: ["L = 10 log(10⁻⁴/10⁻¹²) = 10 log(10⁸).", "L = 10 × 8 = 80 dB."] }),
+              num({ d: 3, points: 2, fr: "Tâche 2 : si l'intensité sonore double, de combien augmente L, en dB (à 0,1 près) ?", en: "Task 2: if the sound intensity doubles, by how much does L increase, in dB (to 0.1)?", ans: 3, tol: 0.1, sFr: ["ΔL = 10 log(2I/I) = 10 log 2.", "ΔL ≈ 3,0 dB."], sEn: ["ΔL = 10 log(2I/I) = 10 log 2.", "ΔL ≈ 3.0 dB."] }),
+              essay({ d: 2, fr: "Tâche 3 : l'atelier dépasse-t-il le seuil de risque ? Que se passe-t-il si l'on ajoute une seconde machine identique ? Conseillez le menuisier.", en: "Task 3: does the workshop exceed the risk threshold? What happens if a second identical machine is added? Advise the carpenter.", rubric: crit(1, 1, 0.5), sFr: ["80 dB < 85 dB : l'atelier est sous le seuil, mais proche.", "Une seconde machine identique double l'intensité, donc L ≈ 83 dB, toujours sous 85 dB mais la marge se réduit.", "Conseil : prévoir des protections auditives dès l'ajout de nouvelles machines."], sEn: ["80 dB < 85 dB: the workshop is below the threshold, but close.", "A second identical machine doubles the intensity, so L ≈ 83 dB, still below 85 dB but with a smaller margin.", "Advice: plan for hearing protection as soon as more machines are added."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
 ];
