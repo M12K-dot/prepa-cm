@@ -2135,10 +2135,403 @@ const A_RELIG: PaperSeed[] = [
   }),
 ];
 
+// ─── Accounting (A Level, 3 sujets) ──────────────────────────────────────────────────────────────────────────────
+const A_COMPTA: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-compta-1", exam: "GCE_A", subject: "COMPTA", kind: "PAPER", durationMin: dur("GCE_A", "COMPTA", 9, 0),
+    titleEn: "GCE A Level – Accounting Paper 1, model paper 1", titleFr: "GCE A Level – Comptabilité Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.COMPTA.ADJUSTMENTS", "Year-end adjustments (3 marks)", "Régularisations de fin d'exercice (3 points)", "", "", [
+        m(2, "Rent paid in advance at the year end is treated as a:", "Un loyer payé d'avance à la clôture est traité comme un :", ["prepaid expense (asset)", "liability", "income", "capital"], 0,
+          "A prepayment is a current asset.", "Une charge payée d'avance est un actif circulant."),
+        m(1, "Depreciation of equipment is recorded as a(n):", "L'amortissement du matériel est enregistré comme une :", ["expense", "asset", "income", "liability"], 0,
+          "Depreciation is an expense.", "L'amortissement est une charge."),
+        m(1, "Wages owing but not yet paid at the year end are a(n):", "Des salaires dus mais non encore payés à la clôture sont un :", ["accrued expense (liability)", "asset", "income", "capital"], 0,
+          "An accrual owing is a current liability.", "Une charge à payer est un passif circulant."),
+      ]),
+      B("GA.COMPTA.RATIOS", "Accounting ratios (3 marks)", "Ratios comptables (3 points)", "", "", [
+        m(2, "Current assets 600 000, current liabilities 300 000 FCFA. The current ratio is:", "Actif circulant 600 000, passif circulant 300 000 FCFA. Le ratio de liquidité générale est :", ["2 : 1", "1 : 2", "3 : 1", "1 : 1"], 0,
+          "600 000 / 300 000 = 2, so 2 : 1.", "600 000 / 300 000 = 2, soit 2 : 1."),
+        m(2, "Gross profit 400 000, sales 1 000 000 FCFA. The gross profit margin is:", "Bénéfice brut 400 000, ventes 1 000 000 FCFA. La marge brute est :", ["40 %", "25 %", "250 %", "60 %"], 0,
+          "400 000 / 1 000 000 = 40 %.", "400 000 / 1 000 000 = 40 %."),
+        m(1, "A high current ratio generally shows that a business can:", "Un ratio de liquidité élevé montre généralement que l'entreprise peut :", ["meet short-term debts", "avoid all tax", "stop trading", "ignore creditors"], 0,
+          "Liquidity ratios show ability to pay short-term debts.", "Les ratios de liquidité montrent la capacité à payer les dettes à court terme."),
+      ]),
+      B("GA.COMPTA.COMPANY", "Company accounts (3 marks)", "Comptes de société (3 points)", "", "", [
+        m(2, "The part of company profit paid to shareholders is the:", "La part du bénéfice d'une société versée aux actionnaires est le :", ["dividend", "interest", "wage", "premium"], 0,
+          "Profit paid to shareholders is a dividend.", "Le bénéfice versé aux actionnaires est un dividende."),
+        m(1, "A unit of ownership in a company is a:", "Une unité de propriété dans une société est une :", ["share", "loan", "invoice", "receipt"], 0,
+          "Ownership is divided into shares.", "La propriété est divisée en actions."),
+        m(1, "Profit kept in the company instead of being paid out is called:", "Le bénéfice conservé dans la société au lieu d'être distribué s'appelle :", ["retained earnings", "a dividend", "a dividend tax", "share capital"], 0,
+          "Profit kept back is retained earnings.", "Le bénéfice conservé est le report à nouveau (bénéfices non distribués)."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-compta-2", exam: "GCE_A", subject: "COMPTA", kind: "PAPER", durationMin: dur("GCE_A", "COMPTA", 9, 0),
+    titleEn: "GCE A Level – Accounting Paper 1, model paper 2", titleFr: "GCE A Level – Comptabilité Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.COMPTA.COSTING", "Costing (3 marks)", "Calcul des coûts (3 points)", "", "", [
+        m(2, "Costs that change directly with the level of output are:", "Les coûts qui varient directement avec le niveau de production sont les coûts :", ["variable costs", "fixed costs", "sunk costs", "capital costs"], 0,
+          "Costs rising with output are variable costs.", "Les coûts augmentant avec la production sont variables."),
+        m(2, "Fixed costs 200 000 FCFA, contribution per unit 500 FCFA. Break-even output is:", "Coûts fixes 200 000 FCFA, marge sur coût variable par unité 500 FCFA. Le seuil de rentabilité est :", ["400 units", "100 units", "40 000 units", "250 units"], 0,
+          "Break-even = fixed costs / contribution = 200 000 / 500 = 400.", "Seuil = coûts fixes / marge = 200 000 / 500 = 400."),
+        m(1, "Contribution per unit equals selling price minus:", "La marge sur coût variable par unité est le prix de vente moins :", ["variable cost per unit", "fixed cost", "total cost", "profit"], 0,
+          "Contribution = price − variable cost per unit.", "Marge = prix − coût variable unitaire."),
+      ]),
+      B("GA.COMPTA.BUDGETS", "Budgeting (3 marks)", "Budgets (3 points)", "", "", [
+        m(2, "A budget that forecasts cash receipts and payments is a:", "Un budget qui prévoit les encaissements et décaissements est un budget de :", ["cash budget", "sales budget only", "balance sheet", "trial balance"], 0,
+          "It is a cash budget.", "C'est un budget de trésorerie."),
+        m(1, "The main purpose of a budget is to help a business:", "Le but principal d'un budget est d'aider l'entreprise à :", ["plan and control", "pay more tax", "ignore costs", "stop trading"], 0,
+          "Budgets help planning and control.", "Les budgets servent à planifier et contrôler."),
+        m(1, "A difference between budgeted and actual figures is called a:", "Un écart entre les chiffres budgétés et réels s'appelle une :", ["variance", "dividend", "margin", "premium"], 0,
+          "That difference is a variance.", "Cet écart est une variance (écart budgétaire)."),
+      ]),
+      B("GA.COMPTA.RATIOS", "Interpreting accounts (3 marks)", "Interpréter les comptes (3 points)", "", "", [
+        m(2, "Net profit 150 000, sales 1 000 000 FCFA. The net profit margin is:", "Bénéfice net 150 000, ventes 1 000 000 FCFA. La marge nette est :", ["15 %", "6.7 %", "150 %", "1.5 %"], 0,
+          "150 000 / 1 000 000 = 15 %.", "150 000 / 1 000 000 = 15 %."),
+        m(1, "A business is said to be liquid if it can easily pay its:", "Une entreprise est dite liquide si elle peut facilement payer ses :", ["short-term debts", "owners", "dividends only", "taxes of ten years"], 0,
+          "Liquidity is the ability to meet short-term debts.", "La liquidité est la capacité à honorer les dettes à court terme."),
+        m(1, "The rate of return on the owner's capital is called:", "Le taux de rendement du capital du propriétaire s'appelle le :", ["return on capital employed", "gross margin", "mark-up", "turnover"], 0,
+          "It is the return on capital employed (ROCE).", "C'est la rentabilité des capitaux (ROCE)."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-compta-3", exam: "GCE_A", subject: "COMPTA", kind: "PAPER", durationMin: dur("GCE_A", "COMPTA", 0, 1),
+    titleEn: "GCE A Level – Accounting Paper 2, model paper 3", titleFr: "GCE A Level – Comptabilité Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.COMPTA.COSTING", "Question 1 – Break-even analysis (20 marks)", "Question 1 – Seuil de rentabilité (20 points)",
+        "A small workshop in Douala sells stools at 5 000 FCFA each. Variable cost per stool is 3 000 FCFA and fixed costs are 400 000 FCFA per month.", "Un petit atelier de Douala vend des tabourets à 5 000 FCFA l'unité. Le coût variable par tabouret est de 3 000 FCFA et les coûts fixes sont de 400 000 FCFA par mois.", [
+        n(3, 2, "(a) Find the contribution per stool, in FCFA.", "(a) Calcule la marge sur coût variable par tabouret, en FCFA.", 2000,
+          ["Contribution = 5 000 − 3 000 = 2 000 FCFA."], ["Marge = 5 000 − 3 000 = 2 000 FCFA."]),
+        n(3, 2, "(b) Find the break-even quantity of stools per month.", "(b) Calcule la quantité de tabourets au seuil de rentabilité par mois.", 200,
+          ["Break-even = fixed costs / contribution = 400 000 / 2 000.", "= 200 stools."], ["Seuil = coûts fixes / marge = 400 000 / 2 000.", "= 200 tabourets."]),
+        n(3, 2, "(c) Find the monthly profit if 300 stools are sold, in FCFA.", "(c) Calcule le bénéfice mensuel si 300 tabourets sont vendus, en FCFA.", 200000,
+          ["Profit = (300 × 2 000) − 400 000 = 600 000 − 400 000.", "= 200 000 FCFA."], ["Bénéfice = (300 × 2 000) − 400 000 = 600 000 − 400 000.", "= 200 000 FCFA."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Film / Media Arts (A Level, 3 sujets) ───────────────────────────────────────────────────────────────────────
+const A_ART: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-art-1", exam: "GCE_A", subject: "ART", kind: "PAPER", durationMin: dur("GCE_A", "ART", 9, 0),
+    titleEn: "GCE A Level – Film Studies Paper 1, model paper 1", titleFr: "GCE A Level – Études cinématographiques Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.ART.FILM_LANGUAGE", "Film language (3 marks)", "Langage filmique (3 points)", "", "", [
+        m(2, "A shot that shows a person's face filling most of the frame is a:", "Un plan qui montre le visage d'une personne occupant la plus grande partie du cadre est un :", ["close-up", "long shot", "establishing shot", "aerial shot"], 0,
+          "A face filling the frame is a close-up.", "Un visage remplissant le cadre est un gros plan."),
+        m(1, "The joining together of shots to make a sequence is called:", "L'assemblage de plans pour former une séquence s'appelle le :", ["editing (montage)", "lighting", "casting", "scoring"], 0,
+          "Joining shots is editing or montage.", "Assembler des plans est le montage."),
+        m(1, "A shot showing a wide view to set the scene is an:", "Un plan montrant une vue large pour situer la scène est un plan :", ["establishing shot", "close-up", "insert", "reaction shot"], 0,
+          "A wide scene-setting shot is an establishing shot.", "Un plan large qui situe la scène est un plan d'ensemble (establishing)."),
+      ]),
+      B("GA.ART.FILM_HISTORY", "Film history (3 marks)", "Histoire du cinéma (3 points)", "", "", [
+        m(2, "Early cinema films had no recorded dialogue and are called:", "Les premiers films de cinéma n'avaient pas de dialogue enregistré et sont appelés films :", ["silent films", "talkies", "documentaries", "trailers"], 0,
+          "Films without recorded sound are silent films.", "Les films sans son enregistré sont des films muets."),
+        m(1, "A film that records real events and real people is a:", "Un film qui enregistre des événements et des personnes réels est un :", ["documentary", "cartoon", "musical", "thriller"], 0,
+          "A film of real events is a documentary.", "Un film d'événements réels est un documentaire."),
+        m(1, "The African film industry based in Nigeria is popularly called:", "L'industrie cinématographique africaine basée au Nigeria est populairement appelée :", ["Nollywood", "Hollywood", "Bollywood", "Dollywood"], 0,
+          "Nigeria's film industry is Nollywood.", "L'industrie nigériane est Nollywood."),
+      ]),
+      B("GA.ART.PRODUCTION", "Production roles (3 marks)", "Métiers de la production (3 points)", "", "", [
+        m(2, "The person who directs the actors and controls the artistic vision is the:", "La personne qui dirige les acteurs et maîtrise la vision artistique est le :", ["director", "editor", "composer", "caterer"], 0,
+          "The director leads the artistic vision.", "Le réalisateur mène la vision artistique."),
+        m(1, "The written text containing dialogue and action for a film is the:", "Le texte écrit contenant les dialogues et l'action d'un film est le :", ["script (screenplay)", "poster", "trailer", "credit"], 0,
+          "The script (screenplay) holds dialogue and action.", "Le scénario contient dialogues et action."),
+        m(1, "The person who operates the camera is the:", "La personne qui manœuvre la caméra est le :", ["camera operator", "editor", "composer", "usher"], 0,
+          "The camera operator runs the camera.", "Le cadreur manœuvre la caméra."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-art-2", exam: "GCE_A", subject: "ART", kind: "PAPER", durationMin: dur("GCE_A", "ART", 9, 0),
+    titleEn: "GCE A Level – Film Studies Paper 1, model paper 2", titleFr: "GCE A Level – Études cinématographiques Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.ART.FILM_LANGUAGE", "Sound and camera (3 marks)", "Son et caméra (3 points)", "", "", [
+        m(2, "Music specially composed for a film is called the:", "La musique composée spécialement pour un film s'appelle la :", ["film score", "trailer", "subtitle", "credit"], 0,
+          "Specially composed film music is the score.", "La musique composée pour un film est la bande originale (score)."),
+        m(1, "Moving the camera smoothly from side to side is called a:", "Déplacer la caméra doucement de gauche à droite s'appelle un :", ["pan", "zoom", "cut", "fade"], 0,
+          "A horizontal sweep is a pan.", "Un balayage horizontal est un panoramique (pan)."),
+        m(1, "A gradual darkening of the image to black is a:", "Un assombrissement progressif de l'image vers le noir est un :", ["fade-out", "jump cut", "close-up", "pan"], 0,
+          "Darkening to black is a fade-out.", "L'assombrissement vers le noir est un fondu au noir."),
+      ]),
+      B("GA.ART.FILM_HISTORY", "Genres (3 marks)", "Genres (3 points)", "", "", [
+        m(2, "A film whose main aim is to make the audience laugh is a:", "Un film dont le but principal est de faire rire le public est une :", ["comedy", "tragedy", "documentary", "news report"], 0,
+          "A film made to amuse is a comedy.", "Un film fait pour amuser est une comédie."),
+        m(1, "A film built on suspense and danger is a:", "Un film fondé sur le suspense et le danger est un :", ["thriller", "comedy", "musical", "documentary"], 0,
+          "A suspenseful film is a thriller.", "Un film à suspense est un thriller."),
+        m(1, "A film that tells a story with imagined characters is a:", "Un film qui raconte une histoire avec des personnages imaginés est un film de :", ["fiction", "news", "advert", "tutorial"], 0,
+          "An invented story is fiction.", "Une histoire inventée est une fiction."),
+      ]),
+      B("GA.ART.PRODUCTION", "Stages of production (3 marks)", "Étapes de production (3 points)", "", "", [
+        m(2, "Planning, writing and casting before filming begins is the ___ stage:", "La planification, l'écriture et le casting avant le tournage constituent l'étape de :", ["pre-production", "production", "post-production", "distribution"], 0,
+          "Planning before filming is pre-production.", "La préparation avant le tournage est la préproduction."),
+        m(1, "Editing, adding music and effects after filming is:", "Le montage, l'ajout de musique et d'effets après le tournage est la :", ["post-production", "pre-production", "casting", "premiere"], 0,
+          "Work after filming is post-production.", "Le travail après le tournage est la postproduction."),
+        m(1, "A sequence of drawn images planning each shot is a:", "Une suite d'images dessinées planifiant chaque plan est un :", ["storyboard", "poster", "ticket", "credit"], 0,
+          "Planned drawn shots form a storyboard.", "Des plans dessinés à l'avance forment un storyboard."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-art-3", exam: "GCE_A", subject: "ART", kind: "PAPER", durationMin: dur("GCE_A", "ART", 0, 2),
+    titleEn: "GCE A Level – Film Studies Paper 2, model paper 3", titleFr: "GCE A Level – Études cinématographiques Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.ART.FILM_LANGUAGE", "Essay – telling a story with images (25 marks)", "Dissertation – raconter une histoire par l'image (25 points)", "", "", [
+        es(3, "Explain how a director can use camera shots, editing and sound to create tension in a scene. Illustrate with examples from films you have seen, including Cameroonian or African films where possible.", "Explique comment un réalisateur peut utiliser les plans, le montage et le son pour créer de la tension dans une scène. Illustre avec des exemples de films vus, y compris des films camerounais ou africains si possible.", ess(14, 6, 5),
+          ["Discuss specific techniques: close-ups, fast cutting, music and silence.", "Give concrete film examples and explain their effect on the viewer."],
+          ["Traite des techniques précises : gros plans, montage rapide, musique et silence.", "Donne des exemples de films concrets et explique leur effet sur le spectateur."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Computer Science (A Level, 3 sujets) ────────────────────────────────────────────────────────────────────────
+const A_INFO: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-info-1", exam: "GCE_A", subject: "INFO", kind: "PAPER", durationMin: dur("GCE_A", "INFO", 9, 0),
+    titleEn: "GCE A Level – Computer Science Paper 1, model paper 1", titleFr: "GCE A Level – Informatique Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.INFO.DATA_STRUCT", "Data structures (3 marks)", "Structures de données (3 points)", "", "", [
+        m(2, "A data structure where the last item added is the first removed is a:", "Une structure de données où le dernier élément ajouté est le premier retiré est une :", ["stack", "queue", "array", "tree"], 0,
+          "Last-in-first-out is a stack.", "Dernier entré, premier sorti : une pile (stack)."),
+        m(1, "A data structure where the first item added is the first removed is a:", "Une structure où le premier élément ajouté est le premier retiré est une :", ["queue", "stack", "tree", "graph"], 0,
+          "First-in-first-out is a queue.", "Premier entré, premier sorti : une file (queue)."),
+        m(1, "A fixed-size, ordered collection of items of the same type is an:", "Une collection ordonnée de taille fixe d'éléments de même type est un :", ["array", "object", "pointer", "function"], 0,
+          "A fixed ordered collection is an array.", "Une collection ordonnée de taille fixe est un tableau (array)."),
+      ]),
+      B("GA.INFO.PROGRAMMING", "Programming (3 marks)", "Programmation (3 points)", "", "", [
+        m(2, "A named store whose value can change during a program is a:", "Un espace nommé dont la valeur peut changer durant un programme est une :", ["variable", "constant", "keyword", "comment"], 0,
+          "A changeable named store is a variable.", "Un espace nommé modifiable est une variable."),
+        m(1, "A block of code that can be called by name to perform a task is a:", "Un bloc de code que l'on appelle par son nom pour accomplir une tâche est une :", ["function", "loop", "variable", "file"], 0,
+          "A reusable named block is a function.", "Un bloc nommé réutilisable est une fonction."),
+        m(2, "In most languages, 'x == 5' usually tests whether x is:", "Dans la plupart des langages, « x == 5 » teste généralement si x est :", ["equal to 5", "set to 5", "greater than 5", "a string"], 0,
+          "'==' compares for equality.", "« == » teste l'égalité."),
+      ]),
+      B("GA.INFO.DATABASES", "Databases (3 marks)", "Bases de données (3 points)", "", "", [
+        m(2, "In a relational database, a field that uniquely identifies each record is the:", "Dans une base relationnelle, un champ qui identifie de façon unique chaque enregistrement est la :", ["primary key", "foreign key", "index only", "query"], 0,
+          "The unique identifier is the primary key.", "L'identifiant unique est la clé primaire."),
+        m(1, "The language used to query a relational database is:", "Le langage utilisé pour interroger une base relationnelle est le :", ["SQL", "HTML", "CSS", "HTTP"], 0,
+          "Relational databases are queried with SQL.", "Les bases relationnelles s'interrogent en SQL."),
+        m(1, "A field in one table that links to the primary key of another is a:", "Un champ d'une table qui renvoie à la clé primaire d'une autre est une :", ["foreign key", "primary key", "record", "report"], 0,
+          "The linking field is a foreign key.", "Le champ de liaison est une clé étrangère."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-info-2", exam: "GCE_A", subject: "INFO", kind: "PAPER", durationMin: dur("GCE_A", "INFO", 9, 0),
+    titleEn: "GCE A Level – Computer Science Paper 1, model paper 2", titleFr: "GCE A Level – Informatique Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.INFO.ICT_NETWORKS", "Networks (3 marks)", "Réseaux (3 points)", "", "", [
+        m(2, "A network covering a small area such as one school building is a:", "Un réseau couvrant une petite zone comme un bâtiment scolaire est un :", ["LAN", "WAN", "VPN only", "URL"], 0,
+          "A local network is a LAN.", "Un réseau local est un LAN."),
+        m(1, "The global network of interconnected networks is the:", "Le réseau mondial de réseaux interconnectés est l' :", ["Internet", "LAN", "CPU", "RAM"], 0,
+          "The worldwide network is the Internet.", "Le réseau mondial est Internet."),
+        m(1, "A unique address identifying a device on a network is an:", "Une adresse unique identifiant un appareil sur un réseau est une adresse :", ["IP address", "email only", "URL only", "ASCII code"], 0,
+          "Devices are identified by IP addresses.", "Les appareils sont identifiés par une adresse IP."),
+      ]),
+      B("GA.INFO.ICT_SECURITY", "Security (3 marks)", "Sécurité (3 points)", "", "", [
+        m(2, "Converting data into a coded form so others cannot read it is called:", "Transformer des données en code pour que d'autres ne puissent les lire s'appelle le :", ["encryption", "compression", "formatting", "printing"], 0,
+          "Coding data so it cannot be read is encryption.", "Coder des données pour les rendre illisibles est le chiffrement."),
+        m(1, "A program or hardware that filters network traffic for safety is a:", "Un programme ou matériel qui filtre le trafic réseau pour la sécurité est un :", ["firewall", "browser", "compiler", "driver"], 0,
+          "A traffic filter for safety is a firewall.", "Un filtre de trafic de sécurité est un pare-feu."),
+        m(1, "A fake message that tricks a user into giving passwords is called:", "Un faux message qui pousse un utilisateur à donner ses mots de passe s'appelle le :", ["phishing", "formatting", "backup", "caching"], 0,
+          "Tricking users for passwords is phishing.", "Tromper les utilisateurs pour obtenir des mots de passe est l'hameçonnage."),
+      ]),
+      B("GA.INFO.OS_SCHEDULING", "Operating systems (3 marks)", "Systèmes d'exploitation (3 points)", "", "", [
+        m(2, "Deciding which process uses the CPU next is the job of the:", "Décider quel processus utilise le CPU ensuite est le rôle de l' :", ["scheduler", "compiler", "browser", "printer driver"], 0,
+          "The scheduler allocates CPU time.", "L'ordonnanceur attribue le temps CPU."),
+        m(1, "Running several programs seemingly at once is called:", "Exécuter plusieurs programmes apparemment en même temps s'appelle le :", ["multitasking", "compiling", "formatting", "archiving"], 0,
+          "Apparent simultaneous running is multitasking.", "L'exécution apparemment simultanée est le multitâche."),
+        m(1, "Using part of the hard disk as if it were extra RAM is called:", "Utiliser une partie du disque dur comme de la RAM supplémentaire s'appelle la mémoire :", ["virtual memory", "cache only", "ROM", "register"], 0,
+          "Disk used as extra RAM is virtual memory.", "Le disque utilisé comme RAM est la mémoire virtuelle."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-info-3", exam: "GCE_A", subject: "INFO", kind: "PAPER", durationMin: dur("GCE_A", "INFO", 0, 2),
+    titleEn: "GCE A Level – Computer Science Paper 2, model paper 3", titleFr: "GCE A Level – Informatique Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.INFO.DATABASES", "Question 1 – A school database (20 marks)", "Question 1 – Une base de données scolaire (20 points)",
+        "A school stores student data in a table STUDENT(student_id, name, class, date_of_birth).", "Une école stocke les données des élèves dans une table STUDENT(student_id, name, class, date_of_birth).", [
+        mc(2, 1, "(a) Which field is the most suitable primary key?", "(a) Quel champ est la clé primaire la plus appropriée ?", [w("student_id", "student_id"), w("name", "name"), w("class", "class"), w("date_of_birth", "date_of_birth")], 0,
+          ["student_id is unique for each student; names can repeat."], ["student_id est unique pour chaque élève ; les noms peuvent se répéter."]),
+        es(2, "(b) Write, in words or SQL, how to list the names of all students in class 'Lower Sixth'.", "(b) Explique, en mots ou en SQL, comment lister les noms de tous les élèves de la classe « Lower Sixth ».", sci(4, 2, 2),
+          ["SELECT name FROM STUDENT WHERE class = 'Lower Sixth';"],
+          ["SELECT name FROM STUDENT WHERE class = 'Lower Sixth' ;"]),
+        es(2, "(c) Explain two advantages of storing this data in a database rather than on paper.", "(c) Explique deux avantages de stocker ces données dans une base plutôt que sur papier.", sci(4, 2, 2),
+          ["For example fast searching, easy updating, less duplication, backups."],
+          ["Par exemple recherche rapide, mise à jour facile, moins de doublons, sauvegardes."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Geology (A Level, 3 sujets) ─────────────────────────────────────────────────────────────────────────────────
+const A_GEOL: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-geol-1", exam: "GCE_A", subject: "GEOL", kind: "PAPER", durationMin: dur("GCE_A", "GEOL", 9, 0),
+    titleEn: "GCE A Level – Geology Paper 1, model paper 1", titleFr: "GCE A Level – Géologie Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.GEOL.EARTH_STRUCTURE", "Earth structure (3 marks)", "Structure de la Terre (3 points)", "", "", [
+        m(2, "The theory that the Earth's surface is made of moving plates is called:", "La théorie selon laquelle la surface de la Terre est faite de plaques mobiles s'appelle la tectonique des :", ["plate tectonics", "erosion", "sedimentation", "metamorphism"], 0,
+          "Moving surface plates: plate tectonics.", "Des plaques de surface mobiles : la tectonique des plaques."),
+        m(1, "The Earth's innermost layer, thought to be very hot and dense, is the:", "La couche la plus interne de la Terre, supposée très chaude et dense, est le :", ["core", "crust", "soil", "atmosphere"], 0,
+          "The innermost layer is the core.", "La couche la plus interne est le noyau."),
+        m(1, "Most earthquakes and volcanoes occur near:", "La plupart des séismes et volcans se produisent près des :", ["plate boundaries", "deserts", "lakes", "forests"], 0,
+          "They cluster at plate boundaries.", "Ils se concentrent aux limites de plaques."),
+      ]),
+      B("GA.GEOL.MINERALS_ROCKS", "Minerals and rocks (3 marks)", "Minéraux et roches (3 points)", "", "", [
+        m(2, "A coarse-grained igneous rock that cooled slowly underground is:", "Une roche magmatique à gros grains, refroidie lentement en profondeur, est le :", ["granite", "basalt", "limestone", "shale"], 0,
+          "Slow deep cooling gives coarse granite.", "Un refroidissement lent en profondeur donne le granite à gros grains."),
+        m(1, "The scale used to compare the hardness of minerals is the ___ scale:", "L'échelle utilisée pour comparer la dureté des minéraux est l'échelle de :", ["Mohs", "Richter", "Celsius", "pH"], 0,
+          "Hardness is compared on Mohs' scale.", "La dureté se compare sur l'échelle de Mohs."),
+        m(1, "Marble is formed from the metamorphism of:", "Le marbre se forme par métamorphisme du :", ["limestone", "granite", "sandstone", "coal"], 0,
+          "Metamorphosed limestone gives marble.", "Le calcaire métamorphisé donne le marbre."),
+      ]),
+      B("GA.GEOL.DATING_FOSSILS", "Dating and fossils (3 marks)", "Datation et fossiles (3 points)", "", "", [
+        m(2, "The preserved remains or traces of past life in rock are called:", "Les restes ou traces d'une vie passée conservés dans la roche sont des :", ["fossils", "crystals", "veins", "pores"], 0,
+          "Preserved remains of life are fossils.", "Les restes conservés d'êtres vivants sont des fossiles."),
+        m(1, "In undisturbed layers, the oldest rocks are usually at the:", "Dans des couches non perturbées, les roches les plus anciennes sont généralement :", ["bottom", "top", "middle only", "surface"], 0,
+          "By superposition, oldest layers lie at the bottom.", "Par superposition, les couches les plus anciennes sont en bas."),
+        m(1, "Fossils that help identify the age of a rock layer are called:", "Les fossiles qui aident à déterminer l'âge d'une couche s'appellent fossiles :", ["index fossils", "crystals", "minerals", "sediments"], 0,
+          "Age-marker fossils are index fossils.", "Les fossiles repères d'âge sont des fossiles stratigraphiques."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-geol-2", exam: "GCE_A", subject: "GEOL", kind: "PAPER", durationMin: dur("GCE_A", "GEOL", 9, 0),
+    titleEn: "GCE A Level – Geology Paper 1, model paper 2", titleFr: "GCE A Level – Géologie Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.GEOL.STRUCTURES", "Geological structures (3 marks)", "Structures géologiques (3 points)", "", "", [
+        m(2, "An upward arch in folded rock layers is an:", "Une voûte vers le haut dans des couches plissées est un :", ["anticline", "syncline", "fault", "vein"], 0,
+          "An up-fold is an anticline.", "Un pli vers le haut est un anticlinal."),
+        m(1, "A downward trough in folded rock layers is a:", "Un creux vers le bas dans des couches plissées est un :", ["syncline", "anticline", "dyke", "sill"], 0,
+          "A down-fold is a syncline.", "Un pli vers le bas est un synclinal."),
+        m(1, "A fracture where one block has slipped down relative to another is a:", "Une cassure où un bloc a glissé vers le bas par rapport à un autre est une :", ["fault", "fold", "fossil", "crystal"], 0,
+          "A slip fracture is a fault.", "Une cassure avec glissement est une faille."),
+      ]),
+      B("GA.GEOL.MINERALS_ROCKS", "Rock types (3 marks)", "Types de roches (3 points)", "", "", [
+        m(2, "A fine-grained volcanic rock that cooled quickly at the surface is:", "Une roche volcanique à grains fins refroidie vite en surface est le :", ["basalt", "granite", "marble", "slate"], 0,
+          "Fast surface cooling gives fine-grained basalt.", "Un refroidissement rapide en surface donne le basalte à grains fins."),
+        m(1, "Coal is an example of a rock formed from:", "Le charbon est un exemple de roche formée à partir de :", ["plant remains", "cooled magma", "sea salt", "metal ore"], 0,
+          "Coal forms from compressed plant remains.", "Le charbon se forme de restes végétaux comprimés."),
+        m(1, "Sandstone is classified as a ___ rock:", "Le grès est classé comme une roche :", ["sedimentary", "igneous", "metamorphic", "volcanic"], 0,
+          "Cemented sand grains form sedimentary sandstone.", "Des grains de sable cimentés forment le grès sédimentaire."),
+      ]),
+      B("GA.GEOL.EARTH_STRUCTURE", "Earth processes (3 marks)", "Processus terrestres (3 points)", "", "", [
+        m(2, "Molten rock below the Earth's surface is called:", "La roche fondue sous la surface de la Terre s'appelle le :", ["magma", "lava", "sediment", "humus"], 0,
+          "Underground molten rock is magma.", "La roche fondue sous terre est le magma."),
+        m(1, "Molten rock that reaches the surface is called:", "La roche fondue qui atteint la surface s'appelle la :", ["lava", "magma", "ash only", "clay"], 0,
+          "Molten rock at the surface is lava.", "La roche fondue en surface est la lave."),
+        m(1, "The slow movement of plates is driven by heat in the Earth's:", "Le lent mouvement des plaques est entraîné par la chaleur du ___ terrestre :", ["mantle", "atmosphere", "crust only", "ocean"], 0,
+          "Heat-driven currents in the mantle move the plates.", "Des courants de chaleur dans le manteau déplacent les plaques."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-geol-3", exam: "GCE_A", subject: "GEOL", kind: "PAPER", durationMin: dur("GCE_A", "GEOL", 0, 2),
+    titleEn: "GCE A Level – Geology Paper 2, model paper 3", titleFr: "GCE A Level – Géologie Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.GEOL.EARTH_STRUCTURE", "Question 1 – Plate tectonics (20 marks)", "Question 1 – Tectonique des plaques (20 points)",
+        "Cameroon lies along the Cameroon Volcanic Line, a chain of volcanoes including Mount Cameroon.", "Le Cameroun se situe le long de la ligne volcanique du Cameroun, une chaîne de volcans dont le mont Cameroun.", [
+        es(2, "(a) Explain, using plate tectonics, how volcanoes such as Mount Cameroon are formed.", "(a) Explique, à l'aide de la tectonique des plaques, comment des volcans comme le mont Cameroun se forment.", sci(7, 3, 2),
+          ["Magma rises from the mantle through weaknesses in the crust and erupts as lava."],
+          ["Le magma remonte du manteau par des zones de faiblesse de la croûte et s'épanche en lave."]),
+        es(2, "(b) Describe two hazards and two benefits that volcanic activity brings to nearby communities.", "(b) Décris deux dangers et deux bénéfices que l'activité volcanique apporte aux communautés voisines.", sci(4, 2, 2),
+          ["Hazards: eruptions, gas, lava. Benefits: fertile soils, tourism, geothermal potential."],
+          ["Dangers : éruptions, gaz, lave. Bénéfices : sols fertiles, tourisme, potentiel géothermique."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Food and Nutrition (A Level, 3 sujets) ──────────────────────────────────────────────────────────────────────
+const A_NUTR: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-nutr-1", exam: "GCE_A", subject: "NUTR", kind: "PAPER", durationMin: dur("GCE_A", "NUTR", 9, 0),
+    titleEn: "GCE A Level – Food and Nutrition Paper 1, model paper 1", titleFr: "GCE A Level – Alimentation et nutrition Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.NUTR.NUTRIENTS", "Nutrients in depth (3 marks)", "Les nutriments en détail (3 points)", "", "", [
+        m(2, "The building blocks that make up proteins are:", "Les éléments de base qui composent les protéines sont les :", ["amino acids", "fatty acids", "simple sugars", "minerals"], 0,
+          "Proteins are made of amino acids.", "Les protéines sont faites d'acides aminés."),
+        m(1, "Vitamins A, D, E and K are described as:", "Les vitamines A, D, E et K sont dites :", ["fat-soluble", "water-soluble", "minerals", "proteins"], 0,
+          "A, D, E, K are fat-soluble vitamins.", "A, D, E, K sont des vitamines liposolubles."),
+        m(1, "The main role of dietary fibre is to:", "Le rôle principal des fibres alimentaires est de :", ["aid digestion and bowel movement", "give most energy", "build muscle", "add vitamins"], 0,
+          "Fibre aids digestion and prevents constipation.", "Les fibres facilitent la digestion et évitent la constipation."),
+      ]),
+      B("GA.NUTR.PROCESSING", "Food processing (3 marks)", "Transformation des aliments (3 points)", "", "", [
+        m(2, "Heating milk briefly to kill harmful bacteria is called:", "Chauffer brièvement le lait pour tuer les bactéries nuisibles s'appelle la :", ["pasteurisation", "fermentation", "freezing", "drying"], 0,
+          "Brief heating to kill bacteria is pasteurisation.", "Un chauffage bref pour tuer les bactéries est la pasteurisation."),
+        m(1, "Drying foods such as fish or cassava preserves them by removing:", "Sécher des aliments comme le poisson ou le manioc les conserve en retirant :", ["water", "protein", "vitamins", "fat"], 0,
+          "Drying removes water, slowing spoilage.", "Le séchage retire l'eau, ralentissant l'altération."),
+        m(1, "Turning milk into yoghurt uses the process of:", "Transformer le lait en yaourt utilise le procédé de :", ["fermentation", "pasteurisation", "freezing", "frying"], 0,
+          "Yoghurt is made by fermentation.", "Le yaourt est fabriqué par fermentation."),
+      ]),
+      B("GA.NUTR.MALNUTRITION", "Diet-related disorders (3 marks)", "Troubles liés à l'alimentation (3 points)", "", "", [
+        m(2, "A condition of too much body fat raising health risks is:", "Un état d'excès de graisse corporelle augmentant les risques de santé est l' :", ["obesity", "scurvy", "goitre", "rickets"], 0,
+          "Excess body fat is obesity.", "Un excès de graisse corporelle est l'obésité."),
+        m(1, "A disease linked to chronically high blood sugar is:", "Une maladie liée à une glycémie chroniquement élevée est le :", ["diabetes", "scurvy", "goitre", "kwashiorkor"], 0,
+          "High blood sugar over time is diabetes.", "Une glycémie élevée dans la durée est le diabète."),
+        m(1, "A diet high in salt is linked to raised:", "Un régime riche en sel est lié à une hausse de la :", ["blood pressure", "eyesight", "height", "hearing"], 0,
+          "Excess salt raises blood pressure.", "L'excès de sel élève la tension artérielle."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-nutr-2", exam: "GCE_A", subject: "NUTR", kind: "PAPER", durationMin: dur("GCE_A", "NUTR", 9, 0),
+    titleEn: "GCE A Level – Food and Nutrition Paper 1, model paper 2", titleFr: "GCE A Level – Alimentation et nutrition Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.NUTR.NUTRIENTS", "Energy and balance (3 marks)", "Énergie et équilibre (3 points)", "", "", [
+        m(2, "Food energy is commonly measured in:", "L'énergie des aliments se mesure couramment en :", ["kilocalories (or kilojoules)", "litres", "grams only", "metres"], 0,
+          "Food energy is measured in kcal or kJ.", "L'énergie alimentaire se mesure en kcal ou kJ."),
+        m(1, "A person doing heavy manual work needs, compared with an office worker, ___ energy:", "Une personne faisant un travail physique lourd a besoin, par rapport à un employé de bureau, de ___ d'énergie :", ["more", "less", "the same", "no"], 0,
+          "Harder physical work needs more energy.", "Un travail physique plus dur demande plus d'énergie."),
+        m(1, "The gram-for-gram most energy-dense nutrient is:", "Le nutriment le plus dense en énergie, à masse égale, est :", ["fat", "protein", "carbohydrate", "fibre"], 0,
+          "Fat provides the most energy per gram.", "Le gras fournit le plus d'énergie par gramme."),
+      ]),
+      B("GA.NUTR.PROCESSING", "Preservation and hygiene (3 marks)", "Conservation et hygiène (3 points)", "", "", [
+        m(2, "Keeping food very cold to slow bacterial growth is:", "Garder les aliments très froids pour ralentir la croissance bactérienne est la :", ["refrigeration", "frying", "boiling", "grilling"], 0,
+          "Cold storage slows bacteria: refrigeration.", "Le stockage au froid ralentit les bactéries : réfrigération."),
+        m(1, "Canning preserves food mainly by heating it and sealing out:", "La mise en conserve conserve surtout en chauffant l'aliment et en l'isolant de :", ["air and microbes", "vitamins", "minerals", "colour"], 0,
+          "Canning heats and seals out air and microbes.", "La conserve chauffe et isole de l'air et des microbes."),
+        m(1, "Adding salt or sugar in large amounts helps preserve food by:", "Ajouter beaucoup de sel ou de sucre aide à conserver en :", ["drawing water from microbes", "adding vitamins", "adding colour", "cooling it"], 0,
+          "High salt or sugar draws water from microbes, stopping growth.", "Le sel ou sucre élevé retire l'eau des microbes et stoppe leur croissance."),
+      ]),
+      B("GA.NUTR.MALNUTRITION", "Nutrition through life (3 marks)", "Nutrition tout au long de la vie (3 points)", "", "", [
+        m(2, "Growing children especially need enough protein and ___ for strong bones:", "Les enfants en croissance ont surtout besoin d'assez de protéines et de ___ pour des os solides :", ["calcium", "salt", "sugar", "caffeine"], 0,
+          "Calcium builds strong bones.", "Le calcium bâtit des os solides."),
+        m(1, "Breast milk is recommended for babies because it provides nutrients and:", "Le lait maternel est recommandé pour les bébés car il fournit des nutriments et :", ["protection against infection", "caffeine", "added sugar", "salt"], 0,
+          "Breast milk also gives immune protection.", "Le lait maternel apporte aussi une protection immunitaire."),
+        m(1, "Older people often need diets that are lower in energy but still rich in:", "Les personnes âgées ont souvent besoin de régimes moins énergétiques mais toujours riches en :", ["vitamins and minerals", "sugar only", "fat only", "salt"], 0,
+          "They need nutrient-rich but lower-energy diets.", "Il leur faut des régimes riches en nutriments mais moins énergétiques."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-nutr-3", exam: "GCE_A", subject: "NUTR", kind: "PAPER", durationMin: dur("GCE_A", "NUTR", 0, 2),
+    titleEn: "GCE A Level – Food and Nutrition Paper 2, model paper 3", titleFr: "GCE A Level – Alimentation et nutrition Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.NUTR.PROCESSING", "Question 1 – Preserving local foods (20 marks)", "Question 1 – Conserver les aliments locaux (20 points)",
+        "In many parts of Cameroon, farmers harvest more fish, maize or fruit than can be eaten before it spoils.", "Dans de nombreuses régions du Cameroun, les producteurs récoltent plus de poisson, de maïs ou de fruits qu'on ne peut en consommer avant qu'ils ne s'abîment.", [
+        es(2, "(a) Describe three methods of preserving local foods and explain how each slows spoilage.", "(a) Décris trois méthodes de conservation des aliments locaux et explique comment chacune ralentit l'altération.", sci(7, 3, 2),
+          ["For example drying (removes water), smoking, salting, refrigeration; link each to slowing microbes."],
+          ["Par exemple séchage (retire l'eau), fumage, salage, réfrigération ; relie chacune au ralentissement des microbes."]),
+        es(2, "(b) Explain two benefits that good food preservation brings to a farming family's nutrition and income.", "(b) Explique deux avantages qu'une bonne conservation apporte à la nutrition et au revenu d'une famille paysanne.", sci(4, 2, 2),
+          ["For example food available in the lean season, and surplus sold for income."],
+          ["Par exemple des aliments disponibles en période de soudure, et un surplus vendu pour le revenu."]),
+      ]),
+    ])],
+  }),
+];
+
 export const PAPERS_GCE_EXTRA: PaperSeed[] = [
   ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO, ...O_GEO, ...O_HIST,
   ...O_LIT, ...O_FR, ...O_COMM, ...O_COMPTA, ...O_ECM, ...O_RELIG, ...O_LOGIC, ...O_INFO,
   ...O_GEOL, ...O_NUTR,
   ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO, ...A_ANG, ...A_LIT,
-  ...A_FR, ...A_ECO, ...A_GEO, ...A_RELIG,
+  ...A_FR, ...A_ECO, ...A_GEO, ...A_RELIG, ...A_COMPTA, ...A_ART, ...A_INFO, ...A_GEOL, ...A_NUTR,
 ];
