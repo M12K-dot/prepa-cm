@@ -1525,8 +1525,319 @@ const O_INFO: PaperSeed[] = [
   }),
 ];
 
+// ─── Geology (O Level, 3 sujets) ─────────────────────────────────────────────────────────────────────────────────
+const O_GEOL: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-geol-1", exam: "GCE_O", subject: "GEOL", kind: "PAPER", durationMin: dur("GCE_O", "GEOL", 9, 0),
+    titleEn: "GCE O Level – Geology Paper 1, model paper 1", titleFr: "GCE O Level – Géologie Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.GEOL.EARTH", "The Earth (3 marks)", "La Terre (3 points)", "", "", [
+        m(1, "The outermost solid layer of the Earth is the:", "La couche solide la plus externe de la Terre est la :", ["crust", "mantle", "outer core", "inner core"], 0,
+          "The crust is the outer solid layer.", "La croûte est la couche solide externe."),
+        m(2, "The layer beneath the crust, made of hot semi-solid rock, is the:", "La couche sous la croûte, faite de roche chaude semi-solide, est le :", ["mantle", "core", "atmosphere", "soil"], 0,
+          "The mantle lies below the crust.", "Le manteau se trouve sous la croûte."),
+        m(1, "Mount Cameroon is an example of a feature formed by:", "Le mont Cameroun est un exemple de relief formé par :", ["volcanic activity", "river erosion", "wind only", "glaciers"], 0,
+          "Mount Cameroon is a volcano.", "Le mont Cameroun est un volcan."),
+      ]),
+      B("GO.GEOL.ROCKS", "Rocks (3 marks)", "Les roches (3 points)", "", "", [
+        m(2, "Rocks formed from cooled molten magma are:", "Les roches formées par le refroidissement du magma fondu sont :", ["igneous", "sedimentary", "metamorphic", "organic"], 0,
+          "Cooled magma forms igneous rock.", "Le magma refroidi forme une roche magmatique (ignée)."),
+        m(1, "Rocks formed from layers of deposited material are:", "Les roches formées par des couches de dépôts sont :", ["sedimentary", "igneous", "volcanic", "metamorphic only"], 0,
+          "Deposited layers form sedimentary rock.", "Des couches de dépôts forment une roche sédimentaire."),
+        m(1, "Rocks changed by heat and pressure are:", "Les roches transformées par la chaleur et la pression sont :", ["metamorphic", "sedimentary", "igneous", "loose"], 0,
+          "Heat and pressure make metamorphic rock.", "Chaleur et pression forment une roche métamorphique."),
+      ]),
+      B("GO.GEOL.SURFACE", "Surface processes (3 marks)", "Processus de surface (3 points)", "", "", [
+        m(1, "The breaking down of rock in place by weather is called:", "La désagrégation sur place de la roche par le climat s'appelle :", ["weathering", "erosion", "deposition", "eruption"], 0,
+          "In-place breakdown is weathering.", "La désagrégation sur place est l'altération (weathering)."),
+        m(2, "The removal and transport of broken rock by water or wind is:", "L'enlèvement et le transport de débris rocheux par l'eau ou le vent est l'/l' :", ["erosion", "weathering", "crystallisation", "folding"], 0,
+          "Transport of material is erosion.", "Le transport des matériaux est l'érosion."),
+        m(1, "Fertile soil forms mainly from the weathering of:", "Un sol fertile se forme surtout par l'altération de :", ["rock", "plastic", "metal", "glass"], 0,
+          "Soil comes largely from weathered rock.", "Le sol provient en grande partie de roche altérée."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-geol-2", exam: "GCE_O", subject: "GEOL", kind: "PAPER", durationMin: dur("GCE_O", "GEOL", 9, 0),
+    titleEn: "GCE O Level – Geology Paper 1, model paper 2", titleFr: "GCE O Level – Géologie Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.GEOL.STRUCT", "Earth structures (3 marks)", "Structures terrestres (3 points)", "", "", [
+        m(2, "A bend in rock layers caused by compression is a:", "Un pli des couches rocheuses dû à la compression est un :", ["fold", "fault", "crystal", "fossil"], 0,
+          "Compression bends layers into folds.", "La compression plie les couches en plis."),
+        m(1, "A crack along which rocks have moved is a:", "Une cassure le long de laquelle les roches se sont déplacées est une :", ["fault", "fold", "vein", "pore"], 0,
+          "Movement along a crack is a fault.", "Un déplacement le long d'une cassure est une faille."),
+        m(1, "Earthquakes are caused mainly by sudden movement along:", "Les séismes sont causés surtout par un mouvement soudain le long de :", ["faults", "rivers", "beaches", "clouds"], 0,
+          "Sudden fault movement causes earthquakes.", "Un mouvement soudain de faille cause les séismes."),
+      ]),
+      B("GO.GEOL.ROCKS", "Minerals (3 marks)", "Minéraux (3 points)", "", "", [
+        m(2, "The hardest natural mineral, used as a reference, is:", "Le minéral naturel le plus dur, pris comme référence, est le :", ["diamond", "talc", "quartz", "gypsum"], 0,
+          "Diamond is the hardest on Mohs' scale (10).", "Le diamant est le plus dur sur l'échelle de Mohs (10)."),
+        m(1, "Limestone reacts with dilute acid by producing:", "Le calcaire réagit avec un acide dilué en dégageant :", ["carbon dioxide", "oxygen", "hydrogen", "nitrogen"], 0,
+          "Carbonate rock gives off CO₂ with acid.", "Une roche carbonatée dégage du CO₂ avec un acide."),
+        m(1, "A naturally occurring solid with a definite chemical composition is a:", "Un solide naturel à composition chimique définie est un :", ["mineral", "fossil", "soil", "gas"], 0,
+          "Such a solid is a mineral.", "Un tel solide est un minéral."),
+      ]),
+      B("GO.GEOL.SURFACE", "Water and relief (3 marks)", "Eau et relief (3 points)", "", "", [
+        m(2, "Underground water held in porous rock is called:", "L'eau souterraine contenue dans une roche poreuse s'appelle :", ["groundwater", "rainwater", "seawater only", "steam"], 0,
+          "Water stored in rock pores is groundwater.", "L'eau stockée dans les pores de la roche est l'eau souterraine."),
+        m(1, "A valley is most often carved out by a:", "Une vallée est le plus souvent creusée par un :", ["river", "cloud", "wind only", "lake"], 0,
+          "Rivers carve valleys.", "Les cours d'eau creusent les vallées."),
+        m(1, "The wearing away of soil by heavy rain on bare slopes is:", "L'arrachement du sol par de fortes pluies sur des pentes nues est l' :", ["soil erosion", "deposition", "folding", "faulting"], 0,
+          "Rain removing soil is soil erosion.", "La pluie qui emporte le sol est l'érosion des sols."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-geol-3", exam: "GCE_O", subject: "GEOL", kind: "PAPER", durationMin: dur("GCE_O", "GEOL", 0, 2),
+    titleEn: "GCE O Level – Geology Paper 2, model paper 3", titleFr: "GCE O Level – Géologie Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.GEOL.ROCKS", "Question 1 – The rock cycle (20 marks)", "Question 1 – Le cycle des roches (20 points)", "", "", [
+        es(2, "(a) Name the three main types of rock and explain how each is formed.", "(a) Nomme les trois grands types de roches et explique la formation de chacun.", sci(7, 3, 2),
+          ["Igneous (cooled magma), sedimentary (deposited layers), metamorphic (heat and pressure)."],
+          ["Magmatiques (magma refroidi), sédimentaires (couches déposées), métamorphiques (chaleur et pression)."]),
+        es(2, "(b) Explain how an igneous rock can become a sedimentary rock over time.", "(b) Explique comment une roche magmatique peut devenir une roche sédimentaire avec le temps.", sci(4, 2, 2),
+          ["Weathering and erosion break it into sediment, which is deposited and compacted."],
+          ["L'altération et l'érosion la réduisent en sédiments, déposés puis compactés."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Food and Nutrition (O Level, 3 sujets) ──────────────────────────────────────────────────────────────────────
+const O_NUTR: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-nutr-1", exam: "GCE_O", subject: "NUTR", kind: "PAPER", durationMin: dur("GCE_O", "NUTR", 9, 0),
+    titleEn: "GCE O Level – Food and Nutrition Paper 1, model paper 1", titleFr: "GCE O Level – Alimentation et nutrition Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.NUTR.NUTRIENTS", "Nutrients (3 marks)", "Nutriments (3 points)", "", "", [
+        m(1, "Which nutrient is the body's main source of energy?", "Quel nutriment est la principale source d'énergie du corps ?", ["carbohydrates", "vitamins", "minerals", "water"], 0,
+          "Carbohydrates are the main energy source.", "Les glucides sont la principale source d'énergie."),
+        m(2, "Which nutrient is needed mainly for growth and repair of body tissues?", "Quel nutriment sert surtout à la croissance et à la réparation des tissus ?", ["protein", "fat", "sugar", "fibre"], 0,
+          "Protein builds and repairs tissue.", "Les protéines bâtissent et réparent les tissus."),
+        m(1, "A good local source of protein in Cameroon is:", "Une bonne source locale de protéines au Cameroun est :", ["beans (koki)", "palm oil", "sugar", "salt"], 0,
+          "Beans are a protein-rich local food.", "Les haricots sont un aliment local riche en protéines."),
+      ]),
+      B("GO.NUTR.MALNUTRITION", "Malnutrition (3 marks)", "Malnutrition (3 points)", "", "", [
+        m(2, "A disease caused by severe lack of protein in children is:", "Une maladie causée par un grave manque de protéines chez l'enfant est le :", ["kwashiorkor", "scurvy", "goitre", "anaemia"], 0,
+          "Severe protein lack causes kwashiorkor.", "Un grave manque de protéines cause le kwashiorkor."),
+        m(1, "A lack of vitamin C causes:", "Un manque de vitamine C provoque le :", ["scurvy", "rickets", "night blindness", "goitre"], 0,
+          "Vitamin C deficiency causes scurvy.", "La carence en vitamine C provoque le scorbut."),
+        m(1, "A lack of iron in the diet can cause:", "Un manque de fer dans l'alimentation peut provoquer l' :", ["anaemia", "diabetes", "obesity", "rickets"], 0,
+          "Iron deficiency causes anaemia.", "La carence en fer provoque l'anémie."),
+      ]),
+      B("GO.NUTR.HYGIENE", "Food hygiene (3 marks)", "Hygiène alimentaire (3 points)", "", "", [
+        m(1, "Washing hands before cooking helps to prevent:", "Se laver les mains avant de cuisiner aide à éviter :", ["food contamination", "cooking", "digestion", "hunger"], 0,
+          "Clean hands prevent contamination.", "Des mains propres évitent la contamination."),
+        m(2, "Storing cooked food in a cool place slows the growth of:", "Conserver un plat cuit au frais ralentit la croissance des :", ["bacteria", "vitamins", "minerals", "proteins"], 0,
+          "Cold storage slows bacterial growth.", "Le froid ralentit la croissance des bactéries."),
+        m(1, "Boiling drinking water helps to:", "Faire bouillir l'eau de boisson permet de :", ["kill germs", "add vitamins", "add minerals", "add sugar"], 0,
+          "Boiling kills harmful germs.", "L'ébullition tue les germes nuisibles."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-nutr-2", exam: "GCE_O", subject: "NUTR", kind: "PAPER", durationMin: dur("GCE_O", "NUTR", 9, 0),
+    titleEn: "GCE O Level – Food and Nutrition Paper 1, model paper 2", titleFr: "GCE O Level – Alimentation et nutrition Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.NUTR.COOKING", "Cooking methods (3 marks)", "Méthodes de cuisson (3 points)", "", "", [
+        m(2, "Which cooking method uses hot water and keeps little fat?", "Quelle méthode de cuisson utilise de l'eau chaude et garde peu de gras ?", ["boiling", "frying", "grilling", "roasting"], 0,
+          "Boiling uses water and adds no fat.", "L'ébullition utilise l'eau et n'ajoute pas de gras."),
+        m(1, "Overcooking vegetables in a lot of water mainly destroys:", "Trop cuire les légumes dans beaucoup d'eau détruit surtout les :", ["vitamins", "minerals only", "proteins only", "fibre only"], 0,
+          "Prolonged boiling destroys heat-sensitive vitamins.", "Une cuisson prolongée détruit les vitamines sensibles à la chaleur."),
+        m(1, "Frying food in oil increases its content of:", "Frire un aliment dans l'huile augmente sa teneur en :", ["fat", "water", "fibre", "vitamin C"], 0,
+          "Frying adds fat (oil) to the food.", "La friture ajoute du gras (huile) à l'aliment."),
+      ]),
+      B("GO.NUTR.NUTRIENTS", "A balanced diet (3 marks)", "Un régime équilibré (3 points)", "", "", [
+        m(2, "A balanced diet contains:", "Un régime équilibré contient :", ["all nutrients in the right amounts", "only carbohydrates", "only protein", "only water"], 0,
+          "A balanced diet has all nutrients in correct proportions.", "Un régime équilibré a tous les nutriments en bonnes proportions."),
+        m(1, "Fruits and vegetables are an important source of:", "Les fruits et légumes sont une source importante de :", ["vitamins and fibre", "fat only", "protein only", "salt"], 0,
+          "They supply vitamins and fibre.", "Ils fournissent des vitamines et des fibres."),
+        m(1, "Which drink is the healthiest to quench thirst?", "Quelle boisson est la plus saine pour étancher la soif ?", ["clean water", "sugary soda", "strong coffee", "alcohol"], 0,
+          "Clean water is the healthiest choice.", "L'eau propre est le choix le plus sain."),
+      ]),
+      B("GO.NUTR.MALNUTRITION", "Diet and health (3 marks)", "Alimentation et santé (3 points)", "", "", [
+        m(2, "Eating too much fatty and sugary food can lead to:", "Manger trop d'aliments gras et sucrés peut mener à l' :", ["obesity", "scurvy", "night blindness", "goitre"], 0,
+          "Excess fat and sugar can cause obesity.", "L'excès de gras et de sucre peut causer l'obésité."),
+        m(1, "A lack of iodine in the diet can cause:", "Un manque d'iode dans l'alimentation peut provoquer le :", ["goitre", "scurvy", "rickets", "anaemia"], 0,
+          "Iodine deficiency causes goitre.", "La carence en iode provoque le goitre."),
+        m(1, "Pregnant women especially need enough:", "Les femmes enceintes ont particulièrement besoin de :", ["iron and folate", "sugar", "salt", "fat only"], 0,
+          "Iron and folate are important in pregnancy.", "Le fer et l'acide folique sont importants en grossesse."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-nutr-3", exam: "GCE_O", subject: "NUTR", kind: "PAPER", durationMin: dur("GCE_O", "NUTR", 0, 2),
+    titleEn: "GCE O Level – Food and Nutrition Paper 2, model paper 3", titleFr: "GCE O Level – Alimentation et nutrition Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.NUTR.NUTRIENTS", "Question 1 – Planning a meal (20 marks)", "Question 1 – Composer un repas (20 points)",
+        "A mother in Bamenda wants to prepare a balanced midday meal for her school-age children using local foods.", "Une mère de Bamenda veut préparer un repas de midi équilibré pour ses enfants d'âge scolaire avec des aliments locaux.", [
+        es(2, "(a) Suggest a balanced meal and name the main nutrient each dish provides.", "(a) Propose un repas équilibré et nomme le principal nutriment apporté par chaque plat.", sci(6, 2, 2),
+          ["For example a staple (energy), beans or fish (protein), vegetables (vitamins), fruit."],
+          ["Par exemple un féculent (énergie), haricots ou poisson (protéines), légumes (vitamines), un fruit."]),
+        es(3, "(b) Explain three ways the mother can keep the food safe and hygienic.", "(b) Explique trois façons pour la mère de garder les aliments sains et hygiéniques.", sci(4, 2, 2),
+          ["For example wash hands and produce, cook thoroughly, store cooked food cool and covered."],
+          ["Par exemple se laver les mains et les aliments, bien cuire, conserver au frais et couvert."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── English Language (A Level, 3 sujets) ────────────────────────────────────────────────────────────────────────
+const A_ANG: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-ang-1", exam: "GCE_A", subject: "ANG", kind: "PAPER", durationMin: dur("GCE_A", "ANG", 10, 0),
+    titleEn: "GCE A Level – English Language Paper 1, model paper 1", titleFr: "GCE A Level – Anglais Paper 1, sujet type 1",
+    parts: [p1(10, [
+      B("GA.ANG.GRAMMAR", "Advanced grammar (4 marks)", "Grammaire avancée (4 points)", "", "", [
+        m(2, "Choose the correct form: 'If I ___ richer, I would build a school.'", "Choisis la forme correcte : « If I ___ richer, I would build a school. »", ["were", "was", "am", "will be"], 0,
+          "The second conditional uses 'were' for all persons.", "Le conditionnel type 2 emploie « were » à toutes les personnes."),
+        m(2, "Identify the correctly punctuated sentence.", "Identifie la phrase correctement ponctuée.", ["He asked, \"Where are you going?\"", "He asked \"where are you going\"?", "He asked, where are you going?", "He asked; \"Where are you going\""], 0,
+          "Direct speech needs a comma and quotation marks around the question.", "Le discours direct demande une virgule et des guillemets autour de la question."),
+        m(1, "'Hardly ___ he arrived when the rain started.'", "« Hardly ___ he arrived when the rain started. »", ["had", "has", "did", "was"], 0,
+          "Inversion after 'hardly' uses the past perfect 'had'.", "L'inversion après « hardly » emploie le plus-que-parfait « had »."),
+        m(1, "Choose the sentence in the passive voice.", "Choisis la phrase à la voix passive.", ["The letter was written by Paul.", "Paul wrote the letter.", "Paul is writing a letter.", "Paul writes letters."], 0,
+          "'was written by' marks the passive.", "« was written by » marque le passif."),
+      ]),
+      B("GA.ANG.VOCAB", "Vocabulary and register (3 marks)", "Vocabulaire et registre (3 points)", "", "", [
+        m(2, "Choose the word closest in meaning to 'meticulous'.", "Choisis le mot le plus proche de « meticulous ».", ["careful", "careless", "quick", "loud"], 0,
+          "'meticulous' means very careful.", "« meticulous » = très soigneux."),
+        m(1, "Which word is most formal?", "Quel mot est le plus formel ?", ["commence", "start", "kick off", "get going"], 0,
+          "'commence' is the formal register.", "« commence » relève du registre formel."),
+        m(1, "Choose the correct word: 'Their argument had little ___ on the decision.'", "Choisis le mot correct : « Their argument had little ___ on the decision. »", ["effect", "affect", "effects", "affecting"], 0,
+          "The noun is 'effect'.", "Le nom est « effect »."),
+      ]),
+      B("GA.ANG.SUMMARY", "Comprehension and summary (3 marks)", "Compréhension et résumé (3 points)",
+        "Read this idea: 'Although social media connects people across distances, it can also spread false information quickly and harm mental health.'", "Lis cette idée : « Bien que les réseaux sociaux relient les gens à distance, ils peuvent aussi répandre vite de fausses informations et nuire à la santé mentale. »", [
+        m(2, "Which statement best summarises the idea above?", "Quel énoncé résume le mieux l'idée ci-dessus ?", ["Social media has both benefits and dangers.", "Social media is entirely harmful.", "Social media only connects people.", "Social media spreads only truth."], 0,
+          "The idea balances a benefit against two dangers.", "L'idée oppose un bénéfice à deux dangers."),
+        m(1, "The word 'although' at the start signals that two ideas are being:", "Le mot « although » au début signale que deux idées sont :", ["contrasted", "added", "repeated", "listed in time order"], 0,
+          "'Although' introduces a contrast.", "« Although » introduit un contraste."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-ang-2", exam: "GCE_A", subject: "ANG", kind: "PAPER", durationMin: dur("GCE_A", "ANG", 10, 0),
+    titleEn: "GCE A Level – English Language Paper 1, model paper 2", titleFr: "GCE A Level – Anglais Paper 1, sujet type 2",
+    parts: [p1(10, [
+      B("GA.ANG.GRAMMAR", "Error identification (4 marks)", "Repérage d'erreurs (4 points)", "Choose the option that corrects the sentence.", "Choisis l'option qui corrige la phrase.", [
+        m(2, "'Neither of the answers are correct.' The correct verb is:", "« Neither of the answers are correct. » Le verbe correct est :", ["is", "are", "were", "be"], 0,
+          "'Neither' is singular: 'is'.", "« Neither » est singulier : « is »."),
+        m(1, "'She is more taller than her sister.' The correct form is:", "« She is more taller than her sister. » La forme correcte est :", ["taller", "more taller", "most tall", "tallest"], 0,
+          "'taller' is already comparative; drop 'more'.", "« taller » est déjà comparatif ; on enlève « more »."),
+        m(1, "'I look forward to ___ from you.' The correct form is:", "« I look forward to ___ from you. » La forme correcte est :", ["hearing", "hear", "heard", "be hearing"], 0,
+          "'look forward to' takes the -ing form.", "« look forward to » prend la forme en -ing."),
+        m(2, "'The committee have made its decision.' The consistent correct version is:", "« The committee have made its decision. » La version cohérente correcte est :", ["The committee has made its decision.", "The committee have made their decision only", "The committee is make its decision", "The committee has made their decision"], 0,
+          "Treat 'committee' as singular throughout: 'has … its'.", "Traiter « committee » comme singulier partout : « has … its »."),
+      ]),
+      B("GA.ANG.VOCAB", "Idiom and usage (3 marks)", "Idiomes et usage (3 points)", "", "", [
+        m(2, "'To let the cat out of the bag' means to:", "« To let the cat out of the bag » signifie :", ["reveal a secret", "buy an animal", "make a mistake", "run away"], 0,
+          "The idiom means to reveal a secret.", "L'idiome signifie révéler un secret."),
+        m(1, "Choose the correct preposition: 'He is interested ___ chemistry.'", "Choisis la préposition correcte : « He is interested ___ chemistry. »", ["in", "on", "at", "for"], 0,
+          "'interested in' is fixed.", "« interested in » est figé."),
+        m(1, "Choose the word that completes: 'Her explanation was clear and ___.'", "Choisis le mot qui complète : « Her explanation was clear and ___. »", ["concise", "concisely", "conciseness", "concising"], 0,
+          "An adjective is needed: 'concise'.", "Il faut un adjectif : « concise »."),
+      ]),
+      B("GA.ANG.SPEECH", "Speech and rhetoric (3 marks)", "Discours et rhétorique (3 points)", "", "", [
+        m(2, "Repeating a phrase at the start of successive sentences for effect is:", "Répéter une expression au début de phrases successives pour l'effet est :", ["anaphora", "a simile", "a pun", "an acronym"], 0,
+          "Repetition at the start of clauses is anaphora.", "La répétition en tête de propositions est l'anaphore."),
+        m(1, "A speaker's trustworthiness as a means of persuasion is called:", "La crédibilité de l'orateur comme moyen de persuasion s'appelle :", ["ethos", "pathos", "logos", "irony"], 0,
+          "Appeal through credibility is ethos.", "L'appel par la crédibilité est l'ethos."),
+        m(1, "Persuasion through appeal to the audience's emotions is:", "La persuasion par l'appel aux émotions de l'auditoire est :", ["pathos", "ethos", "logos", "syntax"], 0,
+          "Emotional appeal is pathos.", "L'appel émotionnel est le pathos."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-ang-3", exam: "GCE_A", subject: "ANG", kind: "PAPER", durationMin: dur("GCE_A", "ANG", 0, 2),
+    titleEn: "GCE A Level – English Language Paper 2, model paper 3", titleFr: "GCE A Level – Anglais Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.ANG.COMPOSITION", "Essay (25 marks)", "Dissertation (25 points)", "", "", [
+        es(3, "Write an argumentative essay (about 400 words) on the topic: 'The use of English and French as official languages is an advantage for Cameroon.' Argue for or against and support your view.", "Rédige en anglais une dissertation argumentative (environ 400 mots) sur le sujet : « L'usage de l'anglais et du français comme langues officielles est un atout pour le Cameroun. » Défends une position pour ou contre.", ess(12, 8, 5),
+          ["State a clear thesis.", "Develop at least three arguments with Cameroonian examples.", "Maintain formal register and a logical structure; conclude clearly."],
+          ["Énonce une thèse claire.", "Développe au moins trois arguments avec des exemples camerounais.", "Garde un registre formel et une structure logique ; conclus nettement."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Literature in English (A Level, 3 sujets) ───────────────────────────────────────────────────────────────────
+const A_LIT: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-lit-1", exam: "GCE_A", subject: "LIT", kind: "PAPER", durationMin: dur("GCE_A", "LIT", 9, 0),
+    titleEn: "GCE A Level – Literature in English Paper 1, model paper 1", titleFr: "GCE A Level – Littérature anglaise Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GA.LIT.TERMS", "Critical terms (3 marks)", "Termes critiques (3 points)", "", "", [
+        m(2, "The attitude a writer takes towards their subject is the work's:", "L'attitude qu'un auteur adopte envers son sujet est le ___ de l'œuvre :", ["tone", "plot", "setting", "metre"], 0,
+          "The writer's attitude is the tone.", "L'attitude de l'auteur est le ton."),
+        m(1, "A recurring image or idea in a work is a:", "Une image ou idée récurrente dans une œuvre est un :", ["motif", "stanza", "couplet", "preface"], 0,
+          "A recurring element is a motif.", "Un élément récurrent est un motif."),
+        m(1, "Placing two contrasting ideas side by side is:", "Placer côte à côte deux idées opposées est une :", ["juxtaposition", "alliteration", "rhyme", "metre"], 0,
+          "Setting contrasts side by side is juxtaposition.", "Opposer deux idées côte à côte est une juxtaposition."),
+      ]),
+      B("GA.LIT.POETRY", "Poetry analysis (3 marks)", "Analyse poétique (3 points)", "", "", [
+        m(2, "A fourteen-line poem with a fixed rhyme scheme is a:", "Un poème de quatorze vers à schéma de rimes fixe est un :", ["sonnet", "ballad", "ode", "haiku"], 0,
+          "A 14-line fixed-form poem is a sonnet.", "Un poème de 14 vers à forme fixe est un sonnet."),
+        m(1, "The continuation of a sentence beyond the end of a line of verse is:", "La continuation d'une phrase au-delà de la fin d'un vers est l' :", ["enjambment", "caesura", "refrain", "rhyme"], 0,
+          "Running a sentence over the line break is enjambment.", "Poursuivre la phrase au-delà du vers est l'enjambement."),
+        m(1, "An extended comparison developed throughout a poem is a(n):", "Une comparaison filée développée tout au long d'un poème est une :", ["extended metaphor", "simile", "pun", "acronym"], 0,
+          "A comparison sustained throughout is an extended metaphor.", "Une comparaison soutenue tout du long est une métaphore filée."),
+      ]),
+      B("GA.LIT.AFRICAN_DRAMA", "African drama (3 marks)", "Théâtre africain (3 points)", "", "", [
+        m(2, "African drama often uses the community voice through the device of the:", "Le théâtre africain emploie souvent la voix de la communauté par le procédé du :", ["chorus", "soliloquy only", "footnote", "index"], 0,
+          "A chorus can voice the community.", "Un chœur peut porter la voix de la communauté."),
+        m(1, "A play that ends in the downfall of its main character is a:", "Une pièce qui se termine par la chute de son personnage principal est une :", ["tragedy", "comedy", "farce", "sonnet"], 0,
+          "A downfall ending marks tragedy.", "Une fin par la chute marque la tragédie."),
+        m(1, "Much African drama draws on oral tradition such as:", "Une grande part du théâtre africain puise dans la tradition orale comme :", ["proverbs and folktales", "spreadsheets", "legal codes", "road maps"], 0,
+          "Proverbs and folktales feed African drama.", "Proverbes et contes nourrissent le théâtre africain."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-lit-2", exam: "GCE_A", subject: "LIT", kind: "PAPER", durationMin: dur("GCE_A", "LIT", 9, 0),
+    titleEn: "GCE A Level – Literature in English Paper 1, model paper 2", titleFr: "GCE A Level – Littérature anglaise Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GA.LIT.1984", "The dystopian novel (3 marks)", "Le roman dystopique (3 points)", "The questions below concern a dystopian novel about a society under total surveillance.", "Les questions ci-dessous portent sur un roman dystopique décrivant une société sous surveillance totale.", [
+        m(2, "A novel that imagines a frightening, oppressive future society is a:", "Un roman qui imagine une société future effrayante et oppressive est une :", ["dystopia", "utopia", "comedy", "memoir"], 0,
+          "A grim imagined future is a dystopia.", "Un avenir sombre imaginé est une dystopie."),
+        m(1, "Constant watching of citizens by the state is called:", "La surveillance constante des citoyens par l'État s'appelle la :", ["surveillance", "liberation", "comedy", "satire"], 0,
+          "State watching of citizens is surveillance.", "La surveillance par l'État des citoyens est la surveillance."),
+        m(1, "The deliberate control of language to limit thought in such a novel is a kind of:", "Le contrôle délibéré de la langue pour limiter la pensée dans un tel roman est une forme de :", ["propaganda", "poetry", "dialogue", "rhyme"], 0,
+          "Controlling language to control thought is propaganda.", "Contrôler la langue pour contrôler la pensée est de la propagande."),
+      ]),
+      B("GA.LIT.CORIOLANUS", "Shakespearean tragedy (3 marks)", "Tragédie shakespearienne (3 points)", "", "", [
+        m(2, "In a Shakespearean tragedy of pride, the hero's downfall is driven by excessive:", "Dans une tragédie shakespearienne de l'orgueil, la chute du héros est causée par un excès de :", ["pride", "humility", "patience", "kindness"], 0,
+          "Excessive pride (hubris) drives the downfall.", "L'excès d'orgueil (hubris) cause la chute."),
+        m(1, "A play set among the politics of ancient Rome belongs to Shakespeare's:", "Une pièce située dans la politique de la Rome antique appartient aux pièces ___ de Shakespeare :", ["Roman plays", "comedies", "sonnets", "histories of England"], 0,
+          "Such a play is one of his Roman plays.", "Une telle pièce est une de ses pièces romaines."),
+        m(1, "The crowd or common people in such a play are often called the:", "La foule ou le peuple dans une telle pièce sont souvent appelés les :", ["plebeians", "nobles", "senators", "soldiers"], 0,
+          "The common people are the plebeians.", "Le peuple est désigné par les plébéiens."),
+      ]),
+      B("GA.LIT.TERMS", "Form and structure (3 marks)", "Forme et structure (3 points)", "", "", [
+        m(2, "A subplot is best described as a:", "Une intrigue secondaire se décrit le mieux comme une :", ["secondary story alongside the main plot", "list of characters", "poem's rhyme scheme", "stage direction"], 0,
+          "A subplot runs alongside the main plot.", "Une intrigue secondaire accompagne l'intrigue principale."),
+        m(1, "The turning point of a plot is the:", "Le point de bascule d'une intrigue est le :", ["climax", "prologue", "setting", "epilogue"], 0,
+          "The highest point of tension is the climax.", "Le sommet de tension est le point culminant (climax)."),
+        m(1, "Hints early in a work about what will happen later are called:", "Les indices donnés tôt dans une œuvre sur ce qui arrivera plus tard sont :", ["foreshadowing", "flashback", "rhyme", "setting"], 0,
+          "Early hints of later events are foreshadowing.", "Les indices précoces d'événements à venir sont une prolepse (foreshadowing)."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-lit-3", exam: "GCE_A", subject: "LIT", kind: "PAPER", durationMin: dur("GCE_A", "LIT", 0, 2),
+    titleEn: "GCE A Level – Literature in English Paper 2, model paper 3", titleFr: "GCE A Level – Littérature anglaise Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.LIT.AFRICAN_DRAMA", "Essay – a play you have studied (25 marks)", "Dissertation – une pièce étudiée (25 points)", "", "", [
+        es(3, "Choose an African play you have studied. Discuss how the playwright uses conflict to explore an important theme, supporting your answer with details from the text.", "Choisis une pièce africaine étudiée. Montre comment le dramaturge utilise le conflit pour explorer un thème important, en appuyant ta réponse sur des détails du texte.", ess(12, 8, 5),
+          ["Name the play and playwright.", "Identify the central conflict and the theme it develops.", "Use specific scenes or quotations; organise the argument and conclude."],
+          ["Nomme la pièce et le dramaturge.", "Identifie le conflit central et le thème qu'il développe.", "Utilise des scènes ou citations précises ; organise l'argumentation et conclus."]),
+      ]),
+    ])],
+  }),
+];
+
 export const PAPERS_GCE_EXTRA: PaperSeed[] = [
   ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO, ...O_GEO, ...O_HIST,
   ...O_LIT, ...O_FR, ...O_COMM, ...O_COMPTA, ...O_ECM, ...O_RELIG, ...O_LOGIC, ...O_INFO,
-  ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO,
+  ...O_GEOL, ...O_NUTR,
+  ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO, ...A_ANG, ...A_LIT,
 ];
