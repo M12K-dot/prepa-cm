@@ -560,7 +560,346 @@ const A_SVT: PaperSeed[] = [
   }),
 ];
 
+// ─── Geography 0565 (3 sujets) ───────────────────────────────────────────────────────────────────────────────────
+const O_GEO: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-geo-1", exam: "GCE_O", subject: "GEO", kind: "PAPER", durationMin: dur("GCE_O", "GEO", 12, 0),
+    titleEn: "GCE O Level – Geography (0565) Paper 1, model paper 1", titleFr: "GCE O Level – Géographie (0565) Paper 1, sujet type 1",
+    parts: [p1(12, [
+      B("GO.GEO.MAP_READING", "Map reading (4 marks)", "Lecture de carte (4 points)", "", "", [
+        m(1, "On a map of scale 1 : 50 000, 2 cm represents how many kilometres on the ground?", "Sur une carte à l'échelle 1 : 50 000, 2 cm représentent combien de kilomètres sur le terrain ?", ["1 km", "2 km", "5 km", "0.5 km"], 0,
+          "2 cm × 50 000 = 100 000 cm = 1 km.", "2 cm × 50 000 = 100 000 cm = 1 km."),
+        m(1, "Closely spaced contour lines on a map show:", "Des courbes de niveau serrées sur une carte indiquent :", ["a steep slope", "a gentle slope", "flat land", "a river"], 0,
+          "Close contours mean the land rises steeply.", "Des courbes serrées : le relief monte brusquement."),
+        m(2, "A bearing is measured clockwise from:", "Un relèvement se mesure dans le sens des aiguilles d'une montre à partir du :", ["north", "south", "east", "west"], 0,
+          "Bearings are measured clockwise from north.", "Les relèvements se mesurent depuis le nord, sens horaire."),
+        m(1, "The symbol for a permanent river on a topographic map is usually a:", "Le symbole d'un cours d'eau permanent sur une carte topographique est généralement une :", ["solid blue line", "dashed red line", "black dotted line", "green shading"], 0,
+          "A solid blue line marks a permanent river.", "Un trait bleu continu marque un cours d'eau permanent."),
+      ]),
+      B("GO.GEO.CLIMATE", "Climate (4 marks)", "Climat (4 points)", "", "", [
+        m(1, "The instrument used to measure rainfall is the:", "L'instrument qui mesure la pluie est le :", ["rain gauge", "barometer", "thermometer", "anemometer"], 0,
+          "A rain gauge measures rainfall.", "Le pluviomètre mesure la pluie."),
+        m(2, "The equatorial climate of southern Cameroon is characterised by:", "Le climat équatorial du sud du Cameroun se caractérise par :", ["high rainfall all year", "a long dry season", "cold winters", "little rainfall"], 0,
+          "Equatorial climate has heavy rain throughout the year.", "Le climat équatorial a de fortes pluies toute l'année."),
+        m(1, "Atmospheric pressure is measured with a:", "La pression atmosphérique se mesure avec un :", ["barometer", "rain gauge", "wind vane", "hygrometer"], 0,
+          "A barometer measures atmospheric pressure.", "Le baromètre mesure la pression atmosphérique."),
+        m(1, "The Sahel region of the Far North has a climate that is:", "La région sahélienne de l'Extrême-Nord a un climat :", ["hot and dry", "cool and wet", "equatorial", "temperate"], 0,
+          "The Sahel is hot with low rainfall.", "Le Sahel est chaud avec peu de pluie."),
+      ]),
+      B("GO.GEO.CAMEROON", "Geography of Cameroon (4 marks)", "Géographie du Cameroun (4 points)", "", "", [
+        m(1, "The highest mountain in Cameroon is:", "La plus haute montagne du Cameroun est :", ["Mount Cameroon", "Mount Oku", "the Mandara Mountains", "Mount Bamboutos"], 0,
+          "Mount Cameroon (≈ 4 100 m) is the highest.", "Le mont Cameroun (≈ 4 100 m) est le plus élevé."),
+        m(2, "Which crop is a major export of the South-West Region?", "Quelle culture est une grande exportation de la région du Sud-Ouest ?", ["cocoa", "millet", "wheat", "tea only"], 0,
+          "Cocoa is a leading export crop of the South-West.", "Le cacao est une grande culture d'exportation du Sud-Ouest."),
+        m(1, "The main port of Cameroon is at:", "Le principal port du Cameroun se trouve à :", ["Douala", "Yaoundé", "Garoua", "Bamenda"], 0,
+          "Douala is Cameroon's main port.", "Douala est le principal port du Cameroun."),
+        m(1, "The River Sanaga is mainly used for:", "Le fleuve Sanaga sert surtout à :", ["hydroelectric power", "sea transport", "oil drilling", "irrigation of the Sahel"], 0,
+          "The Sanaga supplies hydroelectric power (Edéa, Song Loulou).", "La Sanaga fournit de l'électricité (Édéa, Song Loulou)."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-geo-2", exam: "GCE_O", subject: "GEO", kind: "PAPER", durationMin: dur("GCE_O", "GEO", 12, 0),
+    titleEn: "GCE O Level – Geography (0565) Paper 1, model paper 2", titleFr: "GCE O Level – Géographie (0565) Paper 1, sujet type 2",
+    parts: [p1(12, [
+      B("GO.GEO.EARTH", "The Earth (4 marks)", "La Terre (4 points)", "", "", [
+        m(1, "The Earth takes about 24 hours to complete one:", "La Terre met environ 24 heures pour accomplir une :", ["rotation", "revolution around the Sun", "eclipse", "season"], 0,
+          "One rotation on its axis takes about 24 hours.", "Une rotation sur son axe prend environ 24 heures."),
+        m(2, "The change of seasons is caused by the Earth's:", "L'alternance des saisons est due à :", ["tilt and revolution around the Sun", "rotation only", "distance from the Moon", "shape"], 0,
+          "The axial tilt plus revolution produce the seasons.", "L'inclinaison de l'axe et la révolution produisent les saisons."),
+        m(1, "Lines of latitude run:", "Les lignes de latitude sont orientées :", ["east–west", "north–south", "diagonally", "vertically"], 0,
+          "Parallels of latitude run east–west.", "Les parallèles de latitude vont d'est en ouest."),
+        m(1, "The imaginary line at 0° latitude is the:", "La ligne imaginaire à 0° de latitude est :", ["Equator", "Greenwich meridian", "Tropic of Cancer", "Arctic Circle"], 0,
+          "0° latitude is the Equator.", "0° de latitude est l'équateur."),
+      ]),
+      B("GO.GEO.RIVERS", "Rivers (4 marks)", "Cours d'eau (4 points)", "", "", [
+        m(1, "The place where a river begins is its:", "L'endroit où un cours d'eau prend naissance est sa :", ["source", "mouth", "delta", "meander"], 0,
+          "A river starts at its source.", "Un cours d'eau commence à sa source."),
+        m(2, "A waterfall most often forms where a river crosses:", "Une cascade se forme le plus souvent là où un cours d'eau traverse :", ["hard rock over soft rock", "a flat plain", "a lake", "a delta"], 0,
+          "Softer rock erodes faster, leaving a step of hard rock.", "La roche tendre s'érode plus vite, laissant un ressaut de roche dure."),
+        m(1, "Material carried and deposited by a river is called:", "Les matériaux transportés et déposés par un cours d'eau s'appellent :", ["alluvium", "lava", "humus", "scree"], 0,
+          "River deposits are alluvium.", "Les dépôts fluviaux sont des alluvions."),
+        m(1, "A large area of fertile deposits at a river's mouth is a:", "Une vaste zone de dépôts fertiles à l'embouchure d'un fleuve est un :", ["delta", "plateau", "watershed", "tributary"], 0,
+          "Sediment at the mouth builds a delta.", "Les sédiments à l'embouchure forment un delta."),
+      ]),
+      B("GO.GEO.DEVELOPMENT", "Development (4 marks)", "Développement (4 points)", "", "", [
+        m(2, "A country with high income, good health care and high literacy is said to be:", "Un pays à revenu élevé, bons soins et forte alphabétisation est dit :", ["more developed", "less developed", "landlocked", "overpopulated"], 0,
+          "These indicators describe a more developed country.", "Ces indicateurs décrivent un pays plus développé."),
+        m(1, "Which is a renewable source of energy?", "Laquelle est une source d'énergie renouvelable ?", ["solar power", "coal", "petroleum", "natural gas"], 0,
+          "Solar power is renewable.", "L'énergie solaire est renouvelable."),
+        m(1, "Rapid movement of people from rural areas to towns is called:", "Le déplacement rapide des populations des campagnes vers les villes s'appelle :", ["rural–urban migration", "emigration", "immigration", "commuting"], 0,
+          "Moving from countryside to town is rural–urban migration.", "Quitter la campagne pour la ville : exode rural."),
+        m(1, "One problem caused by rapid urban growth is:", "Un problème causé par la croissance urbaine rapide est :", ["overcrowded housing", "empty cities", "more farmland", "lower population"], 0,
+          "Fast urban growth strains housing and services.", "Une croissance urbaine rapide sature logements et services."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-geo-3", exam: "GCE_O", subject: "GEO", kind: "PAPER", durationMin: dur("GCE_O", "GEO", 0, 3),
+    titleEn: "GCE O Level – Geography (0565) Paper 2, model paper 3", titleFr: "GCE O Level – Géographie (0565) Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.GEO.CAMEROON", "Question 1 – Agriculture in Cameroon (20 marks)", "Question 1 – Agriculture au Cameroun (20 points)",
+        "Cameroon is often called 'Africa in miniature' because of its varied climate and relief.", "Le Cameroun est souvent appelé « l'Afrique en miniature » à cause de la variété de son climat et de son relief.", [
+        es(2, "(a) Describe three ways in which climate influences the type of crops grown in different regions of Cameroon.", "(a) Décris trois manières dont le climat influence le type de cultures des différentes régions du Cameroun.", ess(7, 3, 2),
+          ["Link equatorial south to cocoa/plantain, Sahel north to millet/sorghum, highlands to coffee/tea."],
+          ["Relie le sud équatorial au cacao/plantain, le nord sahélien au mil/sorgho, les hautes terres au café/thé."]),
+        es(3, "(b) Explain three problems facing farmers in Cameroon and suggest one solution for each.", "(b) Explique trois problèmes des agriculteurs camerounais et propose une solution pour chacun.", ess(6, 3, 2),
+          ["For example poor roads, unstable prices, pests; give a realistic solution for each."],
+          ["Par exemple mauvaises routes, prix instables, ravageurs ; donne une solution réaliste pour chacun."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── History 0560 (3 sujets) ─────────────────────────────────────────────────────────────────────────────────────
+const O_HIST: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-hist-1", exam: "GCE_O", subject: "HIST", kind: "PAPER", durationMin: dur("GCE_O", "HIST", 12, 0),
+    titleEn: "GCE O Level – History (0560) Paper 1, model paper 1", titleFr: "GCE O Level – Histoire (0560) Paper 1, sujet type 1",
+    parts: [p1(12, [
+      B("GO.HIST.GERMAN", "German Kamerun (4 marks)", "Le Kamerun allemand (4 points)", "", "", [
+        m(2, "In which year did Germany sign treaties annexing Kamerun?", "En quelle année l'Allemagne a-t-elle signé les traités annexant le Kamerun ?", ["1884", "1916", "1960", "1922"], 0,
+          "The Germano-Duala treaty was signed in July 1884.", "Le traité germano-douala fut signé en juillet 1884."),
+        m(1, "The German system of forced labour on plantations was deeply resented because it was:", "Le système allemand de travail forcé dans les plantations était très mal vécu car il était :", ["harsh and unpaid", "well paid", "voluntary", "short"], 0,
+          "Forced plantation labour was harsh and poorly rewarded.", "Le travail forcé dans les plantations était dur et mal rémunéré."),
+        m(1, "A lasting German legacy in Cameroon was the building of:", "Un héritage durable des Allemands au Cameroun fut la construction de :", ["roads and plantations", "universities", "an airport network", "a parliament"], 0,
+          "Germans built roads, plantations and some railways.", "Les Allemands bâtirent routes, plantations et quelques voies ferrées."),
+        m(1, "German rule in Kamerun ended during:", "La domination allemande au Kamerun prit fin pendant :", ["the First World War", "the Second World War", "the 1960s", "the 1884 conference"], 0,
+          "Allied forces drove out the Germans during WWI (1914–1916).", "Les Alliés chassèrent les Allemands pendant la Première Guerre mondiale (1914-1916)."),
+      ]),
+      B("GO.HIST.MANDATE", "The Mandate period (4 marks)", "La période du mandat (4 points)", "", "", [
+        m(2, "After the First World War, Kamerun was divided between:", "Après la Première Guerre mondiale, le Kamerun fut partagé entre :", ["Britain and France", "Germany and France", "Britain and Belgium", "France and Spain"], 0,
+          "Britain and France administered the two mandate zones.", "La Grande-Bretagne et la France administrèrent les deux zones sous mandat."),
+        m(1, "The two Cameroons were placed under the supervision of the:", "Les deux Cameroun furent placés sous la supervision de :", ["League of Nations", "United Nations only", "European Union", "African Union"], 0,
+          "The League of Nations supervised the mandates (later the UN).", "La Société des Nations supervisa les mandats (puis l'ONU)."),
+        m(1, "Britain administered its part of Cameroon together with:", "La Grande-Bretagne administra sa partie du Cameroun avec :", ["Nigeria", "Ghana", "Kenya", "Sudan"], 0,
+          "British Cameroons was ruled as part of Nigeria.", "Le Cameroun britannique fut administré avec le Nigeria."),
+        m(1, "The French governed their zone using a policy of:", "La France gouverna sa zone selon une politique :", ["direct rule (assimilation)", "indirect rule", "self-government", "federation"], 0,
+          "France used direct rule and assimilation.", "La France pratiqua l'administration directe et l'assimilation."),
+      ]),
+      B("GO.HIST.REUNIFICATION", "Reunification (4 marks)", "La réunification (4 points)", "", "", [
+        m(2, "French Cameroon became independent in:", "Le Cameroun français devint indépendant en :", ["1960", "1961", "1972", "1984"], 0,
+          "French Cameroon gained independence on 1 January 1960.", "Le Cameroun français accéda à l'indépendance le 1er janvier 1960."),
+        m(2, "In the 1961 plebiscite, Southern Cameroons voted to:", "Au plébiscite de 1961, le Southern Cameroons vota pour :", ["join the Republic of Cameroon", "join Nigeria", "stay British", "become fully independent"], 0,
+          "Southern Cameroons chose reunification with the Republic of Cameroon.", "Le Southern Cameroons choisit la réunification avec la République du Cameroun."),
+        m(1, "The first President of the reunified Cameroon was:", "Le premier président du Cameroun réunifié fut :", ["Ahmadou Ahidjo", "Paul Biya", "John Ngu Foncha", "Félix Moumié"], 0,
+          "Ahmadou Ahidjo was the first President.", "Ahmadou Ahidjo fut le premier président."),
+        m(1, "Reunification created, in 1961, a:", "La réunification créa, en 1961, un :", ["federal republic", "unitary state", "kingdom", "colony"], 0,
+          "A federal republic of two states was formed in 1961.", "Une république fédérale de deux États fut formée en 1961."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-hist-2", exam: "GCE_O", subject: "HIST", kind: "PAPER", durationMin: dur("GCE_O", "HIST", 12, 0),
+    titleEn: "GCE O Level – History (0560) Paper 1, model paper 2", titleFr: "GCE O Level – Histoire (0560) Paper 1, sujet type 2",
+    parts: [p1(12, [
+      B("GO.HIST.COLONIAL_AFRICA", "Colonial Africa (4 marks)", "L'Afrique coloniale (4 points)", "", "", [
+        m(2, "The conference that set rules for the European partition of Africa (1884–1885) was held in:", "La conférence qui fixa les règles du partage européen de l'Afrique (1884-1885) se tint à :", ["Berlin", "London", "Paris", "Brussels"], 0,
+          "The Berlin Conference of 1884–1885 regulated the 'scramble'.", "La conférence de Berlin de 1884-1885 régla le « partage »."),
+        m(1, "The rapid European seizure of African territory is known as the:", "La prise rapide des territoires africains par les Européens est connue sous le nom de :", ["Scramble for Africa", "Cold War", "Renaissance", "Reformation"], 0,
+          "It is called the Scramble for Africa.", "On l'appelle la « ruée vers l'Afrique »."),
+        m(1, "One main European motive for colonisation was the search for:", "Un grand motif européen de colonisation fut la recherche de :", ["raw materials and markets", "religious freedom", "colder climates", "new languages"], 0,
+          "Colonies supplied raw materials and markets.", "Les colonies fournissaient matières premières et débouchés."),
+        m(1, "A system that governed through existing local rulers was called:", "Un système gouvernant par l'intermédiaire des chefs locaux s'appelait :", ["indirect rule", "assimilation", "apartheid", "federation"], 0,
+          "Britain often used indirect rule.", "La Grande-Bretagne pratiquait souvent l'administration indirecte."),
+      ]),
+      B("GO.HIST.NATIONALISM", "Nationalism (4 marks)", "Le nationalisme (4 points)", "", "", [
+        m(2, "The main nationalist party demanding independence and reunification in French Cameroon was the:", "Le principal parti nationaliste réclamant indépendance et réunification au Cameroun français était l'/le :", ["UPC", "UN", "RDPC", "SDF"], 0,
+          "The UPC led the nationalist struggle.", "L'UPC mena la lutte nationaliste."),
+        m(1, "Nationalism in Africa grew partly because of soldiers returning from:", "Le nationalisme en Afrique grandit en partie grâce aux soldats revenus de :", ["the Second World War", "the Berlin Conference", "the slave trade", "the Crusades"], 0,
+          "Ex-servicemen spread new political ideas after WWII.", "Les anciens combattants répandirent de nouvelles idées après la 2de Guerre."),
+        m(1, "A nationalist leader of the UPC was:", "Un dirigeant nationaliste de l'UPC fut :", ["Ruben Um Nyobè", "Paul Biya", "Lord Lugard", "Otto von Bismarck"], 0,
+          "Ruben Um Nyobè was a UPC leader.", "Ruben Um Nyobè fut un dirigeant de l'UPC."),
+        m(1, "Nationalists mainly demanded:", "Les nationalistes réclamaient surtout :", ["self-government and independence", "more plantations", "return to German rule", "a larger army"], 0,
+          "They sought self-rule and independence.", "Ils voulaient l'autonomie et l'indépendance."),
+      ]),
+      B("GO.HIST.UNITARY", "The unitary state (4 marks)", "L'État unitaire (4 points)", "", "", [
+        m(2, "The 1972 referendum changed Cameroon from a federation into a:", "Le référendum de 1972 transforma le Cameroun d'une fédération en un :", ["united (unitary) republic", "kingdom", "colony", "confederation"], 0,
+          "1972 created the United Republic of Cameroon.", "1972 créa la République unie du Cameroun."),
+        m(1, "The President who succeeded Ahidjo in 1982 was:", "Le président qui succéda à Ahidjo en 1982 fut :", ["Paul Biya", "John Ngu Foncha", "Félix Moumié", "Solomon Muna"], 0,
+          "Paul Biya became President in 1982.", "Paul Biya devint président en 1982."),
+        m(1, "In 1984 the country's name was changed to the:", "En 1984, le nom du pays devint la :", ["Republic of Cameroon", "United Republic of Cameroon", "Federal Republic", "Kamerun"], 0,
+          "The name became the Republic of Cameroon in 1984.", "Le nom devint République du Cameroun en 1984."),
+        m(1, "A multiparty system returned to Cameroon in the early:", "Le multipartisme revint au Cameroun au début des années :", ["1990s", "1960s", "1970s", "2010s"], 0,
+          "Multiparty politics returned in the early 1990s.", "Le multipartisme revint au début des années 1990."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-hist-3", exam: "GCE_O", subject: "HIST", kind: "PAPER", durationMin: dur("GCE_O", "HIST", 0, 3),
+    titleEn: "GCE O Level – History (0560) Paper 2, model paper 3", titleFr: "GCE O Level – Histoire (0560) Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.HIST.REUNIFICATION", "Question 1 – The road to reunification (20 marks)", "Question 1 – Le chemin vers la réunification (20 points)", "", "", [
+        es(2, "(a) Describe the main steps that led to the reunification of Cameroon between 1959 and 1961.", "(a) Décris les principales étapes qui menèrent à la réunification du Cameroun entre 1959 et 1961.", ess(7, 3, 2),
+          ["Cover French Cameroon's 1960 independence, the 1961 plebiscite in the British Cameroons, and the formation of the federation."],
+          ["Aborde l'indépendance du Cameroun français en 1960, le plébiscite de 1961 au Cameroun britannique et la formation de la fédération."]),
+        es(3, "(b) Explain three difficulties the new federal state faced after 1961.", "(b) Explique trois difficultés rencontrées par le nouvel État fédéral après 1961.", ess(6, 3, 2),
+          ["For example two inherited administrative systems, two official languages, and uneven development."],
+          ["Par exemple deux systèmes administratifs hérités, deux langues officielles, un développement inégal."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── History (A Level, 3 sujets) ─────────────────────────────────────────────────────────────────────────────────
+const A_HIST: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-hist-1", exam: "GCE_A", subject: "HIST", kind: "PAPER", durationMin: dur("GCE_A", "HIST", 10, 0),
+    titleEn: "GCE A Level – History Paper 1, model paper 1", titleFr: "GCE A Level – Histoire Paper 1, sujet type 1",
+    parts: [p1(10, [
+      B("GA.HIST.CMR_1800_1884", "Cameroon before colonisation (3 marks)", "Le Cameroun avant la colonisation (3 points)", "", "", [
+        m(2, "Before 1884, long-distance trade on the Cameroon coast was dominated by the:", "Avant 1884, le commerce côtier au long cours du Cameroun était dominé par les :", ["Duala middlemen", "Fulani herders", "Portuguese settlers", "German planters"], 0,
+          "Duala traders acted as middlemen between the interior and Europeans.", "Les commerçants douala servaient d'intermédiaires entre l'intérieur et les Européens."),
+        m(1, "The jihad of the early 19th century spread Islam in the north of Cameroon under the:", "Le djihad du début du XIXe siècle répandit l'islam au nord du Cameroun sous les :", ["Fulani (Fulbe)", "Duala", "Bamileke", "Portuguese"], 0,
+          "The Fulani jihad established Islamic lamidats in the north.", "Le djihad peul établit des lamidats islamiques au nord."),
+        m(1, "The main goods exchanged on the coast before colonisation included:", "Les principaux produits échangés sur la côte avant la colonisation comprenaient :", ["palm oil and ivory", "cars and oil", "wheat and tea", "cotton cloth only"], 0,
+          "Palm oil, ivory and other local goods were traded.", "On échangeait huile de palme, ivoire et autres produits locaux."),
+      ]),
+      B("GA.HIST.MANDATE", "Mandate administration (4 marks)", "L'administration sous mandat (4 points)", "", "", [
+        m(2, "A key difference between French and British rule was that the French practised:", "Une différence clé entre les administrations française et britannique était que les Français pratiquaient :", ["assimilation", "indirect rule", "self-government", "federalism"], 0,
+          "France used assimilation; Britain used indirect rule.", "La France pratiquait l'assimilation ; la Grande-Bretagne l'administration indirecte."),
+        m(1, "British Cameroons was administratively attached to:", "Le Cameroun britannique était rattaché administrativement au :", ["Nigeria", "Ghana", "Congo", "Chad"], 0,
+          "It was ruled as part of Nigeria.", "Il était administré comme partie du Nigeria."),
+        m(2, "Mandatory powers were required to report to the League of Nations through the:", "Les puissances mandataires devaient rendre compte à la Société des Nations par l'intermédiaire de la :", ["Permanent Mandates Commission", "Security Council", "World Bank", "Organisation of African Unity"], 0,
+          "The Permanent Mandates Commission reviewed annual reports.", "La Commission permanente des mandats examinait les rapports annuels."),
+        m(1, "Infrastructure built in French Cameroon included the:", "Les infrastructures construites au Cameroun français comprenaient le :", ["Douala–Yaoundé railway extension", "Trans-Saharan railway", "Suez Canal", "Aswan Dam"], 0,
+          "France extended the railway inland from Douala.", "La France prolongea le chemin de fer depuis Douala vers l'intérieur."),
+      ]),
+      B("GA.HIST.CMR_SINCE_1961", "Cameroon since 1961 (3 marks)", "Le Cameroun depuis 1961 (3 points)", "", "", [
+        m(2, "The 1961 federation of Cameroon was made up of:", "La fédération camerounaise de 1961 comprenait :", ["two federated states", "four states", "ten regions", "one unitary state"], 0,
+          "East and West Cameroon formed the federation.", "Le Cameroun oriental et occidental formèrent la fédération."),
+        m(1, "The single party for much of the post-1966 period was the:", "Le parti unique pendant une grande partie de la période après 1966 était l'/le :", ["CNU/UNC", "UPC", "SDF", "RDPC only after 1960"], 0,
+          "The CNU (UNC) was the single ruling party from 1966.", "Le CNU (UNC) fut le parti unique à partir de 1966."),
+        m(1, "The decentralisation and creation of regions is a feature of the constitution of:", "La décentralisation et la création des régions relèvent de la constitution de :", ["1996", "1961", "1972", "1884"], 0,
+          "The 1996 constitution provided for regions and decentralisation.", "La constitution de 1996 prévoit les régions et la décentralisation."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-hist-2", exam: "GCE_A", subject: "HIST", kind: "PAPER", durationMin: dur("GCE_A", "HIST", 10, 0),
+    titleEn: "GCE A Level – History Paper 1, model paper 2", titleFr: "GCE A Level – Histoire Paper 1, sujet type 2",
+    parts: [p1(10, [
+      B("GA.HIST.AFRICA", "Africa in the 20th century (4 marks)", "L'Afrique au XXe siècle (4 points)", "", "", [
+        m(2, "The year 1960 is called the 'Year of Africa' because many colonies gained:", "L'année 1960 est appelée « l'année de l'Afrique » car de nombreuses colonies obtinrent :", ["independence", "new borders", "oil", "the vote for women only"], 0,
+          "About 17 African states became independent in 1960.", "Environ 17 États africains devinrent indépendants en 1960."),
+        m(1, "The Organisation of African Unity (OAU) was founded in 1963 in:", "L'Organisation de l'unité africaine (OUA) fut fondée en 1963 à :", ["Addis Ababa", "Lagos", "Dakar", "Cairo"], 0,
+          "The OAU was founded in Addis Ababa.", "L'OUA fut fondée à Addis-Abeba."),
+        m(2, "Pan-Africanism mainly promoted:", "Le panafricanisme promouvait surtout :", ["unity and solidarity of African peoples", "European investment", "the slave trade", "colonial borders"], 0,
+          "Pan-Africanism sought the unity of African peoples.", "Le panafricanisme visait l'unité des peuples africains."),
+        m(1, "The system of racial segregation in South Africa was called:", "Le système de ségrégation raciale en Afrique du Sud s'appelait :", ["apartheid", "assimilation", "mandate", "federation"], 0,
+          "Apartheid was the policy of racial segregation.", "L'apartheid était la politique de ségrégation raciale."),
+      ]),
+      B("GA.HIST.WORLD", "The wider world (3 marks)", "Le monde (3 points)", "", "", [
+        m(2, "The period of tension between the USA and the USSR after 1945 is called the:", "La période de tension entre les États-Unis et l'URSS après 1945 s'appelle la :", ["Cold War", "Scramble for Africa", "Renaissance", "Reformation"], 0,
+          "The Cold War was the post-1945 superpower rivalry.", "La guerre froide fut la rivalité des superpuissances après 1945."),
+        m(1, "The international body founded in 1945 to keep peace is the:", "L'organisation internationale fondée en 1945 pour maintenir la paix est l'/le :", ["United Nations", "League of Nations", "NATO", "OAU"], 0,
+          "The United Nations was founded in 1945.", "L'ONU fut fondée en 1945."),
+        m(1, "Decolonisation accelerated after which global conflict?", "La décolonisation s'accéléra après quel conflit mondial ?", ["the Second World War", "the First World War", "the Franco-Prussian War", "the Boer War"], 0,
+          "Decolonisation accelerated after WWII.", "La décolonisation s'accéléra après la 2de Guerre mondiale."),
+      ]),
+      B("GA.HIST.GERMAN", "German Kamerun revisited (3 marks)", "Le Kamerun allemand (rappel) (3 points)", "", "", [
+        m(1, "German economic policy in Kamerun centred on:", "La politique économique allemande au Kamerun reposait sur :", ["large plantations", "heavy industry", "banking", "tourism"], 0,
+          "Plantation agriculture was central to German policy.", "L'agriculture de plantation était au cœur de la politique allemande."),
+        m(2, "Resistance to German rule included the revolt of the:", "La résistance à la domination allemande comprit la révolte des :", ["Bakweri and others", "French settlers", "British traders", "League of Nations"], 0,
+          "Several peoples, such as the Bakweri, resisted German rule.", "Plusieurs peuples, comme les Bakweri, résistèrent aux Allemands."),
+        m(1, "German colonial rule in Kamerun lasted roughly:", "La domination coloniale allemande au Kamerun dura environ :", ["30 years", "5 years", "100 years", "1 year"], 0,
+          "From 1884 to 1916 is about 30 years.", "De 1884 à 1916, soit environ 30 ans."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-hist-3", exam: "GCE_A", subject: "HIST", kind: "PAPER", durationMin: dur("GCE_A", "HIST", 0, 2),
+    titleEn: "GCE A Level – History Paper 2, model paper 3", titleFr: "GCE A Level – Histoire Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.HIST.CMR_SINCE_1961", "Essay – nation-building in Cameroon (25 marks)", "Dissertation – construction nationale au Cameroun (25 points)", "", "", [
+        es(3, "Assess the main challenges Cameroon faced in building a united nation between 1961 and 1996, and how the state responded to them.", "Apprécie les principaux défis rencontrés par le Cameroun pour bâtir une nation unie entre 1961 et 1996, et la façon dont l'État y répondit.", ess(14, 6, 5),
+          ["Discuss bilingualism, the move from federation to unitary state (1972), economic integration and the 1996 constitution.", "Support each point with specific evidence and reach a reasoned judgement."],
+          ["Traite du bilinguisme, du passage de la fédération à l'État unitaire (1972), de l'intégration économique et de la constitution de 1996.", "Appuie chaque point sur des faits précis et conclus par un jugement motivé."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Philosophy (A Level, 3 sujets) ──────────────────────────────────────────────────────────────────────────────
+const A_PHILO: PaperSeed[] = [
+  paper({
+    id: "paper-gce_a-philo-1", exam: "GCE_A", subject: "PHILO", kind: "PAPER", durationMin: dur("GCE_A", "PHILO", 10, 0),
+    titleEn: "GCE A Level – Philosophy Paper 1, model paper 1", titleFr: "GCE A Level – Philosophie Paper 1, sujet type 1",
+    parts: [p1(10, [
+      B("GA.PHILO.PROP_LOGIC", "Propositional logic (4 marks)", "Logique propositionnelle (4 points)", "", "", [
+        m(2, "The compound statement 'p AND q' is true only when:", "La proposition composée « p ET q » n'est vraie que si :", ["both p and q are true", "at least one is true", "both are false", "p is false"], 0,
+          "A conjunction is true only if both parts are true.", "Une conjonction n'est vraie que si les deux parties le sont."),
+        m(1, "The negation of a true statement is:", "La négation d'une proposition vraie est :", ["false", "true", "undefined", "also true"], 0,
+          "Negation reverses the truth value.", "La négation inverse la valeur de vérité."),
+        m(2, "'p OR q' (inclusive) is false only when:", "« p OU q » (inclusif) n'est fausse que si :", ["both p and q are false", "both are true", "p is true", "q is true"], 0,
+          "An inclusive disjunction is false only if both parts are false.", "Une disjonction inclusive n'est fausse que si les deux parties sont fausses."),
+        m(1, "A statement that is always true regardless of its parts is a:", "Une proposition toujours vraie quelles que soient ses parties est une :", ["tautology", "contradiction", "contingency", "premise"], 0,
+          "An always-true statement is a tautology.", "Une proposition toujours vraie est une tautologie."),
+      ]),
+      B("GA.PHILO.SYLLOGISM", "The syllogism (3 marks)", "Le syllogisme (3 points)", "", "", [
+        m(2, "A categorical syllogism has how many terms?", "Un syllogisme catégorique comporte combien de termes ?", ["three", "two", "four", "five"], 0,
+          "A valid categorical syllogism has exactly three terms.", "Un syllogisme catégorique valide a exactement trois termes."),
+        m(1, "'All men are mortal; Socrates is a man; therefore Socrates is mortal.' The conclusion is:", "« Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel. » La conclusion est :", ["valid", "invalid", "a premise", "a fallacy"], 0,
+          "The conclusion follows validly from the premises.", "La conclusion découle valablement des prémisses."),
+        m(2, "Using four terms in a syllogism produces the fallacy of:", "Employer quatre termes dans un syllogisme produit le sophisme :", ["four terms", "affirming the consequent", "composition", "circular reasoning"], 0,
+          "A fourth term breaks the structure: the fallacy of four terms.", "Un quatrième terme brise la structure : sophisme des quatre termes."),
+      ]),
+      B("GA.PHILO.KNOWLEDGE", "Theory of knowledge (3 marks)", "Théorie de la connaissance (3 points)", "", "", [
+        m(2, "The view that knowledge comes mainly from sense experience is called:", "La thèse selon laquelle la connaissance vient surtout de l'expérience sensible s'appelle l'/le :", ["empiricism", "rationalism", "scepticism", "idealism"], 0,
+          "Empiricism grounds knowledge in experience.", "L'empirisme fonde la connaissance sur l'expérience."),
+        m(1, "The view that reason is the main source of knowledge is called:", "La thèse selon laquelle la raison est la source principale de la connaissance s'appelle le :", ["rationalism", "empiricism", "relativism", "dogmatism"], 0,
+          "Rationalism grounds knowledge in reason.", "Le rationalisme fonde la connaissance sur la raison."),
+        m(1, "A classic definition analyses knowledge as justified true:", "Une définition classique analyse la connaissance comme croyance vraie et :", ["belief", "doubt", "opinion", "perception"], 0,
+          "Knowledge is often defined as justified true belief.", "La connaissance est souvent définie comme croyance vraie justifiée."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-philo-2", exam: "GCE_A", subject: "PHILO", kind: "PAPER", durationMin: dur("GCE_A", "PHILO", 10, 0),
+    titleEn: "GCE A Level – Philosophy Paper 1, model paper 2", titleFr: "GCE A Level – Philosophie Paper 1, sujet type 2",
+    parts: [p1(10, [
+      B("GA.PHILO.INFERENCE", "Inference (4 marks)", "L'inférence (4 points)", "", "", [
+        m(2, "Reasoning from a general rule to a particular case is:", "Raisonner d'une règle générale vers un cas particulier est une :", ["deduction", "induction", "analogy", "abduction"], 0,
+          "Deduction moves from general to particular.", "La déduction va du général au particulier."),
+        m(2, "Reasoning from particular observations to a general conclusion is:", "Raisonner d'observations particulières vers une conclusion générale est une :", ["induction", "deduction", "contradiction", "negation"], 0,
+          "Induction generalises from particular cases.", "L'induction généralise à partir de cas particuliers."),
+        m(1, "In a valid deductive argument, if the premises are true the conclusion is:", "Dans un argument déductif valide, si les prémisses sont vraies, la conclusion est :", ["necessarily true", "probably true", "possibly false", "irrelevant"], 0,
+          "Validity guarantees the conclusion if premises are true.", "La validité garantit la conclusion si les prémisses sont vraies."),
+        m(1, "An argument can be valid yet have a false conclusion when:", "Un argument peut être valide tout en ayant une conclusion fausse quand :", ["a premise is false", "it has three terms", "it is deductive", "it is long"], 0,
+          "Validity concerns form; a false premise can give a false conclusion.", "La validité porte sur la forme ; une prémisse fausse peut donner une conclusion fausse."),
+      ]),
+      B("GA.PHILO.ANCIENT", "Ancient philosophy (3 marks)", "Philosophie antique (3 points)", "", "", [
+        m(2, "The method of questioning associated with Socrates is the:", "La méthode de questionnement associée à Socrate est la :", ["Socratic (maieutic) method", "scientific method", "dialectical materialism", "syllogism"], 0,
+          "Socrates used questioning (maieutics) to draw out ideas.", "Socrate utilisait le questionnement (maïeutique) pour faire accoucher les idées."),
+        m(1, "Plato's theory holds that true reality consists of eternal:", "La théorie de Platon soutient que la vraie réalité est faite de :", ["Forms (Ideas)", "atoms only", "sense data", "numbers of money"], 0,
+          "Plato's Forms are the eternal realities.", "Les Formes (Idées) de Platon sont les réalités éternelles."),
+        m(1, "Aristotle is best known in logic for developing the:", "Aristote est surtout connu en logique pour avoir développé le :", ["syllogism", "calculus", "scientific method of Newton", "social contract"], 0,
+          "Aristotle systematised the syllogism.", "Aristote a systématisé le syllogisme."),
+      ]),
+      B("GA.PHILO.AFRICAN", "African philosophy (3 marks)", "Philosophie africaine (3 points)", "", "", [
+        m(2, "The ethical idea often summarised as 'I am because we are' is:", "L'idée éthique souvent résumée par « je suis parce que nous sommes » est :", ["Ubuntu / communalism", "individualism", "scepticism", "dualism"], 0,
+          "Ubuntu stresses community and shared humanity.", "L'ubuntu met l'accent sur la communauté et l'humanité partagée."),
+        m(1, "A central concern of much African philosophy is the relation between the individual and the:", "Une préoccupation centrale d'une grande part de la philosophie africaine est la relation entre l'individu et la :", ["community", "stock market", "machine", "empire"], 0,
+          "The individual–community relation is central.", "La relation individu–communauté est centrale."),
+        m(1, "The debate on whether there is a distinctly African philosophy is part of:", "Le débat sur l'existence d'une philosophie proprement africaine relève de la :", ["metaphilosophy", "chemistry", "astronomy", "economics"], 0,
+          "Questioning the nature of philosophy itself is metaphilosophy.", "Interroger la nature même de la philosophie, c'est la métaphilosophie."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_a-philo-3", exam: "GCE_A", subject: "PHILO", kind: "PAPER", durationMin: dur("GCE_A", "PHILO", 0, 2),
+    titleEn: "GCE A Level – Philosophy Paper 2, model paper 3", titleFr: "GCE A Level – Philosophie Paper 2, sujet type 3",
+    parts: [p2([
+      B("GA.PHILO.KNOWLEDGE", "Essay – sources of knowledge (25 marks)", "Dissertation – les sources de la connaissance (25 points)", "", "", [
+        es(3, "'All our knowledge comes from experience.' Discuss, contrasting empiricism and rationalism and defending a reasoned position.", "« Toute notre connaissance vient de l'expérience. » Discute, en opposant empirisme et rationalisme, et défends une position argumentée.", ess(14, 6, 5),
+          ["Explain empiricism and rationalism clearly.", "Weigh arguments on both sides with examples, then defend a conclusion."],
+          ["Expose clairement empirisme et rationalisme.", "Pèse les arguments des deux camps avec des exemples, puis défends une conclusion."]),
+      ]),
+    ])],
+  }),
+];
+
 export const PAPERS_GCE_EXTRA: PaperSeed[] = [
-  ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO,
-  ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT,
+  ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO, ...O_GEO, ...O_HIST,
+  ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO,
 ];
