@@ -807,4 +807,504 @@ export const PAPERS_BAC_SCI: PaperSeed[] = [
       },
     ],
   }),
+
+  // ═══════════════════════════════ BAC D ═══════════════════════════════
+  // ───────────────────────────── BAC D – Mathématiques, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-math-3",
+    exam: "BAC_D",
+    subject: "MATH",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – Mathématiques, sujet type n° 3",
+    titleEn: "Baccalaureate D – Mathematics, model paper no. 3",
+    durationMin: mockMinutes("BAC_D", "MATH", 8, 3),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (13 points)",
+        titleEn: "Part A – Assessment of resources (13 marks)",
+        blocks: [
+          {
+            topic: "FM.EXP",
+            titleFr: "Exercice 1 – Fonction exponentielle (4 points)",
+            titleEn: "Exercise 1 – Exponential function (4 marks)",
+            stemFr: "Soit f définie sur ℝ par f(x) = eˣ − x.",
+            stemEn: "Let f be defined on ℝ by f(x) = eˣ − x.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Résolvez f ′(x) = 0.", en: "1° Solve f ′(x) = 0.", ans: 0, sFr: ["f ′(x) = eˣ − 1.", "f ′(x) = 0 ⇔ eˣ = 1 ⇔ x = 0."], sEn: ["f ′(x) = eˣ − 1.", "f ′(x) = 0 ⇔ eˣ = 1 ⇔ x = 0."] }),
+              num({ d: 2, points: 2, fr: "2° Calculez le minimum de f (valeur f(0)).", en: "2° Compute the minimum of f (the value f(0)).", ans: 1, sFr: ["f(0) = e⁰ − 0 = 1 − 0.", "f(0) = 1."], sEn: ["f(0) = e⁰ − 0 = 1 − 0.", "f(0) = 1."] }),
+            ],
+          },
+          {
+            topic: "MATH.PROBA",
+            titleFr: "Exercice 2 – Probabilités conditionnelles (5 points)",
+            titleEn: "Exercise 2 – Conditional probability (5 marks)",
+            stemFr: "Dans un troupeau, 20 % des vaches sont malades. Un test est positif pour 90 % des vaches malades et pour 10 % des vaches saines.",
+            stemEn: "In a herd, 20% of the cows are sick. A test is positive for 90% of the sick cows and for 10% of the healthy cows.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez la probabilité qu'une vache soit malade ET testée positive.", en: "1° Compute the probability that a cow is sick AND tests positive.", ans: 0.18, tol: 0.001, sFr: ["P = P(malade) × P(positif | malade) = 0,20 × 0,90.", "P = 0,18."], sEn: ["P = P(sick) × P(positive | sick) = 0.20 × 0.90.", "P = 0.18."] }),
+              num({ d: 2, points: 1.5, fr: "2° Calculez la probabilité qu'une vache soit testée positive.", en: "2° Compute the probability that a cow tests positive.", ans: 0.26, tol: 0.001, sFr: ["P(positif) = 0,20×0,90 + 0,80×0,10 = 0,18 + 0,08.", "P(positif) = 0,26."], sEn: ["P(positive) = 0.20×0.90 + 0.80×0.10 = 0.18 + 0.08.", "P(positive) = 0.26."] }),
+              num({ d: 3, points: 1.5, fr: "3° Une vache est positive. Quelle est la probabilité qu'elle soit malade (à 10⁻³ près) ?", en: "3° A cow tests positive. What is the probability it is sick (to 10⁻³)?", ans: 0.692, tol: 0.001, sFr: ["P(malade | positif) = 0,18 / 0,26.", "≈ 0,692."], sEn: ["P(sick | positive) = 0.18 / 0.26.", "≈ 0.692."] }),
+            ],
+          },
+          {
+            topic: "FM.STATS2",
+            titleFr: "Exercice 3 – Statistiques à deux variables (4 points)",
+            titleEn: "Exercise 3 – Bivariate statistics (4 marks)",
+            stemFr: "Une entreprise relève ses dépenses de publicité x et ses ventes y (en millions de FCFA) : (1 ; 3), (2 ; 5), (3 ; 6) et (4 ; 8).",
+            stemEn: "A company records its advertising spend x and its sales y (in million FCFA): (1; 3), (2; 5), (3; 6) and (4; 8).",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez la moyenne x̄.", en: "1° Compute the mean x̄.", ans: 2.5, sFr: ["x̄ = (1 + 2 + 3 + 4)/4 = 10/4.", "x̄ = 2,5."], sEn: ["x̄ = (1 + 2 + 3 + 4)/4 = 10/4.", "x̄ = 2.5."] }),
+              num({ d: 1, points: 1.5, fr: "2° Calculez la moyenne ȳ.", en: "2° Compute the mean ȳ.", ans: 5.5, sFr: ["ȳ = (3 + 5 + 6 + 8)/4 = 22/4.", "ȳ = 5,5."], sEn: ["ȳ = (3 + 5 + 6 + 8)/4 = 22/4.", "ȳ = 5.5."] }),
+              mcq({ d: 2, points: 1, fr: "3° La corrélation entre x et y est :", en: "3° The correlation between x and y is:", c: [{ fr: "Positive", en: "Positive" }, { fr: "Négative", en: "Negative" }, { fr: "Nulle", en: "Zero" }, { fr: "Impossible à dire", en: "Impossible to tell" }], ok: 0, sFr: ["Quand x augmente, y augmente aussi.", "La corrélation est positive."], sEn: ["As x increases, y also increases.", "The correlation is positive."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (7 points)",
+        titleEn: "Part B – Assessment of skills (7 marks)",
+        blocks: [
+          {
+            topic: "FM.LN",
+            titleFr: "Situation – Le refroidissement d'un four de boulangerie à Maroua (7 points)",
+            titleEn: "Situation – Cooling a bakery oven in Maroua (7 marks)",
+            stemFr: "Après l'arrêt du four d'une boulangerie de Maroua, sa température (en °C) suit θ(t) = 25 + 175 e^(−0,05t), t en minutes. Le boulanger veut enfourner une nouvelle pâte dès que la température descend à 60 °C.",
+            stemEn: "After a Maroua bakery oven is switched off, its temperature (in °C) follows θ(t) = 25 + 175 e^(−0.05t), t in minutes. The baker wants to load a new dough as soon as the temperature drops to 60 °C.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : quelle est la température du four à l'arrêt (t = 0), en °C ?", en: "Task 1: what is the oven temperature at switch-off (t = 0), in °C?", ans: 200, sFr: ["θ(0) = 25 + 175 e⁰ = 25 + 175.", "θ(0) = 200 °C."], sEn: ["θ(0) = 25 + 175 e⁰ = 25 + 175.", "θ(0) = 200 °C."] }),
+              num({ d: 3, points: 2, fr: "Tâche 2 : au bout de combien de minutes la température atteint-elle 60 °C (à 0,1 près) ?", en: "Task 2: after how many minutes does the temperature reach 60 °C (to 0.1)?", ans: 32.19, tol: 0.1, sFr: ["60 = 25 + 175 e^(−0,05t) ⇔ 35 = 175 e^(−0,05t) ⇔ e^(−0,05t) = 0,2.", "−0,05t = ln 0,2 ⇒ t = 20 ln 5 ≈ 32,19 min."], sEn: ["60 = 25 + 175 e^(−0.05t) ⇔ 35 = 175 e^(−0.05t) ⇔ e^(−0.05t) = 0.2.", "−0.05t = ln 0.2 ⇒ t = 20 ln 5 ≈ 32.19 min."] }),
+              essay({ d: 2, fr: "Tâche 3 : le boulanger peut-il enfourner après 30 min ? Justifiez par un calcul et conseillez-le.", en: "Task 3: can the baker load the oven after 30 min? Justify with a calculation and advise him.", rubric: crit(1, 1, 0.5), sFr: ["θ(30) = 25 + 175 e^(−1,5) ≈ 25 + 175 × 0,223 ≈ 64 °C.", "64 °C > 60 °C : la pâte risque de cuire trop vite.", "Conseil : attendre environ 32 min pour atteindre 60 °C."], sEn: ["θ(30) = 25 + 175 e^(−1.5) ≈ 25 + 175 × 0.223 ≈ 64 °C.", "64 °C > 60 °C: the dough risks cooking too fast.", "Advice: wait about 32 min to reach 60 °C."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC D – Physique, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-phy-2",
+    exam: "BAC_D",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – Physique, sujet type n° 2",
+    titleEn: "Baccalaureate D – Physics, model paper no. 2",
+    durationMin: mockMinutes("BAC_D", "PHY", 8, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (14 points)",
+        titleEn: "Part A – Assessment of resources (14 marks)",
+        blocks: [
+          {
+            topic: "PHY.MECANIQUE",
+            titleFr: "Exercice 1 – Mouvement rectiligne (5 points)",
+            titleEn: "Exercise 1 – Rectilinear motion (5 marks)",
+            stemFr: "Un chariot part du repos et descend un plan incliné avec une accélération constante a = 2 m/s².",
+            stemEn: "A cart starts from rest and goes down an incline with constant acceleration a = 2 m/s².",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez sa vitesse après 3 s, en m/s.", en: "1° Compute its speed after 3 s, in m/s.", ans: 6, sFr: ["v = a t = 2 × 3.", "v = 6 m/s."], sEn: ["v = a t = 2 × 3.", "v = 6 m/s."] }),
+              num({ d: 2, points: 1.5, fr: "2° Calculez la distance parcourue en 3 s, en mètres.", en: "2° Compute the distance covered in 3 s, in metres.", ans: 9, sFr: ["d = ½ a t² = ½ × 2 × 3².", "d = 9 m."], sEn: ["d = ½ a t² = ½ × 2 × 3².", "d = 9 m."] }),
+              tf({ d: 2, points: 2, fr: "3° Vrai ou faux : le mouvement est uniformément accéléré.", en: "3° True or false: the motion is uniformly accelerated.", ok: true, sFr: ["L'accélération est constante et non nulle.", "Le mouvement est donc uniformément accéléré : vrai."], sEn: ["The acceleration is constant and non-zero.", "So the motion is uniformly accelerated: true."] }),
+            ],
+          },
+          {
+            topic: "PHY.ELECTRICITE",
+            titleFr: "Exercice 2 – Loi d'Ohm et puissance (5 points)",
+            titleEn: "Exercise 2 – Ohm's law and power (5 marks)",
+            stemFr: "Un conducteur ohmique de résistance R = 50 Ω est soumis à une tension continue U = 10 V.",
+            stemEn: "A resistor R = 50 Ω is subjected to a constant voltage U = 10 V.",
+            questions: [
+              num({ d: 1, points: 1.5, fr: "1° Calculez l'intensité I qui le traverse, en ampères.", en: "1° Compute the current I through it, in amperes.", ans: 0.2, sFr: ["I = U/R = 10/50.", "I = 0,2 A."], sEn: ["I = U/R = 10/50.", "I = 0.2 A."] }),
+              num({ d: 2, points: 1.5, fr: "2° Calculez la puissance dissipée P = U·I, en watts.", en: "2° Compute the dissipated power P = U·I, in watts.", ans: 2, sFr: ["P = U I = 10 × 0,2.", "P = 2 W."], sEn: ["P = U I = 10 × 0.2.", "P = 2 W."] }),
+              num({ d: 2, points: 2, fr: "3° Calculez l'énergie dissipée en 1 heure, en joules.", en: "3° Compute the energy dissipated in 1 hour, in joules.", ans: 7200, sFr: ["E = P t = 2 × 3 600.", "E = 7 200 J."], sEn: ["E = P t = 2 × 3,600.", "E = 7,200 J."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.OSC_MECA",
+            titleFr: "Exercice 3 – Pendule simple (4 points)",
+            titleEn: "Exercise 3 – Simple pendulum (4 marks)",
+            stemFr: "Un pendule simple de longueur L = 1 m oscille avec de petites amplitudes. On prend g = 10 m/s² et π ≈ 3,14.",
+            stemEn: "A simple pendulum of length L = 1 m oscillates with small amplitudes. Take g = 10 m/s² and π ≈ 3.14.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez la période T = 2π√(L/g), en secondes (à 0,02 près).", en: "1° Compute the period T = 2π√(L/g), in seconds (to 0.02).", ans: 1.99, tol: 0.02, sFr: ["T = 2π√(1/10) = 2 × 3,14 × 0,316.", "T ≈ 1,99 s."], sEn: ["T = 2π√(1/10) = 2 × 3.14 × 0.316.", "T ≈ 1.99 s."] }),
+              tf({ d: 2, points: 2, fr: "2° Vrai ou faux : la période d'un pendule simple ne dépend pas de la masse.", en: "2° True or false: the period of a simple pendulum does not depend on the mass.", ok: true, sFr: ["T = 2π√(L/g) ne contient pas la masse.", "La période est indépendante de la masse : vrai."], sEn: ["T = 2π√(L/g) does not contain the mass.", "The period is independent of the mass: true."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (6 points)",
+        titleEn: "Part B – Assessment of skills (6 marks)",
+        blocks: [
+          {
+            topic: "PHY.NUCLEAIRE",
+            titleFr: "Situation – La médecine nucléaire à l'hôpital de Yaoundé (6 points)",
+            titleEn: "Situation – Nuclear medicine at the Yaoundé hospital (6 marks)",
+            stemFr: "En imagerie médicale, on utilise le technétium 99m, de demi-vie T = 6 h. À 8 h, on injecte à un patient une activité A₀ = 800 MBq.",
+            stemEn: "In medical imaging, technetium-99m with half-life T = 6 h is used. At 8 a.m., a patient receives an activity A₀ = 800 MBq.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : quelle est l'activité à 14 h, en MBq ?", en: "Task 1: what is the activity at 2 p.m., in MBq?", ans: 400, sFr: ["De 8 h à 14 h : 6 h = 1 demi-vie.", "A = A₀/2 = 800/2 = 400 MBq."], sEn: ["From 8 a.m. to 2 p.m.: 6 h = 1 half-life.", "A = A₀/2 = 800/2 = 400 MBq."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : quelle est l'activité à 20 h, en MBq ?", en: "Task 2: what is the activity at 8 p.m., in MBq?", ans: 200, sFr: ["De 8 h à 20 h : 12 h = 2 demi-vies.", "A = A₀/2² = 800/4 = 200 MBq."], sEn: ["From 8 a.m. to 8 p.m.: 12 h = 2 half-lives.", "A = A₀/2² = 800/4 = 200 MBq."] }),
+              essay({ d: 2, fr: "Tâche 3 : pourquoi préfère-t-on un radioélément de courte demi-vie en médecine ? Argumentez.", en: "Task 3: why is a short-half-life radioelement preferred in medicine? Argue.", rubric: crit(1, 0.5, 0), sFr: ["L'activité chute rapidement, ce qui limite l'exposition du patient aux rayonnements.", "Le produit disparaît vite de l'organisme après l'examen.", "Conclusion : une courte demi-vie réduit le risque pour la santé du patient."], sEn: ["The activity falls quickly, limiting the patient's radiation exposure.", "The product leaves the body soon after the examination.", "Conclusion: a short half-life reduces the health risk to the patient."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC D – Physique, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-phy-3",
+    exam: "BAC_D",
+    subject: "PHY",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – Physique, sujet type n° 3",
+    titleEn: "Baccalaureate D – Physics, model paper no. 3",
+    durationMin: mockMinutes("BAC_D", "PHY", 8, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (14 points)",
+        titleEn: "Part A – Assessment of resources (14 marks)",
+        blocks: [
+          {
+            topic: "FS.PHY.ALTERNATIF",
+            titleFr: "Exercice 1 – Transformateur (5 points)",
+            titleEn: "Exercise 1 – Transformer (5 marks)",
+            stemFr: "Un transformateur abaisseur idéal possède un primaire de N₁ = 1 000 spires sous U₁ = 220 V et doit délivrer U₂ = 22 V au secondaire.",
+            stemEn: "An ideal step-down transformer has a primary of N₁ = 1,000 turns under U₁ = 220 V and must deliver U₂ = 22 V at the secondary.",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez le nombre de spires N₂ du secondaire.", en: "1° Compute the number of turns N₂ of the secondary.", ans: 100, sFr: ["U₂/U₁ = N₂/N₁ ⇒ N₂ = N₁ × U₂/U₁ = 1 000 × 22/220.", "N₂ = 100 spires."], sEn: ["U₂/U₁ = N₂/N₁ ⇒ N₂ = N₁ × U₂/U₁ = 1,000 × 22/220.", "N₂ = 100 turns."] }),
+              num({ d: 2, points: 1.5, fr: "2° Pour une puissance P = 44 W au secondaire, calculez I₂ = P/U₂, en ampères.", en: "2° For a power P = 44 W at the secondary, compute I₂ = P/U₂, in amperes.", ans: 2, sFr: ["I₂ = P/U₂ = 44/22.", "I₂ = 2 A."], sEn: ["I₂ = P/U₂ = 44/22.", "I₂ = 2 A."] }),
+              tf({ d: 2, points: 1.5, fr: "3° Vrai ou faux : un transformateur fonctionne en courant continu.", en: "3° True or false: a transformer works with direct current.", ok: false, sFr: ["Le transformateur a besoin d'un flux variable, donc d'un courant alternatif.", "En courant continu, il ne fonctionne pas : faux."], sEn: ["A transformer needs a varying flux, so an alternating current.", "With direct current it does not work: false."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.GRAVITATION",
+            titleFr: "Exercice 2 – Poids et gravitation (5 points)",
+            titleEn: "Exercise 2 – Weight and gravitation (5 marks)",
+            stemFr: "On considère un astronaute de masse m = 60 kg. On donne g_Terre = 10 N/kg et g_Lune = 1,6 N/kg.",
+            stemEn: "Consider an astronaut of mass m = 60 kg. Take g_Earth = 10 N/kg and g_Moon = 1.6 N/kg.",
+            questions: [
+              num({ d: 1, points: 2, fr: "1° Calculez son poids sur la Terre, en newtons.", en: "1° Compute his weight on Earth, in newtons.", ans: 600, sFr: ["P = m g = 60 × 10.", "P = 600 N."], sEn: ["P = m g = 60 × 10.", "P = 600 N."] }),
+              num({ d: 1, points: 1.5, fr: "2° Calculez son poids sur la Lune, en newtons.", en: "2° Compute his weight on the Moon, in newtons.", ans: 96, sFr: ["P = m g_Lune = 60 × 1,6.", "P = 96 N."], sEn: ["P = m g_Moon = 60 × 1.6.", "P = 96 N."] }),
+              tf({ d: 2, points: 1.5, fr: "3° Vrai ou faux : la masse de l'astronaute est la même sur la Terre et sur la Lune.", en: "3° True or false: the astronaut's mass is the same on Earth and on the Moon.", ok: true, sFr: ["La masse est une grandeur invariable ; seul le poids change.", "Vrai."], sEn: ["Mass is an invariant quantity; only weight changes.", "True."] }),
+            ],
+          },
+          {
+            topic: "FS.PHY.PHOTON",
+            titleFr: "Exercice 3 – Énergie d'un photon (4 points)",
+            titleEn: "Exercise 3 – Photon energy (4 marks)",
+            stemFr: "On étudie une lumière de longueur d'onde λ = 500 nm. On donne c = 3×10⁸ m/s et h = 6,6×10⁻³⁴ J·s.",
+            stemEn: "Light of wavelength λ = 500 nm is studied. Take c = 3×10⁸ m/s and h = 6.6×10⁻³⁴ J·s.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez l'énergie d'un photon E = hc/λ, en joules.", en: "1° Compute the energy of a photon E = hc/λ, in joules.", ans: 3.96e-19, tol: 1e-21, sFr: ["E = hc/λ = (6,6×10⁻³⁴ × 3×10⁸) / (500×10⁻⁹).", "E = 3,96×10⁻¹⁹ J."], sEn: ["E = hc/λ = (6.6×10⁻³⁴ × 3×10⁸) / (500×10⁻⁹).", "E = 3.96×10⁻¹⁹ J."] }),
+              mcq({ d: 2, points: 2, fr: "2° Un photon de plus courte longueur d'onde transporte une énergie :", en: "2° A photon of shorter wavelength carries an energy that is:", c: [{ fr: "Plus grande", en: "Larger" }, { fr: "Plus petite", en: "Smaller" }, { fr: "Identique", en: "The same" }, { fr: "Nulle", en: "Zero" }], ok: 0, sFr: ["E = hc/λ : l'énergie est inversement proportionnelle à λ.", "Une plus courte longueur d'onde donne une énergie plus grande."], sEn: ["E = hc/λ: energy is inversely proportional to λ.", "A shorter wavelength gives a larger energy."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (6 points)",
+        titleEn: "Part B – Assessment of skills (6 marks)",
+        blocks: [
+          {
+            topic: "PHY.ELECTRICITE",
+            titleFr: "Situation – La facture d'électricité d'une famille à Bafia (6 points)",
+            titleEn: "Situation – A family's electricity bill in Bafia (6 marks)",
+            stemFr: "Une famille de Bafia utilise 5 lampes de 60 W, allumées 5 heures par jour. Le prix du kilowattheure est de 80 FCFA.",
+            stemEn: "A family in Bafia uses 5 lamps of 60 W, on for 5 hours a day. The price of a kilowatt-hour is 80 FCFA.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : calculez l'énergie consommée par jour, en kWh.", en: "Task 1: compute the energy used per day, in kWh.", ans: 1.5, sFr: ["Puissance totale = 5 × 60 = 300 W ; énergie = 300 × 5 = 1 500 Wh.", "= 1,5 kWh."], sEn: ["Total power = 5 × 60 = 300 W; energy = 300 × 5 = 1,500 Wh.", "= 1.5 kWh."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez le coût pour 30 jours, en FCFA.", en: "Task 2: compute the cost for 30 days, in FCFA.", ans: 3600, sFr: ["Énergie mensuelle = 1,5 × 30 = 45 kWh.", "Coût = 45 × 80 = 3 600 FCFA."], sEn: ["Monthly energy = 1.5 × 30 = 45 kWh.", "Cost = 45 × 80 = 3,600 FCFA."] }),
+              essay({ d: 2, fr: "Tâche 3 : en remplaçant les lampes par des LED de 10 W, quelle économie mensuelle réalise-t-on ? Justifiez.", en: "Task 3: replacing the lamps with 10 W LEDs, what monthly saving is achieved? Justify.", rubric: crit(1, 0.5, 0), sFr: ["Avec les LED : 5 × 10 × 5 = 250 Wh/jour = 0,25 kWh ; coût mensuel = 0,25 × 30 × 80 = 600 FCFA.", "Économie = 3 600 − 600 = 3 000 FCFA par mois.", "Conclusion : les LED divisent la facture d'éclairage par 6."], sEn: ["With LEDs: 5 × 10 × 5 = 250 Wh/day = 0.25 kWh; monthly cost = 0.25 × 30 × 80 = 600 FCFA.", "Saving = 3,600 − 600 = 3,000 FCFA per month.", "Conclusion: LEDs cut the lighting bill by a factor of 6."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC D – Chimie, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-chi-2",
+    exam: "BAC_D",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – Chimie, sujet type n° 2",
+    titleEn: "Baccalaureate D – Chemistry, model paper no. 2",
+    durationMin: mockMinutes("BAC_D", "CHI", 8, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (14 points)",
+        titleEn: "Part A – Assessment of resources (14 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.ALCOOLS",
+            titleFr: "Exercice 1 – Oxydation des alcools (5 points)",
+            titleEn: "Exercise 1 – Oxidation of alcohols (5 marks)",
+            stemFr: "On étudie l'oxydation ménagée de l'éthanol CH₃CH₂OH.",
+            stemEn: "We study the mild oxidation of ethanol CH₃CH₂OH.",
+            questions: [
+              mcq({ d: 1, points: 1.5, fr: "1° Quelle est la classe de l'éthanol ?", en: "1° What is the class of ethanol?", c: [{ fr: "Alcool primaire", en: "Primary alcohol" }, { fr: "Alcool secondaire", en: "Secondary alcohol" }, { fr: "Alcool tertiaire", en: "Tertiary alcohol" }, { fr: "Phénol", en: "Phenol" }], ok: 0, sFr: ["Le carbone portant −OH est lié à un seul autre carbone.", "L'éthanol est un alcool primaire."], sEn: ["The carbon bearing −OH is bonded to only one other carbon.", "Ethanol is a primary alcohol."] }),
+              mcq({ d: 2, points: 2, fr: "2° L'oxydation ménagée d'un alcool primaire donne successivement :", en: "2° The mild oxidation of a primary alcohol gives in turn:", c: [{ fr: "Un aldéhyde puis un acide carboxylique", en: "An aldehyde then a carboxylic acid" }, { fr: "Une cétone", en: "A ketone" }, { fr: "Un ester", en: "An ester" }, { fr: "Un alcane", en: "An alkane" }], ok: 0, sFr: ["Un alcool primaire s'oxyde d'abord en aldéhyde, puis en acide carboxylique.", "Ici : éthanal puis acide éthanoïque."], sEn: ["A primary alcohol oxidises first to an aldehyde, then to a carboxylic acid.", "Here: ethanal then ethanoic acid."] }),
+              tf({ d: 2, points: 1.5, fr: "3° Vrai ou faux : un alcool tertiaire ne subit pas d'oxydation ménagée.", en: "3° True or false: a tertiary alcohol does not undergo mild oxidation.", ok: true, sFr: ["Le carbone portant −OH d'un alcool tertiaire ne porte pas d'hydrogène.", "Il n'y a pas d'oxydation ménagée : vrai."], sEn: ["The −OH carbon of a tertiary alcohol bears no hydrogen.", "There is no mild oxidation: true."] }),
+            ],
+          },
+          {
+            topic: "CHI.ACIDE_BASE",
+            titleFr: "Exercice 2 – pH d'une base forte (4 points)",
+            titleEn: "Exercise 2 – pH of a strong base (4 marks)",
+            stemFr: "On considère une solution de soude (Na⁺ + HO⁻) de concentration C = 10⁻³ mol/L. À 25 °C, Kₑ = 10⁻¹⁴.",
+            stemEn: "Consider a sodium hydroxide solution (Na⁺ + HO⁻) of concentration C = 10⁻³ mol/L. At 25 °C, Kₑ = 10⁻¹⁴.",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Calculez le pH de la solution.", en: "1° Compute the pH of the solution.", ans: 11, sFr: ["[HO⁻] = 10⁻³ donc [H₃O⁺] = 10⁻¹⁴/10⁻³ = 10⁻¹¹.", "pH = −log(10⁻¹¹) = 11."], sEn: ["[HO⁻] = 10⁻³ so [H₃O⁺] = 10⁻¹⁴/10⁻³ = 10⁻¹¹.", "pH = −log(10⁻¹¹) = 11."] }),
+              tf({ d: 1, points: 2, fr: "2° Vrai ou faux : une base forte est totalement dissociée dans l'eau.", en: "2° True or false: a strong base is fully dissociated in water.", ok: true, sFr: ["Une base forte réagit totalement avec l'eau.", "Elle est totalement dissociée : vrai."], sEn: ["A strong base reacts completely with water.", "It is fully dissociated: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.ESTERS",
+            titleFr: "Exercice 3 – Hydrolyse et saponification (5 points)",
+            titleEn: "Exercise 3 – Hydrolysis and saponification (5 marks)",
+            stemFr: "On s'intéresse aux réactions des esters avec l'eau et avec la soude.",
+            stemEn: "We consider the reactions of esters with water and with sodium hydroxide.",
+            questions: [
+              mcq({ d: 2, points: 2.5, fr: "1° La saponification d'un ester par la soude produit :", en: "1° The saponification of an ester by sodium hydroxide produces:", c: [{ fr: "Un alcool et un ion carboxylate (savon)", en: "An alcohol and a carboxylate ion (soap)" }, { fr: "Un ester et de l'eau", en: "An ester and water" }, { fr: "Un alcane et du dihydrogène", en: "An alkane and hydrogen" }, { fr: "Deux alcools", en: "Two alcohols" }], ok: 0, sFr: ["Ester + HO⁻ → ion carboxylate + alcool.", "L'ion carboxylate à longue chaîne est un savon."], sEn: ["Ester + HO⁻ → carboxylate ion + alcohol.", "The long-chain carboxylate ion is a soap."] }),
+              tf({ d: 2, points: 2.5, fr: "2° Vrai ou faux : la saponification est une réaction totale (non limitée).", en: "2° True or false: saponification is a total (non-limited) reaction.", ok: true, sFr: ["Contrairement à l'hydrolyse, la saponification est totale.", "Vrai."], sEn: ["Unlike hydrolysis, saponification is total.", "True."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (6 points)",
+        titleEn: "Part B – Assessment of skills (6 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.DOSAGE",
+            titleFr: "Situation – Le contrôle d'un acide au laboratoire de Limbe (6 points)",
+            titleEn: "Situation – Checking an acid at the Limbe laboratory (6 marks)",
+            stemFr: "Un laborantin de Limbe dose V_a = 20 mL d'une solution d'acide chlorhydrique par de la soude de concentration C_b = 0,1 mol/L. L'équivalence est atteinte pour V_b = 18 mL.",
+            stemEn: "A technician in Limbe titrates V_a = 20 mL of a hydrochloric acid solution with sodium hydroxide of concentration C_b = 0.1 mol/L. Equivalence is reached at V_b = 18 mL.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "Tâche 1 : calculez la quantité de matière d'acide, en mmol.", en: "Task 1: compute the amount of acid, in mmol.", ans: 1.8, sFr: ["n = C_b V_b = 0,1 × 18.", "n = 1,8 mmol."], sEn: ["n = C_b V_b = 0.1 × 18.", "n = 1.8 mmol."] }),
+              num({ d: 2, points: 2, fr: "Tâche 2 : calculez la concentration C_a de l'acide, en mol/L.", en: "Task 2: compute the acid concentration C_a, in mol/L.", ans: 0.09, tol: 0.001, sFr: ["C_a = n/V_a = 1,8 mmol / 20 mL.", "C_a = 0,09 mol/L."], sEn: ["C_a = n/V_a = 1.8 mmol / 20 mL.", "C_a = 0.09 mol/L."] }),
+              essay({ d: 2, fr: "Tâche 3 : quel est le pH à l'équivalence et quel indicateur coloré choisir ? Justifiez.", en: "Task 3: what is the pH at equivalence and which indicator should be chosen? Justify.", rubric: crit(1, 0.5, 0), sFr: ["HCl est un acide fort dosé par une base forte : à l'équivalence, pH = 7 (neutre).", "On choisit un indicateur virant vers 7, comme le bleu de bromothymol.", "Conclusion : l'équivalence se repère au virage du bleu de bromothymol."], sEn: ["HCl is a strong acid titrated by a strong base: at equivalence, pH = 7 (neutral).", "Choose an indicator changing colour near 7, such as bromothymol blue.", "Conclusion: equivalence is marked by the bromothymol blue colour change."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC D – Chimie, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-chi-3",
+    exam: "BAC_D",
+    subject: "CHI",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – Chimie, sujet type n° 3",
+    titleEn: "Baccalaureate D – Chemistry, model paper no. 3",
+    durationMin: mockMinutes("BAC_D", "CHI", 7, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (14 points)",
+        titleEn: "Part A – Assessment of resources (14 marks)",
+        blocks: [
+          {
+            topic: "FS.CHI.AMINES_AA",
+            titleFr: "Exercice 1 – Acides aminés (5 points)",
+            titleEn: "Exercise 1 – Amino acids (5 marks)",
+            stemFr: "On étudie la structure et les propriétés des acides α-aminés, constituants des protéines.",
+            stemEn: "We study the structure and properties of α-amino acids, the building blocks of proteins.",
+            questions: [
+              mcq({ d: 1, points: 1.5, fr: "1° Quelles fonctions un acide α-aminé possède-t-il ?", en: "1° Which functional groups does an α-amino acid have?", c: [{ fr: "Une amine −NH₂ et un acide carboxylique −COOH", en: "An amine −NH₂ and a carboxylic acid −COOH" }, { fr: "Deux amines", en: "Two amines" }, { fr: "Un alcool et un aldéhyde", en: "An alcohol and an aldehyde" }, { fr: "Un ester et une cétone", en: "An ester and a ketone" }], ok: 0, sFr: ["Un acide α-aminé porte sur le même carbone −NH₂ et −COOH.", "Il a donc une fonction amine et une fonction acide carboxylique."], sEn: ["An α-amino acid bears −NH₂ and −COOH on the same carbon.", "So it has an amine and a carboxylic acid group."] }),
+              tf({ d: 2, points: 2, fr: "2° Vrai ou faux : en solution, un acide aminé peut exister sous forme de zwitterion (amphion).", en: "2° True or false: in solution, an amino acid can exist as a zwitterion.", ok: true, sFr: ["Le −COOH cède un H⁺ au −NH₂ : −COO⁻ et −NH₃⁺.", "C'est l'amphion (zwitterion) : vrai."], sEn: ["The −COOH gives an H⁺ to the −NH₂: −COO⁻ and −NH₃⁺.", "This is the zwitterion: true."] }),
+              mcq({ d: 2, points: 1.5, fr: "3° La liaison entre deux acides aminés s'appelle :", en: "3° The bond between two amino acids is called:", c: [{ fr: "Liaison peptidique", en: "Peptide bond" }, { fr: "Liaison ester", en: "Ester bond" }, { fr: "Liaison ionique", en: "Ionic bond" }, { fr: "Liaison hydrogène", en: "Hydrogen bond" }], ok: 0, sFr: ["La fonction acide de l'un réagit avec l'amine de l'autre.", "Il se forme une liaison peptidique (amide)."], sEn: ["The acid group of one reacts with the amine of the other.", "A peptide (amide) bond forms."] }),
+            ],
+          },
+          {
+            topic: "PF.CHI.TAMPONS",
+            titleFr: "Exercice 2 – Solutions tampons (4 points)",
+            titleEn: "Exercise 2 – Buffer solutions (4 marks)",
+            stemFr: "On s'intéresse aux propriétés d'une solution tampon.",
+            stemEn: "We consider the properties of a buffer solution.",
+            questions: [
+              mcq({ d: 2, points: 2, fr: "1° Une solution tampon a pour propriété de :", en: "1° A buffer solution has the property of:", c: [{ fr: "Maintenir un pH ~constant malgré l'ajout modéré d'acide ou de base", en: "Keeping a ~constant pH despite moderate addition of acid or base" }, { fr: "Augmenter fortement le pH", en: "Strongly raising the pH" }, { fr: "Supprimer tous les ions H₃O⁺", en: "Removing all H₃O⁺ ions" }, { fr: "Conduire à pH = 0", en: "Leading to pH = 0" }], ok: 0, sFr: ["Un tampon résiste aux variations de pH.", "Son pH reste quasi constant lors d'ajouts modérés."], sEn: ["A buffer resists pH changes.", "Its pH stays almost constant under moderate additions."] }),
+              tf({ d: 2, points: 2, fr: "2° Vrai ou faux : un mélange d'un acide faible et de sa base conjuguée forme un tampon.", en: "2° True or false: a mixture of a weak acid and its conjugate base forms a buffer.", ok: true, sFr: ["Le couple acide faible / base conjuguée amortit les variations de pH.", "C'est bien un tampon : vrai."], sEn: ["The weak-acid / conjugate-base couple damps pH changes.", "It is indeed a buffer: true."] }),
+            ],
+          },
+          {
+            topic: "FS.CHI.PILES",
+            titleFr: "Exercice 3 – Quantité d'électricité (5 points)",
+            titleEn: "Exercise 3 – Quantity of electricity (5 marks)",
+            stemFr: "Une pile de force électromotrice E = 1,5 V débite un courant d'intensité I = 0,3 A pendant 10 minutes.",
+            stemEn: "A cell with emf E = 1.5 V delivers a current I = 0.3 A for 10 minutes.",
+            questions: [
+              num({ d: 2, points: 2.5, fr: "1° Calculez la quantité d'électricité Q = I·t débitée, en coulombs.", en: "1° Compute the quantity of electricity Q = I·t delivered, in coulombs.", ans: 180, sFr: ["Q = I t = 0,3 × (10 × 60).", "Q = 0,3 × 600 = 180 C."], sEn: ["Q = I t = 0.3 × (10 × 60).", "Q = 0.3 × 600 = 180 C."] }),
+              num({ d: 2, points: 2.5, fr: "2° Calculez l'énergie électrique fournie E_él = E·I·t, en joules.", en: "2° Compute the electrical energy supplied E_el = E·I·t, in joules.", ans: 270, sFr: ["E_él = E Q = 1,5 × 180.", "E_él = 270 J."], sEn: ["E_el = E Q = 1.5 × 180.", "E_el = 270 J."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (6 points)",
+        titleEn: "Part B – Assessment of skills (6 marks)",
+        blocks: [
+          {
+            topic: "CHI.ORGANIQUE",
+            titleFr: "Situation – L'identification d'un alcool au laboratoire (6 points)",
+            titleEn: "Situation – Identifying an alcohol in the laboratory (6 marks)",
+            stemFr: "Un élève de Bertoua étudie un composé A de formule C₃H₈O. Par oxydation ménagée, A donne un composé qui réagit avec la 2,4-DNPH (groupe carbonyle) mais pas avec la liqueur de Fehling.",
+            stemEn: "A student in Bertoua studies a compound A with formula C₃H₈O. By mild oxidation, A gives a compound that reacts with 2,4-DNPH (carbonyl group) but not with Fehling's solution.",
+            questions: [
+              mcq({ d: 2, points: 2, fr: "Tâche 1 : de quelle classe d'alcool s'agit-il ?", en: "Task 1: which class of alcohol is it?", c: [{ fr: "Secondaire (oxydé en cétone)", en: "Secondary (oxidised to a ketone)" }, { fr: "Primaire (oxydé en aldéhyde)", en: "Primary (oxidised to an aldehyde)" }, { fr: "Tertiaire (non oxydable)", en: "Tertiary (non-oxidisable)" }, { fr: "Aucune de ces réponses", en: "None of these" }], ok: 0, sFr: ["Le produit réagit avec la DNPH (carbonyle) mais pas avec Fehling (pas d'aldéhyde).", "C'est donc une cétone : A est un alcool secondaire."], sEn: ["The product reacts with DNPH (carbonyl) but not with Fehling (no aldehyde).", "So it is a ketone: A is a secondary alcohol."] }),
+              essay({ d: 2, points: 4, fr: "Tâche 2 : nommez A, donnez sa formule semi-développée et justifiez à l'aide du produit d'oxydation.", en: "Task 2: name A, give its condensed structural formula and justify using the oxidation product.", rubric: [["identite", "A est identifié comme le propan-2-ol", "A is identified as propan-2-ol", 1.5], ["formule", "La formule semi-développée CH₃−CHOH−CH₃ est correcte", "The formula CH₃−CHOH−CH₃ is correct", 1.5], ["justif", "La justification par la cétone (propanone) est claire", "The justification via the ketone (propanone) is clear", 1]], sFr: ["A est le propan-2-ol, de formule CH₃−CHOH−CH₃.", "Son oxydation ménagée donne la propanone CH₃−CO−CH₃, une cétone.", "La cétone réagit avec la DNPH mais pas avec Fehling, ce qui confirme un alcool secondaire."], sEn: ["A is propan-2-ol, formula CH₃−CHOH−CH₃.", "Its mild oxidation gives propanone CH₃−CO−CH₃, a ketone.", "The ketone reacts with DNPH but not with Fehling, confirming a secondary alcohol."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC D – SVT, sujet 2 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-svt-2",
+    exam: "BAC_D",
+    subject: "SVT",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – SVT, sujet type n° 2",
+    titleEn: "Baccalaureate D – Biology, model paper no. 2",
+    durationMin: mockMinutes("BAC_D", "SVT", 8, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (14 points)",
+        titleEn: "Part A – Assessment of resources (14 marks)",
+        blocks: [
+          {
+            topic: "SVT.IMMUNO",
+            titleFr: "Exercice 1 – Immunologie (5 points)",
+            titleEn: "Exercise 1 – Immunology (5 marks)",
+            stemFr: "On s'intéresse aux défenses spécifiques de l'organisme.",
+            stemEn: "We consider the body's specific defences.",
+            questions: [
+              mcq({ d: 1, points: 1.5, fr: "1° Quelles cellules assurent l'immunité spécifique ?", en: "1° Which cells provide specific immunity?", c: [{ fr: "Les lymphocytes", en: "The lymphocytes" }, { fr: "Les globules rouges", en: "The red blood cells" }, { fr: "Les plaquettes", en: "The platelets" }, { fr: "Les neurones", en: "The neurons" }], ok: 0, sFr: ["L'immunité spécifique repose sur les lymphocytes B et T.", "Les lymphocytes reconnaissent un antigène précis."], sEn: ["Specific immunity relies on B and T lymphocytes.", "Lymphocytes recognise a specific antigen."] }),
+              mcq({ d: 2, points: 2, fr: "2° Les anticorps sont produits par :", en: "2° Antibodies are produced by:", c: [{ fr: "Les lymphocytes B (plasmocytes)", en: "The B lymphocytes (plasma cells)" }, { fr: "Les lymphocytes T8", en: "The T8 lymphocytes" }, { fr: "Les hématies", en: "The red cells" }, { fr: "Les neurones", en: "The neurons" }], ok: 0, sFr: ["Les lymphocytes B se différencient en plasmocytes.", "Les plasmocytes sécrètent les anticorps."], sEn: ["B lymphocytes differentiate into plasma cells.", "Plasma cells secrete the antibodies."] }),
+              tf({ d: 2, points: 1.5, fr: "3° Vrai ou faux : un vaccin provoque une immunité active.", en: "3° True or false: a vaccine triggers active immunity.", ok: true, sFr: ["Le vaccin fait produire par l'organisme ses propres anticorps.", "C'est une immunité active : vrai."], sEn: ["The vaccine makes the body produce its own antibodies.", "This is active immunity: true."] }),
+            ],
+          },
+          {
+            topic: "SVT.GENETIQUE",
+            titleFr: "Exercice 2 – Monohybridisme (5 points)",
+            titleEn: "Exercise 2 – Monohybrid cross (5 marks)",
+            stemFr: "On croise deux plants de haricot hétérozygotes Aa (l'allèle A, graine lisse, domine l'allèle a, graine ridée).",
+            stemEn: "Two heterozygous bean plants Aa are crossed (allele A, smooth seed, dominates allele a, wrinkled seed).",
+            questions: [
+              num({ d: 2, points: 2, fr: "1° Proportion de descendants à graine lisse (phénotype dominant) ?", en: "1° Proportion of offspring with smooth seed (dominant phenotype)?", ans: 0.75, tol: 0.001, sFr: ["Aa × Aa donne 1 AA : 2 Aa : 1 aa.", "Lisses = 3/4 = 0,75."], sEn: ["Aa × Aa gives 1 AA : 2 Aa : 1 aa.", "Smooth = 3/4 = 0.75."] }),
+              num({ d: 2, points: 1.5, fr: "2° Proportion de descendants à graine ridée (aa) ?", en: "2° Proportion of offspring with wrinkled seed (aa)?", ans: 0.25, tol: 0.001, sFr: ["Le génotype aa a une probabilité 1/4.", "Ridées = 0,25."], sEn: ["The genotype aa has probability 1/4.", "Wrinkled = 0.25."] }),
+              num({ d: 2, points: 1.5, fr: "3° Proportion d'hétérozygotes Aa parmi les descendants ?", en: "3° Proportion of heterozygotes Aa among the offspring?", ans: 0.5, tol: 0.001, sFr: ["Les Aa représentent 2/4 des descendants.", "= 0,5."], sEn: ["The Aa make up 2/4 of the offspring.", "= 0.5."] }),
+            ],
+          },
+          {
+            topic: "FS.SVT.GLYCEMIE",
+            titleFr: "Exercice 3 – Régulation de la glycémie (4 points)",
+            titleEn: "Exercise 3 – Blood sugar regulation (4 marks)",
+            stemFr: "On étudie les hormones qui contrôlent le taux de glucose dans le sang.",
+            stemEn: "We study the hormones that control the blood glucose level.",
+            questions: [
+              mcq({ d: 1, points: 2, fr: "1° Quelle hormone fait baisser la glycémie ?", en: "1° Which hormone lowers blood sugar?", c: [{ fr: "L'insuline", en: "Insulin" }, { fr: "Le glucagon", en: "Glucagon" }, { fr: "L'adrénaline", en: "Adrenaline" }, { fr: "La testostérone", en: "Testosterone" }], ok: 0, sFr: ["L'insuline, sécrétée par le pancréas, favorise le stockage du glucose.", "Elle fait baisser la glycémie."], sEn: ["Insulin, secreted by the pancreas, promotes glucose storage.", "It lowers blood sugar."] }),
+              mcq({ d: 2, points: 2, fr: "2° Quelle hormone fait monter la glycémie ?", en: "2° Which hormone raises blood sugar?", c: [{ fr: "Le glucagon", en: "Glucagon" }, { fr: "L'insuline", en: "Insulin" }, { fr: "La mélatonine", en: "Melatonin" }, { fr: "L'ocytocine", en: "Oxytocin" }], ok: 0, sFr: ["Le glucagon libère le glucose stocké dans le foie.", "Il fait monter la glycémie."], sEn: ["Glucagon releases glucose stored in the liver.", "It raises blood sugar."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (6 points)",
+        titleEn: "Part B – Assessment of skills (6 marks)",
+        blocks: [
+          {
+            topic: "FS.SVT.ECOLOGIE",
+            titleFr: "Situation – Une chaîne alimentaire près de Kribi (6 points)",
+            titleEn: "Situation – A food chain near Kribi (6 marks)",
+            stemFr: "Dans une forêt près de Kribi, on observe la chaîne alimentaire : herbe → criquet → grenouille → serpent. Les habitants capturent massivement les grenouilles pour les vendre.",
+            stemEn: "In a forest near Kribi, the food chain is: grass → grasshopper → frog → snake. Locals catch frogs in large numbers to sell them.",
+            questions: [
+              mcq({ d: 1, points: 2, fr: "Tâche 1 : dans cette chaîne, la grenouille est un :", en: "Task 1: in this chain, the frog is a:", c: [{ fr: "Consommateur secondaire", en: "Secondary consumer" }, { fr: "Producteur", en: "Producer" }, { fr: "Consommateur primaire", en: "Primary consumer" }, { fr: "Décomposeur", en: "Decomposer" }], ok: 0, sFr: ["La grenouille mange le criquet, qui est un consommateur primaire.", "La grenouille est donc un consommateur secondaire."], sEn: ["The frog eats the grasshopper, a primary consumer.", "So the frog is a secondary consumer."] }),
+              essay({ d: 2, points: 4, fr: "Tâche 2 : expliquez les conséquences de la disparition des grenouilles sur la chaîne, puis proposez une mesure de protection.", en: "Task 2: explain the consequences of the frogs disappearing on the chain, then propose a protection measure.", rubric: [["criquets", "L'augmentation des criquets (ravageurs) est expliquée", "The rise of grasshoppers (pests) is explained", 1.5], ["serpents", "La raréfaction des serpents (prédateurs) est expliquée", "The decline of snakes (predators) is explained", 1.5], ["mesure", "Une mesure de protection pertinente est proposée", "A relevant protection measure is proposed", 1]], sFr: ["Sans grenouilles, les criquets se multiplient et ravagent les cultures d'herbe.", "Les serpents, privés de proies, se raréfient à leur tour : l'équilibre est rompu.", "Mesure : réglementer ou limiter la capture des grenouilles (quotas, périodes de repos)."], sEn: ["Without frogs, grasshoppers multiply and ravage the grass crops.", "Snakes, deprived of prey, also become scarce: the balance breaks.", "Measure: regulate or limit frog catching (quotas, closed seasons)."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
+
+  // ───────────────────────────── BAC D – SVT, sujet 3 ─────────────────────────────
+  paper({
+    id: "paper-bac_d-svt-3",
+    exam: "BAC_D",
+    subject: "SVT",
+    kind: "PAPER",
+    titleFr: "Baccalauréat D – SVT, sujet type n° 3",
+    titleEn: "Baccalaureate D – Biology, model paper no. 3",
+    durationMin: mockMinutes("BAC_D", "SVT", 8, 2),
+    parts: [
+      {
+        titleFr: "Partie A – Évaluation des ressources (14 points)",
+        titleEn: "Part A – Assessment of resources (14 marks)",
+        blocks: [
+          {
+            topic: "SVT.GENETIQUE",
+            titleFr: "Exercice 1 – Groupes sanguins (5 points)",
+            titleEn: "Exercise 1 – Blood groups (5 marks)",
+            stemFr: "On étudie l'hérédité du système sanguin ABO.",
+            stemEn: "We study the inheritance of the ABO blood system.",
+            questions: [
+              mcq({ d: 2, points: 2, fr: "1° Dans le système ABO, les allèles A et B sont :", en: "1° In the ABO system, alleles A and B are:", c: [{ fr: "Codominants (et dominants sur O)", en: "Codominant (and dominant over O)" }, { fr: "Récessifs", en: "Recessive" }, { fr: "Dominés par O", en: "Dominated by O" }, { fr: "Identiques", en: "Identical" }], ok: 0, sFr: ["A et B s'expriment ensemble (groupe AB) : ils sont codominants.", "Tous deux dominent l'allèle O."], sEn: ["A and B express together (group AB): they are codominant.", "Both dominate the O allele."] }),
+              mcq({ d: 2, points: 1.5, fr: "2° Des parents de groupes A et B peuvent-ils avoir un enfant de groupe O ?", en: "2° Can parents of groups A and B have a group O child?", c: [{ fr: "Oui, si chacun porte un allèle O", en: "Yes, if each carries an O allele" }, { fr: "Non, jamais", en: "No, never" }, { fr: "Oui, toujours", en: "Yes, always" }, { fr: "Seulement si l'un est O", en: "Only if one is O" }], ok: 0, sFr: ["Si les parents sont AO et BO, l'enfant peut recevoir O de chacun.", "Génotype OO : groupe O possible."], sEn: ["If the parents are AO and BO, the child can get O from each.", "Genotype OO: group O is possible."] }),
+              tf({ d: 2, points: 1.5, fr: "3° Vrai ou faux : le gène du système ABO possède trois allèles (A, B, O).", en: "3° True or false: the ABO gene has three alleles (A, B, O).", ok: true, sFr: ["Le système ABO est gouverné par trois allèles A, B et O.", "Vrai (allélie multiple)."], sEn: ["The ABO system is governed by three alleles A, B and O.", "True (multiple allelism)."] }),
+            ],
+          },
+          {
+            topic: "SVT.IMMUNO",
+            titleFr: "Exercice 2 – VIH et immunité (5 points)",
+            titleEn: "Exercise 2 – HIV and immunity (5 marks)",
+            stemFr: "On s'intéresse à l'action du VIH sur le système immunitaire.",
+            stemEn: "We consider the action of HIV on the immune system.",
+            questions: [
+              mcq({ d: 1, points: 1.5, fr: "1° Le VIH détruit principalement :", en: "1° HIV mainly destroys:", c: [{ fr: "Les lymphocytes T4 (CD4)", en: "The T4 (CD4) lymphocytes" }, { fr: "Les globules rouges", en: "The red blood cells" }, { fr: "Les neurones", en: "The neurons" }, { fr: "Les plaquettes", en: "The platelets" }], ok: 0, sFr: ["Le VIH infecte et détruit les lymphocytes T4 (CD4).", "L'immunité s'effondre peu à peu."], sEn: ["HIV infects and destroys the T4 (CD4) lymphocytes.", "Immunity gradually collapses."] }),
+              tf({ d: 2, points: 2, fr: "2° Vrai ou faux : la séropositivité signifie la présence d'anticorps anti-VIH dans le sang.", en: "2° True or false: being seropositive means anti-HIV antibodies are present in the blood.", ok: true, sFr: ["Le test de séropositivité détecte les anticorps dirigés contre le VIH.", "Vrai."], sEn: ["The seropositivity test detects antibodies against HIV.", "True."] }),
+              mcq({ d: 2, points: 1.5, fr: "3° Quelle est une défense non spécifique immédiate ?", en: "3° Which is an immediate non-specific defence?", c: [{ fr: "La phagocytose", en: "Phagocytosis" }, { fr: "La production d'anticorps", en: "Antibody production" }, { fr: "La mémoire immunitaire", en: "Immune memory" }, { fr: "La vaccination", en: "Vaccination" }], ok: 0, sFr: ["La phagocytose agit tout de suite, sans reconnaissance d'un antigène précis.", "C'est une défense non spécifique."], sEn: ["Phagocytosis acts at once, without recognising a specific antigen.", "It is a non-specific defence."] }),
+            ],
+          },
+          {
+            topic: "FS.SVT.ECOLOGIE",
+            titleFr: "Exercice 3 – Écosystème (4 points)",
+            titleEn: "Exercise 3 – Ecosystem (4 marks)",
+            stemFr: "On s'intéresse à la structure d'un écosystème.",
+            stemEn: "We consider the structure of an ecosystem.",
+            questions: [
+              mcq({ d: 1, points: 2, fr: "1° Un écosystème est formé de :", en: "1° An ecosystem is made of:", c: [{ fr: "Un biotope et une biocénose", en: "A biotope and a biocenosis" }, { fr: "Uniquement des animaux", en: "Only animals" }, { fr: "Uniquement des végétaux", en: "Only plants" }, { fr: "Uniquement du sol", en: "Only soil" }], ok: 0, sFr: ["Le biotope est le milieu physique, la biocénose l'ensemble des êtres vivants.", "Les deux forment l'écosystème."], sEn: ["The biotope is the physical environment, the biocenosis the living beings.", "Both make up the ecosystem."] }),
+              tf({ d: 2, points: 2, fr: "2° Vrai ou faux : les décomposeurs recyclent la matière organique morte.", en: "2° True or false: decomposers recycle dead organic matter.", ok: true, sFr: ["Bactéries et champignons transforment la matière morte en sels minéraux.", "Ils recyclent la matière : vrai."], sEn: ["Bacteria and fungi turn dead matter into mineral salts.", "They recycle matter: true."] }),
+            ],
+          },
+        ],
+      },
+      {
+        titleFr: "Partie B – Évaluation des compétences (6 points)",
+        titleEn: "Part B – Assessment of skills (6 marks)",
+        blocks: [
+          {
+            topic: "FS.SVT.GLYCEMIE",
+            titleFr: "Situation – Le suivi d'un patient diabétique à Bamenda (6 points)",
+            titleEn: "Situation – Monitoring a diabetic patient in Bamenda (6 marks)",
+            stemFr: "Un patient de Bamenda présente une glycémie à jeun de 1,8 g/L. La glycémie normale à jeun est comprise entre 0,7 et 1,1 g/L.",
+            stemEn: "A patient in Bamenda has a fasting blood sugar of 1.8 g/L. Normal fasting blood sugar is between 0.7 and 1.1 g/L.",
+            questions: [
+              mcq({ d: 1, points: 2, fr: "Tâche 1 : ce patient présente une :", en: "Task 1: this patient shows:", c: [{ fr: "Hyperglycémie", en: "Hyperglycaemia" }, { fr: "Hypoglycémie", en: "Hypoglycaemia" }, { fr: "Glycémie normale", en: "Normal blood sugar" }, { fr: "Anémie", en: "Anaemia" }], ok: 0, sFr: ["1,8 g/L est bien au-dessus de la limite haute de 1,1 g/L.", "C'est une hyperglycémie."], sEn: ["1.8 g/L is well above the upper limit of 1.1 g/L.", "This is hyperglycaemia."] }),
+              essay({ d: 2, points: 4, fr: "Tâche 2 : expliquez le rôle de l'insuline dans la régulation de la glycémie, puis donnez deux conseils au patient.", en: "Task 2: explain the role of insulin in blood sugar regulation, then give two pieces of advice to the patient.", rubric: [["insuline", "Le rôle hypoglycémiant de l'insuline est expliqué", "The blood-sugar-lowering role of insulin is explained", 2], ["conseils", "Deux conseils pertinents (régime, suivi médical) sont donnés", "Two relevant pieces of advice (diet, medical follow-up) are given", 2]], sFr: ["L'insuline, sécrétée par le pancréas, fait entrer le glucose dans les cellules et le stocke : elle abaisse la glycémie.", "Chez ce patient, l'insuline est insuffisante ou mal utilisée (diabète).", "Conseils : suivre un régime pauvre en sucres rapides et consulter régulièrement un médecin pour le suivi et le traitement."], sEn: ["Insulin, secreted by the pancreas, moves glucose into cells and stores it: it lowers blood sugar.", "In this patient, insulin is insufficient or poorly used (diabetes).", "Advice: follow a diet low in fast sugars and see a doctor regularly for follow-up and treatment."] }),
+            ],
+          },
+        ],
+      },
+    ],
+  }),
 ];
