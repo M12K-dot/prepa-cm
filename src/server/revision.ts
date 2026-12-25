@@ -62,15 +62,18 @@ export interface RevisionSpace {
 }
 
 export async function revisionSpace(userId: string, uiLocale: Locale, now = new Date()): Promise<RevisionSpace> {
+  const profile = await db.studentProfile.findUnique({ where: { userId }, select: { targetExam: true } });
+  // Révision de l'examen (ou classe) visé seulement : cartes, erreurs et notions des classes précédentes restent en base, masquées jusqu'au retour.
+  const examTopic = profile?.targetExam ? { topic: { examCodes: { has: profile.targetExam } } } : {};
   const progress = await db.lessonProgress.findMany({
-    where: { userId, lesson: { status: "PUBLISHED" } },
+    where: { userId, lesson: { status: "PUBLISHED", ...examTopic } },
     include: { lesson: { select: { id: true, slug: true, title: true, blocks: true } } },
     orderBy: { updatedAt: "desc" },
   });
   const [reviews, errors, masteries, history] = await Promise.all([
     db.cardReview.findMany({ where: { userId, lessonId: { in: progress.map((p) => p.lessonId) } } }),
-    pastErrors(userId, uiLocale, now),
-    db.mastery.findMany({ where: { userId }, include: { topic: { select: { code: true, nameFr: true, nameEn: true } } } }),
+    pastErrors(userId, uiLocale, now, profile?.targetExam ?? null),
+    db.mastery.findMany({ where: { userId, ...examTopic }, include: { topic: { select: { code: true, nameFr: true, nameEn: true } } } }),
     weeklyHistory(userId, now),
   ]);
 
@@ -111,9 +114,9 @@ export async function revisionSpace(userId: string, uiLocale: Locale, now = new 
 }
 
 // Exercices dont la dernière réponse est fausse : à refaire. Une bonne réponse plus récente les retire de la liste.
-async function pastErrors(userId: string, uiLocale: Locale, now: Date): Promise<PastError[]> {
+async function pastErrors(userId: string, uiLocale: Locale, now: Date, targetExam: string | null): Promise<PastError[]> {
   const attempts = await db.attempt.findMany({
-    where: { userId, answeredAt: { gte: new Date(now.getTime() - ERROR_WINDOW_DAYS * DAY_MS) }, exercise: { kind: { not: "ESSAY" }, source: { not: "PAPER" } } },
+    where: { userId, answeredAt: { gte: new Date(now.getTime() - ERROR_WINDOW_DAYS * DAY_MS) }, exercise: { kind: { not: "ESSAY" }, source: { not: "PAPER" }, ...(targetExam ? { topic: { examCodes: { has: targetExam } } } : {}) } },
     orderBy: { answeredAt: "desc" },
     take: 500,
     select: { exerciseId: true, isCorrect: true, answeredAt: true },

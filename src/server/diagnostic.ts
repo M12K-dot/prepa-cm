@@ -147,7 +147,12 @@ export interface TopicStatus {
 
 // Carte des notions de l'élève, des lacunes aux acquis.
 export async function masteryMap(userId: string, locale: Locale): Promise<TopicStatus[]> {
-  const rows = await db.mastery.findMany({ where: { userId }, include: { topic: true } });
+  const profile = await db.studentProfile.findUnique({ where: { userId }, select: { targetExam: true } });
+  // Notions de l'examen (ou classe) visé seulement : les acquis des classes précédentes restent en base, masqués jusqu'au retour.
+  const rows = await db.mastery.findMany({
+    where: { userId, ...(profile?.targetExam ? { topic: { examCodes: { has: profile.targetExam } } } : {}) },
+    include: { topic: true },
+  });
   return rows
     .map((m) => ({ topicId: m.topicId, name: locale === "en" ? m.topic.nameEn : m.topic.nameFr, subject: m.topic.subjectCode, score: m.score, level: classify(m.score), dueAt: m.dueAt }))
     .sort((a, b) => a.score - b.score);
