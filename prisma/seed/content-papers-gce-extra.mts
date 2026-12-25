@@ -1207,8 +1207,326 @@ const O_COMPTA: PaperSeed[] = [
   }),
 ];
 
+// ─── Citizenship Education (ECM) 0547 (3 sujets) ─────────────────────────────────────────────────────────────────
+const O_ECM: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-ecm-1", exam: "GCE_O", subject: "ECM", kind: "PAPER", durationMin: dur("GCE_O", "ECM", 9, 0),
+    titleEn: "GCE O Level – Citizenship Education Paper 1, model paper 1", titleFr: "GCE O Level – Éducation à la citoyenneté (ECM) Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.ECM.INSTITUTIONS", "State institutions (3 marks)", "Institutions de l'État (3 points)", "", "", [
+        m(1, "The arm of government that makes laws is the:", "Le pouvoir chargé de faire les lois est le :", ["legislature", "executive", "judiciary", "army"], 0,
+          "The legislature (Parliament) makes laws.", "Le législatif (Parlement) fait les lois."),
+        m(2, "In Cameroon, the two houses of Parliament are the National Assembly and the:", "Au Cameroun, les deux chambres du Parlement sont l'Assemblée nationale et le :", ["Senate", "Supreme Court", "Cabinet", "Economic Council"], 0,
+          "Parliament comprises the National Assembly and the Senate.", "Le Parlement comprend l'Assemblée nationale et le Sénat."),
+        m(1, "The arm of government that settles disputes and applies the law is the:", "Le pouvoir qui tranche les litiges et applique la loi est le :", ["judiciary", "legislature", "executive", "press"], 0,
+          "The judiciary applies the law and settles disputes.", "Le judiciaire applique la loi et tranche les litiges."),
+      ]),
+      B("GO.ECM.SYMBOLS", "National symbols (3 marks)", "Symboles nationaux (3 points)", "", "", [
+        m(1, "The colours of the Cameroonian flag are:", "Les couleurs du drapeau camerounais sont :", ["green, red and yellow", "blue, white and red", "black, red and gold", "green, white and orange"], 0,
+          "The flag is green, red and yellow with a gold star.", "Le drapeau est vert, rouge et jaune, avec une étoile dorée."),
+        m(2, "The single gold star on the flag stands for:", "L'unique étoile dorée du drapeau symbolise :", ["national unity", "wealth", "the army", "agriculture"], 0,
+          "The star symbolises national unity.", "L'étoile symbolise l'unité nationale."),
+        m(1, "The song sung to honour the nation is the:", "Le chant entonné pour honorer la nation est l'/le :", ["national anthem", "folk song", "hymn of a church", "lullaby"], 0,
+          "The national anthem honours the nation.", "L'hymne national honore la nation."),
+      ]),
+      B("GO.ECM.RIGHTS", "Rights and duties (3 marks)", "Droits et devoirs (3 points)", "", "", [
+        m(2, "Which is a basic human right?", "Lequel est un droit humain fondamental ?", ["the right to education", "the right to avoid all taxes", "the right to break the law", "the right to disturb others"], 0,
+          "Education is a recognised human right.", "L'éducation est un droit humain reconnu."),
+        m(1, "A duty of every citizen is to:", "Un devoir de tout citoyen est de :", ["obey the law", "ignore elections", "avoid work", "refuse national service"], 0,
+          "Obeying the law is a basic civic duty.", "Respecter la loi est un devoir civique de base."),
+        m(1, "Taking part in choosing leaders by voting is a:", "Participer au choix des dirigeants par le vote est un :", ["civic right and duty", "crime", "private hobby", "tax"], 0,
+          "Voting is both a right and a civic duty.", "Voter est à la fois un droit et un devoir civique."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-ecm-2", exam: "GCE_O", subject: "ECM", kind: "PAPER", durationMin: dur("GCE_O", "ECM", 9, 0),
+    titleEn: "GCE O Level – Citizenship Education Paper 1, model paper 2", titleFr: "GCE O Level – Éducation à la citoyenneté (ECM) Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.ECM.SOCIAL_ILLS", "Social ills (3 marks)", "Fléaux sociaux (3 points)", "", "", [
+        m(2, "The offering or taking of money to influence an official unfairly is called:", "Offrir ou prendre de l'argent pour influencer injustement un agent public s'appelle :", ["corruption", "taxation", "budgeting", "auditing"], 0,
+          "Improper payment to influence officials is corruption.", "Un paiement illicite pour influencer un agent est la corruption."),
+        m(1, "A major social problem linked to drug and alcohol abuse among youth is:", "Un grave problème social lié à l'abus de drogue et d'alcool chez les jeunes est :", ["addiction", "literacy", "patriotism", "savings"], 0,
+          "Substance abuse leads to addiction.", "L'abus de substances mène à la dépendance."),
+        m(1, "One good way for a young citizen to fight social ills is to:", "Un bon moyen pour un jeune citoyen de lutter contre les fléaux sociaux est de :", ["report and refuse them", "join them", "ignore them", "profit from them"], 0,
+          "Refusing and reporting ills helps fight them.", "Refuser et signaler les fléaux aide à les combattre."),
+      ]),
+      B("GO.ECM.INSTITUTIONS", "Government (3 marks)", "Gouvernement (3 points)", "", "", [
+        m(1, "The Head of State in Cameroon is the:", "Le chef de l'État au Cameroun est le :", ["President", "Speaker", "Mayor", "Governor"], 0,
+          "The President is the Head of State.", "Le président est le chef de l'État."),
+        m(2, "Local affairs of a town are managed by the:", "Les affaires locales d'une ville sont gérées par la/le :", ["council (municipality)", "Senate", "Supreme Court", "army"], 0,
+          "The municipal council manages local affairs.", "Le conseil municipal gère les affaires locales."),
+        m(1, "Decentralisation means transferring some powers from the central state to the:", "La décentralisation consiste à transférer certains pouvoirs de l'État central vers les :", ["regions and councils", "foreign states", "banks", "schools only"], 0,
+          "Powers move to regions and councils.", "Les pouvoirs vont aux régions et aux communes."),
+      ]),
+      B("GO.ECM.RIGHTS", "Living together (3 marks)", "Le vivre-ensemble (3 points)", "", "", [
+        m(2, "Respecting people of different tribes, religions and languages promotes:", "Respecter les personnes d'autres tribus, religions et langues favorise :", ["national integration", "conflict", "corruption", "poverty"], 0,
+          "Mutual respect builds national integration.", "Le respect mutuel bâtit l'intégration nationale."),
+        m(1, "Freedom of one citizen ends where it:", "La liberté d'un citoyen s'arrête là où elle :", ["harms another's rights", "begins", "is written", "is taught"], 0,
+          "One's freedom stops where it harms another's rights.", "La liberté s'arrête là où elle nuit aux droits d'autrui."),
+        m(1, "Peaceful settlement of disagreements is best achieved through:", "Le règlement pacifique des désaccords passe surtout par :", ["dialogue", "violence", "silence", "revenge"], 0,
+          "Dialogue resolves conflict peacefully.", "Le dialogue règle les conflits de façon pacifique."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-ecm-3", exam: "GCE_O", subject: "ECM", kind: "PAPER", durationMin: dur("GCE_O", "ECM", 0, 2),
+    titleEn: "GCE O Level – Citizenship Education Paper 2, model paper 3", titleFr: "GCE O Level – Éducation à la citoyenneté (ECM) Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.ECM.SOCIAL_ILLS", "Question 1 – Corruption (20 marks)", "Question 1 – La corruption (20 points)", "", "", [
+        es(2, "(a) Explain three ways in which corruption harms the development of a country like Cameroon.", "(a) Explique trois manières dont la corruption nuit au développement d'un pays comme le Cameroun.", ess(7, 3, 2),
+          ["For example wasted public funds, poor services, loss of trust; develop each."],
+          ["Par exemple détournement de fonds publics, mauvais services, perte de confiance ; développe chacun."]),
+        es(2, "(b) Suggest three actions citizens and the state can take to reduce corruption.", "(b) Propose trois actions que les citoyens et l'État peuvent mener pour réduire la corruption.", ess(4, 2, 2),
+          ["For example anti-corruption bodies, civic education, transparency; explain each."],
+          ["Par exemple organes anticorruption, éducation civique, transparence ; explique chacune."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Religious Studies 0570R (3 sujets) ──────────────────────────────────────────────────────────────────────────
+const O_RELIG: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-relig-1", exam: "GCE_O", subject: "RELIG", kind: "PAPER", durationMin: dur("GCE_O", "RELIG", 9, 0),
+    titleEn: "GCE O Level – Religious Studies Paper 1, model paper 1", titleFr: "GCE O Level – Études religieuses Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.RELIG.OT", "The Old Testament (3 marks)", "L'Ancien Testament (3 points)", "", "", [
+        m(1, "According to the Book of Genesis, who was the first man?", "Selon le livre de la Genèse, qui fut le premier homme ?", ["Adam", "Noah", "Abraham", "Moses"], 0,
+          "Genesis names Adam as the first man.", "La Genèse nomme Adam comme le premier homme."),
+        m(2, "Moses is best known for leading the Israelites out of slavery in:", "Moïse est surtout connu pour avoir fait sortir les Israélites de l'esclavage en :", ["Egypt", "Babylon", "Canaan", "Rome"], 0,
+          "Moses led the Exodus from Egypt.", "Moïse conduisit l'Exode hors d'Égypte."),
+        m(1, "The Ten Commandments were received by Moses on Mount:", "Les Dix Commandements furent reçus par Moïse sur le mont :", ["Sinai", "Zion", "Carmel", "Olives"], 0,
+          "Moses received them on Mount Sinai.", "Moïse les reçut sur le mont Sinaï."),
+      ]),
+      B("GO.RELIG.NT", "The New Testament (3 marks)", "Le Nouveau Testament (3 points)", "", "", [
+        m(1, "Jesus was born, according to the Gospels, in the town of:", "Selon les Évangiles, Jésus est né dans la ville de :", ["Bethlehem", "Nazareth", "Jerusalem", "Jericho"], 0,
+          "The Gospels place his birth in Bethlehem.", "Les Évangiles situent sa naissance à Bethléem."),
+        m(2, "The first four books of the New Testament are called the:", "Les quatre premiers livres du Nouveau Testament sont appelés les :", ["Gospels", "Psalms", "Epistles", "Proverbs"], 0,
+          "Matthew, Mark, Luke and John are the Gospels.", "Matthieu, Marc, Luc et Jean sont les Évangiles."),
+        m(1, "A short story Jesus told to teach a moral lesson is called a:", "Un court récit raconté par Jésus pour enseigner une leçon morale s'appelle une :", ["parable", "psalm", "proverb", "law"], 0,
+          "Jesus taught through parables.", "Jésus enseignait par des paraboles."),
+      ]),
+      B("GO.RELIG.ETHICS", "Ethics (3 marks)", "Éthique (3 points)", "", "", [
+        m(2, "'Love your neighbour as yourself' teaches the value of:", "« Aime ton prochain comme toi-même » enseigne la valeur de :", ["compassion", "greed", "revenge", "pride"], 0,
+          "It teaches love and compassion for others.", "Elle enseigne l'amour et la compassion pour autrui."),
+        m(1, "Telling the truth and keeping promises are examples of:", "Dire la vérité et tenir ses promesses sont des exemples d' :", ["honesty", "cruelty", "laziness", "pride"], 0,
+          "These show honesty.", "Ce sont des marques d'honnêteté."),
+        m(1, "Helping the poor and the sick is an act of:", "Aider les pauvres et les malades est un acte de :", ["charity", "selfishness", "injustice", "pride"], 0,
+          "Helping those in need is charity.", "Aider les nécessiteux est un acte de charité."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-relig-2", exam: "GCE_O", subject: "RELIG", kind: "PAPER", durationMin: dur("GCE_O", "RELIG", 9, 0),
+    titleEn: "GCE O Level – Religious Studies Paper 1, model paper 2", titleFr: "GCE O Level – Études religieuses Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.RELIG.ISLAM", "Islam (3 marks)", "L'islam (3 points)", "", "", [
+        m(2, "The holy book of Islam is the:", "Le livre saint de l'islam est le :", ["Qur'an", "Torah", "Gospel", "Psalter"], 0,
+          "The Qur'an is the holy book of Islam.", "Le Coran est le livre saint de l'islam."),
+        m(1, "Muslims face which city when they pray?", "Vers quelle ville les musulmans se tournent-ils pour prier ?", ["Mecca", "Medina", "Jerusalem", "Cairo"], 0,
+          "Muslims face Mecca (the Kaaba) in prayer.", "Les musulmans se tournent vers La Mecque (la Kaaba)."),
+        m(1, "The month of fasting in Islam is:", "Le mois de jeûne dans l'islam est :", ["Ramadan", "Shawwal", "Rajab", "Muharram"], 0,
+          "Muslims fast during Ramadan.", "Les musulmans jeûnent pendant le ramadan."),
+      ]),
+      B("GO.RELIG.OT", "Old Testament figures (3 marks)", "Figures de l'Ancien Testament (3 points)", "", "", [
+        m(2, "Abraham is honoured as the father of faith in Judaism, Christianity and:", "Abraham est honoré comme le père de la foi dans le judaisme, le christianisme et l' :", ["Islam", "Buddhism", "Hinduism", "none of these"], 0,
+          "Abraham is revered in all three Abrahamic faiths.", "Abraham est vénéré dans les trois religions abrahamiques."),
+        m(1, "The king remembered for his wisdom in the Old Testament is:", "Le roi dont on retient la sagesse dans l'Ancien Testament est :", ["Solomon", "Saul", "Herod", "Pharaoh"], 0,
+          "Solomon is remembered for wisdom.", "Salomon est connu pour sa sagesse."),
+        m(1, "Men who spoke God's message to the people were called:", "Les hommes qui transmettaient le message de Dieu au peuple étaient appelés :", ["prophets", "kings", "judges only", "scribes"], 0,
+          "Prophets delivered God's message.", "Les prophètes transmettaient le message de Dieu."),
+      ]),
+      B("GO.RELIG.ETHICS", "Values in society (3 marks)", "Valeurs dans la société (3 points)", "", "", [
+        m(2, "Most religions teach that quarrels should be settled through:", "La plupart des religions enseignent que les querelles doivent se régler par :", ["forgiveness and peace", "revenge", "theft", "pride"], 0,
+          "Forgiveness and peacemaking are widely taught.", "Le pardon et la paix sont largement enseignés."),
+        m(1, "Respecting one's parents is taught as a form of:", "Respecter ses parents est enseigné comme une forme de :", ["honour", "greed", "fear only", "pride"], 0,
+          "Honouring parents is a common moral teaching.", "Honorer ses parents est un enseignement moral courant."),
+        m(1, "Sharing food with a hungry neighbour shows:", "Partager sa nourriture avec un voisin affamé montre :", ["generosity", "jealousy", "laziness", "pride"], 0,
+          "Sharing shows generosity.", "Partager montre de la générosité."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-relig-3", exam: "GCE_O", subject: "RELIG", kind: "PAPER", durationMin: dur("GCE_O", "RELIG", 0, 2),
+    titleEn: "GCE O Level – Religious Studies Paper 2, model paper 3", titleFr: "GCE O Level – Études religieuses Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.RELIG.NT", "Question 1 – A parable (20 marks)", "Question 1 – Une parabole (20 points)",
+        "In the parable of the Good Samaritan, a traveller is robbed and left injured, and a stranger of another group helps him.", "Dans la parabole du bon Samaritain, un voyageur est dépouillé et laissé blessé, et un étranger d'un autre groupe le secourt.", [
+        es(2, "(a) Retell the main events of this parable in your own words.", "(a) Raconte avec tes propres mots les principaux événements de cette parabole.", ess(6, 2, 2),
+          ["Cover the attack, those who passed by, and the Samaritan's help."],
+          ["Aborde l'agression, ceux qui passent sans aider, et le secours du Samaritain."]),
+        es(3, "(b) Explain two lessons this parable teaches about how people should treat one another, with an example from life in Cameroon.", "(b) Explique deux leçons de cette parabole sur la manière de traiter autrui, avec un exemple de la vie au Cameroun.", ess(6, 2, 2),
+          ["For example help those in need regardless of group; show mercy."],
+          ["Par exemple aider les nécessiteux sans distinction de groupe ; faire preuve de miséricorde."]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Logic 0780L (3 sujets) ──────────────────────────────────────────────────────────────────────────────────────
+const O_LOGIC: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-logic-1", exam: "GCE_O", subject: "LOGIC", kind: "PAPER", durationMin: dur("GCE_O", "LOGIC", 9, 0),
+    titleEn: "GCE O Level – Logic Paper 1, model paper 1", titleFr: "GCE O Level – Logique Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.LOGIC.TERMS", "Terms (3 marks)", "Les termes (3 points)", "", "", [
+        m(1, "In logic, a word or phrase standing for a concept is called a:", "En logique, un mot ou groupe de mots désignant un concept s'appelle un :", ["term", "premise", "fallacy", "mood"], 0,
+          "A term stands for a concept.", "Un terme désigne un concept."),
+        m(2, "The group of all things a term applies to is its:", "L'ensemble de toutes les choses auxquelles un terme s'applique est son :", ["extension", "intension", "negation", "quantity"], 0,
+          "The set of things denoted is the extension.", "L'ensemble des choses désignées est l'extension."),
+        m(1, "The set of qualities a term implies is its:", "L'ensemble des qualités qu'un terme implique est sa :", ["intension (connotation)", "extension", "quality", "figure"], 0,
+          "The implied qualities form the intension.", "Les qualités impliquées forment la compréhension (intension)."),
+      ]),
+      B("GO.LOGIC.PROPOSITIONS", "Propositions (3 marks)", "Les propositions (3 points)", "", "", [
+        m(2, "'All men are mortal' is a proposition that is universal and:", "« Tous les hommes sont mortels » est une proposition universelle et :", ["affirmative", "negative", "particular", "singular"], 0,
+          "It affirms of all: universal affirmative (A).", "Elle affirme de tous : universelle affirmative (A)."),
+        m(1, "'Some students are not present' is:", "« Certains étudiants ne sont pas présents » est :", ["particular negative", "universal affirmative", "universal negative", "particular affirmative"], 0,
+          "'Some … not' is particular negative (O).", "« Certains … ne … pas » est particulière négative (O)."),
+        m(1, "A statement that can be judged true or false is a:", "Un énoncé que l'on peut dire vrai ou faux est une :", ["proposition", "question", "command", "exclamation"], 0,
+          "Only propositions bear truth values.", "Seules les propositions ont une valeur de vérité."),
+      ]),
+      B("GO.LOGIC.INFERENCE", "Inference (3 marks)", "L'inférence (3 points)", "", "", [
+        m(2, "Reasoning from a general rule to a particular case is:", "Raisonner d'une règle générale vers un cas particulier est une :", ["deduction", "induction", "analogy", "guess"], 0,
+          "General to particular is deduction.", "Du général au particulier : déduction."),
+        m(1, "The statements that support a conclusion are the:", "Les énoncés qui soutiennent une conclusion sont les :", ["premises", "terms", "fallacies", "moods"], 0,
+          "Premises support the conclusion.", "Les prémisses soutiennent la conclusion."),
+        m(1, "An error in reasoning is called a:", "Une erreur de raisonnement s'appelle un :", ["fallacy", "premise", "term", "proof"], 0,
+          "A mistake in reasoning is a fallacy.", "Une faute de raisonnement est un sophisme."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-logic-2", exam: "GCE_O", subject: "LOGIC", kind: "PAPER", durationMin: dur("GCE_O", "LOGIC", 9, 0),
+    titleEn: "GCE O Level – Logic Paper 1, model paper 2", titleFr: "GCE O Level – Logique Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.LOGIC.SYLLOGISM", "The syllogism (3 marks)", "Le syllogisme (3 points)", "", "", [
+        m(2, "A categorical syllogism contains exactly:", "Un syllogisme catégorique contient exactement :", ["three terms", "two terms", "four terms", "five terms"], 0,
+          "Three terms: major, minor, middle.", "Trois termes : majeur, mineur, moyen."),
+        m(1, "The term that appears in both premises but not the conclusion is the:", "Le terme présent dans les deux prémisses mais pas dans la conclusion est le :", ["middle term", "major term", "minor term", "predicate"], 0,
+          "The linking term is the middle term.", "Le terme qui relie est le moyen terme."),
+        m(2, "A syllogism with four terms commits the fallacy of:", "Un syllogisme à quatre termes commet le sophisme :", ["four terms", "composition", "equivocation only", "division"], 0,
+          "Four terms breaks the structure: fallacy of four terms.", "Quatre termes brisent la structure : sophisme des quatre termes."),
+      ]),
+      B("GO.LOGIC.PROPOSITIONS", "Relations (3 marks)", "Relations (3 points)", "", "", [
+        m(2, "On the square of opposition, A ('All S are P') and O ('Some S are not P') are:", "Sur le carré logique, A (« Tout S est P ») et O (« Quelque S n'est pas P ») sont :", ["contradictories", "contraries", "subalterns", "equivalents"], 0,
+          "A and O are contradictories: they cannot both be true or both false.", "A et O sont contradictoires : ni toutes deux vraies, ni toutes deux fausses."),
+        m(1, "If 'All S are P' is true, then 'Some S are P' is:", "Si « Tout S est P » est vrai, alors « Quelque S est P » est :", ["true", "false", "unknown", "meaningless"], 0,
+          "The universal affirmative implies the particular affirmative.", "L'universelle affirmative implique la particulière affirmative."),
+        m(1, "The negation of 'All birds fly' is:", "La négation de « Tous les oiseaux volent » est :", ["Some birds do not fly", "No birds fly", "All birds fly", "Some birds fly"], 0,
+          "The contradictory of A is O: 'Some birds do not fly'.", "La contradictoire de A est O : « Quelque oiseau ne vole pas »."),
+      ]),
+      B("GO.LOGIC.INFERENCE", "Valid and invalid (3 marks)", "Valide et invalide (3 points)", "", "", [
+        m(2, "An argument is valid if the conclusion follows ___ from the premises:", "Un argument est valide si la conclusion découle ___ des prémisses :", ["necessarily", "sometimes", "never", "by chance"], 0,
+          "Validity means the conclusion follows necessarily.", "La validité signifie que la conclusion découle nécessairement."),
+        m(1, "A valid argument with all true premises is:", "Un argument valide dont toutes les prémisses sont vraies est :", ["sound", "circular", "ambiguous", "false"], 0,
+          "Valid + true premises = sound.", "Valide + prémisses vraies = concluant (sound)."),
+        m(1, "Assuming what you set out to prove is the fallacy of:", "Supposer ce que l'on veut prouver est le sophisme de la :", ["begging the question", "four terms", "composition", "division"], 0,
+          "Assuming the conclusion is begging the question.", "Supposer la conclusion, c'est la pétition de principe."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-logic-3", exam: "GCE_O", subject: "LOGIC", kind: "PAPER", durationMin: dur("GCE_O", "LOGIC", 0, 2),
+    titleEn: "GCE O Level – Logic Paper 2, model paper 3", titleFr: "GCE O Level – Logique Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.LOGIC.SYLLOGISM", "Question 1 – Analysing a syllogism (20 marks)", "Question 1 – Analyser un syllogisme (20 points)",
+        "Consider the argument: 'All teachers are patient. Some women are teachers. Therefore some women are patient.'", "Considère l'argument : « Tous les enseignants sont patients. Certaines femmes sont des enseignantes. Donc certaines femmes sont patientes. »", [
+        mc(2, 1, "(a) Identify the middle term of this syllogism.", "(a) Identifie le moyen terme de ce syllogisme.", [w("teachers", "enseignants"), w("women", "femmes"), w("patient", "patients"), w("all", "tous")], 0,
+          ["'teachers' appears in both premises but not the conclusion."], ["« enseignants » figure dans les deux prémisses mais pas dans la conclusion."]),
+        es(2, "(b) State whether the argument is valid and explain your reasoning.", "(b) Indique si l'argument est valide et explique ton raisonnement.", ess(6, 2, 2),
+          ["It is valid: the middle term links the two premises correctly, so the conclusion follows."],
+          ["Il est valide : le moyen terme relie correctement les deux prémisses, donc la conclusion suit."]),
+        es(2, "(c) Give one example of your own of a valid syllogism with three terms.", "(c) Donne un exemple personnel de syllogisme valide à trois termes.", ess(4, 2, 2),
+          ["Any correct three-term example, e.g. 'All metals conduct; copper is a metal; so copper conducts.'"],
+          ["Tout exemple correct à trois termes, p. ex. « Tous les métaux conduisent ; le cuivre est un métal ; donc le cuivre conduit. »"]),
+      ]),
+    ])],
+  }),
+];
+
+// ─── Computer Science / ICT 0595 (3 sujets) ──────────────────────────────────────────────────────────────────────
+const O_INFO: PaperSeed[] = [
+  paper({
+    id: "paper-gce_o-info-1", exam: "GCE_O", subject: "INFO", kind: "PAPER", durationMin: dur("GCE_O", "INFO", 9, 0),
+    titleEn: "GCE O Level – Computer Science Paper 1, model paper 1", titleFr: "GCE O Level – Informatique Paper 1, sujet type 1",
+    parts: [p1(9, [
+      B("GO.CS.HARDWARE", "Hardware (3 marks)", "Matériel (3 points)", "", "", [
+        m(1, "The 'brain' of the computer that carries out instructions is the:", "Le « cerveau » de l'ordinateur qui exécute les instructions est le/la :", ["CPU", "monitor", "printer", "keyboard"], 0,
+          "The CPU processes instructions.", "Le processeur (CPU) exécute les instructions."),
+        m(2, "Which is an input device?", "Lequel est un périphérique d'entrée ?", ["keyboard", "monitor", "printer", "speaker"], 0,
+          "A keyboard inputs data.", "Le clavier saisit des données."),
+        m(1, "Data stored only while the computer is on, lost when switched off, is held in:", "Les données conservées seulement quand l'ordinateur est allumé, perdues à l'extinction, sont dans la :", ["RAM", "ROM", "hard disk", "USB key"], 0,
+          "RAM is volatile memory.", "La RAM est une mémoire volatile."),
+      ]),
+      B("GO.CS.NUMBERS", "Number systems (3 marks)", "Systèmes de numération (3 points)", "", "", [
+        m(2, "Convert the binary number 1010 to decimal.", "Convertis le nombre binaire 1010 en décimal.", ["10", "8", "12", "5"], 0,
+          "8 + 0 + 2 + 0 = 10.", "8 + 0 + 2 + 0 = 10."),
+        m(1, "How many bits are in one byte?", "Combien de bits y a-t-il dans un octet ?", ["8", "4", "16", "2"], 0,
+          "One byte = 8 bits.", "Un octet = 8 bits."),
+        m(2, "Convert decimal 6 to binary.", "Convertis le décimal 6 en binaire.", ["110", "101", "111", "011"], 0,
+          "6 = 4 + 2 = 110₂.", "6 = 4 + 2 = 110₂."),
+      ]),
+      B("GO.CS.SYSTEMS", "Software and systems (3 marks)", "Logiciels et systèmes (3 points)", "", "", [
+        m(1, "The software that manages the computer's resources is the:", "Le logiciel qui gère les ressources de l'ordinateur est le :", ["operating system", "web browser", "spreadsheet", "game"], 0,
+          "The OS manages resources.", "Le système d'exploitation gère les ressources."),
+        m(2, "A malicious program that copies itself and damages files is a:", "Un programme malveillant qui se copie et endommage les fichiers est un :", ["virus", "driver", "compiler", "firewall"], 0,
+          "A self-copying harmful program is a virus.", "Un programme nuisible qui se copie est un virus."),
+        m(1, "Software such as Word or a spreadsheet is called:", "Un logiciel comme Word ou un tableur est appelé :", ["application software", "an operating system", "hardware", "firmware"], 0,
+          "Programs for user tasks are application software.", "Les programmes pour les tâches de l'utilisateur sont des logiciels d'application."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-info-2", exam: "GCE_O", subject: "INFO", kind: "PAPER", durationMin: dur("GCE_O", "INFO", 9, 0),
+    titleEn: "GCE O Level – Computer Science Paper 1, model paper 2", titleFr: "GCE O Level – Informatique Paper 1, sujet type 2",
+    parts: [p1(9, [
+      B("GO.CS.ALGO", "Algorithms (3 marks)", "Algorithmes (3 points)", "", "", [
+        m(2, "A step-by-step set of instructions to solve a problem is an:", "Un ensemble ordonné d'instructions pour résoudre un problème est un :", ["algorithm", "operating system", "spreadsheet", "network"], 0,
+          "An ordered set of steps is an algorithm.", "Un ensemble ordonné d'étapes est un algorithme."),
+        m(1, "A diagram that uses boxes and arrows to show an algorithm is a:", "Un schéma qui utilise des cases et des flèches pour représenter un algorithme est un :", ["flowchart", "spreadsheet", "database", "browser"], 0,
+          "A flowchart represents an algorithm.", "Un organigramme représente un algorithme."),
+        m(2, "In programming, a part that repeats instructions is called a:", "En programmation, une partie qui répète des instructions s'appelle une :", ["loop", "variable", "constant", "file"], 0,
+          "Repetition is done with a loop.", "La répétition se fait par une boucle."),
+      ]),
+      B("GO.CS.LOGIC", "Logic gates (3 marks)", "Portes logiques (3 points)", "", "", [
+        m(2, "The output of an AND gate is 1 only when:", "La sortie d'une porte ET vaut 1 seulement quand :", ["both inputs are 1", "one input is 1", "both inputs are 0", "the output is off"], 0,
+          "AND outputs 1 only if all inputs are 1.", "La porte ET sort 1 seulement si toutes les entrées valent 1."),
+        m(1, "A NOT gate does what to its input?", "Une porte NON fait quoi à son entrée ?", ["inverts it", "doubles it", "adds 1", "stores it"], 0,
+          "NOT inverts the input (0→1, 1→0).", "NON inverse l'entrée (0→1, 1→0)."),
+        m(1, "An OR gate outputs 0 only when:", "Une porte OU sort 0 seulement quand :", ["both inputs are 0", "both inputs are 1", "one input is 1", "the gate is AND"], 0,
+          "OR outputs 0 only if all inputs are 0.", "La porte OU sort 0 seulement si toutes les entrées valent 0."),
+      ]),
+      B("GO.ICT.WEB_DB", "The Internet and databases (3 marks)", "Internet et bases de données (3 points)", "", "", [
+        m(1, "A collection of organised data stored for easy retrieval is a:", "Un ensemble de données organisées stockées pour un accès facile est une :", ["database", "browser", "printer", "virus"], 0,
+          "Organised stored data is a database.", "Des données organisées et stockées forment une base de données."),
+        m(2, "In a database table, a single record is usually shown as a:", "Dans une table de base de données, un enregistrement unique est généralement présenté comme une :", ["row", "column", "formula", "query"], 0,
+          "A record is a row; a field is a column.", "Un enregistrement est une ligne ; un champ est une colonne."),
+        m(1, "A program used to view web pages is a:", "Un programme servant à consulter des pages web est un :", ["web browser", "spreadsheet", "compiler", "scanner"], 0,
+          "A web browser displays web pages.", "Un navigateur affiche les pages web."),
+      ]),
+    ])],
+  }),
+  paper({
+    id: "paper-gce_o-info-3", exam: "GCE_O", subject: "INFO", kind: "PAPER", durationMin: dur("GCE_O", "INFO", 0, 2),
+    titleEn: "GCE O Level – Computer Science Paper 2, model paper 3", titleFr: "GCE O Level – Informatique Paper 2, sujet type 3",
+    parts: [p2([
+      B("GO.ICT.SPREADSHEET", "Question 1 – Spreadsheets (20 marks)", "Question 1 – Tableurs (20 points)",
+        "A school keeps students' marks in a spreadsheet, with marks for three subjects in cells B2, C2 and D2.", "Une école enregistre les notes des élèves dans un tableur, les notes de trois matières étant dans les cellules B2, C2 et D2.", [
+        mc(2, 1, "(a) Which formula adds the three marks?", "(a) Quelle formule additionne les trois notes ?", ["=SUM(B2:D2)", "=COUNT(B2:D2)", "=B2*D2", "=AVERAGE(B2)"], 0,
+          ["=SUM(B2:D2) adds the range."], ["=SUM(B2:D2) additionne la plage."]),
+        mc(2, 1, "(b) Which formula gives the average of the three marks?", "(b) Quelle formule donne la moyenne des trois notes ?", ["=AVERAGE(B2:D2)", "=SUM(B2:D2)", "=MAX(B2:D2)", "=COUNT(B2:D2)"], 0,
+          ["=AVERAGE(B2:D2) computes the mean."], ["=AVERAGE(B2:D2) calcule la moyenne."]),
+        es(2, "(c) Describe two advantages of using a spreadsheet instead of a paper register to manage marks.", "(c) Décris deux avantages du tableur par rapport à un registre papier pour gérer les notes.", ess(4, 2, 2),
+          ["For example automatic calculation, easy sorting and correction, charts."],
+          ["Par exemple calcul automatique, tri et correction faciles, graphiques."]),
+      ]),
+    ])],
+  }),
+];
+
 export const PAPERS_GCE_EXTRA: PaperSeed[] = [
   ...O_MATH, ...O_PHY, ...O_CHI, ...O_SVT, ...O_ANG, ...O_ECO, ...O_GEO, ...O_HIST,
-  ...O_LIT, ...O_FR, ...O_COMM, ...O_COMPTA,
+  ...O_LIT, ...O_FR, ...O_COMM, ...O_COMPTA, ...O_ECM, ...O_RELIG, ...O_LOGIC, ...O_INFO,
   ...A_MATH, ...A_PHY, ...A_CHI, ...A_SVT, ...A_HIST, ...A_PHILO,
 ];
