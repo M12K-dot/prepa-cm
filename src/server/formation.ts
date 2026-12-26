@@ -3,7 +3,7 @@ import { db } from "@/lib/db";
 import { assertFormationQuota, lockQuota } from "./billing";
 import { addTopicsToPlan } from "./plan";
 import { ocrImages } from "./ocr";
-import { matchTopics, detectSubject, MATCH_RULES, type TopicDoc, type FormationResult, type MatchedTopicView } from "@/lib/formation";
+import { matchTopics, detectSubject, confidenceScore, MATCH_RULES, type TopicDoc, type FormationResult, type MatchedTopicView } from "@/lib/formation";
 
 // Dépôt : photos seulement (OCR). PDF : plus tard.
 export const ALLOWED_MIME = ["image/jpeg", "image/png", "image/webp"] as const;
@@ -104,7 +104,7 @@ export async function runFormationJob(jobId: string, now = new Date()): Promise<
     });
 
     const addedToPlan = await addTopicsToPlan(job.userId, matchedIds, now);
-    const result: FormationResult = { matched, addedToPlan, readChars: text.length };
+    const result: FormationResult = { matched, addedToPlan, readChars: text.length, confidence: confidenceScore(!!subject, matches, text.length) };
 
     await db.formationJob.update({ where: { id: jobId }, data: { status: "READY", result: result as unknown as Prisma.InputJsonValue } });
     await dropPapers(jobId);

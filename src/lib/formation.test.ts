@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { terms, matchTopics, detectSubject, MATCH_RULES, type TopicDoc } from "./formation";
+import { terms, matchTopics, detectSubject, confidenceScore, MATCH_RULES, type TopicDoc, type TopicMatch } from "./formation";
 
 describe("terms", () => {
   it("normalise, enlève accents, mots vides et nombres seuls", () => {
@@ -84,5 +84,32 @@ describe("detectSubject", () => {
 
   it("renvoie null quand aucune matière n'est nommée", () => {
     expect(detectSubject("Unknown Title about:blank Exercice 1 : préparation d'une solution")).toBeNull();
+  });
+});
+
+describe("confidenceScore", () => {
+  const m = (hits: number): TopicMatch => ({ code: "T", subjectCode: "MATH", score: 1, hits });
+
+  it("renvoie 0 sans aucune notion", () => {
+    expect(confidenceScore(true, [], 1000)).toBe(0);
+  });
+
+  it("matière détectée + notion forte + bon OCR ⇒ score élevé", () => {
+    expect(confidenceScore(true, [m(8)], 600)).toBe(100); // 45 + 35 + 20
+  });
+
+  it("matière non détectée pèse moins que détectée, à notions égales", () => {
+    const withSubject = confidenceScore(true, [m(4)], 600);
+    const without = confidenceScore(false, [m(4)], 600);
+    expect(withSubject).toBeGreaterThan(without);
+    expect(without).toBe(withSubject - 45);
+  });
+
+  it("borne chaque signal : notion et OCR saturent, pas de dépassement de 100", () => {
+    expect(confidenceScore(true, [m(50)], 10000)).toBe(100);
+  });
+
+  it("OCR très court abaisse la confiance", () => {
+    expect(confidenceScore(true, [m(8)], 60)).toBe(82); // 45 + 35 + 2
   });
 });

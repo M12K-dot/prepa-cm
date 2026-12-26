@@ -163,6 +163,18 @@ export function matchTopics(docs: TopicDoc[], paperText: string, rules = MATCH_R
   return top.map((m) => ({ ...m, score: Math.round((m.score / best) * 100) / 100 }));
 }
 
+// Indice de confiance de reconnaissance (0..100). Déterministe et honnête : ce n'est PAS une probabilité,
+// mais la combinaison de trois signaux réels — matière nommée en tête (le plus fiable), force de la
+// meilleure notion (termes distincts partagés) et quantité de texte OCR lu.
+export function confidenceScore(subjectDetected: boolean, matches: readonly TopicMatch[], readChars: number): number {
+  if (matches.length === 0) return 0;
+  const subjectPts = subjectDetected ? 45 : 0;
+  const topHits = matches[0]?.hits ?? 0;
+  const strengthPts = Math.min(1, topHits / 8) * 35;
+  const ocrPts = Math.min(1, readChars / 600) * 20;
+  return Math.round(subjectPts + strengthPts + ocrPts);
+}
+
 // Résultat d'un job, stocké dans FormationJob.result (jamais le texte brut de l'épreuve : données de mineurs).
 export interface MatchedTopicView {
   topicCode: string;
@@ -179,4 +191,5 @@ export interface FormationResult {
   matched: MatchedTopicView[];
   addedToPlan: number; // notions ajoutées au plan d'étude actif
   readChars: number; // longueur du texte OCR (indice de qualité de lecture), pas le texte lui-même
+  confidence: number; // 0..100 : indice de reconnaissance (voir confidenceScore), pas une probabilité
 }

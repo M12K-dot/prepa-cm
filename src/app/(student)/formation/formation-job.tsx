@@ -52,10 +52,19 @@ export function FormationJobView({ initial }: { initial: JobView }) {
   }
 
   const r = job.result;
+  // Jobs antérieurs à ce champ : pas de confidence → pas de badge.
+  const pct = typeof r.confidence === "number" ? r.confidence : null;
+  const level = pct === null ? null : pct >= 70 ? "high" : pct >= 40 ? "mid" : "low";
   return (
     <div>
       <h1 className="text-2xl font-bold">{t("resultTitle")}</h1>
       <p className="mt-2 text-muted">{t("resultHint")}</p>
+      {pct !== null && (
+        <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-surface px-3 py-1 text-sm ring-1 ring-line">
+          <span className="font-semibold">{t("confidence", { pct })}</span>
+          <span className="text-muted">· {t(`confidenceLevel.${level}`)}</span>
+        </p>
+      )}
       <ul className="mt-6 grid gap-3">
         {r.matched.map((m) => (
           <li key={m.topicCode} className="rounded-xl bg-surface p-4 ring-1 ring-line">
