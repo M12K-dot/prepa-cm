@@ -39,7 +39,6 @@ import { PAPERS_CONCOURS_2 } from "./content-papers-concours-2.mts";
 import { PAPERS_CONCOURS } from "./content-papers-concours.mts";
 import { PAPERS_SEQ } from "./content-papers-seq.mts";
 import { PAPERS_SEQ_2 } from "./content-papers-seq-2.mts";
-import { PAPERS_SEQ_EXTRA } from "./content-papers-seq-extra.mts";
 import { PAPERS_BEPC } from "./content-papers-bepc.mts";
 import { PAPERS_BEPC_2 } from "./content-papers-bepc-2.mts";
 import { PAPERS_SCI_2 } from "./content-papers-sci-2.mts";
@@ -52,6 +51,7 @@ import { PAPERS_BTS } from "./content-bts-papers.mts";
 import { PAPERS_BAC_SCI } from "./content-papers-bac-sci.mts";
 import { PAPERS_BEPC_PROBA_SCI } from "./content-papers-bepc-proba-sci.mts";
 import { PAPERS_GCE_EXTRA } from "./content-papers-gce-extra.mts";
+import { PAPERS_SEQ_EXTRA } from "./content-papers-seq-extra.mts";
 
 export interface ChoiceSeed {
   id: string;
@@ -857,7 +857,6 @@ export const PAPERS: PaperSeed[] = [
   ...PAPERS_CONCOURS,
   ...PAPERS_SEQ,
   ...PAPERS_SEQ_2,
-  ...PAPERS_SEQ_EXTRA,
   ...PAPERS_BEPC,
   ...PAPERS_BEPC_2,
   ...PAPERS_SCI_2,
@@ -870,6 +869,7 @@ export const PAPERS: PaperSeed[] = [
   ...PAPERS_BAC_SCI,
   ...PAPERS_BEPC_PROBA_SCI,
   ...PAPERS_GCE_EXTRA,
+  ...PAPERS_SEQ_EXTRA,
 ].map(currentFormat); // intitulés au format APC actuel (paper-format.mts)
 
 export const TOPICS: TopicSeed[] = [
