@@ -51,6 +51,72 @@ export function terms(text: string, rules = MATCH_RULES): Set<string> {
   return out;
 }
 
+// Détection de matière depuis l'en-tête de l'épreuve ("ÉPREUVE DE CHIMIE", "GEOGRAPHY"...).
+// Mots-clés par code matière (déjà sans accent : normalize() les retire des deux côtés).
+// Chaque épreuve nomme sa discipline en tête : c'est le signal le plus fiable, bien plus que
+// le recouvrement de termes. On restreint ensuite les notions à cette matière.
+const SUBJECT_KEYWORDS: Record<string, string[]> = {
+  MATH: ["mathematiques", "mathematique", "maths", "mathematics"],
+  PHY: ["physique", "physics"],
+  CHI: ["chimie", "chemistry"],
+  SVT: ["svteehb", "svt", "sciences de la vie", "vie et de la terre", "biologie", "biology"],
+  INFO: ["informatique", "computer science"],
+  FR: ["francais", "french"],
+  PHILO: ["philosophie", "philosophy"],
+  ANG: ["anglais", "english"],
+  LIT: ["litterature", "literature"],
+  HIST: ["histoire", "history"],
+  GEO: ["geographie", "geography"],
+  ECM: ["citoyennete", "education civique", "instruction civique", "education a la citoyennete", "civic education", "citizenship"],
+  ECO: ["economie", "economics"],
+  COMM: ["commerce", "commercial"],
+  COMPTA: ["comptabilite", "comptable", "accounting"],
+  GEOL: ["geologie", "geology"],
+  NUTR: ["alimentation et nutrition", "nutrition", "food and nutrition"],
+  RELIG: ["etudes religieuses", "religious studies"],
+  LOGIC: ["logique", "logic"],
+  CG: ["culture generale", "general knowledge"],
+  TECH: ["sciences et techniques industrielles", "engineering science"],
+  BUREAU: ["bureautique", "secretariat", "office practice"],
+  ART: ["arts et cinema", "cinema"],
+  ELEC: ["electrotechnique", "electrical engineering"],
+  EXPR: ["expression et communication"],
+  LOG: ["logistique et transport", "logistique", "logistics"],
+  MERCA: ["mercatique", "marketing"],
+};
+
+// Zone d'en-tête : la discipline y est annoncée. On prend le mot-clé qui apparaît le plus tôt.
+const HEADER_CHARS = 700;
+// Le titre suit "épreuve de/d'" (ou "subject/paper"). On y cherche d'abord : évite qu'un mot
+// générique du corps (commerce, logique, physique) coiffe le vrai titre.
+const TITLE_ANCHORS = ["epreuve de ", "epreuve d ", "epreuve ", "epreuves de ", "discipline ", "matiere ", "subject ", "paper "];
+const TITLE_WINDOW = 90;
+
+function pickEarliest(zone: string): string | null {
+  let best: { code: string; idx: number; len: number } | null = null;
+  for (const code in SUBJECT_KEYWORDS) {
+    for (const kw of SUBJECT_KEYWORDS[code]) {
+      const i = zone.indexOf(kw);
+      if (i < 0) continue;
+      if (!best || i < best.idx || (i === best.idx && kw.length > best.len)) best = { code, idx: i, len: kw.length };
+    }
+  }
+  return best?.code ?? null;
+}
+
+export function detectSubject(paperText: string): string | null {
+  const norm = ` ${normalize(paperText).replace(/\s+/g, " ")} `;
+  // 1) titre ancré sur "épreuve de X" : la fenêtre juste après l'ancre
+  for (const anchor of TITLE_ANCHORS) {
+    const a = norm.indexOf(anchor);
+    if (a < 0) continue;
+    const hit = pickEarliest(norm.slice(a + anchor.length, a + anchor.length + TITLE_WINDOW));
+    if (hit) return hit;
+  }
+  // 2) sinon, plus tôt dans l'en-tête, puis dans tout le texte
+  return pickEarliest(norm.slice(0, HEADER_CHARS)) ?? pickEarliest(norm);
+}
+
 // Une notion candidate : son texte de référence (nom + titres/objectifs de ses leçons).
 export interface TopicDoc {
   code: string;
@@ -68,11 +134,12 @@ export interface TopicMatch {
 
 // Classe les notions par proximité avec le texte de l'épreuve.
 // Score = Σ idf(terme partagé) × (1 + ln(poids)), idf calculé sur l'ensemble des notions candidates.
-export function matchTopics(docs: TopicDoc[], paperText: string, rules = MATCH_RULES): TopicMatch[] {
+export function matchTopics(docs: TopicDoc[], paperText: string, rules = MATCH_RULES, onlySubject?: string | null): TopicMatch[] {
   const paper = terms(paperText, rules);
-  if (paper.size === 0 || docs.length === 0) return [];
+  const pool = onlySubject ? docs.filter((d) => d.subjectCode === onlySubject) : docs;
+  if (paper.size === 0 || pool.length === 0) return [];
 
-  const docTerms = docs.map((d) => ({ doc: d, set: terms(d.text, rules) }));
+  const docTerms = pool.map((d) => ({ doc: d, set: terms(d.text, rules) }));
   const df = new Map<string, number>(); // nombre de notions où chaque terme apparaît
   for (const { set } of docTerms) for (const t of set) df.set(t, (df.get(t) ?? 0) + 1);
   const n = docTerms.length;

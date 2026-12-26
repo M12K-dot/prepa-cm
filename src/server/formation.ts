@@ -3,7 +3,7 @@ import { db } from "@/lib/db";
 import { assertFormationQuota, lockQuota } from "./billing";
 import { addTopicsToPlan } from "./plan";
 import { ocrImages } from "./ocr";
-import { matchTopics, MATCH_RULES, type TopicDoc, type FormationResult, type MatchedTopicView } from "@/lib/formation";
+import { matchTopics, detectSubject, MATCH_RULES, type TopicDoc, type FormationResult, type MatchedTopicView } from "@/lib/formation";
 
 // Dépôt : photos seulement (OCR). PDF : plus tard.
 export const ALLOWED_MIME = ["image/jpeg", "image/png", "image/webp"] as const;
@@ -82,7 +82,11 @@ export async function runFormationJob(jobId: string, now = new Date()): Promise<
       weight: t.weight,
       text: [t.nameFr, t.nameEn, ...t.lessons.map((l) => `${l.title} ${l.chapter} ${((l.objectives as string[] | null) ?? []).join(" ")}`)].join(" "),
     }));
-    const matches = matchTopics(docs, text);
+    // La matière annoncée en tête d'épreuve restreint les notions : on ne sert jamais une notion
+    // d'une autre matière. Repli sur toutes les notions si la matière détectée n'en a aucune.
+    const subject = detectSubject(text);
+    let matches = matchTopics(docs, text, MATCH_RULES, subject);
+    if (matches.length === 0 && subject) matches = matchTopics(docs, text);
     if (matches.length === 0) return void (await fail(jobId, "no_match"));
 
     const byCode = new Map(topics.map((t) => [t.code, t]));

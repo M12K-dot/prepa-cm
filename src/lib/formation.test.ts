@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { terms, matchTopics, MATCH_RULES, type TopicDoc } from "./formation";
+import { terms, matchTopics, detectSubject, MATCH_RULES, type TopicDoc } from "./formation";
 
 describe("terms", () => {
   it("normalise, enlève accents, mots vides et nombres seuls", () => {
@@ -54,5 +54,35 @@ describe("matchTopics", () => {
       code: `T${i}`, subjectCode: "MATH", weight: 1, text: "equation racine discriminant parabole",
     }));
     expect(matchTopics(many, "equation racine discriminant").length).toBeLessThanOrEqual(MATCH_RULES.maxTopics);
+  });
+
+  it("restreint à la matière détectée avec onlySubject", () => {
+    const paper = "équation second degré discriminant cellule membrane noyau mitochondrie";
+    const m = matchTopics(DOCS, paper, MATCH_RULES, "SVT");
+    expect(m.every((x) => x.subjectCode === "SVT")).toBe(true);
+    expect(m[0].code).toBe("SVT.CELLULE");
+  });
+});
+
+describe("detectSubject", () => {
+  it("lit la matière dans le titre « ÉPREUVE DE X »", () => {
+    expect(detectSubject("OFFICE DU BACCALAUREAT\nÉPREUVE DE CHIMIE\nSérie D Coefficient 2")).toBe("CHI");
+    expect(detectSubject("Épreuve de Géographie — série A")).toBe("GEO");
+    expect(detectSubject("ÉPREUVE DE PHILOSOPHIE")).toBe("PHILO");
+  });
+
+  it("ne confond pas un mot générique du corps avec le titre", () => {
+    // « commerce » dans le corps ne doit pas coiffer le titre Géographie
+    expect(detectSubject("ÉPREUVE DE GÉOGRAPHIE\nLes échanges de commerce transfrontalier...")).toBe("GEO");
+  });
+
+  it("reconnaît les variantes et l'anglais", () => {
+    expect(detectSubject("Epreuve d'anglais")).toBe("ANG");
+    expect(detectSubject("SUBJECT: MATHEMATICS")).toBe("MATH");
+    expect(detectSubject("Épreuve de SVT (sciences de la vie et de la Terre)")).toBe("SVT");
+  });
+
+  it("renvoie null quand aucune matière n'est nommée", () => {
+    expect(detectSubject("Unknown Title about:blank Exercice 1 : préparation d'une solution")).toBeNull();
   });
 });
