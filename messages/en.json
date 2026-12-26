@@ -90,6 +90,7 @@
     "plan": "My plan",
     "diagnostic": "My topics",
     "mock": "Mock exams",
+    "formation": "Training",
     "ranking": "Ranking",
     "billing": "Subscription",
     "pricing": "Plans",
@@ -391,9 +392,49 @@
     "FAILED": "Failed",
     "change": "Change plan"
   },
+  "formation": {
+    "title": "Exam-based training",
+    "intro": "Upload a photo of your exam paper (exam subject, assignment, past paper). We detect which syllabus topics it covers, then prepare the lessons and exercises to train you until you master them.",
+    "pick": "Choose photos",
+    "pickHint": "Up to 6 sharp, well-lit photos (JPEG, PNG or WebP).",
+    "selected": "{count, plural, =0{No photo selected} one{# photo selected} other{# photos selected}}",
+    "send": "Analyse the paper",
+    "sending": "Uploading…",
+    "processing": "Processing your paper…",
+    "step": {
+      "PENDING": "Queued…",
+      "READING": "Reading the paper…",
+      "MATCHING": "Finding syllabus topics…"
+    },
+    "resultTitle": "Topics found in your paper",
+    "resultHint": "Here are the syllabus topics your paper covers, with the lesson and exercises to train on.",
+    "openLesson": "Open the lesson",
+    "noLesson": "Lesson coming soon",
+    "exercises": "{count, plural, =0{No exercise yet} one{# exercise} other{# exercises}}",
+    "addedToPlan": "{count, plural, =0{These topics are already in your plan} one{# topic added to your plan} other{# topics added to your plan}}",
+    "goToPlan": "See my plan",
+    "history": "Your recent training",
+    "historyEmpty": "No training yet.",
+    "tryAgain": "Upload another paper",
+    "error": {
+      "quota": "Exam-based training is available on paid plans only, or you have reached this month's limit.",
+      "too_large": "Your photos are too large (4.5 MB total at most).",
+      "bad_payload": "Invalid upload. Try again.",
+      "rate_limited": "Too many uploads in a row. Please wait a moment.",
+      "files": "6 photos at most.",
+      "mime": "Accepted formats: JPEG, PNG or WebP.",
+      "empty": "Choose at least one photo.",
+      "unreadable": "We couldn't read your paper. Take a sharp, well-lit photo and try again.",
+      "no_exam": "First choose your target exam in your profile.",
+      "no_match": "No syllabus topic was recognised in this paper. Check that it is a paper for your exam.",
+      "server": "Something went wrong. Try again.",
+      "not_found": "Training not found."
+    }
+  },
   "quota": {
     "exercise": "You have reached today's exercise limit.",
     "mock": "You have reached this month's mock exam limit.",
+    "formation": "Exam-based training is available on paid plans only.",
     "upgrade": "See plans"
   },
   "notify": {
