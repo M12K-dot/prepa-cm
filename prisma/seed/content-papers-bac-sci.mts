@@ -650,14 +650,14 @@ export const PAPERS_BAC_SCI: PaperSeed[] = [
         titleEn: "Part B – Assessment of skills (7 marks)",
         blocks: [
           {
-            topic: "FM.GRAPHES",
-            titleFr: "Situation – La tournée d'un livreur à Yaoundé (7 points)",
-            titleEn: "Situation – A delivery round in Yaoundé (7 marks)",
-            stemFr: "Un livreur de Yaoundé dessert cinq points A, B, C, D, E. Les routes et leurs longueurs (en km) sont : A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 3. Il part de A et doit atteindre E.",
-            stemEn: "A deliverer in Yaoundé serves five points A, B, C, D, E. The roads and their lengths (in km) are: A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 3. He starts at A and must reach E.",
+            topic: "FM.EQ_DIFF",
+            titleFr: "Situation – Le refroidissement d'une boisson chaude (7 points)",
+            titleEn: "Situation – The cooling of a hot drink (7 marks)",
+            stemFr: "Dans une salle à 20 °C, la température θ(t) (en °C) d'une boisson vérifie la loi de refroidissement θ′(t) = −0,1 (θ(t) − 20), où t est le temps en minutes, avec θ(0) = 80 °C. On admet que θ(t) = 20 + 60 e^(−0,1 t).",
+            stemEn: "In a room at 20 °C, the temperature θ(t) (in °C) of a drink satisfies the cooling law θ′(t) = −0.1 (θ(t) − 20), where t is the time in minutes, with θ(0) = 80 °C. Take θ(t) = 20 + 60 e^(−0.1 t).",
             questions: [
-              num({ d: 3, points: 3, fr: "Tâche 1 : calculez la longueur du plus court chemin de A à E, en km.", en: "Task 1: compute the length of the shortest path from A to E, in km.", ans: 11, sFr: ["A→C = 2, puis C→B = 1 (total 3), puis B→D = 5 (total 8), puis D→E = 3.", "Chemin A–C–B–D–E = 2 + 1 + 5 + 3 = 11 km, plus court que A–C–E = 12 et A–B–D–E = 12."], sEn: ["A→C = 2, then C→B = 1 (total 3), then B→D = 5 (total 8), then D→E = 3.", "Path A–C–B–D–E = 2 + 1 + 5 + 3 = 11 km, shorter than A–C–E = 12 and A–B–D–E = 12."] }),
-              essay({ d: 3, fr: "Tâche 2 : décrivez la méthode utilisée pour trouver ce chemin et donnez l'itinéraire conseillé au livreur.", en: "Task 2: describe the method used to find this path and give the route to advise the deliverer.", rubric: crit(1.5, 1.5, 1), sFr: ["On compare les longueurs cumulées de proche en proche (algorithme du plus court chemin).", "On retient à chaque sommet la plus petite distance depuis A.", "Itinéraire conseillé : A → C → B → D → E, soit 11 km."], sEn: ["Compare the cumulative lengths step by step (shortest-path algorithm).", "Keep, at each vertex, the smallest distance from A.", "Advised route: A → C → B → D → E, i.e. 11 km."] }),
+              num({ d: 3, points: 3, fr: "Tâche 1 : au bout de combien de minutes la boisson atteint-elle 50 °C ? (à 0,1 près)", en: "Task 1: after how many minutes does the drink reach 50 °C? (to 0.1)", ans: 6.9, tol: 0.1, sFr: ["20 + 60 e^(−0,1 t) = 50 donne e^(−0,1 t) = 30/60 = 0,5.", "−0,1 t = ln 0,5 donc t = 10 ln 2 ≈ 6,9 minutes."], sEn: ["20 + 60 e^(−0.1 t) = 50 gives e^(−0.1 t) = 30/60 = 0.5.", "−0.1 t = ln 0.5 so t = 10 ln 2 ≈ 6.9 minutes."] }),
+              essay({ d: 3, fr: "Tâche 2 : décrivez la méthode de résolution de l'équation différentielle θ′ = −0,1 (θ − 20) et retrouvez θ(t) à partir de la condition θ(0) = 80.", en: "Task 2: describe how to solve the differential equation θ′ = −0.1 (θ − 20) and recover θ(t) from the condition θ(0) = 80.", rubric: crit(1.5, 1.5, 1), sFr: ["On pose u = θ − 20, alors u′ = −0,1 u, de solution générale u(t) = C e^(−0,1 t).", "Donc θ(t) = 20 + C e^(−0,1 t) ; la condition θ(0) = 80 donne 20 + C = 80, soit C = 60.", "D'où θ(t) = 20 + 60 e^(−0,1 t)."], sEn: ["Set u = θ − 20, then u′ = −0.1 u, with general solution u(t) = C e^(−0.1 t).", "So θ(t) = 20 + C e^(−0.1 t); the condition θ(0) = 80 gives 20 + C = 80, i.e. C = 60.", "Hence θ(t) = 20 + 60 e^(−0.1 t)."] }),
             ],
           },
         ],
