@@ -906,4 +906,835 @@ export const PAPERS_BEPC_PROBA_SCI: PaperSeed[] = [
       ]),
     ]),
   ]),
+
+  // ═══════════════════════════ BEPC – CHIMIE ═══════════════════════════
+  // Note : au BEPC la chimie fait partie de la PCT (code PHY). Couple BEPC/CHI ajouté à la demande ; réutilise des codes chimie existants.
+  mk("BEPC", "CHI", 11, 1, 1, "BEPC – Chimie, sujet type n° 11", "BEPC – Chemistry, model paper 11", [
+    pA(15, [
+      B("CHI.ATOME_PH", "Exercice 1 – L'atome et le pH (15 points)", "Exercise 1 – Atom and pH (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Un atome est électriquement :", en: "1° An atom is electrically:", c: ["neutre", "positif", "négatif", "variable"], ok: 0,
+          sFr: ["L'atome a autant de protons (+) que d'électrons (−) : il est neutre."], sEn: ["An atom has as many protons (+) as electrons (−): it is neutral."] }),
+        mcq({ d: 2, points: 4, fr: "2° Une solution de pH = 3 est :", en: "2° A solution of pH = 3 is:", c: ["acide", "neutre", "basique", "salée"], ok: 0,
+          sFr: ["pH < 7 → solution acide."], sEn: ["pH < 7 → acidic solution."] }),
+        num({ d: 2, points: 4, fr: "3° Un atome de carbone a 6 protons et 6 neutrons. Donne son nombre de masse A.", en: "3° A carbon atom has 6 protons and 6 neutrons. Give its mass number A.", ans: 12,
+          sFr: ["A = protons + neutrons = 6 + 6 = 12."], sEn: ["A = protons + neutrons = 6 + 6 = 12."] }),
+        tf({ d: 1, points: 3, fr: "4° L'eau pure a un pH égal à 7.", en: "4° Pure water has a pH of 7.", ok: true,
+          sFr: ["L'eau pure est neutre : pH = 7 à 25 °C."], sEn: ["Pure water is neutral: pH = 7 at 25 °C."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.CHI.METAUX", "Exercice 2 – Les métaux (5 points)", "Exercise 2 – Metals (5 marks)",
+        "Un soudeur de Douala manipule du fer, du cuivre et de l'aluminium.", "A welder in Douala handles iron, copper and aluminium.", [
+        essay({ d: 2, points: 5, fr: "Cite deux propriétés communes des métaux et explique pourquoi le cuivre est utilisé dans les fils électriques.", en: "Cite two common properties of metals and explain why copper is used in electrical wires.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Métaux : conducteurs de chaleur et d'électricité, malléables, brillants.", "Le cuivre est un excellent conducteur électrique et se tréfile facilement."],
+          sEn: ["Metals: conduct heat and electricity, malleable, shiny.", "Copper is an excellent electrical conductor and is easily drawn into wire."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "CHI", 12, 1, 1, "BEPC – Chimie, sujet type n° 12", "BEPC – Chemistry, model paper 12", [
+    pA(15, [
+      B("FS.CHI.METAUX", "Exercice 1 – Corrosion et métaux (15 points)", "Exercise 1 – Corrosion and metals (15 marks)", "", "", [
+        mcq({ d: 2, points: 4, fr: "1° La rouille résulte de l'action sur le fer de :", en: "1° Rust results from the action on iron of:", c: ["dioxygène et eau", "azote seul", "dioxyde de carbone", "lumière seule"], ok: 0,
+          sFr: ["Le fer s'oxyde au contact du dioxygène en présence d'eau."], sEn: ["Iron oxidises with oxygen in the presence of water."] }),
+        tf({ d: 1, points: 4, fr: "2° L'or ne rouille pas.", en: "2° Gold does not rust.", ok: true,
+          sFr: ["L'or est un métal noble, très peu réactif : il ne s'oxyde pas à l'air."], sEn: ["Gold is a noble, very unreactive metal: it does not oxidise in air."] }),
+        mcq({ d: 2, points: 4, fr: "3° Recouvrir le fer d'une couche de zinc s'appelle :", en: "3° Coating iron with a layer of zinc is called:", c: ["la galvanisation", "la distillation", "la combustion", "la fusion"], ok: 0,
+          sFr: ["La galvanisation protège le fer par une couche de zinc."], sEn: ["Galvanising protects iron with a zinc layer."] }),
+        num({ d: 2, points: 3, fr: "4° Une plaque de zinc de masse 65 g correspond à 1 mol (M(Zn) = 65 g/mol). Combien de moles dans 130 g ?", en: "4° A zinc plate of 65 g is 1 mol (M(Zn) = 65 g/mol). How many moles in 130 g?", ans: 2,
+          sFr: ["n = m/M = 130/65 = 2 mol."], sEn: ["n = m/M = 130/65 = 2 mol."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("PF.CHI.PETROLE_PLASTIQUES", "Exercice 2 – Pétrole (5 points)", "Exercise 2 – Petroleum (5 marks)",
+        "La SONARA à Limbe transforme le pétrole brut en plusieurs produits.", "SONARA in Limbe turns crude oil into several products.", [
+        essay({ d: 2, points: 5, fr: "Nomme la technique de séparation utilisée et cite trois produits pétroliers avec un usage pour chacun.", en: "Name the separation technique used and cite three petroleum products with one use each.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Distillation fractionnée (selon les températures d'ébullition).", "Essence (voitures), gazole (camions/groupes), kérosène (avions), bitume (routes), gaz (cuisine)."],
+          sEn: ["Fractional distillation (by boiling points).", "Petrol (cars), diesel (trucks/generators), kerosene (planes), bitumen (roads), gas (cooking)."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "CHI", 13, 1, 1, "BEPC – Chimie, sujet type n° 13", "BEPC – Chemistry, model paper 13", [
+    pA(15, [
+      B("PF.CHI.PETROLE_PLASTIQUES", "Exercice 1 – Hydrocarbures et plastiques (15 points)", "Exercise 1 – Hydrocarbons and plastics (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Le méthane CH₄ est :", en: "1° Methane CH₄ is:", c: ["un hydrocarbure", "un métal", "un acide", "un sel"], ok: 0,
+          sFr: ["Le méthane ne contient que du carbone et de l'hydrogène : hydrocarbure."], sEn: ["Methane contains only carbon and hydrogen: a hydrocarbon."] }),
+        num({ d: 2, points: 4, fr: "2° Combustion complète : CH₄ + 2 O₂ → CO₂ + 2 H₂O. Combien de moles d'O₂ pour 3 mol de CH₄ ?", en: "2° Complete combustion: CH₄ + 2 O₂ → CO₂ + 2 H₂O. How many moles of O₂ for 3 mol of CH₄?", ans: 6,
+          sFr: ["Rapport 1 CH₄ : 2 O₂, donc 3 × 2 = 6 mol d'O₂."], sEn: ["Ratio 1 CH₄ : 2 O₂, so 3 × 2 = 6 mol of O₂."] }),
+        tf({ d: 2, points: 4, fr: "3° Les sachets plastiques se décomposent rapidement dans la nature.", en: "3° Plastic bags decompose quickly in nature.", ok: false,
+          sFr: ["Faux : les plastiques sont non biodégradables et persistent des dizaines d'années."], sEn: ["False: plastics are non-biodegradable and persist for decades."] }),
+        mcq({ d: 1, points: 3, fr: "4° Pour réduire la pollution plastique, il faut :", en: "4° To reduce plastic pollution, one should:", c: ["recycler et réutiliser", "brûler en ville", "jeter dans les caniveaux", "enfouir n'importe où"], ok: 0,
+          sFr: ["Recycler et réutiliser limitent les déchets plastiques."], sEn: ["Recycling and reusing limit plastic waste."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("CHI.ATOME_PH", "Exercice 2 – Acides et bases au quotidien (5 points)", "Exercise 2 – Everyday acids and bases (5 marks)",
+        "Au marché, on trouve du vinaigre (acide), de la cendre (basique) et du sel.", "At the market one finds vinegar (acidic), ash (basic) and salt.", [
+        essay({ d: 2, points: 5, fr: "Classe ces produits sur l'échelle de pH et explique comment un indicateur coloré (ex. jus de chou/BBT) permet de les distinguer.", en: "Classify these products on the pH scale and explain how a colour indicator (e.g. cabbage juice/BTB) tells them apart.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Vinaigre acide (pH < 7), sel neutre (≈ 7), cendre basique (> 7).", "Un indicateur change de couleur selon le pH : il vire différemment en milieu acide, neutre ou basique."],
+          sEn: ["Vinegar acidic (pH < 7), salt neutral (≈ 7), ash basic (> 7).", "An indicator changes colour with pH: it turns differently in acidic, neutral or basic media."] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ BEPC – ANGLAIS ═══════════════════════════
+  mk("BEPC", "ANG", 11, 1, 1, "BEPC – Anglais, sujet type n° 11", "BEPC – English, model paper 11", [
+    pA(15, [
+      B("FL.ANG.TENSES", "Section A – Grammar and tenses (15 marks)", "Section A – Grammar and tenses (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Choisis la bonne forme : “Every morning, Ngono ___ to school in Ebolowa.”", en: "1° Choose the correct form: “Every morning, Ngono ___ to school in Ebolowa.”", c: ["goes", "go", "going", "gone"], ok: 0,
+          sFr: ["Présent simple, 3e personne du singulier : goes."], sEn: ["Simple present, third person singular: goes."] }),
+        mcq({ d: 2, points: 4, fr: "2° “Yesterday, the pupils ___ a football match.”", en: "2° “Yesterday, the pupils ___ a football match.”", c: ["played", "play", "will play", "plays"], ok: 0,
+          sFr: ["“Yesterday” → prétérit : played."], sEn: ["“Yesterday” → simple past: played."] }),
+        mcq({ d: 2, points: 4, fr: "3° “Look! It ___ right now in Buea.”", en: "3° “Look! It ___ right now in Buea.”", c: ["is raining", "rains", "rained", "rain"], ok: 0,
+          sFr: ["“right now” → présent continu : is raining."], sEn: ["“right now” → present continuous: is raining."] }),
+        tf({ d: 1, points: 3, fr: "4° “She have a new book” est une phrase correcte.", en: "4° “She have a new book” is a correct sentence.", ok: false,
+          sFr: ["Faux : avec “she”, il faut “has” → “She has a new book.”"], sEn: ["False: with “she”, use “has” → “She has a new book.”"] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FL.ANG.COMPOSITION", "Section B – Composition (5 marks)", "Section B – Composition (5 marks)",
+        "Write a short paragraph (about 60 words).", "Write a short paragraph (about 60 words).", [
+        essay({ d: 2, points: 5, fr: "Rédige en anglais un paragraphe (≈ 60 mots) décrivant une journée au marché de ta ville.", en: "Write a paragraph (about 60 words) in English describing a day at the market in your town.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Attendu : phrases correctes au présent, vocabulaire du marché, idées organisées.", "Ex. : “On Saturdays, I go to the market with my mother. We buy tomatoes, fish and plantains…”"],
+          sEn: ["Expected: correct present-tense sentences, market vocabulary, organised ideas.", "E.g.: “On Saturdays, I go to the market with my mother. We buy tomatoes, fish and plantains…”"] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "ANG", 12, 1, 1, "BEPC – Anglais, sujet type n° 12", "BEPC – English, model paper 12", [
+    pA(15, [
+      B("FL.ANG.STRUCTURES", "Section A – Structures and vocabulary (15 marks)", "Section A – Structures and vocabulary (15 marks)", "", "", [
+        mcq({ d: 2, points: 4, fr: "1° Complète : “If it rains, we ___ at home.”", en: "1° Complete: “If it rains, we ___ at home.”", c: ["will stay", "stayed", "staying", "stays"], ok: 0,
+          sFr: ["Conditionnel de type 1 : if + présent, will + base verbale."], sEn: ["First conditional: if + present, will + base verb."] }),
+        mcq({ d: 2, points: 4, fr: "2° Choisis le comparatif : “A lorry is ___ than a bicycle.”", en: "2° Choose the comparative: “A lorry is ___ than a bicycle.”", c: ["bigger", "big", "biggest", "more big"], ok: 0,
+          sFr: ["Comparatif court : big → bigger."], sEn: ["Short comparative: big → bigger."] }),
+        mcq({ d: 1, points: 4, fr: "3° Le contraire de “expensive” est :", en: "3° The opposite of “expensive” is:", c: ["cheap", "costly", "dear", "high"], ok: 0,
+          sFr: ["expensive (cher) ↔ cheap (bon marché)."], sEn: ["expensive ↔ cheap."] }),
+        tf({ d: 2, points: 3, fr: "4° Dans “She is taller than me”, “taller” est un comparatif de supériorité.", en: "4° In “She is taller than me”, “taller” is a comparative of superiority.", ok: true,
+          sFr: ["tall → taller : comparatif de supériorité."], sEn: ["tall → taller: comparative of superiority."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FL.ANG.COMPOSITION", "Section B – Letter writing (5 marks)", "Section B – Letter writing (5 marks)",
+        "Write a short friendly letter (about 70 words).", "Write a short friendly letter (about 70 words).", [
+        essay({ d: 2, points: 5, fr: "Écris en anglais une courte lettre amicale (≈ 70 mots) à un(e) ami(e) pour l'inviter à passer les vacances chez toi.", en: "Write a short friendly letter (about 70 words) in English inviting a friend to spend the holidays at your home.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Attendu : en-tête (Dear…), corps clair, formule de clôture (Yours…).", "Vocabulaire des vacances, phrases correctes, ton amical."],
+          sEn: ["Expected: greeting (Dear…), clear body, closing (Yours…).", "Holiday vocabulary, correct sentences, friendly tone."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "ANG", 13, 1, 1, "BEPC – Anglais, sujet type n° 13", "BEPC – English, model paper 13", [
+    pA(15, [
+      B("FL.ANG.READING", "Section A – Reading comprehension (15 marks)", "Section A – Reading comprehension (15 marks)",
+        "Read the text: “Many young people in Cameroon use mobile phones to learn. With the internet, a pupil in Maroua can read the same lessons as one in Kribi. But too much screen time can harm their eyes and sleep.”",
+        "Read the text: “Many young people in Cameroon use mobile phones to learn. With the internet, a pupil in Maroua can read the same lessons as one in Kribi. But too much screen time can harm their eyes and sleep.”", [
+        mcq({ d: 1, points: 4, fr: "1° What do young people use to learn, according to the text?", en: "1° What do young people use to learn, according to the text?", c: ["mobile phones", "cars", "radios only", "nothing"], ok: 0,
+          sFr: ["Le texte dit “use mobile phones to learn”."], sEn: ["The text says “use mobile phones to learn”."] }),
+        tf({ d: 2, points: 4, fr: "2° According to the text, screen time has no effect on health.", en: "2° According to the text, screen time has no effect on health.", ok: false,
+          sFr: ["Faux : “too much screen time can harm their eyes and sleep”."], sEn: ["False: “too much screen time can harm their eyes and sleep”."] }),
+        mcq({ d: 2, points: 4, fr: "3° “harm” in the text means:", en: "3° “harm” in the text means:", c: ["damage", "help", "clean", "buy"], ok: 0,
+          sFr: ["“harm” = nuire / endommager."], sEn: ["“harm” = to damage."] }),
+        mcq({ d: 2, points: 3, fr: "4° Two towns named in the text are:", en: "4° Two towns named in the text are:", c: ["Maroua and Kribi", "Douala and Paris", "Lagos and Buea", "Maroua and Lagos"], ok: 0,
+          sFr: ["Le texte cite Maroua et Kribi."], sEn: ["The text names Maroua and Kribi."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FL.ANG.COMPOSITION", "Section B – Composition (5 marks)", "Section B – Composition (5 marks)",
+        "Give your opinion (about 60 words).", "Give your opinion (about 60 words).", [
+        essay({ d: 2, points: 5, fr: "En anglais (≈ 60 mots), donne ton opinion : les téléphones portables aident-ils ou nuisent-ils aux élèves ?", en: "In English (about 60 words), give your opinion: do mobile phones help or harm pupils?",
+          rubric: grid(2, 2, 1),
+          sFr: ["Attendu : une opinion claire, deux arguments, phrases correctes.", "Ex. : “In my opinion, phones help pupils because… However, …”"],
+          sEn: ["Expected: a clear opinion, two arguments, correct sentences.", "E.g.: “In my opinion, phones help pupils because… However, …”"] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ BEPC – HISTOIRE ═══════════════════════════
+  mk("BEPC", "HIST", 11, 1, 1, "BEPC – Histoire, sujet type n° 11", "BEPC – History, model paper 11", [
+    pA(15, [
+      B("FH.HIST.CAM_ALLEMAND", "Exercice 1 – Le Cameroun allemand (15 points)", "Exercise 1 – German Cameroon (15 marks)", "", "", [
+        num({ d: 2, points: 4, fr: "1° En quelle année le traité germano-douala est-il signé (le Cameroun devient protectorat allemand) ?", en: "1° In what year was the German-Douala treaty signed (Cameroon becomes a German protectorate)?", ans: 1884,
+          sFr: ["Le traité est signé le 12 juillet 1884."], sEn: ["The treaty was signed on 12 July 1884."] }),
+        mcq({ d: 1, points: 4, fr: "2° La puissance coloniale au Cameroun en 1884 est :", en: "2° The colonial power in Cameroon in 1884 is:", c: ["l'Allemagne", "la France", "l'Angleterre", "le Portugal"], ok: 0,
+          sFr: ["Le Cameroun devient protectorat allemand (Kamerun)."], sEn: ["Cameroon became a German protectorate (Kamerun)."] }),
+        tf({ d: 2, points: 4, fr: "3° Les Allemands ont développé des plantations et des voies ferrées au Cameroun.", en: "3° The Germans developed plantations and railways in Cameroon.", ok: true,
+          sFr: ["Plantations (cacao, bananes) et chemins de fer figurent parmi les réalisations allemandes."], sEn: ["Plantations (cocoa, bananas) and railways are among the German works."] }),
+        mcq({ d: 2, points: 3, fr: "4° L'exploitation allemande reposait surtout sur :", en: "4° German exploitation relied mainly on:", c: ["le travail forcé des populations", "le tourisme", "l'industrie lourde locale", "l'importation de main-d'œuvre européenne"], ok: 0,
+          sFr: ["Le travail forcé (portage, plantations) a marqué la colonisation allemande."], sEn: ["Forced labour (porterage, plantations) marked German colonisation."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.HIST.IMPERIALISME", "Exercice 2 – L'impérialisme (5 points)", "Exercise 2 – Imperialism (5 marks)",
+        "La Conférence de Berlin (1884-1885) organise le partage de l'Afrique.", "The Berlin Conference (1884-1885) organised the partition of Africa.", [
+        essay({ d: 2, points: 5, fr: "Explique en quelques phrases les causes de l'impérialisme européen en Afrique et une conséquence pour les peuples africains.", en: "Explain in a few sentences the causes of European imperialism in Africa and one consequence for African peoples.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Causes : recherche de matières premières, débouchés, rivalités entre puissances, prestige.", "Conséquence : perte de souveraineté, frontières artificielles, exploitation des populations."],
+          sEn: ["Causes: raw materials, markets, rivalries between powers, prestige.", "Consequence: loss of sovereignty, artificial borders, exploitation of peoples."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "HIST", 12, 1, 1, "BEPC – Histoire, sujet type n° 12", "BEPC – History, model paper 12", [
+    pA(15, [
+      B("FH.HIST.GUERRES_MONDIALES", "Exercice 1 – Les guerres mondiales (15 points)", "Exercise 1 – The world wars (15 marks)", "", "", [
+        num({ d: 1, points: 4, fr: "1° En quelle année commence la Première Guerre mondiale ?", en: "1° In what year did the First World War begin?", ans: 1914,
+          sFr: ["La Première Guerre mondiale commence en 1914."], sEn: ["The First World War began in 1914."] }),
+        num({ d: 1, points: 4, fr: "2° En quelle année se termine la Seconde Guerre mondiale ?", en: "2° In what year did the Second World War end?", ans: 1945,
+          sFr: ["La Seconde Guerre mondiale se termine en 1945."], sEn: ["The Second World War ended in 1945."] }),
+        mcq({ d: 2, points: 4, fr: "3° Après la défaite allemande de 1918, le Cameroun est placé sous :", en: "3° After the German defeat of 1918, Cameroon was placed under:", c: ["mandat franco-britannique (SDN)", "indépendance immédiate", "protectorat belge", "administration américaine"], ok: 0,
+          sFr: ["Le Cameroun est partagé en mandats français et britannique par la SDN."], sEn: ["Cameroon was split into French and British mandates by the League of Nations."] }),
+        tf({ d: 2, points: 3, fr: "4° Des tirailleurs africains ont participé aux deux guerres mondiales.", en: "4° African riflemen took part in both world wars.", ok: true,
+          sFr: ["Les tirailleurs (dont des Camerounais) ont combattu aux côtés des puissances coloniales."], sEn: ["Riflemen (including Cameroonians) fought alongside the colonial powers."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("PF.HIST.CRISE_1929", "Exercice 2 – La crise de 1929 (5 points)", "Exercise 2 – The 1929 crisis (5 marks)",
+        "En 1929, une grave crise économique frappe le monde depuis les États-Unis.", "In 1929, a severe economic crisis struck the world, starting in the United States.", [
+        essay({ d: 2, points: 5, fr: "Explique brièvement l'origine de la crise de 1929 et une conséquence pour les colonies africaines.", en: "Briefly explain the origin of the 1929 crisis and one consequence for the African colonies.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Origine : krach boursier de Wall Street (octobre 1929), surproduction, faillites bancaires.", "Conséquence : chute des prix des matières premières, baisse des revenus des colonies, chômage."],
+          sEn: ["Origin: Wall Street crash (October 1929), overproduction, bank failures.", "Consequence: falling raw-material prices, lower colonial incomes, unemployment."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "HIST", 13, 1, 1, "BEPC – Histoire, sujet type n° 13", "BEPC – History, model paper 13", [
+    pA(15, [
+      B("FH.HIST.DECOLONISATION", "Exercice 1 – La décolonisation (15 points)", "Exercise 1 – Decolonisation (15 marks)", "", "", [
+        num({ d: 1, points: 4, fr: "1° En quelle année le Cameroun sous administration française devient-il indépendant ?", en: "1° In what year did French-administered Cameroon become independent?", ans: 1960,
+          sFr: ["L'indépendance est proclamée le 1er janvier 1960."], sEn: ["Independence was proclaimed on 1 January 1960."] }),
+        mcq({ d: 2, points: 4, fr: "2° La réunification d'une partie du Cameroun britannique avec le Cameroun indépendant a lieu en :", en: "2° The reunification of part of British Cameroon with independent Cameroon took place in:", c: ["1961", "1950", "1972", "1984"], ok: 0,
+          sFr: ["Le référendum de 1961 conduit à la réunification."], sEn: ["The 1961 referendum led to reunification."] }),
+        tf({ d: 2, points: 4, fr: "3° La décolonisation de l'Afrique s'est faite principalement après la Seconde Guerre mondiale.", en: "3° The decolonisation of Africa happened mainly after the Second World War.", ok: true,
+          sFr: ["La vague d'indépendances africaines date surtout des années 1950-1960."], sEn: ["The wave of African independence dates mainly from the 1950s-1960s."] }),
+        mcq({ d: 2, points: 3, fr: "4° Un facteur de la décolonisation est :", en: "4° One factor of decolonisation is:", c: ["la montée des mouvements nationalistes", "le renforcement des empires", "la baisse de la population", "l'absence de revendications"], ok: 0,
+          sFr: ["Les mouvements nationalistes ont réclamé l'indépendance."], sEn: ["Nationalist movements demanded independence."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.HIST.NATIONALISME", "Exercice 2 – Le nationalisme camerounais (5 points)", "Exercise 2 – Cameroonian nationalism (5 marks)",
+        "Des mouvements nationalistes ont lutté pour l'indépendance du Cameroun.", "Nationalist movements fought for the independence of Cameroon.", [
+        essay({ d: 2, points: 5, fr: "Explique ce qu'est le nationalisme et cite deux moyens utilisés par les mouvements pour réclamer l'indépendance.", en: "Explain what nationalism is and cite two means used by movements to demand independence.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Nationalisme : volonté d'un peuple de se gouverner lui-même, d'avoir sa souveraineté.", "Moyens : partis politiques, grèves, manifestations, revendications auprès de l'ONU."],
+          sEn: ["Nationalism: a people's will to govern itself and hold its sovereignty.", "Means: political parties, strikes, demonstrations, petitions to the UN."] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ BEPC – GÉOGRAPHIE ═══════════════════════════
+  mk("BEPC", "GEO", 11, 1, 1, "BEPC – Géographie, sujet type n° 11", "BEPC – Geography, model paper 11", [
+    pA(15, [
+      B("FH.GEO.CAM_RELIEF", "Exercice 1 – Le relief du Cameroun (15 points)", "Exercise 1 – Relief of Cameroon (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Le point culminant du Cameroun est :", en: "1° The highest point of Cameroon is:", c: ["le mont Cameroun", "le mont Oku", "les monts Mandara", "le plateau de l'Adamaoua"], ok: 0,
+          sFr: ["Le mont Cameroun (≈ 4 100 m) est le plus haut sommet."], sEn: ["Mount Cameroon (≈ 4,100 m) is the highest peak."] }),
+        tf({ d: 2, points: 4, fr: "2° Le mont Cameroun est un volcan encore actif.", en: "2° Mount Cameroon is a still-active volcano.", ok: true,
+          sFr: ["Le mont Cameroun est un volcan actif (éruptions récentes)."], sEn: ["Mount Cameroon is an active volcano (recent eruptions)."] }),
+        mcq({ d: 2, points: 4, fr: "3° Le plateau central du Cameroun est appelé :", en: "3° The central plateau of Cameroon is called:", c: ["l'Adamaoua", "le Sahel", "le Mayombe", "le Ténéré"], ok: 0,
+          sFr: ["Le plateau de l'Adamaoua sépare le Nord du Sud."], sEn: ["The Adamawa plateau separates the North from the South."] }),
+        mcq({ d: 1, points: 3, fr: "4° Une plaine côtière du Cameroun se situe :", en: "4° A coastal plain of Cameroon lies:", c: ["au bord de l'océan Atlantique", "au bord du lac Tchad uniquement", "en altitude", "dans le désert"], ok: 0,
+          sFr: ["La plaine côtière borde l'océan Atlantique (Douala, Kribi)."], sEn: ["The coastal plain borders the Atlantic Ocean (Douala, Kribi)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.GEO.CAM_CLIMAT", "Exercice 2 – Le climat (5 points)", "Exercise 2 – Climate (5 marks)",
+        "Le Cameroun est appelé « Afrique en miniature » pour la variété de ses climats.", "Cameroon is called “Africa in miniature” for the variety of its climates.", [
+        essay({ d: 2, points: 5, fr: "Cite deux grands domaines climatiques du Cameroun et explique l'influence du climat sur les activités agricoles.", en: "Cite two major climatic zones of Cameroon and explain the climate's influence on farming.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Climat équatorial humide au Sud (forêt), climat tropical/sahélien au Nord (savane).", "Au Sud : cultures de cacao, café ; au Nord : coton, mil, élevage selon les pluies."],
+          sEn: ["Humid equatorial climate in the South (forest), tropical/Sahelian in the North (savanna).", "South: cocoa, coffee; North: cotton, millet, livestock depending on rainfall."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "GEO", 12, 1, 1, "BEPC – Géographie, sujet type n° 12", "BEPC – Geography, model paper 12", [
+    pA(15, [
+      B("FH.GEO.POPULATION", "Exercice 1 – La population (15 points)", "Exercise 1 – Population (15 marks)", "", "", [
+        num({ d: 2, points: 4, fr: "1° Une ville compte 500 000 habitants sur 250 km². Calcule la densité en hab/km².", en: "1° A town has 500,000 inhabitants over 250 km². Calculate the density in inhabitants/km².", ans: 2000,
+          sFr: ["Densité = population/surface = 500 000/250 = 2 000 hab/km²."], sEn: ["Density = population/area = 500,000/250 = 2,000 inh/km²."] }),
+        mcq({ d: 1, points: 4, fr: "2° La population du Cameroun est caractérisée par :", en: "2° The population of Cameroon is characterised by:", c: ["une forte jeunesse", "un vieillissement marqué", "une baisse rapide", "une majorité d'étrangers"], ok: 0,
+          sFr: ["La population camerounaise est très jeune (forte natalité)."], sEn: ["Cameroon's population is very young (high birth rate)."] }),
+        tf({ d: 2, points: 4, fr: "3° L'exode rural est le déplacement des populations des campagnes vers les villes.", en: "3° Rural exodus is the movement of people from the countryside to the towns.", ok: true,
+          sFr: ["Exode rural = départ des campagnes vers les villes."], sEn: ["Rural exodus = movement from countryside to towns."] }),
+        mcq({ d: 2, points: 3, fr: "4° Deux grandes métropoles du Cameroun sont :", en: "4° Two major cities of Cameroon are:", c: ["Douala et Yaoundé", "Kribi et Limbe", "Garoua et Buea", "Bafia et Mora"], ok: 0,
+          sFr: ["Douala (économique) et Yaoundé (capitale politique)."], sEn: ["Douala (economic) and Yaoundé (political capital)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.GEO.CAM_ECONOMIE", "Exercice 2 – L'économie (5 points)", "Exercise 2 – The economy (5 marks)",
+        "L'économie camerounaise repose sur l'agriculture, les services et quelques industries.", "Cameroon's economy relies on farming, services and some industries.", [
+        essay({ d: 2, points: 5, fr: "Cite deux produits d'exportation du Cameroun et explique pourquoi dépendre des matières premières fragilise l'économie.", en: "Cite two Cameroonian export products and explain why depending on raw materials weakens the economy.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Exportations : pétrole, cacao, café, banane, bois, coton.", "Les prix des matières premières varient beaucoup : une baisse réduit les revenus de l'État."],
+          sEn: ["Exports: oil, cocoa, coffee, banana, timber, cotton.", "Raw-material prices swing a lot: a drop cuts state revenue."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "GEO", 13, 1, 1, "BEPC – Géographie, sujet type n° 13", "BEPC – Geography, model paper 13", [
+    pA(15, [
+      B("FH.GEO.CEMAC", "Exercice 1 – La CEMAC (15 points)", "Exercise 1 – CEMAC (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° La CEMAC est une organisation :", en: "1° CEMAC is an organisation of:", c: ["d'intégration économique régionale", "militaire mondiale", "sportive", "religieuse"], ok: 0,
+          sFr: ["CEMAC = Communauté Économique et Monétaire de l'Afrique Centrale."], sEn: ["CEMAC = Economic and Monetary Community of Central Africa."] }),
+        mcq({ d: 2, points: 4, fr: "2° La monnaie commune de la CEMAC est :", en: "2° The common currency of CEMAC is:", c: ["le franc CFA", "l'euro", "le dollar", "le naira"], ok: 0,
+          sFr: ["Les pays de la CEMAC utilisent le franc CFA."], sEn: ["CEMAC countries use the CFA franc."] }),
+        tf({ d: 2, points: 4, fr: "3° Le Cameroun est membre de la CEMAC.", en: "3° Cameroon is a member of CEMAC.", ok: true,
+          sFr: ["Le Cameroun est l'un des six États membres de la CEMAC."], sEn: ["Cameroon is one of the six CEMAC member states."] }),
+        mcq({ d: 2, points: 3, fr: "4° Un avantage de l'intégration régionale est :", en: "4° One advantage of regional integration is:", c: ["la libre circulation des biens et des personnes", "la fermeture des frontières", "la hausse des taxes internes", "l'isolement des pays"], ok: 0,
+          sFr: ["L'intégration facilite les échanges et la circulation."], sEn: ["Integration eases trade and movement."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.GEO.MONDIALISATION", "Exercice 2 – La mondialisation (5 points)", "Exercise 2 – Globalisation (5 marks)",
+        "La mondialisation relie les économies du monde entier par les échanges et internet.", "Globalisation links the world's economies through trade and the internet.", [
+        essay({ d: 2, points: 5, fr: "Explique ce qu'est la mondialisation et cite un avantage et un inconvénient pour un pays comme le Cameroun.", en: "Explain what globalisation is and cite one advantage and one disadvantage for a country like Cameroon.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Mondialisation : intensification des échanges de biens, services, capitaux et informations à l'échelle planétaire.", "Avantage : accès aux marchés et technologies ; inconvénient : concurrence, dépendance, pertes d'emplois locaux."],
+          sEn: ["Globalisation: intensified exchange of goods, services, capital and information worldwide.", "Advantage: access to markets and technology; disadvantage: competition, dependence, local job losses."] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ BEPC – ECM ═══════════════════════════
+  mk("BEPC", "ECM", 11, 1, 1, "BEPC – ECM, sujet type n° 11", "BEPC – Citizenship education, model paper 11", [
+    pA(15, [
+      B("FH.ECM.INSTITUTIONS", "Exercice 1 – Les institutions (15 points)", "Exercise 1 – Institutions (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Le chef de l'État au Cameroun est :", en: "1° The head of State in Cameroon is:", c: ["le Président de la République", "le maire", "le gouverneur", "le préfet"], ok: 0,
+          sFr: ["Le Président de la République est le chef de l'État."], sEn: ["The President of the Republic is the head of State."] }),
+        mcq({ d: 2, points: 4, fr: "2° Le pouvoir qui vote les lois est :", en: "2° The power that votes laws is:", c: ["le pouvoir législatif", "le pouvoir exécutif", "le pouvoir judiciaire", "la police"], ok: 0,
+          sFr: ["Le pouvoir législatif (Parlement) vote les lois."], sEn: ["The legislative power (Parliament) votes laws."] }),
+        tf({ d: 2, points: 4, fr: "3° Le Parlement camerounais comprend l'Assemblée nationale et le Sénat.", en: "3° The Cameroonian Parliament includes the National Assembly and the Senate.", ok: true,
+          sFr: ["Le Parlement est bicaméral : Assemblée nationale + Sénat."], sEn: ["Parliament is bicameral: National Assembly + Senate."] }),
+        mcq({ d: 1, points: 3, fr: "4° La séparation des pouvoirs distingue :", en: "4° The separation of powers distinguishes:", c: ["exécutif, législatif, judiciaire", "nord, sud, est", "école, marché, hôpital", "passé, présent, futur"], ok: 0,
+          sFr: ["Trois pouvoirs : exécutif, législatif, judiciaire."], sEn: ["Three powers: executive, legislative, judicial."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.ECM.DROITS", "Exercice 2 – Droits et devoirs (5 points)", "Exercise 2 – Rights and duties (5 marks)",
+        "Tout citoyen a des droits mais aussi des devoirs envers la nation.", "Every citizen has rights but also duties towards the nation.", [
+        essay({ d: 2, points: 5, fr: "Cite deux droits et deux devoirs du citoyen camerounais, et explique pourquoi les devoirs sont importants.", en: "Cite two rights and two duties of the Cameroonian citizen, and explain why duties matter.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Droits : éducation, santé, liberté d'expression, vote. Devoirs : payer l'impôt, respecter la loi, défendre la patrie.", "Les devoirs assurent l'ordre, le vivre-ensemble et le fonctionnement de l'État."],
+          sEn: ["Rights: education, health, free speech, voting. Duties: pay taxes, obey the law, defend the nation.", "Duties ensure order, living together and the functioning of the State."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "ECM", 12, 1, 1, "BEPC – ECM, sujet type n° 12", "BEPC – Citizenship education, model paper 12", [
+    pA(15, [
+      B("FH.ECM.ELECTIONS", "Exercice 1 – Les élections (15 points)", "Exercise 1 – Elections (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Le vote permet aux citoyens de :", en: "1° Voting allows citizens to:", c: ["choisir leurs dirigeants", "payer moins d'impôts", "quitter le pays", "changer de nom"], ok: 0,
+          sFr: ["Le vote est l'expression du choix des dirigeants."], sEn: ["Voting expresses the choice of leaders."] }),
+        num({ d: 2, points: 4, fr: "2° Au Cameroun, à quel âge peut-on s'inscrire pour voter ?", en: "2° In Cameroon, at what age can one register to vote?", ans: 20,
+          sFr: ["L'âge requis pour voter est 20 ans."], sEn: ["The voting age is 20."] }),
+        tf({ d: 2, points: 4, fr: "3° Le vote est un droit et un devoir citoyen.", en: "3° Voting is both a right and a civic duty.", ok: true,
+          sFr: ["Voter est un droit civique et un devoir de participation."], sEn: ["Voting is a civic right and a duty to participate."] }),
+        mcq({ d: 2, points: 3, fr: "4° Un scrutin libre et transparent exige :", en: "4° A free and fair ballot requires:", c: ["le secret du vote", "l'achat des voix", "la fraude", "l'intimidation"], ok: 0,
+          sFr: ["Le secret du vote garantit la liberté de choix."], sEn: ["The secrecy of the ballot guarantees freedom of choice."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.ECM.DECENTRALISATION", "Exercice 2 – La décentralisation (5 points)", "Exercise 2 – Decentralisation (5 marks)",
+        "La décentralisation transfère des compétences de l'État aux collectivités locales (communes, régions).", "Decentralisation transfers powers from the State to local authorities (councils, regions).", [
+        essay({ d: 2, points: 5, fr: "Explique ce qu'est la décentralisation et cite deux avantages pour le développement local.", en: "Explain what decentralisation is and cite two advantages for local development.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Décentralisation : l'État confie des pouvoirs et des moyens aux communes et régions.", "Avantages : décisions proches des besoins, participation des populations, développement local plus rapide."],
+          sEn: ["Decentralisation: the State grants powers and means to councils and regions.", "Advantages: decisions close to needs, citizen participation, faster local development."] }),
+      ]),
+    ]),
+  ]),
+  mk("BEPC", "ECM", 13, 1, 1, "BEPC – ECM, sujet type n° 13", "BEPC – Citizenship education, model paper 13", [
+    pA(15, [
+      B("FH.ECM.ENVIRONNEMENT", "Exercice 1 – Citoyen et environnement (15 points)", "Exercise 1 – Citizen and environment (15 marks)", "", "", [
+        mcq({ d: 1, points: 4, fr: "1° Jeter les ordures dans les caniveaux provoque :", en: "1° Throwing rubbish into drains causes:", c: ["des inondations", "plus de propreté", "la baisse du paludisme", "rien"], ok: 0,
+          sFr: ["Les caniveaux bouchés débordent : inondations."], sEn: ["Blocked drains overflow: flooding."] }),
+        tf({ d: 2, points: 4, fr: "2° Protéger l'environnement est un devoir de chaque citoyen.", en: "2° Protecting the environment is every citizen's duty.", ok: true,
+          sFr: ["La protection de l'environnement est un devoir civique."], sEn: ["Protecting the environment is a civic duty."] }),
+        mcq({ d: 2, points: 4, fr: "3° Une action citoyenne pour l'environnement est :", en: "3° One civic action for the environment is:", c: ["planter des arbres et trier les déchets", "brûler les forêts", "polluer les rivières", "gaspiller l'eau"], ok: 0,
+          sFr: ["Reboisement et tri des déchets protègent l'environnement."], sEn: ["Tree planting and waste sorting protect the environment."] }),
+        mcq({ d: 1, points: 3, fr: "4° Le paludisme est favorisé par :", en: "4° Malaria is favoured by:", c: ["les eaux stagnantes", "l'air pur", "le sport", "la lecture"], ok: 0,
+          sFr: ["Les eaux stagnantes abritent les larves de moustiques."], sEn: ["Stagnant water harbours mosquito larvae."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FH.ECM.DROITS", "Exercice 2 – Vivre ensemble (5 points)", "Exercise 2 – Living together (5 marks)",
+        "Le Cameroun compte de nombreuses ethnies, langues et religions.", "Cameroon has many ethnic groups, languages and religions.", [
+        essay({ d: 2, points: 5, fr: "Explique l'importance du respect de la diversité et cite deux comportements qui favorisent la paix et le vivre-ensemble.", en: "Explain the importance of respecting diversity and cite two behaviours that foster peace and living together.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Le respect de la diversité évite les conflits et renforce l'unité nationale.", "Comportements : tolérance, dialogue, entraide, refus des discours de haine et du tribalisme."],
+          sEn: ["Respecting diversity avoids conflict and strengthens national unity.", "Behaviours: tolerance, dialogue, mutual aid, rejecting hate speech and tribalism."] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ PROBATOIRE D – INFORMATIQUE ═══════════════════════════
+  mk("PROBATOIRE_D", "INFO", 11, 1, 1, "Probatoire D – Informatique, sujet type n° 11", "Probatoire D – Computer science, model paper 11", [
+    pA(15, [
+      B("FS.INFO.BDD", "Exercice 1 – Bases de données (15 points)", "Exercise 1 – Databases (15 marks)",
+        "Une base de données gère les élèves d'un lycée avec la table Eleve(matricule, nom, classe, moyenne).",
+        "A database manages a school's pupils with the table Pupil(id, name, class, average).", [
+        mcq({ d: 2, points: 5, fr: "1° La clé primaire de la table Eleve est :", en: "1° The primary key of the Pupil table is:", c: ["le matricule", "le nom", "la classe", "la moyenne"], ok: 0,
+          sFr: ["Le matricule identifie chaque élève de façon unique : clé primaire."], sEn: ["The id uniquely identifies each pupil: primary key."] }),
+        mcq({ d: 2, points: 5, fr: "2° Le langage d'interrogation des bases de données relationnelles est :", en: "2° The query language for relational databases is:", c: ["SQL", "HTML", "Python", "CSS"], ok: 0,
+          sFr: ["SQL (Structured Query Language) interroge les bases relationnelles."], sEn: ["SQL (Structured Query Language) queries relational databases."] }),
+        tf({ d: 2, points: 5, fr: "3° Une clé primaire peut prendre la même valeur pour deux lignes différentes.", en: "3° A primary key can take the same value for two different rows.", ok: false,
+          sFr: ["Faux : une clé primaire est unique pour chaque ligne."], sEn: ["False: a primary key is unique for each row."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.INFO.PROG", "Exercice 2 – Algorithmique (5 points)", "Exercise 2 – Algorithmics (5 marks)",
+        "On veut la moyenne de N notes lues au clavier.", "We want the average of N marks read from the keyboard.", [
+        essay({ d: 2, points: 5, fr: "Écris en pseudo-code un algorithme lisant N notes, calculant et affichant leur moyenne.", en: "Write in pseudocode an algorithm reading N marks, computing and printing their average.",
+          rubric: grid(1, 3, 1),
+          sFr: ["Lire N ; s ← 0 ; Pour i de 1 à N : Lire note ; s ← s + note FinPour.", "moyenne ← s/N ; Écrire(moyenne)."],
+          sEn: ["Read N; s ← 0; For i from 1 to N: Read mark; s ← s + mark EndFor.", "average ← s/N; Print(average)."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_D", "INFO", 12, 1, 1, "Probatoire D – Informatique, sujet type n° 12", "Probatoire D – Computer science, model paper 12", [
+    pA(15, [
+      B("FS.INFO.ARCHI", "Exercice 1 – Architecture et systèmes (15 points)", "Exercise 1 – Architecture and systems (15 marks)", "", "", [
+        mcq({ d: 1, points: 5, fr: "1° L'unité centrale contient notamment :", en: "1° The system unit contains notably:", c: ["le processeur et la mémoire", "l'écran et le clavier", "l'imprimante", "le réseau internet"], ok: 0,
+          sFr: ["L'unité centrale abrite processeur, mémoire, disque, carte mère."], sEn: ["The system unit houses CPU, memory, disk, motherboard."] }),
+        num({ d: 2, points: 5, fr: "2° Un fichier pèse 4 Mo. Combien de ces fichiers tiennent sur une clé de 2 Go (1 Go = 1024 Mo) ?", en: "2° A file is 4 MB. How many fit on a 2 GB key (1 GB = 1024 MB)?", ans: 512,
+          sFr: ["2 Go = 2048 Mo ; 2048/4 = 512 fichiers."], sEn: ["2 GB = 2048 MB; 2048/4 = 512 files."] }),
+        mcq({ d: 2, points: 5, fr: "3° Linux et Windows sont des :", en: "3° Linux and Windows are:", c: ["systèmes d'exploitation", "tableurs", "navigateurs", "imprimantes"], ok: 0,
+          sFr: ["Ce sont des systèmes d'exploitation."], sEn: ["They are operating systems."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.INFO.CITOYEN", "Exercice 2 – Sécurité informatique (5 points)", "Exercise 2 – Computer security (5 marks)",
+        "Les cyberattaques et les virus menacent les données des utilisateurs.", "Cyberattacks and viruses threaten users' data.", [
+        essay({ d: 2, points: 5, fr: "Définis un virus informatique et propose trois mesures pour protéger un ordinateur et ses données.", en: "Define a computer virus and suggest three measures to protect a computer and its data.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Un virus est un programme malveillant qui se propage et endommage les fichiers.", "Protection : antivirus à jour, mots de passe forts, sauvegardes, ne pas ouvrir de pièces jointes douteuses."],
+          sEn: ["A virus is a malicious program that spreads and damages files.", "Protection: updated antivirus, strong passwords, backups, do not open suspicious attachments."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_D", "INFO", 13, 1, 1, "Probatoire D – Informatique, sujet type n° 13", "Probatoire D – Computer science, model paper 13", [
+    pA(15, [
+      B("FS.INFO.CODAGE", "Exercice 1 – Codage et numération (15 points)", "Exercise 1 – Coding and numbering (15 marks)", "", "", [
+        num({ d: 2, points: 5, fr: "1° Convertis le binaire 101101 en décimal.", en: "1° Convert binary 101101 to decimal.", ans: 45,
+          sFr: ["101101₂ = 32 + 8 + 4 + 1 = 45."], sEn: ["101101₂ = 32 + 8 + 4 + 1 = 45."] }),
+        num({ d: 2, points: 5, fr: "2° Combien d'octets dans 2 Ko (1 Ko = 1024 octets) ?", en: "2° How many bytes in 2 KB (1 KB = 1024 bytes)?", ans: 2048,
+          sFr: ["2 × 1024 = 2048 octets."], sEn: ["2 × 1024 = 2048 bytes."] }),
+        mcq({ d: 2, points: 5, fr: "3° Le code ASCII sert à coder :", en: "3° The ASCII code is used to encode:", c: ["les caractères", "les images animées", "les sons 3D", "les odeurs"], ok: 0,
+          sFr: ["ASCII associe un nombre à chaque caractère (lettre, chiffre, symbole)."], sEn: ["ASCII maps a number to each character (letter, digit, symbol)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.INFO.PROG", "Exercice 2 – Programmation (5 points)", "Exercise 2 – Programming (5 marks)",
+        "On veut compter combien de nombres d'une liste de N entiers sont positifs.", "We want to count how many numbers in a list of N integers are positive.", [
+        essay({ d: 2, points: 5, fr: "Écris en pseudo-code un algorithme qui lit N entiers et affiche combien sont strictement positifs.", en: "Write in pseudocode an algorithm reading N integers and printing how many are strictly positive.",
+          rubric: grid(1, 3, 1),
+          sFr: ["c ← 0 ; Pour i de 1 à N : Lire x ; Si x > 0 Alors c ← c + 1 FinSi FinPour.", "Écrire(c)."],
+          sEn: ["c ← 0; For i from 1 to N: Read x; If x > 0 Then c ← c + 1 EndIf EndFor.", "Print(c)."] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ PROBATOIRE E – MATHÉMATIQUES / PHYSIQUE / CHIMIE ═══════════════════════════
+  mk("PROBATOIRE_E", "MATH", 11, 1, 1, "Probatoire E – Mathématiques, sujet type n° 11", "Probatoire E – Mathematics, model paper 11", [
+    pA(15, [
+      B("MATH.DERIV1", "Exercice 1 – Dérivation (15 points)", "Exercise 1 – Differentiation (15 marks)",
+        "Soit f(x) = 2x² − 8x + 5.", "Let f(x) = 2x² − 8x + 5.", [
+        mcq({ d: 2, points: 5, fr: "1° La dérivée f '(x) est :", en: "1° The derivative f '(x) is:", c: ["4x − 8", "2x − 8", "4x + 5", "2x² − 8"], ok: 0,
+          sFr: ["f '(x) = 4x − 8."], sEn: ["f '(x) = 4x − 8."] }),
+        num({ d: 2, points: 5, fr: "2° Donne l'abscisse du minimum.", en: "2° Give the x-coordinate of the minimum.", ans: 2,
+          sFr: ["f '(x) = 0 → 4x − 8 = 0 → x = 2."], sEn: ["f '(x) = 0 → 4x − 8 = 0 → x = 2."] }),
+        num({ d: 2, points: 5, fr: "3° Calcule f(2).", en: "3° Calculate f(2).", ans: -3,
+          sFr: ["f(2) = 8 − 16 + 5 = −3."], sEn: ["f(2) = 8 − 16 + 5 = −3."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("MATH.SUITES1", "Exercice 2 – Suites (5 points)", "Exercise 2 – Sequences (5 marks)",
+        "Une suite géométrique a pour premier terme v₀ = 2 et raison q = 3.", "A geometric sequence has first term v₀ = 2 and ratio q = 3.", [
+        essay({ d: 2, points: 5, fr: "Donne l'expression de vₙ, calcule v₄ et la somme v₀ + v₁ + v₂ + v₃ + v₄.", en: "Give the formula for vₙ, calculate v₄ and the sum v₀ + v₁ + v₂ + v₃ + v₄.",
+          rubric: grid(1, 3, 1),
+          sFr: ["vₙ = 2 × 3ⁿ ; v₄ = 2 × 81 = 162.", "Somme = 2 × (3⁵ − 1)/(3 − 1) = 2 × 242/2 = 242."],
+          sEn: ["vₙ = 2 × 3ⁿ; v₄ = 2 × 81 = 162.", "Sum = 2 × (3⁵ − 1)/(3 − 1) = 2 × 242/2 = 242."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "MATH", 12, 1, 1, "Probatoire E – Mathématiques, sujet type n° 12", "Probatoire E – Mathematics, model paper 12", [
+    pA(15, [
+      B("MATH.SECOND_DEGRE", "Exercice 1 – Second degré (15 points)", "Exercise 1 – Quadratics (15 marks)",
+        "Soit P(x) = x² − 6x + 8.", "Let P(x) = x² − 6x + 8.", [
+        num({ d: 2, points: 5, fr: "1° Calcule le discriminant.", en: "1° Calculate the discriminant.", ans: 4,
+          sFr: ["Δ = 36 − 32 = 4."], sEn: ["Δ = 36 − 32 = 4."] }),
+        num({ d: 2, points: 5, fr: "2° Donne la plus grande racine.", en: "2° Give the larger root.", ans: 4,
+          sFr: ["x = (6 ± 2)/2 → 4 ou 2 ; la plus grande est 4."], sEn: ["x = (6 ± 2)/2 → 4 or 2; the larger is 4."] }),
+        tf({ d: 1, points: 5, fr: "3° La somme des racines vaut 6.", en: "3° The sum of the roots is 6.", ok: true,
+          sFr: ["Somme = −b/a = 6 (= 4 + 2)."], sEn: ["Sum = −b/a = 6 (= 4 + 2)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FM.SYSTEMES_PL", "Exercice 2 – Système (5 points)", "Exercise 2 – System (5 marks)",
+        "Un menuisier d'Ebolowa vend 3 tables et 2 chaises pour 46 000 FCFA, puis 1 table et 4 chaises pour 32 000 FCFA.",
+        "A carpenter in Ebolowa sells 3 tables and 2 chairs for 46,000 FCFA, then 1 table and 4 chairs for 32,000 FCFA.", [
+        essay({ d: 2, points: 5, fr: "Pose le système, résous-le et donne le prix d'une table et d'une chaise.", en: "Set up the system, solve it and give the price of one table and one chair.",
+          rubric: grid(1, 3, 1),
+          sFr: ["3t + 2c = 46000 ; t + 4c = 32000. De la 2e : t = 32000 − 4c.", "3(32000 − 4c) + 2c = 46000 → 96000 − 10c = 46000 → c = 5000, t = 12000."],
+          sEn: ["3t + 2c = 46000; t + 4c = 32000. From 2nd: t = 32000 − 4c.", "3(32000 − 4c) + 2c = 46000 → 96000 − 10c = 46000 → c = 5000, t = 12000."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "MATH", 13, 1, 1, "Probatoire E – Mathématiques, sujet type n° 13", "Probatoire E – Mathematics, model paper 13", [
+    pA(15, [
+      B("FM.FONC_RAT", "Exercice 1 – Fonctions (15 points)", "Exercise 1 – Functions (15 marks)",
+        "Soit h(x) = (2x − 1)/(x + 3).", "Let h(x) = (2x − 1)/(x + 3).", [
+        num({ d: 2, points: 5, fr: "1° Donne la valeur interdite.", en: "1° Give the forbidden value.", ans: -3,
+          sFr: ["x + 3 ≠ 0 → x ≠ −3."], sEn: ["x + 3 ≠ 0 → x ≠ −3."] }),
+        num({ d: 2, points: 5, fr: "2° Calcule h(2).", en: "2° Calculate h(2).", ans: 0.6,
+          sFr: ["h(2) = (4 − 1)/(2 + 3) = 3/5 = 0,6."], sEn: ["h(2) = (4 − 1)/(2 + 3) = 3/5 = 0.6."] }),
+        mcq({ d: 2, points: 5, fr: "3° Quand x → +∞, h(x) tend vers :", en: "3° As x → +∞, h(x) tends to:", c: ["2", "0", "1", "+∞"], ok: 0,
+          sFr: ["Rapport des termes dominants 2x/x = 2."], sEn: ["Ratio of leading terms 2x/x = 2."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("MATH.DENOMBR", "Exercice 2 – Dénombrement (5 points)", "Exercise 2 – Counting (5 marks)",
+        "On forme des codes de 2 lettres distinctes choisies parmi A, B, C, D.", "Codes of 2 distinct letters are formed from A, B, C, D.", [
+        essay({ d: 2, points: 5, fr: "Combien de codes de 2 lettres distinctes où l'ordre compte peut-on former ? Et si l'ordre ne compte pas ?", en: "How many 2-distinct-letter codes where order matters can be formed? And if order does not matter?",
+          rubric: grid(1, 3, 1),
+          sFr: ["Ordre compte (arrangements) : A(4,2) = 4 × 3 = 12.", "Ordre ne compte pas (combinaisons) : C(4,2) = 6."],
+          sEn: ["Order matters (arrangements): A(4,2) = 4 × 3 = 12.", "Order does not matter (combinations): C(4,2) = 6."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "PHY", 11, 1, 1, "Probatoire E – Physique, sujet type n° 11", "Probatoire E – Physics, model paper 11", [
+    pA(15, [
+      B("PHY.CINEMATIQUE", "Exercice 1 – Cinématique (15 points)", "Exercise 1 – Kinematics (15 marks)",
+        "Une voiture accélère uniformément de 0 à 108 km/h en 10 s.", "A car accelerates uniformly from 0 to 108 km/h in 10 s.", [
+        num({ d: 1, points: 5, fr: "1° Convertis 108 km/h en m/s.", en: "1° Convert 108 km/h to m/s.", ans: 30,
+          sFr: ["108/3,6 = 30 m/s."], sEn: ["108/3.6 = 30 m/s."] }),
+        num({ d: 2, points: 5, fr: "2° Calcule l'accélération en m/s².", en: "2° Calculate the acceleration in m/s².", ans: 3,
+          sFr: ["a = Δv/Δt = 30/10 = 3 m/s²."], sEn: ["a = Δv/Δt = 30/10 = 3 m/s²."] }),
+        num({ d: 2, points: 5, fr: "3° Calcule la distance parcourue en 10 s.", en: "3° Calculate the distance covered in 10 s.", ans: 150,
+          sFr: ["d = (1/2)a·t² = 0,5 × 3 × 100 = 150 m."], sEn: ["d = (1/2)a·t² = 0.5 × 3 × 100 = 150 m."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("PHY.ENERGIE", "Exercice 2 – Énergie cinétique (5 points)", "Exercise 2 – Kinetic energy (5 marks)",
+        "Un camion de 2 000 kg roule à 72 km/h sur l'axe Yaoundé-Bafia.", "A 2,000 kg truck travels at 72 km/h on the Yaoundé-Bafia road.", [
+        essay({ d: 2, points: 5, fr: "Convertis la vitesse en m/s puis calcule l'énergie cinétique du camion en détaillant.", en: "Convert the speed to m/s then calculate the truck's kinetic energy, showing your work.",
+          rubric: grid(1, 3, 1),
+          sFr: ["72 km/h = 20 m/s.", "Ec = (1/2)mv² = 0,5 × 2000 × 400 = 400 000 J = 400 kJ."],
+          sEn: ["72 km/h = 20 m/s.", "Ec = (1/2)mv² = 0.5 × 2000 × 400 = 400,000 J = 400 kJ."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "PHY", 12, 1, 1, "Probatoire E – Physique, sujet type n° 12", "Probatoire E – Physics, model paper 12", [
+    pA(15, [
+      B("FS.PHY.CHAMP_ELEC", "Exercice 1 – Électrostatique (15 points)", "Exercise 1 – Electrostatics (15 marks)",
+        "Deux plaques distantes de 5 cm sont soumises à 1 000 V.", "Two plates 5 cm apart are subject to 1,000 V.", [
+        num({ d: 2, points: 5, fr: "1° Calcule le champ électrique en V/m.", en: "1° Calculate the electric field in V/m.", ans: 20000,
+          sFr: ["E = U/d = 1000/0,05 = 20 000 V/m."], sEn: ["E = U/d = 1000/0.05 = 20,000 V/m."] }),
+        num({ d: 2, points: 5, fr: "2° Force sur une charge q = 5 × 10⁻⁶ C (F = qE), en N.", en: "2° Force on a charge q = 5 × 10⁻⁶ C (F = qE), in N.", ans: 0.1,
+          sFr: ["F = 5 × 10⁻⁶ × 20 000 = 0,1 N."], sEn: ["F = 5 × 10⁻⁶ × 20,000 = 0.1 N."] }),
+        mcq({ d: 1, points: 5, fr: "3° Deux charges de même signe :", en: "3° Two charges of the same sign:", c: ["se repoussent", "s'attirent", "ne font rien", "fusionnent"], ok: 0,
+          sFr: ["Mêmes signes → répulsion ; signes opposés → attraction."], sEn: ["Same signs → repulsion; opposite signs → attraction."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.PHY.CALORIMETRIE", "Exercice 2 – Calorimétrie (5 points)", "Exercise 2 – Calorimetry (5 marks)",
+        "On chauffe 1,5 kg d'eau de 20 °C à 100 °C (c = 4 200 J/kg/°C).", "1.5 kg of water is heated from 20 °C to 100 °C (c = 4,200 J/kg/°C).", [
+        essay({ d: 2, points: 5, fr: "Calcule la quantité de chaleur nécessaire, en détaillant la formule et le calcul.", en: "Calculate the heat required, detailing the formula and the calculation.",
+          rubric: grid(1, 3, 1),
+          sFr: ["Q = m·c·ΔT, ΔT = 80 °C.", "Q = 1,5 × 4200 × 80 = 504 000 J = 504 kJ."],
+          sEn: ["Q = m·c·ΔT, ΔT = 80 °C.", "Q = 1.5 × 4200 × 80 = 504,000 J = 504 kJ."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "PHY", 13, 1, 1, "Probatoire E – Physique, sujet type n° 13", "Probatoire E – Physics, model paper 13", [
+    pA(15, [
+      B("PHY.ENERGIE", "Exercice 1 – Énergie électrique (15 points)", "Exercise 1 – Electrical energy (15 marks)",
+        "Un atelier de menuiserie utilise une scie de 1 500 W pendant 4 h ; le kWh coûte 79 FCFA.",
+        "A carpentry workshop uses a 1,500 W saw for 4 h; the kWh costs 79 FCFA.", [
+        num({ d: 2, points: 5, fr: "1° Calcule l'énergie consommée en kWh.", en: "1° Calculate the energy used in kWh.", ans: 6,
+          sFr: ["E = 1,5 kW × 4 h = 6 kWh."], sEn: ["E = 1.5 kW × 4 h = 6 kWh."] }),
+        num({ d: 2, points: 5, fr: "2° Calcule le coût en FCFA.", en: "2° Calculate the cost in FCFA.", ans: 474,
+          sFr: ["6 × 79 = 474 FCFA."], sEn: ["6 × 79 = 474 FCFA."] }),
+        mcq({ d: 1, points: 5, fr: "3° La puissance électrique se calcule par :", en: "3° Electrical power is calculated by:", c: ["P = U × I", "P = U + I", "P = U/I", "P = U − I"], ok: 0,
+          sFr: ["P = U × I (tension × intensité)."], sEn: ["P = U × I (voltage × current)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FX.PHY.LENTILLES", "Exercice 2 – Lentilles (5 points)", "Exercise 2 – Lenses (5 marks)",
+        "Un objet est à 20 cm d'une lentille convergente de focale 10 cm.", "An object is 20 cm from a converging lens of focal length 10 cm.", [
+        essay({ d: 3, points: 5, fr: "Avec 1/OA' − 1/OA = 1/f, calcule la position de l'image et le grandissement.", en: "With 1/OA' − 1/OA = 1/f, calculate the image position and the magnification.",
+          rubric: grid(1, 3, 1),
+          sFr: ["OA = −20, f = 10 : 1/OA' = 1/10 + 1/(−20) = 1/20, OA' = 20 cm.", "γ = OA'/OA = 20/(−20) = −1 (image réelle, renversée, même taille)."],
+          sEn: ["OA = −20, f = 10: 1/OA' = 1/10 + 1/(−20) = 1/20, OA' = 20 cm.", "γ = OA'/OA = 20/(−20) = −1 (real, inverted, same size)."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "CHI", 11, 1, 1, "Probatoire E – Chimie, sujet type n° 11", "Probatoire E – Chemistry, model paper 11", [
+    pA(15, [
+      B("CHI.MOLE", "Exercice 1 – La mole (15 points)", "Exercise 1 – The mole (15 marks)",
+        "On dispose de 88 g de dioxyde de carbone CO₂ (M = 44 g/mol).", "We have 88 g of carbon dioxide CO₂ (M = 44 g/mol).", [
+        num({ d: 1, points: 5, fr: "1° Calcule la quantité de matière en mol.", en: "1° Calculate the amount in mol.", ans: 2,
+          sFr: ["n = 88/44 = 2 mol."], sEn: ["n = 88/44 = 2 mol."] }),
+        num({ d: 2, points: 5, fr: "2° Volume occupé par 2 mol dans les CNTP (Vm = 22,4 L/mol) ?", en: "2° Volume of 2 mol at STP (Vm = 22.4 L/mol)?", ans: 44.8,
+          sFr: ["V = 2 × 22,4 = 44,8 L."], sEn: ["V = 2 × 22.4 = 44.8 L."] }),
+        mcq({ d: 2, points: 5, fr: "3° La masse molaire de l'eau H₂O (H=1, O=16) est :", en: "3° The molar mass of water H₂O (H=1, O=16) is:", c: ["18 g/mol", "16 g/mol", "20 g/mol", "2 g/mol"], ok: 0,
+          sFr: ["M = 2×1 + 16 = 18 g/mol."], sEn: ["M = 2×1 + 16 = 18 g/mol."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("CHI.REDOX", "Exercice 2 – Oxydoréduction (5 points)", "Exercise 2 – Redox (5 marks)",
+        "Une lame de fer est plongée dans une solution de sulfate de cuivre.", "An iron strip is dipped in copper sulfate solution.", [
+        essay({ d: 2, points: 5, fr: "Écris les demi-équations, l'équation bilan et identifie l'oxydant.", en: "Write the half-equations, the overall equation and identify the oxidant.",
+          rubric: grid(1, 3, 1),
+          sFr: ["Fe → Fe²⁺ + 2e⁻ ; Cu²⁺ + 2e⁻ → Cu.", "Bilan : Fe + Cu²⁺ → Fe²⁺ + Cu ; oxydant = Cu²⁺."],
+          sEn: ["Fe → Fe²⁺ + 2e⁻; Cu²⁺ + 2e⁻ → Cu.", "Overall: Fe + Cu²⁺ → Fe²⁺ + Cu; oxidant = Cu²⁺."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "CHI", 12, 1, 1, "Probatoire E – Chimie, sujet type n° 12", "Probatoire E – Chemistry, model paper 12", [
+    pA(15, [
+      B("FS.CHI.DOSAGE", "Exercice 1 – Dosage (15 points)", "Exercise 1 – Titration (15 marks)",
+        "On dose 10 mL d'acide chlorhydrique par de la soude à 0,2 mol/L ; équivalence à 12 mL.",
+        "10 mL of hydrochloric acid is titrated with 0.2 mol/L base; equivalence at 12 mL.", [
+        num({ d: 2, points: 5, fr: "1° Quantité de soude à l'équivalence en mmol ?", en: "1° Amount of base at equivalence in mmol?", ans: 2.4,
+          sFr: ["n = 0,2 × 0,012 = 2,4 × 10⁻³ mol = 2,4 mmol."], sEn: ["n = 0.2 × 0.012 = 2.4 × 10⁻³ mol = 2.4 mmol."] }),
+        num({ d: 2, points: 5, fr: "2° Concentration de l'acide en mol/L ?", en: "2° Acid concentration in mol/L?", ans: 0.24,
+          sFr: ["C_a = 2,4 × 10⁻³ / 0,010 = 0,24 mol/L."], sEn: ["C_a = 2.4 × 10⁻³ / 0.010 = 0.24 mol/L."] }),
+        tf({ d: 1, points: 5, fr: "3° À l'équivalence, acide et base ont réagi en proportions stœchiométriques.", en: "3° At equivalence, acid and base have reacted in stoichiometric proportions.", ok: true,
+          sFr: ["C'est la définition de l'équivalence."], sEn: ["That is the definition of equivalence."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("CHI.ORGANIQUE", "Exercice 2 – Chimie organique (5 points)", "Exercise 2 – Organic chemistry (5 marks)",
+        "Le méthane et l'éthylène sont deux hydrocarbures.", "Methane and ethylene are two hydrocarbons.", [
+        essay({ d: 2, points: 5, fr: "Donne la formule du méthane et de l'éthylène, et distingue un hydrocarbure saturé d'un insaturé.", en: "Give the formula of methane and ethylene, and distinguish a saturated from an unsaturated hydrocarbon.",
+          rubric: grid(1, 3, 1),
+          sFr: ["Méthane CH₄ (saturé, liaisons simples) ; éthylène C₂H₄ (insaturé, double liaison).", "Saturé : que des liaisons simples ; insaturé : au moins une double/triple liaison."],
+          sEn: ["Methane CH₄ (saturated, single bonds); ethylene C₂H₄ (unsaturated, double bond).", "Saturated: only single bonds; unsaturated: at least one double/triple bond."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_E", "CHI", 13, 1, 1, "Probatoire E – Chimie, sujet type n° 13", "Probatoire E – Chemistry, model paper 13", [
+    pA(15, [
+      B("FS.CHI.PILES", "Exercice 1 – Piles (15 points)", "Exercise 1 – Cells (15 marks)",
+        "On considère une pile zinc-cuivre.", "Consider a zinc-copper cell.", [
+        mcq({ d: 2, points: 5, fr: "1° Le pôle négatif de la pile est :", en: "1° The negative pole of the cell is:", c: ["le zinc", "le cuivre", "le pont salin", "la solution"], ok: 0,
+          sFr: ["Le zinc s'oxyde (anode) : pôle négatif."], sEn: ["Zinc is oxidised (anode): negative pole."] }),
+        tf({ d: 1, points: 5, fr: "2° Une pile convertit l'énergie chimique en énergie électrique.", en: "2° A cell converts chemical energy into electrical energy.", ok: true,
+          sFr: ["C'est le principe de la pile."], sEn: ["That is the cell's principle."] }),
+        mcq({ d: 2, points: 5, fr: "3° Le sens conventionnel du courant va :", en: "3° The conventional current flows:", c: ["du + vers le − dans le circuit extérieur", "du − vers le +", "dans les deux sens", "nul"], ok: 0,
+          sFr: ["Par convention, le courant sort du pôle +."], sEn: ["By convention, current leaves the + pole."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("CHI.MOLE", "Exercice 2 – Concentration (5 points)", "Exercise 2 – Concentration (5 marks)",
+        "On dissout 4 g d'hydroxyde de sodium NaOH (M = 40 g/mol) dans 250 mL d'eau.", "4 g of sodium hydroxide NaOH (M = 40 g/mol) is dissolved in 250 mL of water.", [
+        essay({ d: 2, points: 5, fr: "Calcule la concentration molaire de la solution en mol/L.", en: "Calculate the molar concentration of the solution in mol/L.",
+          rubric: grid(1, 3, 1),
+          sFr: ["n = 4/40 = 0,1 mol.", "C = n/V = 0,1/0,25 = 0,4 mol/L."],
+          sEn: ["n = 4/40 = 0.1 mol.", "C = n/V = 0.1/0.25 = 0.4 mol/L."] }),
+      ]),
+    ]),
+  ]),
+
+  // ═══════════════════════════ PROBATOIRE TI – MATHÉMATIQUES / PHYSIQUE / INFORMATIQUE ═══════════════════════════
+  mk("PROBATOIRE_TI", "MATH", 11, 1, 1, "Probatoire TI – Mathématiques, sujet type n° 11", "Probatoire TI – Mathematics, model paper 11", [
+    pA(15, [
+      B("MATH.SECOND_DEGRE", "Exercice 1 – Second degré (15 points)", "Exercise 1 – Quadratics (15 marks)",
+        "Soit Q(x) = x² − 7x + 10.", "Let Q(x) = x² − 7x + 10.", [
+        num({ d: 2, points: 5, fr: "1° Calcule le discriminant.", en: "1° Calculate the discriminant.", ans: 9,
+          sFr: ["Δ = 49 − 40 = 9."], sEn: ["Δ = 49 − 40 = 9."] }),
+        num({ d: 2, points: 5, fr: "2° Donne la plus grande racine.", en: "2° Give the larger root.", ans: 5,
+          sFr: ["x = (7 ± 3)/2 → 5 ou 2."], sEn: ["x = (7 ± 3)/2 → 5 or 2."] }),
+        tf({ d: 1, points: 5, fr: "3° Le produit des racines vaut 10.", en: "3° The product of the roots is 10.", ok: true,
+          sFr: ["Produit = c/a = 10 (= 5 × 2)."], sEn: ["Product = c/a = 10 (= 5 × 2)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("MATH.DERIV1", "Exercice 2 – Optimisation (5 points)", "Exercise 2 – Optimisation (5 marks)",
+        "Une start-up de Douala modélise son bénéfice (milliers FCFA) par B(x) = −2x² + 40x − 120, x = nombre d'applications vendues.",
+        "A Douala start-up models profit (thousands FCFA) by B(x) = −2x² + 40x − 120, x = number of apps sold.", [
+        essay({ d: 3, points: 5, fr: "Calcule B'(x), trouve x maximisant le bénéfice et ce bénéfice.", en: "Calculate B'(x), find x maximising profit and that profit.",
+          rubric: grid(1, 3, 1),
+          sFr: ["B'(x) = −4x + 40 = 0 → x = 10.", "B(10) = −200 + 400 − 120 = 80, soit 80 000 FCFA."],
+          sEn: ["B'(x) = −4x + 40 = 0 → x = 10.", "B(10) = −200 + 400 − 120 = 80, i.e. 80,000 FCFA."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "MATH", 12, 1, 1, "Probatoire TI – Mathématiques, sujet type n° 12", "Probatoire TI – Mathematics, model paper 12", [
+    pA(15, [
+      B("MATH.SUITES1", "Exercice 1 – Suites (15 points)", "Exercise 1 – Sequences (15 marks)",
+        "Une suite arithmétique a u₁ = 7 et raison r = 4.", "An arithmetic sequence has u₁ = 7 and common difference r = 4.", [
+        num({ d: 2, points: 5, fr: "1° Calcule u₅.", en: "1° Calculate u₅.", ans: 23,
+          sFr: ["uₙ = u₁ + (n−1)r ; u₅ = 7 + 4×4 = 23."], sEn: ["uₙ = u₁ + (n−1)r; u₅ = 7 + 4×4 = 23."] }),
+        num({ d: 2, points: 5, fr: "2° Calcule la somme u₁ + … + u₅.", en: "2° Calculate the sum u₁ + … + u₅.", ans: 75,
+          sFr: ["S = 5 × (u₁ + u₅)/2 = 5 × 30/2 = 75."], sEn: ["S = 5 × (u₁ + u₅)/2 = 5 × 30/2 = 75."] }),
+        mcq({ d: 1, points: 5, fr: "3° Une suite arithmétique a un terme qui augmente de :", en: "3° An arithmetic sequence increases by:", c: ["une raison constante", "un facteur constant", "un carré", "rien"], ok: 0,
+          sFr: ["On ajoute la raison r à chaque terme."], sEn: ["We add the common difference r to each term."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FM.GRAPHES", "Exercice 2 – Graphes (5 points)", "Exercise 2 – Graphs (5 marks)",
+        "Un réseau informatique relie 4 serveurs : S1-S2, S2-S3, S3-S4, S1-S4, S1-S3.",
+        "A computer network links 4 servers: S1-S2, S2-S3, S3-S4, S1-S4, S1-S3.", [
+        essay({ d: 2, points: 5, fr: "Donne le nombre d'arêtes, le degré de S1, et dis si le graphe est connexe.", en: "Give the number of edges, the degree of S1, and state whether the graph is connected.",
+          rubric: grid(1, 3, 1),
+          sFr: ["5 arêtes ; degré de S1 = 3 (S1-S2, S1-S4, S1-S3).", "Connexe : chaque serveur est joignable (ex. S2-S1-S3-S4)."],
+          sEn: ["5 edges; degree of S1 = 3 (S1-S2, S1-S4, S1-S3).", "Connected: every server is reachable (e.g. S2-S1-S3-S4)."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "MATH", 13, 1, 1, "Probatoire TI – Mathématiques, sujet type n° 13", "Probatoire TI – Mathematics, model paper 13", [
+    pA(15, [
+      B("MATH.DENOMBR", "Exercice 1 – Dénombrement (15 points)", "Exercise 1 – Counting (15 marks)",
+        "Un mot de passe est formé de 3 chiffres distincts choisis parmi 0-9.", "A password is made of 3 distinct digits chosen from 0-9.", [
+        num({ d: 2, points: 5, fr: "1° Combien de mots de passe (l'ordre compte) ?", en: "1° How many passwords (order matters)?", ans: 720,
+          sFr: ["A(10,3) = 10 × 9 × 8 = 720."], sEn: ["A(10,3) = 10 × 9 × 8 = 720."] }),
+        num({ d: 2, points: 5, fr: "2° Combien de choix de 3 chiffres distincts si l'ordre ne compte pas ?", en: "2° How many choices of 3 distinct digits if order does not matter?", ans: 120,
+          sFr: ["C(10,3) = 720/6 = 120."], sEn: ["C(10,3) = 720/6 = 120."] }),
+        mcq({ d: 2, points: 5, fr: "3° Si les chiffres peuvent se répéter, le nombre de codes de 3 chiffres est :", en: "3° If digits may repeat, the number of 3-digit codes is:", c: ["1000", "720", "120", "30"], ok: 0,
+          sFr: ["10 × 10 × 10 = 1000."], sEn: ["10 × 10 × 10 = 1000."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FM.SYSTEMES_PL", "Exercice 2 – Système (5 points)", "Exercise 2 – System (5 marks)",
+        "Un cybercafé facture 2 heures de connexion et 1 impression pour 700 FCFA, et 1 heure et 3 impressions pour 650 FCFA.",
+        "A cybercafé charges 2 hours of connection and 1 printout for 700 FCFA, and 1 hour and 3 printouts for 650 FCFA.", [
+        essay({ d: 2, points: 5, fr: "Pose le système (h = prix de l'heure, p = prix d'une impression), résous-le et donne h et p.", en: "Set up the system (h = hourly price, p = price of one printout), solve it and give h and p.",
+          rubric: grid(1, 3, 1),
+          sFr: ["2h + p = 700 ; h + 3p = 650. De la 1re : p = 700 − 2h.", "h + 3(700 − 2h) = 650 → 2100 − 5h = 650 → h = 290, p = 120."],
+          sEn: ["2h + p = 700; h + 3p = 650. From 1st: p = 700 − 2h.", "h + 3(700 − 2h) = 650 → 2100 − 5h = 650 → h = 290, p = 120."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "PHY", 11, 1, 1, "Probatoire TI – Physique, sujet type n° 11", "Probatoire TI – Physics, model paper 11", [
+    pA(15, [
+      B("PHY.ENERGIE", "Exercice 1 – Énergie électrique (15 points)", "Exercise 1 – Electrical energy (15 marks)",
+        "Un ordinateur de bureau consomme 250 W et fonctionne 6 h par jour.", "A desktop computer uses 250 W and runs 6 h a day.", [
+        num({ d: 2, points: 5, fr: "1° Énergie consommée par jour en Wh ?", en: "1° Energy used per day in Wh?", ans: 1500,
+          sFr: ["E = 250 × 6 = 1500 Wh."], sEn: ["E = 250 × 6 = 1500 Wh."] }),
+        num({ d: 2, points: 5, fr: "2° En kWh par jour ?", en: "2° In kWh per day?", ans: 1.5,
+          sFr: ["1500 Wh = 1,5 kWh."], sEn: ["1500 Wh = 1.5 kWh."] }),
+        mcq({ d: 1, points: 5, fr: "3° Un onduleur (UPS) sert à :", en: "3° A UPS is used to:", c: ["fournir du courant lors d'une coupure", "augmenter la vitesse du CPU", "imprimer", "refroidir la pièce"], ok: 0,
+          sFr: ["L'onduleur alimente l'appareil pendant une coupure et protège les données."], sEn: ["A UPS powers the device during an outage and protects data."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.PHY.CHAMP_MAG", "Exercice 2 – Champ magnétique (5 points)", "Exercise 2 – Magnetic field (5 marks)",
+        "Un conducteur de 0,5 m parcouru par 2 A est dans un champ de 0,4 T perpendiculaire.", "A 0.5 m conductor carrying 2 A is in a perpendicular 0.4 T field.", [
+        essay({ d: 2, points: 5, fr: "Calcule la force de Laplace (F = B·I·L) et nomme un appareil utilisant cet effet.", en: "Calculate the Laplace force (F = B·I·L) and name a device using this effect.",
+          rubric: grid(1, 3, 1),
+          sFr: ["F = 0,4 × 2 × 0,5 = 0,4 N.", "Le moteur électrique utilise la force de Laplace."],
+          sEn: ["F = 0.4 × 2 × 0.5 = 0.4 N.", "The electric motor uses the Laplace force."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "PHY", 12, 1, 1, "Probatoire TI – Physique, sujet type n° 12", "Probatoire TI – Physics, model paper 12", [
+    pA(15, [
+      B("FS.PHY.CHAMP_ELEC", "Exercice 1 – Électricité (15 points)", "Exercise 1 – Electricity (15 marks)",
+        "Un circuit comporte un résistor de 100 Ω sous une tension de 20 V.", "A circuit has a 100 Ω resistor under a voltage of 20 V.", [
+        num({ d: 1, points: 5, fr: "1° Calcule l'intensité en ampères (loi d'Ohm).", en: "1° Calculate the current in amperes (Ohm's law).", ans: 0.2,
+          sFr: ["I = U/R = 20/100 = 0,2 A."], sEn: ["I = U/R = 20/100 = 0.2 A."] }),
+        num({ d: 2, points: 5, fr: "2° Calcule la puissance dissipée en watts.", en: "2° Calculate the power dissipated in watts.", ans: 4,
+          sFr: ["P = U × I = 20 × 0,2 = 4 W."], sEn: ["P = U × I = 20 × 0.2 = 4 W."] }),
+        mcq({ d: 1, points: 5, fr: "3° La loi d'Ohm s'écrit :", en: "3° Ohm's law is written:", c: ["U = R × I", "U = R + I", "U = R/I", "U = I/R"], ok: 0,
+          sFr: ["U = R × I."], sEn: ["U = R × I."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.PHY.INDUCTION", "Exercice 2 – Induction (5 points)", "Exercise 2 – Induction (5 marks)",
+        "On déplace un aimant près d'une bobine reliée à un voltmètre.", "A magnet is moved near a coil linked to a voltmeter.", [
+        essay({ d: 2, points: 5, fr: "Nomme le phénomène, explique quand une tension apparaît et cite une application en informatique/électronique.", en: "Name the phenomenon, explain when a voltage appears and cite an application in computing/electronics.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Induction électromagnétique : une tension apparaît quand le flux magnétique varie (aimant en mouvement).", "Application : alimentations (transformateurs), disques durs, chargeurs par induction."],
+          sEn: ["Electromagnetic induction: a voltage appears when the magnetic flux varies (moving magnet).", "Application: power supplies (transformers), hard disks, induction chargers."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "PHY", 13, 1, 1, "Probatoire TI – Physique, sujet type n° 13", "Probatoire TI – Physics, model paper 13", [
+    pA(15, [
+      B("PHY.CINEMATIQUE", "Exercice 1 – Cinématique (15 points)", "Exercise 1 – Kinematics (15 marks)",
+        "Un robot se déplace en ligne droite à vitesse constante de 0,5 m/s.", "A robot moves in a straight line at a constant speed of 0.5 m/s.", [
+        num({ d: 1, points: 5, fr: "1° Distance parcourue en 2 minutes, en mètres ?", en: "1° Distance covered in 2 minutes, in metres?", ans: 60,
+          sFr: ["d = v × t = 0,5 × 120 = 60 m."], sEn: ["d = v × t = 0.5 × 120 = 60 m."] }),
+        num({ d: 2, points: 5, fr: "2° Temps pour parcourir 15 m, en secondes ?", en: "2° Time to cover 15 m, in seconds?", ans: 30,
+          sFr: ["t = d/v = 15/0,5 = 30 s."], sEn: ["t = d/v = 15/0.5 = 30 s."] }),
+        mcq({ d: 1, points: 5, fr: "3° À vitesse constante, la distance est :", en: "3° At constant speed, distance is:", c: ["proportionnelle au temps", "constante", "nulle", "décroissante"], ok: 0,
+          sFr: ["d = v·t : proportionnelle au temps."], sEn: ["d = v·t: proportional to time."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("PHY.ENERGIE", "Exercice 2 – Puissance et rendement (5 points)", "Exercise 2 – Power and efficiency (5 marks)",
+        "Un chargeur reçoit 100 W et fournit 85 W à la batterie.", "A charger receives 100 W and delivers 85 W to the battery.", [
+        essay({ d: 2, points: 5, fr: "Calcule le rendement en pourcentage et la puissance perdue, puis explique où va l'énergie perdue.", en: "Calculate the efficiency in percent and the power lost, then explain where the lost energy goes.",
+          rubric: grid(1, 3, 1),
+          sFr: ["η = 85/100 = 85 % ; perte = 100 − 85 = 15 W.", "L'énergie perdue est dissipée sous forme de chaleur."],
+          sEn: ["η = 85/100 = 85%; loss = 100 − 85 = 15 W.", "The lost energy is dissipated as heat."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "INFO", 11, 1, 1, "Probatoire TI – Informatique, sujet type n° 11", "Probatoire TI – Computer science, model paper 11", [
+    pA(15, [
+      B("FS.INFO.PROG", "Exercice 1 – Algorithmique (15 points)", "Exercise 1 – Algorithmics (15 marks)",
+        "On considère : s ← 0 ; Pour i de 1 à 4 Faire s ← s + i × i FinPour.", "Consider: s ← 0; For i from 1 to 4 Do s ← s + i × i EndFor.", [
+        num({ d: 2, points: 5, fr: "1° Valeur finale de s ?", en: "1° Final value of s?", ans: 30,
+          sFr: ["s = 1 + 4 + 9 + 16 = 30."], sEn: ["s = 1 + 4 + 9 + 16 = 30."] }),
+        mcq({ d: 2, points: 5, fr: "2° Une boucle « Tant que » s'arrête quand :", en: "2° A While loop stops when:", c: ["la condition devient fausse", "la condition devient vraie", "jamais", "après un tour"], ok: 0,
+          sFr: ["La boucle « Tant que » continue tant que la condition est vraie."], sEn: ["A While loop continues while the condition is true."] }),
+        mcq({ d: 1, points: 5, fr: "3° Une variable sert à :", en: "3° A variable is used to:", c: ["stocker une valeur", "éteindre l'ordinateur", "imprimer", "nettoyer l'écran"], ok: 0,
+          sFr: ["Une variable mémorise une valeur en mémoire."], sEn: ["A variable stores a value in memory."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.INFO.PROG", "Exercice 2 – Programmation (5 points)", "Exercise 2 – Programming (5 marks)",
+        "On veut calculer la factorielle d'un entier n (n! = 1 × 2 × … × n).", "We want to compute the factorial of an integer n (n! = 1 × 2 × … × n).", [
+        essay({ d: 3, points: 5, fr: "Écris en pseudo-code un algorithme lisant n et affichant n!.", en: "Write in pseudocode an algorithm reading n and printing n!.",
+          rubric: grid(1, 3, 1),
+          sFr: ["Lire n ; f ← 1 ; Pour i de 1 à n : f ← f × i FinPour.", "Écrire(f). (0! = 1 si n = 0.)"],
+          sEn: ["Read n; f ← 1; For i from 1 to n: f ← f × i EndFor.", "Print(f). (0! = 1 if n = 0.)"] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "INFO", 12, 1, 1, "Probatoire TI – Informatique, sujet type n° 12", "Probatoire TI – Computer science, model paper 12", [
+    pA(15, [
+      B("FS.INFO.BDD", "Exercice 1 – Bases de données (15 points)", "Exercise 1 – Databases (15 marks)",
+        "Une boutique gère ses produits avec la table Produit(ref, designation, prix, stock).",
+        "A shop manages its products with the table Product(ref, name, price, stock).", [
+        mcq({ d: 2, points: 5, fr: "1° La clé primaire de la table Produit est :", en: "1° The primary key of the Product table is:", c: ["ref", "designation", "prix", "stock"], ok: 0,
+          sFr: ["La référence identifie chaque produit de façon unique."], sEn: ["The ref uniquely identifies each product."] }),
+        mcq({ d: 2, points: 5, fr: "2° Pour afficher tous les produits en rupture (stock = 0), on utilise en SQL :", en: "2° To show all out-of-stock products (stock = 0), SQL uses:", c: ["SELECT ... WHERE stock = 0", "DELETE ...", "CREATE TABLE ...", "PRINT ..."], ok: 0,
+          sFr: ["SELECT avec une clause WHERE filtre les lignes."], sEn: ["SELECT with a WHERE clause filters rows."] }),
+        tf({ d: 1, points: 5, fr: "3° Une base de données relationnelle organise les données en tables.", en: "3° A relational database organises data in tables.", ok: true,
+          sFr: ["Les données sont rangées en tables (lignes/colonnes)."], sEn: ["Data is organised in tables (rows/columns)."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.INFO.CITOYEN", "Exercice 2 – Protection des données (5 points)", "Exercise 2 – Data protection (5 marks)",
+        "Une boutique en ligne camerounaise collecte les noms et numéros de ses clients.", "A Cameroonian online shop collects its customers' names and numbers.", [
+        essay({ d: 2, points: 5, fr: "Explique pourquoi protéger les données personnelles des clients et cite deux mesures de sécurité.", en: "Explain why to protect customers' personal data and cite two security measures.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Les données personnelles doivent rester confidentielles (vie privée, risque de fraude).", "Mesures : mots de passe/chiffrement, accès limité, sauvegardes, ne pas revendre les données."],
+          sEn: ["Personal data must stay confidential (privacy, fraud risk).", "Measures: passwords/encryption, limited access, backups, no reselling of data."] }),
+      ]),
+    ]),
+  ]),
+  mk("PROBATOIRE_TI", "INFO", 13, 1, 1, "Probatoire TI – Informatique, sujet type n° 13", "Probatoire TI – Computer science, model paper 13", [
+    pA(15, [
+      B("FS.INFO.CODAGE", "Exercice 1 – Numération (15 points)", "Exercise 1 – Numbering (15 marks)", "", "", [
+        num({ d: 2, points: 5, fr: "1° Convertis le binaire 11001 en décimal.", en: "1° Convert binary 11001 to decimal.", ans: 25,
+          sFr: ["11001₂ = 16 + 8 + 1 = 25."], sEn: ["11001₂ = 16 + 8 + 1 = 25."] }),
+        num({ d: 2, points: 5, fr: "2° Convertis 20 (décimal) en binaire ; lis le résultat comme un nombre décimal.", en: "2° Convert 20 (decimal) to binary; read the result as a decimal number.", ans: 10100,
+          sFr: ["20 = 16 + 4 = 10100₂."], sEn: ["20 = 16 + 4 = 10100₂."] }),
+        mcq({ d: 2, points: 5, fr: "3° En hexadécimal, le nombre décimal 15 s'écrit :", en: "3° In hexadecimal, the decimal number 15 is written:", c: ["F", "10", "15", "E"], ok: 0,
+          sFr: ["En base 16, 15 = F."], sEn: ["In base 16, 15 = F."] }),
+      ]),
+    ]),
+    pB(5, [
+      B("FS.INFO.ARCHI", "Exercice 2 – Réseaux (5 points)", "Exercise 2 – Networks (5 marks)",
+        "Un lycée veut relier 20 ordinateurs pour partager internet et une imprimante.", "A school wants to link 20 computers to share internet and a printer.", [
+        essay({ d: 2, points: 5, fr: "Nomme le type de réseau adapté (échelle d'un bâtiment) et cite deux avantages de la mise en réseau.", en: "Name the suitable network type (building scale) and cite two advantages of networking.",
+          rubric: grid(2, 2, 1),
+          sFr: ["Un réseau local (LAN) convient à l'échelle d'un bâtiment.", "Avantages : partage de ressources (imprimante, fichiers, internet), communication rapide, économies."],
+          sEn: ["A local area network (LAN) suits a building scale.", "Advantages: resource sharing (printer, files, internet), fast communication, cost savings."] }),
+      ]),
+    ]),
+  ]),
 ];
