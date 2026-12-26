@@ -18,9 +18,17 @@ const STOPWORDS = new Set([
   "ses", "leur", "leurs", "alors", "donc", "mais", "car", "ainsi", "entre", "chaque", "deux", "trois",
   "exercice", "question", "partie", "sujet", "epreuve", "points", "point", "bareme", "note", "duree",
   "nom", "prenom", "classe", "etablissement", "lycee", "college", "candidat", "numero", "page",
+  // charabia administratif d'en-tête d'épreuve : commun à toutes les matières, fausse le score
+  "serie", "series", "coefficient", "coef", "session", "examen", "baccalaureat", "bac", "probatoire",
+  "ministere", "education", "nationale", "secondaire", "office", "general", "matiere", "option",
+  "corrige", "correction", "consigne", "consignes", "calculatrice", "autorise", "autorisee", "document",
+  "documents", "heure", "heures", "minute", "minutes", "total", "obligatoire", "facultatif", "annexe",
+  "repondre", "traiter", "suivant", "suivante", "suivantes", "soit", "donne", "donnee", "donnees",
+  "probleme", "exercices", "questions", "choix", "cameroun", "zero", "blanc", "blanche",
   "the", "and", "for", "with", "without", "from", "into", "that", "this", "these", "those", "are", "was",
   "were", "has", "have", "had", "will", "shall", "can", "may", "all", "any", "each", "between", "answer",
   "question", "exercise", "section", "marks", "mark", "name", "class", "candidate", "number", "duration",
+  "subject", "paper", "time", "hour", "hours", "total", "instructions", "following", "answers", "series",
 ]);
 
 function normalize(text: string): string {
