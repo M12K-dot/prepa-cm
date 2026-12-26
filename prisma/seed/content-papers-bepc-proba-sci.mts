@@ -1503,12 +1503,12 @@ export const PAPERS_BEPC_PROBA_SCI: PaperSeed[] = [
       ]),
     ]),
     pB(5, [
-      B("CHI.ORGANIQUE", "Exercice 2 – Chimie organique (5 points)", "Exercise 2 – Organic chemistry (5 marks)",
-        "Le méthane et l'éthylène sont deux hydrocarbures.", "Methane and ethylene are two hydrocarbons.", [
-        essay({ d: 2, points: 5, fr: "Donne la formule du méthane et de l'éthylène, et distingue un hydrocarbure saturé d'un insaturé.", en: "Give the formula of methane and ethylene, and distinguish a saturated from an unsaturated hydrocarbon.",
+      B("FS.CHI.ALCOOLS", "Exercice 2 – Les alcools (5 points)", "Exercise 2 – Alcohols (5 marks)",
+        "L'éthanol C₂H₅OH, obtenu par fermentation du jus de canne, sert de combustible et d'antiseptique.", "Ethanol C₂H₅OH, obtained by fermenting cane juice, is used as a fuel and an antiseptic.", [
+        essay({ d: 2, points: 5, fr: "Donne la famille et le groupe caractéristique de l'éthanol, puis écris l'équation de sa combustion complète.", en: "Give the family and functional group of ethanol, then write the equation of its complete combustion.",
           rubric: grid(1, 3, 1),
-          sFr: ["Méthane CH₄ (saturé, liaisons simples) ; éthylène C₂H₄ (insaturé, double liaison).", "Saturé : que des liaisons simples ; insaturé : au moins une double/triple liaison."],
-          sEn: ["Methane CH₄ (saturated, single bonds); ethylene C₂H₄ (unsaturated, double bond).", "Saturated: only single bonds; unsaturated: at least one double/triple bond."] }),
+          sFr: ["Éthanol : un alcool, groupe caractéristique hydroxyle –OH porté par un atome de carbone.", "Combustion complète : C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O."],
+          sEn: ["Ethanol: an alcohol, functional group hydroxyl –OH carried by a carbon atom.", "Complete combustion: C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O."] }),
       ]),
     ]),
   ]),
