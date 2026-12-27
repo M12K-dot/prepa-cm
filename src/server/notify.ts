@@ -18,6 +18,7 @@ export const TEMPLATES = {
   payment_success: ["plan", "date"],
   phone_otp: ["code"],
   duel_result: ["opponent", "score"],
+  tournament_result: ["subject"],
 } as const;
 export type Template = keyof typeof TEMPLATES;
 type Params = Record<string, string>;

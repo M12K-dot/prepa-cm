@@ -19,7 +19,8 @@ import { queueNotification } from "./notify";
 // Le duel est GRATUIT pour tous (aucun quota de formule) : c'est un levier d'engagement, pas une fonction payante.
 
 // Vivier d'une matière pour un examen : banque d'entraînement, hors sujets d'examen et activités de cours (comme le diagnostic).
-const poolWhere = (examCode: string, subjectCode: string): Prisma.ExerciseWhereInput => ({
+// Exporté pour être réutilisé à l'identique par le tournoi (src/server/tournament.ts) : même exclusion ESSAY.
+export const poolWhere = (examCode: string, subjectCode: string): Prisma.ExerciseWhereInput => ({
   source: { not: "PAPER" },
   lessonId: null,
   kind: { not: "ESSAY" }, // la rédaction n'est pas auto-corrigée (gradeFraction ESSAY = 0) : jamais en duel, sinon score 0/5

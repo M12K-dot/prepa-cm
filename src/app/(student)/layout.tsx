@@ -16,6 +16,7 @@ const NAV = [
   { key: "learn", href: "/learn" },
   { key: "revision", href: "/revision" },
   { key: "duel", href: "/duel" },
+  { key: "tournoi", href: "/tournoi" },
   { key: "diagnostic", href: "/diagnostic" },
   { key: "mock", href: "/mock" },
   { key: "calendar", href: "/calendar" },
