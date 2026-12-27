@@ -98,7 +98,8 @@
     "admin": "Admin",
     "learn": "Lessons",
     "revision": "Revision",
-    "duel": "Duels"
+    "duel": "Duels",
+    "tournoi": "Tournaments"
   },
   "levels": {
     "GAP": "Gap",
@@ -400,7 +401,8 @@
     "daily_reminder": "Prépa CM: good evening {name}, your {count} exercises for today are waiting. 15 minutes is enough!",
     "payment_success": "Prépa CM: payment received. Your {plan} plan is active until {date}. Good luck!",
     "phone_otp": "Prépa CM: your verification code is {code}. It expires in 10 minutes. Do not share it.",
-    "duel_result": "Prépa CM: your duel against {opponent} is over. Score: {score}. Start another one!"
+    "duel_result": "Prépa CM: your duel against {opponent} is over. Score: {score}. Start another one!",
+    "tournament_result": "Prépa CM: your {subject} tournament is over. Check the bracket and the champion!"
   },
   "account": {
     "title": "My account",
@@ -1090,5 +1092,72 @@
     "queueLoading": "Looking for online players…",
     "queue": "{count, plural, =0 {Nobody waiting yet — you'll be first} one {# player online waiting} other {# players online waiting}}",
     "newHelp": "Or create a challenge and share the code with someone in particular."
+  },
+  "tournoi": {
+    "title": "Tournaments",
+    "intro": "Take on 8 players in a bracket: empty seats are filled by bots, so you can play even on your own.",
+    "newTitle": "Create a tournament",
+    "newHelp": "An 8-player tournament on one subject. Empty seats are bots; a student who joins takes a bot's place.",
+    "subject": "Subject",
+    "create": "Create the tournament",
+    "noSubjects": "No subject has enough questions for your exam yet.",
+    "join": "Join a tournament",
+    "joinHelp": "Enter the code you received, or open the shared link.",
+    "code": "Tournament code",
+    "joinBtn": "Join",
+    "myTournaments": "My tournaments",
+    "none": "No tournaments yet.",
+    "size": "{size} players",
+    "players": "Players",
+    "you": "You",
+    "lobbyTitle": "Tournament lobby",
+    "lobbyWaitCreator": "Empty seats are held by bots. Start whenever you like!",
+    "lobbyWaitPlayer": "Waiting for the host to start the tournament…",
+    "start": "Start the tournament",
+    "share": "Share this code or link so a student can take a bot's place:",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "roundTitle": "Round {n} of {total}",
+    "question": "Question {n} of {total}",
+    "submit": "Submit my answers",
+    "roundScore": "Your score this round: {score} / {total}",
+    "next": "Continue",
+    "waitTitle": "Answers submitted",
+    "waitOpponent": "Waiting for a human opponent to finish their match…",
+    "bracketTitle": "Bracket",
+    "vs": "vs",
+    "bye": "—",
+    "champion": "Champion: {name}",
+    "youWon": "You won the tournament! 🏆",
+    "eliminated": "You are out of this tournament.",
+    "backToList": "Back to tournaments",
+    "closed": "This tournament is closed.",
+    "expiredNote": "This tournament has expired.",
+    "roundName": "{n, selectordinal, one {#st round} two {#nd round} few {#rd round} other {#th round}}",
+    "status": {
+      "PENDING": "Lobby",
+      "ACTIVE": "In progress",
+      "COMPLETED": "Finished",
+      "EXPIRED": "Expired"
+    },
+    "outcome": {
+      "champion": "Champion 🏆",
+      "eliminated": "Eliminated",
+      "playing": "In progress",
+      "lobby": "Lobby"
+    },
+    "errors": {
+      "generic": "Action not possible.",
+      "notFound": "Tournament not found.",
+      "taken": "That seat was just taken.",
+      "full": "This tournament is full.",
+      "unavailable": "This tournament is no longer available.",
+      "expired": "This tournament has expired.",
+      "rateLimited": "Too many tournaments created. Try again later.",
+      "noContent": "Not enough questions for this subject.",
+      "noProfile": "Choose your exam first.",
+      "notYourTurn": "It is not your turn to play.",
+      "forbidden": "You are not part of this tournament."
+    }
   }
 }

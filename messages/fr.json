@@ -98,7 +98,8 @@
     "admin": "Administration",
     "learn": "Cours",
     "revision": "Révisions",
-    "duel": "Duels"
+    "duel": "Duels",
+    "tournoi": "Tournois"
   },
   "levels": {
     "GAP": "Lacune",
@@ -400,7 +401,8 @@
     "daily_reminder": "Prépa CM : bonsoir {name}, tes {count} exercices du jour t'attendent. 15 minutes suffisent !",
     "payment_success": "Prépa CM : paiement reçu. Ta formule {plan} est active jusqu'au {date}. Bon courage !",
     "phone_otp": "Prépa CM : ton code de vérification est {code}. Il expire dans 10 minutes. Ne le donne à personne.",
-    "duel_result": "Prépa CM : ton duel contre {opponent} est terminé. Score : {score}. Reviens en lancer un autre !"
+    "duel_result": "Prépa CM : ton duel contre {opponent} est terminé. Score : {score}. Reviens en lancer un autre !",
+    "tournament_result": "Prépa CM : ton tournoi de {subject} est terminé. Va voir le tableau et le champion !"
   },
   "account": {
     "title": "Mon compte",
@@ -1090,5 +1092,72 @@
     "queueLoading": "Recherche de joueurs en ligne…",
     "queue": "{count, plural, =0 {Personne en attente pour l'instant — tu seras le premier} one {# joueur en ligne en attente} other {# joueurs en ligne en attente}}",
     "newHelp": "Ou crée un défi et partage le code avec quelqu'un en particulier."
+  },
+  "tournoi": {
+    "title": "Tournois",
+    "intro": "Affronte 8 joueurs en bracket : les places libres sont tenues par des bots, tu joues même tout seul.",
+    "newTitle": "Créer un tournoi",
+    "newHelp": "Un tournoi à 8 joueurs sur une matière. Les sièges vides sont des bots ; un élève qui rejoint prend la place d'un bot.",
+    "subject": "Matière",
+    "create": "Créer le tournoi",
+    "noSubjects": "Aucune matière n'a encore assez de questions pour ton examen.",
+    "join": "Rejoindre un tournoi",
+    "joinHelp": "Saisis le code reçu, ou ouvre le lien partagé.",
+    "code": "Code du tournoi",
+    "joinBtn": "Rejoindre",
+    "myTournaments": "Mes tournois",
+    "none": "Aucun tournoi pour l'instant.",
+    "size": "{size} joueurs",
+    "players": "Joueurs",
+    "you": "Toi",
+    "lobbyTitle": "Salon du tournoi",
+    "lobbyWaitCreator": "Les places libres sont tenues par des bots. Lance quand tu veux !",
+    "lobbyWaitPlayer": "En attente que le créateur lance le tournoi…",
+    "start": "Commencer le tournoi",
+    "share": "Partage ce code ou ce lien pour qu'un élève prenne la place d'un bot :",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "roundTitle": "Tour {n} sur {total}",
+    "question": "Question {n} sur {total}",
+    "submit": "Valider mes réponses",
+    "roundScore": "Ton score à ce tour : {score} / {total}",
+    "next": "Continuer",
+    "waitTitle": "Réponses envoyées",
+    "waitOpponent": "En attente qu'un adversaire humain termine son match…",
+    "bracketTitle": "Tableau",
+    "vs": "contre",
+    "bye": "—",
+    "champion": "Champion : {name}",
+    "youWon": "Tu as gagné le tournoi ! 🏆",
+    "eliminated": "Tu es éliminé de ce tournoi.",
+    "backToList": "Retour aux tournois",
+    "closed": "Ce tournoi est clos.",
+    "expiredNote": "Ce tournoi a expiré.",
+    "roundName": "{n, selectordinal, one {#er tour} other {#e tour}}",
+    "status": {
+      "PENDING": "Salon",
+      "ACTIVE": "En cours",
+      "COMPLETED": "Terminé",
+      "EXPIRED": "Expiré"
+    },
+    "outcome": {
+      "champion": "Champion 🏆",
+      "eliminated": "Éliminé",
+      "playing": "En cours",
+      "lobby": "Salon"
+    },
+    "errors": {
+      "generic": "Action impossible.",
+      "notFound": "Tournoi introuvable.",
+      "taken": "Cette place vient d'être prise.",
+      "full": "Ce tournoi est complet.",
+      "unavailable": "Ce tournoi n'est plus disponible.",
+      "expired": "Ce tournoi a expiré.",
+      "rateLimited": "Trop de tournois créés. Réessaie plus tard.",
+      "noContent": "Pas assez de questions pour cette matière.",
+      "noProfile": "Choisis d'abord ton examen.",
+      "notYourTurn": "Ce n'est pas ton tour de jouer.",
+      "forbidden": "Tu ne participes pas à ce tournoi."
+    }
   }
 }
