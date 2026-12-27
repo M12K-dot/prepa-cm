@@ -22,6 +22,7 @@ import { queueNotification } from "./notify";
 const poolWhere = (examCode: string, subjectCode: string): Prisma.ExerciseWhereInput => ({
   source: { not: "PAPER" },
   lessonId: null,
+  kind: { not: "ESSAY" }, // la rédaction n'est pas auto-corrigée (gradeFraction ESSAY = 0) : jamais en duel, sinon score 0/5
   topic: { subjectCode, examCodes: { has: examCode } },
 });
 
@@ -33,7 +34,7 @@ export interface DuelSubject {
 // Matières de l'examen visé qui ont des questions pour un duel.
 export async function duelSubjects(examCode: string, locale: Locale): Promise<DuelSubject[]> {
   const subjects = await db.subject.findMany({
-    where: { topics: { some: { examCodes: { has: examCode }, exercises: { some: { source: { not: "PAPER" }, lessonId: null } } } } },
+    where: { topics: { some: { examCodes: { has: examCode }, exercises: { some: { source: { not: "PAPER" }, lessonId: null, kind: { not: "ESSAY" } } } } } },
     orderBy: { code: "asc" },
   });
   return subjects.map((s) => ({ code: s.code, name: locale === "en" ? s.nameEn : s.nameFr })).sort((a, b) => a.name.localeCompare(b.name, locale));
