@@ -62,6 +62,8 @@ model User {
   cardReviews   CardReview[]
   duelsSent     Duel[]              @relation("duelChallenger")
   duelsReceived Duel[]              @relation("duelOpponent")
+  tournamentsCreated Tournament[]    @relation("tournamentCreator")
+  tournamentSeats    TournamentSeat[]
 }
 
 model Account {
@@ -521,6 +523,55 @@ model Duel {
   @@index([opponentId, createdAt])
   @@index([status, expiresAt])
   @@index([open, status, subjectCode, mode]) // file de matching : défis ouverts en attente par matière/mode
+}
+
+enum TournamentStatus {
+  PENDING // salon : on attend des joueurs ; un élève peut encore prendre la place d'un bot
+  ACTIVE // lancé : le bracket est en cours
+  COMPLETED // la finale est jouée : champion désigné
+  EXPIRED // délai dépassé sans être terminé
+}
+
+// Tournoi par-dessus le duel : bracket à élimination directe (8 sièges). Les sièges libres sont tenus
+// par des bots déterministes (aucune IA, dérivés de `seed`). Un élève qui rejoint prend la place d'un bot.
+// La logique du bracket vit dans src/lib/tournament-logic.ts ; ce modèle ne stocke que l'état durable.
+model Tournament {
+  id          String           @id @default(cuid())
+  examCode    String
+  subjectCode String
+  inviteCode  String           @unique // code court pour inviter par lien, sans système d'amis
+  open        Boolean          @default(true) // n'importe quel élève admissible peut prendre une place de bot (salon)
+  status      TournamentStatus @default(PENDING)
+  size        Int              @default(8) // nombre de sièges (puissance de 2)
+  seed        String // graine du tournoi : bots, ordre du bracket et départages, tous déterministes
+  exerciseIds String[] // questions tirées à la création (un lot de TOURNAMENT_MATCH_SIZE par tour)
+
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+
+  creatorId String
+  creator   User             @relation("tournamentCreator", fields: [creatorId], references: [id], onDelete: Cascade)
+  seats     TournamentSeat[]
+
+  @@index([creatorId, createdAt])
+  @@index([status, expiresAt])
+  @@index([open, status, subjectCode]) // salons ouverts par matière
+}
+
+// Un siège du bracket. userId null = bot (nom et niveau dérivés de la graine + l'index, jamais stockés).
+// Le joueur assis est le SEUL à écrire sur sa ligne (ses réponses/scores) : pas de perte d'écriture concurrente.
+model TournamentSeat {
+  tournamentId String
+  index        Int // position 0..size-1
+  userId       String? // null tant que c'est un bot ; posé quand un élève prend la place
+  scores       Json? // { "<tour>": nbBonnesRéponses } pour ce joueur humain
+  answers      Json? // { "<tour>": { exerciseId: réponse } }
+
+  tournament Tournament @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  user       User?      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([tournamentId, index])
+  @@index([userId])
 }
 
 // ───────────── Monétisation ─────────────
