@@ -16,7 +16,7 @@ export function monthStartDouala(now: Date): Date {
 }
 
 export class QuotaError extends Error {
-  constructor(public kind: "exercise" | "mock") {
+  constructor(public kind: "exercise" | "mock" | "formation") {
     super(`quota_${kind}`);
   }
 }
@@ -67,4 +67,13 @@ export async function assertMockQuota(userId: string, now = new Date(), client: 
   const { plan } = await currentPlan(userId, now, client);
   if (plan.monthlyMockCap == null) return;
   if ((await usage(userId, now, client)).mocksThisMonth >= plan.monthlyMockCap) throw new QuotaError("mock");
+}
+
+// Formation sur épreuve : réservée aux formules payantes (non-FREE). Plafond mensuel optionnel (null = illimité).
+export async function assertFormationQuota(userId: string, now = new Date(), client: Client = db): Promise<void> {
+  const { plan } = await currentPlan(userId, now, client);
+  if (plan.code === "FREE") throw new QuotaError("formation");
+  if (plan.monthlyFormationCap == null) return;
+  const count = await client.formationJob.count({ where: { userId, createdAt: { gte: monthStartDouala(now) } } });
+  if (count >= plan.monthlyFormationCap) throw new QuotaError("formation");
 }

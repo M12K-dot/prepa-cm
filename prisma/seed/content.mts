@@ -48,6 +48,9 @@ import { PAPERS_GCE } from "./content-papers-gce.mts";
 import { PAPERS_CEP } from "./content-papers-cep.mts";
 import { PAPERS_CEP_SEQ } from "./content-papers-cep-seq.mts";
 import { PAPERS_BTS } from "./content-bts-papers.mts";
+import { PAPERS_BAC_SCI } from "./content-papers-bac-sci.mts";
+import { PAPERS_BEPC_PROBA_SCI } from "./content-papers-bepc-proba-sci.mts";
+import { PAPERS_GCE_EXTRA } from "./content-papers-gce-extra.mts";
 
 export interface ChoiceSeed {
   id: string;
@@ -862,6 +865,9 @@ export const PAPERS: PaperSeed[] = [
   ...PAPERS_CEP,
   ...PAPERS_CEP_SEQ,
   ...PAPERS_BTS,
+  ...PAPERS_BAC_SCI,
+  ...PAPERS_BEPC_PROBA_SCI,
+  ...PAPERS_GCE_EXTRA,
 ].map(currentFormat); // intitulés au format APC actuel (paper-format.mts)
 
 export const TOPICS: TopicSeed[] = [
